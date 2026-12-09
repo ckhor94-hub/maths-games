@@ -10,6 +10,7 @@
   // Restore the server's HttpOnly session without storing login credentials.
   (async () => {
     try {
+      if (/\.github\.io$/.test(location.hostname)) return; // static hosting has no /api
       const response = await fetch('/api/me', { credentials: 'same-origin', cache: 'no-store' });
       if (!response.ok || !(await response.json()).user) return;
       document.querySelectorAll('a[href="workspace.html#auth"]').forEach(link => {

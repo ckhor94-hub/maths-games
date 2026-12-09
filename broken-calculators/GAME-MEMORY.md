@@ -237,3 +237,8 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
   original-file language edits were needed; MIT attribution/licence kept.
   Prototype is likewise English with no selector. Do not regress the p5
   `touchStarted` polyfill in `prototype/index.html`.
+
+## 2026-12-09 update: original vs prototype engines
+The original (root `index.html`) runs p5 0.6 from `original/` (upstream's p5 2.4 upgrade was untested and broke
+it). The prototype (`prototype/index.html`, `<base href="../">`) loads p5 2.4 from `libraries/` and the root
+`scene*.js` files plus its touchStarted shim, and sets `p5.disableFriendlyErrors`. Keep the two separate.

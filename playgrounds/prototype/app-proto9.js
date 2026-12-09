@@ -26,8 +26,9 @@ const TRACKS = { arithmetic: 'Arithmetic', algebra: 'Algebra', geometry: 'Geomet
 const track = TRACKS[q.get('track')] ? q.get('track') : 'arithmetic';
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let BIG = false; // answer options: display-size fractions (v9)
 function texHtml(formula) {
-  if (window.katex) { try { return katex.renderToString(formula, { throwOnError: true }); } catch (e) { /* fall through */ } }
+  if (window.katex) { try { return katex.renderToString((BIG ? "\\displaystyle " : "") + formula, { throwOnError: true }); } catch (e) { /* fall through */ } }
   return esc(plain(formula));
 }
 /* \(...\) delimited maths -> KaTeX HTML; rest escaped plain text. */
@@ -148,7 +149,7 @@ const fitScale = (contentW, availW) =>
 function fitKatex(root) {
   const scope = root && root.querySelectorAll ? root : document;
   scope.querySelectorAll('.katex').forEach(el => {
-    const parent = el.parentElement;
+    const parent = el.closest('.opt, button, p, li, div') || el.parentElement;
     if (!parent || !parent.clientWidth) return;
     el.style.fontSize = ''; // re-measure at natural size (resize/font load)
     const cs = getComputedStyle(parent);
@@ -245,7 +246,7 @@ MQ.work.mount = (el, mission, opts = {}) => {
   } else {
     qn.options.forEach((opt, i) => {
       const b = document.createElement('button');
-      b.type = 'button'; b.className = 'opt'; b.innerHTML = rich(opt);
+      b.type = 'button'; b.className = 'opt'; BIG = true; try { b.innerHTML = rich(opt); } finally { BIG = false; }
       b.addEventListener('click', () => {
         if (passed) return;
         if (i === qn.correctIndex) { b.classList.add('correct'); msg.textContent = 'Correct!'; showSolved(); pass(); }
@@ -280,7 +281,7 @@ function buildChapter(topic) {
     story: 'A custom chapter set by your teacher: ' + esc(topic.title) + '. The built-in chapters, scenes, quick-fire and field guide are all still here.',
     intro: 'Custom topic <b>' + esc(topic.title) + '</b>' + (topic.yearLevel ? ' (Year ' + topic.yearLevel + ')' : '') +
       '. Answer each mission to earn XP. Wrong answers let you retry — the explanation appears only after a correct answer. ' +
-      'The scene beside the missions is live: move its sliders to explore. Progress is saved on this device.',
+      'The picture beside the missions is a general explorer for this kind of maths, not a drawing of the current question. Progress is saved on this device.',
     scene: sceneChapter.scene,
     missions: questions.map((qn, i) => ({
       title: topic.title + ' ' + (i + 1) + ' (' + qn.difficulty + ')',
@@ -290,7 +291,7 @@ function buildChapter(topic) {
       goal: rich(qn.prompt) + (qn.type === 'typed' ? '<br>Type your answer in the working panel.' : '<br>Choose the correct answer in the working panel.'),
       how: [],
       explain: 'Wrong answers retry the same mission with no XP lost. The explanation appears after a correct answer.',
-      hint: 'Take it one step at a time, and try the scene sliders if they help.',
+      hint: 'Take it one step at a time. The picture beside the missions is a general explorer and may not match this exact question.',
       scene: sceneChapter.scene,
       answer: plainAnswer(qn),
       check: v => (qn.type === 'typed' ? typedOk(qn, v) : norm(v) === norm(plainAnswer(qn)))
@@ -302,7 +303,7 @@ function buildChapter(topic) {
   MQ.graph.chapters[track].push({ id: chapter.id, title: chapter.name, requires: [] });
   C.guide.push({
     ch: ci, title: topic.title + ' — custom chapter',
-    what: 'This chapter was set by your teacher. Each mission shows its explanation after a correct answer; the scene below is live, so move the sliders to explore the ideas.',
+    what: 'This chapter was set by your teacher. Each mission shows its explanation after a correct answer; the scene below is a general explorer for these ideas, not a picture of one question.',
     tex: '\\frac{1}{4} = 25\\% \\qquad \\frac{3}{4} \\text{ of } 20 = 15', scene: true,
   });
   const pool = questions.filter(x => numericExpr(x));

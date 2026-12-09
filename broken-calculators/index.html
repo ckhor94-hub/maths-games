@@ -9,18 +9,21 @@
 	<link rel="preload" href="assets/GlacialIndifference-Regular.otf" as="font" type="font/otf" crossorigin>
 	<link rel="preload" href="assets/GlacialIndifference-Bold.otf" as="font" type="font/otf" crossorigin>
 	<link rel="stylesheet" href="css/style.css">
-	<script src="libraries/p5.js"></script>
-	<script src="sceneHome.js"></script>
-	<script src="sceneTutorial.js"></script>
-	<script src="sceneLevels.js"></script>
-	<script src="sceneLevel1.js"></script>
-	<script src="sceneLevels2.js"></script>
-	<script src="sceneCalculator.js"></script>
-	<script src="sceneScientificCalculator.js"></script>
-	<script src="sceneWarmup.js"></script>
-	<script src="sceneChallengeHub.js"></script>
-	<script src="sceneChallengeLevels.js"></script>
-	<script src="game.js"></script>
+	<!-- The original game runs on p5 0.6 (kept in original/). Upstream upgraded to p5 2.4 untested and broke Play and the layout; the prototype still uses p5 2.4 from libraries/. -->
+	<script src="original/libraries/p5.js"></script>
+	<script src="original/libraries/p5.dom.js"></script>
+	<script src="original/libraries/p5.sound.js"></script>
+	<script src="original/sceneHome.js"></script>
+	<script src="original/sceneTutorial.js"></script>
+	<script src="original/sceneLevels.js"></script>
+	<script src="original/sceneLevel1.js"></script>
+	<script src="original/sceneLevels2.js"></script>
+	<script src="original/sceneCalculator.js"></script>
+	<script src="original/sceneScientificCalculator.js"></script>
+	<script src="original/sceneWarmup.js"></script>
+	<script src="original/sceneChallengeHub.js"></script>
+	<script src="original/sceneChallengeLevels.js"></script>
+	<script src="original/game.js"></script>
 </head>
 
 <body>

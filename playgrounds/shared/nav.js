@@ -56,13 +56,7 @@
     }
   }
 
-  const idea = link('nv-idea', REPO + '/issues/new?template=feature-request.yml', 'Open a feature request');
-  idea.target = '_blank';
-  idea.rel = 'noopener noreferrer';
-  const foot = document.createElement('footer');
-  foot.className = 'nv-foot';
-  foot.append(icon('\uD83D\uDCA1 '), 'Have an idea? ', idea);
-  document.body.append(foot);
+
 
   // The pinned mission column needs to fit under the header at the top of the page, so its height is
   // measured from where the quest grid starts (the header wraps at some widths) rather than guessed.

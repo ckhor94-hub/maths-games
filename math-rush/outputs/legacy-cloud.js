@@ -54,7 +54,7 @@
       else document.querySelector('main')?.prepend(host);
     }
     const words = labels();
-    [['workspace.html', 'workspace'], ['workspace.html#learning', 'learning'], ['https://github.com/kamilch1k/math-rush', 'source']].forEach(([href, label]) => {
+    [['workspace.html', 'workspace'], ['workspace.html#learning', 'learning']].forEach(([href, label]) => {
       if ([...host.querySelectorAll('a')].some(link => link.getAttribute('href') === href)) return;
       const link = document.createElement('a');
       link.href = href; link.textContent = words[label];

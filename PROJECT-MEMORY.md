@@ -455,3 +455,23 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
     mount), loader app-proto8.js?v=8, commit 1ba97d8, live verified
     (index serves proto8, topic JSON serves 25/100). Lesson: check the
     topic JSON literal before blaming rendering/cache for a missing digit.
+
+14. **Post-move test and fixes (2026-12-09, Calvin: "fix all"):**
+    - Broken Calculators original was broken (Play did nothing, layout shifted): upstream
+      `andrew-snape/broken-calculators` upgraded p5 0.6 to 2.4 "not runtime-tested". The
+      original now runs the last working p5 0.6 build from `broken-calculators/original/`
+      (root `index.html` points there); the prototype still uses p5 2.4 in `libraries/` plus
+      its touchStarted shim. Do not mix the two.
+    - Math Rush prototype: fraction questions render inline, bigger answer fractions; home.js
+      no longer calls /api/me on github.io; outside links in `outputs/` pages removed
+      (MIT credit text kept; see LICENSE and THIRD_PARTY_NOTICES.md).
+    - Playgrounds: removed the upstream "Open a feature request" / GitHub links; prototype is
+      now `app-proto9.js?v=9` (answer-option fractions display-size, fitKatex measures the
+      option box, scene wording says it is a general explorer, not the question).
+    - Algebrawl percentages: the `latex` field is what the game shows, so it now carries the
+      full wording (e.g. the jacket question) in both topic JSON copies.
+    - Manifest: Algebra 3D link no longer has `?lang=en`.
+    - NOT fixed: Firebase rules (open database; tightening needs a design change, see item 3);
+      Algebra 3D explainer card overlaps the 3D scene on small screens (needs a source rebuild).
+    - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
+      on the select screen can start with another boss.

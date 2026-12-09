@@ -172,3 +172,8 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Live re-test still showed mission 3 ("Write 25% as a fraction in simplest form") first option reading 25/10 while explanation 25/100 and Field guide passed, with live index already serving app-proto7. Root cause was NOT device cache and NOT fitKatex clipping: `topics/percentages.json` pct-03 literally contained `\(\frac{25}{10}\)`. Corrected to `\(\frac{25}{100}\)` — the unsimplified-form trap (same pattern as fractions 18/24 options 9/12, 6/8); correct answer remains 1/4.
 - Hardening so long denominators in MC options can never clip: `.opt` padding 12px 20px, `.opt .katex` padding .12em .3em in index.html; fitKatex in app-proto8 measures max(scrollWidth, getBoundingClientRect().width) (scrollWidth under-reports when max-width caps the box) and runs explicitly after every custom-mission mount as well as on mutation/resize/fonts.
 - Lesson: when a fraction "clips" exactly one digit, check the topic JSON literal before blaming rendering/cache.
+
+## 2026-12-09 update
+Prototype loader is now `app-proto9.js?v=9`: answer-option fractions use displaystyle (readable size), fitKatex measures the
+option box, custom-chapter text says the scene picture is a general explorer. Upstream GitHub/feature-request links removed
+from `index.html` and `shared/nav.js`.
