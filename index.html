@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths Games — Teacher Index</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;background:#ffffff;color:#111111;overflow-wrap:anywhere}
+.card{border:1px solid #999;background:#ffffff;color:#111111;border-radius:12px;padding:1rem;margin:1rem 0;min-width:0}
+button{padding:.6rem 1rem;border-radius:8px;cursor:pointer;margin:.25rem;background:#111111;color:#ffffff;border:1px solid #111111;font-size:1rem;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+button:disabled{background:#888888;border-color:#888888;cursor:not-allowed}
+.row{margin:.6rem 0;overflow-wrap:anywhere}
+.note{color:#444444;overflow-wrap:anywhere}
+.status{color:#444444;font-style:italic;overflow-wrap:anywhere}
+h1,h2,h3{overflow-wrap:anywhere}
+#sessionCode{max-width:100%}
+#sessionState{overflow-wrap:anywhere}
+#toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:#111111;color:#ffffff;padding:.6rem 1.2rem;border-radius:8px;display:none;max-width:92vw;text-align:center;overflow-wrap:anywhere}
+</style></head><body>
+<h1>Maths Games — Teacher Index</h1>
+<p>Pick a game and topic, tap <strong>Copy link</strong>, paste it for students. <strong>Play demo</strong> opens the student link so you can check it first. Students see no menu — game, topic and difficulty are baked into the link.</p>
+<div class="card">
+<label for="sessionCode" style="font-weight:700;font-size:1.1rem">Session code (optional)</label>
+<p class="note" style="margin:.3rem 0">Type a code (e.g. your class, <strong>7B2</strong>) and every copied student link gets it added automatically. For Algebrawl, Math Rush, Playgrounds, LLL Algebra and Broken Calculators custom topics, students type their name once and the <strong>Teacher board</strong> button shows live progress (bosses defeated / score / XP and missions / levels solved / puzzles solved). Leave blank for normal links with no tracking.</p>
+<input id="sessionCode" maxlength="64" autocomplete="off" placeholder="e.g. 7B2"
+ style="font-size:1.2rem;padding:.6rem .8rem;border:2px solid #111;border-radius:8px;width:min(320px,90%)">
+<span id="sessionState" class="note"></span>
+</div>
+<div id="app"><p>Loading…</p></div>
+<div id="toast">Copied</div>
+<script>
+const FALLBACK_MANIFEST = {
+ "version": 1,
+ "updated": "2026-12-09",
+ "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
+ "entries": [
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "expanding-brackets",
+   "title": "Expanding Brackets",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Step-by-step equation solving, built-in levels",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/",
+   "status": "default-original"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "percentages-year7",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "fractions-year7",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Original game, built-in modes",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/",
+   "status": "default-original"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "percentages-indices",
+   "title": "Percentages & Indices",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Target-number puzzles, built-in packs",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/",
+   "status": "default-original"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Guided maths quests, built-in topics",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/math/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebra-3d",
+   "gameName": "Algebra 3D",
+   "note": "3D equation solver and levels (English)",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebra-3d/prototype/?lang=en",
+   "status": "default-original"
+  },
+  {
+   "game": "maths-quiz-game",
+   "gameName": "Maths Quiz Game",
+   "note": "Live classroom quiz, host on board",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-quiz-game/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Australian quadratics edition",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "quadratics",
+   "title": "Quadratics",
+   "yearLevel": 9,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Boss fight, custom topic loaded from link",
+   "topic": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  }
+ ]
+};
+let SESSION_CODE='';
+try{ SESSION_CODE=(localStorage.getItem('teacher_session_code')||'').trim(); }catch(e){}
+function validSession(c){ return /^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(c); }
+function withSession(url){
+  if(!validSession(SESSION_CODE)) return url;
+  return url+(url.indexOf('?')>=0?'&':'?')+'session='+encodeURIComponent(SESSION_CODE);
+}
+function studentUrl(entry, difficulty){
+  return withSession(entry.studentUrlTemplate.replace('{topic}', encodeURIComponent(entry.topic)).replace('{difficulty}', encodeURIComponent(difficulty)));
+}
+const BOARD_URLS={
+  'algebrawl-quadratics':'https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/',
+  'math-rush':'https://ckhor94-hub.github.io/math-rush/prototype/real/board/',
+  'playgrounds':'https://ckhor94-hub.github.io/playgrounds/prototype/board/',
+  'lll-algebra':'https://ckhor94-hub.github.io/lll-algebra/prototype/board/',
+  'broken-calculators':'https://ckhor94-hub.github.io/broken-calculators/prototype/board/'
+};
+function boardUrl(game){
+  return BOARD_URLS[game]+'?session='+encodeURIComponent(SESSION_CODE);
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+async function copyLink(url, btn){
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){ await navigator.clipboard.writeText(url); }
+    else { throw new Error('no clipboard'); }
+    toast('Copied'); if(btn){const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1800);}
+  }catch(e){
+    window.prompt('Copy this student link:', url);
+  }
+}
+const STATUS_LABELS={'sample-awaiting-teacher-approval':'Sample — awaiting your approval','default-original':'Original topic','approved':'Approved','not-playable-yet':'Not playable yet','not-wired-yet':'Not playable yet'};
+function statusLabel(s){return STATUS_LABELS[s]||'Sample — awaiting your approval';}
+function render(manifest){
+  const games={};
+  (manifest.entries||[]).forEach(e=>{ (games[e.game]=games[e.game]||{name:e.gameName,note:e.note,entries:[]}).entries.push(e); });
+  let h='<h2>Games and topics</h2>';
+  Object.values(games).forEach(g=>{
+    h+='<div class="card"><h3>'+esc(g.name)+'</h3>';
+    if(g.note) h+='<p class="note">'+esc(g.note)+'</p>';
+    g.entries.forEach(e=>{
+      if(e.status==='not-wired-yet' || !e.studentUrlTemplate){
+        h+='<p class="status">Not playable yet — no student link.</p>';
+        return;
+      }
+      (e.difficulties&&e.difficulties.length?e.difficulties:['auto']).forEach(d=>{
+        const url=studentUrl(e,d);
+        h+='<div class="row">'+esc(e.title)+(e.yearLevel?' (Year '+esc(e.yearLevel)+')':'')+(d==='default'?':':' — '+esc(d)+': ')+' '
+          +'<a href="'+esc(url)+'" target="_blank" rel="noopener"><button type="button">Play demo</button></a>'
+          +'<button type="button" onclick="copyLink(\''+esc(url)+'\',this)">Copy link</button>'
+          +((BOARD_URLS[e.game]&&e.topic&&e.topic!=='default'&&validSession(SESSION_CODE))
+            ?'<a href="'+esc(boardUrl(e.game))+'" target="_blank" rel="noopener"><button type="button">Teacher board</button></a>'
+            :'')
+          +'</div>';
+      });
+      if(e.status) h+='<p class="status">'+esc(statusLabel(e.status))+'</p>';
+    });
+    h+='</div>';
+  });
+  document.getElementById('app').innerHTML=h;
+}
+let CURRENT_MANIFEST=FALLBACK_MANIFEST;
+function sessionUi(){
+  const input=document.getElementById('sessionCode');
+  const state=document.getElementById('sessionState');
+  if(input && input.value!==SESSION_CODE) input.value=SESSION_CODE;
+  if(state) state.textContent=validSession(SESSION_CODE)
+    ? ' Links now include session '+SESSION_CODE+'.'
+    : (SESSION_CODE?' Use letters, numbers, - or _ only.':'');
+}
+document.getElementById('sessionCode').addEventListener('input',function(){
+  SESSION_CODE=this.value.trim();
+  try{ localStorage.setItem('teacher_session_code',SESSION_CODE); }catch(e){}
+  sessionUi(); render(CURRENT_MANIFEST);
+});
+sessionUi();
+(async()=>{
+  try{
+    const res=await fetch('manifest.json?v=3',{cache:'no-cache'});
+    if(!res.ok) throw new Error('manifest '+res.status);
+    CURRENT_MANIFEST=await res.json();
+  }catch(e){ CURRENT_MANIFEST=FALLBACK_MANIFEST; }
+  sessionUi(); render(CURRENT_MANIFEST);
+})();
+</script></body></html>

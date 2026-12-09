@@ -1,0 +1,274 @@
+{
+ "version": 1,
+ "updated": "2026-12-09",
+ "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
+ "entries": [
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "expanding-brackets",
+   "title": "Expanding Brackets",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Step-by-step equation solving, built-in levels",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/lll-algebra/",
+   "status": "default-original"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "percentages-year7",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "fractions-year7",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Original game, built-in modes",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/",
+   "status": "default-original"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "percentages-indices",
+   "title": "Percentages & Indices",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Target-number puzzles, built-in packs",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/broken-calculators/",
+   "status": "default-original"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Guided maths quests, built-in topics",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/playgrounds/math/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebra-3d",
+   "gameName": "Algebra 3D",
+   "note": "3D equation solver and levels (English)",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebra-3d/prototype/?lang=en",
+   "status": "default-original"
+  },
+  {
+   "game": "maths-quiz-game",
+   "gameName": "Maths Quiz Game",
+   "note": "Live classroom quiz, host on board",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-quiz-game/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Australian quadratics edition",
+   "topic": "default",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "quadratics",
+   "title": "Quadratics",
+   "yearLevel": 9,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Boss fight, custom topic loaded from link",
+   "topic": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "difficulties": [
+    "auto",
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  }
+ ]
+}

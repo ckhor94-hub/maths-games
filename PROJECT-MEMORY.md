@@ -1,0 +1,457 @@
+# PROJECT-MEMORY — Maths Games (master memory for AI)
+
+> **For AI assistants (Muse, Claude, ChatGPT, Codex, etc.), not for Calvin to read day-to-day.**
+> This is the master memory for Calvin Khor's maths-games project. It lives with the code on
+> GitHub so context survives chat compaction, new chats, side chats and voice calls.
+>
+> **How to use this file**
+> 1. Read this file first for the whole project.
+> 2. Before working on any single game, follow its **pointer** in
+>    [Pointers — per-game memory files](#pointers--per-game-memory-files-read-before-working-on-that-game)
+>    and read that game's MD file. Do not work on a game from this master file alone.
+> 3. **MANDATORY: update this file in the same push whenever you change a game, a
+>    link, session tracking, the teacher board, a topic, or any project status**
+>    (new topic/game, tracking change, Pages enabled, Firebase rules tightened,
+>    SmartScreen cleared, etc.). Keep it short, factual and dated. **Keep the
+>    pointers to each game's MD file current, and update that game's per-game MD
+>    in the same push too.** Do not finish a change without updating this file.
+> 4. If this file and a per-game MD disagree, trust the per-game MD for that game's
+>    mechanics and fix this file.
+> 5. **Per-game MD = `GAME-MEMORY.md` at that game's repo root** (Calvin
+>    2026-12-09): summary of how the game works MERGED with the full
+>    how-to-change-topic (Álgebra 3D: how-to-rebuild; Quiz: README/import)
+>    in one file. Any AI editing a game reads that game's root
+>    `GAME-MEMORY.md` first, and updates it + this master in the same push.
+>    Old prototype HOW-TO files are redirect stubs — do not edit them.
+>    Root `AGENTS.md`/`CLAUDE.md` in each repo are thin pointers to it.
+> 6. **Master home (relocated 2026-12-09):** this file and the teacher page
+>    live in the top-level repo `ckhor94-hub/maths-games` (root), above all
+>    game repos — not inside any single game. Old location
+>    `math-rush/prototype/teacher/` is a redirect stub only. Note: Claude's
+>    GitHub App only sees selected repos (maths-quiz-game +
+>    algebrawl-quadratics at last check) until Calvin adds the rest in
+>    GitHub Settings → Applications → Claude; this file is public/live at
+>    the URL below either way.
+>
+> Last updated: 2026-12-09 (AWST). Relocation done 2026-12-09: master +
+> teacher page moved to `ckhor94-hub/maths-games`; audit fix-all, English-only
+> originals and last minors (Playgrounds 25/100, Math Rush labels/pages)
+> completed and live re-tested 2026-12-09; SineRider removed from teacher
+> page + master (repo deletion still Calvin's GitHub-settings click). Teacher page:
+> https://ckhor94-hub.github.io/maths-games/
+> This file live: https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md
+> Repo path: `ckhor94-hub/maths-games` → `PROJECT-MEMORY.md` (root)
+
+---
+
+## Project goal
+
+Single-player maths games on Calvin's GitHub Pages (`ckhor94-hub.github.io`) for his
+high-school maths classes (Shenton College, mainly Year 7/8, laptops, 15+ minute
+activities, no saved progress required).
+
+- Calvin is in control. Students get **one link** with game + topic + difficulty
+  (+ optional session code) baked in. No menus or choices for students.
+- Built-in/original topics stay untouched as the base. Extra custom topics are
+  AI-generated, **Calvin approves the questions**, then AI adds them to GitHub and
+  returns the student link.
+- Teacher index page lists every game/topic with **Play demo** and **Copy link**
+  buttons, plus a session-code box and Teacher board buttons (see below).
+
+GitHub account: `ckhor94-hub`. Sign-in is via Google ("Continue with Google" with his
+Gmail account); there is no separate GitHub password. Muse cannot fork or create
+repos (GitHub returns 403) — Calvin forks/creates empty repos himself, Muse/AI pushes
+files into existing repos. Snapshot pushes are UTF-8-only (no binary assets).
+
+## Calvin's rules (apply to every game)
+
+1. **Originals untouched — LANGUAGE EXCEPTION (Calvin 2026-12-09):** original
+   games' text must be English-only, no language selector, sentences proofread
+   for Year 7/8; language/selector edits to originals are required, mechanics
+   unchanged, attribution kept. All other custom work goes in a mirrored
+   `prototype/` folder
+   (Algebrawl: `web/public/prototype/`, served at `/algebrawl-quadratics/prototype/`).
+   Never edit working original game files for topic/tracking changes. Only move
+   prototype work into the real game after Calvin tests and approves it.
+2. **Student link baked in:** `?topic=<slug>&difficulty=auto|easy|medium|hard`
+   (+ `&session=<code>` only when tracking a class session). Link skips menus and
+   goes straight to the topic. Difficulty is either picked by Calvin in the link
+   or `auto` (ramps easy → medium → hard).
+3. **Calvin approves questions before pushing.** Sample topics are labelled
+   `sample-awaiting-teacher-approval` until he approves them. Question files can
+   hold more than ~18 questions; current samples are ~18 (12 multiple-choice +
+   6 typed) unless the per-game MD says otherwise. There is currently **no**
+   large approved question bank with random fresh batches — each topic file is a
+   fixed set; question order and multiple-choice option order are shuffled.
+4. **Typed answers supported** alongside multiple-choice in the same topic file:
+   `type: "typed"`, `acceptedAnswers`, optional numeric `tolerance`. Normalise
+   trimming, case, spaces, `$`, commas, `%`, leading `x=` assignment, unicode minus.
+   Wrong typed answer = retry same question, input cleared, **no answer leak**.
+   Explanation only **after** a correct answer; never hint the answer beforehand.
+5. **KaTeX stacked fractions** where the renderer supports it: numerator directly
+   above denominator with a horizontal bar (e.g. `\(\frac{1}{4}\)`), not `1/4` and
+   never raw LaTeX visible to students. Follow each game's MD for its exact
+   delimiter/escaping rules. Browser-check a fraction question (and a
+   percentage/money question) before delivering. Typed `acceptedAnswers` stay plain.
+6. **Cache-bust asset filenames on every JS change** (rename the file and bump the
+   `?v=` query). GitHub Pages caches for ~10 minutes; stale cached JS/index has
+   repeatedly hidden new features. Tell Calvin to hard-refresh or add `&v=<new>`
+   if he sees the old version.
+7. **Keep every original feature.** Do not drop scenes, sliders, tabs, progress,
+   sounds or mechanics when adding custom topics/tracking. If a prototype cannot
+   keep a feature, say so honestly in the report and in this file.
+8. **Wrong multiple-choice options should be real student mistakes**, answers must
+   be checked, and topics need enough questions for a 15+ minute activity.
+9. **MD files are written for AI to read, not Calvin.** Keep them explicit:
+   schema, slug rules, validation steps, push scope, verification, return link.
+10. **Verify live before reporting:** Pages URL returns 200, first question matches
+    the topic, typed wrong answer retries without leaking, correct answer shows
+    explanation, teacher page row copy/play works. Label anything not playable
+    honestly; never invent fake links.
+
+## Teacher page + session code box
+
+- Teacher index: https://ckhor94-hub.github.io/maths-games/
+  (repo `ckhor94-hub/maths-games`, root `index.html`, manifest-driven:
+  root `manifest.json` with embedded fallback).
+- **Session code box** at the top of the teacher page: Calvin types a code
+  (e.g. `7B2`); it persists on that page (localStorage). Every Copy link /
+  Play demo student link then automatically gets `&session=<code>` appended, and
+  custom-topic rows for Algebrawl, Math Rush, Playgrounds, LLL Algebra and
+  Broken Calculators show a **Teacher board** button with the code already in the board URL.
+- Blank code = normal student links, **no tracking, nothing sent**.
+- Default/original rows have no board (originals contain no tracker). Links to
+  games without prototypes still get `&session=` appended by the teacher page,
+  but those games ignore it.
+- Update the teacher manifest whenever a topic/game is added. Pointer:
+  [HOW-TO-UPDATE-TEACHER-INDEX.md](#pointers--per-game-memory-files-read-before-working-on-that-game).
+
+## Session live tracking (teacher boards)
+
+Purpose: Calvin puts a board link on the class screen and watches progress live
+while students play the matching student link with the same session code.
+Student enters a name once (first name or nickname — names go to Firebase, so
+nicknames/first names are safer; check school policy). No `?session=` = nothing sent.
+State comes from the student browser, so it can be faked — fun/motivation only,
+never grades. Boards poll every ~3 seconds; trackers heartbeat every ~30 seconds
+for "last active".
+
+| Game | Student tracking | Teacher board (add `?session=<code>`) |
+|---|---|---|
+| Algebrawl | Bosses defeated: Gauss / Newton / Fibonacci ticks + fighting now. No score/gold ranking (Calvin: score doesn't fit this game). | https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/?session=7B2 |
+| Math Rush | Score (correct), answered, best streak, topic. Peaks kept so replaying never lowers board numbers. | https://ckhor94-hub.github.io/math-rush/prototype/real/board/?session=7B2 |
+| Playgrounds | XP, missions done, badges, topic — **this session only** (baseline subtracted at session start, pre-session progress not credited). | https://ckhor94-hub.github.io/playgrounds/prototype/board/?session=7B2 |
+| LLL Algebra | Levels solved (total custom cleared; v4 tracker, per-topic totals+breakdown), correct/answered accuracy, topic. | https://ckhor94-hub.github.io/lll-algebra/prototype/board/?session=7B2 |
+| Broken Calculators | Puzzles solved (3-star), solutions found, attempts, current puzzle, topic. | https://ckhor94-hub.github.io/broken-calculators/prototype/board/?session=7B2 |
+
+- Backend: Calvin's existing Firebase Realtime Database project from the maths
+  quiz game (`maths-quiz-game-2fc9f`, Singapore `asia-southeast1`), written via
+  REST by a separate `session-tracker-v1.js` in each prototype; game bundles,
+  look and mechanics untouched.
+- Paths: `algebrawl-sessions/<code>/<studentId>`,
+  `game-sessions/math-rush/<code>/<studentId>`,
+  `game-sessions/playgrounds/<code>/<studentId>`,
+  `game-sessions/lll-algebra/<code>/<studentId>`,
+  `game-sessions/broken-calculators/<code>/<studentId>`.
+  Do not reproduce Firebase apiKey/config values in chat or docs; read them from
+  the quiz game's committed `config.js` if needed.
+- Verified live 2026-12-09: Algebrawl TestAlpha defeated Gauss and the board tick
+  appeared; Math Rush TestBeta scored 1 and the board row appeared. Synthetic
+  test sessions were cleaned up.
+
+- **2026-12-09 board failure, then restored:** Firebase rules returned
+  `401 Permission denied` for every session/quiz path that morning; Calvin
+  restored the rules in the Firebase console later on 2026-12-09 and boards
+  read/write again (verified). LLL/Broken Calculators trackers still surface
+  a 401 in the student badge/board if rules break again. Rules must still be
+  tightened properly before the 7 January 2027 expiry (below) — restored
+  permissive rules are not a permanent fix; nicknames only.
+- **2026-12-09 LLL tracker fix:** levels solved stayed 0 after clearing a
+  custom level (correct moves updated) because the tracker subtracted a
+  session baseline — clearing a level already in the save (replay/rejoin)
+  netted 0 — and it sent before the engine saved. `session-tracker-v3.js`
+  reports total custom levels cleared (plus complete-overlay solve events)
+  and re-sends after a correct move. See LLL MD.
+- **2026-12-09 Broken Calculators Play fix:** p5 v2 removed
+  `Element.touchStarted()`, which all original scenes use; setup threw and
+  Play/puzzle start did nothing. Prototype `index.html` now polyfills
+  `touchStarted` after loading p5 (originals untouched), cache-busted
+  `app-proto2.js` / `session-tracker-v2.js`. See that game's MD.
+- **Firebase test-mode rules expire 7 January 2027, 4:58pm Perth.** They must be
+  tightened before then or session tracking **and** the quiz game stop (with a
+  visible error in the quiz game). Until then anyone with the database URL can
+  read/write/delete — no real student data beyond nicknames, trainer PIN is not
+  strong authentication. Also still to check: Google API key restrictions
+  (HTTP referrer `ckhor94-hub.github.io/*`) and Firebase Analytics/measurement ID.
+  Check-in set for Monday 4 January 2027.
+
+## Games — status and links
+
+Forked by Calvin on 2026-12-08, public, same names, under `ckhor94-hub`:
+`lll-algebra`, `algebra-3d`, `math-rush`, `broken-calculators`,
+`playgrounds` — plus `algebrawl-quadratics` and `maths-quiz-game`.
+Sample topics everywhere are awaiting Calvin's approval.
+
+### Math Rush — DONE, topic-swappable + tracking
+
+- Real Math Rush look (patched copy of the real game, English, menus hidden),
+  not a style replica. Original: https://ckhor94-hub.github.io/math-rush/
+- Prototype: `ckhor94-hub/math-rush` → `prototype/real/`
+- **English-only complete 2026-12-09 (8ea7a1c):** original game, prototype
+  and ALL surrounding `outputs/` pages (home/learn/workspace/multiplication/
+  profile/derivatives/math-map/runner/settings) translated, aria-labels
+  English, selectors removed, ru/fr/es/de dictionaries pruned, saved/`?language=`
+  non-English ignored, JS cache-bust `?v=20261209en`, tests 45/45.
+- Topics: `percentages-year7` (21 questions), `fractions-year7` (12-question sample)
+- Student link example:
+  https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=auto
+- Board: https://ckhor94-hub.github.io/math-rush/prototype/real/board/?session=7B2
+- Pointer: Math Rush root `GAME-MEMORY.md` (see Pointers table)
+
+### Algebrawl Quadratics — DONE, topic-swappable + typed + boss board
+
+- Real Algebrawl look/boss fight/hearts/HP/sounds unchanged; student link
+  shows start menu (Play → enemy selection), topic/difficulty baked in.
+  Defeating a boss advances Gauss → Newton → Fibonacci via Next Boss;
+  defeat retries same boss; all defeated = champion screen.
+  (Fixed 2026-12-09: previously skipped menu and victory reload reset to Gauss;
+  asset `index-ByfJ-02P-boss3.js?v=3`, hard refresh if cached.)
+- Boss dialogue/response bubble capped/scrollable and layered above question
+  panel so long explanations do not clip (2026-12-09).
+- Prototype: `ckhor94-hub/algebrawl-quadratics` → `web/public/prototype/`,
+  served at `/algebrawl-quadratics/prototype/`. Original:
+  https://ckhor94-hub.github.io/algebrawl-quadratics/
+- Topics (18 each, 6 per difficulty band): `quadratics`, `linear-equations`,
+  `percentages` (mixed 12 MC + 6 typed). KaTeX renders properly.
+- Student link example:
+  https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic=percentages&difficulty=auto
+  (hard refresh / `&v=3` if cached old build)
+- Board: https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/?session=7B2
+- Pointer: Algebrawl root `GAME-MEMORY.md` (see Pointers table)
+
+### Playgrounds (Math) — DONE, full-feature + topic-swappable + tracking
+
+- Full original game retained: built-in chapters 1–5, interactive scenes/sliders,
+  Quick-fire tab, Field guide tab, XP/badges/ranks, saved progress. Custom topic
+  is appended as an extra chapter (e.g. Chapter 6) and opens first from the
+  student link; everything else stays accessible. Custom missions reuse the
+  matching built-in chapter's live scene (not bespoke scenes). Custom progress
+  is per topic+difficulty link, separate from the original track save.
+  Host track default Arithmetic; `&track=algebra|geometry|trigonometry` switches.
+- Prototype: `ckhor94-hub/playgrounds` → `prototype/` (`app-proto8.js?v=8`,
+  1ba97d8, 2026-12-09: KaTeX `fitKatex` shrink-to-fit, fractions never clip
+  digits; header XP/rank/bar sync immediately from progress save).
+  Original maths: https://ckhor94-hub.github.io/playgrounds/math/
+- Topics: `percentages`, `fractions` (18 each, 12 MC + 6 typed), KaTeX stacked
+  fractions verified live, no raw LaTeX.
+- Student link example:
+  https://ckhor94-hub.github.io/playgrounds/prototype/?topic=percentages&difficulty=auto
+- Board: https://ckhor94-hub.github.io/playgrounds/prototype/board/?session=7B2
+- Pointer: Playgrounds root `GAME-MEMORY.md` (see Pointers table)
+
+### Álgebra 3D — LIVE, Pages enabled, English verified (2026-12-09)
+
+- Astro/Preact/Three.js/KaTeX visual equation solver + levels, GPL-3.0.
+  Built with Calvin's approval into `ckhor94-hub/algebra-3d` → `prototype/`
+  (base `/algebra-3d/prototype/`), Google Analytics stripped, safety-checked
+  2026-12-08: safe for school laptops in prototype form (no tracking, no network
+  calls beyond footer links to author site/GitHub, localStorage only, no eval).
+- GitHub Pages enabled by Calvin; live and English-verified 2026-12-09.
+- Student link (English-only since 2026-12-09, no selector, `?lang=` ignored/stripped):
+  https://ckhor94-hub.github.io/algebra-3d/prototype/
+- Limits: no custom-topic swapping, no session tracking, needs WebGL,
+  ~1.1 MB JS so first load is slower on school laptops.
+- Teacher manifest lists it as playable.
+- Pointer: Álgebra 3D root `GAME-MEMORY.md` (see Pointers table).
+
+### LLL Algebra — DONE, topic-swappable + tracking (2026-12-09)
+
+- Full original retained (13 topics, Daily, Mixed Review, Endless, Tricky spots,
+  stars, hints, Show-me, formula sheets, settings, Chalky): prototype loader
+  fetches original `../index.html`, merges `topics/<slug>.json` as custom topic.
+  Original: https://ckhor94-hub.github.io/lll-algebra/ — do not enable its
+  Cloudflare deploy workflow (needs secrets).
+- Prototype: `ckhor94-hub/lll-algebra` → `prototype/` (audit fix-all commit
+  c73f167, 2026-12-09: `app-proto-v3.js?v=3`, `levels-proto-v2.js?v=2`,
+  `session-tracker-v4.js?v=4` per-topic totals+breakdown, boot overlay,
+  logo/Home fixes, Chalky no h-scroll, custom formula-sheet entries).
+  **Original + prototype English-only since 2026-12-09:** Japanese removed,
+  EN/JA selector removed, stored `lll_lang` forced `en`, zero Japanese
+  characters in repo text; mechanics unchanged.
+- Topics (18 levels each, 6/6/6, sample-awaiting-teacher-approval):
+  `linear-equations`, `expanding-brackets`. Native step-by-step pick-right-move
+  format, native stacked fractions `{top}/{bottom}` (no KaTeX — would break
+  pixel font), no typed answers (engine is move-choice only), English only.
+- Student link: https://ckhor94-hub.github.io/lll-algebra/prototype/?topic=linear-equations&difficulty=auto
+- Board: https://ckhor94-hub.github.io/lll-algebra/prototype/board/?session=7B2
+  (levels solved, accuracy). Live 200s verified; gameplay browser test pending parent/Calvin.
+- Pointer: LLL Algebra root `GAME-MEMORY.md` (see Pointers table)
+
+### Broken Calculators — DONE, topic-swappable + tracking (2026-12-09)
+
+- Full original retained (hub, tutorial, 36 levels, scientific calculator,
+  warm-up, Challenge Packs): prototype mirrors original with `<base href="../">`,
+  original engine loads untouched; `?topic=` skips hub to custom pack.
+  Original: https://ckhor94-hub.github.io/broken-calculators/ (branch `master`).
+- Prototype: `ckhor94-hub/broken-calculators` → `prototype/` (audit fix-all
+  commit 1a4b251, 2026-12-09: `app-proto4.js?v=4`,
+  `session-tracker-v3.js?v=3`; readable display + echo line, vh keypad fits
+  short screens, Back builds pack grid, progress persisted per
+  topic+difficulty, attempts counted on pointerdown, board per-topic
+  totals+breakdown). **Original checked 2026-12-09: already English-only,
+  no language selector**, no original files touched.
+- Packs (18 puzzles each, 6/6/6, sample-awaiting-teacher-approval):
+  `fractions`, `percentages-indices`. Target + broken/extra keys, original
+  3-different-solutions rule; MC does not fit. KaTeX stacked-fraction prompts.
+  Single-band links have only 6 puzzles; `auto` is the 15+ min classroom link.
+- Student link: https://ckhor94-hub.github.io/broken-calculators/prototype/?topic=fractions&difficulty=auto
+- Board: https://ckhor94-hub.github.io/broken-calculators/prototype/board/?session=7B2
+  (puzzles solved, solutions, attempts). Live 200s verified; session click-through pending parent/Calvin.
+- Pointer: Broken Calculators root `GAME-MEMORY.md` (see Pointers table)
+
+SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master); repo deletion pending Calvin/GitHub settings (Settings → Danger Zone → Delete this repository → type ckhor94-hub/sinerider).
+
+### Maths Quiz Game — LIVE (separate Kahoot-style game)
+
+- Live: https://ckhor94-hub.github.io/maths-quiz-game/
+  Repo `ckhor94-hub/maths-quiz-game` + Firebase Realtime Database (same Firebase
+  project as session tracking). Host on board, students join by code, timer,
+  reveal, leaderboard/podium, saved quiz library under trainer PIN.
+- Bulk import: Host a quiz → trainer PIN → Import quizzes, upload one `.json`
+  (whole quiz or several). `mcq`: 2–4 options, 0-based `correctIndex`;
+  `fib`: `acceptedAnswers`. AI can generate the file; Calvin need not type questions.
+- Host answered-count/leaderboard delay bug fixed and verified live 2026-12-08.
+- Firebase rules expiry / API key / Analytics warnings above apply here too.
+  Client-side scoring means correct answers are readable by participants —
+  friendly classroom use only, nicknames only.
+
+## Pointers — per-game memory files (read before working on that game)
+
+Each game keeps its own AI-facing memory/instructions MD. **Follow the pointer and
+read that file before changing that game.** When you add a game or MD, add its
+pointer here. When status changes, update both files.
+
+| Game / area | Repo path | Live URL |
+|---|---|---|
+| **This master file** | `ckhor94-hub/maths-games` → `PROJECT-MEMORY.md` (root) | https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md |
+| Teacher index (manifest, session box, board buttons) | `ckhor94-hub/maths-games` → `HOW-TO-UPDATE-TEACHER-INDEX.md` (root) | https://ckhor94-hub.github.io/maths-games/HOW-TO-UPDATE-TEACHER-INDEX.md |
+| Math Rush | `ckhor94-hub/math-rush` → `GAME-MEMORY.md` (root; old `prototype/real/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/math-rush/GAME-MEMORY.md |
+| Algebrawl | `ckhor94-hub/algebrawl-quadratics` → `GAME-MEMORY.md` (root; old `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub; root file may not be served by Pages — read in repo) | https://github.com/ckhor94-hub/algebrawl-quadratics/blob/main/GAME-MEMORY.md |
+| Playgrounds | `ckhor94-hub/playgrounds` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/playgrounds/GAME-MEMORY.md |
+| Álgebra 3D | `ckhor94-hub/algebra-3d` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-REBUILD.md` is a redirect stub; root may not be served — read in repo) | https://github.com/ckhor94-hub/algebra-3d/blob/main/GAME-MEMORY.md |
+| LLL Algebra | `ckhor94-hub/lll-algebra` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/lll-algebra/GAME-MEMORY.md |
+| Broken Calculators | `ckhor94-hub/broken-calculators` (master) → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/broken-calculators/GAME-MEMORY.md |
+| Maths Quiz Game | `ckhor94-hub/maths-quiz-game` → `GAME-MEMORY.md` (root, merged README/import detail; README.md intact) | https://ckhor94-hub.github.io/maths-quiz-game/GAME-MEMORY.md |
+
+Teacher page itself: https://ckhor94-hub.github.io/maths-games/
+(manifest: root `manifest.json` in `ckhor94-hub/maths-games`).
+
+## Known issues / next steps
+
+1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
+2. **Browser false-positive warnings still intermittent** — Chrome Safe
+   Browsing "Dangerous site" warning still appears intermittently on
+   Calvin's device Chrome (2026-12-09) for `ckhor94-hub.github.io`, same
+   false-positive family as Edge SmartScreen below; some loads pass clean.
+   **Edge SmartScreen false positive** — `ckhor94-hub.github.io` was flagged
+   "reported as unsafe / phishing" in Edge (screenshot 2026-12-08). All games and
+   the teacher page sit under that host, so school Edge may block them. Only
+   Calvin can report it, from the Edge block page as site owner:
+   open teacher page in Edge → More information → "Report that this site doesn't
+   contain threats" → tick site owner → paste: "I am the owner of
+   ckhor94-hub.github.io. It hosts maths games I made for my school students —
+   no login, no payment, no personal information collected. The phishing warning
+   is a false positive. Please re-review and remove it." AI cannot submit this.
+   Email draft with these steps was prepared 2026-12-08 and was still unsent;
+   do not send/report without Calvin's yes.
+3. **Firebase rules expire 7 January 2027 4:58pm Perth** — tighten before then
+   (check-in 4 January 2027); also check API key restrictions + Analytics.
+4. **LLL Algebra and Broken Calculators prototypes** done 2026-12-09 (see above); gameplay/session browser tests pending parent/Calvin.
+5. **Sample topics awaiting Calvin approval:** Math Rush percentages/fractions,
+   Algebrawl quadratics/linear-equations/percentages, Playgrounds
+   percentages/fractions, LLL linear-equations/expanding-brackets,
+   Broken Calculators fractions/percentages-indices.
+6. **Ideas discussed, not built:** larger approved question banks with random
+   fresh batches per load; cross-game gold/XP persistence (localStorage shared
+   profile on same `github.io` origin, name of student's choice, per-laptop only)
+   — session boards above are the current live-tracking implementation.
+7. Justin Wiryadinata was sent a Messenger handover on 2026-12-08 to paste into
+   his Muse for the same GitHub setup (reference example = teacher page).
+   A Gmail handover to Calvin himself (without the Justin line) was sent
+   2026-12-08, subject "Handover — maths games setup (9 December 2026)" —
+   this PROJECT-MEMORY.md supersedes it; keep this file current instead.
+8. **Board empty-state wording (2026-12-09):** teacher boards say "No students
+   yet. Share the student link for session <code> and they will appear here."
+   — plain wording, never "&session=" in student/teacher-facing text (Calvin
+   request, screenshot of Algebrawl Boss Board session 10apps). Applied to all
+   five boards: Algebrawl, Math Rush, Playgrounds, LLL Algebra, Broken
+   Calculators.
+9. **All-apps check (2026-12-09):** Math Rush prototype `runner-cover.jpg`
+   returned 404 because the copied prototype kept the original relative path;
+   fixed prototype-only by pointing cover (and runner link) to
+   `../../outputs/runner-cover.jpg` / `../../outputs/runner.html` (original
+   asset in `outputs/`, verified 200).
+10. **Clipping audit (2026-12-09, Calvin: "make sure nothing clips"):** all
+    prototypes audited for dialogue/feedback/question/options overflow, fixed
+    heights, narrow bubbles, z-index covering; fixes prototype-only,
+    cache-busted, per-game MDs updated. Math Rush: long prompts use word-problem
+    sizing, explanation display time scales with length, wrap guards, companion
+    no longer covers options (commit 3a07c6a). Playgrounds: custom panel/KaTeX
+    wrap+scroll guards, explanation scrolls into view, `app-proto5.js?v=5`
+    (4a6df14). Algebrawl: question panel/modal/tutorial/about/champion caps +
+    internal scroll, KaTeX/options overflow-x auto, `clip4.js?v=4` (a506c85);
+    boss bubble fix from earlier that day verified intact. LLL: nowrap math
+    wraps in choices/hints/Chalky bubble, bubble capped/scrollable,
+    `app-proto-v2.js?v=2` (cda5e0f). Broken Calculators: topbar target no longer
+    ellipsis-clipped, keypad rows cap on short screens, display auto-shrinks,
+    banner/tutorial/hub scroll guards, `app-proto3.js?v=3` (b5fc146); residual
+    p5 canvas title may clip under ~430px height (original drawing). Álgebra 3D:
+    CSS override caps help/legend, wraps examples/choices (253ea66); residual
+    3D scene labels at canvas edges need source rebuild. Teacher page + all five
+    boards: long names/session codes wrap, responsive table sizing, horizontal
+    scroll safety net. Verification was live 200s + fix-present + syntax checks;
+    visual browser pass with long text still worthwhile.
+
+11. **Audit fix-all + English-only (2026-12-09, Calvin: "Fix all that" then
+    "the originals need their languages changed to english"):** Fixed/pushed:
+    Math Rush stacked fractions (CSS .frac), streak HUD/tracker-v2, plain board
+    topic names, intro metadata, topic-switch banking, teacher plain wording,
+    original+prototype English-only/no selector (e808bf6, 050dc43; surrounding
+    outputs/ pages translated later same day, see item 12). Playgrounds board
+    per-topic accumulation + breakdown, footer lag, pill bottom-right,
+    Quick-fire wording, app-proto6/tracker-v2 (45912d5, 452b846); original
+    already English. Algebrawl logo size, x² explanations, tracker-v2 boss
+    peak merge, proofreading original+prototype (7782075, 7e7fb41); original
+    already English. Álgebra 3D English-only prototype bundle + original
+    source, selector removed, plain link English, GA absent, credit kept
+    (7498789, 0e68de8, 9e997a8). Maths Quiz settings dropdowns two-column,
+    already English (d9ae90e).
+    **Broken Calculators + LLL Algebra then fixed** after Calvin approved
+    2026-12-09 14:54 AWST ('proceed ... anyway' despite execution-risk flag):
+    Broken Calculators 1a4b251 (see its section; original already
+    English-only/no selector). LLL Algebra c73f167 (see its section;
+    original Japanese removed, English-only/no selector in original +
+    prototype, custom formula sheets, tracker-v4 aggregation).
+    Verification was HTTP 200/grep/syntax/harness, then **live browser
+    re-test PASSED all games 2026-12-09** (Broken Calculators, LLL, Math
+    Rush, Playgrounds, Algebrawl, teacher page, Álgebra 3D English-only,
+    Maths Quiz; TestAudit/AUDIT9).
+
+12. **Last minors (2026-12-09, Calvin approved 16:04 AWST):** Playgrounds
+    fraction clipping fixed (root cause KaTeX overflow scroll box; now
+    overflow visible + `fitKatex` shrink, app-proto7.js?v=7, e5f4e93;
+    first push approval denied 16:07, Calvin said 'Try again', retry
+    approved) and header XP syncs immediately. Math Rush aria labels +
+    all surrounding outputs/ pages English-only, dictionaries pruned,
+    0 Cyrillic live grep, tests 45/45 (8ea7a1c). Parent browser re-test
+    of these two minors still worthwhile; Pages cache ~10 min.
+
+13. **Playgrounds pct-03 correction (2026-12-09):** live re-test still
+    showed Percentages mission 3 first option as 25/10 with app-proto7
+    live — root cause was neither device cache nor clipping: topic JSON
+    literally contained `\frac{25}{10}`. Corrected to `\frac{25}{100}`
+    (unsimplified-form trap; correct answer 1/4), MC-option KaTeX
+    hardened (option padding, fitKatex rect measurement, fit after
+    mount), loader app-proto8.js?v=8, commit 1ba97d8, live verified
+    (index serves proto8, topic JSON serves 25/100). Lesson: check the
+    topic JSON literal before blaming rendering/cache for a missing digit.

@@ -1,0 +1,9 @@
+# Maths Games — read first
+
+Master project memory: `PROJECT-MEMORY.md` in this repo root
+(live: https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md).
+Teacher page: https://ckhor94-hub.github.io/maths-games/
+
+Before working on any game, read PROJECT-MEMORY.md, then that game's root
+`GAME-MEMORY.md` via its pointers. Update master + game MD in the same push
+as any change.
