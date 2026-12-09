@@ -1,0 +1,392 @@
+{
+  "slug": "fractions",
+  "title": "Fractions",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "broken-calculators"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 18,
+  "status": "sample-awaiting-teacher-approval",
+  "description": "Hit fraction targets on a calculator with broken keys — division does the work of the decimal point.",
+  "howItWorks": "Each puzzle is a target number on the original broken calculator. Find 3 different expressions using only the working keys to earn 3 stars and move on.",
+  "puzzles": [
+    {
+      "id": "fr-01",
+      "difficulty": "easy",
+      "target": 0.5,
+      "brokenKeys": [
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{1}{2}\\). Find 3 different ways.",
+      "solutions": [
+        "1/2",
+        "2/4",
+        "3/6"
+      ],
+      "note": "Half as a division."
+    },
+    {
+      "id": "fr-02",
+      "difficulty": "easy",
+      "target": 0.25,
+      "brokenKeys": [
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{1}{4}\\). Find 3 different ways.",
+      "solutions": [
+        "1/4",
+        "2/8",
+        "3/12"
+      ],
+      "note": "Quarter as a division."
+    },
+    {
+      "id": "fr-03",
+      "difficulty": "easy",
+      "target": 0.75,
+      "brokenKeys": [
+        "7",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{3}{4}\\). Find 3 different ways.",
+      "solutions": [
+        "3/4",
+        "6/8",
+        "9/12"
+      ],
+      "note": "Equivalent fractions."
+    },
+    {
+      "id": "fr-04",
+      "difficulty": "easy",
+      "target": 1.5,
+      "brokenKeys": [
+        "1",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(1\\frac{1}{2}\\). Find 3 different ways.",
+      "solutions": [
+        "3/2",
+        "6/4",
+        "9/6"
+      ],
+      "note": "Mixed number as an improper fraction."
+    },
+    {
+      "id": "fr-05",
+      "difficulty": "easy",
+      "target": 2.5,
+      "brokenKeys": [
+        "."
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(2\\frac{1}{2}\\) without the decimal point key. Find 3 different ways.",
+      "solutions": [
+        "5/2",
+        "10/4",
+        "15/6"
+      ],
+      "note": "Division replaces the decimal point."
+    },
+    {
+      "id": "fr-06",
+      "difficulty": "easy",
+      "target": 0.2,
+      "brokenKeys": [
+        "2"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{1}{5}\\). Find 3 different ways.",
+      "solutions": [
+        "1/5",
+        "3/15",
+        "6/30"
+      ],
+      "note": "Fifths."
+    },
+    {
+      "id": "fr-07",
+      "difficulty": "medium",
+      "target": 0.125,
+      "brokenKeys": [
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{1}{8}\\). Find 3 different ways.",
+      "solutions": [
+        "1/8",
+        "2/16",
+        "3/24"
+      ],
+      "note": "Eighths."
+    },
+    {
+      "id": "fr-08",
+      "difficulty": "medium",
+      "target": 0.375,
+      "brokenKeys": [
+        "3",
+        "7",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{3}{8}\\). Find 3 different ways.",
+      "solutions": [
+        "6/16",
+        "9/24",
+        "18/48"
+      ],
+      "note": "Equivalent fractions with the numerator digits broken."
+    },
+    {
+      "id": "fr-09",
+      "difficulty": "medium",
+      "target": 1.25,
+      "brokenKeys": [
+        "2"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(1\\frac{1}{4}\\). Find 3 different ways.",
+      "solutions": [
+        "5/4",
+        "10/8",
+        "1+1/4"
+      ],
+      "note": "Mixed number, improper fraction, and a sum."
+    },
+    {
+      "id": "fr-10",
+      "difficulty": "medium",
+      "target": 2.75,
+      "brokenKeys": [
+        "2",
+        "7",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(2\\frac{3}{4}\\). Find 3 different ways.",
+      "solutions": [
+        "11/4",
+        "44/16",
+        "3-1/4"
+      ],
+      "note": "Work around three broken digits."
+    },
+    {
+      "id": "fr-11",
+      "difficulty": "medium",
+      "target": 0.6,
+      "brokenKeys": [
+        "6"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{3}{5}\\). Find 3 different ways.",
+      "solutions": [
+        "3/5",
+        "9/15",
+        "12/20"
+      ],
+      "note": "Fifths again, harder keys."
+    },
+    {
+      "id": "fr-12",
+      "difficulty": "medium",
+      "target": 1.2,
+      "brokenKeys": [
+        "1",
+        "2"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(1\\frac{1}{5}\\). Find 3 different ways.",
+      "solutions": [
+        "6/5",
+        "3-9/5",
+        "6/3-4/5"
+      ],
+      "note": "Subtracting fractions to land on the target."
+    },
+    {
+      "id": "fr-13",
+      "difficulty": "hard",
+      "target": 0.0625,
+      "brokenKeys": [
+        "."
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{1}{16}\\) without the decimal point key. Find 3 different ways.",
+      "solutions": [
+        "1/16",
+        "2/32",
+        "3/48"
+      ],
+      "note": "Sixteenths by division only."
+    },
+    {
+      "id": "fr-14",
+      "difficulty": "hard",
+      "target": 3.125,
+      "brokenKeys": [
+        ".",
+        "3"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(3\\frac{1}{8}\\) without the decimal point key. Find 3 different ways.",
+      "solutions": [
+        "25/8",
+        "50/16",
+        "75/24"
+      ],
+      "note": "Improper fractions for a mixed number."
+    },
+    {
+      "id": "fr-15",
+      "difficulty": "hard",
+      "target": 0.45,
+      "brokenKeys": [
+        "4",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{9}{20}\\). Find 3 different ways.",
+      "solutions": [
+        "9/20",
+        "27/60",
+        "36/80"
+      ],
+      "note": "Twentieths."
+    },
+    {
+      "id": "fr-16",
+      "difficulty": "hard",
+      "target": 1.75,
+      "brokenKeys": [
+        "1"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(1\\frac{3}{4}\\). Find 3 different ways.",
+      "solutions": [
+        "7/4",
+        "3-5/4",
+        "7/2-7/4"
+      ],
+      "note": "Differences of fractions."
+    },
+    {
+      "id": "fr-17",
+      "difficulty": "hard",
+      "target": 2.4,
+      "brokenKeys": [
+        "2",
+        "4"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(2\\frac{2}{5}\\). Find 3 different ways.",
+      "solutions": [
+        "36/15",
+        "3-3/5",
+        "6/5+6/5"
+      ],
+      "note": "Sums and differences of fifths."
+    },
+    {
+      "id": "fr-18",
+      "difficulty": "hard",
+      "target": 0.875,
+      "brokenKeys": [
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")"
+      ],
+      "prompt": "Make \\(\\frac{7}{8}\\). Find 3 different ways.",
+      "solutions": [
+        "7/8",
+        "14/16",
+        "21/24"
+      ],
+      "note": "Eighths, equivalent fractions."
+    }
+  ]
+}

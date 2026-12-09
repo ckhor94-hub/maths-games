@@ -24,16 +24,20 @@
 >    `GAME-MEMORY.md` first, and updates it + this master in the same push.
 >    Old prototype HOW-TO files are redirect stubs — do not edit them.
 >    Root `AGENTS.md`/`CLAUDE.md` in each repo are thin pointers to it.
-> 6. **Master home (relocated 2026-12-09):** this file and the teacher page
->    live in the top-level repo `ckhor94-hub/maths-games` (root), above all
->    game repos — not inside any single game. Old location
->    old teacher/master copies in math-rush were removed. Note: Claude's
->    GitHub App only sees selected repos (maths-quiz-game +
->    algebrawl-quadratics at last check) until Calvin adds the rest in
->    GitHub Settings → Applications → Claude; this file is public/live at
->    the URL below either way.
+> 6. **Repo layout (consolidated 2026-12-09):** ONE repo, `ckhor94-hub/maths-games`.
+>    Root = this file + teacher page (`index.html`, `manifest.json`). Each game
+>    lives in its own folder: `math-rush/`, `playgrounds/`, `algebrawl-quadratics/`,
+>    `lll-algebra/`, `broken-calculators/`, `algebra-3d/`, `maths-quiz-game/`, served
+>    at `https://ckhor94-hub.github.io/maths-games/<game>/`. Each folder has its
+>    own `GAME-MEMORY.md`. The old per-game repos are superseded and being deleted.
+>    GitHub Pages serves branch `main`, root, with `.nojekyll`; there is no build
+>    step, so built games are committed as built output. Algebrawl: source in
+>    `algebrawl-quadratics/web/`; the served site is the built output at the folder
+>    root (rebuild: `cd web && npm ci && npm run build`, then copy `web/dist/*` over
+>    the folder root). Algebra 3D: served from `algebra-3d/prototype/` (prebuilt,
+>    base `/maths-games/algebra-3d/prototype/`).
 >
-> Last updated: 2026-12-09 (AWST). Relocation done 2026-12-09: master +
+> Last updated: 2026-12-09 (AWST). All games consolidated into this repo 2026-12-09. Earlier: relocation done 2026-12-09: master +
 > teacher page moved to `ckhor94-hub/maths-games`; audit fix-all, English-only
 > originals and last minors (Playgrounds 25/100, Math Rush labels/pages)
 > completed and live re-tested 2026-12-09; SineRider removed from teacher
@@ -59,9 +63,7 @@ activities, no saved progress required).
   buttons, plus a session-code box and Teacher board buttons (see below).
 
 GitHub account: `ckhor94-hub`. Sign-in is via Google ("Continue with Google" with his
-Gmail account); there is no separate GitHub password. Muse cannot fork or create
-repos (GitHub returns 403) — Calvin forks/creates empty repos himself, Muse/AI pushes
-files into existing repos. Snapshot pushes are UTF-8-only (no binary assets).
+Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPEG) must be pushed with git, not the UTF-8-only GitHub MCP file tools.
 
 ## Calvin's rules (apply to every game)
 
@@ -138,11 +140,11 @@ for "last active".
 
 | Game | Student tracking | Teacher board (add `?session=<code>`) |
 |---|---|---|
-| Algebrawl | Bosses defeated: Gauss / Newton / Fibonacci ticks + fighting now. No score/gold ranking (Calvin: score doesn't fit this game). | https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/?session=7B2 |
-| Math Rush | Score (correct), answered, best streak, topic. Peaks kept so replaying never lowers board numbers. | https://ckhor94-hub.github.io/math-rush/prototype/real/board/?session=7B2 |
-| Playgrounds | XP, missions done, badges, topic — **this session only** (baseline subtracted at session start, pre-session progress not credited). | https://ckhor94-hub.github.io/playgrounds/prototype/board/?session=7B2 |
-| LLL Algebra | Levels solved (total custom cleared; v4 tracker, per-topic totals+breakdown), correct/answered accuracy, topic. | https://ckhor94-hub.github.io/lll-algebra/prototype/board/?session=7B2 |
-| Broken Calculators | Puzzles solved (3-star), solutions found, attempts, current puzzle, topic. | https://ckhor94-hub.github.io/broken-calculators/prototype/board/?session=7B2 |
+| Algebrawl | Bosses defeated: Gauss / Newton / Fibonacci ticks + fighting now. No score/gold ranking (Calvin: score doesn't fit this game). | https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=7B2 |
+| Math Rush | Score (correct), answered, best streak, topic. Peaks kept so replaying never lowers board numbers. | https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=7B2 |
+| Playgrounds | XP, missions done, badges, topic — **this session only** (baseline subtracted at session start, pre-session progress not credited). | https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=7B2 |
+| LLL Algebra | Levels solved (total custom cleared; v4 tracker, per-topic totals+breakdown), correct/answered accuracy, topic. | https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=7B2 |
+| Broken Calculators | Puzzles solved (3-star), solutions found, attempts, current puzzle, topic. | https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=7B2 |
 
 - Backend: Calvin's existing Firebase Realtime Database project from the maths
   quiz game (`maths-quiz-game-2fc9f`, Singapore `asia-southeast1`), written via
@@ -187,16 +189,14 @@ for "last active".
 
 ## Games — status and links
 
-Forked by Calvin on 2026-12-08, public, same names, under `ckhor94-hub`:
-`lll-algebra`, `algebra-3d`, `math-rush`, `broken-calculators`,
-`playgrounds` — plus `algebrawl-quadratics` and `maths-quiz-game`.
+Games were forked by Calvin on 2026-12-08 and consolidated into this repo (one folder per game) on 2026-12-09.
 Sample topics everywhere are awaiting Calvin's approval.
 
 ### Math Rush — DONE, topic-swappable + tracking
 
 - Real Math Rush look (patched copy of the real game, English, menus hidden),
-  not a style replica. Original: https://ckhor94-hub.github.io/math-rush/
-- Prototype: `ckhor94-hub/math-rush` → `prototype/real/`
+  not a style replica. Original: https://ckhor94-hub.github.io/maths-games/math-rush/
+- Prototype: `ckhor94-hub/maths-games/math-rush` → `prototype/real/`
 - **English-only complete 2026-12-09 (8ea7a1c):** original game, prototype
   and ALL surrounding `outputs/` pages (home/learn/workspace/multiplication/
   profile/derivatives/math-map/runner/settings) translated, aria-labels
@@ -204,8 +204,8 @@ Sample topics everywhere are awaiting Calvin's approval.
   non-English ignored, JS cache-bust `?v=20261209en`, tests 45/45.
 - Topics: `percentages-year7` (21 questions), `fractions-year7` (12-question sample)
 - Student link example:
-  https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=auto
-- Board: https://ckhor94-hub.github.io/math-rush/prototype/real/board/?session=7B2
+  https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=auto
+- Board: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=7B2
 - Pointer: Math Rush root `GAME-MEMORY.md` (see Pointers table)
 
 ### Algebrawl Quadratics — DONE, topic-swappable + typed + boss board
@@ -218,15 +218,15 @@ Sample topics everywhere are awaiting Calvin's approval.
   asset `index-ByfJ-02P-boss3.js?v=3`, hard refresh if cached.)
 - Boss dialogue/response bubble capped/scrollable and layered above question
   panel so long explanations do not clip (2026-12-09).
-- Prototype: `ckhor94-hub/algebrawl-quadratics` → `web/public/prototype/`,
+- Prototype: `ckhor94-hub/maths-games/algebrawl-quadratics` → `web/public/prototype/`,
   served at `/algebrawl-quadratics/prototype/`. Original:
-  https://ckhor94-hub.github.io/algebrawl-quadratics/
+  https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/
 - Topics (18 each, 6 per difficulty band): `quadratics`, `linear-equations`,
   `percentages` (mixed 12 MC + 6 typed). KaTeX renders properly.
 - Student link example:
-  https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/?topic=percentages&difficulty=auto
+  https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=percentages&difficulty=auto
   (hard refresh / `&v=3` if cached old build)
-- Board: https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/?session=7B2
+- Board: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=7B2
 - Pointer: Algebrawl root `GAME-MEMORY.md` (see Pointers table)
 
 ### Playgrounds (Math) — DONE, full-feature + topic-swappable + tracking
@@ -238,27 +238,27 @@ Sample topics everywhere are awaiting Calvin's approval.
   matching built-in chapter's live scene (not bespoke scenes). Custom progress
   is per topic+difficulty link, separate from the original track save.
   Host track default Arithmetic; `&track=algebra|geometry|trigonometry` switches.
-- Prototype: `ckhor94-hub/playgrounds` → `prototype/` (`app-proto8.js?v=8`,
+- Prototype: `ckhor94-hub/maths-games/playgrounds` → `prototype/` (`app-proto8.js?v=8`,
   1ba97d8, 2026-12-09: KaTeX `fitKatex` shrink-to-fit, fractions never clip
   digits; header XP/rank/bar sync immediately from progress save).
-  Original maths: https://ckhor94-hub.github.io/playgrounds/math/
+  Original maths: https://ckhor94-hub.github.io/maths-games/playgrounds/math/
 - Topics: `percentages`, `fractions` (18 each, 12 MC + 6 typed), KaTeX stacked
   fractions verified live, no raw LaTeX.
 - Student link example:
-  https://ckhor94-hub.github.io/playgrounds/prototype/?topic=percentages&difficulty=auto
-- Board: https://ckhor94-hub.github.io/playgrounds/prototype/board/?session=7B2
+  https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=percentages&difficulty=auto
+- Board: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=7B2
 - Pointer: Playgrounds root `GAME-MEMORY.md` (see Pointers table)
 
 ### Álgebra 3D — LIVE, Pages enabled, English verified (2026-12-09)
 
 - Astro/Preact/Three.js/KaTeX visual equation solver + levels, GPL-3.0.
-  Built with Calvin's approval into `ckhor94-hub/algebra-3d` → `prototype/`
+  Built with Calvin's approval into `ckhor94-hub/maths-games/algebra-3d` → `prototype/`
   (base `/algebra-3d/prototype/`), Google Analytics stripped, safety-checked
   2026-12-08: safe for school laptops in prototype form (no tracking, no network
   calls beyond footer links to author site/GitHub, localStorage only, no eval).
 - GitHub Pages enabled by Calvin; live and English-verified 2026-12-09.
 - Student link (English-only since 2026-12-09, no selector, `?lang=` ignored/stripped):
-  https://ckhor94-hub.github.io/algebra-3d/prototype/
+  https://ckhor94-hub.github.io/maths-games/algebra-3d/prototype/
 - Limits: no custom-topic swapping, no session tracking, needs WebGL,
   ~1.1 MB JS so first load is slower on school laptops.
 - Teacher manifest lists it as playable.
@@ -269,9 +269,9 @@ Sample topics everywhere are awaiting Calvin's approval.
 - Full original retained (13 topics, Daily, Mixed Review, Endless, Tricky spots,
   stars, hints, Show-me, formula sheets, settings, Chalky): prototype loader
   fetches original `../index.html`, merges `topics/<slug>.json` as custom topic.
-  Original: https://ckhor94-hub.github.io/lll-algebra/ — do not enable its
+  Original: https://ckhor94-hub.github.io/maths-games/lll-algebra/ — do not enable its
   Cloudflare deploy workflow (needs secrets).
-- Prototype: `ckhor94-hub/lll-algebra` → `prototype/` (audit fix-all commit
+- Prototype: `ckhor94-hub/maths-games/lll-algebra` → `prototype/` (audit fix-all commit
   c73f167, 2026-12-09: `app-proto-v3.js?v=3`, `levels-proto-v2.js?v=2`,
   `session-tracker-v4.js?v=4` per-topic totals+breakdown, boot overlay,
   logo/Home fixes, Chalky no h-scroll, custom formula-sheet entries).
@@ -282,8 +282,8 @@ Sample topics everywhere are awaiting Calvin's approval.
   `linear-equations`, `expanding-brackets`. Native step-by-step pick-right-move
   format, native stacked fractions `{top}/{bottom}` (no KaTeX — would break
   pixel font), no typed answers (engine is move-choice only), English only.
-- Student link: https://ckhor94-hub.github.io/lll-algebra/prototype/?topic=linear-equations&difficulty=auto
-- Board: https://ckhor94-hub.github.io/lll-algebra/prototype/board/?session=7B2
+- Student link: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=auto
+- Board: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=7B2
   (levels solved, accuracy). Live 200s verified; gameplay browser test pending parent/Calvin.
 - Pointer: LLL Algebra root `GAME-MEMORY.md` (see Pointers table)
 
@@ -292,8 +292,8 @@ Sample topics everywhere are awaiting Calvin's approval.
 - Full original retained (hub, tutorial, 36 levels, scientific calculator,
   warm-up, Challenge Packs): prototype mirrors original with `<base href="../">`,
   original engine loads untouched; `?topic=` skips hub to custom pack.
-  Original: https://ckhor94-hub.github.io/broken-calculators/ (branch `master`).
-- Prototype: `ckhor94-hub/broken-calculators` → `prototype/` (audit fix-all
+  Original: https://ckhor94-hub.github.io/maths-games/broken-calculators/ (branch `main`).
+- Prototype: `ckhor94-hub/maths-games/broken-calculators` → `prototype/` (audit fix-all
   commit 1a4b251, 2026-12-09: `app-proto4.js?v=4`,
   `session-tracker-v3.js?v=3`; readable display + echo line, vh keypad fits
   short screens, Back builds pack grid, progress persisted per
@@ -304,17 +304,17 @@ Sample topics everywhere are awaiting Calvin's approval.
   `fractions`, `percentages-indices`. Target + broken/extra keys, original
   3-different-solutions rule; MC does not fit. KaTeX stacked-fraction prompts.
   Single-band links have only 6 puzzles; `auto` is the 15+ min classroom link.
-- Student link: https://ckhor94-hub.github.io/broken-calculators/prototype/?topic=fractions&difficulty=auto
-- Board: https://ckhor94-hub.github.io/broken-calculators/prototype/board/?session=7B2
+- Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=auto
+- Board: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=7B2
   (puzzles solved, solutions, attempts). Live 200s verified; session click-through pending parent/Calvin.
 - Pointer: Broken Calculators root `GAME-MEMORY.md` (see Pointers table)
 
-SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master); repo deletion pending Calvin/GitHub settings (Settings → Danger Zone → Delete this repository → type ckhor94-hub/sinerider).
+SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master); its old repo `ckhor94-hub/sinerider` is to be deleted by Calvin.
 
 ### Maths Quiz Game — LIVE (separate Kahoot-style game)
 
-- Live: https://ckhor94-hub.github.io/maths-quiz-game/
-  Repo `ckhor94-hub/maths-quiz-game` + Firebase Realtime Database (same Firebase
+- Live: https://ckhor94-hub.github.io/maths-games/maths-quiz-game/
+  Repo `ckhor94-hub/maths-games/maths-quiz-game` + Firebase Realtime Database (same Firebase
   project as session tracking). Host on board, students join by code, timer,
   reveal, leaderboard/podium, saved quiz library under trainer PIN.
 - Bulk import: Host a quiz → trainer PIN → Import quizzes, upload one `.json`
@@ -335,13 +335,13 @@ pointer here. When status changes, update both files.
 |---|---|---|
 | **This master file** | `ckhor94-hub/maths-games` → `PROJECT-MEMORY.md` (root) | https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md |
 | Teacher index (manifest, session box, board buttons) | `ckhor94-hub/maths-games` → `HOW-TO-UPDATE-TEACHER-INDEX.md` (root) | https://ckhor94-hub.github.io/maths-games/HOW-TO-UPDATE-TEACHER-INDEX.md |
-| Math Rush | `ckhor94-hub/math-rush` → `GAME-MEMORY.md` (root; old `prototype/real/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/math-rush/GAME-MEMORY.md |
-| Algebrawl | `ckhor94-hub/algebrawl-quadratics` → `GAME-MEMORY.md` (root; old `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub; root file may not be served by Pages — read in repo) | https://github.com/ckhor94-hub/algebrawl-quadratics/blob/main/GAME-MEMORY.md |
-| Playgrounds | `ckhor94-hub/playgrounds` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/playgrounds/GAME-MEMORY.md |
-| Álgebra 3D | `ckhor94-hub/algebra-3d` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-REBUILD.md` is a redirect stub; root may not be served — read in repo) | https://github.com/ckhor94-hub/algebra-3d/blob/main/GAME-MEMORY.md |
-| LLL Algebra | `ckhor94-hub/lll-algebra` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/lll-algebra/GAME-MEMORY.md |
-| Broken Calculators | `ckhor94-hub/broken-calculators` (master) → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/broken-calculators/GAME-MEMORY.md |
-| Maths Quiz Game | `ckhor94-hub/maths-quiz-game` → `GAME-MEMORY.md` (root, merged README/import detail; README.md intact) | https://ckhor94-hub.github.io/maths-quiz-game/GAME-MEMORY.md |
+| Math Rush | `ckhor94-hub/maths-games/math-rush` → `GAME-MEMORY.md` (root; old `prototype/real/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/maths-games/math-rush/GAME-MEMORY.md |
+| Algebrawl | `ckhor94-hub/maths-games/algebrawl-quadratics` → `GAME-MEMORY.md` (root; old `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub; root file may not be served by Pages — read in repo) | https://github.com/ckhor94-hub/maths-games/blob/main/algebrawl-quadratics/GAME-MEMORY.md |
+| Playgrounds | `ckhor94-hub/maths-games/playgrounds` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/maths-games/playgrounds/GAME-MEMORY.md |
+| Álgebra 3D | `ckhor94-hub/maths-games/algebra-3d` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-REBUILD.md` is a redirect stub; root may not be served — read in repo) | https://github.com/ckhor94-hub/maths-games/blob/main/algebra-3d/GAME-MEMORY.md |
+| LLL Algebra | `ckhor94-hub/maths-games/lll-algebra` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/maths-games/lll-algebra/GAME-MEMORY.md |
+| Broken Calculators | `ckhor94-hub/maths-games/broken-calculators` → `GAME-MEMORY.md` (root; old `prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/maths-games/broken-calculators/GAME-MEMORY.md |
+| Maths Quiz Game | `ckhor94-hub/maths-games/maths-quiz-game` → `GAME-MEMORY.md` (root, merged README/import detail; README.md intact) | https://ckhor94-hub.github.io/maths-games/maths-quiz-game/GAME-MEMORY.md |
 
 Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 (manifest: root `manifest.json` in `ckhor94-hub/maths-games`).

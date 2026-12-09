@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width">
+	<title>Broken Calculators</title>
+	<link rel="preload" href="assets/GlacialIndifference-Regular.otf" as="font" type="font/otf" crossorigin>
+	<link rel="preload" href="assets/GlacialIndifference-Bold.otf" as="font" type="font/otf" crossorigin>
+	<link rel="stylesheet" href="css/style.css">
+	<script src="libraries/p5.js"></script>
+	<script src="sceneHome.js"></script>
+	<script src="sceneTutorial.js"></script>
+	<script src="sceneLevels.js"></script>
+	<script src="sceneLevel1.js"></script>
+	<script src="sceneLevels2.js"></script>
+	<script src="sceneCalculator.js"></script>
+	<script src="sceneScientificCalculator.js"></script>
+	<script src="sceneWarmup.js"></script>
+	<script src="sceneChallengeHub.js"></script>
+	<script src="sceneChallengeLevels.js"></script>
+	<script src="game.js"></script>
+</head>
+
+<body>
+	<div id="homeScreen"></div>
+	<div id="levelsScreen"></div>
+	<div id="levelsScreen1"></div>
+	<div id="levelsScreen2"></div>
+	<div id="tutorialScreen"></div>
+	<div id="calculatorScreen"></div>
+	<div id="scientificScreen"></div>
+	<div id="warmupScreen"></div>
+	<div id="challengeHubScreen"></div>
+	<div id="challengeLevelsScreen"></div>
+
+	<!-- Congratulations overlay (shown by sceneCalculator when all 3 solutions found) -->
+	<div id="congratsOverlay" role="dialog" aria-modal="true" aria-labelledby="congratsTitle">
+		<div id="congratsCard">
+			<div class="stars" aria-hidden="true">⭐⭐⭐</div>
+			<h2 id="congratsTitle">Well done!</h2>
+			<p>You found all 3 solutions.<br>Ready for the next level?</p>
+			<button id="congratsContinue">Continue →</button>
+		</div>
+	</div>
+
+</body>
+
+</html>

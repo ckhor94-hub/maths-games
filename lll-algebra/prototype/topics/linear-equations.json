@@ -1,0 +1,562 @@
+{
+  "slug": "linear-equations",
+  "title": "Linear Equations",
+  "description": "Solve for x, one move at a time",
+  "sample": "2x + 5 = 17",
+  "tutorialBody": "Undo what has been done to x, in reverse order. Whatever you do to one side, do to the other — pick the right move at each step.",
+  "tutorialTips": [
+    "Undo + and - before × and ÷.",
+    "x on both sides? Collect the x terms on one side first.",
+    "Watch signs when dividing by a negative number."
+  ],
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "lll-algebra"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 18,
+  "status": "sample-awaiting-teacher-approval",
+  "levels": [
+    {
+      "id": "custom-linear-equations-easy-01",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "x + 7 = 15",
+      "answer": 8,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "subtract",
+          "value": 7,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "Undo + 7: subtract 7 from both sides."
+      ],
+      "explanation": "Subtracting 7 from both sides undoes the + 7, leaving x = 8."
+    },
+    {
+      "id": "custom-linear-equations-easy-02",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "x - 6 = 11",
+      "answer": 17,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "add",
+          "value": 6,
+          "target": "both-sides",
+          "result": "x = 17"
+        }
+      ],
+      "hints": [
+        "Undo - 6: add 6 to both sides."
+      ],
+      "explanation": "Adding 6 to both sides undoes the - 6, leaving x = 17."
+    },
+    {
+      "id": "custom-linear-equations-easy-03",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "4x = 28",
+      "answer": 7,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "divide",
+          "value": 4,
+          "target": "both-sides",
+          "result": "x = 7"
+        }
+      ],
+      "hints": [
+        "4x means 4 times x. Undo it by dividing both sides by 4."
+      ],
+      "explanation": "Dividing both sides by 4 undoes the × 4, leaving x = 7."
+    },
+    {
+      "id": "custom-linear-equations-easy-04",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "{x}/{3} = 5",
+      "answer": 15,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "multiply",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 15"
+        }
+      ],
+      "hints": [
+        "x is divided by 3. Undo it by multiplying both sides by 3."
+      ],
+      "explanation": "Multiplying both sides by 3 undoes the division by 3, leaving x = 15."
+    },
+    {
+      "id": "custom-linear-equations-easy-05",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "2x + 5 = 17",
+      "answer": 6,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "subtract",
+          "value": 5,
+          "target": "both-sides",
+          "result": "2x = 12"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "First undo the + 5.",
+        "Now undo the × 2."
+      ],
+      "explanation": "Undo in reverse order: subtract 5 to get 2x = 12, then divide by 2 to get x = 6."
+    },
+    {
+      "id": "custom-linear-equations-easy-06",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "3x - 4 = 20",
+      "answer": 8,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "add",
+          "value": 4,
+          "target": "both-sides",
+          "result": "3x = 24"
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "First undo the - 4.",
+        "Now undo the × 3."
+      ],
+      "explanation": "Add 4 to get 3x = 24, then divide by 3 to get x = 8."
+    },
+    {
+      "id": "custom-linear-equations-medium-07",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "5x + 8 = 38",
+      "answer": 6,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "subtract",
+          "value": 8,
+          "target": "both-sides",
+          "result": "5x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 5,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "Undo the + 8 first.",
+        "Then divide both sides by 5."
+      ],
+      "explanation": "Subtract 8 to get 5x = 30, then divide by 5: x = 6."
+    },
+    {
+      "id": "custom-linear-equations-medium-08",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "4x - 9 = 27",
+      "answer": 9,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "add",
+          "value": 9,
+          "target": "both-sides",
+          "result": "4x = 36"
+        },
+        {
+          "action": "divide",
+          "value": 4,
+          "target": "both-sides",
+          "result": "x = 9"
+        }
+      ],
+      "hints": [
+        "Undo the - 9 first.",
+        "Then divide both sides by 4."
+      ],
+      "explanation": "Add 9 to get 4x = 36, then divide by 4: x = 9."
+    },
+    {
+      "id": "custom-linear-equations-medium-09",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "{x}/{2} + 3 = 9",
+      "answer": 12,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "subtract",
+          "value": 3,
+          "target": "both-sides",
+          "result": "{x}/{2} = 6"
+        },
+        {
+          "action": "multiply",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 12"
+        }
+      ],
+      "hints": [
+        "Undo the + 3 before touching the fraction.",
+        "Now multiply both sides by 2 to undo the division."
+      ],
+      "explanation": "Subtract 3 to get x/2 = 6, then multiply by 2: x = 12."
+    },
+    {
+      "id": "custom-linear-equations-medium-10",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "2x + 7 = x + 15",
+      "answer": 8,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "subtract_x",
+          "value": 1,
+          "target": "both-sides",
+          "result": "x + 7 = 15"
+        },
+        {
+          "action": "subtract",
+          "value": 7,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "Get x on one side: subtract x from both sides.",
+        "Now it is a one-step equation."
+      ],
+      "explanation": "Subtracting x from both sides leaves x + 7 = 15, then subtracting 7 gives x = 8."
+    },
+    {
+      "id": "custom-linear-equations-medium-11",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "7x - 5 = 3x + 19",
+      "answer": 6,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "subtract_x",
+          "value": 3,
+          "target": "both-sides",
+          "result": "4x - 5 = 19"
+        },
+        {
+          "action": "add",
+          "value": 5,
+          "target": "both-sides",
+          "result": "4x = 24"
+        },
+        {
+          "action": "divide",
+          "value": 4,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "Subtract 3x from both sides so x is only on the left.",
+        "Undo the - 5.",
+        "Divide both sides by 4."
+      ],
+      "explanation": "Collect x on the left (4x - 5 = 19), add 5 (4x = 24), then divide by 4: x = 6."
+    },
+    {
+      "id": "custom-linear-equations-medium-12",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "-3x + 4 = 19",
+      "answer": -5,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "subtract",
+          "value": 4,
+          "target": "both-sides",
+          "result": "-3x = 15"
+        },
+        {
+          "action": "divide",
+          "value": -3,
+          "target": "both-sides",
+          "result": "x = -5"
+        }
+      ],
+      "hints": [
+        "Undo the + 4 first.",
+        "Divide by -3 — watch the sign of the answer."
+      ],
+      "explanation": "Subtract 4 to get -3x = 15. Dividing by -3 flips the sign: x = -5."
+    },
+    {
+      "id": "custom-linear-equations-hard-13",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "3(x - 2) = 21",
+      "answer": 9,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "3x - 6",
+          "target": "left",
+          "result": "3x - 6 = 21",
+          "wrong": [
+            "3x - 2",
+            "x - 6",
+            "3x + 6"
+          ]
+        },
+        {
+          "action": "add",
+          "value": 6,
+          "target": "both-sides",
+          "result": "3x = 27"
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 9"
+        }
+      ],
+      "hints": [
+        "Expand: 3 multiplies x and -2.",
+        "Undo the - 6.",
+        "Divide both sides by 3."
+      ],
+      "explanation": "Expanding gives 3x - 6 = 21. Add 6 (3x = 27), then divide by 3: x = 9."
+    },
+    {
+      "id": "custom-linear-equations-hard-14",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "{2x}/{3} - 4 = 6",
+      "answer": 15,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "add",
+          "value": 4,
+          "target": "both-sides",
+          "result": "{2x}/{3} = 10"
+        },
+        {
+          "action": "multiply",
+          "value": 3,
+          "target": "both-sides",
+          "result": "2x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 15"
+        }
+      ],
+      "hints": [
+        "Undo the - 4 first.",
+        "Multiply both sides by 3 to clear the fraction.",
+        "Divide both sides by 2."
+      ],
+      "explanation": "Add 4, multiply by 3 to clear the fraction (2x = 30), then divide by 2: x = 15."
+    },
+    {
+      "id": "custom-linear-equations-hard-15",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "5x - 7 = 2x + 20",
+      "answer": 9,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "subtract_x",
+          "value": 2,
+          "target": "both-sides",
+          "result": "3x - 7 = 20"
+        },
+        {
+          "action": "add",
+          "value": 7,
+          "target": "both-sides",
+          "result": "3x = 27"
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 9"
+        }
+      ],
+      "hints": [
+        "Subtract 2x from both sides.",
+        "Undo the - 7.",
+        "Divide both sides by 3."
+      ],
+      "explanation": "Collect x on the left (3x - 7 = 20), add 7 (3x = 27), divide by 3: x = 9."
+    },
+    {
+      "id": "custom-linear-equations-hard-16",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "4(x + 3) = 2x + 26",
+      "answer": 7,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "4x + 12",
+          "target": "left",
+          "result": "4x + 12 = 2x + 26",
+          "wrong": [
+            "4x + 3",
+            "x + 12",
+            "4x + 7"
+          ]
+        },
+        {
+          "action": "subtract_x",
+          "value": 2,
+          "target": "both-sides",
+          "result": "2x + 12 = 26"
+        },
+        {
+          "action": "subtract",
+          "value": 12,
+          "target": "both-sides",
+          "result": "2x = 14"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 7"
+        }
+      ],
+      "hints": [
+        "Expand the brackets first: 4 × x and 4 × 3.",
+        "Subtract 2x from both sides.",
+        "Undo the + 12.",
+        "Divide both sides by 2."
+      ],
+      "explanation": "Expand to 4x + 12 = 2x + 26, collect x (2x + 12 = 26), subtract 12, divide by 2: x = 7."
+    },
+    {
+      "id": "custom-linear-equations-hard-17",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "{x}/{4} + {x}/{2} = 9",
+      "answer": 12,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "multiply",
+          "value": 4,
+          "target": "both-sides",
+          "result": "x + 2x = 36",
+          "traps": [
+            2,
+            6,
+            8
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "3x",
+          "target": "left",
+          "result": "3x = 36",
+          "wrong": [
+            "2x",
+            "4x",
+            "3x²"
+          ]
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 12"
+        }
+      ],
+      "hints": [
+        "Multiply every term by 4, the lowest common denominator.",
+        "Combine the x terms: x + 2x.",
+        "Divide both sides by 3."
+      ],
+      "explanation": "Multiplying by 4 clears both fractions: x + 2x = 36, so 3x = 36 and x = 12."
+    },
+    {
+      "id": "custom-linear-equations-hard-18",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "6 - 2x = 3x - 19",
+      "answer": 5,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "subtract_x",
+          "value": 3,
+          "target": "both-sides",
+          "result": "6 - 5x = -19"
+        },
+        {
+          "action": "subtract",
+          "value": 6,
+          "target": "both-sides",
+          "result": "-5x = -25"
+        },
+        {
+          "action": "divide",
+          "value": -5,
+          "target": "both-sides",
+          "result": "x = 5"
+        }
+      ],
+      "hints": [
+        "Subtract 3x from both sides to collect the x terms.",
+        "Undo the + 6 on the left.",
+        "Divide by -5 — minus divided by minus is plus."
+      ],
+      "explanation": "Collect x: 6 - 5x = -19. Subtract 6 (-5x = -25), then divide by -5: x = 5."
+    }
+  ]
+}

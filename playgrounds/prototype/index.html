@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Math · Playgrounds prototype</title>
+<link rel="stylesheet" href="../shared/settings.css">
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="../math/track.css">
+<link rel="stylesheet" href="../math/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../math/scene/scene.css">
+<link rel="stylesheet" href="../math/input/work.css">
+<link rel="stylesheet" href="../shared/progress.css">
+<link rel="stylesheet" href="../shared/nav.css">
+<link rel="stylesheet" href="../shared/trail.css">
+<link rel="stylesheet" href="../shared/how.css">
+<link rel="stylesheet" href="../shared/tiers.css">
+<style>
+/* Fraction/XP minors fix 2026-12-09 (app-proto8; pct-03 option
+   was literally 25/10 in topic JSON, corrected to 25/100): KaTeX stacked fractions
+   must NEVER clip a digit (e.g. 25 over 100, denominators 100/1000).
+   The old rule made each formula a scroll box, cutting glyph overhang
+   at its right edge. Now .katex is overflow:visible with inline padding
+   for overhang, containers wrap/shrink (min-width:0), and app-proto7
+   fitKatex() shrinks any formula wider than its container instead of
+   scrolling/clipping it. Covers every render site: work options/prompt/
+   explanation, mission goal/explain, feedback, Quick-fire, Field guide
+   cards, scene formula and work question. */
+.opt{display:block;width:100%;min-width:0;height:auto;text-align:left;margin:.4rem 0;padding:12px;overflow:visible;border-radius:10px;border:1.5px solid var(--line,#ccc);background:var(--surface,#fff);color:inherit;font:inherit;line-height:1.7;overflow-wrap:anywhere;cursor:pointer}
+.opt.correct{border-color:#1a7f37;background:rgba(26,127,55,.14)}
+.opt.wrong{border-color:#cf222e;background:rgba(207,34,46,.12)}
+.proto-work{padding:18px;min-width:0;overflow-wrap:anywhere}.proto-work .qprompt{font-size:20px;font-weight:700;line-height:1.6;overflow-wrap:anywhere}
+.proto-work input.answer{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line,#ccc);background:var(--surface,#fff);color:inherit;font:inherit;margin:.4rem 0}
+.proto-explain{margin-top:.6rem;line-height:1.7;overflow-wrap:anywhere}.proto-msg{overflow-wrap:anywhere}.tracklinks{font-size:.9em}
+.wrap .katex{display:inline-block;max-width:100%;overflow:visible;padding:.1em .16em;box-sizing:border-box;vertical-align:middle}
+.opt{padding:12px 20px}.opt .katex{padding:.12em .3em}
+.wrap .katex .katex-html{white-space:nowrap}
+.mission .goal p,.mission .explain,.feedback .msg,.task,.fb,.misses li,.card p,.gtex,.mq-formula,.mq-q{min-width:0;max-width:100%;overflow:visible;overflow-wrap:anywhere}
+.task,.fb,.gtex,.mq-formula{line-height:1.6}
+.chap{min-width:0}.chap .nm{white-space:normal;overflow-wrap:anywhere}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">∑</span><span id="brand">Math</span> <small>· <a href="../math/">Math map</a></small>
+    <div class="tracklinks"><a href="../math/arithmetic/">Arithmetic</a> · <a href="../math/algebra/">Algebra</a> · <a href="../math/geometry/">Geometry</a> · <a href="../math/trigonometry/">Trigonometry</a></div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="t-quest" aria-selected="true" data-tab="quest">Missions</button>
+    <button role="tab" id="t-fire" aria-selected="false" data-tab="fire">Quick-fire</button>
+    <button role="tab" id="t-guide" aria-selected="false" data-tab="guide">Field guide</button>
+  </nav>
+  <div class="xp" aria-live="polite"><span class="rank" id="rank">…</span><div class="xpbar"><i id="xpFill"></i></div><span id="xpText">0 XP</span></div>
+</header>
+
+<main>
+<section id="tab-quest" class="quest" role="tabpanel" aria-labelledby="t-quest">
+  <aside class="missionCol">
+    <nav class="chapters" id="chapters" aria-label="Chapters"></nav>
+    <article class="mission panel" id="mission" aria-live="polite">Loading…</article>
+  </aside>
+  <div class="workCol">
+    <div id="scene"></div>
+    <div id="work"></div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+  </div>
+  <aside class="mapCol">
+    <div class="panel" id="notes"></div>
+  </aside>
+</section>
+
+<section id="tab-fire" role="tabpanel" aria-labelledby="t-fire" hidden>
+  <div class="fire">
+    <div><h2>Quick-fire</h2><p class="lede">One sum at a time, as fast as you can. Finish any one chapter — including your teacher's chapter — to unlock its Quick-fire questions; you do not need to finish every chapter, and finishing more chapters adds more questions. Race the clock, build a streak, beat your best. Just for fun: it does not change your XP.</p></div>
+    <div class="fireCard panel">
+      <div class="fstats"><span>Score<b id="fScore">0</b></span><span>Streak<b id="fStreak">0</b></span><span>Best<b id="fBest">0</b></span><span>Time<b id="fTime">75</b></span></div>
+      <div class="timer"><i id="fTimer"></i></div>
+      <div id="fStage"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tab-guide" role="tabpanel" aria-labelledby="t-guide" hidden>
+  <div class="guide" id="guide"></div>
+</section>
+</main>
+</div>
+<script>
+(function(){var q=new URLSearchParams(location.search);
+var slug=(q.get('topic')||'percentages').toLowerCase().replace(/[^a-z0-9-]/g,'')||'percentages';
+var diff=['auto','easy','medium','hard'].includes(q.get('difficulty'))?q.get('difficulty'):'auto';
+window.PROGRESS={key:'playgrounds-proto-'+slug+'-'+diff+'-v1',name:'Playgrounds prototype · '+slug+' ('+diff+')'};})();
+</script>
+<script src="../shared/settings.js"></script>
+<script src="../shared/trail.js"></script>
+<script src="../shared/nav.js"></script>
+<script src="../shared/progress.js"></script>
+<script src="../shared/how.js"></script>
+<script src="../shared/tiers.js"></script>
+<script src="../math/vendor/katex/katex.min.js"></script>
+<script src="../math/vendor/mathjs/math.js"></script>
+<script src="../math/vendor/three/three.min.js"></script>
+<script src="../math/rng.js"></script>
+<script src="../math/graph.js"></script>
+<script src="../math/scene/palette.js"></script>
+<script src="../math/scene/model.js"></script>
+<script src="../math/scene/svg2d.js"></script>
+<script src="../math/scene/three3d.js"></script>
+<script src="../math/scene/view.js"></script>
+<script src="../math/input/mathjs-setup.js"></script>
+<script src="../math/input/check.js"></script>
+<script src="../math/input/work.js"></script>
+<script src="../math/track.js"></script>
+<script src="app-proto8.js?v=8"></script>
+<script src="session-tracker-v2.js?v=2"></script>
+</body>
+</html>

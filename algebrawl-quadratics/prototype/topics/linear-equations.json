@@ -1,0 +1,326 @@
+{
+  "slug": "linear-equations",
+  "title": "Linear Equations",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 15,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "lin-01",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "3x+5=20",
+      "latex": "3x+5=20",
+      "options": [
+        "x=-5",
+        "x=5",
+        "x=4",
+        "x=7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 5, then divide by 3: x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-02",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "2x-7=9",
+      "latex": "2x-7=9",
+      "options": [
+        "x=-8",
+        "x=10",
+        "x=7",
+        "x=8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add 7, then divide by 2: x = 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-03",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "5x+10=35",
+      "latex": "5x+10=35",
+      "options": [
+        "x=5",
+        "x=4",
+        "x=7",
+        "x=-5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 10, then divide by 5: x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-04",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "4x+3=19",
+      "latex": "4x+3=19",
+      "options": [
+        "x=6",
+        "x=4",
+        "x=-4",
+        "x=3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 3, then divide by 4: x = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-05",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "6x-4=26",
+      "latex": "6x-4=26",
+      "options": [
+        "x=-5",
+        "x=7",
+        "x=4",
+        "x=5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add 4, then divide by 6: x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-06",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "2x+9=25",
+      "latex": "2x+9=25",
+      "options": [
+        "x=7",
+        "x=8",
+        "x=-8",
+        "x=10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 9, then divide by 2: x = 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-07",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "3x+4=2x+14",
+      "latex": "3x+4=2x+14",
+      "options": [
+        "x=8",
+        "x=10",
+        "x=11",
+        "x=-10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collect the x terms: x = 10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-08",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "5x-2=3x+10",
+      "latex": "5x-2=3x+10",
+      "options": [
+        "x=-6",
+        "x=7",
+        "x=4",
+        "x=6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Collect x terms: 2x = 12, so x = 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-09",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "4x+7=1x+22",
+      "latex": "4x+7=1x+22",
+      "options": [
+        "x=5",
+        "x=6",
+        "x=-5",
+        "x=3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collect x terms: 3x = 15, so x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-10",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "6x+1=2x+17",
+      "latex": "6x+1=2x+17",
+      "options": [
+        "x=4",
+        "x=5",
+        "x=2",
+        "x=-4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collect x terms: 4x = 16, so x = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-11",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "2x+9=5x-3",
+      "latex": "2x+9=5x-3",
+      "options": [
+        "x=2",
+        "x=5",
+        "x=-4",
+        "x=4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Collect the x terms: −3x = −12, so x = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-12",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "7x-3=4x+12",
+      "latex": "7x-3=4x+12",
+      "options": [
+        "x=6",
+        "x=5",
+        "x=3",
+        "x=-5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collect x terms: 3x = 15, so x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-13",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "2(x+3)+5x=34",
+      "latex": "2(x+3)+5x=34",
+      "options": [
+        "x=8",
+        "x=6",
+        "x=3",
+        "x=4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Expand the brackets: 2x + 6 + 5x = 34, so 7x = 28 and x = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-14",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "3(x-4)+2x=13",
+      "latex": "3(x-4)+2x=13",
+      "options": [
+        "x=5",
+        "x=4",
+        "x=7",
+        "x=9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expand the brackets: 3x − 12 + 2x = 13, so 5x = 25 and x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-15",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "4(x+2)+3x=29",
+      "latex": "4(x+2)+3x=29",
+      "options": [
+        "x=7",
+        "x=5",
+        "x=3",
+        "x=2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expand the brackets: 4x + 8 + 3x = 29, so 7x = 21 and x = 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-16",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "5(x+1)+2x=47",
+      "latex": "5(x+1)+2x=47",
+      "options": [
+        "x=8",
+        "x=10",
+        "x=6",
+        "x=5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expand the brackets: 5x + 5 + 2x = 47, so 7x = 42 and x = 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-17",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "2(x-5)+4x=32",
+      "latex": "2(x-5)+4x=32",
+      "options": [
+        "x=9",
+        "x=6",
+        "x=7",
+        "x=11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expand the brackets: 2x − 10 + 4x = 32, so 6x = 42 and x = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "lin-18",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Solve for x:",
+      "prompt": "3(x+6)+1x=26",
+      "latex": "3(x+6)+1x=26",
+      "options": [
+        "x=4",
+        "x=6",
+        "x=2",
+        "x=1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expand the brackets: 3x + 18 + x = 26, so 4x = 8 and x = 2.",
+      "estimatedSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+/* LLL Algebra live session tracking (prototype only).
+   Active only when ?session=<code> is in the student link. No session = nothing sent.
+   Writes to Calvin's existing Firebase Realtime Database (maths-quiz-game project)
+   under game-sessions/lll-algebra/<code>/<studentId> via REST. No SDK, no apiKey needed.
+   Metrics: levels solved this session (custom-topic levels in the prototype
+   save, baseline subtracted at session start), correct moves, answered moves
+   (choice-button taps in #choicesGrid), topic. Heartbeat every 30s. */
+(function () {
+  var params = new URLSearchParams(location.search);
+  var session = (params.get("session") || "").trim();
+  if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(session)) return;
+  var DB = "https://maths-quiz-game-2fc9f-default-rtdb.asia-southeast1.firebasedatabase.app";
+  var rawSlug = (params.get("topic") || "").toLowerCase();
+  var slug = /^[a-z0-9][a-z0-9-]{0,63}$/.test(rawSlug) ? rawSlug : "linear-equations";
+  var diff = ["auto", "easy", "medium", "hard"].indexOf(params.get("difficulty")) >= 0
+    ? params.get("difficulty") : "auto";
+  var saveKey = "lll_algebra_proto_" + slug + "_progress";
+  var levelPrefix = "custom-" + slug + "-";
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  var nameKey = "lll_algebra_session_name_" + session;
+  var idKey = "lll_algebra_session_id_" + session;
+  var baseKey = "lll_algebra_session_base_" + session + "_" + slug;
+  var countKey = "lll_algebra_session_counts_" + session + "_" + slug + "_" + diff;
+
+  var studentId = lsGet(idKey);
+  if (!studentId) {
+    studentId = "s" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+    lsSet(idKey, studentId);
+  }
+
+  function solvedCount() {
+    try {
+      var s = JSON.parse(lsGet(saveKey) || "null");
+      if (s && s.levelProgress && typeof s.levelProgress === "object") {
+        return Object.keys(s.levelProgress)
+          .filter(function (id) { return id.indexOf(levelPrefix) === 0 && s.levelProgress[id]; })
+          .length;
+      }
+    } catch (e) {}
+    return 0;
+  }
+
+  var base = parseInt(lsGet(baseKey), 10);
+  if (!isFinite(base) || base < 0) { base = solvedCount(); lsSet(baseKey, String(base)); }
+
+  var counts = { correct: 0, answered: 0 };
+  try {
+    var saved = JSON.parse(lsGet(countKey) || "null");
+    if (saved && typeof saved.correct === "number" && typeof saved.answered === "number") {
+      counts = { correct: saved.correct, answered: saved.answered };
+    }
+  } catch (e) {}
+
+  var name = lsGet(nameKey) || "";
+  var lastSent = "", sending = false;
+
+  function levelsSolved() { return Math.max(0, solvedCount() - base); }
+
+  function payload() {
+    return {
+      name: name, game: "lll-algebra",
+      levelsSolved: levelsSolved(),
+      correct: counts.correct, answered: counts.answered,
+      topic: slug, difficulty: diff, updatedAt: Date.now()
+    };
+  }
+
+  function send(force) {
+    if (!name || sending) return;
+    var p = payload();
+    var sig = JSON.stringify([p.name, p.levelsSolved, p.correct, p.answered, p.topic]);
+    if (!force && sig === lastSent) return;
+    sending = true;
+    fetch(DB + "/game-sessions/lll-algebra/" + encodeURIComponent(session) + "/" +
+          encodeURIComponent(studentId) + ".json",
+      { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(p) })
+      .then(function (r) { if (r.ok) { lastSent = sig; window.__lllTrackerError = null; } else { window.__lllTrackerError = r.status; badge(); } })
+      .catch(function () {})
+      .finally(function () { sending = false; });
+  }
+
+  function badge() {
+    var el = document.getElementById("lll-algebra-session-badge");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "lll-algebra-session-badge";
+      el.style.cssText = "position:fixed;left:8px;bottom:8px;z-index:9999;background:rgba(0,0,0,.75);color:#ffffff;" +
+        "font:600 13px system-ui,sans-serif;padding:6px 10px;border-radius:8px;pointer-events:none";
+      document.body.appendChild(el);
+    }
+    el.textContent = name + " · " + session + " · " + levelsSolved() + " levels solved" + (window.__lllTrackerError ? " · ⚠ board connection problem (" + window.__lllTrackerError + ")" : "");
+  }
+
+  // Count move taps. The engine marks the correct button data-correct="1";
+  // wrong taps retry the same step, so answered can exceed correct.
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("#choicesGrid .choice-btn") : null;
+    if (!btn || btn.disabled) return;
+    counts.answered++;
+    if (btn.dataset.correct === "1") counts.correct++;
+    lsSet(countKey, JSON.stringify(counts));
+    if (name) { badge(); send(false); }
+  }, true);
+
+  function askName() {
+    var wrap = document.createElement("div");
+    wrap.id = "lll-algebra-session-prompt";
+    wrap.style.cssText = "position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;padding:16px";
+    wrap.innerHTML = '<div style="background:#ffffff;border-radius:12px;padding:24px;max-width:420px;width:100%;text-align:center;color:#111111;font-family:system-ui,sans-serif">' +
+      '<h2 style="margin:0 0 8px">LLL Algebra — class session ' + session.replace(/[<>&"]/g, "") + "</h2>" +
+      '<p style="margin:0 0 16px">Type your name so your teacher can see your levels solved live.</p>' +
+      '<input id="lll-algebra-session-name" maxlength="40" autocomplete="off" placeholder="Your name" ' +
+      'style="width:100%;box-sizing:border-box;padding:12px;font-size:18px;text-align:center;border-radius:8px;border:2px solid #111111">' +
+      '<button id="lll-algebra-session-go" style="margin-top:14px;padding:12px 28px;font-size:18px;font-weight:700;border-radius:8px;border:0;background:#111111;color:#ffffff;cursor:pointer">Join session</button></div>';
+    document.body.appendChild(wrap);
+    var input = wrap.querySelector("#lll-algebra-session-name");
+    function go() {
+      var v = (input.value || "").trim().slice(0, 40);
+      if (!v) { input.focus(); return; }
+      name = v; lsSet(nameKey, name); wrap.remove(); badge(); send(true);
+    }
+    wrap.querySelector("#lll-algebra-session-go").addEventListener("click", go);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
+    setTimeout(function () { input.focus(); }, 50);
+  }
+
+  function start() {
+    if (name) { badge(); send(true); } else { askName(); }
+    // The prototype loader replaces <body> while booting, which can wipe the
+    // prompt/badge; re-ask/recreate if they vanished and no name is set yet.
+    setInterval(function () {
+      if (name) { badge(); send(false); }
+      else if (!document.getElementById("lll-algebra-session-prompt")) askName();
+    }, 1000);
+    setInterval(function () { send(true); }, 30000);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();

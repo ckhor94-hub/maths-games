@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f6fb"><title>Profile — Math Rush</title><link rel="stylesheet" href="app-shell.css"><style>.category-row{display:grid;grid-template-columns:130px 1fr 50px;gap:12px;align-items:center;margin:14px 0}.category-row strong:last-child{text-align:right}.skill-columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.skill-box{padding:18px;border:1px solid var(--line);border-radius:18px;background:#fff}.skill-box ul{margin:0;padding:0;list-style:none}.skill-box li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f0f1f3}@media(max-width:700px){.skill-columns{grid-template-columns:1fr}.category-row{grid-template-columns:95px 1fr 42px}}</style></head>
+<body><main inert class="page">
+  <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="math-rush.html">Math Rush</a><div class="nav-links"><a href="math-rush.html">Tasks</a><a href="math-map.html">Map</a><a class="active" href="profile.html">Profile</a><a href="settings.html">Settings</a></div></nav>
+  <header class="hero"><p class="eyebrow">Student profile</p><h1 id="levelTitle">Level 1</h1><p class="lead"><strong id="xpText">0 XP</strong> · <span id="streakText">🔥 Streak: 0 days</span></p></header>
+  <section class="panel"><h2>Statistics</h2><div class="grid stats-grid"><div class="stat-card"><span>Questions solved</span><strong id="attempts">0</strong></div><div class="stat-card"><span>Correct</span><strong id="correct">0</strong></div><div class="stat-card"><span>Accuracy</span><strong id="accuracy">0%</strong></div><div class="stat-card"><span>Topics mastered</span><strong id="mastered">0</strong></div></div></section>
+  <section class="panel"><h2>Progress by area</h2><div id="categories"></div></section>
+  <section class="panel"><div class="skill-columns"><div class="skill-box"><h2>Strong skills</h2><ul id="strongSkills"></ul></div><div class="skill-box"><h2>Worth reviewing</h2><ul id="reviewSkills"></ul></div></div></section>
+</main><script src="progress.js?v=20261209en"></script>
+<script src="cloud-progress.js?v=20261209en"></script>
+<script src="legacy-cloud.js?v=20261209en"></script><script src="profile.js?v=20261209en"></script></body></html>

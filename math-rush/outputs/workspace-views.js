@@ -1,0 +1,109 @@
+(function (global) {
+  'use strict';
+
+  global.MathRushViews = function (app) {
+    const { state: s, tr, e } = app;
+    const link = (hash, ru, en, style = '') => `<a class="platform-button ${style}" href="#${hash}">${tr(ru, en)} <span aria-hidden="true">↗</span></a>`;
+    const heading = (ru, en, subtitle = '', action = '') => `<div class="work-page-header"><div><div class="platform-label">${'MY LEARNING PATH'}</div><h1>${ru && en ? tr(ru, en) : ru}</h1>${subtitle ? `<p>${subtitle}</p>` : ''}</div>${action}</div>`;
+    const empty = (ru, en, action = '') => `<div class="work-empty"><span class="work-empty-symbol" aria-hidden="true">∴</span><p>${tr(ru, en)}</p>${action}</div>`;
+    const note = () => '<p class="work-form-note" role="status"></p>';
+    const field = (name, label, options = {}) => `<label>${label}<input name="${name}" ${options.type ? `type="${options.type}"` : ''} ${options.required ? 'required' : ''} ${options.min ? `minlength="${options.min}"` : ''} ${options.max ? `maxlength="${options.max}"` : ''} ${options.autocomplete ? `autocomplete="${options.autocomplete}"` : ''} value="${e(options.value || '')}"></label>`;
+    const area = (name, label, max, value = '', required = false) => `<label>${label}<textarea name="${name}" maxlength="${max}" ${required ? 'required' : ''}>${e(value)}</textarea></label>`;
+    const topicSelect = (name = 'topic', selected = 'fractions', disabled = false) => `<select name="${name}" ${disabled ? 'disabled' : ''}>${app.topics.map(topic => `<option value="${topic}" ${topic === selected ? 'selected' : ''}>${app.topicName(topic)}</option>`).join('')}</select>`;
+    const submit = (ru, en) => `<button class="platform-button" type="submit">${tr(ru, en)} <span aria-hidden="true">→</span></button>`;
+    const error = key => s.errors[key] ? `<div class="work-message error">${e(s.errors[key])}</div>` : '';
+    const percent = value => Math.max(0, Math.min(100, Number(value) || 0));
+    const tutor = () => s.user?.role === 'tutor';
+    const classroom = () => s.classroom?.classroom;
+
+    function fullSiteLink() {
+      const configured = global.document?.body?.dataset.fullSite;
+      if (!configured) return '';
+      try {
+        const destination = new URL(configured);
+        if (destination.protocol !== 'https:' || destination.origin === global.location.origin) return '';
+        return `<p><a class="platform-button small outline" href="${e(destination.href)}">${'Open full Math Rush'} ↗</a></p>`;
+      } catch (_) { return ''; }
+    }
+
+    function archive() {
+      return `<div class="work-guest-grid"><a class="work-card work-guest-link" href="math-rush.html"><span class="home-feature-icon">x²</span><h3>${'Practice archive'}</h3><p>${'Arithmetic, algebra, geometry, and speed challenges.'}</p></a><a class="work-card work-guest-link" href="math-map.html"><span class="home-feature-icon">⌁</span><h3>${'Learning map'}</h3><p>${'Explore topics and find your next step.'}</p></a><a class="work-card work-guest-link" href="runner.html"><span class="home-feature-icon">↗</span><h3>${'Math runner'}</h3><p>${'Solve problems in a playful challenge.'}</p></a></div>`;
+    }
+
+    function guest() {
+      return heading('Your next step', 'Your next step', 'Understand it first. Then go further.') +
+        `<div class="work-card work-welcome"><span class="work-welcome-symbol" aria-hidden="true">∞</span><h2>${'A little practice is a beginning.'}</h2><p>${'Try the practice archive without signing up. An account brings cloud progress, assignments, and tutor feedback together.'}</p>${s.capabilities.database ? link('auth', 'Create account', 'Create an account', 'lime') : '<a class="platform-button lime" href="math-rush.html">' + 'Start practice' + ' ↗</a>'}</div>` +
+        (!s.capabilities.database ? `<div class="work-message">${'You can learn and save practice on this device. Accounts, assignments, and tutor feedback are available on the full Math Rush site.'}${fullSiteLink()}</div>` : '') + archive();
+    }
+
+    function learning() {
+      const tables = app.tab() === 'tables';
+      const title = tables ? 'Times-table trainer' : 'Learning methods';
+      const source = tables ? 'multiplication.html' : 'learn.html';
+      return heading('Learning', 'Learning', 'Explore a method, then practise it. No account is required.') +
+        `<nav class="work-learning-tabs" aria-label="${'Learning sections'}"><a href="#learning" ${!tables ? 'aria-current="page"' : ''}>${'Methods'}</a><a href="#tables" ${tables ? 'aria-current="page"' : ''}>${'Times tables'}</a></nav>` +
+        `<section class="work-learning-panel" aria-label="${title}"><iframe id="learningFrame" class="work-learning-frame" src="${source}?embedded=1&language=en" title="${title}" scrolling="no"></iframe></section>`;
+    }
+
+    function auth() {
+      if (s.user) return profile();
+      if (!s.capabilities.database) return guest();
+      const register = s.authMode === 'register', recover = s.authMode === 'recover';
+      return `<div class="work-auth">${heading(recover ? 'Back to learning' : register ? 'Start your learning path' : 'Welcome back', recover ? 'Back to learning' : register ? 'Start your learning path' : 'Welcome back')}<div class="work-card"><div class="work-auth-tabs" role="tablist"><button role="tab" data-action="auth-mode" data-mode="login" aria-selected="${!register && !recover}">${'Sign in'}</button><button role="tab" data-action="auth-mode" data-mode="register" aria-selected="${register}">${'Create account'}</button></div><form class="work-form" data-form="auth">
+        ${field('username', 'Username', { required: true, min: 3, max: 32, autocomplete: 'username' })}
+        ${register ? field('displayName', 'Display name', { required: true, max: 60, autocomplete: 'nickname' }) + `<small>${'A nickname is enough. No school name, address, or other private details are needed.'}</small>` : ''}
+        ${recover ? field('recoveryCode', 'Recovery code', { required: true, max: 100, autocomplete: 'off' }) : ''}
+        ${field('password', tr(recover ? 'New passphrase' : 'Passphrase', recover ? 'New passphrase' : 'Passphrase'), { type: 'password', required: true, min: 12, max: 128, autocomplete: register || recover ? 'new-password' : 'current-password' })}
+        <small>${'Use at least 12 characters. A phrase of several words can be easier to remember.'}</small>
+        ${note()}${submit(recover ? 'Recover account' : register ? 'Create account' : 'Sign in', recover ? 'Recover account' : register ? 'Create account' : 'Sign in')}</form><div class="work-auth-foot"><button class="work-text-button" data-action="auth-mode" data-mode="${recover ? 'login' : 'recover'}">${tr(recover ? 'Back to sign in' : 'Forgot your passphrase?', recover ? 'Back to sign in' : 'Forgot your passphrase?')}</button></div></div></div>`;
+    }
+
+    function today() {
+      const d = s.dashboard || { stats: {}, topics: [], recent: [] }, stats = d.stats;
+      return heading(`${'Hi'}, ${e(s.user.displayName)}.`, `${'Hi'}, ${e(s.user.displayName)}.`, tr(tutor() ? 'Assignments and feedback, all in one place.' : 'Today — one more clear step.', tutor() ? 'Assignments and feedback, together.' : 'One more clear step today.'), link(tutor() ? 'assignments' : 'practice', tutor() ? 'Set an assignment' : 'Go to practice', tutor() ? 'Create assignment' : 'Start practice')) + error('dashboard') +
+        `<div class="work-card work-welcome"><span class="work-welcome-symbol" aria-hidden="true">${tutor() ? '∑' : '∞'}</span><h2>${tr(tutor() ? 'Help them show their thinking.' : 'Confidence starts with understanding.', tutor() ? 'Help make the reasoning clear.' : 'Confidence starts with understanding.')}</h2><p>${e(s.user.goal || tr(tutor() ? 'Invite students, set practice, and review solutions when it suits you.' : 'Choose a topic, try a few questions, and see what you can already do.', tutor() ? 'Invite learners, assign practice, and give written feedback when you are ready.' : 'Choose a topic, try a few problems, and see what is coming together.'))}</p>${link(tutor() ? 'feedback' : 'practice', tutor() ? 'Open requests' : 'Start with one question', tutor() ? 'Review requests' : 'Start with one problem', 'lime')}</div>
+        <div class="work-stats">${[[tutor() ? stats.activeStudents : stats.attempts, tutor() ? 'Classroom learners' : 'Answers submitted'], [`${stats.accuracy || 0}%`, 'Answer accuracy'], [stats.assignments, 'Assignments'], [stats.openReviews, 'Open feedback requests']].map(([value, title]) => `<div class="work-stat"><strong>${e(value || 0)}</strong><span>${title}</span></div>`).join('')}</div>
+        <div class="work-columns"><section class="work-card"><h2>${'Practice topics'}</h2>${d.topics.length ? d.topics.map(item => `<div class="work-topic"><div class="work-topic-heading"><span>${app.topicName(item.topic)}</span><span>${item.attempts ? `${percent(item.accuracy)}% · ${e(item.attempts)} ${'answers'}` : 'Not tried yet'}</span></div><div class="work-progress"><span style="width:${percent(item.accuracy)}%"></span></div></div>`).join('') : empty('Your practice results will appear here.', 'Practice results will appear here.')}${tutor() ? `<p style="margin-top:17px">${'Showing results for learners in your classroom.'}</p>` : ''}</section><section class="work-card"><h2>${'Recent practice'}</h2>${d.recent.length ? `<ul class="work-recent">${d.recent.slice(0, 5).map(item => `<li><span class="work-result-icon ${item.correct ? '' : 'wrong'}">${item.correct ? '✓' : '↻'}</span><div><strong>${e(item.prompt)}</strong><small>${app.topicName(item.topic)} · ${app.date(item.createdAt)}</small></div></li>`).join('')}</ul>` : empty('Your first solutions will appear here. Start with a little practice.', 'Your first solutions will appear here. Start with a little practice.')}</section></div>`;
+    }
+
+    function practice() {
+      const p = s.problem, assignment = s.assignments.find(item => item.id === s.assignmentId);
+      return heading('Let’s work it out together', 'Let’s work through it', 'One problem. One clear step.') + `<div class="work-columns"><section class="work-card"><div class="work-practice-tools"><label>${topicSelect('practiceTopic', s.topic, Boolean(assignment))}</label><button class="work-text-button" data-action="new-problem">${'New problem'} ↻</button></div>${assignment ? `<div class="work-message">${'Assignment'}: ${e(assignment.title)} · ${assignment.completedCount}/${assignment.targetCount} <button class="work-text-button" data-action="leave-assignment">${'Leave assignment'}</button></div>` : ''}
+        ${p ? `<div class="work-question"><small>${app.topicName(p.topic)}</small><p>${e(p.prompt)}</p><small>${e(p.inputHint)}</small></div><form class="work-form" data-form="answer"><div class="work-answer-row"><label class="sr-only" for="answerValue">${'Your answer'}</label><input id="answerValue" name="answer" value="${e(s.answerDraft)}" placeholder="${'Your answer…'}" maxlength="80" autocomplete="off" inputmode="decimal" required ${s.answer ? 'disabled' : ''}>${s.answer ? '' : submit('Check', 'Check answer')}</div>${note()}</form><button class="work-text-button" data-action="hint" style="margin-top:16px">✧ ${'Ask for a hint'}</button>` : `<div class="work-question"><small>${app.topicName(s.topic)}</small><p>x + ?</p>${s.problemLoading ? `<small>${'Preparing a problem…'}</small>` : `<button class="platform-button" data-action="new-problem">${'Start'} →</button>`}</div>`}
+        ${s.practiceError ? `<div class="work-message error">${e(s.practiceError)}</div>` : ''}
+        ${s.hint ? `<div class="work-hint"><span class="platform-label">${s.hint.source === 'ai' ? 'AI-generated hint' : 'Checked maths hint'}</span><p>${e(s.hint.hint)}</p>${s.hint.source === 'ai' ? `<details><summary>${'Compare with the checked hint'}</summary><p>${e(s.hint.checkedHint)}</p></details>` : ''}</div>` : ''}
+        ${s.answer ? `<div class="work-answer-feedback ${s.answer.correct ? '' : 'incorrect'}"><h3>${s.answer.correct ? 'That adds up ✓' : 'Let’s review this step'}</h3><p>${e(s.answer.explanation)}</p><button class="platform-button small" data-action="new-problem">${'Next problem'} →</button></div>` : ''}</section><aside class="work-stack"><div class="work-card"><h2>${'Reasoning comes first'}</h2><p>${'Try it yourself first. A hint can suggest the next step; after your answer, you will see an explanation.'}</p><p>${s.capabilities.ai ? 'AI can rephrase a hint. The checked version is available alongside it.' : 'Checked maths hints are available.'}</p></div><div class="work-card"><h2>${'Need a human perspective?'}</h2><p>${'Share your working with your linked tutor and request written feedback.'}</p>${link('feedback', 'Request feedback', 'Request feedback', 'outline')}</div></aside></div>`;
+    }
+
+    function assignmentCards() {
+      return s.assignments.length ? s.assignments.map(item => `<article class="work-assignment"><div class="work-assignment-heading"><div><h3>${e(item.title)}</h3><small>${app.topicName(item.topic)} · ${e(tutor() ? item.studentName : item.tutorName)}</small></div><span class="work-pill">${item.completedCount >= item.targetCount ? 'Complete' : 'In progress'}</span></div><div class="work-progress"><span style="width:${percent(item.completedCount / item.targetCount * 100)}%"></span></div><div class="work-assignment-footer"><span>${item.completedCount}/${item.targetCount} · ${'correct'}: ${item.correctCount}${item.dueDate ? ` · ${app.date(item.dueDate)}` : ''}</span>${!tutor() && item.completedCount < item.targetCount ? `<button class="platform-button small outline" data-action="start-assignment" data-id="${e(item.id)}">${'Practise'} →</button>` : ''}</div></article>`).join('') : empty('No assignments yet. They will appear here once your teacher sets them.', 'No assignments yet. Your tutor’s assignments will appear here.');
+    }
+
+    function classroomPanel() {
+      const room = classroom(), members = s.classroom?.members || [];
+      return `<section class="work-card"><h2>${tr(tutor() ? 'Your class' : 'Your teacher', tutor() ? 'Your classroom' : 'Your tutor')}</h2>${error('classroom')}${room ? tutor() ? `<p>${'Give this invitation code to your learners to link their accounts to your classroom.'}</p><div class="work-code">${e(room.code)}</div><ul class="work-member-list">${members.map(item => `<li><span>${e(item.displayName)}</span><small>@${e(item.username)}</small></li>`).join('')}</ul>${!members.length ? `<p style="margin-top:16px">${'No learners have joined yet.'}</p>` : ''}` : `<div class="work-avatar">${e(room.tutorName.charAt(0).toUpperCase())}</div><h3 style="margin-top:15px">${e(room.tutorName)}</h3><p>${'Assignments and feedback requests are available in this workspace.'}</p>` : `<p>${'Ask your tutor for an invitation code to link your account to their classroom.'}</p><form data-form="join" class="work-form">${field('code', 'Classroom code', { required: true, max: 64 })}${note()}${submit('Join', 'Join classroom')}</form>`}</section>`;
+    }
+
+    function assignments() {
+      const members = s.classroom?.members || [];
+      return heading('Assignments', 'Assignments', tr(tutor() ? 'Practice with a clear goal for every student.' : 'Small steps towards the next topic.', tutor() ? 'Focused practice for each learner.' : 'Small steps towards the next topic.')) + `<div class="work-columns"><section>${error('assignments')}${assignmentCards()}</section><aside class="work-stack">${tutor() ? `<section class="work-card"><h2>${'New assignment'}</h2>${members.length ? `<form class="work-form" data-form="assignment"><label>${'Learner'}<select name="studentId">${members.map(item => `<option value="${e(item.id)}">${e(item.displayName)}</option>`).join('')}</select></label>${field('title', 'Assignment title', { required: true, max: 120 })}<label>${'Topic'}${topicSelect()}</label><div class="work-form-grid"><label>${'Question count'}<input type="number" name="targetCount" value="10" min="1" max="100" required></label><label>${'Due date (optional)'}<input type="date" name="dueDate"></label></div>${note()}${submit('Assign', 'Assign practice')}</form>` : empty('Invite a student to your class to set an assignment.', 'Invite a learner to your classroom to assign practice.')}</section>` : ''}${classroomPanel()}</aside></div>`;
+    }
+
+    function feedback() {
+      return heading('A human perspective', 'Human feedback', 'Written feedback from your tutor. Their reply will appear here.') + `<div class="work-columns"><section>${error('reviews')}${s.reviews.length ? s.reviews.map(item => `<article class="work-review"><div class="work-assignment-heading"><div><h3>${e(item.topic)}</h3><small>${e(tutor() ? item.studentName : item.tutorName)} · ${app.date(item.createdAt)}</small></div><span class="work-pill">${item.status === 'reviewed' ? 'Reviewed' : 'Awaiting feedback'}</span></div><p>${e(item.question)}</p>${item.work ? `<blockquote><small>${'Working'}</small><p>${e(item.work)}</p></blockquote>` : ''}${item.feedback ? `<blockquote><small>${'Tutor feedback'}</small><p>${e(item.feedback)}</p></blockquote>` : ''}${tutor() ? `<form class="work-form" data-form="feedback" data-id="${e(item.id)}">${area('feedback', 'Your feedback', 4000, item.feedback || '', true)}${note()}${submit(item.feedback ? 'Update feedback' : 'Send feedback', item.feedback ? 'Update feedback' : 'Send feedback')}</form>` : ''}</article>`).join('') : `<div class="work-card">${empty(tutor() ? 'No feedback requests yet.' : 'Your questions and your teacher’s replies will appear here.', tutor() ? 'No feedback requests yet.' : 'Your questions and tutor replies will appear here.')}</div>`}</section><aside class="work-stack">${!tutor() && classroom() ? `<section class="work-card"><h2>${'Ask a question'}</h2><p>${'Your question goes to'} ${e(classroom().tutorName)}.</p><form class="work-form" data-form="review">${field('topic', 'Topic', { required: true, max: 80 })}${area('question', 'What would you like to understand?', 2000, '', true)}${area('work', 'Your working (optional)', 4000)}${note()}${submit('Request feedback', 'Request feedback')}</form></section>` : classroomPanel()}<section class="work-card"><h2>${'What makes a useful question?'}</h2><p>${'Include the problem, your working, and the point where you got stuck. This helps your tutor give useful feedback.'}</p></section></aside></div>`;
+    }
+
+    function tutors() {
+      return heading('Teachers', 'Tutors', 'Public profiles of tutors who have opted into this directory.') + error('tutors') +
+        (s.tutors.length ? `<div class="work-tutor-grid">${s.tutors.map(item => `<article class="work-card work-tutor"><div class="work-avatar">${e(item.displayName.charAt(0).toUpperCase())}</div><h3>${e(item.displayName)}</h3><span class="work-pill">${'Mathematics'}</span>${item.languages.map(language => `<span class="work-pill">${e(language)}</span>`).join('')}${item.bio ? `<p>${e(item.bio)}</p>` : ''}</article>`).join('')}</div>` : `<div class="work-card">${empty('There are no public profiles yet. If you already work with a teacher, ask them for a class code.', 'No public tutor profiles yet. If you already work with a tutor, ask them for a classroom code.')}</div>`) +
+        `<div class="work-message">${'Assignments and written feedback require a classroom invitation code from your tutor. The directory does not book lessons.'}</div>` + (s.user && !tutor() ? classroomPanel() : !s.user && s.capabilities.database ? link('auth', 'Sign in', 'Sign in') : '');
+    }
+
+    function profile() {
+      const u = s.user;
+      return heading('Your profile', 'Your profile', 'Your goals and learning workspace settings.') + `<div class="work-columns"><section class="work-card"><h2>@${e(u.username)}</h2><form class="work-form" data-form="profile">${field('displayName', 'Display name', { value: u.displayName, required: true, max: 60 })}${area('goal', 'Learning goal', 300, u.goal)}${area('bio', tr(tutor() ? 'About the teacher' : 'About you (optional)', tutor() ? 'About your teaching' : 'About you (optional)'), 1200, u.bio)}${field('languages', 'Languages, separated by commas (up to five)', { value: u.languages.join(', '), max: 200 })}${tutor() ? `<label class="work-check"><input type="checkbox" name="publicProfile" ${u.publicProfile ? 'checked' : ''}><span>${'Show my name, bio, and languages in the public tutor directory.'}</span></label>` : `<small>${'Learner profiles are not listed in the public directory.'}</small>`}${note()}${submit('Save profile', 'Save profile')}</form></section><aside class="work-stack"><section class="work-card"><h2>${'Your progress'}</h2><p id="profileSyncDescription">${e(app.syncText())}</p><button class="platform-button small outline" data-action="sync">${'Sync now'} ↻</button><p style="margin-top:18px">${'Guest practice can be imported into an empty account. Existing account progress is kept.'}</p><button class="work-text-button" data-action="import-guest">${'Import guest practice'}</button><br><button type="button" class="work-text-button" data-action="export-progress">${'Export progress and device backups'}</button></section>${!tutor() && s.capabilities.tutorInvites ? `<section class="work-card"><h2>${'Are you a tutor?'}</h2><p>${'A tutor invitation is required to manage a classroom and assignments.'}</p><form class="work-form" data-form="activate">${field('inviteCode', 'Tutor invitation', { required: true, max: 256, type: 'password', autocomplete: 'off' })}${note()}${submit('Activate', 'Activate')}</form></section>` : ''}<section class="work-card"><h2>${'Account'}</h2><p>${tr(tutor() ? 'Role: teacher' : 'Role: student', tutor() ? 'Role: tutor' : 'Role: learner')}</p><button class="work-text-button" data-action="logout">${'Sign out'}</button></section></aside></div>`;
+    }
+
+    return { guest, auth, today, learning, practice, assignments, feedback, tutors, profile };
+  };
+})(window);

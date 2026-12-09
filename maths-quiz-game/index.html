@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Quiz</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+:root{
+  --ink:#12141C;
+  --panel:#1B1F2B;
+  --panel-2:#232840;
+  --chalk:#EFEAE0;
+  --muted:#8B92A6;
+  --marigold:#F5A524;
+  --teal:#35C4A1;
+  --coral:#F0564B;
+  --border:#2C3242;
+}
+[data-theme="light"]{
+  --ink:#FAF7F0;
+  --panel:#FFFFFF;
+  --panel-2:#F1EDE1;
+  --chalk:#211D14;
+  --muted:#767061;
+  --marigold:#E8940A;
+  --teal:#1E9C86;
+  --coral:#D8402F;
+  --border:#E6E0CF;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--ink);color:var(--chalk);font-family:'Inter',sans-serif;min-height:100%;transition:background .2s ease,color .2s ease;}
+.theme-toggle{position:fixed;top:16px;right:16px;z-index:50;width:42px;height:42px;border-radius:50%;background:var(--panel-2);border:1px solid var(--border);color:var(--chalk);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .12s ease;}
+.theme-toggle:hover{transform:scale(1.06);}
+#app{min-height:100vh;display:flex;flex-direction:column;}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 60px;width:100%;flex:1;}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0 0 6px;letter-spacing:-0.01em;}
+h1{font-size:32px;font-weight:700;}
+h2{font-size:22px;font-weight:700;}
+h3{font-size:16px;font-weight:600;}
+p{color:var(--muted);margin:0 0 16px;line-height:1.5;}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:var(--marigold);margin-bottom:8px;}
+.btn{font-family:'Inter',sans-serif;font-weight:600;font-size:15px;border:none;border-radius:10px;padding:13px 22px;cursor:pointer;transition:transform .12s ease,opacity .12s ease;display:inline-flex;align-items:center;justify-content:center;gap:8px;}
+.btn:active{transform:scale(0.97);}
+.btn:disabled{opacity:0.35;cursor:not-allowed;}
+.btn-primary{background:var(--marigold);color:#1A1300;}
+.btn-primary:hover:not(:disabled){opacity:0.92;}
+.btn-secondary{background:var(--panel-2);color:var(--chalk);border:1px solid var(--border);}
+.btn-secondary:hover:not(:disabled){border-color:var(--marigold);}
+.btn-danger{background:transparent;color:var(--coral);border:1px solid var(--coral);}
+.btn-block{width:100%;}
+.btn-sm{padding:8px 14px;font-size:13px;border-radius:8px;}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:16px;}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.field{margin-bottom:16px;}
+.field label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:6px;}
+input[type=text],input[type=number],textarea,select{
+  width:100%;background:var(--panel-2);border:1px solid var(--border);color:var(--chalk);
+  border-radius:8px;padding:11px 13px;font-family:'Inter',sans-serif;font-size:15px;
+}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--marigold);}
+textarea{resize:vertical;min-height:60px;}
+.home-choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px;}
+.choice-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:32px 24px;cursor:pointer;transition:border-color .15s, transform .12s;text-align:left;}
+.choice-card:hover{border-color:var(--marigold);transform:translateY(-2px);}
+.choice-card .icon{font-size:32px;margin-bottom:14px;display:block;}
+.qlist-item{display:flex;align-items:center;justify-content:space-between;background:var(--panel-2);border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:10px;}
+.qlist-item .qtext{font-weight:500;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:420px;}
+.qlist-item .qmeta{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);margin-top:3px;}
+.qtag{display:inline-block;background:var(--ink);border:1px solid var(--border);border-radius:6px;padding:2px 8px;font-size:11px;font-family:'IBM Plex Mono',monospace;color:var(--teal);margin-right:8px;}
+.option-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.option-row input[type=text]{flex:1;}
+.radio-dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.radio-dot.checked{border-color:var(--teal);}
+.radio-dot.checked::after{content:'';width:10px;height:10px;border-radius:50%;background:var(--teal);}
+.code-display{font-family:'IBM Plex Mono',monospace;font-size:56px;font-weight:600;letter-spacing:0.18em;color:var(--marigold);text-align:center;padding:20px 0;}
+.center{text-align:center;}
+.participant-chip{display:inline-block;background:var(--panel-2);border:1px solid var(--border);border-radius:20px;padding:8px 16px;margin:4px;font-size:14px;}
+.stage{display:flex;flex-direction:column;align-items:center;text-align:center;padding:12px 0 8px;}
+.ring-wrap{position:relative;width:150px;height:150px;margin:10px auto 22px;}
+.ring-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:36px;font-weight:600;}
+.q-progress{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px;}
+.q-text{font-size:24px;font-weight:600;font-family:'Space Grotesk',sans-serif;margin-bottom:22px;max-width:600px;}
+.option-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:560px;}
+.option-btn{background:var(--panel-2);border:2px solid var(--border);border-radius:12px;padding:20px 16px;font-size:16px;font-weight:600;color:var(--chalk);cursor:pointer;transition:border-color .12s, transform .1s;text-align:left;}
+.option-btn:hover:not(:disabled){border-color:var(--marigold);}
+.option-btn:active:not(:disabled){transform:scale(0.98);}
+.option-btn:disabled{cursor:default;}
+.option-btn.correct{border-color:var(--teal);background:rgba(53,196,161,0.12);}
+.option-btn.wrong{border-color:var(--coral);background:rgba(240,86,75,0.12);}
+.option-btn.picked:not(.correct):not(.wrong){border-color:var(--marigold);}
+.fib-row{display:flex;gap:10px;width:100%;max-width:480px;}
+.status-badge{display:inline-flex;align-items:center;gap:6px;background:var(--panel-2);border:1px solid var(--border);border-radius:20px;padding:6px 14px;font-size:13px;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--teal);}
+.leaderboard-row{display:flex;align-items:center;gap:14px;padding:10px 10px;border-bottom:1px solid var(--border);}
+.leaderboard-row:last-child{border-bottom:none;}
+.rank{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--muted);width:28px;}
+.rank.gold{color:var(--marigold);}
+.lb-name{flex:1;font-weight:600;}
+.lb-bar-track{flex:2;background:var(--panel-2);border-radius:6px;height:10px;overflow:hidden;}
+.lb-bar-fill{height:100%;background:var(--teal);border-radius:6px;}
+.lb-score{font-family:'IBM Plex Mono',monospace;width:60px;text-align:right;color:var(--chalk);}
+.you-row{background:rgba(245,165,36,0.08);border-radius:8px;}
+.medal-icon{font-size:20px;line-height:1;}
+.podium-gold{background:rgba(245,165,36,0.14);border-radius:10px;box-shadow:inset 3px 0 0 var(--marigold);}
+.podium-silver{background:rgba(200,205,215,0.10);border-radius:10px;box-shadow:inset 3px 0 0 #C7CCD6;}
+.podium-bronze{background:rgba(196,132,84,0.12);border-radius:10px;box-shadow:inset 3px 0 0 #C48454;}
+.podium-gold .lb-name,.podium-silver .lb-name,.podium-bronze .lb-name{font-family:'Space Grotesk',sans-serif;font-weight:700;}
+.top-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;}
+.link-btn{background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;text-decoration:underline;padding:0;}
+.result-banner{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;margin-bottom:6px;}
+.result-banner.ok{color:var(--teal);}
+.result-banner.no{color:var(--coral);}
+/* Two columns so long dropdown labels (e.g. "Right / wrong (flat points)")
+   fit in full instead of truncating; one column on narrow screens. */
+.settings-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;}
+.settings-row .field{min-width:0;}
+.settings-row select{min-width:0;}
+.footer-actions{display:flex;gap:12px;margin-top:20px;}
+.small-muted{font-size:12px;color:var(--muted);}
+.confetti-container{position:relative;height:0;overflow:visible;pointer-events:none;}
+.confetti-piece{position:absolute;top:-24px;width:8px;height:14px;border-radius:2px;opacity:0.95;animation:confetti-fall linear forwards;}
+@keyframes confetti-fall{
+  0%{transform:translateY(0) rotate(0deg);opacity:1;}
+  100%{transform:translateY(260px) rotate(360deg);opacity:0;}
+}
+.hero-graphic{display:block;margin:0 auto 8px;}
+.trophy-graphic{display:block;margin:0 auto 6px;}
+@media(max-width:640px){
+  .home-choice{grid-template-columns:1fr;}
+  .option-grid{grid-template-columns:1fr;}
+  .grid-2{grid-template-columns:1fr;}
+  .settings-row{grid-template-columns:1fr;}
+  .code-display{font-size:40px;}
+}
+</style>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="config.js?v=20261209"></script>
+</head>
+<body>
+<aside role="status" style="padding:14px 18px;background:#fff0c2;color:#302100;font:600 16px/1.5 system-ui,sans-serif;text-align:center">Quiz data is publicly readable and writable. Use non-identifying nicknames and avoid sensitive information. <a href="https://ckhor94-hub.github.io/maths-games/math-rush/privacy/">Privacy statement</a>.</aside>
+<button id="themeToggle" class="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark theme">&#9728;&#65039;</button>
+<div id="app"></div>
+<script>
+/* ---------------- Firebase setup ---------------- */
+/* firebaseConfig comes from config.js (see config.example.js + README for setup) */
+firebase.initializeApp(firebaseConfig);
+const rtdb = firebase.database();
+
+/* ---------------- db helpers ---------------- */
+function reportDbError(context, e){
+  console.error(context, e);
+  try{ state.dbError = 'There was a connection or permission problem with the database. Check your connection and try again.'; }catch(_){ /* state not ready yet */ }
+}
+async function dbSet(path, value){
+  try{ await rtdb.ref(path).set(value); return true; }catch(e){ reportDbError('db set failed', e); return false; }
+}
+async function dbGet(path){
+  try{
+    const snap = await rtdb.ref(path).once('value');
+    return snap.exists() ? snap.val() : null;
+  }catch(e){ reportDbError('db get failed', e); return null; }
+}
+function dbListen(path, cb){
+  const ref = rtdb.ref(path);
+  ref.on('value',
+    snap => { try{ if(state.dbError) state.dbError=''; }catch(_){} cb(snap.exists() ? snap.val() : null); },
+    e => { reportDbError('db listen failed', e); if(typeof render==='function') render(); });
+  return ref;
+}
+function dbUnlisten(ref){ if(ref) ref.off(); }
+
+/* ---------------- theme ---------------- */
+function applyTheme(theme){
+  document.documentElement.setAttribute('data-theme', theme);
+  const btn = document.getElementById('themeToggle');
+  if(btn) btn.innerHTML = theme==='light' ? '&#127769;' : '&#9728;&#65039;';
+  try{ localStorage.setItem('quiz-theme', theme); }catch(e){ /* ignore */ }
+}
+function toggleTheme(){
+  const current = document.documentElement.getAttribute('data-theme') || 'dark';
+  applyTheme(current==='dark' ? 'light' : 'dark');
+}
+(function initTheme(){
+  let saved = 'dark';
+  try{ saved = localStorage.getItem('quiz-theme') || 'dark'; }catch(e){ /* ignore */ }
+  applyTheme(saved);
+})();
+
+/* ---------------- state ---------------- */
+const state = {
+  screen:'home',
+  role:null,
+  code:null,
+  participantId:null,
+  participantName:null,
+  quiz:null,
+  participants:[],
+  lastSig:'',
+  submitted:false,
+  lastResult:null,
+  leaderboard:[],
+  responses:{},
+  dbError:'',
+  errorMsg:'',
+  ringRAF:null,
+  joinCodeInput:'',
+  joinNameInput:'',
+  showQForm:false,
+  editingIndex:null,
+  formDraft:null,
+  library:{},
+  confirmDeleteQuizId:null,
+  pollLibrary:{},
+  confirmDeletePollId:null,
+  pinDestination:'quiz',
+  pollSession:null,
+  pollParticipants:[],
+  pollVoted:false,
+  myVoteIndex:null,
+  pollVotes:{},
+  pollResultsView:'chart',
+};
+
+let draft = { id:null, name:'', questions:[], settings:{ scoringMode:'correct', revealMode:'each', basePoints:1000, defaultTime:20 } };
+let pollDraft = { id:null, name:'', question:'', options:['',''] };
+
+function uid(){ return 'id-'+Math.random().toString(36).slice(2,10)+Date.now().toString(36); }
+
+/* ---------------- init ---------------- */
+async function init(){
+  try{ state.trainerPin = localStorage.getItem('trainer-pin') || null; }catch(e){ state.trainerPin = null; }
+  render();
+}
+
+/* ---------------- quiz library persistence: synced via Firebase under a trainer PIN ---------------- */
+function getCachedPin(){
+  try{ return localStorage.getItem('trainer-pin'); }catch(e){ return null; }
+}
+function cachePin(pin, remember){
+  try{
+    if(remember) localStorage.setItem('trainer-pin', pin);
+    else localStorage.removeItem('trainer-pin');
+  }catch(e){ /* ignore */ }
+}
+async function loadLibraryForPin(pin){
+  state.screen='host-library'; state.library={}; state.libraryLoading=true; state.importError=''; render();
+  let data = await dbGet('trainers/'+pin+'/quizzes');
+  if(!data){
+    // one-time courtesy migration: pull in anything saved locally before PIN sync existed
+    try{
+      const legacy = localStorage.getItem('quiz-library');
+      if(legacy){
+        const parsedLegacy = JSON.parse(legacy);
+        if(parsedLegacy && Object.keys(parsedLegacy).length){
+          await dbSet('trainers/'+pin+'/quizzes', parsedLegacy);
+          data = parsedLegacy;
+          localStorage.removeItem('quiz-library');
+        }
+      }
+    }catch(e){ /* ignore */ }
+  }
+  state.library = data || {};
+  state.libraryLoading = false;
+  render();
+}
+async function persistDraftToLibrary(){
+  if(!draft.id || !state.trainerPin) return;
+  state.library[draft.id] = { ...draft, updatedAt: Date.now() };
+  await dbSet('trainers/'+state.trainerPin+'/quizzes/'+draft.id, state.library[draft.id]);
+}
+
+/* ---------------- poll library persistence: same trainer PIN, separate namespace ---------------- */
+async function loadPollLibraryForPin(pin){
+  state.screen='poll-library'; state.pollLibrary={}; state.libraryLoading=true; state.importError=''; render();
+  const data = await dbGet('trainers/'+pin+'/polls');
+  state.pollLibrary = data || {};
+  state.libraryLoading = false;
+  render();
+}
+async function persistPollDraftToLibrary(){
+  if(!pollDraft.id || !state.trainerPin) return;
+  state.pollLibrary[pollDraft.id] = { ...pollDraft, updatedAt: Date.now() };
+  await dbSet('trainers/'+state.trainerPin+'/polls/'+pollDraft.id, state.pollLibrary[pollDraft.id]);
+}
+
+/* ================= HOST: PIN entry ================= */
+function goHostLibrary(){
+  state.role='host'; state.confirmDeleteQuizId=null; state.pinDestination='quiz';
+  const cached = getCachedPin();
+  if(cached){ state.trainerPin = cached; loadLibraryForPin(cached); }
+  else { state.screen='pin-entry'; state.pinInput=''; state.pinError=''; render(); }
+}
+function goPollLibrary(){
+  state.role='host'; state.confirmDeletePollId=null; state.pinDestination='poll';
+  const cached = getCachedPin();
+  if(cached){ state.trainerPin = cached; loadPollLibraryForPin(cached); }
+  else { state.screen='pin-entry'; state.pinInput=''; state.pinError=''; render(); }
+}
+async function submitTrainerPin(){
+  const pin = state.pinInput.trim();
+  if(!pin){ state.pinError='Enter a PIN to continue.'; render(); return; }
+  state.pinError='';
+  const remember = document.getElementById('rememberPinBox') ? document.getElementById('rememberPinBox').checked : true;
+  state.trainerPin = pin;
+  cachePin(pin, remember);
+  if(state.pinDestination==='poll') await loadPollLibraryForPin(pin);
+  else await loadLibraryForPin(pin);
+}
+function switchTrainerPin(){
+  cachePin('', false);
+  state.trainerPin = null; state.library = {}; state.pollLibrary = {};
+  state.screen='pin-entry'; state.pinInput=''; state.pinError='';
+  render();
+}
+
+/* ================= HOST: quiz library ================= */
+async function createNewQuiz(){
+  draft = { id:uid(), name:'Untitled quiz', questions:[], settings:{ scoringMode:'correct', revealMode:'each', basePoints:1000, defaultTime:20 } };
+  await persistDraftToLibrary();
+  state.screen='host-setup'; state.showQForm=false; state.editingIndex=null; state.setupError='';
+  render();
+}
+function editQuizFromLibrary(id){
+  const q = state.library[id];
+  if(!q) return;
+  draft = JSON.parse(JSON.stringify(q));
+  state.screen='host-setup'; state.showQForm=false; state.editingIndex=null; state.setupError='';
+  render();
+}
+async function duplicateQuiz(id){
+  const src = state.library[id];
+  if(!src) return;
+  const newId = uid();
+  const copy = { ...JSON.parse(JSON.stringify(src)), id:newId, name:(src.name||'Untitled quiz')+' (copy)', updatedAt: Date.now() };
+  state.library[newId] = copy;
+  render();
+  await dbSet('trainers/'+state.trainerPin+'/quizzes/'+newId, copy);
+}
+async function deleteQuizFromLibrary(id){
+  if(state.confirmDeleteQuizId !== id){ state.confirmDeleteQuizId = id; render(); return; }
+  delete state.library[id];
+  state.confirmDeleteQuizId = null;
+  render();
+  await dbSet('trainers/'+state.trainerPin+'/quizzes/'+id, null);
+}
+function cancelDeleteQuiz(){ state.confirmDeleteQuizId = null; render(); }
+function launchQuizFromLibrary(id){
+  const q = state.library[id];
+  if(!q) return;
+  draft = JSON.parse(JSON.stringify(q));
+  if(!draft.questions || draft.questions.length===0){
+    state.screen='host-setup'; state.showQForm=false; state.editingIndex=null;
+    state.setupError='Add at least one question before starting.';
+    render();
+    return;
+  }
+  startSession();
+}
+function updateQuizNameSilent(value){ draft.name = value; }
+
+/* ================= HOST: poll library ================= */
+async function createNewPoll(){
+  pollDraft = { id:uid(), name:'Untitled poll', question:'', options:['',''] };
+  await persistPollDraftToLibrary();
+  state.screen='poll-setup'; state.setupError='';
+  render();
+}
+function editPollFromLibrary(id){
+  const p = state.pollLibrary[id];
+  if(!p) return;
+  pollDraft = JSON.parse(JSON.stringify(p));
+  state.screen='poll-setup'; state.setupError='';
+  render();
+}
+async function duplicatePoll(id){
+  const src = state.pollLibrary[id];
+  if(!src) return;
+  const newId = uid();
+  const copy = { ...JSON.parse(JSON.stringify(src)), id:newId, name:(src.name||'Untitled poll')+' (copy)', updatedAt: Date.now() };
+  state.pollLibrary[newId] = copy;
+  render();
+  await dbSet('trainers/'+state.trainerPin+'/polls/'+newId, copy);
+}
+async function deletePollFromLibrary(id){
+  if(state.confirmDeletePollId !== id){ state.confirmDeletePollId = id; render(); return; }
+  delete state.pollLibrary[id];
+  state.confirmDeletePollId = null;
+  render();
+  await dbSet('trainers/'+state.trainerPin+'/polls/'+id, null);
+}
+function cancelDeletePoll(){ state.confirmDeletePollId = null; render(); }
+function launchPollFromLibrary(id){
+  const p = state.pollLibrary[id];
+  if(!p) return;
+  pollDraft = JSON.parse(JSON.stringify(p));
+  const validOptions = (pollDraft.options||[]).map(o=>o.trim()).filter(Boolean);
+  if(!pollDraft.question || !pollDraft.question.trim() || validOptions.length<2){
+    state.screen='poll-setup';
+    state.setupError='Add a question and at least 2 answer options before launching.';
+    render();
+    return;
+  }
+  startPollSession();
+}
+function updatePollNameSilent(value){ pollDraft.name = value; }
+function updatePollQuestionSilent(value){ pollDraft.question = value; }
+function updatePollOptionSilent(i, value){ pollDraft.options[i] = value; }
+function addPollOption(){ if(pollDraft.options.length<6){ pollDraft.options.push(''); render(); } }
+function removePollOption(i){ if(pollDraft.options.length>2){ pollDraft.options.splice(i,1); render(); } }
+
+/* ---------------- export / import (manual backup, works regardless of PIN sync) ---------------- */
+function exportLibrary(){
+  const data = JSON.stringify(state.library, null, 2);
+  const blob = new Blob([data], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'quiz-library-export.json';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+function triggerImport(){
+  const input = document.getElementById('importFileInput');
+  if(input) input.click();
+}
+async function handleImportFile(input){
+  const file = input.files && input.files[0];
+  if(!file) return;
+  state.importError = '';
+  try{
+    const text = await file.text();
+    const parsed = JSON.parse(text);
+    const entries = Object.values(parsed);
+    if(entries.length===0){ state.importError='That file didn\'t contain any quizzes.'; render(); return; }
+    for(const q of entries){
+      const newId = uid();
+      const copy = { ...q, id:newId, updatedAt: Date.now() };
+      state.library[newId] = copy;
+      if(state.trainerPin) await dbSet('trainers/'+state.trainerPin+'/quizzes/'+newId, copy);
+    }
+  }catch(e){
+    state.importError = 'Could not read that file - make sure it\'s a quiz export JSON file.';
+  }
+  input.value = '';
+  render();
+}
+
+/* ================= HOST: question editor ================= */
+function goHostSetup(){
+  state.role='host'; state.screen='host-setup'; state.showQForm=false; state.editingIndex=null;
+  render();
+}
+function blankMcq(){
+  return { id:uid(), type:'mcq', text:'', options:['','',''+'',''].slice(0,2).concat(['','']).slice(0,2), correctIndex:0, timeLimit: draft.settings.defaultTime };
+}
+function newQuestionForm(type){
+  state.editingIndex = null;
+  state.formError = '';
+  state.confirmDeleteIndex = null;
+  if(type==='mcq'){
+    state.formDraft = { id:uid(), type:'mcq', text:'', options:['',''], correctIndex:0, timeLimit:draft.settings.defaultTime };
+  } else {
+    state.formDraft = { id:uid(), type:'fib', text:'', acceptedAnswersRaw:'', timeLimit:draft.settings.defaultTime };
+  }
+  state.showQForm = true;
+  render();
+}
+function editQuestion(idx){
+  const q = draft.questions[idx];
+  state.editingIndex = idx;
+  state.formError = '';
+  state.confirmDeleteIndex = null;
+  if(q.type==='fib'){
+    state.formDraft = { ...q, acceptedAnswersRaw:(q.acceptedAnswers||[]).join(', ') };
+  } else {
+    state.formDraft = { ...q, options:[...q.options] };
+  }
+  state.showQForm = true;
+  render();
+}
+function cancelForm(){ state.showQForm=false; state.formDraft=null; state.editingIndex=null; render(); }
+// Silent updates: mutate state without re-rendering, so typing doesn't lose cursor position.
+function updateFormFieldSilent(field, value){ state.formDraft[field]=value; }
+function updateOptionSilent(i, value){ state.formDraft.options[i]=value; }
+// Non-silent updates: used for controls where a re-render doesn't disrupt input (dropdowns, clicks).
+function updateFormField(field, value){ state.formDraft[field]=value; render(); }
+function updateOption(i, value){ state.formDraft.options[i]=value; render(); }
+function addOption(){ if(state.formDraft.options.length<4){ state.formDraft.options.push(''); render(); } }
+function removeOption(i){ if(state.formDraft.options.length>2){ state.formDraft.options.splice(i,1); if(state.formDraft.correctIndex>=state.formDraft.options.length) state.formDraft.correctIndex=0; render(); } }
+function setCorrectIndex(i){ state.formDraft.correctIndex=i; render(); }
+
+async function saveQuestion(){
+  const f = state.formDraft;
+  state.formError = '';
+  if(!f.text.trim()){ state.formError='Please enter the question text.'; render(); return; }
+  let q;
+  if(f.type==='mcq'){
+    if(f.options.some(o=>!o.trim())){ state.formError='Please fill in all answer options.'; render(); return; }
+    q = { id:f.id, type:'mcq', text:f.text.trim(), options:f.options.map(o=>o.trim()), correctIndex:f.correctIndex, timeLimit:Number(f.timeLimit) };
+  } else {
+    const accepted = f.acceptedAnswersRaw.split(',').map(s=>s.trim()).filter(Boolean);
+    if(accepted.length===0){ state.formError='Please enter at least one accepted answer.'; render(); return; }
+    q = { id:f.id, type:'fib', text:f.text.trim(), acceptedAnswers:accepted, timeLimit:Number(f.timeLimit) };
+  }
+  if(state.editingIndex!==null){ draft.questions[state.editingIndex]=q; }
+  else { draft.questions.push(q); }
+  state.showQForm=false; state.formDraft=null; state.editingIndex=null; state.formError='';
+  persistDraftToLibrary();
+  render();
+}
+async function deleteQuestion(idx){
+  if(state.confirmDeleteIndex !== idx){ state.confirmDeleteIndex = idx; render(); return; }
+  state.confirmDeleteIndex = null;
+  draft.questions.splice(idx,1);
+  persistDraftToLibrary();
+  render();
+}
+function cancelDelete(){ state.confirmDeleteIndex = null; render(); }
+async function updateSetting(field, value){
+  draft.settings[field] = (field==='basePoints'||field==='defaultTime') ? Number(value) : value;
+  persistDraftToLibrary();
+  render();
+}
+
+async function startSession(){
+  if(draft.questions.length===0){ state.setupError='Add at least one question before starting.'; render(); return; }
+  state.setupError='';
+  let code;
+  for(let tries=0; tries<8; tries++){
+    code = String(Math.floor(1000 + Math.random()*9000));
+    const existsQuiz = await dbGet('quiz/'+code);
+    const existsPoll = existsQuiz ? true : await dbGet('pollSessions/'+code);
+    if(!existsQuiz && !existsPoll) break;
+  }
+  const quiz = {
+    code, hostName:'Host',
+    questions: draft.questions,
+    settings: {...draft.settings},
+    status:'lobby', phase:'lobby',
+    currentIndex:-1, questionStartedAt:null,
+    updatedAt: Date.now()
+  };
+  await dbSet('quiz/'+code, quiz);
+  state.code = code; state.quiz = quiz; state.participants=[]; state.responses={}; state.leaderboard=[];
+  state.role='host'; state.screen='host-session';
+  state.lastSig='';
+  render();
+  attachSessionListeners(code);
+}
+
+/* ================= HOST: session controls ================= */
+async function beginQuiz(){
+  const quiz = state.quiz;
+  quiz.status='live'; quiz.phase='question'; quiz.currentIndex=0; quiz.questionStartedAt=Date.now(); quiz.updatedAt=Date.now();
+  await dbSet('quiz/'+state.code, quiz);
+  state.quiz = quiz;
+  render();
+}
+async function lockAnswers(){
+  const quiz = state.quiz;
+  if(quiz.phase!=='question') return;
+  quiz.phase='locked'; quiz.updatedAt=Date.now();
+  await dbSet('quiz/'+state.code, quiz);
+  state.quiz = quiz;
+  render();
+}
+async function showReveal(){
+  const quiz = state.quiz;
+  state.leaderboard = await computeLeaderboard(quiz.currentIndex);
+  quiz.phase='reveal'; quiz.updatedAt=Date.now();
+  await dbSet('quiz/'+state.code, quiz);
+  state.quiz = quiz;
+  render();
+}
+async function nextQuestion(){
+  const quiz = state.quiz;
+  if(quiz.currentIndex+1 >= quiz.questions.length){ await finishQuiz(); return; }
+  quiz.currentIndex += 1; quiz.phase='question'; quiz.questionStartedAt=Date.now(); quiz.updatedAt=Date.now();
+  await dbSet('quiz/'+state.code, quiz);
+  state.quiz = quiz; state.submitted=false; state.lastResult=null;
+  render();
+}
+async function finishQuiz(){
+  const quiz = state.quiz;
+  state.leaderboard = await computeLeaderboard(quiz.questions.length-1);
+  quiz.phase='final'; quiz.status='ended'; quiz.updatedAt=Date.now();
+  await dbSet('quiz/'+state.code, quiz);
+  state.quiz = quiz;
+  render();
+}
+function newQuizReset(){
+  detachSessionListeners();
+  detachPollListeners();
+  state.role=null; state.code=null; state.quiz=null; state.participants=[]; state.responses={}; state.leaderboard=[]; state.screen='home';
+  state.participantId=null; state.participantName=null; state.submitted=false; state.lastResult=null;
+  state.pollSession=null; state.pollParticipants=[]; state.pollVoted=false; state.myVoteIndex=null; state.pollVotes={};
+  render();
+}
+function backToLibraryFromSession(){
+  detachSessionListeners();
+  state.code=null; state.quiz=null; state.participants=[]; state.responses={}; state.leaderboard=[];
+  state.participantId=null; state.participantName=null; state.submitted=false; state.lastResult=null;
+  state.role='host'; state.screen='host-library'; state.confirmDeleteQuizId=null;
+  render();
+}
+function backToPollLibraryFromSession(){
+  detachPollListeners();
+  state.code=null; state.pollSession=null; state.pollParticipants=[]; state.pollVotes={};
+  state.participantId=null; state.participantName=null;
+  state.role='host'; state.screen='poll-library'; state.confirmDeletePollId=null;
+  render();
+}
+
+/* ================= PARTICIPANT ================= */
+function goJoin(){ state.role='participant'; state.screen='join'; state.joinCodeInput=''; state.joinNameInput=''; state.errorMsg=''; render(); }
+
+async function joinSession(){
+  const code = state.joinCodeInput.trim();
+  const name = state.joinNameInput.trim();
+  if(!/^[0-9]{4}$/.test(code)){ state.errorMsg='Enter the 4-digit code.'; render(); return; }
+  if(!name){ state.errorMsg='Enter your name.'; render(); return; }
+  const quiz = await dbGet('quiz/'+code);
+  if(quiz){
+    const pid = uid();
+    await dbSet('participants/'+code+'/'+pid, { name, joinedAt: Date.now() });
+    const plistObj = await dbGet('participants/'+code) || {};
+    state.participants = Object.entries(plistObj).map(([id,v])=>({id,...v}));
+    state.code=code; state.quiz=quiz;
+    state.participantId=pid; state.participantName=name;
+    state.role='participant'; state.screen='participant-session';
+    state.submitted=false; state.lastResult=null; state.lastSig=''; state.responses={}; state.leaderboard=[];
+    render();
+    attachSessionListeners(code);
+    return;
+  }
+  const pollSession = await dbGet('pollSessions/'+code);
+  if(pollSession){
+    const pid = uid();
+    await dbSet('pollParticipants/'+code+'/'+pid, { name, joinedAt: Date.now() });
+    const plistObj = await dbGet('pollParticipants/'+code) || {};
+    state.pollParticipants = Object.entries(plistObj).map(([id,v])=>({id,...v}));
+    state.code=code; state.pollSession=pollSession;
+    state.participantId=pid; state.participantName=name;
+    state.role='participant'; state.screen='participant-poll-session';
+    state.pollVoted=false; state.myVoteIndex=null; state.lastSig='';
+    render();
+    attachPollListeners(code);
+    return;
+  }
+  state.errorMsg='No quiz or poll found with that code.'; render();
+}
+
+async function submitAnswer(answerValue){
+  if(state.submitted) return;
+  const quiz = state.quiz;
+  const idx = quiz.currentIndex;
+  const q = quiz.questions[idx];
+  const remaining = getRemaining(quiz);
+  if(quiz.phase!=='question' || remaining<=0){ return; }
+  const elapsedMs = Date.now() - quiz.questionStartedAt;
+  const isCorrect = checkCorrect(q, answerValue);
+  let points = 0;
+  if(isCorrect){
+    if(quiz.settings.scoringMode==='speed'){
+      const frac = Math.max(0, 1 - elapsedMs/(q.timeLimit*1000));
+      points = Math.round(quiz.settings.basePoints*0.5 + quiz.settings.basePoints*0.5*frac);
+    } else {
+      points = quiz.settings.basePoints;
+    }
+  }
+  const saved = await dbSet('responses/'+state.code+'/'+idx+'/'+state.participantId, { answer: (answerValue===undefined?null:answerValue), submittedAt:Date.now(), isCorrect, points, name: state.participantName });
+  if(!saved){ render(); return; }
+  state.submitted = true;
+  state.lastResult = { isCorrect, points, correctAnswerDisplay: correctAnswerDisplay(q) };
+  state.lastPickedAnswer = answerValue;
+  render();
+}
+
+function correctAnswerDisplay(q){
+  if(q.type==='mcq') return q.options[q.correctIndex];
+  return q.acceptedAnswers[0];
+}
+function checkCorrect(q, answer){
+  if(q.type==='mcq') return Number(answer)===q.correctIndex;
+  if(q.type==='fib'){
+    const norm = String(answer||'').trim().toLowerCase();
+    return q.acceptedAnswers.some(a=>a.trim().toLowerCase()===norm);
+  }
+  return false;
+}
+
+/* ---------------- leaderboard ---------------- */
+function responsesForIndex(i){
+  const all = state.responses || {};
+  return all[i] || all[String(i)] || {};
+}
+function answeredCountForCurrent(){
+  if(!state.quiz || state.quiz.currentIndex<0) return 0;
+  return Object.keys(responsesForIndex(state.quiz.currentIndex)).length;
+}
+async function computeLeaderboard(upToIndex){
+  const totals = {};
+  state.participants.forEach(p=>{ totals[p.id] = { name:p.name, score:0 }; });
+  const fresh = await dbGet('participants/'+state.code);
+  if(fresh) Object.entries(fresh).forEach(([id,v])=>{ if(!totals[id]) totals[id] = { name:(v&&v.name)||'Player', score:0 }; });
+  for(let i=0;i<=upToIndex;i++){
+    const fetched = await dbGet('responses/'+state.code+'/'+i);
+    const resp = { ...responsesForIndex(i), ...(fetched||{}) };
+    Object.keys(resp).forEach(pid=>{
+      if(!totals[pid]) totals[pid] = { name:resp[pid].name||'Player', score:0 };
+      totals[pid].score += (resp[pid].points||0);
+    });
+  }
+  return Object.entries(totals).map(([id,v])=>({id, name:v.name, score:v.score})).sort((a,b)=>b.score-a.score);
+}
+
+/* ================= POLL: session engine (host + participant + realtime sync) ================= */
+async function startPollSession(){
+  const validOptions = pollDraft.options.map(o=>o.trim()).filter(Boolean);
+  if(!pollDraft.question.trim() || validOptions.length<2){
+    state.setupError='Add a question and at least 2 answer options before launching.';
+    state.screen='poll-setup'; render(); return;
+  }
+  let code;
+  for(let tries=0; tries<8; tries++){
+    code = String(Math.floor(1000 + Math.random()*9000));
+    const existsPoll = await dbGet('pollSessions/'+code);
+    const existsQuiz = existsPoll ? true : await dbGet('quiz/'+code);
+    if(!existsPoll && !existsQuiz) break;
+  }
+  const session = {
+    code, pollId: pollDraft.id, name: pollDraft.name || 'Untitled poll',
+    question: pollDraft.question.trim(), options: validOptions,
+    phase:'lobby', createdAt: Date.now(), updatedAt: Date.now()
+  };
+  await dbSet('pollSessions/'+code, session);
+  state.code = code; state.pollSession = session; state.pollParticipants = []; state.pollVotes = {};
+  state.role='host'; state.screen='host-poll-session'; state.lastSig='';
+  render();
+  attachPollListeners(code);
+}
+async function startVoting(){
+  const session = state.pollSession;
+  session.phase='voting'; session.updatedAt=Date.now();
+  await dbSet('pollSessions/'+state.code, session);
+  state.pollSession = session;
+  render();
+}
+async function closePoll(){
+  const session = state.pollSession;
+  session.phase='closed'; session.updatedAt=Date.now();
+  await dbSet('pollSessions/'+state.code, session);
+  state.pollSession = session;
+  if(!state.pollVotes || Object.keys(state.pollVotes).length===0){
+    state.pollVotes = await dbGet('pollVotes/'+state.code) || {};
+  }
+  render();
+}
+async function submitPollVote(optionIndex){
+  if(state.pollVoted) return;
+  const session = state.pollSession;
+  if(!session || session.phase!=='voting') return;
+  const savedVote = await dbSet('pollVotes/'+state.code+'/'+state.participantId, { optionIndex, votedAt: Date.now(), name: state.participantName });
+  if(!savedVote){ render(); return; }
+  state.pollVoted = true; state.myVoteIndex = optionIndex;
+  render();
+}
+function setPollResultsView(view){ state.pollResultsView = view; render(); }
+
+let pollSessionRef=null, pollParticipantsRef=null, pollVotesRef=null;
+function pollSig(){
+  const s = state.pollSession;
+  return ['poll', state.screen, s?s.phase:'', state.pollParticipants.length].join('|');
+}
+function attachPollListeners(code){
+  detachPollListeners();
+  pollSessionRef = dbListen('pollSessions/'+code, onPollSessionValue);
+  pollParticipantsRef = dbListen('pollParticipants/'+code, onPollParticipantsValue);
+}
+function detachPollListeners(){
+  dbUnlisten(pollSessionRef); pollSessionRef=null;
+  dbUnlisten(pollParticipantsRef); pollParticipantsRef=null;
+  dbUnlisten(pollVotesRef); pollVotesRef=null;
+}
+function attachPollVotesListener(code){
+  dbUnlisten(pollVotesRef);
+  pollVotesRef = dbListen('pollVotes/'+code, (val)=>{
+    state.pollVotes = val || {};
+    const vc = document.getElementById('pollVotedCount');
+    if(vc) vc.textContent = Object.keys(state.pollVotes).length;
+    if(state.pollSession && state.pollSession.phase==='closed') render();
+  });
+}
+async function onPollSessionValue(session){
+  if(!session) return;
+  const prevPhase = state.pollSession ? state.pollSession.phase : null;
+  state.pollSession = session;
+  if(session.phase!=='lobby' && !pollVotesRef){ attachPollVotesListener(state.code); }
+  const newSig = pollSig();
+  if(newSig !== state.lastSig){
+    state.lastSig = newSig;
+    if(session.phase!==prevPhase){ /* fresh phase: reset any transient per-question UI if needed */ }
+    render();
+  } else {
+    updatePollLiveBits();
+  }
+}
+function onPollParticipantsValue(val){
+  state.pollParticipants = val ? Object.entries(val).map(([id,v])=>({id,...v})) : [];
+  const newSig = pollSig();
+  if(newSig !== state.lastSig){ state.lastSig = newSig; render(); }
+  else { updatePollLiveBits(); }
+}
+function updatePollLiveBits(){
+  const pc = document.getElementById('pollParticipantCount');
+  if(pc) pc.textContent = state.pollParticipants.length;
+  const vc = document.getElementById('pollVotedCount');
+  if(vc) vc.textContent = Object.keys(state.pollVotes||{}).length;
+}
+
+/* ---------------- timing ---------------- */
+function getRemaining(quiz){
+  if(!quiz || !quiz.questionStartedAt || quiz.currentIndex<0) return 0;
+  const q = quiz.questions[quiz.currentIndex];
+  if(!q) return 0;
+  const elapsed = (Date.now()-quiz.questionStartedAt)/1000;
+  return Math.max(0, q.timeLimit - elapsed);
+}
+
+/* ---------------- realtime sync (Firebase listeners replace polling) ---------------- */
+let quizRef = null, participantsRef = null, responsesRef = null;
+function sig(){
+  const q = state.quiz;
+  return [state.screen, q?q.phase:'', q?q.currentIndex:'', state.participants.length].join('|');
+}
+function attachSessionListeners(code){
+  detachSessionListeners();
+  quizRef = dbListen('quiz/'+code, onQuizValue);
+  participantsRef = dbListen('participants/'+code, onParticipantsValue);
+  responsesRef = dbListen('responses/'+code, onResponsesValue);
+  startTicker();
+}
+function detachSessionListeners(){
+  dbUnlisten(quizRef); quizRef = null;
+  dbUnlisten(participantsRef); participantsRef = null;
+  dbUnlisten(responsesRef); responsesRef = null;
+  stopTicker();
+}
+async function onQuizValue(quiz){
+  if(!quiz) return;
+  const prevPhase = state.quiz ? state.quiz.phase : null;
+  const prevIndex = state.quiz ? state.quiz.currentIndex : null;
+  state.quiz = quiz;
+  const newSig = sig();
+  if(newSig !== state.lastSig){
+    state.lastSig = newSig;
+    if(quiz.currentIndex !== prevIndex){ state.submitted=false; state.lastResult=null; }
+    if((quiz.phase==='reveal' || quiz.phase==='final') && (quiz.phase!==prevPhase)){
+      state.leaderboard = await computeLeaderboard(quiz.phase==='final' ? quiz.questions.length-1 : quiz.currentIndex);
+    }
+    render();
+  } else {
+    updateLiveBits();
+  }
+}
+function onParticipantsValue(val){
+  state.participants = val ? Object.entries(val).map(([id,v])=>({id,...v})) : [];
+  const newSig = sig();
+  if(newSig !== state.lastSig){ state.lastSig = newSig; render(); }
+  else { updateLiveBits(); }
+}
+async function onResponsesValue(val){
+  state.responses = val || {};
+  const ac = document.getElementById('answeredCount');
+  if(ac) ac.textContent = answeredCountForCurrent();
+  if(state.quiz && (state.quiz.phase==='reveal' || state.quiz.phase==='final')){
+    state.leaderboard = await computeLeaderboard(state.quiz.phase==='final' ? state.quiz.questions.length-1 : state.quiz.currentIndex);
+    render();
+  }
+}
+function updateLiveBits(){
+  const pc = document.getElementById('participantCount');
+  if(pc) pc.textContent = state.participants.length;
+  const ac = document.getElementById('answeredCount');
+  if(ac) ac.textContent = answeredCountForCurrent();
+}
+async function fetchAnsweredCount(){
+  return answeredCountForCurrent();
+}
+
+/* ---------------- ring ticker ---------------- */
+function startTicker(){
+  stopTicker();
+  function tick(){
+    const quiz = state.quiz;
+    if(quiz && quiz.phase==='question'){
+      const remaining = getRemaining(quiz);
+      const q = quiz.questions[quiz.currentIndex];
+      updateRingDOM(remaining, q ? q.timeLimit : 1);
+      if(remaining<=0 && state.role==='host'){
+        lockAnswers();
+      }
+    }
+    state.ringRAF = requestAnimationFrame(tick);
+  }
+  state.ringRAF = requestAnimationFrame(tick);
+}
+function stopTicker(){ if(state.ringRAF) cancelAnimationFrame(state.ringRAF); state.ringRAF=null; }
+function updateRingDOM(remaining, timeLimit){
+  const label = document.getElementById('ringLabel');
+  const prog = document.getElementById('ringProgress');
+  if(!label || !prog) return;
+  const frac = Math.max(0, Math.min(1, remaining/timeLimit));
+  const circumference = 2*Math.PI*66;
+  prog.style.strokeDashoffset = String(circumference*(1-frac));
+  label.textContent = Math.ceil(remaining);
+  const color = frac>0.5 ? 'var(--teal)' : (frac>0.2 ? 'var(--marigold)' : 'var(--coral)');
+  prog.style.stroke = color;
+  label.style.color = color;
+}
+
+/* ================= RENDER ================= */
+function render(){
+  const app = document.getElementById('app');
+  let html = '';
+  if(state.screen==='home') html = renderHome();
+  else if(state.screen==='pin-entry') html = renderPinEntry();
+  else if(state.screen==='host-library') html = renderHostLibrary();
+  else if(state.screen==='host-setup') html = renderHostSetup();
+  else if(state.screen==='host-session') html = renderHostSession();
+  else if(state.screen==='join') html = renderJoin();
+  else if(state.screen==='participant-session') html = renderParticipantSession();
+  else if(state.screen==='poll-library') html = renderPollLibrary();
+  else if(state.screen==='poll-setup') html = renderPollSetup();
+  else if(state.screen==='host-poll-session') html = renderHostPollSession();
+  else if(state.screen==='participant-poll-session') html = renderParticipantPollSession();
+  const dbBanner = state.dbError ? `<p style="color:var(--coral);text-align:center;">${escapeHtml(state.dbError)}</p>` : '';
+  app.innerHTML = '<div class="wrap">'+dbBanner+html+'</div>';
+  if(state.quiz && state.quiz.phase==='question'){
+    const q = state.quiz.questions[state.quiz.currentIndex];
+    if(q) updateRingDOM(getRemaining(state.quiz), q.timeLimit);
+  }
+  if(state.quiz && state.quiz.phase==='final'){
+    if(state.role==='host') spawnConfetti('confettiHost');
+    else if(state.role==='participant') spawnConfetti('confettiParticipant');
+  }
+}
+
+function renderHome(){
+  return `
+    ${heroSvg()}
+    <div class="eyebrow center">Live Quiz</div>
+    <h1 class="center">Run quizzes people actually want to answer</h1>
+    <p class="center">Build a question set, share a code, and watch scores update in real time &mdash; built for classes and workshops.</p>
+    <div class="home-choice">
+      <div class="choice-card" onclick="goHostLibrary()">
+        <span class="icon">&#127919;</span>
+        <h2>Host a quiz</h2>
+        <p style="margin-bottom:0;">Build questions, set the timer and scoring, then start a live session.</p>
+      </div>
+      <div class="choice-card" onclick="goPollLibrary()">
+        <span class="icon">&#128202;</span>
+        <h2>Run a poll</h2>
+        <p style="margin-bottom:0;">Ask one question, collect everyone's vote, and see the results live.</p>
+      </div>
+      <div class="choice-card" onclick="goJoin()">
+        <span class="icon">&#128241;</span>
+        <h2>Join</h2>
+        <p style="margin-bottom:0;">Enter the code from your host to join a quiz or a poll.</p>
+      </div>
+    </div>
+  `;
+}
+
+function renderPinEntry(){
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Host setup</div><h1 style="font-size:26px;">Enter your trainer PIN</h1></div>
+      <button class="link-btn" onclick="newQuizReset()">&larr; Back home</button>
+    </div>
+    <div class="card" style="max-width:440px;margin:0 auto;">
+      <p>Pick any PIN you'll remember and use it on every device &mdash; it links your quiz library across your laptop, phone, or a borrowed machine at a venue. Keep it private: anyone who knows it can view and edit your quizzes.</p>
+      <div class="field"><label>Trainer PIN</label>
+        <input type="text" placeholder="e.g. priya-workshops-2026" value="${escapeHtml(state.pinInput||'')}" oninput="state.pinInput=this.value">
+      </div>
+      <div class="field" style="display:flex;align-items:center;gap:8px;">
+        <input type="checkbox" id="rememberPinBox" checked style="width:auto;">
+        <label style="margin:0;text-transform:none;font-size:13px;letter-spacing:0;color:var(--chalk);">Remember this PIN on this device</label>
+      </div>
+      ${state.pinError?`<p style="color:var(--coral);">${escapeHtml(state.pinError)}</p>`:''}
+      <button class="btn btn-primary btn-block" onclick="submitTrainerPin()">Continue</button>
+    </div>
+  `;
+}
+
+function renderHostLibrary(){
+  if(state.libraryLoading){
+    return `
+      <div class="top-bar">
+        <div><div class="eyebrow">Your quizzes</div><h1 style="font-size:26px;">My quizzes</h1></div>
+      </div>
+      <p>Loading your quiz library&hellip;</p>
+    `;
+  }
+  const quizzes = Object.values(state.library).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));
+  const cards = quizzes.map(q=>{
+    const count = (q.questions||[]).length;
+    return `
+    <div class="qlist-item" style="align-items:flex-start;">
+      <div>
+        <div style="font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:16px;">${escapeHtml(q.name||'Untitled quiz')}</div>
+        <div class="qmeta">${count} question${count===1?'':'s'}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+        ${state.confirmDeleteQuizId===q.id
+          ? `<span class="small-muted" style="align-self:center;">Delete this quiz?</span>
+             <button class="btn btn-danger btn-sm" onclick="deleteQuizFromLibrary('${q.id}')">Yes, delete</button>
+             <button class="btn btn-secondary btn-sm" onclick="cancelDeleteQuiz()">Cancel</button>`
+          : `<button class="btn btn-primary btn-sm" onclick="launchQuizFromLibrary('${q.id}')">Launch</button>
+             <button class="btn btn-secondary btn-sm" onclick="editQuizFromLibrary('${q.id}')">Edit</button>
+             <button class="btn btn-secondary btn-sm" onclick="duplicateQuiz('${q.id}')">Duplicate</button>
+             <button class="btn btn-danger btn-sm" onclick="deleteQuizFromLibrary('${q.id}')">Delete</button>`
+        }
+      </div>
+    </div>`;
+  }).join('');
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Your quizzes</div><h1 style="font-size:26px;">My quizzes</h1></div>
+      <button class="link-btn" onclick="switchTrainerPin()">Switch PIN</button>
+    </div>
+    <div class="footer-actions" style="margin-bottom:18px;flex-wrap:wrap;">
+      <button class="btn btn-primary" onclick="createNewQuiz()">+ New quiz</button>
+      <button class="btn btn-secondary" onclick="exportLibrary()">Export quizzes</button>
+      <button class="btn btn-secondary" onclick="triggerImport()">Import quizzes</button>
+      <input type="file" id="importFileInput" accept="application/json" style="display:none;" onchange="handleImportFile(this)">
+    </div>
+    ${state.importError?`<p style="color:var(--coral);">${escapeHtml(state.importError)}</p>`:''}
+    <div class="card">
+      ${quizzes.length ? cards : '<p>No saved quizzes yet &mdash; create your first one above. It\'ll be saved to your trainer PIN so you can launch it again later, from any device, without rebuilding it.</p>'}
+    </div>
+    <p class="small-muted center" style="margin-top:14px;">Need a quick vote instead of a full quiz? <a href="#" onclick="event.preventDefault();goPollLibrary();" style="color:var(--marigold);">Go to My Polls</a></p>
+  `;
+}
+
+function renderPollLibrary(){
+  if(state.libraryLoading){
+    return `
+      <div class="top-bar">
+        <div><div class="eyebrow">Your polls</div><h1 style="font-size:26px;">My polls</h1></div>
+      </div>
+      <p>Loading your poll library&hellip;</p>
+    `;
+  }
+  const polls = Object.values(state.pollLibrary).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));
+  const cards = polls.map(p=>{
+    const optCount = (p.options||[]).filter(o=>o && o.trim()).length;
+    return `
+    <div class="qlist-item" style="align-items:flex-start;">
+      <div>
+        <div style="font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:16px;">${escapeHtml(p.name||'Untitled poll')}</div>
+        <div class="qtext" style="max-width:420px;white-space:normal;">${escapeHtml(p.question||'(no question yet)')}</div>
+        <div class="qmeta">${optCount} option${optCount===1?'':'s'}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+        ${state.confirmDeletePollId===p.id
+          ? `<span class="small-muted" style="align-self:center;">Delete this poll?</span>
+             <button class="btn btn-danger btn-sm" onclick="deletePollFromLibrary('${p.id}')">Yes, delete</button>
+             <button class="btn btn-secondary btn-sm" onclick="cancelDeletePoll()">Cancel</button>`
+          : `<button class="btn btn-primary btn-sm" onclick="launchPollFromLibrary('${p.id}')">Launch</button>
+             <button class="btn btn-secondary btn-sm" onclick="editPollFromLibrary('${p.id}')">Edit</button>
+             <button class="btn btn-secondary btn-sm" onclick="duplicatePoll('${p.id}')">Duplicate</button>
+             <button class="btn btn-danger btn-sm" onclick="deletePollFromLibrary('${p.id}')">Delete</button>`
+        }
+      </div>
+    </div>`;
+  }).join('');
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Your polls</div><h1 style="font-size:26px;">My polls</h1></div>
+      <button class="link-btn" onclick="switchTrainerPin()">Switch PIN</button>
+    </div>
+    <div class="footer-actions" style="margin-bottom:18px;flex-wrap:wrap;">
+      <button class="btn btn-primary" onclick="createNewPoll()">+ New poll</button>
+    </div>
+    <div class="card">
+      ${polls.length ? cards : '<p>No saved polls yet &mdash; create your first one above. Polls are single-question checks: ask something, everyone votes once, you see the results live.</p>'}
+    </div>
+    <p class="small-muted center" style="margin-top:14px;">Want to switch back? <a href="#" onclick="event.preventDefault();goHostLibrary();" style="color:var(--marigold);">Go to My Quizzes</a></p>
+  `;
+}
+
+function renderPollSetup(){
+  const p = pollDraft;
+  const optionRows = p.options.map((o,i)=>`
+    <div class="option-row">
+      <input type="text" placeholder="Option ${i+1}" value="${escapeHtml(o)}" oninput="updatePollOptionSilent(${i}, this.value)">
+      ${p.options.length>2?`<button class="btn btn-secondary btn-sm" onclick="removePollOption(${i})">&times;</button>`:''}
+    </div>`).join('');
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Poll setup</div><h1 style="font-size:26px;">Build your poll</h1></div>
+      <button class="link-btn" onclick="goPollLibrary()">&larr; Back to my polls</button>
+    </div>
+    <div class="card">
+      <div class="field" style="margin-bottom:0;"><label>Poll name</label>
+        <input type="text" placeholder="e.g. Session feedback check" value="${escapeHtml(p.name||'')}" oninput="updatePollNameSilent(this.value)" onblur="persistPollDraftToLibrary()">
+      </div>
+    </div>
+    <div class="card">
+      <div class="field"><label>Question</label>
+        <textarea oninput="updatePollQuestionSilent(this.value)" onblur="persistPollDraftToLibrary()" placeholder="e.g. How useful was today's session?">${escapeHtml(p.question||'')}</textarea>
+      </div>
+      <div class="field"><label>Answer options (people pick one)</label>
+        ${optionRows}
+        ${p.options.length<6?`<button class="btn btn-secondary btn-sm" onclick="addPollOption()">+ Add option</button>`:''}
+      </div>
+    </div>
+    ${state.setupError ? `<p style="color:var(--coral);text-align:center;margin-bottom:10px;">${escapeHtml(state.setupError)}</p>` : ''}
+    <button class="btn btn-primary btn-block" style="padding:16px;font-size:16px;" onclick="persistPollDraftToLibrary();launchPollFromLibrary(pollDraft.id)">Launch poll &rarr;</button>
+  `;
+}
+
+function renderHostPollSession(){
+  const session = state.pollSession;
+  if(!session) return '<p>Loading session&hellip;</p>';
+  const top = `<div class="top-bar">
+      <div><div class="eyebrow">Session ${state.code}</div><h2>Poll controls</h2></div>
+      <button class="link-btn" onclick="backToPollLibraryFromSession()">End &amp; exit</button>
+    </div>`;
+
+  if(session.phase==='lobby'){
+    const chips = state.pollParticipants.map(pp=>`<span class="participant-chip">${escapeHtml(pp.name)}</span>`).join('') || '<p>Waiting for players to join&hellip;</p>';
+    return top + `
+      <div class="card center">
+        <div class="eyebrow">Share this code</div>
+        <div class="code-display">${state.code}</div>
+        <p>Participants go to this page and choose "Join"</p>
+      </div>
+      <div class="card">
+        <h3>Players joined (<span id="pollParticipantCount">${state.pollParticipants.length}</span>)</h3>
+        <div>${chips}</div>
+      </div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="startVoting()" ${state.pollParticipants.length===0?'disabled':''}>Open voting</button>
+      ${state.pollParticipants.length===0?'<p class="small-muted center" style="margin-top:8px;">Waiting for at least one player to join.</p>':''}
+    `;
+  }
+
+  if(session.phase==='voting'){
+    const optionsHtml = session.options.map((o,i)=>`<div class="option-btn" style="cursor:default;">${String.fromCharCode(65+i)}. ${escapeHtml(o)}</div>`).join('');
+    return top + `
+      <div class="stage">
+        <div class="q-progress">Live poll</div>
+        <div class="q-text">${escapeHtml(session.question)}</div>
+        <div class="option-grid">${optionsHtml}</div>
+        <div style="margin-top:20px;"><span class="status-badge"><span class="dot"></span> <span id="pollVotedCount">${Object.keys(state.pollVotes||{}).length}</span> / ${state.pollParticipants.length} voted</span></div>
+      </div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="closePoll()">Close poll &amp; show results</button>
+    `;
+  }
+
+  if(session.phase==='closed'){
+    return top + `
+      <div class="card center">
+        <div class="eyebrow">Results</div>
+        <h2>${escapeHtml(session.question)}</h2>
+      </div>
+      <div class="card">${renderPollResults(session)}</div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="backToPollLibraryFromSession()">Back to my polls</button>
+    `;
+  }
+  return '';
+}
+
+function renderParticipantPollSession(){
+  const session = state.pollSession;
+  if(!session) return '<p>Loading&hellip;</p>';
+  const top = `<div class="top-bar">
+      <div><div class="eyebrow">Session ${state.code}</div><h2>${escapeHtml(state.participantName)}</h2></div>
+      <button class="link-btn" onclick="newQuizReset()">Leave</button>
+    </div>`;
+
+  if(session.phase==='lobby'){
+    return top + `<div class="card center">
+      <h2>You're in!</h2>
+      <p>Waiting for the host to open voting&hellip;</p>
+      <div class="status-badge"><span class="dot"></span> <span id="pollParticipantCount">${state.pollParticipants.length}</span> players in the room</div>
+    </div>`;
+  }
+
+  if(session.phase==='voting'){
+    if(state.pollVoted){
+      return top + `<div class="stage">
+          <h2>Thanks for voting!</h2>
+          <p>Waiting for the host to close the poll and show results&hellip;</p>
+        </div>`;
+    }
+    const optionsHtml = session.options.map((o,i)=>`<button class="option-btn" onclick="submitPollVote(${i})">${String.fromCharCode(65+i)}. ${escapeHtml(o)}</button>`).join('');
+    return top + `<div class="stage">
+        <div class="q-progress">Cast your vote</div>
+        <div class="q-text">${escapeHtml(session.question)}</div>
+        <div class="option-grid">${optionsHtml}</div>
+      </div>`;
+  }
+
+  if(session.phase==='closed'){
+    return top + `<div class="card center">
+        <div class="eyebrow">Results</div>
+        <h2>${escapeHtml(session.question)}</h2>
+        ${state.myVoteIndex!==null && state.myVoteIndex!==undefined ? `<p class="small-muted">You voted: ${escapeHtml(session.options[state.myVoteIndex]||'')}</p>` : ''}
+      </div>
+      <div class="card">${renderPollResults(session)}</div>`;
+  }
+  return '';
+}
+
+function renderPollResults(session){
+  const options = session.options;
+  const votes = Object.values(state.pollVotes||{});
+  const counts = options.map((_,i)=> votes.filter(v=>v.optionIndex===i).length);
+  const total = counts.reduce((a,b)=>a+b,0);
+  const max = Math.max(1, ...counts);
+  const palette = ['var(--teal)','var(--marigold)','var(--coral)','#7C9CBF','#B98CCE','#8FBF6B'];
+  const numbersHtml = options.map((opt,i)=>{
+    const pct = total ? Math.round((counts[i]/total)*100) : 0;
+    return `<div class="leaderboard-row">
+        <div class="lb-name">${escapeHtml(opt)}</div>
+        <div class="lb-score">${counts[i]} vote${counts[i]===1?'':'s'} (${pct}%)</div>
+      </div>`;
+  }).join('');
+  const chartHtml = options.map((opt,i)=>{
+    const pct = total ? Math.round((counts[i]/total)*100) : 0;
+    const width = Math.round((counts[i]/max)*100);
+    return `<div class="leaderboard-row">
+        <div class="lb-name" style="flex:1.4;">${escapeHtml(opt)}</div>
+        <div class="lb-bar-track" style="flex:3;"><div class="lb-bar-fill" style="width:${width}%;background:${palette[i%palette.length]};"></div></div>
+        <div class="lb-score">${counts[i]} (${pct}%)</div>
+      </div>`;
+  }).join('');
+  return `
+    <div class="footer-actions" style="margin-bottom:14px;">
+      <button class="btn ${state.pollResultsView!=='numbers'?'btn-primary':'btn-secondary'} btn-sm" onclick="setPollResultsView('chart')">Bar chart</button>
+      <button class="btn ${state.pollResultsView==='numbers'?'btn-primary':'btn-secondary'} btn-sm" onclick="setPollResultsView('numbers')">Numerical summary</button>
+    </div>
+    <p class="small-muted">${total} response${total===1?'':'s'} total</p>
+    ${state.pollResultsView==='numbers' ? numbersHtml : chartHtml}
+  `;
+}
+
+function renderHostSetup(){
+  const s = draft.settings;
+  let formHtml = '';
+  if(state.showQForm){
+    const f = state.formDraft;
+    formHtml = `<div class="card">
+      <h3>${state.editingIndex!==null?'Edit question':'New question'} &mdash; ${f.type==='mcq'?'Multiple choice':'Fill in the blank'}</h3>
+      <div class="field"><label>Question text</label>
+        <textarea oninput="updateFormFieldSilent('text', this.value)">${escapeHtml(f.text)}</textarea>
+      </div>
+      ${f.type==='mcq' ? renderMcqForm(f) : renderFibForm(f)}
+      <div class="field" style="max-width:200px;"><label>Time limit</label>
+        <select onchange="updateFormField('timeLimit', this.value)">
+          ${[10,15,20,30,45,60,90].map(t=>`<option value="${t}" ${Number(f.timeLimit)===t?'selected':''}>${t} sec</option>`).join('')}
+        </select>
+      </div>
+      ${state.formError ? `<p style="color:var(--coral);margin-bottom:12px;">${escapeHtml(state.formError)}</p>` : ''}
+      <div class="footer-actions">
+        <button class="btn btn-primary" onclick="saveQuestion()">Save question</button>
+        <button class="btn btn-secondary" onclick="cancelForm()">Cancel</button>
+      </div>
+    </div>`;
+  }
+  const qItems = draft.questions.map((q,idx)=>`
+    <div class="qlist-item">
+      <div>
+        <span class="qtag">${q.type==='mcq'?'MCQ':'FILL BLANK'}</span>
+        <span class="qtext">${escapeHtml(q.text)}</span>
+        <div class="qmeta">${q.timeLimit}s &middot; Q${idx+1}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-shrink:0;">
+        ${state.confirmDeleteIndex===idx
+          ? `<span class="small-muted" style="align-self:center;">Delete this question?</span>
+             <button class="btn btn-danger btn-sm" onclick="deleteQuestion(${idx})">Yes, delete</button>
+             <button class="btn btn-secondary btn-sm" onclick="cancelDelete()">Cancel</button>`
+          : `<button class="btn btn-secondary btn-sm" onclick="editQuestion(${idx})">Edit</button>
+             <button class="btn btn-danger btn-sm" onclick="deleteQuestion(${idx})">Delete</button>`
+        }
+      </div>
+    </div>`).join('');
+
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Host setup</div><h1 style="font-size:26px;">Build your quiz</h1></div>
+      <button class="link-btn" onclick="goHostLibrary()">&larr; Back to my quizzes</button>
+    </div>
+    <div class="card">
+      <div class="field" style="margin-bottom:0;"><label>Quiz name</label>
+        <input type="text" placeholder="e.g. Onboarding Training Quiz" value="${escapeHtml(draft.name||'')}" oninput="updateQuizNameSilent(this.value)" onblur="persistDraftToLibrary()">
+      </div>
+    </div>
+    <div class="card">
+      <h3>Settings</h3>
+      <div class="settings-row">
+        <div class="field"><label>Scoring mode</label>
+          <select onchange="updateSetting('scoringMode', this.value)">
+            <option value="correct" ${s.scoringMode==='correct'?'selected':''}>Right / wrong (flat points)</option>
+            <option value="speed" ${s.scoringMode==='speed'?'selected':''}>Speed bonus (faster = more points)</option>
+          </select>
+        </div>
+        <div class="field"><label>Show scores</label>
+          <select onchange="updateSetting('revealMode', this.value)">
+            <option value="each" ${s.revealMode==='each'?'selected':''}>After every question</option>
+            <option value="end" ${s.revealMode==='end'?'selected':''}>Only at the end</option>
+          </select>
+        </div>
+        <div class="field"><label>Points per correct answer</label>
+          <select onchange="updateSetting('basePoints', this.value)">
+            ${[500,1000,2000].map(p=>`<option value="${p}" ${s.basePoints===p?'selected':''}>${p}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field"><label>Default time for new questions</label>
+          <select onchange="updateSetting('defaultTime', this.value)">
+            ${[10,15,20,30,45,60].map(t=>`<option value="${t}" ${s.defaultTime===t?'selected':''}>${t} sec</option>`).join('')}
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Questions (${draft.questions.length})</h3>
+      ${draft.questions.length? qItems : '<p>No questions yet &mdash; add your first one below.</p>'}
+      <div class="footer-actions">
+        <button class="btn btn-secondary" onclick="newQuestionForm('mcq')">+ Multiple choice</button>
+        <button class="btn btn-secondary" onclick="newQuestionForm('fib')">+ Fill in the blank</button>
+      </div>
+    </div>
+
+    ${formHtml}
+
+    ${state.setupError ? `<p style="color:var(--coral);text-align:center;margin-bottom:10px;">${escapeHtml(state.setupError)}</p>` : ''}
+    <button class="btn btn-primary btn-block" style="padding:16px;font-size:16px;" onclick="startSession()" ${draft.questions.length===0?'disabled':''}>Start session &rarr;</button>
+    <p class="small-muted center" style="margin-top:10px;">Participants will join using a 4-digit code generated when you start.</p>
+  `;
+}
+
+function renderMcqForm(f){
+  const opts = f.options.map((o,i)=>`
+    <div class="option-row">
+      <div class="radio-dot ${f.correctIndex===i?'checked':''}" onclick="setCorrectIndex(${i})" title="Mark as correct answer"></div>
+      <input type="text" placeholder="Option ${i+1}" value="${escapeHtml(o)}" oninput="updateOptionSilent(${i}, this.value)">
+      ${f.options.length>2?`<button class="btn btn-secondary btn-sm" onclick="removeOption(${i})">&times;</button>`:''}
+    </div>`).join('');
+  return `<div class="field"><label>Answer options &mdash; click the circle to mark the correct one</label>
+      ${opts}
+      ${f.options.length<4?`<button class="btn btn-secondary btn-sm" onclick="addOption()">+ Add option</button>`:''}
+    </div>`;
+}
+function renderFibForm(f){
+  return `<div class="field"><label>Accepted answers (comma-separated, not case sensitive)</label>
+      <input type="text" placeholder="e.g. paris, Paris, City of Light" value="${escapeHtml(f.acceptedAnswersRaw)}" oninput="updateFormFieldSilent('acceptedAnswersRaw', this.value)">
+    </div>`;
+}
+
+function renderHostSession(){
+  const quiz = state.quiz;
+  if(!quiz) return '<p>Loading session&hellip;</p>';
+  const top = `<div class="top-bar">
+      <div><div class="eyebrow">Session ${state.code}</div><h2>Host controls</h2></div>
+      <button class="link-btn" onclick="backToLibraryFromSession()">End &amp; exit</button>
+    </div>`;
+
+  if(quiz.phase==='lobby'){
+    const chips = state.participants.map(p=>`<span class="participant-chip">${escapeHtml(p.name)}</span>`).join('') || '<p>Waiting for players to join&hellip;</p>';
+    return top + `
+      <div class="card center">
+        <div class="eyebrow">Share this code</div>
+        <div class="code-display">${state.code}</div>
+        <p>Participants go to this page and choose "Join a quiz"</p>
+      </div>
+      <div class="card">
+        <h3>Players joined (<span id="participantCount">${state.participants.length}</span>)</h3>
+        <div>${chips}</div>
+      </div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="beginQuiz()" ${state.participants.length===0?'disabled':''}>Start quiz</button>
+      ${state.participants.length===0?'<p class="small-muted center" style="margin-top:8px;">Waiting for at least one player to join.</p>':''}
+    `;
+  }
+
+  if(quiz.phase==='question' || quiz.phase==='locked'){
+    const q = quiz.questions[quiz.currentIndex];
+    const optionsHtml = q.type==='mcq' ? `<div class="option-grid">${q.options.map((o,i)=>`
+        <div class="option-btn ${quiz.phase==='locked' && i===q.correctIndex?'correct':''}" style="cursor:default;">${String.fromCharCode(65+i)}. ${escapeHtml(o)}</div>`).join('')}</div>`
+      : `<p style="font-size:15px;">${quiz.phase==='locked' ? 'Accepted answer(s): '+escapeHtml(q.acceptedAnswers.join(', ')) : 'Players are typing their answer&hellip;'}</p>`;
+    return top + `
+      <div class="stage">
+        <div class="q-progress">Question ${quiz.currentIndex+1} of ${quiz.questions.length}</div>
+        <div class="q-text">${escapeHtml(q.text)}</div>
+        ${quiz.phase==='question'?`<div class="ring-wrap">${ringSvg()}</div>`:''}
+        ${optionsHtml}
+        <div style="margin-top:20px;"><span class="status-badge"><span class="dot"></span> <span id="answeredCount">${answeredCountForCurrent()}</span> / ${state.participants.length} answered</span></div>
+      </div>
+      <div class="footer-actions center" style="justify-content:center;">
+        ${quiz.phase==='question'
+          ? `<button class="btn btn-secondary" onclick="lockAnswers()">Lock answers now</button>`
+          : (quiz.settings.revealMode==='each'
+              ? `<button class="btn btn-primary" onclick="showReveal()">Show scores</button>`
+              : `<button class="btn btn-primary" onclick="nextQuestion()">${quiz.currentIndex+1>=quiz.questions.length?'Finish quiz':'Next question'}</button>`)
+        }
+      </div>
+    `;
+  }
+
+  if(quiz.phase==='reveal'){
+    return top + `
+      <div class="card">
+        <h3>Standings after question ${quiz.currentIndex+1}</h3>
+        ${renderLeaderboardList(state.leaderboard)}
+      </div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="nextQuestion()">${quiz.currentIndex+1>=quiz.questions.length?'Finish quiz':'Next question'}</button>
+    `;
+  }
+
+  if(quiz.phase==='final'){
+    return top + `
+      <div class="confetti-container" id="confettiHost"></div>
+      <div class="card center">
+        ${trophySvg()}
+        <div class="eyebrow">Final results</div>
+        <h2>Great work, everyone!</h2>
+      </div>
+      <div class="card">${renderLeaderboardList(state.leaderboard, true)}</div>
+      <button class="btn btn-primary btn-block" style="padding:16px;" onclick="backToLibraryFromSession()">Back to my quizzes</button>
+    `;
+  }
+  return '';
+}
+
+function renderLeaderboardList(list, isFinal){
+  if(!list || list.length===0) return '<p>No scores yet.</p>';
+  const max = Math.max(1, ...list.map(l=>l.score));
+  const medal = ['&#127942;','&#129352;','&#129353;']; // trophy, silver medal, bronze medal
+  const podiumClass = ['podium-gold','podium-silver','podium-bronze'];
+  return list.map((l,i)=>{
+    const isTop3 = isFinal && i<3;
+    const rankMark = isTop3 ? `<span class="medal-icon">${medal[i]}</span>` : `#${i+1}`;
+    return `
+    <div class="leaderboard-row ${l.id===state.participantId?'you-row':''} ${isTop3?podiumClass[i]:''}">
+      <div class="rank ${i===0?'gold':''}">${rankMark}</div>
+      <div class="lb-name">${escapeHtml(l.name)}${l.id===state.participantId?' (you)':''}</div>
+      <div class="lb-bar-track"><div class="lb-bar-fill" style="width:${Math.round((l.score/max)*100)}%;"></div></div>
+      <div class="lb-score">${l.score}</div>
+    </div>`;
+  }).join('');
+}
+
+function ringSvg(){
+  const circumference = 2*Math.PI*66;
+  return `<svg width="150" height="150" viewBox="0 0 150 150">
+      <circle cx="75" cy="75" r="66" fill="none" stroke="var(--border)" stroke-width="10"/>
+      <circle id="ringProgress" cx="75" cy="75" r="66" fill="none" stroke="var(--teal)" stroke-width="10"
+        stroke-dasharray="${circumference}" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 75 75)"/>
+    </svg><div class="ring-label" id="ringLabel">--</div>`;
+}
+
+function heroSvg(){
+  return `<svg class="hero-graphic" width="190" height="150" viewBox="0 0 190 150" xmlns="http://www.w3.org/2000/svg">
+    <rect x="25" y="12" width="140" height="104" rx="18" fill="var(--panel)" stroke="var(--border)" stroke-width="2"/>
+    <circle cx="75" cy="64" r="34" fill="none" stroke="var(--border)" stroke-width="9"/>
+    <circle cx="75" cy="64" r="34" fill="none" stroke="var(--teal)" stroke-width="9" stroke-linecap="round"
+      stroke-dasharray="140 214" transform="rotate(-90 75 64)"/>
+    <text x="75" y="71" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="22" font-weight="600" fill="var(--chalk)">12</text>
+    <circle cx="134" cy="34" r="17" fill="var(--marigold)"/>
+    <path d="M126 34l5.5 5.5 10-11" fill="none" stroke="#1A1300" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="18" cy="128" r="4" fill="var(--coral)"/>
+    <circle cx="158" cy="126" r="3" fill="var(--teal)"/>
+    <circle cx="176" cy="96" r="3.5" fill="var(--marigold)"/>
+    <circle cx="8" cy="68" r="3" fill="var(--marigold)"/>
+    <circle cx="170" cy="46" r="2.5" fill="var(--coral)"/>
+  </svg>`;
+}
+
+function trophySvg(){
+  return `<svg class="trophy-graphic" width="118" height="118" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="60" cy="60" r="54" fill="var(--panel-2)"/>
+    <path d="M40 30h40v17a20 20 0 0 1-40 0V30z" fill="var(--marigold)"/>
+    <path d="M40 34h-11a11 11 0 0 0 11 15" fill="none" stroke="var(--marigold)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M80 34h11a11 11 0 0 1-11 15" fill="none" stroke="var(--marigold)" stroke-width="4" stroke-linecap="round"/>
+    <rect x="54" y="65" width="12" height="15" fill="var(--marigold)"/>
+    <rect x="43" y="80" width="34" height="9" rx="2.5" fill="var(--marigold)"/>
+    <g stroke="var(--teal)" stroke-width="3" stroke-linecap="round">
+      <path d="M20 24l7 7M100 24l-7 7M60 10v9"/>
+    </g>
+    <g fill="var(--coral)">
+      <circle cx="18" cy="72" r="3"/>
+      <circle cx="102" cy="68" r="2.5"/>
+      <circle cx="92" cy="98" r="2.2"/>
+    </g>
+  </svg>`;
+}
+
+function spawnConfetti(containerId){
+  const el = document.getElementById(containerId);
+  if(!el) return;
+  const colors = ['var(--marigold)','var(--teal)','var(--coral)','var(--chalk)'];
+  let html = '';
+  for(let i=0;i<28;i++){
+    const left = (Math.random()*100).toFixed(1);
+    const delay = (Math.random()*0.35).toFixed(2);
+    const duration = (1.5+Math.random()*1.0).toFixed(2);
+    const color = colors[i % colors.length];
+    const rot = Math.floor(Math.random()*360);
+    html += `<span class="confetti-piece" style="left:${left}%;background:${color};animation-delay:${delay}s;animation-duration:${duration}s;transform:rotate(${rot}deg);"></span>`;
+  }
+  el.innerHTML = html;
+}
+
+function renderJoin(){
+  return `
+    <div class="top-bar">
+      <div><div class="eyebrow">Join</div><h1 style="font-size:26px;">Enter the session code</h1></div>
+      <button class="link-btn" onclick="newQuizReset()">&larr; Back home</button>
+    </div>
+    <div class="card" style="max-width:420px;margin:0 auto;">
+      <div class="field"><label>Session code</label>
+        <input type="text" maxlength="4" inputmode="numeric" placeholder="1234" value="${escapeHtml(state.joinCodeInput)}" oninput="state.joinCodeInput=this.value">
+      </div>
+      <div class="field"><label>Your name</label>
+        <input type="text" placeholder="e.g. Priya" value="${escapeHtml(state.joinNameInput)}" oninput="state.joinNameInput=this.value">
+      </div>
+      ${state.errorMsg?`<p style="color:var(--coral);">${escapeHtml(state.errorMsg)}</p>`:''}
+      <button class="btn btn-primary btn-block" onclick="joinSession()">Join</button>
+    </div>
+  `;
+}
+
+function renderParticipantSession(){
+  const quiz = state.quiz;
+  if(!quiz) return '<p>Loading&hellip;</p>';
+  const top = `<div class="top-bar">
+      <div><div class="eyebrow">Session ${state.code}</div><h2>${escapeHtml(state.participantName)}</h2></div>
+      <button class="link-btn" onclick="newQuizReset()">Leave</button>
+    </div>`;
+
+  if(quiz.phase==='lobby'){
+    return top + `<div class="card center">
+      <h2>You're in!</h2>
+      <p>Waiting for the host to start the quiz&hellip;</p>
+      <div class="status-badge"><span class="dot"></span> <span id="participantCount">${state.participants.length}</span> players in the room</div>
+    </div>`;
+  }
+
+  if(quiz.phase==='question' || quiz.phase==='locked'){
+    const q = quiz.questions[quiz.currentIndex];
+    if(state.submitted || quiz.phase==='locked'){
+      let body;
+      if(state.submitted){
+        body = `<div class="result-banner ${state.lastResult.isCorrect?'ok':'no'}">${state.lastResult.isCorrect?'Correct!':'Not quite'}</div>
+          <p>${state.lastResult.points>0? '+'+state.lastResult.points+' points' : 'No points this round'}</p>`;
+      } else {
+        body = `<h2>Time's up</h2><p>No answer was recorded for you this round.</p>`;
+      }
+      return top + `<div class="stage">
+          <div class="q-progress">Question ${quiz.currentIndex+1} of ${quiz.questions.length}</div>
+          ${body}
+          <p class="small-muted">Waiting for the host to continue&hellip;</p>
+        </div>`;
+    }
+    const remaining = getRemaining(quiz);
+    const optionsHtml = q.type==='mcq'
+      ? `<div class="option-grid">${q.options.map((o,i)=>`<button class="option-btn" onclick="submitAnswer(${i})" ${remaining<=0?'disabled':''}>${String.fromCharCode(65+i)}. ${escapeHtml(o)}</button>`).join('')}</div>`
+      : `<div class="fib-row">
+          <input type="text" id="fibInput" placeholder="Type your answer" ${remaining<=0?'disabled':''}>
+          <button class="btn btn-primary" onclick="submitAnswer(document.getElementById('fibInput').value)" ${remaining<=0?'disabled':''}>Submit</button>
+        </div>`;
+    return top + `<div class="stage">
+        <div class="q-progress">Question ${quiz.currentIndex+1} of ${quiz.questions.length}</div>
+        <div class="q-text">${escapeHtml(q.text)}</div>
+        <div class="ring-wrap">${ringSvg()}</div>
+        ${optionsHtml}
+      </div>`;
+  }
+
+  if(quiz.phase==='reveal'){
+    const mine = state.leaderboard.find(l=>l.id===state.participantId);
+    return top + `<div class="card center">
+        <div class="eyebrow">Your score so far</div>
+        <h1 style="font-size:44px;">${mine?mine.score:0}</h1>
+      </div>
+      <div class="card"><h3>Standings</h3>${renderLeaderboardList(state.leaderboard)}</div>
+      <p class="small-muted center">Waiting for the host to continue&hellip;</p>`;
+  }
+
+  if(quiz.phase==='final'){
+    const mine = state.leaderboard.find(l=>l.id===state.participantId);
+    const rank = state.leaderboard.findIndex(l=>l.id===state.participantId)+1;
+    return top + `
+      <div class="confetti-container" id="confettiParticipant"></div>
+      <div class="card center">
+        ${trophySvg()}
+        <div class="eyebrow">Final results</div>
+        <h1>You finished #${rank||'-'}</h1>
+        <p>Final score: ${mine?mine.score:0} points</p>
+      </div>
+      <div class="card">${renderLeaderboardList(state.leaderboard, true)}</div>`;
+  }
+  return '';
+}
+
+function escapeHtml(str){
+  return String(str==null?'':str).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+init();
+</script>
+<p style="text-align:center;padding:12px;font:14px system-ui,sans-serif"><a href="https://ckhor94-hub.github.io/maths-games/math-rush/privacy/">Privacy statement</a></p>
+</body>
+</html>

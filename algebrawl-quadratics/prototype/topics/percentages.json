@@ -1,0 +1,309 @@
+{
+  "slug": "percentages",
+  "title": "Percentages",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 15,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pct-01",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is 50% of 80?",
+      "latex": "50\\% \\text{ of } 80",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "160"
+      ],
+      "correctIndex": 1,
+      "explanation": "50% is one half. Half of 80 is 40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-02",
+      "difficulty": "easy",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is 10% of 250?",
+      "latex": "10\\% \\text{ of } 250",
+      "explanation": "10% means divide by 10. 250 ÷ 10 = 25.",
+      "estimatedSeconds": 60,
+      "acceptedAnswers": [
+        "25"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-03",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 25% as a fraction in simplest form.",
+      "latex": "25\\%",
+      "options": [
+        "\\frac{25}{10}",
+        "\\frac{1}{25}",
+        "\\frac{2}{5}",
+        "\\frac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "25/100 simplifies to 1/4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-04",
+      "difficulty": "easy",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is 20% of 60?",
+      "latex": "20\\% \\text{ of } 60",
+      "explanation": "10% of 60 is 6, so 20% is double: 12.",
+      "estimatedSeconds": 60,
+      "acceptedAnswers": [
+        "12"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-05",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.35 as a percentage.",
+      "latex": "0.35",
+      "options": [
+        "0.35\\%",
+        "3.5\\%",
+        "35\\%",
+        "350\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply by 100: 0.35 × 100 = 35%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-06",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is 75% of 40?",
+      "latex": "75\\% \\text{ of } 40",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "75% is 3/4. Three quarters of 40 is 30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-07",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $80 jacket is 25% off. What is the sale price?",
+      "latex": "\\$80,\\ 25\\% \\text{ off}",
+      "options": [
+        "\\$20",
+        "\\$55",
+        "\\$60",
+        "\\$75"
+      ],
+      "correctIndex": 2,
+      "explanation": "25% of 80 is 20, so sale price is 80 − 20 = $60.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-08",
+      "difficulty": "medium",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Increase 60 by 15%.",
+      "latex": "60 \\text{ increased by } 15\\%",
+      "explanation": "15% of 60 is 9, so 60 + 9 = 69.",
+      "estimatedSeconds": 60,
+      "acceptedAnswers": [
+        "69"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-09",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What percentage is 18 out of 60?",
+      "latex": "\\frac{18}{60}",
+      "options": [
+        "18\\%",
+        "25\\%",
+        "30\\%",
+        "42\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "18/60 = 0.3 = 30%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-10",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A price rises from $50 to $65. What is the percentage increase?",
+      "latex": "\\$50 \\to \\$65",
+      "options": [
+        "15\\%",
+        "23\\%",
+        "30\\%",
+        "65\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Increase is 15. 15/50 = 0.3 = 30%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-11",
+      "difficulty": "medium",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is 35% of 200?",
+      "latex": "35\\% \\text{ of } 200",
+      "explanation": "10% is 20, 30% is 60, 5% is 10, total 70.",
+      "estimatedSeconds": 60,
+      "acceptedAnswers": [
+        "70"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-12",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Decrease 120 by 10%. What is the answer?",
+      "latex": "120 \\text{ decreased by } 10\\%",
+      "options": [
+        "110",
+        "108",
+        "12",
+        "132"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% of 120 is 12, so 120 − 12 = 108.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-13",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After a 20% discount, a bike costs $240. What was the original price?",
+      "latex": "80\\% \\text{ of original} = \\$240",
+      "options": [
+        "\\$288",
+        "\\$260",
+        "\\$300",
+        "\\$192"
+      ],
+      "correctIndex": 2,
+      "explanation": "240 is 80% of original, so original = 240 ÷ 0.8 = $300.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-14",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A value increases by 10%, then decreases by 10%. If the starting value is 100, what is the final value?",
+      "latex": "100 \\to +10\\% \\to -10\\%",
+      "options": [
+        "100",
+        "99",
+        "101",
+        "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "100 → 110 → 99. The 10% decrease is taken from 110.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-15",
+      "difficulty": "hard",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is 12.5% of 96?",
+      "latex": "12.5\\% \\text{ of } 96",
+      "explanation": "12.5% is 1/8. 96 ÷ 8 = 12.",
+      "estimatedSeconds": 90,
+      "acceptedAnswers": [
+        "12"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-16",
+      "difficulty": "hard",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simple interest: $500 at 4% per year for 3 years. Interest earned?",
+      "latex": "I = 500 \\times 0.04 \\times 3",
+      "explanation": "Interest each year is $20, for 3 years $60.",
+      "estimatedSeconds": 90,
+      "acceptedAnswers": [
+        "60",
+        "$60"
+      ],
+      "placeholder": "Type your answer"
+    },
+    {
+      "id": "pct-17",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A population grows from 800 to 920. What is the percentage increase?",
+      "latex": "800 \\to 920",
+      "options": [
+        "12\\%",
+        "15\\%",
+        "20\\%",
+        "120\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Increase 120. 120/800 = 0.15 = 15%.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-18",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "GST is 10%. A price including GST is $55. What was the price before GST?",
+      "latex": "110\\% \\text{ of original} = \\$55",
+      "options": [
+        "\\$49.50",
+        "\\$50",
+        "\\$45",
+        "\\$60.50"
+      ],
+      "correctIndex": 1,
+      "explanation": "55 ÷ 1.1 = $50 before GST.",
+      "estimatedSeconds": 90
+    }
+  ]
+}

@@ -4,10 +4,10 @@ Reader: Muse / ChatGPT / Claude with GitHub access. Human owner: Calvin Khor, ma
 
 ## System
 
-- Repo: `ckhor94-hub/math-rush`, branch `main`.
+- Repo: `ckhor94-hub/maths-games`, branch `main` (all games are folders in this repo).
 - Teacher page: root `index.html` in `ckhor94-hub/maths-games`, live at https://ckhor94-hub.github.io/maths-games/
 - Data: root `manifest.json` in `ckhor94-hub/maths-games`. The page renders games/topics from this file; embedded fallback copy inside `index.html` is only for fetch failure.
-- Working original game: everything outside `prototype/`. NEVER modify it.
+- Working original game: everything in a game's folder outside its `prototype/`. NEVER modify it.
 - Calvin uses this page: find game + topic, tap Copy link, paste for students. Play demo opens the student link.
 
 ## Manifest schema
@@ -26,7 +26,7 @@ Reader: Muse / ChatGPT / Claude with GitHub access. Human owner: Calvin Khor, ma
       "title": "Percentages",
       "yearLevel": 7,
       "difficulties": ["auto", "easy", "medium", "hard"],
-      "studentUrlTemplate": "https://ckhor94-hub.github.io/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
       "status": "sample-awaiting-teacher-approval"
     }
   ]
@@ -54,7 +54,7 @@ Rules:
    - `GET https://ckhor94-hub.github.io/maths-games/` → 200, new topic row visible with Play demo + Copy link.
    - `GET https://ckhor94-hub.github.io/maths-games/manifest.json` → 200, new entry present.
    - Open the student link from the row; confirm correct topic title (not a fallback), Start works.
-   - Confirm original game still loads: `https://ckhor94-hub.github.io/math-rush/`
+   - Confirm original game still loads: `https://ckhor94-hub.github.io/maths-games/math-rush/`
 7. Return to Calvin: teacher link https://ckhor94-hub.github.io/maths-games/ and the direct student link(s).
 
 ## Never
@@ -65,7 +65,7 @@ Rules:
 - Never push unapproved questions as `approved`.
 
 ## Session code box + teacher boards
-- Teacher page has a session-code input at the top. When a valid code (letters/numbers/`-`/`_`) is typed, every Play demo / Copy link student URL automatically gets `&session=<code>` appended (other games ignore it), custom-topic rows for Algebrawl, Math Rush, Playgrounds, LLL Algebra and Broken Calculators show a **Teacher board** button linking to that game's board with the code included (Algebrawl: https://ckhor94-hub.github.io/algebrawl-quadratics/prototype/board/?session=<code>; Math Rush: https://ckhor94-hub.github.io/math-rush/prototype/real/board/?session=<code>; Playgrounds: https://ckhor94-hub.github.io/playgrounds/prototype/board/?session=<code>; LLL Algebra: https://ckhor94-hub.github.io/lll-algebra/prototype/board/?session=<code>; Broken Calculators: https://ckhor94-hub.github.io/broken-calculators/prototype/board/?session=<code>). Default/original rows have no board (no tracker), and the code persists in teacher-page localStorage (`teacher_session_code`). Blank code = normal links, no tracking, no board button.
+- Teacher page has a session-code input at the top. When a valid code (letters/numbers/`-`/`_`) is typed, every Play demo / Copy link student URL automatically gets `&session=<code>` appended (other games ignore it), custom-topic rows for Algebrawl, Math Rush, Playgrounds, LLL Algebra and Broken Calculators show a **Teacher board** button linking to that game's board with the code included (Algebrawl: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code>; Math Rush: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=<code>; Playgrounds: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=<code>; LLL Algebra: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=<code>; Broken Calculators: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code>). Default/original rows have no board (no tracker), and the code persists in teacher-page localStorage (`teacher_session_code`). Blank code = normal links, no tracking, no board button.
 - Do not remove this when updating the manifest/fallback. Board/tracker details: each game's HOW-TO-CHANGE-TOPIC.md (Live session tracking section). Firebase test-mode rules expire 7 January 2027.
 
 ## Plain teacher wording (9 Dec 2026)

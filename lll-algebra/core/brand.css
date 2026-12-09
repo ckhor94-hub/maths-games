@@ -1,0 +1,1762 @@
+/* ============================================================
+   LLL Algebra — brand styles
+   Own visual direction (not copied from lll-chem): a chalkboard/
+   chalk-dust theme with a pixel-art equation card. The signature
+   element is the chalk-erase step progress: one dot per move,
+   filled as each step is solved.
+   Variable *names* match the org's shared/theme.js contract.
+   ============================================================ */
+:root {
+  --bg: #f6f3ee;
+  --surface: #ffffff;
+  --ink: #1c2027;
+  --muted: #6b6459;
+  --border: #e3ddd0;
+  --accent: #b5461c;       /* chalk-rust — the "active/selected" color */
+  --accent-tint: #f4e3d8;
+  --correct: #3f7a5c;      /* chalk-green — correct */
+  --correct-tint: #e2efe8;
+  --wrong: #b5461c;
+  --on-accent: #ffffff;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --display: "Space Grotesk", -apple-system, "Segoe UI", "Noto Sans JP", sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+          "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans KR", "Microsoft YaHei", sans-serif;
+  --logo-invert: 0;
+  --buddy-line: #2C2C2A;   /* chalk buddy outline */
+  --graph-line2: #2f6d9e;  /* chalk-blue — second line on the Systems graph (line 1 uses --accent) */
+  --graph-grid: #ece6da;
+}
+
+:root[data-theme="dark"] {
+  --bg: #14181d;
+  --surface: #1c2128;
+  --ink: #eee9df;
+  --muted: #8d9199;
+  --border: #2b313a;
+  --accent: #e2a06b;       /* warm chalk-gold on dark */
+  --accent-tint: #35281d;
+  --correct: #7fc9a3;
+  --correct-tint: #1c2e26;
+  --wrong: #e2a06b;
+  --on-accent: #14181d;
+  --logo-invert: 1;
+  --buddy-line: #9aa0a8;   /* lighter outline so the buddy doesn't melt into the dark background */
+  --graph-line2: #7fb4e2;
+  --graph-grid: #262c34;
+  color-scheme: dark;   /* native scrollbars / form controls follow the dark theme */
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 18px; padding-top: max(14px, env(safe-area-inset-top));
+  border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 10px; background: none; border: none; padding: 4px 6px; margin: -4px -6px; font: inherit; color: inherit; cursor: pointer; border-radius: 10px; }
+.brand:hover .brand-name { text-decoration: underline; }
+.brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.brand-logo img { height: 24px; width: auto; display: block; filter: invert(var(--logo-invert, 0)); }
+.brand-name { font-family: var(--display); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+.topbar-controls { display: flex; align-items: center; gap: 8px; }
+
+.theme-btn {
+  width: 36px; height: 36px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; color: var(--muted);
+  border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+}
+.theme-btn:hover { color: var(--ink); background: var(--accent-tint); }
+.theme-btn .moon { display: none; }
+:root[data-theme="dark"] .theme-btn .sun { display: none; }
+:root[data-theme="dark"] .theme-btn .moon { display: block; }
+
+.trophy-btn {
+  width: 36px; height: 36px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; font-size: 17px;
+  border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+}
+.trophy-btn:hover { background: var(--accent-tint); }
+/* "New unlock" dot: on while there's an achievement the player hasn't seen in the panel yet */
+.trophy-btn { position: relative; }
+.trophy-dot:not([hidden]) {
+  position: absolute; top: -3px; right: -3px;
+  display: block; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--bg);
+  animation: trophyDotPop .3s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes trophyDotPop { from { transform: scale(0); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .trophy-dot { animation: none !important; }
+}
+
+/* Narrow phones (~344px): 4 controls + brand don't fit on one row, so compact the bar.
+   The logo already carries the Live Laugh Love wordmark, so the text name can go. */
+@media (max-width: 420px) {
+  .topbar { padding-left: 12px; padding-right: 12px; gap: 8px; }
+  .brand-name { display: none; }
+  .topbar-controls { gap: 6px; }
+  .theme-btn, .trophy-btn, .howto-btn { width: 32px; height: 32px; }
+}
+
+/* ---------- How-to-play button ---------- */
+.howto-btn {
+  width: 36px; height: 36px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; font-size: 16px; color: var(--muted);
+  border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+}
+.howto-btn:hover { color: var(--ink); background: var(--accent-tint); }
+
+/* ---------- Game stage ---------- */
+.stage {
+  flex: 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 28px; padding: 32px 20px; max-width: 640px; margin: 0 auto; width: 100%;
+}
+
+.hud { display: flex; gap: 18px; font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.hud strong { color: var(--ink); }
+
+/* ---------- Today's Challenge card ---------- */
+.daily-card {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; max-width: 360px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px 18px;
+  cursor: pointer; text-align: left;
+  transition: border-color .15s ease, background .15s ease;
+}
+.daily-card:hover { border-color: var(--accent); }
+.daily-card.completed {
+  background: var(--correct-tint); border-color: var(--correct);
+  cursor: default;
+}
+.daily-card-icon { font-size: 22px; }
+.daily-card-title {
+  font-family: var(--sans); font-weight: 700; font-size: 14px; color: var(--ink);
+}
+.daily-card-status {
+  font-family: var(--mono); font-size: 12px; color: var(--muted);
+  margin-top: 2px;
+}
+.daily-card.completed .daily-card-status { color: var(--correct); }
+/* Mixed Review before 10 levels are cleared */
+.daily-card.locked { opacity: .6; cursor: default; }
+.daily-card.locked:hover { border-color: var(--border); }
+
+/* ---------- Achievement toast (bottom-right, slide up) ---------- */
+.achievement-toast {
+  position: fixed;
+  bottom: 20px; right: 20px;
+  display: flex; align-items: center; gap: 10px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px 18px;
+  font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--ink);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  transform: translateY(120%);
+  opacity: 0;
+  z-index: 700;
+  transition: transform .35s cubic-bezier(.34,1.56,.64,1), opacity .35s ease;
+  pointer-events: none;
+}
+.achievement-toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+.achievement-toast-icon { font-size: 20px; }
+
+/* ---------- Achievements modal ---------- */
+.achievements-modal {
+  position: fixed; inset: 0;
+  z-index: 800;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s ease;
+}
+.achievements-modal.show { opacity: 1; pointer-events: auto; }
+.achievements-modal-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+.achievements-modal-card {
+  position: relative;
+  width: min(420px, 90vw);
+  max-height: 80vh;
+  overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 24px;
+  transform: scale(0.95);
+  transition: transform .2s ease;
+}
+.achievements-modal.show .achievements-modal-card { transform: scale(1); }
+.achievements-modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 16px;
+}
+.achievements-modal-header h2 {
+  font-family: var(--display); font-size: 18px; margin: 0; color: var(--ink);
+}
+.achievements-total {
+  margin-left: 8px;
+  font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--muted);
+}
+.achievements-close-btn {
+  background: none; border: none; font-size: 18px; color: var(--muted); cursor: pointer;
+}
+.achievements-list { display: flex; flex-direction: column; gap: 18px; }
+/* Sections: General / Mixed Review / one per topic, each with an "n / m" count */
+.achievement-group { display: flex; flex-direction: column; gap: 8px; }
+.achievement-group-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.achievement-group-name { font-family: var(--sans); font-size: 13px; font-weight: 700; color: var(--ink); }
+.achievement-group-count { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.achievement-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px; border-radius: 12px; border: 1px solid var(--border);
+}
+.achievement-item.unlocked { background: var(--correct-tint); border-color: var(--correct); }
+.achievement-item.locked { opacity: 0.55; }
+.achievement-item-icon { font-size: 20px; }
+.achievement-item-name { font-family: var(--sans); font-weight: 700; font-size: 14px; color: var(--ink); }
+.achievement-item-desc { font-family: var(--sans); font-size: 12px; color: var(--muted); }
+.achievement-item-progress { margin-top: 3px; font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--accent); }
+/* Marks achievements unlocked since the panel was last opened */
+.achievement-new-tag {
+  margin-left: 6px; padding: 1px 6px; vertical-align: 1px;
+  font-family: var(--sans); font-size: 10px; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--on-accent); background: var(--accent); border-radius: 6px;
+}
+
+/* ---------- Equation display ---------- */
+.equation-card {
+  width: 100%;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 28px 24px; text-align: center;
+}
+.equation {
+  font-family: var(--mono); font-size: clamp(26px, 6vw, 38px); font-weight: 600;
+  letter-spacing: -0.01em; margin: 0;
+  white-space: pre-line;          /* systems: "x + y = 7\nx - y = 1" shows as two lines */
+  transition: opacity .22s ease, filter .22s ease, transform .22s ease;
+}
+.equation.updating {
+  opacity: 0;
+  filter: blur(3px);
+  transform: scale(0.97);
+}
+.equation .op-highlight { color: var(--accent); }
+
+/* ---------- Pixel-art equation card treatment ---------- */
+.pixel-card {
+  border-radius: 0;
+  border: 4px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--accent);
+  clip-path: polygon(
+    0 8px, 8px 8px, 8px 0,
+    calc(100% - 8px) 0, calc(100% - 8px) 8px, 100% 8px,
+    100% calc(100% - 8px), calc(100% - 8px) calc(100% - 8px), calc(100% - 8px) 100%,
+    8px 100%, 8px calc(100% - 8px), 0 calc(100% - 8px)
+  );
+}
+
+/* Equations stay on one line and shrink only when they wouldn't fit.
+   Press Start 2P is fixed-width (1em per character), so the card's width ÷ the longest
+   line's length (--eq-len, set in index.html) is the biggest size that fits. Short
+   equations keep the normal size. Not on the intro's "x = ?" card, which sizes to its text. */
+.equation-card.pixel-card:not(.intro-welcome-card) { container-type: inline-size; }
+.pixel-card .equation {
+  font-family: "Press Start 2P", var(--mono);
+  font-size: min(clamp(15px, 3.6vw, 24px), calc(100cqi / (var(--eq-len, 1) + 0.5)));
+  line-height: 1.8;
+  letter-spacing: 0;
+  white-space: pre;               /* never wraps inside an equation; "\n" still splits Systems lines */
+}
+/* Systems: reserve two lines so the card doesn't shrink between steps;
+   one-line steps (e.g. "3x = 12") sit in the middle. */
+.pixel-card.system-card .equation {
+  min-height: 3.6em;              /* 2 lines × line-height 1.8 */
+  display: block;                 /* not grid: grid put each ² / √ / coloured number on a row of its own */
+  align-content: center;          /* Chrome 123+, Firefox 125+, Safari 17.4+; older ones just sit at the top */
+}
+
+/* ---------- Floating background symbols ---------- */
+.floating-symbols-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.floating-symbol {
+  position: absolute;
+  font-family: "Press Start 2P", var(--mono);
+  color: var(--muted);
+  opacity: 0.16;
+  animation-name: symbolFloat;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  transition: opacity 1s ease;
+}
+.floating-symbol.fading {
+  opacity: 0 !important;
+}
+@keyframes symbolFloat {
+  0%   { transform: translate(0, 0); }
+  25%  { transform: translate(var(--p1x), var(--p1y)); }
+  50%  { transform: translate(var(--p2x), var(--p2y)); }
+  75%  { transform: translate(var(--p3x), var(--p3y)); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ---------- Signature: chalk-erase step progress ---------- */
+.step-progress {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.step-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: transparent;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.step-dot.filled {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: scale(1.15);
+}
+.step-dot.solved {
+  background: var(--correct);
+  border-color: var(--correct);
+}
+
+.pixel-card.solved {
+  border-color: var(--correct);
+  box-shadow: 6px 6px 0 var(--correct);
+  animation: pixelSolvePulse .3s ease;
+}
+.pixel-card.solved .equation {
+  color: var(--correct);
+}
+@keyframes pixelSolvePulse {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@keyframes chalkWobble {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+.equation.wrong-shake { animation: chalkWobble .35s ease; }
+
+.chalk-dust-piece {
+  position: fixed;
+  width: 4px; height: 4px;
+  background: var(--muted);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.9;
+  z-index: 999;
+  animation: chalkDustFall linear forwards;
+}
+@keyframes chalkDustFall {
+  0%   { transform: translate(0, 0) scale(1); opacity: 0.9; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0.4); opacity: 0; }
+}
+
+/* ---------- Operation choice buttons ---------- */
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.choice-btn {
+  font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--ink);
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px;
+  padding: 14px 12px; min-height: 52px; cursor: pointer;
+  transition: border-color .15s ease, background .15s ease, transform .1s ease;
+}
+.choice-btn:hover { border-color: var(--accent); }
+.choice-btn:active { transform: scale(.97); }
+.choice-btn.correct { border-color: var(--correct); background: var(--correct-tint); color: var(--correct); }
+.choice-btn.wrong { border-color: var(--wrong); background: var(--accent-tint); color: var(--wrong); }
+.choice-btn:disabled { cursor: default; }
+/* "Show me" replay: every option dims and can't be tapped, then the correct one pulses
+   (same pulse as the tutorial demo) and turns green. Keyed off the banner, so no extra class is needed. */
+#screenPlay:has(#replayBanner:not([hidden])) .choice-btn { pointer-events: none; }
+#screenPlay:has(#replayBanner:not([hidden])) .choice-btn:not(.correct):not(.intro-demo-tap) { opacity: .4; }
+.choices .choice-btn.intro-demo-tap { border-color: var(--accent); transform: scale(.97); }
+/* Emptied at the end of a replay, so it shouldn't take a gap in the screen's column */
+.choices:empty { display: none; }
+/* Narrow phones (~344px): each button is only ~147px wide, so "× 5 both sides" at 15px
+   wrapped onto two lines. A slightly smaller font and less side padding keep it on one. */
+@media (max-width: 420px) {
+  .choices { gap: 8px; }
+  .choice-btn { font-size: 13px; padding: 12px 6px; }
+  /* Long options (17–18 characters, e.g. the quadratic formula "x = (-11 ± √361)/2") would
+     wrap at 13px, so they drop to 12px. The `long` class is set where the buttons are built. */
+  .choice-btn.long { font-size: 12px; }
+}
+/* "Expand the brackets:" label above the choices on expand steps */
+.expand-prompt {
+  align-self: flex-start;
+  margin: 0 0 -16px;              /* pulls it close to the choices (the screen's gap is 28px) */
+  font-family: var(--sans); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+/* ---------- Hint / feedback row ---------- */
+.controls-row { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 12px; }
+.hint-btn {
+  font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted);
+  background: transparent; border: 1px dashed var(--border); border-radius: 10px;
+  padding: 10px 16px; cursor: pointer;
+  white-space: nowrap; flex: none;   /* "Hint (−2 pts)" never wraps; Chalky's bubble gives way instead */
+}
+.hint-btn:hover { color: var(--accent); border-color: var(--accent); }
+/* Hint + "Show me" side by side; Chalky's bubble still gives way */
+.hint-group { display: flex; align-items: center; gap: 8px; flex: none; }
+/* Appears after 2 wrong taps on one step, so it's solid accent instead of dashed */
+.show-me-btn {
+  color: var(--accent); background: var(--accent-tint);
+  border: 1.5px solid var(--accent);
+  animation: showMePop .3s cubic-bezier(.34,1.56,.64,1);
+}
+.show-me-btn:hover { color: var(--on-accent); background: var(--accent); }
+@keyframes showMePop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.hint-text { font-size: 14px; color: var(--muted); text-align: center; min-height: 20px; }
+
+/* ---------- Chalk buddy (companion character, right of the Hint button) ---------- */
+.buddy { display: flex; align-items: center; gap: 10px; margin-left: auto; min-width: 0; }
+.buddy-bubble {
+  position: relative; margin: 0;
+  max-width: 220px; padding: 8px 12px;
+  overflow-x: hidden; overflow-wrap: anywhere; min-width: 0;
+  font-family: var(--sans); font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--ink);
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px;
+  opacity: 0; transform: translateY(4px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+.buddy-bubble.show { opacity: 1; transform: none; }
+.buddy-bubble::after {             /* little tail pointing at the character */
+  content: ""; position: absolute; right: -6px; top: 50%;
+  width: 9px; height: 9px; background: var(--surface);
+  border-top: 1.5px solid var(--border); border-right: 1.5px solid var(--border);
+  transform: translateY(-50%) rotate(45deg);
+}
+.buddy-sprite { flex: none; width: 84px; height: 84px; transform-origin: 50% 90%; }
+.buddy-sprite svg { display: block; width: 84px; height: 84px; }
+/* Narrow phones: full body, a bit smaller */
+@media (max-width: 420px) {
+  .buddy-sprite, .buddy-sprite svg { width: 60px; height: 60px; }   /* full body, just smaller */
+  .buddy-bubble { font-size: 12px; max-width: 150px; }
+  /* Play screen: Hint + Chalky leave the bubble only ~90px, so Chalky's mistake
+     lines broke after a few characters. Tighter padding and gaps give ~100px. */
+  .controls-row { gap: 8px; }
+  .hint-btn { padding: 8px 10px; font-size: 13px; }
+  .controls-row .buddy { gap: 6px; }
+  .controls-row .buddy-bubble { padding: 6px 8px; }
+  /* Hint + Show me + Chalky on one row would leave the bubble ~30px, so stack the two buttons */
+  .hint-group { flex-direction: column; align-items: stretch; gap: 6px; }
+}
+/* Stepped motion to match the pixel look */
+.buddy-sprite.idle { animation: buddyBob 1.6s steps(2, end) infinite; }
+.buddy-sprite.happy { animation: buddyHop .6s steps(3, end); }
+.buddy-sprite.oops { animation: buddyShake .45s steps(2, end); }
+.buddy-sprite.thinking { animation: buddyTilt 1.4s steps(2, end) 2; }
+.buddy-sprite.celebrating { animation: buddyJump .9s steps(2, end); }
+.buddy-sprite.nod { animation: buddyNod 1.8s ease-in-out infinite; }   /* dozing idle */
+@keyframes buddyBob   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes buddyHop   { 0%, 70%, 100% { transform: translateY(0); } 35% { transform: translateY(-12px); } 85% { transform: translateY(-4px); } }
+@keyframes buddyShake { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
+@keyframes buddyTilt  { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-6deg); } }
+@keyframes buddyJump  { 0%, 50%, 100% { transform: translateY(0); } 25%, 75% { transform: translateY(-16px); } }
+@keyframes buddyNod   { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(4px) rotate(-4deg); } }
+
+/* Keeps a math run like "(x + 2)(x + 3)" on one line in hints and explanations
+   (see setMathText() in mathtext.js); the text around it still wraps normally. */
+.nowrap { white-space: nowrap; }
+
+/* Powers (x^3 in level data): half size and raised. Neither Press Start 2P nor IBM Plex Mono
+   has ⁰ ⁴–⁹ ⁻, so this is used in every font. 0.5em keeps the pixel font on a half grid. */
+.pow { font-size: .75em; vertical-align: .5em; line-height: 0; }
+/* Pixel font (equation card, topic samples): half size on the font's 8×8 grid, raised to the top of the x.
+   .equation, not the whole .pixel-card: the level-complete and tier-tip cards are .pixel-card too
+   (for the border), and their explanation text is in the normal font. */
+.pixel-card .equation .pow, .topic-card-sample .pow { font-size: .5em; vertical-align: .875em; }
+
+/* Subscripts (x_1 in level data, Straight lines): half size and lowered, like .pow but below the line.
+   Neither font has ₁ ₂. */
+.sub { font-size: .75em; vertical-align: -.25em; line-height: 0; }
+.pixel-card .equation .sub, .topic-card-sample .sub { font-size: .5em; vertical-align: -.4em; }
+
+/* Stacked fractions ({top}/{bottom} in level data, makeFrac() in mathtext.js): top over bottom with a
+   line between. Only Straight lines' gradient uses them; plain a/b (Fractions) stays inline. */
+.frac {
+  display: inline-flex; flex-direction: column; align-items: stretch;
+  vertical-align: middle; line-height: 1.3; margin: 0 .2em; text-align: center;
+}
+.frac-top { border-bottom: .125em solid currentColor; padding: 0 .2em .2em; }
+.frac-bot { padding: .2em .2em 0; }
+/* On the card, a little space between the points line and the top of the fraction */
+.pixel-card .equation .frac { margin: .45em .25em .15em; }
+/* A card with a stacked fraction (index.html sets frac-card): room for the points line plus the
+   fraction, so the card doesn't jump in height between steps */
+.pixel-card.frac-card .equation { min-height: 4.8em; }
+
+/* Square roots (√ in level data, drawn by makeSqrt() in mathtext.js).
+   Normal text shows the √ character and keeps the brackets. On the pixel card and topic
+   samples, the √ is a pixel hook (neither font has √) with a 2-pixel bar over the root,
+   and the brackets go, since the bar already shows what's under the root. */
+.sqrt-hook { display: none; }
+.pixel-card .equation .sqrt, .topic-card-sample .sqrt { display: inline-flex; align-items: flex-start; line-height: 1; }
+.pixel-card .equation .sqrt-hook, .topic-card-sample .sqrt-hook {
+  display: block; flex: none; width: 1.25em; height: 1.375em;
+  fill: currentColor; shape-rendering: crispEdges;
+}
+.pixel-card .equation .sqrt-sign, .pixel-card .equation .sqrt-paren,
+.topic-card-sample .sqrt-sign, .topic-card-sample .sqrt-paren { display: none; }
+.pixel-card .equation .sqrt-rad, .topic-card-sample .sqrt-rad {
+  border-top: .25em solid currentColor;
+  padding: .125em .125em 0 0;
+  line-height: 1;
+}
+
+/* ---------- Loading overlay ---------- */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity .25s ease;
+}
+.loading-overlay.hiding {
+  opacity: 0;
+  pointer-events: none;
+}
+.loading-dots {
+  display: flex;
+  gap: 8px;
+}
+.loading-dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: loadingBounce .6s cubic-bezier(.34,1.56,.64,1) infinite alternate;
+}
+.loading-dots span:nth-child(2) { animation-delay: .15s; }
+.loading-dots span:nth-child(3) { animation-delay: .3s; }
+@keyframes loadingBounce {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-18px); }
+}
+
+/* ---------- Grand confetti (tier completion) ---------- */
+.grand-confetti-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 600;
+  overflow: hidden;
+}
+.grand-confetti-piece {
+  position: absolute;
+  top: -20px;
+  width: 8px;
+  height: 14px;
+  border-radius: 2px;
+  animation-name: grandConfettiFall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes grandConfettiFall {
+  from { transform: translateY(0) rotate(0deg); opacity: 1; }
+  to   { transform: translateY(110vh) rotate(var(--rotate)); opacity: 0.85; }
+}
+
+/* ---------- Intro / onboarding (full-screen, animated) ---------- */
+.intro-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 950;
+  display: flex;
+  overflow-y: auto;               /* the overlay scrolls like a page when the intro is taller than the screen */
+  background: var(--bg);
+  opacity: 0; pointer-events: none;
+  transition: opacity .4s ease;
+}
+.intro-overlay.show { opacity: 1; pointer-events: auto; }
+.intro-overlay.hiding { opacity: 0; pointer-events: none; }
+/* While the intro or a tutorial is open, only the overlay scrolls (no second scrollbar from the page behind) */
+body:has(.intro-overlay.show) { overflow: hidden; }
+
+.intro-content {
+  width: min(460px, 90vw);
+  margin: auto;                   /* centred when it fits; starts at the top and scrolls when it doesn't */
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.intro-fade {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity .5s ease, transform .5s ease;
+  margin-bottom: 18px;
+}
+.intro-fade.reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+.intro-fade:last-child { margin-bottom: 0; }
+
+.intro-fade .brand-logo img {
+  height: 32px; width: auto; display: block; margin: 0 auto 16px;
+  filter: invert(var(--logo-invert, 0));
+}
+.intro-brand-title {
+  font-family: var(--display); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 4px;
+}
+.intro-fade h2 {
+  font-family: var(--display); font-size: 24px; margin: 0 0 10px; color: var(--ink);
+}
+.intro-fade p {
+  font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--muted);
+  margin: 0;
+}
+
+/* Column layout for the intro's step area and the tutorial demo. The tutorial demo is
+   built from the real game pieces (.step-progress, .pixel-card, .choice-btn). */
+#introFade2,
+#tutFade2 {
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  margin-bottom: 26px;
+}
+.intro-demo-card { padding: 20px 16px; }
+.intro-demo-choices {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%;
+}
+.intro-demo-choices .choice-btn { pointer-events: none; }
+.intro-demo-choices .choice-btn.intro-demo-tap {
+  border-color: var(--accent);
+  transform: scale(.97);
+}
+
+/* Tip rows (used by the topic tutorials) */
+.intro-tips {
+  list-style: none; margin: 0 0 18px; padding: 0;
+  display: flex; flex-direction: column; gap: 8px;
+  text-align: left;
+}
+.intro-tip {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 10px 14px;
+  font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--ink);
+}
+.intro-tip-icon { flex: none; width: 44px; text-align: center; font-size: 18px; }
+.intro-tip-stars { font-size: 13px; letter-spacing: 1px; color: var(--accent); }
+
+.intro-start-btn {
+  width: 100%;
+  font-family: var(--sans); font-size: 15px; font-weight: 700; color: var(--on-accent);
+  background: var(--accent); border: none; border-radius: 12px;
+  padding: 14px; cursor: pointer; margin-top: 8px;
+}
+.intro-start-btn:hover { opacity: 0.9; }
+
+/* ---------- Topic tutorials ----------
+   Reuse the intro overlay's styles; only the extras live here. */
+#tutorialOverlay .intro-content { padding-top: 64px; }   /* room for the Skip button */
+#tutSample { display: block; margin-bottom: 10px; }       /* topic sample on its own line above the title */
+/* "Factorise:" etc. above the demo choices. Restyled here because .intro-fade p would make it grey. */
+#tutPrompt { margin: 0 0 -6px; color: var(--accent); font-size: 13px; line-height: normal; }
+.tut-skip-btn {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top)); right: 16px;
+  font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 7px 14px; cursor: pointer;
+  transition: color .15s ease, border-color .15s ease;
+}
+.tut-skip-btn:hover { color: var(--ink); border-color: var(--accent); }
+.tut-home-btn {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top)); left: 16px;
+  font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 7px 14px; cursor: pointer;
+  transition: color .15s ease, border-color .15s ease;
+}
+.tut-home-btn:hover { color: var(--ink); border-color: var(--accent); }
+
+/* The chalk buddy "speaks" the explanation: sprite on the left, speech bubble on the right.
+   Sized separately from the play/home buddy (64px, 52px on narrow phones). */
+.tut-narrator { display: flex; align-items: flex-start; gap: 12px; text-align: left; }
+.tut-buddy, .tut-buddy svg { width: 64px; height: 64px; }
+.tut-buddy { margin-top: 4px; }
+@media (max-width: 420px) {
+  .tut-buddy, .tut-buddy svg { width: 52px; height: 52px; }
+}
+.intro-fade p.tut-speech {
+  position: relative; flex: 1; min-width: 0;
+  min-height: 4.8em;               /* room for ~3 lines, so the layout doesn't jump while it types */
+  padding: 10px 14px;
+  color: var(--ink);
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px;
+}
+.tut-speech::before {              /* tail pointing back at the buddy */
+  content: ""; position: absolute; left: -6px; top: 20px;
+  width: 9px; height: 9px; background: var(--surface);
+  border-left: 1.5px solid var(--border); border-bottom: 1.5px solid var(--border);
+  transform: rotate(45deg);
+}
+
+/* ---------- Intro (Chalky's tour) ----------
+   Reuses the tutorial's narrator, speech bubble, Skip button and step dots. */
+#introOverlay .intro-content { padding-top: 64px; }      /* room for the Skip button */
+.intro-narrator { width: 100%; align-items: center; }
+#introBuddy, #introBuddy svg { width: 112px; height: 112px; }   /* he's the host here, so bigger than in tutorials */
+@media (max-width: 420px) {
+  #introBuddy, #introBuddy svg { width: 80px; height: 80px; }
+}
+.intro-welcome-card { width: auto; padding: 14px 32px; }
+.intro-welcome-card .equation { color: var(--ink); }   /* .intro-fade p was turning it grey */
+.intro-visual {
+  width: 100%; min-height: 110px;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transform: translateY(8px);   /* no transition here: hides instantly when a step changes */
+}
+.intro-visual.reveal {
+  opacity: 1; transform: none;
+  transition: opacity .35s ease, transform .35s ease;   /* fade in only */
+}
+.intro-topic-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.intro-topic {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 8px 10px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+}
+.intro-topic .topic-card-sample { font-size: 9px; }
+.intro-topic-name { font-family: var(--sans); font-size: 12px; font-weight: 700; color: var(--ink); }
+.intro-big-stars { display: flex; gap: 10px; font-size: 44px; line-height: 1; color: var(--accent); }
+.intro-mode-list { display: flex; gap: 10px; width: 100%; }
+.intro-mode {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px;
+  font-family: var(--sans); font-size: 14px; font-weight: 700; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+}
+.intro-mode span { font-size: 20px; }
+.intro-big-icon { font-size: 48px; line-height: 1; }
+/* Room for ~4 lines, so the longer "about me" line doesn't push Next down while he types */
+#introSpeech { min-height: 6.4em; }
+/* "About me": a little chalkboard (fixed colours, so it looks like a board in both themes) */
+.intro-chalkboard {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 14px 28px;
+  background: #2f4a3a; border: 6px solid #8a5a33; border-radius: 6px;
+  font-family: "Press Start 2P", var(--mono); font-size: 13px; line-height: 1.6; color: #f4f1ea;
+}
+.intro-chalkboard .chalk-x { color: #e8b44a; }
+/* "How I help": his three faces with labels */
+.intro-faces { display: flex; justify-content: center; gap: 12px; }
+.intro-face {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 8px 12px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+}
+.intro-face-sprite svg { display: block; width: 56px; height: 56px; }
+.intro-face-label { font-family: var(--sans); font-size: 12px; font-weight: 700; color: var(--ink); }
+
+/* ≤ / ≥ in the pixel equation card: pixel < / > plus a one-pixel-thick bar.
+   Press Start 2P is drawn on an 8×8 grid, so 0.125em = one font pixel. */
+.pixel-ineq {
+  display: inline-block;
+  line-height: 1;
+  padding-bottom: 0.125em;
+  border-bottom: 0.25em solid currentColor;
+}
+
+/* Sign-flip cue: on a flip step the new sign is typed mirrored (still pointing the
+   old way), then turns around into the new direction and stays accent-coloured. */
+.ineq-sign { display: inline-block; }
+.ineq-sign.flip-pending { transform: rotateY(180deg); }
+.ineq-sign.flip-cue {
+  color: var(--accent);
+  animation: ineqFlip .7s ease-out;
+}
+@keyframes ineqFlip {
+  0%   { transform: rotateY(180deg) scale(1); }
+  25%  { transform: rotateY(180deg) scale(1.35); }
+  75%  { transform: rotateY(0deg) scale(1.35); }
+  100% { transform: rotateY(0deg) scale(1); }
+}
+
+/* ---------- Reduced motion (single consolidated block) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .intro-demo-choices .choice-btn { transition: none !important; }
+  .equation { transition: none !important; }
+  .loading-dots span { animation: none !important; }
+  .loading-overlay { transition: none !important; }
+  .grand-confetti-piece { animation: none !important; opacity: 0 !important; }
+  .achievement-toast { transition: none !important; }
+  .achievements-modal, .achievements-modal-card { transition: none !important; }
+  .daily-card { transition: none !important; }
+  .intro-overlay, .intro-fade { transition: none !important; }
+  .intro-visual { transition: none !important; }
+  .tut-skip-btn { transition: none !important; }
+  .step-dot { transition: none !important; }
+  .equation.wrong-shake { animation: none !important; }
+  .pixel-card.solved { animation: none !important; }
+  .chalk-dust-piece { animation: none !important; opacity: 0 !important; }
+  .floating-symbol { animation: none !important; }
+  .ineq-sign.flip-cue { animation: none !important; }
+  .buddy-sprite { animation: none !important; }
+  .buddy-bubble { transition: none !important; }
+}
+/* ---------- Screens (Home / Play) ---------- */
+.screen {
+  width: 100%;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 28px;
+}
+.screen[hidden] { display: none; }
+
+.play-header { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.play-level-label { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted); }
+.back-btn {
+  font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted);
+  background: transparent; border: 1px solid var(--border); border-radius: 10px;
+  padding: 7px 14px; cursor: pointer;
+  transition: color .15s ease, border-color .15s ease;
+}
+.back-btn:hover { color: var(--ink); border-color: var(--accent); }
+
+/* ---------- Home screen ---------- */
+#screenHome .daily-card { max-width: 520px; }
+#screenHome .review-card { margin-top: -16px; }   /* 12px below Today's Challenge instead of 28px */
+.home-kicker {
+  font-family: var(--display); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 -14px;
+}
+
+/* ---------- Home Chalky ----------
+   Tappable: each tap gives a new line. Sprite size comes from .buddy-sprite (84px, 60px on narrow phones). */
+.home-buddy { display: flex; align-items: center; gap: 14px; width: 100%; max-width: 520px; margin-top: 10px; }   /* room for "Tap me!" above him */
+.home-buddy-sprite { padding: 0; background: none; border: none; cursor: pointer; }
+.home-buddy-sprite:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.home-buddy-wrap { position: relative; flex: none; }
+.buddy-bubble.home-bubble { flex: 1; max-width: none; cursor: pointer; }
+/* "Tap me!" — Chalky saying it himself: a small accent bubble above his head until the first tap */
+.home-tap-hint {
+  position: absolute; left: 0; bottom: 100%; margin-bottom: 6px;   /* left-aligned, so longer JA text never pokes past the page edge */
+  padding: 3px 9px; white-space: nowrap;
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  color: var(--on-accent); background: var(--accent); border-radius: 8px;
+  pointer-events: none;            /* taps go through to Chalky */
+  animation: tapHintBob 1.2s steps(2, end) infinite;
+}
+.home-tap-hint::after {            /* tail pointing down at Chalky */
+  content: ""; position: absolute; left: 24px; top: 100%;          /* over his head at both 84px and 60px */
+  border: 5px solid transparent; border-top-color: var(--accent);
+}
+@keyframes tapHintBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) {
+  .home-tap-hint { animation: none !important; }
+}
+.home-bubble::after {              /* tail on the left, pointing at Chalky */
+  right: auto; left: -6px;
+  border-top: none; border-right: none;
+  border-left: 1.5px solid var(--border); border-bottom: 1.5px solid var(--border);
+}
+.topic-cards {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+  width: 100%; max-width: 520px;
+}
+.topic-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+  text-align: left; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 20px 18px; cursor: pointer;
+  transition: border-color .15s ease, transform .1s ease;
+}
+.topic-card:hover { border-color: var(--accent); }
+.topic-card:active { transform: scale(.98); }
+.topic-card-sample {
+  font-family: "Press Start 2P", var(--mono); font-size: 13px; line-height: 1.6;
+  color: var(--accent);
+  white-space: pre-line;          /* systems sample is two lines */
+}
+.topic-card-title { font-family: var(--display); font-weight: 700; font-size: 18px; }
+.topic-card-desc { font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--muted); }
+/* An odd card out (e.g. the 3rd of 3) spans the full row instead of sitting alone on the left */
+.topic-cards .topic-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 420px) {
+  .topic-cards { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topic-card, .back-btn { transition: none !important; }
+}
+/* Keep page content above the floating background symbols */
+.topbar,
+.stage { position: relative; z-index: 1; }
+
+/* ---------- Topic card progress ---------- */
+.topic-card-progress {
+  display: flex; flex-direction: column; gap: 6px;
+  width: 100%; margin-top: auto; padding-top: 4px;
+}
+.topic-card-bar {
+  display: block; height: 6px; width: 100%;
+  background: var(--border); border-radius: 999px; overflow: hidden;
+}
+.topic-card-bar-fill {
+  display: block; height: 100%; width: 0;
+  background: var(--correct); border-radius: inherit;
+  transition: width .4s ease;
+}
+.topic-card-count { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  .topic-card-bar-fill { transition: none !important; }
+}
+
+/* ---------- Level select screen ---------- */
+.levels-head {
+  width: 100%; max-width: 520px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+}
+.levels-title { font-family: var(--display); font-size: 24px; font-weight: 700; margin: 0; }
+.levels-summary { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0; }
+.levels-tiers {
+  width: 100%; max-width: 520px;
+  display: flex; flex-direction: column; gap: 24px;
+}
+.tier-block-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin-bottom: 10px;
+}
+.tier-block-name { font-family: var(--sans); font-size: 14px; font-weight: 700; }
+.tier-block-meta { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.level-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.level-tile {
+  aspect-ratio: 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  padding: 0; color: var(--ink);
+  background: var(--surface); border: 2px solid var(--border); border-radius: 12px;
+  cursor: pointer;
+  transition: border-color .15s ease, transform .1s ease;
+}
+.level-tile:hover:not(:disabled) { border-color: var(--accent); }
+.level-tile:active:not(:disabled) { transform: scale(.96); }
+.level-tile-num { font-family: "Press Start 2P", var(--mono); font-size: 14px; }
+.level-tile-stars { font-size: 12px; letter-spacing: 1px; line-height: 1; }
+.level-tile .star { color: var(--border); }
+.level-tile .star.on { color: var(--accent); }
+.level-tile.cleared { border-color: var(--correct); }
+.level-tile.next { border-color: var(--accent); background: var(--accent-tint); }
+.level-tile.locked { opacity: .45; cursor: default; }
+@media (max-width: 420px) {
+  .level-grid { gap: 8px; }
+  .level-tile-num { font-size: 12px; }
+  .level-tile-stars { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .level-tile { transition: none !important; }
+}
+
+/* ---------- Level-complete overlay ---------- */
+.complete-overlay {
+  position: fixed; inset: 0; z-index: 550; /* below confetti (600) + achievement toast (700) */
+  display: grid; place-items: center; padding: 20px;
+}
+.complete-overlay[hidden] { display: none; }
+.complete-backdrop {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);
+  animation: completeFade .2s ease;
+}
+.complete-card {
+  position: relative; width: min(380px, 100%);
+  background: var(--surface);
+  padding: 30px 24px 22px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  animation: completePop .32s cubic-bezier(.34,1.56,.64,1);
+}
+.complete-card p { margin: 0; }
+.complete-kicker {
+  font-family: var(--display); font-size: 24px; font-weight: 700; line-height: 1.4;
+  color: var(--correct);
+}
+.complete-kicker.pixel { font-family: "Press Start 2P", var(--mono); font-size: 16px; font-weight: 400; line-height: 1.6; }
+.complete-sub { font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.complete-stars { display: flex; gap: 12px; font-size: 42px; line-height: 1; margin: 8px 0 2px; }
+.complete-stars[hidden] { display: none; }
+.complete-stars .big-star {
+  color: var(--border); display: inline-block;
+  transform: scale(0);
+  animation: starPop .45s cubic-bezier(.34,1.56,.64,1) forwards;
+}
+.complete-stars .big-star.on { color: var(--accent); }
+.complete-best { font-family: var(--display); font-size: 13px; font-weight: 700; color: var(--accent); }
+.complete-points { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--ink); }
+.complete-bonus { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+.complete-card .complete-explanation {
+  width: 100%;
+  margin: 6px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-tint);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  text-align: left;
+}
+.complete-best[hidden], .complete-bonus[hidden], .complete-explanation[hidden], .complete-review[hidden] { display: none; }
+.complete-actions { display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: 10px; }
+.complete-secondary { display: flex; gap: 10px; }
+.complete-secondary[hidden] { display: none; }
+.complete-secondary .complete-btn { flex: 1; }
+.complete-btn {
+  font-family: var(--sans); font-size: 14px; font-weight: 700;
+  border-radius: 12px; padding: 12px 16px; min-height: 46px; cursor: pointer;
+}
+.complete-btn[hidden] { display: none; }
+.complete-btn.primary { color: var(--on-accent); background: var(--accent); border: none; }
+.complete-btn.primary:hover { opacity: .9; }
+.complete-btn.secondary { color: var(--ink); background: transparent; border: 1px solid var(--border); }
+.complete-btn.secondary:hover { border-color: var(--accent); }
+/* Share (📤): Today's Challenge now, Endless results later. Accent-tinted like "Show me", so it stands
+   out from Home / Level select without competing with the solid primary button */
+.complete-btn.share-btn { color: var(--accent); background: var(--accent-tint); border: 1.5px solid var(--accent); }
+.complete-btn.share-btn:hover { color: var(--on-accent); background: var(--accent); }
+
+/* ---------- Mixed Review summary (inside the complete card) ---------- */
+/* Up to 5 topic rows + nudge can make the card tall — let it scroll on short screens */
+.complete-card { max-height: calc(100dvh - 40px); overflow-y: auto; }
+.complete-review {
+  width: 100%;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  margin-top: 4px;
+}
+.review-flawless { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.review-rows { width: 100%; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.review-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--border); border-radius: 10px;
+}
+.review-row-name { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--ink); }
+.review-row-marks { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+/* Many marks for one topic (e.g. only one topic cleared): name on top, marks get the full width
+   underneath, so 10 marks stay on one line instead of wrapping 9 + 1 */
+.review-row:has(.review-mark:nth-child(7)) { flex-direction: column; align-items: flex-start; gap: 6px; }
+.review-row:has(.review-mark:nth-child(7)) .review-row-marks { justify-content: flex-start; }
+.review-mark {
+  width: 20px; height: 20px;
+  display: inline-grid; place-items: center;
+  border-radius: 6px;
+  font-family: var(--mono); font-size: 12px; font-weight: 700;
+}
+.review-mark.ok { color: var(--correct); background: var(--correct-tint); }
+.review-mark.slip { color: var(--wrong); background: var(--accent-tint); }
+.review-nudge { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--accent); }
+.review-practise-btn { width: 100%; }
+@keyframes completeFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes completePop { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: scale(1); } }
+@keyframes starPop {
+  0%   { transform: scale(0) rotate(-30deg); }
+  70%  { transform: scale(1.25) rotate(8deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .complete-backdrop, .complete-card { animation: none !important; }
+  .complete-stars .big-star { animation: none !important; transform: none !important; }
+}
+
+/* ---------- Tier tip overlay ----------
+   One-time tip from Chalky before the first level of a tier with a new move.
+   Same look as the level-complete card. :not([hidden]) so display:grid never overrides `hidden`. */
+.tip-overlay:not([hidden]) {
+  position: fixed; inset: 0; z-index: 560;   /* above the complete card (550), below confetti (600) + toasts (700) */
+  display: grid; place-items: center; padding: 20px;
+}
+body:has(.tip-overlay:not([hidden])) { overflow: hidden; }   /* no page scroll behind it */
+.tip-backdrop {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);
+  animation: completeFade .2s ease;
+}
+.tip-card {
+  position: relative; width: min(400px, 100%);
+  max-height: calc(100dvh - 40px); overflow-y: auto;
+  background: var(--surface);
+  padding: 24px 22px 20px;
+  display: flex; flex-direction: column; gap: 16px;
+  animation: completePop .32s cubic-bezier(.34,1.56,.64,1);
+}
+
+/* Chalky + the tip he types out */
+.tip-head { display: flex; align-items: flex-start; gap: 12px; }
+.tip-buddy, .tip-buddy svg { width: 64px; height: 64px; }
+@media (max-width: 420px) {
+  .tip-buddy, .tip-buddy svg { width: 52px; height: 52px; }
+}
+.tip-head-text {
+  flex: 1; min-width: 0;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+}
+.tip-tag {
+  padding: 3px 9px;
+  font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--accent); background: var(--accent-tint); border-radius: 8px;
+}
+.tip-text {
+  margin: 0;
+  min-height: 4.65em;              /* ~3 lines, so the card doesn't grow while he types */
+  font-family: var(--sans); font-size: 15px; line-height: 1.55; color: var(--ink);
+}
+
+/* Mini demo: before → move → after. Keeps its space while hidden, then fades in. */
+.tip-demo {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  padding-top: 14px; border-top: 1px solid var(--border);
+  opacity: 0; transform: translateY(8px);
+}
+.tip-demo.reveal {
+  opacity: 1; transform: none;
+  transition: opacity .35s ease, transform .35s ease;
+}
+.tip-demo-label {
+  align-self: flex-start; margin: 0;
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+}
+.tip-demo-card { padding: 12px 14px; }
+.tip-demo-card .equation { font-size: min(clamp(11px, 3vw, 15px), calc(100cqi / (var(--eq-len, 1) + 0.5))); }
+.tip-demo-move {
+  margin: 0; text-align: center;
+  font-family: var(--sans); font-size: 13px; font-weight: 700; color: var(--accent);
+}
+.tip-demo-move::before { content: "↓ "; }
+.tip-ok-btn { width: 100%; }
+
+/* Picture above a tier tip's demo (TIP_PICTURES in index.html), e.g. the completing-the-square tiles */
+.tip-picture:not([hidden]) { display: flex; justify-content: center; }
+.tip-picture svg { display: block; width: min(220px, 100%); height: auto; }
+.tile { stroke-width: 1.5; }
+.tile-sq { fill: var(--surface); stroke: var(--ink); }
+.tile-strip { fill: var(--correct-tint); stroke: var(--correct); }
+.tile-gap { fill: var(--accent-tint); stroke: var(--accent); stroke-dasharray: 4 3; }
+.tile-label { font-family: var(--mono); font-size: 13px; font-weight: 600; fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+.tile-edge { font-family: var(--mono); font-size: 12px; fill: var(--muted); text-anchor: middle; dominant-baseline: central; }
+.tile-gap-label { fill: var(--accent); }
+.tile-math { font-family: var(--mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+.tile-t-strip { fill: var(--correct); }
+.tile-t-gap { fill: var(--accent); }
+.tile-rule { fill: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tip-backdrop, .tip-card { animation: none !important; }
+  .tip-demo { transition: none !important; }
+}
+
+/* ---------- Formula sheet ----------
+   📐 on level select (next to ❔) and next to Hint. Same overlay as the tier tip.
+   Level select: Chalky stands beside the card (above it on narrow phones).
+   Play (.in-play): no sheet Chalky; the play-screen one reads instead. */
+.formula-overlay:not([hidden]) {
+  position: fixed; inset: 0; z-index: 560;
+  display: grid; place-items: center; padding: 20px;
+}
+body:has(.formula-overlay:not([hidden])) { overflow: hidden; }
+.formula-backdrop {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);
+  animation: completeFade .2s ease;
+}
+/* The wrap is exactly the card's width, so the card sits dead centre; Chalky stands just off its
+   bottom-right corner (clear of the 6px shadow, ~14px gap) and takes no space */
+.formula-wrap {
+  position: relative; width: min(400px, 100%);
+  display: flex; flex-direction: column; align-items: center;
+}
+.formula-buddy, .formula-buddy svg { width: 72px; height: 72px; }
+.formula-buddy { position: absolute; right: -92px; bottom: 0; z-index: 1; }
+.formula-overlay.in-play .formula-buddy { display: none; }
+.formula-card {
+  position: relative; width: 100%;
+  max-height: calc(100dvh - 40px); overflow-y: auto;
+  background: var(--surface);
+  padding: 20px 20px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+  animation: completePop .32s cubic-bezier(.34,1.56,.64,1);
+}
+.formula-head { display: flex; align-items: center; gap: 8px; }
+.formula-title {
+  flex: 1; min-width: 0; margin: 0;
+  font-family: var(--display); font-size: 18px; font-weight: 700; color: var(--ink);
+}
+.formula-close-btn {
+  flex: none; width: 32px; height: 32px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 14px; color: var(--muted); background: transparent;
+  border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+}
+.formula-close-btn:hover { color: var(--ink); background: var(--accent-tint); }
+.formula-list { display: flex; flex-direction: column; }
+.formula-entry { padding: 12px 0; border-top: 1px solid var(--border); }
+.formula-entry:first-child { padding-top: 2px; border-top: none; }
+.formula-name {
+  margin: 0 0 4px;
+  font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted);
+}
+.formula-name.formula-rule {
+  display: inline-block; padding: 2px 8px;
+  color: var(--accent); background: var(--accent-tint); border-radius: 8px;
+}
+.formula-math {
+  margin: 0;
+  font-family: var(--mono); font-size: 16px; font-weight: 600; line-height: 1.6; color: var(--ink);
+}
+.formula-example {
+  margin: 4px 0 0;
+  font-family: var(--mono); font-size: 13px; line-height: 1.5; color: var(--muted);
+}
+.formula-ok-btn { width: 100%; }
+
+/* Level select header: 📐 sits beside ❔ on the right (the header spreads its buttons apart).
+   [hidden]: .howto-btn sets display, which would otherwise override hidden on topics with no sheet. */
+.play-header .levels-formula-btn { margin-left: auto; }
+.levels-formula-btn + .levels-help-btn { margin-left: -4px; }   /* 8px between them, not the header's 12px */
+.levels-formula-btn[hidden] { display: none; }
+
+/* Narrower screens: no room to his right, so Chalky peeks over the top of the card instead */
+@media (max-width: 620px) {
+  .formula-buddy, .formula-buddy svg { width: 52px; height: 52px; }
+  .formula-buddy { position: relative; right: auto; bottom: auto; margin-bottom: -10px; }
+  .formula-card { width: 100%; max-height: calc(100dvh - 82px); }
+  .formula-overlay.in-play .formula-card { max-height: calc(100dvh - 40px); }
+  .formula-math { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .formula-backdrop, .formula-card { animation: none !important; }
+}
+
+/* ---------- Settings ----------
+   ⚙️ in the top bar. Same overlay, backdrop and pop-in as the formula sheet. Each setting is a row:
+   label on the left, a button group on the right (the pressed one in the accent); on narrow phones the
+   group drops under its label. Reset is outlined in --wrong and asks first in the same card. */
+.settings-overlay:not([hidden]) {
+  position: fixed; inset: 0; z-index: 560;
+  display: grid; place-items: center; padding: 20px;
+}
+body:has(.settings-overlay:not([hidden])) { overflow: hidden; }
+.settings-backdrop {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);
+  animation: completeFade .2s ease;
+}
+.settings-card {
+  position: relative; width: min(400px, 100%);
+  max-height: calc(100dvh - 40px); overflow-y: auto;
+  background: var(--surface);
+  padding: 20px 20px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+  animation: completePop .32s cubic-bezier(.34,1.56,.64,1);
+}
+.settings-head { display: flex; align-items: center; gap: 8px; }
+.settings-title {
+  flex: 1; min-width: 0; margin: 0;
+  font-family: var(--display); font-size: 18px; font-weight: 700; color: var(--ink);
+}
+.settings-main, .settings-confirm { display: flex; flex-direction: column; gap: 14px; }
+.settings-main[hidden], .settings-confirm[hidden] { display: none; }
+
+.settings-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.settings-label { font-family: var(--sans); font-size: 14px; font-weight: 700; color: var(--ink); }
+
+/* Button group: one bordered strip, the chosen button filled in the accent */
+.seg {
+  position: relative;   /* the pill is placed against this */
+  display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 3px;
+  border: 1px solid var(--border); border-radius: 12px;
+}
+/* The accent pill behind the pressed button: slides and resizes to it (movePill in index.html),
+   with a small overshoot so it feels like a switch */
+.seg-pill {
+  position: absolute; top: 0; left: 0; width: 0; height: 0;
+  background: var(--accent); border-radius: 9px; pointer-events: none;
+  transition: transform .3s cubic-bezier(.34,1.35,.64,1), width .3s ease, height .3s ease;
+}
+.seg-pill.no-anim { transition: none; }
+.seg-btn {
+  position: relative; z-index: 1;   /* above the pill */
+  font-family: var(--sans); font-size: 13px; font-weight: 700;
+  min-height: 34px; padding: 6px 12px;
+  color: var(--muted); background: transparent;
+  border: none; border-radius: 9px; cursor: pointer;
+  transition: color .25s ease, background-color .2s ease;
+}
+.seg-btn:hover { color: var(--ink); background: var(--accent-tint); }
+.seg-btn[aria-pressed="true"],
+.seg-btn[aria-pressed="true"]:hover { color: var(--on-accent); background: transparent; cursor: default; }
+.seg-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.settings-reset { display: flex; flex-direction: column; gap: 6px; }
+.settings-note { margin: 0; font-family: var(--sans); font-size: 12px; line-height: 1.5; color: var(--muted); }
+.complete-btn.danger { color: var(--wrong); background: transparent; border: 1px solid var(--wrong); }
+.complete-btn.danger:hover { background: var(--accent-tint); }
+.settings-done-btn { width: 100%; }
+
+.settings-confirm-title { margin: 0; font-family: var(--sans); font-size: 16px; font-weight: 700; color: var(--ink); }
+.settings-confirm-actions { display: flex; gap: 10px; }
+.settings-confirm-actions .complete-btn { flex: 1; }
+
+/* Narrow phones: each button group goes under its label, and the theme's three buttons share the width */
+@media (max-width: 420px) {
+  .settings-row { flex-direction: column; align-items: stretch; gap: 8px; }
+  .seg { display: flex; }
+  .seg-btn { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-backdrop, .settings-card { animation: none !important; }
+  .seg-pill, .seg-btn { transition: none !important; }
+}
+
+/* ---------- Chalky on the level-complete card ----------
+   Chalky on the left, his line in a bubble on the right (tail pointing back at him). */
+.complete-buddy-row { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; margin: 2px 0; }
+.complete-buddy, .complete-buddy svg { width: 64px; height: 64px; }
+@media (max-width: 420px) {
+  .complete-buddy, .complete-buddy svg { width: 52px; height: 52px; }
+}
+.complete-card .complete-bubble { flex: 0 1 auto; min-width: 0; max-width: none; text-align: left; }
+.complete-bubble::after {
+  right: auto; left: -6px;
+  border-top: none; border-right: none;
+  border-left: 1.5px solid var(--border); border-bottom: 1.5px solid var(--border);
+}
+
+/* ---------- Systems graph on the level-complete card ----------
+   Drawn by showSystemGraph() in index.html: line 1 in the accent, line 2 in chalk-blue,
+   the crossing in the "correct" green. Animation runs in JS (skipped under reduced motion).
+   :not([hidden]) so display:flex never overrides `hidden`. */
+.complete-graph:not([hidden]) {
+  width: min(240px, 100%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  margin: 4px 0 2px;
+}
+.complete-graph-svg { display: block; width: 100%; height: auto; }
+.complete-graph-legend { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.complete-graph-key {
+  display: flex; align-items: center; gap: 8px;
+  font-family: "Press Start 2P", var(--mono); font-size: 9px; line-height: 1.6; color: var(--muted);
+}
+.graph-key-name { font-family: var(--sans); font-size: 12px; font-weight: 700; }
+.graph-swatch { flex: none; width: 14px; height: 4px; }
+.graph-swatch.l1 { background: var(--accent); }
+.graph-swatch.l2 { background: var(--graph-line2); }
+
+.graph-frame { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+.graph-grid line { stroke: var(--graph-grid); stroke-width: 1; }
+.graph-axis line { stroke: var(--muted); stroke-width: 1.5; }
+.graph-axis-name { font-family: var(--mono); font-size: 12px; font-style: italic; fill: var(--muted); }
+.graph-tick {
+  font-family: var(--mono); font-size: 11px; fill: var(--muted);
+  paint-order: stroke; stroke: var(--surface); stroke-width: 3px;
+}
+.graph-line { fill: none; stroke-width: 3; stroke-linecap: round; }
+.graph-line.l1 { stroke: var(--accent); }
+.graph-line.l2 { stroke: var(--graph-line2); }
+.graph-dot {
+  fill: var(--correct); stroke: var(--surface); stroke-width: 2.5;
+  transform-box: fill-box; transform-origin: center;
+}
+.graph-ring {
+  fill: none; stroke: var(--correct); stroke-width: 2;
+  opacity: 0;                      /* only seen while the JS pulse runs */
+  transform-box: fill-box; transform-origin: center;
+}
+.graph-leader { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.graph-point {
+  font-family: "Press Start 2P", var(--mono); font-size: 11px; fill: var(--ink);
+  paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round;
+}
+/* Short screens: a smaller graph so less of the card needs scrolling */
+@media (max-height: 700px) {
+  .complete-graph:not([hidden]) { width: min(200px, 100%); }
+}
+
+/* ---------- Straight lines: the play-screen graph ----------
+   Drawn by showPlayGraph() in graph.js under the equation card. Two-point levels: point 1 in the accent,
+   point 2 in chalk-blue, then the run (across) and rise (up or down) between them once they're worked out.
+   Graph levels: the line itself with two guide dots, then the run and rise, then the y-intercept. */
+.play-graph:not([hidden]) { width: min(220px, 62vw); margin: 0 auto; }
+.play-graph-svg { display: block; width: 100%; height: auto; }
+.graph-dot.pg-p1 { fill: var(--accent); }
+.graph-dot.pg-p2 { fill: var(--graph-line2); }
+.graph-ring.pg-p1 { stroke: var(--accent); }
+.graph-ring.pg-p2 { stroke: var(--graph-line2); }
+/* Graph levels: two unlabelled guide dots on the line to count between, with a background-coloured halo
+   so they stand out from the line and the grid; the y-intercept point pops in once c is found */
+.pg-guide { fill: var(--ink); stroke: var(--surface); stroke-width: 2; }
+.graph-dot.pg-c { fill: var(--accent); }
+.graph-ring.pg-c { stroke: var(--accent); }
+.pg-leg { stroke: var(--correct); stroke-width: 3; stroke-linecap: round; }
+.pg-leg-label {
+  font-family: "Press Start 2P", var(--mono); font-size: 11px; fill: var(--correct);
+  paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round;
+}
+/* Short screens: smaller, so the choices stay in view */
+@media (max-height: 760px) {
+  .play-graph:not([hidden]) { width: min(170px, 50vw); }
+}
+/* Graph levels: the player counts squares, so the graph gets more room (after the rules above, so it wins) */
+.play-graph.pg-read:not([hidden]) { width: min(280px, 80vw); }
+@media (max-height: 760px) {
+  .play-graph.pg-read:not([hidden]) { width: min(230px, 66vw); }
+}
+/* Systems: on wider screens the graph sits to the left of the rest of the card,
+   so the card gets wider and much shorter. Phones keep the single column. */
+@media (min-width: 720px) {
+  .complete-card.has-graph {
+    width: min(680px, 100%);
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    column-gap: 28px; row-gap: 10px;
+    align-items: center; justify-items: center;
+  }
+  .complete-card.has-graph > * { grid-column: 2; }
+  .complete-card.has-graph > .complete-kicker,
+  .complete-card.has-graph > .complete-sub,
+  .complete-card.has-graph > .complete-stars { grid-column: 1 / -1; }
+  .complete-card.has-graph > .complete-graph { grid-column: 1; grid-row: span 6; width: 100%; align-self: start; }
+}
+
+/* ---------- Inequalities number line on the level-complete card ----------
+   Drawn by showNumberLine() in graph.js: the solution side in the "correct" green,
+   open dot for < / >, filled dot for ≤ / ≥. Short and wide, so it stays in the normal
+   single-column card (no .has-graph layout). :not([hidden]) so display:flex never overrides `hidden`. */
+.complete-numberline:not([hidden]) {
+  width: min(300px, 100%);
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  margin: 2px 0;
+}
+.complete-numberline-svg { display: block; width: 100%; height: auto; }
+.complete-numberline-label { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--correct); }
+.nl-axis, .nl-tick { stroke: var(--muted); stroke-width: 1.5; }
+.graph-tick.nl-tick-main { fill: var(--ink); font-weight: 600; }   /* the boundary number */
+.nl-ray { stroke: var(--correct); stroke-width: 5; }
+.nl-arrow { fill: var(--correct); }
+.nl-dot {
+  fill: var(--surface); stroke: var(--correct); stroke-width: 3;   /* open: < / > */
+  transform-box: fill-box; transform-origin: center;
+}
+.nl-dot.filled { fill: var(--correct); }                          /* filled: ≤ / ≥ */
+
+/* ---------- "Show me" replay ----------
+   Plays on the real play screen (index.html). :not([hidden]) so display never overrides `hidden`. */
+.replay-banner:not([hidden]) {
+  display: block; width: 100%;
+  margin: 0 0 -14px;               /* sits close to the step dots (the screen's gap is 28px) */
+  padding: 6px 10px; text-align: center;
+  font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--accent);
+  background: var(--accent-tint); border: 1.5px dashed var(--accent); border-radius: 10px;
+}
+.replay-end:not([hidden]) {
+  width: 100%;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+}
+.replay-end-note { margin: 0; font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: center; }
+.replay-end-actions { display: flex; gap: 10px; width: 100%; }
+.replay-end-actions .complete-btn { flex: 1; }
+@media (max-width: 420px) {
+  .replay-end-actions { flex-direction: column; }
+}
+/* Level-complete card: quieter than Next / Try again, accent text so it reads as an extra */
+.complete-btn.complete-watch-btn { color: var(--accent); border-style: dashed; }
+@media (prefers-reduced-motion: reduce) {
+  .show-me-btn { animation: none !important; }
+  .choices .choice-btn.intro-demo-tap { transform: none; }
+}
+
+/* ---------- Tricky spots ----------
+   Home card (under Mixed Review), the session banner on the play screen, and the
+   practice summary rows. :not([hidden]) so display never overrides `hidden`. */
+.tricky-card:not([hidden]) {
+  display: flex; flex-direction: column; gap: 10px;
+  width: 100%; max-width: 520px;
+  margin-top: -16px;               /* 12px below Mixed Review, like the review card */
+  background: var(--surface); border: 1px solid var(--accent); border-radius: 14px;
+  padding: 14px 18px;
+}
+.tricky-head { display: flex; align-items: center; gap: 12px; }
+.tricky-rows { display: flex; flex-direction: column; }
+.tricky-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--border);
+}
+.tricky-row-label { font-family: var(--sans); font-size: 14px; font-weight: 600; line-height: 1.4; color: var(--ink); }
+.tricky-row-count {
+  margin-left: 4px; white-space: nowrap;
+  font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--muted);
+}
+.tricky-btn {
+  flex: none; white-space: nowrap;
+  font-family: var(--sans); font-size: 13px; font-weight: 700; color: var(--ink);
+  background: transparent; border: 1px solid var(--border); border-radius: 10px;
+  padding: 7px 12px; cursor: pointer;
+  transition: border-color .15s ease, background .15s ease, color .15s ease;
+}
+.tricky-btn:hover:not(:disabled) { border-color: var(--accent); }
+/* The top row's button stands out, so the biggest slip is the obvious one to practise */
+.tricky-btn.top { color: var(--accent); background: var(--accent-tint); border-color: var(--accent); }
+.tricky-btn.top:hover:not(:disabled) { color: var(--on-accent); background: var(--accent); }
+/* "Clear more levels": fewer than 3 cleared levels where this slip can come up */
+.tricky-btn:disabled {
+  color: var(--muted); background: transparent;
+  border-color: var(--border); border-style: dashed;
+  cursor: default;
+}
+.tricky-none {
+  margin: 0; padding-top: 9px;
+  border-top: 1px solid var(--border);
+  font-family: var(--sans); font-size: 13px; color: var(--muted);
+}
+@media (max-width: 420px) {
+  .tricky-card:not([hidden]) { padding: 12px 14px; }
+  .tricky-row-label { font-size: 13px; }
+  .tricky-btn { font-size: 12px; padding: 6px 10px; }
+}
+
+/* Session banner: same shape as the replay banner, but solid, so the two read as different things */
+.replay-banner.tricky-banner:not([hidden]) { border-style: solid; }
+
+/* Practice summary: one row per question, with the equation in mono */
+.review-row-name.tricky-q { font-family: var(--mono); font-weight: 500; }
+/* The practice summary has no points line, so an empty one shouldn't leave a gap */
+.complete-points:empty { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tricky-btn { transition: none !important; }
+}
+
+/* ---------- Endless (Chalky's Lair) ----------
+   The volcanic Home card, the red session banner with the pixel hearts, and the hearts breaking.
+   Fixed lava colours instead of theme variables, so the lair looks the same in light and dark. */
+.tricky-card.endless-card:not([hidden]) {
+  position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(160deg, #240808 0%, #4a1010 55%, #7a200c 100%);
+  border: 1.5px solid #ff6a2b;
+  box-shadow: 0 0 0 1px rgba(255, 106, 43, .2), 0 0 16px rgba(255, 90, 30, .3);
+  animation: lairGlow 2.4s ease-in-out infinite alternate;
+}
+/* Embers drifting up (two layers at different speeds) and lava glowing along the bottom edge */
+.endless-card::before,
+.endless-card::after { content: ""; position: absolute; left: 0; right: 0; pointer-events: none; z-index: -1; }
+.endless-card::before {
+  top: 0; bottom: 0;
+  background-image:
+    radial-gradient(circle, #ffb347 0 1.5px, transparent 2px),
+    radial-gradient(circle, #ff6a2b 0 1px, transparent 1.5px);
+  background-size: 90px 120px, 140px 170px;
+  background-position: 10px 0, 60px 30px;
+  opacity: .7;
+  animation: lairEmbers 6s linear infinite;
+}
+.endless-card::after {
+  bottom: 0; height: 45%;
+  background: linear-gradient(to top, rgba(255, 90, 20, .4), transparent);
+  animation: lairLava 1.6s ease-in-out infinite alternate;
+}
+.endless-card .daily-card-title { color: #ffe2c2; }
+.endless-card .daily-card-status { color: #f0a98a; }
+.endless-card .tricky-row { border-top-color: rgba(255, 140, 90, .25); }
+.endless-card .tricky-row-label { color: #ffe2c2; }
+.endless-card .tricky-row-count { color: #f0a98a; }
+.endless-card .tricky-btn { color: #ffd9b0; border-color: rgba(255, 140, 90, .55); }
+.endless-card .tricky-btn:hover:not(:disabled) { border-color: #ff8a4a; background: rgba(255, 106, 43, .15); }
+/* "Take on Chalky" is the hot button */
+.endless-card .tricky-btn.top { color: #2a0a0a; background: #ff5a1f; border-color: #ff8a4a; }
+.endless-card .tricky-btn.top:hover:not(:disabled) { color: #2a0a0a; background: #ff7a3a; }
+.endless-card .tricky-btn:disabled { color: rgba(255, 217, 176, .55); background: transparent; border-color: rgba(255, 140, 90, .35); }
+@keyframes lairGlow {
+  from { box-shadow: 0 0 0 1px rgba(255, 106, 43, .2), 0 0 10px rgba(255, 90, 30, .2); }
+  to   { box-shadow: 0 0 0 1px rgba(255, 106, 43, .35), 0 0 22px rgba(255, 90, 30, .45); }
+}
+@keyframes lairEmbers {
+  from { background-position: 10px 0, 60px 30px; }
+  to   { background-position: 10px -120px, 60px -140px; }
+}
+@keyframes lairLava { from { opacity: .6; } to { opacity: 1; } }
+
+/* Session banner in Endless: same spot as the tricky banner, lava-red, with the hearts in a row */
+.replay-banner.endless-banner:not([hidden]) {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 10px;
+  color: #ffd9b0; background: linear-gradient(90deg, #3a0d0d, #5c1410, #3a0d0d);
+  border: 1.5px solid #ff6a2b;
+}
+
+/* Pixel hearts. Each heart is a faint outline, two halves, and a crack.
+   .breaking (added by index.html for about 0.8s): the crack shows, the heart shakes and the halves fall apart.
+   .lost: only the faint outline is left. */
+.endless-hearts { display: inline-flex; align-items: center; gap: 4px; }
+.px-heart { display: inline-block; width: 24px; height: 22px; color: #ffd9b0; }
+.px-heart svg { display: block; width: 100%; height: 100%; overflow: visible; shape-rendering: crispEdges; }
+.ph-ghost { fill: currentColor; opacity: .25; }
+.ph-half { fill: #e8344a; transform-box: fill-box; }
+.ph-l { transform-origin: right bottom; }
+.ph-r { transform-origin: left bottom; }
+.ph-shine { fill: #ff9aa8; }
+.ph-crack { fill: #3a0a10; opacity: 0; }
+.px-heart.breaking svg { animation: phShake .1s steps(2) 3; }
+.px-heart.breaking .ph-crack { animation: phCrack .8s steps(4) forwards; }
+.px-heart.breaking .ph-l { animation: phFallL .6s .2s steps(6) forwards; }
+.px-heart.breaking .ph-r { animation: phFallR .6s .2s steps(6) forwards; }
+.px-heart.lost .ph-half,
+.px-heart.lost .ph-crack { display: none; }
+/* Endless game-over title: heart red instead of the "correct" green (reads well on the light and dark card) */
+.complete-kicker.endless-over { color: #e8344a; }
+@keyframes phShake { 0% { transform: translateX(-1px); } 100% { transform: translateX(1px); } }
+@keyframes phCrack { 0% { opacity: 0; } 25%, 75% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes phFallL { to { transform: translate(-3px, 8px) rotate(-30deg); opacity: 0; } }
+@keyframes phFallR { to { transform: translate(3px, 8px) rotate(30deg); opacity: 0; } }
+
+@media (max-width: 420px) {
+  .px-heart { width: 20px; height: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tricky-card.endless-card:not([hidden]),
+  .endless-card::before,
+  .endless-card::after { animation: none !important; }
+  /* No shake or falling halves: the heart just empties */
+  .px-heart.breaking svg,
+  .px-heart.breaking .ph-crack { animation: none !important; }
+  .px-heart.breaking .ph-half,
+  .px-heart.breaking .ph-crack { display: none; }
+}
+
+/* ---------- Endless: the lair background ----------
+   index.html puts .in-lair on <body> while the play screen is in Endless (showScreen()).
+   The page switches to a lava palette (dark in both themes, like the Home card), the floating
+   symbols glow like embers, sparks drift up and lava glows along the bottom of the screen. */
+body.in-lair {
+  --bg: #140707;
+  --surface: #1f0d0e;
+  --ink: #f6e6dc;
+  --muted: #b48c80;
+  --border: #4a2220;
+  --accent: #ff7a3a;
+  --accent-tint: #3a1710;
+  --on-accent: #1a0806;
+  --correct: #7fc9a3;
+  --correct-tint: #16281f;
+  --wrong: #ff7a3a;
+  --graph-grid: #2e1614;
+  --graph-line2: #7fb4e2;
+  --logo-invert: 1;
+  color-scheme: dark;
+  background:
+    radial-gradient(120% 55% at 50% 115%, rgba(255, 90, 20, .28), transparent 65%),
+    radial-gradient(90% 40% at 50% -10%, rgba(120, 20, 10, .35), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+body.in-lair .floating-symbol { color: #ff8a4a; opacity: .3; text-shadow: 0 0 8px rgba(255, 100, 40, .7); }
+body.in-lair .floating-symbols-layer::before,
+body.in-lair .floating-symbols-layer::after { content: ""; position: absolute; left: 0; right: 0; pointer-events: none; }
+/* Sparks: five layers of dots at different sizes, each drifting up by whole tile heights so the loop is seamless */
+body.in-lair .floating-symbols-layer::before {
+  top: 0; bottom: 0;
+  background-image:
+    radial-gradient(circle, #ffb347 0 1.5px, transparent 2px),
+    radial-gradient(circle, #ff6a2b 0 1px, transparent 1.5px),
+    radial-gradient(circle, #ffd34d 0 1px, transparent 1.5px),
+    radial-gradient(circle, #ff8a4a 0 1.5px, transparent 2px),
+    radial-gradient(circle, #ffb347 0 1px, transparent 1.5px);
+  background-size: 137px 173px, 211px 257px, 97px 139px, 163px 199px, 251px 293px;
+  background-position: 20px 0, 90px 40px, 50px 70px, 130px 110px, 10px 150px;
+  opacity: .45;
+  animation: lairSparks 12s linear infinite;
+}
+@keyframes lairSparks {
+  from { background-position: 20px 0, 90px 40px, 50px 70px, 130px 110px, 10px 150px; }
+  to   { background-position: 20px -173px, 90px -217px, 50px -208px, 130px -288px, 10px -143px; }
+}
+body.in-lair .floating-symbols-layer::after {
+  bottom: 0; height: 30vh;
+  background: linear-gradient(to top, rgba(255, 80, 20, .22), transparent);
+  animation: lairLava 2s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  body.in-lair .floating-symbols-layer::before,
+  body.in-lair .floating-symbols-layer::after { animation: none !important; }
+}
+
+/* ---------- Completing the square Hard: quadratic formula panel ---------- */
+/* Under the card from "Read off a, b and c" on. The letters flip to their numbers (b, then a, then c),
+   and a step's `focus` lights up the part it uses. a, b and c keep one colour each, here and on the card. */
+.formula-panel {
+  width: 100%;
+  margin-top: -8px;               /* a little closer to the card than the screen's 28px gap */
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 10px 14px 12px;
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px;
+  opacity: 0; transform: translateY(6px);
+  transition: opacity .3s ease, transform .3s ease;
+}
+.formula-panel[hidden] { display: none; }
+.formula-panel.show { opacity: 1; transform: none; }
+.fp-label {
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+.fp-math { font-family: var(--mono); font-size: 17px; font-weight: 600; line-height: 1.7; color: var(--ink); text-align: center; }
+.fp-group { display: inline-block; white-space: nowrap; }   /* wraps between groups, never inside one */
+.fp-var { display: inline-block; font-weight: 700; transition: transform .18s ease; }
+.fp-var.a, .pixel-card .equation .v-a { color: var(--accent); }
+.fp-var.b, .pixel-card .equation .v-b { color: var(--correct); }
+.fp-var.c, .pixel-card .equation .v-c { color: var(--graph-line2); }
+.fp-var.flip { transform: scale(0); }
+.fp-var.pop { animation: fpPop .35s cubic-bezier(.34,1.56,.64,1); }
+@keyframes fpPop { from { transform: scale(0); } to { transform: scale(1); } }
+.fp-dot { display: inline-block; width: 0; overflow: hidden; vertical-align: bottom; transition: width .2s ease; }
+.fp-dot.show { width: .6em; }
+.fp-focus { border-radius: 6px; transition: background .3s ease, box-shadow .3s ease; }
+.fp-focus.on { background: var(--accent-tint); box-shadow: 0 0 0 3px var(--accent-tint); }
+@media (max-width: 420px) {
+  .fp-math { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .formula-panel, .fp-var, .fp-dot, .fp-focus { transition: none !important; animation: none !important; }
+}

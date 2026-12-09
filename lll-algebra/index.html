@@ -1,0 +1,3308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="icon" href="core/favicon.svg" type="image/svg+xml">
+<title>LLL Algebra</title>
+<meta name="description" content="A free, gamified algebra game. Solve equations, quadratics, sequences and more, one step at a time, with Chalky. 13 topics, no account needed.">
+<!-- Link previews (WhatsApp, LINE, Slack, X, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LLL Algebra">
+<meta property="og:title" content="LLL Algebra">
+<meta property="og:description" content="A free, gamified algebra game. Solve equations, quadratics, sequences and more, one step at a time, with Chalky. 13 topics, no account needed.">
+<meta property="og:url" content="https://lll-algebra.pages.dev/">
+<meta property="og:image" content="https://lll-algebra.pages.dev/core/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LLL Algebra home screen with its topic cards">
+<meta name="twitter:card" content="summary_large_image">
+<style>html{background:#f6f3ee}html[data-theme="dark"]{background:#14181d}</style>
+<script src="core/theme.js"></script>
+<link href="core/vendor/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="core/brand.css">
+</head>
+<body>
+
+<div id="loadingOverlay" class="loading-overlay">
+  <div class="loading-dots">
+    <span></span><span></span><span></span>
+  </div>
+</div>
+
+<div id="floatingSymbolsLayer" class="floating-symbols-layer"></div>
+
+<div id="grandConfettiLayer" class="grand-confetti-layer"></div>
+
+<!-- Level-complete overlay -->
+<div class="complete-overlay" id="completeOverlay" hidden>
+  <div class="complete-backdrop"></div>
+  <div class="complete-card pixel-card" role="dialog" aria-modal="true" aria-labelledby="completeKicker">
+    <p class="complete-kicker" id="completeKicker"></p>
+    <p class="complete-sub" id="completeSub"></p>
+    <div class="complete-stars" id="completeStars"></div>
+    <div class="complete-graph" id="completeGraph" hidden>
+      <svg class="complete-graph-svg" id="completeGraphSvg" viewBox="0 0 280 280" role="img"></svg>
+      <div class="complete-graph-legend" id="completeGraphLegend"></div>
+    </div>
+    <div class="complete-numberline" id="completeNumberLine" hidden>
+      <svg class="complete-numberline-svg" id="completeNumberLineSvg" viewBox="0 0 280 50" role="img"></svg>
+      <p class="complete-numberline-label" id="completeNumberLineLabel"></p>
+    </div>
+    <div class="complete-buddy-row">
+      <div class="buddy-sprite complete-buddy" id="completeBuddy" aria-hidden="true"></div>
+      <p class="buddy-bubble complete-bubble" id="completeBubble" aria-live="polite"></p>
+    </div>
+    <p class="complete-best" id="completeBest" hidden></p>
+    <p class="complete-points" id="completePoints"></p>
+    <p class="complete-bonus" id="completeBonus" hidden></p>
+    <div class="complete-review" id="completeReview" hidden></div>
+    <p class="complete-explanation" id="completeExplanation" hidden></p>
+    <div class="complete-actions">
+      <button class="complete-btn primary" id="completePrimaryBtn"></button>
+      <button class="complete-btn share-btn" id="completeShareBtn" data-i18n-aria="shareAria" hidden></button>
+      <div class="complete-secondary">
+        <button class="complete-btn secondary" id="completeRetryBtn"></button>
+        <button class="complete-btn secondary" id="completeLevelsBtn"></button>
+      </div>
+      <button class="complete-btn secondary complete-watch-btn" id="completeWatchBtn" hidden></button>
+    </div>
+  </div>
+</div>
+
+<!-- Tier tip overlay: one-time tip from Chalky the first time a tier with a new move is opened -->
+<div class="tip-overlay" id="tipOverlay" hidden>
+  <div class="tip-backdrop"></div>
+  <div class="tip-card pixel-card" role="dialog" aria-modal="true" aria-labelledby="tipTag">
+    <div class="tip-head">
+      <div class="buddy-sprite tip-buddy" id="tipBuddy" aria-hidden="true"></div>
+      <div class="tip-head-text">
+        <span class="tip-tag" id="tipTag"></span>
+        <p class="tip-text" id="tipText" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="tip-demo" id="tipDemo">
+      <p class="tip-demo-label" id="tipDemoLabel"></p>
+      <div class="tip-picture" id="tipPicture" hidden></div>
+      <div class="equation-card pixel-card tip-demo-card" id="tipFromCard"><p class="equation tip-demo-eq" id="tipFrom"></p></div>
+      <p class="tip-demo-move" id="tipMove"></p>
+      <div class="equation-card pixel-card tip-demo-card"><p class="equation tip-demo-eq" id="tipTo"></p></div>
+    </div>
+    <button class="complete-btn primary tip-ok-btn" id="tipOkBtn"></button>
+  </div>
+</div>
+
+<!-- Formula sheet: 📐 on level select and next to Hint. Entries in formulas.js -->
+<div class="formula-overlay" id="formulaOverlay" hidden>
+  <div class="formula-backdrop" id="formulaBackdrop"></div>
+  <div class="formula-wrap">
+    <div class="buddy-sprite formula-buddy" id="formulaBuddy" aria-hidden="true"></div>
+    <div class="formula-card pixel-card" role="dialog" aria-modal="true" aria-labelledby="formulaTitle">
+      <div class="formula-head">
+        <h2 class="formula-title" id="formulaTitle"></h2>
+        <button class="formula-close-btn" id="formulaCloseBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="formula-list" id="formulaList"></div>
+      <button class="complete-btn primary formula-ok-btn" id="formulaOkBtn"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Settings: ⚙️ in the top bar. Sound, theme and Reset progress (with a confirm step). English only: no language selector. -->
+<div class="settings-overlay" id="settingsOverlay" hidden>
+  <div class="settings-backdrop" id="settingsBackdrop"></div>
+  <div class="settings-card pixel-card" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="settings-head">
+      <h2 class="settings-title" id="settingsTitle" data-i18n="settingsTitle">Settings</h2>
+      <button class="formula-close-btn" id="settingsCloseBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="settings-main" id="settingsMain">
+      <div class="settings-row">
+        <span class="settings-label" id="settingsSoundLabel" data-i18n="settingsSound">Sound</span>
+        <div class="seg" id="settingsSound" role="group" aria-labelledby="settingsSoundLabel"></div>
+      </div>
+      <div class="settings-row">
+        <span class="settings-label" id="settingsThemeLabel" data-i18n="settingsTheme">Theme</span>
+        <div class="seg" id="settingsTheme" role="group" aria-labelledby="settingsThemeLabel"></div>
+      </div>
+      <div class="settings-reset">
+        <button class="complete-btn danger" id="settingsResetBtn" data-i18n="settingsReset">Reset progress</button>
+        <p class="settings-note" data-i18n="settingsResetNote">Clears your stars, scores and achievements. Sound and theme stay as they are.</p>
+      </div>
+      <button class="complete-btn primary settings-done-btn" id="settingsDoneBtn" data-i18n="settingsDone">Done</button>
+    </div>
+    <div class="settings-confirm" id="settingsConfirm" hidden>
+      <p class="settings-confirm-title" data-i18n="settingsResetTitle">Reset all progress?</p>
+      <p class="settings-note" data-i18n="settingsResetWarn">Every star, score, streak and achievement will be cleared, and the intro and tips will show again. This can't be undone.</p>
+      <div class="settings-confirm-actions">
+        <button class="complete-btn secondary" id="settingsCancelBtn" data-i18n="settingsCancel">Cancel</button>
+        <button class="complete-btn danger" id="settingsConfirmBtn" data-i18n="settingsResetYes">Reset</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="achievementToast" class="achievement-toast">
+  <span class="achievement-toast-icon">🏆</span>
+  <span class="achievement-toast-text" id="achievementToastText"></span>
+</div>
+
+<div id="achievementsModal" class="achievements-modal">
+  <div class="achievements-modal-backdrop" id="achievementsBackdrop"></div>
+  <div class="achievements-modal-card">
+    <div class="achievements-modal-header">
+      <h2><span data-i18n="achievementsTitle">Achievements</span><span class="achievements-total" id="achievementsTotal"></span></h2>
+      <button class="achievements-close-btn" id="achievementsCloseBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="achievements-list" id="achievementsList"></div>
+  </div>
+</div>
+
+<div id="tutorialOverlay" class="intro-overlay">
+  <div class="intro-content">
+    <div class="intro-fade" id="tutFade1">
+      <span class="topic-card-sample" id="tutSample"></span>
+      <h2 id="tutTitle"></h2>
+      <div class="tut-narrator">
+        <div class="buddy-sprite tut-buddy" id="tutBuddy" aria-hidden="true"></div>
+        <p class="tut-speech" id="tutBody"></p>
+      </div>
+    </div>
+
+    <div class="intro-fade" id="tutFade2">
+      <div class="step-progress intro-demo-dots" id="tutStepDots"></div>
+      <div class="equation-card pixel-card intro-demo-card" id="tutEquationCard">
+        <p class="equation intro-demo-eq" id="tutEquation"></p>
+      </div>
+      <p class="expand-prompt" id="tutPrompt" hidden></p>
+      <div class="intro-demo-choices" id="tutChoices"></div>
+    </div>
+
+    <div class="intro-fade" id="tutFade3">
+      <ul class="intro-tips" id="tutTips"></ul>
+      <button class="intro-start-btn" id="tutStartBtn"></button>
+    </div>
+
+    <button class="tut-home-btn" id="tutHomeBtn" data-i18n="backHome">Home</button>
+    <button class="tut-skip-btn" id="tutSkipBtn"></button>
+  </div>
+</div>
+
+<div id="introOverlay" class="intro-overlay">
+  <div class="intro-content">
+    <div class="intro-fade" id="introFade1">
+      <span class="brand-logo"><img src="core/logo.svg" alt="LLL"></span>
+      <p class="intro-brand-title" data-i18n="gameTitle">LLL Algebra</p>
+    </div>
+
+    <div class="intro-fade" id="introFade2">
+      <div class="tut-narrator intro-narrator">
+        <div class="buddy-sprite tut-buddy" id="introBuddy" aria-hidden="true"></div>
+        <p class="tut-speech" id="introSpeech" aria-live="polite"></p>
+      </div>
+      <div class="intro-visual" id="introVisual"></div>
+      <div class="step-progress" id="introDots"></div>
+      <button class="intro-start-btn" id="introNextBtn"></button>
+    </div>
+
+    <button class="tut-home-btn" id="introHomeBtn" data-i18n="backHome">Home</button>
+    <button class="tut-skip-btn" id="introSkipBtn"></button>
+  </div>
+</div>
+
+<header class="topbar">
+  <button type="button" class="brand" id="brandHomeBtn" aria-label="LLL Algebra — go to the home screen">
+    <span class="brand-logo"><img src="core/logo.svg" alt="LLL"></span>
+    <span class="brand-name" data-i18n="gameTitle">LLL Algebra</span>
+  </button>
+  <div class="topbar-controls">
+    <button class="howto-btn" id="howtoBtn" aria-label="How to play">❔</button>
+    <button class="trophy-btn" id="trophyBtn" aria-label="Achievements">🏆<span class="trophy-dot" id="trophyDot" hidden></span></button>
+    <button class="howto-btn" id="settingsBtn" aria-label="Settings" data-i18n-aria="settingsAria">⚙️</button>
+    <div id="themeHost"></div>
+  </div>
+</header>
+
+<main class="stage">
+
+
+  <!-- ===== Home screen ===== -->
+  <section class="screen" id="screenHome" hidden>
+    <button class="daily-card" id="dailyCard">
+      <span class="daily-card-icon">📅</span>
+      <div class="daily-card-text">
+        <div class="daily-card-title" data-i18n="dailyTitle">Today's Challenge</div>
+        <div class="daily-card-status" id="dailyCardStatus"></div>
+      </div>
+    </button>
+
+    <button class="daily-card review-card" id="reviewCard">
+      <span class="daily-card-icon">🔀</span>
+      <div class="daily-card-text">
+        <div class="daily-card-title" data-i18n="reviewTitle">Mixed Review</div>
+        <div class="daily-card-status" id="reviewCardStatus"></div>
+      </div>
+    </button>
+
+    <!-- Endless: questions keep coming until the 3 lives run out (#endless/cleared · #endless/full) -->
+    <div class="tricky-card endless-card" id="endlessCard">
+      <div class="tricky-head">
+        <span class="daily-card-icon">🔥</span>
+        <div class="daily-card-text">
+          <div class="daily-card-title" id="endlessCardTitle">Endless</div>
+          <div class="daily-card-status" id="endlessCardStatus"></div>
+        </div>
+      </div>
+      <div class="tricky-rows" id="endlessRows"></div>
+    </div>
+
+    <div class="tricky-card" id="trickyCard" hidden>
+      <div class="tricky-head">
+        <span class="daily-card-icon">🎯</span>
+        <div class="daily-card-text">
+          <div class="daily-card-title" data-i18n="trickyTitle">Your tricky spots</div>
+          <div class="daily-card-status" data-i18n="trickySub">Slips that keep coming back</div>
+        </div>
+      </div>
+      <div class="tricky-rows" id="trickyRows"></div>
+    </div>
+
+    <div class="home-buddy">
+      <div class="home-buddy-wrap">
+        <span class="home-tap-hint" id="homeTapHint" data-i18n="homeTapHint" hidden>Tap me!</span>
+        <button class="buddy-sprite home-buddy-sprite" id="homeBuddy" aria-label="Chalky"></button>
+      </div>
+      <p class="buddy-bubble home-bubble show" id="homeBubble" aria-live="polite"></p>
+    </div>
+
+    <p class="home-kicker" data-i18n="homeKicker">Choose a topic</p>
+
+    <div class="topic-cards" id="topicCards">
+      <button class="topic-card" data-topic="equation">
+        <span class="topic-card-sample">x + 5 = 12</span>
+        <span class="topic-card-title" data-i18n="topicEquation">Equations</span>
+        <span class="topic-card-desc" data-i18n="topicEquationDesc">Find the value of x</span>
+        <span class="topic-card-progress" data-progress="equation">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="inequality">
+        <span class="topic-card-sample">-3x &gt; 12</span>
+        <span class="topic-card-title" data-i18n="topicInequality">Inequalities</span>
+        <span class="topic-card-desc" data-i18n="topicInequalityDesc">Find the range of x — watch the sign!</span>
+        <span class="topic-card-progress" data-progress="inequality">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="brackets">
+        <span class="topic-card-sample">2(x + 3) = 14</span>
+        <span class="topic-card-title" data-i18n="topicBrackets">Brackets</span>
+        <span class="topic-card-desc" data-i18n="topicBracketsDesc">Expand, then solve for x</span>
+        <span class="topic-card-progress" data-progress="brackets">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="quadratic">
+        <span class="topic-card-sample">x² + 5x + 6 = 0</span>
+        <span class="topic-card-title" data-i18n="topicQuadratic">Quadratics</span>
+        <span class="topic-card-desc" data-i18n="topicQuadraticDesc">Factorise, then find both answers</span>
+        <span class="topic-card-progress" data-progress="quadratic">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="system">
+        <span class="topic-card-sample">x + y = 9<br>2x - y = 3</span>
+        <span class="topic-card-title" data-i18n="topicSystem">Systems</span>
+        <span class="topic-card-desc" data-i18n="topicSystemDesc">Two equations — find x and y</span>
+        <span class="topic-card-progress" data-progress="system">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="fraction">
+        <span class="topic-card-sample">x/2 + x/3 = 5</span>
+        <span class="topic-card-title" data-i18n="topicFraction">Fractions</span>
+        <span class="topic-card-desc" data-i18n="topicFractionDesc">Clear the fractions, then solve for x</span>
+        <span class="topic-card-progress" data-progress="fraction">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="subject">
+        <span class="topic-card-sample">y = 2x + 1</span>
+        <span class="topic-card-title" data-i18n="topicSubject">Formulas</span>
+        <span class="topic-card-desc" data-i18n="topicSubjectDesc">Make a different letter the subject</span>
+        <span class="topic-card-progress" data-progress="subject">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="expression">
+        <span class="topic-card-sample">4x + 3 + 2x</span>
+        <span class="topic-card-title" data-i18n="topicExpression">Expressions</span>
+        <span class="topic-card-desc" data-i18n="topicExpressionDesc">Collect like terms to simplify</span>
+        <span class="topic-card-progress" data-progress="expression">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="factorise">
+        <span class="topic-card-sample">(x + 3)(x - 2)</span>
+        <span class="topic-card-title" data-i18n="topicFactorise">Expand &amp; factorise</span>
+        <span class="topic-card-desc" data-i18n="topicFactoriseDesc">Multiply out brackets, then put them back</span>
+        <span class="topic-card-progress" data-progress="factorise">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="indices">
+        <span class="topic-card-sample">x<span class="pow">3</span> × x<span class="pow">4</span></span>
+        <span class="topic-card-title" data-i18n="topicIndices">Indices</span>
+        <span class="topic-card-desc" data-i18n="topicIndicesDesc">Use the laws of indices to simplify powers</span>
+        <span class="topic-card-progress" data-progress="indices">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="roots">
+        <span class="topic-card-sample">(x + 3)² = 16</span>
+        <span class="topic-card-title" data-i18n="topicRoots">Completing the square</span>
+        <span class="topic-card-desc" data-i18n="topicRootsDesc">Square roots, completing the square and the quadratic formula</span>
+        <span class="topic-card-progress" data-progress="roots">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="line">
+        <span class="topic-card-sample">y = 2x + 3</span>
+        <span class="topic-card-title" data-i18n="topicLine">Straight lines</span>
+        <span class="topic-card-desc" data-i18n="topicLineDesc">Gradient, intercept and the equation of a line</span>
+        <span class="topic-card-progress" data-progress="line">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+      <button class="topic-card" data-topic="sequence">
+        <span class="topic-card-sample">3, 7, 11, ...</span>
+        <span class="topic-card-title" data-i18n="topicSequence">Sequences</span>
+        <span class="topic-card-desc" data-i18n="topicSequenceDesc">Find the rule, then any term</span>
+        <span class="topic-card-progress" data-progress="sequence">
+          <span class="topic-card-bar"><span class="topic-card-bar-fill"></span></span>
+          <span class="topic-card-count"></span>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== Level select screen ===== -->
+  <section class="screen" id="screenLevels" hidden>
+    <div class="play-header">
+      <button class="back-btn" id="levelsBackBtn"><span aria-hidden="true">←</span> <span data-i18n="backHome">Home</span></button>
+      <button class="howto-btn levels-help-btn levels-formula-btn" id="levelsFormulaBtn" aria-label="Show the formulas for this topic" data-i18n-aria="formulaSheetAria" hidden>📐</button>
+      <button class="howto-btn levels-help-btn" id="levelsHelpBtn" aria-label="How this topic works" data-i18n-aria="tutHelpAria">❔</button>
+    </div>
+    <div class="levels-head">
+      <span class="topic-card-sample" id="levelsSample"></span>
+      <h2 class="levels-title" id="levelsTitle"></h2>
+      <p class="levels-summary" id="levelsSummary"></p>
+    </div>
+    <div class="levels-tiers" id="levelsTiers"></div>
+  </section>
+
+  <!-- ===== Play screen ===== -->
+  <section class="screen" id="screenPlay" hidden>
+    <div class="play-header">
+      <button class="back-btn" id="backBtn"><span aria-hidden="true">←</span> <span id="backBtnLabel" data-i18n="backLevels">Levels</span></button>
+      <span class="play-level-label" id="playLevelLabel"></span>
+    </div>
+
+    <div class="hud">
+      <span data-i18n="scoreLabel">Score</span>&nbsp;<strong id="hudScore">0</strong>
+      <span data-i18n="levelLabel">Level</span>&nbsp;<strong id="hudLevel">1 / 1</strong>
+    </div>
+
+    <p class="replay-banner" id="replayBanner" hidden></p>
+    <p class="replay-banner tricky-banner" id="trickyBanner" hidden></p>
+
+    <div class="step-progress" id="stepProgress"></div>
+
+    <div class="equation-card pixel-card" id="equationCard">
+      <p class="equation" id="equationText">x + 5 = 12</p>
+    </div>
+
+    <!-- Completing the square Hard: the quadratic formula, filled in once a, b and c are read off -->
+    <div class="formula-panel" id="formulaPanel" hidden>
+      <span class="fp-label" data-i18n="formulaPanelLabel">Quadratic formula</span>
+      <div class="fp-math" id="fpMath"></div>
+    </div>
+
+    <!-- Straight lines: two-point levels show the points then the rise and run; graph levels show the line (graph.js showPlayGraph) -->
+    <div class="play-graph" id="playGraph" hidden>
+      <svg class="play-graph-svg" id="playGraphSvg" viewBox="0 0 280 280" role="img"></svg>
+    </div>
+
+    <p class="expand-prompt" id="expandPrompt" hidden></p>
+
+    <div class="choices" id="choicesGrid"></div>
+
+    <div class="replay-end" id="replayEnd" hidden>
+      <p class="replay-end-note" id="replayEndNote"></p>
+      <div class="replay-end-actions">
+        <button class="complete-btn primary" id="replayTryBtn"></button>
+        <button class="complete-btn secondary" id="replayLevelsBtn"></button>
+      </div>
+    </div>
+
+    <div class="hint-text" id="hintText"></div>
+
+    <div class="controls-row">
+      <div class="hint-group">
+        <button class="hint-btn" id="hintBtn" data-i18n="hintBtn">Hint (−2 pts)</button>
+        <button class="hint-btn show-me-btn" id="showMeBtn" data-i18n="showMeBtn" hidden>Show me</button>
+        <button class="hint-btn formula-btn" id="formulaBtn" data-i18n="formulaSheetBtn" hidden>📐 Formulas</button>
+      </div>
+      <div class="buddy">
+        <p class="buddy-bubble" id="buddyBubble" aria-live="polite"></p>
+        <div class="buddy-sprite" id="buddySprite" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="core/i18n.js"></script>
+<script type="module">
+  import { LEVELS, LEVELS_BY_TOPIC_AND_DIFFICULTY, ACHIEVEMENTS, TIER_TIPS } from "./levels.js";
+  import { STRINGS } from "./strings.js";
+  import { sfx, isSoundOn, setSoundOn, startMusic, stopMusic } from "./sound.js";
+  import { showSystemGraph, showLineGraph, clearSystemGraph, showNumberLine, clearNumberLine, afterGraphDrawn, showPlayGraph } from "./graph.js";
+  import { setMathText, appendWithPowers, makePow, eqUnits, eqLineLen } from "./mathtext.js";
+  import { TOPIC_FORMULAS, formulaText, hasFormulas } from "./formulas.js";
+  import { BUDDY_SVG, CHALKY_IDLES, buddyLine, makeBuddy } from "./chalky.js";
+  import { CHOICE_PROMPT_KEYS, actionLabel, makeDistractors, practiceKinds, isLongChoice } from "./choices.js";
+  import { initFloatingSymbols, burstGrandConfetti } from "./effects.js";
+  import { dailyShareText, endlessShareText, makeDailyCard, makeEndlessCard, shareCard } from "./share.js";
+
+  // ---------- i18n (English only; no language selector) ----------
+  try { localStorage.setItem("lll_lang", "en"); } catch (e) { /* storage unavailable */ }
+  LLL_I18N.init(STRINGS);
+  document.getElementById("themeHost").appendChild(LLL_THEME.button());
+
+  // ---------- game state ----------
+  let levelIndex = 0;
+  let stepIndex = 0;
+  let score = 0;
+  let hintUsedThisStep = false;
+  let currentEquationText = "";
+  let firstRender = true;
+  let displayedEquationText = null;
+  let completedLoops = 0;
+  let activeTopic = "equation";
+  let activeDifficulty = "easy";
+  let activeLevels = levelsFor(activeTopic, activeDifficulty);
+  let streak = 0;
+  let hintUsedThisLevel = false;
+  let unlockedAchievements = new Set();
+  let totalSolves = 0;
+  let dailyStreak = 0;
+  let lastDailySolvedDate = null; // "YYYY-MM-DD" string
+  let inDailyMode = false;
+  let dailyLevel = null;
+  let wrongThisLevel = 0;   // wrong taps on the current level (for stars)
+  let levelProgress = {};   // { [level id]: { stars: 1–3 } } — best result per level
+  let regularLevelState = null; // regular level's step/hint/wrong state, parked during Today's Challenge / Mixed Review
+  let inReviewMode = false;
+  let review = null;        // { levels, index, score, results: [{ topic, clean }] } — current Mixed Review session
+  let reviewBest = 0;       // best Mixed Review session score
+  let endlessBest = { cleared: 0, full: 0 };   // best Endless run (questions solved) per mode
+  let newAchievements = new Set();   // unlocked but not yet seen in the panel (lights the 🏆 dot)
+  let wrongThisStep = 0;        // wrong taps on the current step (2 → "Show me" appears)
+  let wrongStepKey = null;      // "level id:step" the counter belongs to, so a re-render doesn't reset it
+  let watchedLevelId = null;    // level whose solution was watched; its next solve is capped at 1★
+  let replaying = false;        // true while "Show me" is playing the solution
+  let replayCapped = true;      // false when replaying a ★★★ level from the complete card (free practice)
+  let mistakes = {};            // Tricky spots: { [kind]: { n, clean } } — n = slip count, clean = clean passes toward fading one
+  let totalSlips = 0;           // all slips ever counted (unlocks the Tricky spots card at 10)
+  let slipsThisStep = new Set();   // kinds already counted on the current step (once per step)
+  let stepKinds = new Set();       // kinds offered as wrong options on the current step
+
+  const $eq = document.getElementById("equationText");
+  const $choices = document.getElementById("choicesGrid");
+  const $expandPrompt = document.getElementById("expandPrompt");
+  const $hintText = document.getElementById("hintText");
+  const $hintBtn = document.getElementById("hintBtn");
+  const $hudScore = document.getElementById("hudScore");
+  const $hudLevel = document.getElementById("hudLevel");
+  const $playLevelLabel = document.getElementById("playLevelLabel");
+  const $achievementToast = document.getElementById("achievementToast");
+  const $achievementToastText = document.getElementById("achievementToastText");
+  const $trophyBtn = document.getElementById("trophyBtn");
+  const $trophyDot = document.getElementById("trophyDot");
+  const $achievementsModal = document.getElementById("achievementsModal");
+  const $achievementsBackdrop = document.getElementById("achievementsBackdrop");
+  const $achievementsCloseBtn = document.getElementById("achievementsCloseBtn");
+  const $achievementsList = document.getElementById("achievementsList");
+  const $achievementsTotal = document.getElementById("achievementsTotal");
+  const $dailyCard = document.getElementById("dailyCard");
+  const $dailyCardStatus = document.getElementById("dailyCardStatus");
+  const $reviewCard = document.getElementById("reviewCard");
+  const $reviewCardStatus = document.getElementById("reviewCardStatus");
+  const $endlessCard = document.getElementById("endlessCard");
+  const $endlessCardTitle = document.getElementById("endlessCardTitle");
+  const $endlessCardStatus = document.getElementById("endlessCardStatus");
+  const $endlessRows = document.getElementById("endlessRows");
+  const $introOverlay = document.getElementById("introOverlay");
+  const $howtoBtn = document.getElementById("howtoBtn");
+  const $equationCard = document.getElementById("equationCard");
+  const $screenHome = document.getElementById("screenHome");
+  const $screenPlay = document.getElementById("screenPlay");
+  const $topicCards = document.getElementById("topicCards");
+  const $backBtn = document.getElementById("backBtn");
+  const $backBtnLabel = document.getElementById("backBtnLabel");
+  const $screenLevels = document.getElementById("screenLevels");
+  const $completeOverlay = document.getElementById("completeOverlay");
+  const $completeKicker = document.getElementById("completeKicker");
+  const $completeSub = document.getElementById("completeSub");
+  const $completeStars = document.getElementById("completeStars");
+  const $completeBest = document.getElementById("completeBest");
+  const $completePoints = document.getElementById("completePoints");
+  const $completeBonus = document.getElementById("completeBonus");
+  const $completeReview = document.getElementById("completeReview");
+  const $completeExplanation = document.getElementById("completeExplanation");
+  const $completePrimaryBtn = document.getElementById("completePrimaryBtn");
+  const $completeRetryBtn = document.getElementById("completeRetryBtn");
+  const $completeLevelsBtn = document.getElementById("completeLevelsBtn");
+  const $levelsBackBtn = document.getElementById("levelsBackBtn");
+  const $levelsSample = document.getElementById("levelsSample");
+  const $levelsTitle = document.getElementById("levelsTitle");
+  const $levelsSummary = document.getElementById("levelsSummary");
+  const $levelsTiers = document.getElementById("levelsTiers");
+  const $showMeBtn = document.getElementById("showMeBtn");
+  const $formulaBtn = document.getElementById("formulaBtn");
+  const $levelsFormulaBtn = document.getElementById("levelsFormulaBtn");
+  const $formulaOverlay = document.getElementById("formulaOverlay");
+  const $replayBanner = document.getElementById("replayBanner");
+  const $replayEnd = document.getElementById("replayEnd");
+  const $replayEndNote = document.getElementById("replayEndNote");
+  const $replayTryBtn = document.getElementById("replayTryBtn");
+  const $replayLevelsBtn = document.getElementById("replayLevelsBtn");
+  const $completeWatchBtn = document.getElementById("completeWatchBtn");
+  const $completeShareBtn = document.getElementById("completeShareBtn");
+  const $trickyCard = document.getElementById("trickyCard");
+  const $trickyRows = document.getElementById("trickyRows");
+  const $trickyBanner = document.getElementById("trickyBanner");
+
+  let achievementToastTimeout;
+  const loadStart = performance.now();
+
+  const STORAGE_KEY = "lll_algebra_progress";
+
+  // ---------- persistence ----------
+  function saveProgress() {
+    // During Today's Challenge / Mixed Review, save the parked regular-level state, not the side mode's.
+    const reg = (inDailyMode || inReviewMode) && regularLevelState
+      ? regularLevelState
+      : { stepIndex, hintUsedThisLevel, wrongThisLevel };
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        activeTopic, activeDifficulty, levelIndex, score, completedLoops, streak,
+        stepIndex: reg.stepIndex, hintUsedThisLevel: reg.hintUsedThisLevel, wrongThisLevel: reg.wrongThisLevel,
+        levelProgress,
+        unlockedAchievements: [...unlockedAchievements], totalSolves,
+        dailyStreak, lastDailySolvedDate, reviewBest, endlessBest,
+        newAchievements: [...newAchievements],
+        watchedLevelId,
+        mistakes, totalSlips
+      }));
+    } catch (e) { /* localStorage unavailable — fail silently */ }
+  }
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      const topic = LEVELS_BY_TOPIC_AND_DIFFICULTY[saved.activeTopic] ? saved.activeTopic : "equation";
+      activeDifficulty = levelsFor(topic, saved.activeDifficulty).length ? saved.activeDifficulty : "easy";
+      setActiveTopic(topic, false);
+      if (typeof saved.levelIndex === "number" && saved.levelIndex < activeLevels.length) {
+        levelIndex = saved.levelIndex;
+        const totalSteps = activeLevels[levelIndex].steps.length;
+        stepIndex = (typeof saved.stepIndex === "number" && saved.stepIndex < totalSteps) ? saved.stepIndex : 0;
+        score = saved.score || 0;
+        completedLoops = saved.completedLoops || 0;
+        streak = saved.streak || 0;
+        unlockedAchievements = new Set(saved.unlockedAchievements || []);
+        totalSolves = saved.totalSolves || 0;
+        dailyStreak = saved.dailyStreak || 0;
+        lastDailySolvedDate = saved.lastDailySolvedDate || null;
+        reviewBest = saved.reviewBest || 0;
+        if (saved.endlessBest && typeof saved.endlessBest === "object") {
+          endlessBest = { cleared: saved.endlessBest.cleared || 0, full: saved.endlessBest.full || 0 };
+        }
+        newAchievements = new Set(saved.newAchievements || []);
+        watchedLevelId = saved.watchedLevelId || null;
+        mistakes = (saved.mistakes && typeof saved.mistakes === "object") ? saved.mistakes : {};
+        totalSlips = saved.totalSlips || 0;
+        hintUsedThisLevel = !!saved.hintUsedThisLevel;
+        wrongThisLevel = saved.wrongThisLevel || 0;
+        levelProgress = (saved.levelProgress && typeof saved.levelProgress === "object") ? saved.levelProgress : {};
+      }
+    } catch (e) { /* corrupted/unavailable — start fresh */ }
+  }
+
+  // ---------- daily challenge helpers ----------
+  // Local date, so Today's Challenge, "completed today" and the streak all roll over at local midnight
+  function getDateKey(d = new Date()) {
+    const pad = n => String(n).padStart(2, "0");
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; // "YYYY-MM-DD"
+  }
+
+  function getDayOfYear(d = new Date()) {
+    const start = new Date(d.getFullYear(), 0, 0);
+    const diff = d - start;
+    return Math.floor(diff / 86400000);
+  }
+
+  // Rotates through the topics day by day (Equations → Inequalities → … → Formulas → Equations),
+  // stepping through each topic's Easy + Medium levels. Hard is left out because
+  // Today's Challenge isn't locked behind progress.
+  function getTodaysLevel() {
+    const day = getDayOfYear();
+    const topics = Object.keys(LEVELS_BY_TOPIC_AND_DIFFICULTY);
+    const topic = topics[day % topics.length];
+    const pool = LEVELS.filter(l => l.topic === topic && l.difficulty !== "hard");
+    return pool[Math.floor(day / topics.length) % pool.length];
+  }
+
+  function isDailyCompletedToday() {
+    return lastDailySolvedDate === getDateKey();
+  }
+
+  function currentLang() {
+    return LLL_I18N.lang() || "en"; // same source as the UI text, even if localStorage is blocked
+  }
+
+  // setMathText() lives in mathtext.js.
+
+  function updateDailyCard() {
+    if (isDailyCompletedToday()) {
+      $dailyCardStatus.textContent = LLL_I18N.t("dailyCompleted") || "✓ Completed — come back tomorrow";
+      $dailyCard.classList.add("completed");
+    } else {
+      $dailyCardStatus.textContent = `🔥 ${dailyStreak} ${LLL_I18N.t("dailyStreakLabel") || "day streak"}`;
+      $dailyCard.classList.remove("completed");
+    }
+  }
+
+  $dailyCard.addEventListener("click", () => {
+    if (isDailyCompletedToday()) return;
+    go("#daily");
+  });
+
+  function currentLevel() {
+    if (inDailyMode) return dailyLevel;
+    if (inReviewMode) return review.levels[review.index];
+    return activeLevels[levelIndex];
+  }
+  function currentStep() { return currentLevel().steps[stepIndex]; }
+
+  // ---------- chalk-erase signature element ----------
+  function buildStepDots(numSteps) {
+    const $sp = document.getElementById("stepProgress");
+    $sp.innerHTML = "";
+    for (let i = 0; i < numSteps; i++) {
+      const dot = document.createElement("span");
+      dot.className = "step-dot";
+      $sp.appendChild(dot);
+    }
+  }
+
+  function updateStepDots(stepIdx, numSteps, solved) {
+    const $sp = document.getElementById("stepProgress");
+    [...$sp.children].forEach((dot, i) => {
+      dot.classList.toggle("filled", i < stepIdx);
+      dot.classList.toggle("solved", solved && i === numSteps - 1);
+    });
+  }
+
+  function burstChalkDust() {
+    const rect = $eq.getBoundingClientRect();
+    for (let i = 0; i < 14; i++) {
+      const p = document.createElement("span");
+      p.className = "chalk-dust-piece";
+      p.style.left = `${rect.left + Math.random() * rect.width}px`;
+      p.style.top = `${rect.top + rect.height / 2 + (Math.random() * 20 - 10)}px`;
+      p.style.setProperty("--dx", `${Math.random() * 60 - 30}px`);
+      p.style.setProperty("--dy", `${-(20 + Math.random() * 40)}px`);
+      p.style.animationDuration = `${0.5 + Math.random() * 0.3}s`;
+      document.body.appendChild(p);
+      p.addEventListener("animationend", () => p.remove());
+    }
+  }
+
+  // ---------- sound ----------
+  // Effects and the on/off setting live in sound.js; the switch is on the Settings screen.
+
+  // ---------- chalk buddy (companion character) ----------
+  // Sprites, idles, buddyLine() and makeBuddy() live in chalky.js.
+  const REDUCED_MOTION = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+  // The play-screen buddy (beside the Hint button)
+  // Normal modes: the waiting nudges below come first, and he dozes ~45 s after his last reaction.
+  // Endless: boss Chalky taunts after ~8 s instead. The next reaction wakes him either way.
+  const playBuddy = makeBuddy(document.getElementById("buddySprite"), document.getElementById("buddyBubble"), {
+    idles: {
+      delay: () => isEndless() ? 8000 : 45000,
+      pick: () => isEndless() ? CHALKY_IDLES.bossTaunt : CHALKY_IDLES.dozeNudge,   // no hints in Endless, so no hint nudge
+      canPlay: () => !$screenPlay.hidden && $completeOverlay.hidden && $tipOverlay.hidden && $formulaOverlay.hidden && !replaying && !document.hidden
+    }
+  });
+  function buddyIdle() { playBuddy.idle(); }
+  function buddyReact(mood, opts) { playBuddy.react(mood, opts); }
+
+  // Waiting nudges (normal modes only): calm at ~12 s, a nudge that never gives the answer at ~25 s, and the
+  // Hint button at ~45 s (once per step, only if it's there and unused). render() starts them for each step,
+  // and any tap clears them. Endless has no hints, so boss Chalky's taunts take over there.
+  const WAIT_STAGES = [[12000, "buddyWaitCalm"], [25000, "buddyWaitLook"], [45000, "buddyWaitHint"]];
+  let waitTimers = [];
+  let hintNudgedKey = null;
+  function clearWaitNudges() { waitTimers.forEach(clearTimeout); waitTimers = []; }
+  function scheduleWaitNudges() {
+    clearWaitNudges();
+    if (isEndless() || replaying) return;
+    const key = `${currentLevel().id}:${stepIndex}`;
+    WAIT_STAGES.forEach(([ms, lineKey]) => waitTimers.push(setTimeout(() => {
+      if (isEndless() || replaying || document.hidden || $screenPlay.hidden) return;
+      if (!$completeOverlay.hidden || !$tipOverlay.hidden || !$formulaOverlay.hidden) return;
+      if (`${currentLevel().id}:${stepIndex}` !== key) return;   // already on another step
+      if (lineKey === "buddyWaitHint") {
+        if ($hintBtn.hidden || hintUsedThisStep || hintNudgedKey === key) return;
+        hintNudgedKey = key;
+      }
+      buddyReact("thinking", { line: buddyLine(lineKey), ms: 3500 });
+    }, ms)));
+  }
+
+  // Toasts queue up, so two achievements unlocked by the same solve (e.g. Tier Cleared +
+  // a topic Warm-up) show one after the other instead of the second overwriting the first.
+  const TOAST_MS = 4500;   // how long each achievement toast stays on screen
+  const toastQueue = [];
+  let toastShowing = false;
+
+  function showAchievementToast(name) {
+    toastQueue.push(name);
+    if (!toastShowing) showNextToast();
+  }
+
+  function showNextToast() {
+    if (!toastQueue.length) { toastShowing = false; return; }
+    toastShowing = true;
+    $achievementToastText.textContent = toastQueue.shift();
+    $achievementToast.classList.add("show");
+    sfx.achievement();
+    achievementToastTimeout = setTimeout(() => {
+      $achievementToast.classList.remove("show");
+      setTimeout(showNextToast, 400);   // let the slide-out finish before the next one
+    }, TOAST_MS);
+  }
+
+  // silent: unlock without a toast (used to backfill achievements from existing progress on load)
+  function unlockAchievement(id, { silent = false } = {}) {
+    if (unlockedAchievements.has(id)) return;
+    unlockedAchievements.add(id);
+    const achievement = ACHIEVEMENTS.find(a => a.id === id);
+    if (achievement && !silent) {
+      const lang = currentLang();
+      showAchievementToast(achievement.name[lang] || achievement.name.en);
+      newAchievements.add(id);
+      updateTrophyDot();
+    }
+    saveProgress();
+  }
+
+  // `level` is the level just solved. Level Up checks its own difficulty, not activeDifficulty,
+  // because during Today's Challenge activeDifficulty still holds the parked regular level's tier.
+  function checkAchievements({ justSolved, isFirstSolveEver, tierJustCompleted, level }) {
+    if (isFirstSolveEver) unlockAchievement("first_steps");
+    if (streak === 3) unlockAchievement("on_a_roll");
+    if (streak === 6) unlockAchievement("blazing");
+    if (tierJustCompleted) unlockAchievement("tier_cleared");
+    if (completedLoops >= 3) unlockAchievement("dedicated");
+    if (justSolved && level && level.difficulty === "hard") unlockAchievement("level_up");
+    checkTopicAchievements();
+  }
+
+  // How far along a per-topic achievement is, from levelProgress:
+  //   warmup = Easy levels cleared · master = all levels cleared · perfect = stars earned (3 per level)
+  function topicAchievementProgress(a) {
+    const levels = a.kind === "warmup"
+      ? levelsFor(a.topic, "easy")
+      : LEVELS.filter(l => l.topic === a.topic);
+    if (a.kind === "perfect") {
+      const earned = levels.reduce((sum, l) => sum + ((levelProgress[l.id] || {}).stars || 0), 0);
+      return { done: earned, total: levels.length * 3, stars: true };
+    }
+    return { done: levels.filter(l => levelProgress[l.id]).length, total: levels.length, stars: false };
+  }
+
+  // Worked out from levelProgress rather than the current solve, so the same check
+  // also backfills per-topic achievements from existing progress on load.
+  function checkTopicAchievements({ silent = false } = {}) {
+    ACHIEVEMENTS.filter(a => a.topic).forEach(a => {
+      if (unlockedAchievements.has(a.id)) return;
+      const p = topicAchievementProgress(a);
+      if (p.total && p.done >= p.total) unlockAchievement(a.id, { silent });
+    });
+  }
+
+  // Sections in ACHIEVEMENTS order (General → Mixed Review → each topic), each with an "n / m" count.
+  function renderAchievementsList() {
+    const lang = currentLang();
+    const groupLabel = g =>
+      g === "general" ? (LLL_I18N.t("achievementsGeneral") || "General")
+      : g === "review" ? (LLL_I18N.t("reviewTitle") || "Mixed Review")
+      : (LLL_I18N.t(TOPIC_LABEL_KEYS[g]) || g);
+
+    const groups = [];
+    ACHIEVEMENTS.forEach(a => {
+      const id = a.group || "general";
+      let group = groups.find(g => g.id === id);
+      if (!group) groups.push(group = { id, items: [] });
+      group.items.push(a);
+    });
+
+    $achievementsList.innerHTML = "";
+    groups.forEach(group => {
+      const unlockedCount = group.items.filter(a => unlockedAchievements.has(a.id)).length;
+      const section = document.createElement("section");
+      section.className = "achievement-group";
+      section.innerHTML = `
+        <div class="achievement-group-head">
+          <span class="achievement-group-name">${groupLabel(group.id)}</span>
+          <span class="achievement-group-count">${unlockedCount} / ${group.items.length}</span>
+        </div>`;
+      group.items.forEach(a => {
+        const unlocked = unlockedAchievements.has(a.id);
+        const name = a.name[lang] || a.name.en;
+        const desc = a.desc[lang] || a.desc.en;
+        // Locked per-topic achievements show how close you are, e.g. "7 / 10" or "★ 38 / 90"
+        const p = !unlocked && a.topic ? topicAchievementProgress(a) : null;
+        const progress = p
+          ? `<div class="achievement-item-progress">${p.stars ? "★ " : ""}${p.done} / ${p.total}</div>`
+          : "";
+        const item = document.createElement("div");
+        item.className = "achievement-item" + (unlocked ? " unlocked" : " locked");
+        item.innerHTML = `
+          <span class="achievement-item-icon">${unlocked ? "🏆" : "🔒"}</span>
+          <div class="achievement-item-text">
+            <div class="achievement-item-name">${name}${modalNewIds.has(a.id) ? '<span class="achievement-new-tag">NEW</span>' : ""}</div>
+            <div class="achievement-item-desc">${desc}</div>
+            ${progress}
+          </div>`;
+        section.appendChild(item);
+      });
+      $achievementsList.appendChild(section);
+    });
+
+    const unlockedTotal = ACHIEVEMENTS.filter(a => unlockedAchievements.has(a.id)).length;
+    $achievementsTotal.textContent = `${unlockedTotal} / ${ACHIEVEMENTS.length}`;
+  }
+
+  // What the open panel marks NEW. Kept separately, so a language switch while it's open keeps the tags.
+  let modalNewIds = new Set();
+  function updateTrophyDot() { $trophyDot.hidden = !newAchievements.size; }
+
+  function openAchievementsModal() {
+    modalNewIds = new Set(newAchievements);
+    renderAchievementsList();
+    $achievementsModal.classList.add("show");
+    if (newAchievements.size) {   // seen now, so the dot goes
+      newAchievements.clear();
+      saveProgress();
+      updateTrophyDot();
+    }
+  }
+
+  function closeAchievementsModal() {
+    $achievementsModal.classList.remove("show");
+  }
+
+  $trophyBtn.addEventListener("click", openAchievementsModal);
+  $achievementsBackdrop.addEventListener("click", closeAchievementsModal);
+  $achievementsCloseBtn.addEventListener("click", closeAchievementsModal);
+
+  // initFloatingSymbols() and burstGrandConfetti() live in effects.js.
+  // CHOICE_PROMPT_KEYS, actionLabel() and makeDistractors() live in choices.js.
+
+  // ---------- Chalky's "why that's wrong" feedback ----------
+  // A wrong tap gets a line about the mistake, never the correct move.
+  // Generated options carry a `kind` (choices.js); authored options (expand, factor, …)
+  // get a tip for that step's move. Anything else falls back to the generic buddyWrong lines.
+  const MISTAKE_KEYS = {
+    notLcd: "mistakeNotLcd", forgotSign: "mistakeForgotSign", wrongWay: "mistakeWrongWay",
+    wrongKind: "mistakeWrongKind", wrongNumber: "mistakeWrongNumber",
+    // Expressions (authored wrong options tagged with wrongKinds)
+    unlikeTerms: "mistakeUnlikeTerms", signSlip: "mistakeSignSlip", loneLetter: "mistakeLoneLetter",
+    // Indices (also authored, tagged with wrongKinds)
+    powerOp: "mistakePowerOp", coefficient: "mistakeCoefficient", lonePower: "mistakeLonePower",
+    zeroPower: "mistakeZeroPower", negPower: "mistakeNegPower",
+    // Completing the square (also authored, tagged with wrongKinds)
+    plusMinus: "mistakePlusMinus", rootSlip: "mistakeRootSlip", undoSign: "mistakeUndoSign",
+    halfB: "mistakeHalfB", addSquare: "mistakeAddSquare", discriminant: "mistakeDiscriminant", twoA: "mistakeTwoA",
+    squareHalf: "mistakeSquareHalf", readCoef: "mistakeReadCoef",
+    // Straight lines (also authored, tagged with wrongKinds; loneLetter is shared with Expressions)
+    swapMC: "mistakeSwapMC", lineSign: "mistakeLineSign", riseRun: "mistakeRiseRun",
+    subtractOrder: "mistakeSubtractOrder", findC: "mistakeFindC", rearrangeSlip: "mistakeRearrangeSlip",
+    minusNegative: "mistakeMinusNegative",
+    // Expand & factorise (also authored, tagged with wrongKinds; signSlip, unlikeTerms and rootSlip are shared)
+    missedTerms: "mistakeMissedTerms", squareSlip: "mistakeSquareSlip", factorDivide: "mistakeFactorDivide",
+    notFullyFactorised: "mistakeNotFullyFactorised", factorPair: "mistakeFactorPair", lostFactor: "mistakeLostFactor",
+    // Inequalities Hard: tidying a flipped double inequality (authored, tagged with wrongKinds)
+    tidyHalf: "mistakeTidyHalf", tidyEnds: "mistakeTidyEnds",
+    // Sequences (authored, tagged with wrongKinds; undoSign is shared with Completing the square)
+    diffFirst: "mistakeDiffFirst", diffSign: "mistakeDiffSign", zeroTerm: "mistakeZeroTerm", swapDn: "mistakeSwapDn",
+    nthSign: "mistakeNthSign", offByOne: "mistakeOffByOne", notWhole: "mistakeNotWhole"
+  };
+  const AUTHORED_TIP_KEYS = {
+    expand: "mistakeTipExpand", factor: "mistakeTipFactor", roots: "mistakeTipRoots",
+    combine: "mistakeTipCombine", substitute: "mistakeTipSubstitute", scale: "mistakeTipScale",
+    simplify: "mistakeTipSimplify",
+    // Sequences: a "generic" slip on these steps gets a tip for the step's move
+    diff: "mistakeTipDiff", nth: "mistakeTipNth", term: "mistakeTipTerm", which: "mistakeTipWhich"
+  };
+  const MISTAKE_MS = 3500;   // longer than the old 1800 ms, so there's time to read the reason
+
+  function mistakeLine(choice, step) {
+    let key = MISTAKE_KEYS[choice.kind] || AUTHORED_TIP_KEYS[step.action];
+    // Inequalities: dropping the minus sign also means the sign wouldn't flip
+    if (choice.kind === "forgotSign" && currentLevel().topic === "inequality") key = "mistakeForgotSignIneq";
+    // Quadratics' rearrange steps: the number isn't joined to x, it's being moved so one side is 0
+    if (choice.kind === "wrongKind" && currentLevel().topic === "quadratic") key = "mistakeTipRearrange";
+    // Formulas' letter moves: talk about the letter, not "the number"
+    if (step.moves && choice.kind === "wrongNumber") key = "mistakeWrongLetter";
+    if (step.moves && choice.kind === "wrongKind") key = "mistakeWrongKindLetter";
+    // Indices: a generic slip shouldn't get Expressions' "add up the numbers in front" line
+    if (step.law && !MISTAKE_KEYS[choice.kind]) key = "mistakeTipIndices";
+    // Completing the square: a + / − step only moves a number that's added on; taking (b/2)² away instead of
+    // adding it doesn't fill the square; a generic slip is the right side's sum (writing it as a square) or
+    // the number next to x not moved (the last step)
+    if (currentLevel().topic === "roots") {
+      if (choice.kind === "wrongKind") key = "mistakeTipSquareAlone";
+      else if (choice.kind === "wrongWay" && step.moves) key = "mistakeTipAddSquareWay";
+      else if (choice.kind === "rootSlip" && step.action === "formula") key = "mistakeTipFormulaRoot";
+      else if (choice.kind === "rootSlip" && step.action === "evalRoot") key = "mistakeTipCheckRoot";
+      else if (choice.kind === "generic") key = step.action === "complete" ? "mistakeTipSquareSum" : "mistakeTipSolveRoots";
+    }
+    return (key && buddyLine(key)) || buddyLine("buddyWrong");
+  }
+
+  // ---------- Tricky spots: mistake tracking ----------
+  // Each wrong tap records its mistake kind (once per kind per step). Getting a step right where
+  // a kind was on offer, without slipping on it, is a clean pass; every 3 clean passes fade one slip.
+  // Replays never count (their buttons can't be tapped).
+  const MISTAKE_FADE_EVERY = 3;
+
+  // The kind to track for a wrong option: authored-choice steps use "tip_<action>";
+  // generated options use their kind, except "generic", which has nothing useful to practise.
+  function trackedKind(choice, step) {
+    // Expressions: authored options carry their own kind; "generic" slips aren't tracked
+    if (Array.isArray(step.wrong) && choice.kind) return choice.kind === "generic" ? null : choice.kind;
+    if (Array.isArray(step.wrong)) return `tip_${step.action}`;
+    return choice.kind && choice.kind !== "generic" ? choice.kind : null;
+  }
+
+  function recordSlip(kind) {
+    if (!kind || slipsThisStep.has(kind)) return;
+    slipsThisStep.add(kind);
+    const m = mistakes[kind] || (mistakes[kind] = { n: 0, clean: 0 });
+    m.n++;
+    m.clean = 0;   // a fresh slip restarts the fade
+    totalSlips++;
+    saveProgress();
+  }
+
+  // Called on a correct tap: every kind offered on this step that wasn't slipped on is a clean pass.
+  function fadeMistakes() {
+    stepKinds.forEach(kind => {
+      const m = mistakes[kind];
+      if (!m || slipsThisStep.has(kind)) return;
+      if (++m.clean >= MISTAKE_FADE_EVERY) {
+        m.clean = 0;
+        if (--m.n <= 0) delete mistakes[kind];
+      }
+    });
+  }
+
+  // ---------- Tricky spots: home card ----------
+  // Appears once 10 slips have ever been counted. Lists the top 3 kinds by count, each with its own
+  // practice button. A button needs 3+ cleared levels where that kind can come up (practiceKinds in choices.js).
+  const TRICKY_UNLOCK = 10;     // totalSlips needed before the card appears
+  const TRICKY_ROWS = 3;        // kinds shown on the card
+  const PRACTICE_LENGTH = 5;    // questions per session (fewer if the pool is small)
+  const PRACTICE_MIN = 3;       // cleared matching levels needed to offer practice
+  const TRICKY_ANNOUNCED_KEY = "lll_algebra_tricky_announced";
+  let trickyAnnounced = false;
+  try { trickyAnnounced = localStorage.getItem(TRICKY_ANNOUNCED_KEY) === "1"; } catch (e) { /* fail silently */ }
+
+  // forgotSign → trickyForgotSign · tip_expand → trickyTipExpand
+  function trickyLabel(kind) {
+    const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+    const key = kind.startsWith("tip_") ? `trickyTip${cap(kind.slice(4))}` : `tricky${cap(kind)}`;
+    return LLL_I18N.t(key) || kind;
+  }
+
+  // Cleared levels with at least one step where this kind of slip is on offer
+  function practicePool(kind) {
+    return clearedLevels().filter(l => l.steps.some(s => [...practiceKinds(s)].includes(kind)));
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function updateTrickyCard() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    $trickyCard.hidden = totalSlips < TRICKY_UNLOCK;
+    if ($trickyCard.hidden) return;
+    const top = Object.entries(mistakes)
+      .filter(([, m]) => m.n > 0)
+      .sort((a, b) => b[1].n - a[1].n)
+      .slice(0, TRICKY_ROWS);
+    if (!top.length) {
+      $trickyRows.innerHTML = `<p class="tricky-none">${t("trickyNone", "No tricky spots right now. Nice work!")}</p>`;
+      return;
+    }
+    const rows = top.map(([kind, m]) => {
+      const poolSize = practicePool(kind).length;
+      return { kind, m, poolSize, ready: poolSize >= PRACTICE_MIN };
+    });
+    const accentKind = (rows.find(r => r.ready) || {}).kind;   // first row that can be practised
+    $trickyRows.innerHTML = rows.map(({ kind, m, poolSize, ready }) => {
+      const btnText = ready
+        ? t("trickyPractiseBtn", "Practise {n}").split("{n}").join(Math.min(PRACTICE_LENGTH, poolSize))
+        : t("trickyMoreBtn", "Clear more levels");
+      return `
+        <div class="tricky-row">
+          <span class="tricky-row-label">${trickyLabel(kind)}
+            <span class="tricky-row-count">${t("trickyCount", "{n}×").split("{n}").join(m.n)}</span></span>
+          <button class="tricky-btn${kind === accentKind ? " top" : ""}" data-kind="${kind}"${ready ? "" : " disabled"}>${btnText}</button>
+        </div>`;
+    }).join("");
+  }
+
+  $trickyRows.addEventListener("click", (e) => {
+    const btn = e.target.closest(".tricky-btn");
+    if (btn && !btn.disabled) go(`#tricky/${btn.dataset.kind}`);
+  });
+  
+  // Press Start 2P has no ≤ / ≥ glyphs, so draw them as the pixel < / > with an underline bar.
+  const PIXEL_INEQ = { "≤": "<", "≥": ">" };
+  const INEQ_SIGN = /[<>≤≥]/;
+  let flipPending = false; // true while a flip step's result is being typed
+
+  function appendEqChar(ch, cls = null) {
+    if (cls) {   // a coloured number on the "a = 1, b = 5, c = -24" line
+      const s = document.createElement("span");
+      s.className = cls;
+      s.textContent = ch;
+      $eq.appendChild(s);
+    } else if (ch.length > 1 && ch[0] === "^") {   // a whole power from eqUnits(), e.g. "^3" or "^-1"
+      $eq.appendChild(makePow(ch.slice(1), "-"));
+    } else if (ch.length > 1 && "√{_".includes(ch[0])) {   // a whole root ("√121"), stacked fraction ("{9}/{3}") or subscript ("_1")
+      appendWithPowers($eq, ch, "-");
+    } else if (INEQ_SIGN.test(ch)) {
+      const s = document.createElement("span");
+      s.className = "ineq-sign" + (PIXEL_INEQ[ch] ? " pixel-ineq" : "") + (flipPending ? " flip-pending" : "");
+      s.textContent = PIXEL_INEQ[ch] || ch;
+      $eq.appendChild(s);
+    } else {
+      $eq.appendChild(document.createTextNode(ch));
+    }
+  }
+
+  // Every sign on the card turns round: one for x > 4, both for a double inequality (2 ≥ x > -2)
+  function playFlipCue() {
+    flipPending = false;
+    $eq.querySelectorAll(".ineq-sign.flip-pending").forEach(sign => sign.classList.replace("flip-pending", "flip-cue"));
+  }
+
+  // Completing the square Hard: on the "a = 1, b = 5, c = -24" line, each number takes its letter's colour
+  // (the same colours as the formula panel). One class (or null) per unit from eqUnits().
+  const COEF_LINE = /^a = -?\d+, b = -?\d+, c = -?\d+$/m;
+  function coefClasses(units) {
+    const classes = units.map(() => null);
+    const text = units.join("");
+    const line = COEF_LINE.exec(text);
+    if (!line) return classes;
+    const marks = new Map();   // character position → class
+    for (const m of line[0].matchAll(/([abc]) = (-?\d+)/g)) {
+      const start = line.index + m.index + m[0].length - m[2].length;
+      for (let i = 0; i < m[2].length; i++) marks.set(start + i, "v-" + m[1]);
+    }
+    let pos = 0;
+    units.forEach((u, i) => { classes[i] = marks.get(pos) || null; pos += u.length; });
+    return classes;
+  }
+
+  // Longest line of an equation, in characters. Press Start 2P is fixed-width, so brand.css
+  // uses this (--eq-len) to shrink a long equation until it fits the card on one line.
+  function setEqLen(el, text) {
+    el.style.setProperty("--eq-len", Math.max(...text.split("\n").map(eqLineLen)));
+  }
+
+  function renderEqText(text) {
+    $eq.textContent = "";
+    const units = eqUnits(text), classes = coefClasses(units);
+    units.forEach((ch, i) => appendEqChar(ch, classes[i]));
+  }
+
+  function setEquationText(text, onDone) {
+    if (text === displayedEquationText) { if (onDone) onDone(); return; }   // skip redundant fade
+    displayedEquationText = text;
+
+    if (firstRender) {
+      setEqLen($eq, text);
+      renderEqText(text);
+      firstRender = false;
+      if (onDone) onDone();
+      return;
+    }
+    $eq.classList.add("updating");
+    setTimeout(() => {
+      $eq.classList.remove("updating");
+      setEqLen($eq, text);   // the full text's size from the start, so it doesn't change while typing
+      typewriterReveal(text, onDone);
+    }, 220);
+  }
+
+  function typewriterReveal(text, onDone) {
+    $eq.textContent = "";
+    const chars = eqUnits(text);   // a power ("^3") types as one unit
+    const classes = coefClasses(chars);
+    let i = 0;
+    const speed = 28; // ms per character
+    function typeChar() {
+      if (i < chars.length) {
+        appendEqChar(chars[i], classes[i]);
+        i++;
+        setTimeout(typeChar, speed);
+      } else if (onDone) {
+        onDone();
+      }
+    }
+    typeChar();
+  }
+
+  // ---------- Completing the square Hard: the quadratic formula panel ----------
+  // Once "Read off a, b and c" (the step with fill: "formula") is answered, the formula under the card
+  // fills in b, then a, then c (the level's `abc`), and stays for the rest of the level.
+  // A step's `focus` lights up the part it uses: "disc" (b² − 4ac) or "top" (the top of the fraction).
+  const $formulaPanel = document.getElementById("formulaPanel");
+  const $fpMath = document.getElementById("fpMath");
+  const FILL_ORDER = ["b", "a", "c"];
+  const FILL_GAP_MS = 650;   // between letters
+  let panelTimers = [];
+
+  function panelLater(fn, ms) { panelTimers.push(setTimeout(fn, ms)); }
+  function clearPanelTimers() { panelTimers.forEach(clearTimeout); panelTimers = []; }
+  function coefShown(v) { return v < 0 ? `(−${-v})` : `${v}`; }
+
+  // x = (−b ± √(b² − 4·a·c)) / 2·a, as three groups that each stay on one line (it wraps between them on a phone).
+  // filled: numbers in place of the letters, with the "·" between them showing.
+  function buildFormulaPanel(level, filled) {
+    const [a, b, c] = level.abc;
+    const vals = { a, b, c };
+    const el = (cls, text) => {
+      const e = document.createElement("span");
+      e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    };
+    const v = name => {
+      const e = el("fp-var " + name, filled ? coefShown(vals[name]) : name);
+      e.dataset.v = name;
+      return e;
+    };
+    const dot = () => el("fp-dot" + (filled ? " show" : ""), "·");
+    const disc = el("fp-focus fp-disc");
+    disc.append(v("b"), "² − 4", dot(), v("a"), dot(), v("c"));
+    const top = el("fp-group fp-focus fp-top");
+    top.append("(−", v("b"), " ± √(", disc, "))");
+    const bottom = el("fp-group", "/ 2");
+    bottom.append(dot(), v("a"));
+    $fpMath.textContent = "";
+    $fpMath.append(el("fp-group", "x ="), " ", top, " ", bottom);   // spaces between groups, so they survive a wrap
+    $formulaPanel.dataset.level = level.id;
+  }
+
+  function showFormulaPanel() {
+    $formulaPanel.hidden = false;
+    void $formulaPanel.offsetWidth;   // so the fade-in runs
+    $formulaPanel.classList.add("show");
+  }
+
+  function hideFormulaPanel() {
+    clearPanelTimers();
+    $formulaPanel.hidden = true;
+    $formulaPanel.classList.remove("show");
+    delete $formulaPanel.dataset.level;
+  }
+
+  // Called by render(): the panel shows (already filled) on every step after the fill step,
+  // so resuming mid-level, "Show me" and Mixed Review all get it. A fill still running is left alone.
+  function syncFormulaPanel(level) {
+    const fillAt = level.abc ? level.steps.findIndex(s => s.fill === "formula") : -1;
+    if (fillAt < 0 || stepIndex <= fillAt) { hideFormulaPanel(); return; }
+    if ($formulaPanel.hidden || $formulaPanel.dataset.level !== level.id) {
+      clearPanelTimers();
+      buildFormulaPanel(level, true);
+      showFormulaPanel();
+    }
+    const focus = (level.steps[stepIndex] || {}).focus;
+    $fpMath.querySelector(".fp-disc").classList.toggle("on", focus === "disc");
+    $fpMath.querySelector(".fp-top").classList.toggle("on", focus === "top");
+  }
+
+  // The fill itself: each letter flips to its number, b first, then a, then c. done() runs once it's finished.
+  function animateFormulaPanel(level, done) {
+    clearPanelTimers();
+    if (REDUCED_MOTION) {
+      buildFormulaPanel(level, true);
+      showFormulaPanel();
+      if (done) done();
+      return;
+    }
+    buildFormulaPanel(level, false);
+    showFormulaPanel();
+    const vals = { a: level.abc[0], b: level.abc[1], c: level.abc[2] };
+    FILL_ORDER.forEach((name, k) => panelLater(() => {
+      const spans = $fpMath.querySelectorAll(`.fp-var[data-v="${name}"]`);
+      spans.forEach(s => s.classList.add("flip"));
+      panelLater(() => spans.forEach(s => {
+        s.textContent = coefShown(vals[name]);
+        s.classList.remove("flip");
+        s.classList.add("pop");
+      }), 180);
+      if (name === "c") panelLater(() => $fpMath.querySelectorAll(".fp-dot").forEach(d => d.classList.add("show")), 200);
+      if (k === FILL_ORDER.length - 1 && done) panelLater(done, 900);
+    }, 450 + k * FILL_GAP_MS));
+  }
+
+  // Text above the choices: the step's own prompt ("Factorise:"), Quadratics' "To make one side 0:",
+  // or the Formulas topic's "Make x the subject:" (letter from level.subject). Empty when there's none.
+  function choicePrompt(level, step) {
+    // A step can name its own prompt (Completing the square Medium: "Move the number across:"); it wins over the rest
+    if (step.prompt) return LLL_I18N.t(step.prompt) || "";
+    // Indices: "Use the multiply rule:" etc., one prompt per law. Checked first, so it wins over simplifyPrompt.
+    const LAW_PROMPT_KEYS = { multiply: "lawMultiplyPrompt", divide: "lawDividePrompt", power: "lawPowerPrompt",
+                              zero: "lawZeroPrompt", positive: "lawPositivePrompt" };
+    if (step.law) return LLL_I18N.t(LAW_PROMPT_KEYS[step.law]) || "";
+    // Expressions: "Collect the x terms:" / "Collect the numbers:". Checked first, so it wins over simplifyPrompt.
+    if (step.collect) {
+      return step.collect === "number"
+        ? (LLL_I18N.t("collectNumbersPrompt") || "")
+        : (LLL_I18N.t("collectPrompt") || "").split("{letter}").join(step.collect);
+    }
+    // Completing the square: the last step solves x ± a = ±r ("Solve for x:"), not Quadratics' "Set each bracket to 0"
+    if (level.topic === "roots" && step.action === "roots") return LLL_I18N.t("rootsSolvePrompt") || "";
+    const key = CHOICE_PROMPT_KEYS[step.action]
+      || (level.topic === "quadratic" ? "rearrangePrompt" : null)
+      || (level.topic === "roots" ? "squareAlonePrompt" : null)
+      || (level.subject ? "subjectPrompt" : null);
+    return key ? (LLL_I18N.t(key) || "").split("{letter}").join(level.subject || "") : "";
+  }
+
+  // "Completing the square · Hard" above the card
+  function fillPlayLevelLabel() {
+    const level = currentLevel();
+    $playLevelLabel.textContent =
+      `${LLL_I18N.t(TOPIC_LABEL_KEYS[level.topic]) || level.topic} · ${LLL_I18N.t(TIER_LABEL_KEYS[level.difficulty]) || level.difficulty}`;
+  }
+
+  function render() {
+    const level = currentLevel();
+    // Starting a level: a watched solution still counts as a hint (1★ max), including after "Try it yourself"
+    // Mixed Review keeps its own per-question flag, so watching there never caps the level in normal play
+    if (stepIndex === 0) {
+      hintUsedThisLevel = inReviewMode
+        ? review.watchedIndex === review.index
+        : !inDailyMode && watchedLevelId === level.id;
+      wrongThisLevel = 0;
+    }
+    const stepKey = `${level.id}:${stepIndex}`;
+    if (stepKey !== wrongStepKey) { wrongStepKey = stepKey; wrongThisStep = 0; slipsThisStep = new Set(); }
+    // Derive the text from the level + step, so resuming mid-level (after a refresh,
+    // Today's Challenge, or another screen) always shows the right intermediate step.
+    currentEquationText = stepIndex === 0 ? level.equation : level.steps[stepIndex - 1].result;
+    setEquationText(currentEquationText);
+    $hudLevel.textContent = inDailyMode
+      ? (LLL_I18N.t("dailyTitle") || "Today's Challenge")
+      : isEndless()
+        ? `#${review.endless.solved + 1}`
+        : inReviewMode
+          ? `${review.index + 1} / ${review.levels.length}`
+          : `${levelIndex + 1} / ${activeLevels.length}`;
+    fillPlayLevelLabel();
+    $hudScore.textContent = inReviewMode ? review.score : score;
+    const practice = inReviewMode && review.practice;
+    const endless = isEndless();
+    $trickyBanner.hidden = !(practice || endless) || replaying;
+    $trickyBanner.classList.toggle("endless-banner", !!endless);   // lava red, with the pixel hearts
+    if (practice) {
+      $trickyBanner.textContent = `🎯 ${LLL_I18N.t("trickyTitleShort") || "Tricky spots"} · ${trickyLabel(practice.kind)} · ${review.index + 1} / ${review.levels.length}`;
+    }
+    if (endless) setEndlessBanner();
+    $hintBtn.hidden = replaying || !!endless;   // no hints in Endless
+    playBuddy.setSkin(endless ? "boss" : null);   // boss Chalky (fire aura, horns, red eyes) in Endless only
+    // A flip partway through a level (double inequalities, Hard 11–15) keeps its "Both signs flipped" message
+    // up while the next step is chosen; everywhere else a new step starts with the hint line cleared
+    const justFlipped = stepIndex > 0 && level.steps[stepIndex - 1].flip;
+    if (!justFlipped) $hintText.textContent = "";
+    buildStepDots(level.steps.length);
+    updateStepDots(stepIndex, level.steps.length, false);
+    if (stepIndex === 0) $equationCard.classList.remove("solved");
+    // Reserve two lines when any step shows two (Systems, and Completing the square Hard's a, b, c and b² − 4ac lines)
+    $equationCard.classList.toggle("system-card", level.topic === "system" || level.steps.some(s => s.result.includes("\n")));
+    // Straight lines Medium: room for a stacked fraction under the points
+    $equationCard.classList.toggle("frac-card", level.equation.includes("}/{"));
+
+    syncFormulaPanel(level);
+    showPlayGraph(level, stepIndex);   // Straight lines with two points or a graph to read; hidden for everything else
+    updateFormulaBtn(level);   // follows each question's topic (Mixed Review, Tricky spots, Today's Challenge)
+
+    const step = currentStep();
+    // Authored-choice steps (expand, factor, roots) carry their own wrong options;
+    // every other step gets generated distractors.
+    const isAuthored = Array.isArray(step.wrong);
+    const prompt = choicePrompt(level, step);
+    $expandPrompt.hidden = !prompt;
+    $expandPrompt.textContent = prompt;
+    const distractors = isAuthored
+      ? step.wrong.map((w, i) => ({ action: step.action, value: w, kind: (step.wrongKinds || [])[i] }))
+      : makeDistractors(step);
+    stepKinds = new Set(distractors.map(d => trackedKind(d, step)).filter(Boolean));
+    const choices = [{ action: step.action, value: step.value }, ...distractors];
+    for (let i = choices.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [choices[i], choices[j]] = [choices[j], choices[i]];
+    }
+
+    $choices.innerHTML = "";
+    choices.forEach(choice => {
+      const btn = document.createElement("button");
+      btn.className = "choice-btn";
+      const label = actionLabel(choice.action, choice.value, step.target === "all-parts");
+      if (isLongChoice(label)) btn.classList.add("long");   // 12px on narrow phones (e.g. the quadratic formula)
+      appendWithPowers(btn, label);
+      // What Chalky says for this move in a replay: a stacked fraction's textContent would run its top and
+      // bottom together ("4 − (−5)1 − (−2)"), so it's written inline instead: "(4 − (−5))/(1 − (−2))"
+      btn.dataset.say = label.replace(/\{([^{}]*)\}\/\{([^{}]*)\}/g, "($1)/($2)");
+      if (choice.action === step.action && choice.value === step.value) btn.dataset.correct = "1";
+      btn.addEventListener("click", () => handleChoice(choice, btn, step));
+      $choices.appendChild(btn);
+    });
+
+    if (stepIndex === 0) buddyIdle();   // new level → calm; mid-level steps keep their reaction
+    hintUsedThisStep = false;
+    updateShowMeBtn();
+    scheduleWaitNudges();
+  }
+
+  function handleChoice(choice, btn, correctStep) {
+    const isCorrect = choice.action === correctStep.action && choice.value === correctStep.value;
+    [...$choices.children].forEach(b => b.disabled = true);
+    clearWaitNudges();
+
+    if (isCorrect) {
+      btn.classList.add("correct");
+      $showMeBtn.hidden = true;   // this step's done
+      fadeMistakes();             // saved by the saveProgress() further down
+      const prevText = currentEquationText;
+      currentEquationText = correctStep.result;
+      flipPending = !!correctStep.flip;
+      // Completing the square Hard: after "Read off a, b and c", the formula panel fills in once the card has
+      // typed, and the next step's buttons wait for it (unless the player has left or tapped "Show me" meanwhile)
+      const fillLevel = correctStep.fill === "formula" ? currentLevel() : null;
+      const fillAt = stepIndex + 1;
+      const fillThenRender = () => {
+        $choices.innerHTML = "";
+        $expandPrompt.hidden = true;
+        animateFormulaPanel(fillLevel, () => {
+          if (!replaying && !$screenPlay.hidden && currentLevel() === fillLevel && stepIndex === fillAt) render();
+        });
+      };
+      setEquationText(currentEquationText, correctStep.flip ? playFlipCue : fillLevel ? fillThenRender : null);
+      if (correctStep.flip) {
+        // A double inequality flips both signs, so the message lists each pair: "≤ → ≥, < → >"
+        const from = prevText.match(/[<>≤≥]/g) || [""];
+        const to = correctStep.result.match(/[<>≤≥]/g) || [""];
+        $hintText.textContent = from.length > 1
+          ? (LLL_I18N.t("flipMsgBoth") || "Both signs flipped: {pairs}")
+              .split("{pairs}").join(from.map((f, i) => `${f} → ${to[i]}`).join(", "))
+          : (LLL_I18N.t("flipMsg") || "Sign flipped: {from} → {to}")
+              .split("{from}").join(from[0]).split("{to}").join(to[0]);
+      }
+      burstChalkDust();
+
+      stepIndex++;
+      const totalSteps = currentLevel().steps.length;
+      const justSolved = stepIndex >= totalSteps;
+      if (justSolved) sfx.solve(); else sfx.step(stepIndex);
+      // Always reacts; only sometimes speaks on a normal correct step, so it doesn't get noisy
+      // Endless flips it: boss Chalky grumbles when the player gets it right (his annoyed face)
+      const endless = isEndless();
+      if (justSolved) buddyReact("celebrating", { line: buddyLine(endless ? "endlessGrumble" : "buddySolved"), stay: true });
+      else buddyReact("happy", { line: Math.random() < 0.35 ? buddyLine(endless ? "endlessGrumble" : "buddyCorrect") : "", ms: 1400 });
+      updateStepDots(stepIndex, totalSteps, justSolved);
+      if (justSolved) {
+        $equationCard.classList.add("solved");
+        // Only the capped solve of that same level uses the flag up (not a Mixed Review / Today's Challenge solve)
+        if (!inReviewMode && !inDailyMode && watchedLevelId === currentLevel().id) watchedLevelId = null;
+      }
+      saveProgress();
+
+      if (justSolved && inReviewMode) {
+        finishReviewLevel(correctStep);
+      } else if (justSolved) {
+        const level = currentLevel();
+        const wasDaily = inDailyMode;
+        score += level.basePoints;
+        totalSolves++;
+        const isFirstSolveEver = totalSolves === 1;
+        let streakBonus = 0;
+        if (hintUsedThisLevel) {
+          streak = 0;
+        } else {
+          streak++;
+          if (streak % 3 === 0) {
+            streakBonus = 5;
+            score += streakBonus;
+          }
+        }
+        $hudScore.textContent = score;
+
+        const result = {
+          hash: location.hash, daily: wasDaily, level,
+          basePoints: level.basePoints, streakBonus, streakCount: streak,
+          stars: 0, newBest: false, tierJustCompleted: false, topicJustMastered: false
+        };
+        if (wasDaily) {
+          const today = getDateKey();
+          const yesterday = getDateKey(new Date(Date.now() - 86400000));
+          dailyStreak = (lastDailySolvedDate === yesterday) ? dailyStreak + 1 : 1;
+          lastDailySolvedDate = today;
+          updateDailyCard();
+          leaveDaily();
+        } else {
+          const prevBest = (levelProgress[level.id] || {}).stars || 0;
+          const mastered = () => { const s = topicStats(level.topic); return s.cleared === s.total; };
+          const wasMastered = mastered();
+          result.stars = recordLevelResult(level);
+          result.topicJustMastered = !wasMastered && mastered();
+          result.newBest = prevBest > 0 && result.stars > prevBest;
+          result.tierJustCompleted = !nextLevelInTier(level);
+          if (result.tierJustCompleted) completedLoops++;
+        }
+        saveProgress();
+        checkAchievements({ justSolved: true, isFirstSolveEver, tierJustCompleted: result.tierJustCompleted, level });
+        // Let the solved card + typewriter finish before the overlay appears
+        // (longer on a sign flip, so the flip animation and message can be seen).
+        setTimeout(() => showCompleteOverlay(result), correctStep.flip ? 1500 : 900);
+      } else if (!fillLevel) {
+        setTimeout(() => { if (!replaying) render(); }, 600);
+      }
+    } else {
+      btn.classList.add("wrong");
+      wrongThisLevel++;
+      wrongThisStep++;
+      updateShowMeBtn();
+      const slipKind = trackedKind(choice, correctStep);
+      recordSlip(slipKind);
+      // Practice summary: ✗ only for a slip of the kind being practised
+      if (inReviewMode && review.practice && slipKind === review.practice.kind) review.slipped.add(review.index);
+      if (isEndless() && loseEndlessLife()) return;   // last life gone: game over takes it from here
+      if (isEndless()) sfx.evilLaugh(); else sfx.wrong();
+      $eq.classList.remove("wrong-shake");
+      void $eq.offsetWidth; // restart animation
+      $eq.classList.add("wrong-shake");
+      // Chalky says what went wrong (not the answer), so a hint already on screen isn't overwritten
+      // Endless: boss Chalky laughs at the slip instead of explaining it
+      buddyReact("oops", { line: isEndless() ? buddyLine("endlessLaugh") : mistakeLine(choice, correctStep), ms: MISTAKE_MS });
+      setTimeout(() => {
+        if (replaying) return;   // "Show me" was tapped meanwhile; its buttons stay locked
+        [...$choices.children].forEach(b => { b.disabled = false; b.classList.remove("wrong"); });
+        scheduleWaitNudges();   // still on the same step, so the waiting nudges start again
+      }, 700);
+    }
+  }
+
+  function levelsFor(topic, tier) {
+    return (LEVELS_BY_TOPIC_AND_DIFFICULTY[topic] || {})[tier] || [];
+  }
+
+  function setActiveTier(tier, resetPosition = true) {
+    activeDifficulty = levelsFor(activeTopic, tier).length ? tier : "easy";
+    activeLevels = levelsFor(activeTopic, activeDifficulty);
+    if (resetPosition) {
+      levelIndex = 0;
+      stepIndex = 0;
+    }
+  }
+
+  function setActiveTopic(topic, resetPosition = true) {
+    activeTopic = LEVELS_BY_TOPIC_AND_DIFFICULTY[topic] ? topic : "equation";
+    setActiveTier(activeDifficulty, resetPosition); // keep the current difficulty, swap its level list
+  }
+
+  $hintBtn.addEventListener("click", () => {
+    const level = currentLevel();
+    const lang = currentLang();
+    const hints = level.hints[lang] || level.hints.en;
+    const hint = hints[stepIndex] || hints[hints.length - 1];
+    setMathText($hintText, hint);
+    buddyReact("thinking", { line: buddyLine("buddyHint"), ms: 2800 });
+    clearWaitNudges();   // they've got a hint now, so no more nudges on this step
+    hintUsedThisLevel = true;
+    if (!hintUsedThisStep) {
+      if (inReviewMode) review.score = Math.max(0, review.score - 2);
+      else score = Math.max(0, score - 2);
+      $hudScore.textContent = inReviewMode ? review.score : score;
+      hintUsedThisStep = true;
+    }
+  });
+
+  // ---------- "Show me" replay ----------
+  // Plays the solution on the real play screen (same card, step dots and choice buttons), with Chalky narrating.
+  // Offered after 2 wrong taps on one step (plays from that step) and on the level-complete card (from the start).
+  // Watching counts as a hint: −2 pts once, and that level's next solve is capped at 1★ (watchedLevelId),
+  // which carries through "Try it yourself". Not offered in Today's Challenge.
+  const REPLAY_STEP_MS = 2800;   // time per step
+  const REPLAY_TAP_MS = 1100;    // the correct button pulses
+  const REPLAY_MOVE_MS = 1600;   // the move is made
+  let replayTimers = [];
+
+  function replayLater(fn, ms) { replayTimers.push(setTimeout(fn, ms)); }
+  function clearReplayTimers() { replayTimers.forEach(clearTimeout); replayTimers = []; }
+
+  function updateShowMeBtn() {
+    $showMeBtn.hidden = inDailyMode || isEndless() || replaying || wrongThisStep < 2;
+  }
+
+  function fillReplayText() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    // A ★★★ level replayed from the complete card is free practice, so no cap is mentioned
+    // Mixed Review has no stars: watching costs the −2 and the ✓ on the summary instead
+    // Practice only marks slips of its own kind, so watching costs the −2 and nothing else
+    const practice = inReviewMode && review && review.practice;
+    $replayBanner.textContent = practice
+      ? t("replayBannerPractice", "Replay · just watching")
+      : inReviewMode
+      ? t("replayBannerReview", "Replay · this one won't count as flawless")
+      : replayCapped
+        ? t("replayBanner", "Replay · this level is capped at 1★")
+        : t("replayBannerFree", "Replay · your ★★★ is safe");
+    $replayEndNote.textContent = practice
+      ? t("replayEndNotePractice", "You watched the solution · now try it yourself")
+      : inReviewMode
+      ? t("replayEndNoteReview", "You watched the solution · this one won't count as flawless")
+      : replayCapped
+        ? t("replayEndNote", "Watched the solution · this try earns up to 1★")
+        : t("replayEndNoteFree", "You've already got ★★★ here, so this one's just practice");
+    $replayTryBtn.textContent = t("replayTryBtn", "Try it yourself");
+    $replayLevelsBtn.textContent = t("levelSelectBtn", "Level select");
+    $completeWatchBtn.textContent = t("completeWatchBtn", "See how it's solved");
+  }
+
+  function setReplayUi(on) {
+    replaying = on;
+    $replayBanner.hidden = !on;
+    if (on) $trickyBanner.hidden = true;   // one banner at a time; render() brings it back after
+    $hintBtn.hidden = on;
+    updateFormulaBtn();
+    $replayEnd.hidden = true;
+    updateShowMeBtn();
+  }
+
+  // charge = take the −2 pts (not when watching from the complete card, the level's already scored)
+  // cap = the level's next solve is capped at 1★ (off for a ★★★ level, there's nothing left to protect)
+  function startReplay(fromStep, { charge = true, cap = true } = {}) {
+    const level = currentLevel();
+    if (fromStep >= level.steps.length) return;   // already solved
+    const alreadyWatched = inReviewMode ? review.watchedIndex === review.index : watchedLevelId === level.id;
+    if (charge && !alreadyWatched) {
+      if (inReviewMode) review.score = Math.max(0, review.score - 2);
+      else score = Math.max(0, score - 2);
+    }
+    replayCapped = cap;
+    if (cap) {
+      if (inReviewMode) review.watchedIndex = review.index;   // this question only
+      else watchedLevelId = level.id;
+      hintUsedThisLevel = true;
+    }
+    // Mid-level: the step's buttons are already on screen, so the replay keeps them
+    const keepChoices = fromStep === stepIndex && $choices.children.length > 0;
+    clearReplayTimers();
+    fillReplayText();
+    setReplayUi(true);
+    stepIndex = fromStep;
+    saveProgress();
+    playReplayStep(level, keepChoices);
+  }
+
+  function playReplayStep(level, keepChoices = false) {
+    if (keepChoices) {
+      // Same options the player was stuck on; just show the −2 and clear the wrong-tap marks
+      $hudScore.textContent = inReviewMode ? review.score : score;
+      [...$choices.children].forEach(b => b.classList.remove("wrong"));
+    } else {
+      render();   // this step's real choices, with the correct one marked
+    }
+    const step = currentStep();
+    [...$choices.children].forEach(b => { b.disabled = true; b.tabIndex = -1; });
+    const correctBtn = $choices.querySelector('[data-correct="1"]');
+
+    // The step's hint explains the move; Chalky says which move it is
+    const hints = level.hints[currentLang()] || level.hints.en;
+    setMathText($hintText, hints[stepIndex] || hints[hints.length - 1]);
+    const line = (buddyLine("replayStepLine") || "Step {n}: {move}")
+      .split("{n}").join(stepIndex + 1)
+      .split("{move}").join(correctBtn ? (correctBtn.dataset.say || correctBtn.textContent) : "");
+    buddyReact("thinking", { line, stay: true });
+
+    replayLater(() => correctBtn && correctBtn.classList.add("intro-demo-tap"), REPLAY_TAP_MS);
+    replayLater(() => {
+      if (correctBtn) { correctBtn.classList.remove("intro-demo-tap"); correctBtn.classList.add("correct"); }
+      flipPending = !!step.flip;
+      currentEquationText = step.result;
+      // Completing the square Hard: the formula panel fills in after "Read off a, b and c", then the replay goes on
+      const fills = step.fill === "formula";
+      const nextStep = () => replayLater(() => playReplayStep(level), REPLAY_STEP_MS - REPLAY_MOVE_MS);
+      setEquationText(step.result, step.flip ? playFlipCue
+        : fills ? () => animateFormulaPanel(level, () => { if (replaying && currentLevel() === level) nextStep(); })
+        : null);
+      burstChalkDust();
+      stepIndex++;
+      showPlayGraph(level, stepIndex);   // the replay doesn't re-render between steps, so the rise and run draw in here
+      const done = stepIndex >= level.steps.length;
+      updateStepDots(stepIndex, level.steps.length, done);
+      sfx.step(stepIndex);
+      if (done) {
+        $equationCard.classList.add("solved");
+        finishReplay();
+      } else if (!fills) {
+        nextStep();
+      }
+    }, REPLAY_MOVE_MS);
+  }
+
+  function finishReplay() {
+    replayLater(() => {
+      $choices.innerHTML = "";
+      $expandPrompt.hidden = true;
+      $hintText.textContent = "";
+      $replayEnd.hidden = false;
+      $replayLevelsBtn.hidden = inReviewMode;   // in Mixed Review the only way on is to try it
+      $replayTryBtn.focus({ preventScroll: true });
+      buddyReact("celebrating", { line: buddyLine("replayDoneLine") || "That's the whole route. Your turn!", stay: true });
+    }, 900);
+  }
+
+  // Leaving mid-replay goes back to the start of the level, so a replay can't be used to skip steps
+  function cancelReplay() {
+    if (!replaying) return;
+    clearReplayTimers();
+    clearPanelTimers();
+    setReplayUi(false);
+    stepIndex = 0;
+  }
+
+  function watchFromComplete() {
+    const best = (levelProgress[currentLevel().id] || {}).stars || 0;
+    hideCompleteOverlay();
+    startReplay(0, { charge: false, cap: best < 3 });
+  }
+
+  // On a ★★★ level there's nothing left to cap, so "Show me" only costs the −2 (like "See how it's solved").
+  // Mixed Review always marks the question as watched.
+  $showMeBtn.addEventListener("click", () => {
+    const best = (levelProgress[currentLevel().id] || {}).stars || 0;
+    startReplay(stepIndex, { cap: inReviewMode || best < 3 });
+  });
+
+  $replayTryBtn.addEventListener("click", () => {
+    clearReplayTimers();
+    setReplayUi(false);
+    stepIndex = 0;
+    wrongStepKey = null;
+    saveProgress();
+    render();
+    buddyReact("happy", { line: buddyLine("replayTryLine") || "Same steps, your taps.", ms: 2200 });
+  });
+
+  $replayLevelsBtn.addEventListener("click", () => go(`#levels/${currentLevel().topic}`));
+
+  // ---------- Systems graph (level-complete card) ----------
+  // Drawn by graph.js (showSystemGraph / clearSystemGraph / afterGraphDrawn).
+
+  // ---------- level-complete overlay ----------
+  function nextLevelInTier(level) {
+    const list = levelsFor(level.topic, level.difficulty);
+    return list[list.indexOf(level) + 1] || null;
+  }
+
+  // Next level to offer: the next one in this tier, else the first level of the next tier.
+  function nextLevelAfter(level) {
+    const inTier = nextLevelInTier(level);
+    if (inTier) return inTier;
+    const nextTier = TIERS[TIERS.indexOf(level.difficulty) + 1];
+    return nextTier ? (levelsFor(level.topic, nextTier)[0] || null) : null;
+  }
+
+  // Chalky on the level-complete card / Mixed Review summary. keepBubble so his line stays up.
+  const completeBuddy = makeBuddy(document.getElementById("completeBuddy"), document.getElementById("completeBubble"), { keepBubble: true });
+
+  // Random line from `key` with {vars} filled in; he holds that face until the card closes.
+  function completeChalky(mood, key, vars = {}, look = null) {
+    const line = Object.entries(vars).reduce((s, [k, v]) => s.split(`{${k}}`).join(v), buddyLine(key));
+    completeBuddy.react(mood, { line, stay: true, look });   // the card is a still moment, so his face matches his line until it closes
+  }
+
+  let completeActions = {};
+  // 📤 Share card picture: drawn when the complete card opens, so it's ready before the tap
+  let shareJob = 0;          // goes up each time the card opens, so a slow drawing for an older card is dropped
+  let shareBlob = null;      // the ready PNG for the card that's open
+  let sharePending = null;   // its drawing, in case Share is tapped before it's finished
+
+  function showCompleteOverlay(r) {
+    if (location.hash !== r.hash) return; // player already navigated away
+    const t = k => LLL_I18N.t(k) || "";
+    const tierName = t(TIER_LABEL_KEYS[r.level.difficulty]);
+
+    if (r.daily) {
+      $completeKicker.textContent = t("dailyClear") || "Challenge complete!";
+      $completeSub.textContent = t("dailyTitle");
+      $completeStars.hidden = true;
+      $completeBest.hidden = true;
+    } else {
+      const n = levelsFor(r.level.topic, r.level.difficulty).indexOf(r.level) + 1;
+      $completeKicker.textContent = r.tierJustCompleted
+        ? (t("tierComplete") || "{tier} complete!").split("{tier}").join(tierName)
+        : (t("levelClear") || "Level clear!");
+      $completeSub.textContent = `${t(TOPIC_LABEL_KEYS[r.level.topic])} · ${tierName} ${n}`;
+      $completeStars.hidden = false;
+      $completeStars.innerHTML = [1, 2, 3].map(i =>
+        `<span class="big-star${i <= r.stars ? " on" : ""}" style="animation-delay:${0.15 + i * 0.18}s">★</span>`).join("");
+      $completeBest.hidden = !r.newBest;
+      $completeBest.textContent = t("newBest") || "New best!";
+    }
+
+    $completePoints.textContent = `+${r.basePoints} ${t("ptsLabel") || "pts"}`;
+    $completeBonus.hidden = !r.streakBonus;
+    $completeBonus.textContent = `🔥 ${(t("streakBonus") || "{n} streak bonus").split("{n}").join(r.streakCount)} +${r.streakBonus}`;
+    const expl = r.level.explanation;
+    const explText = typeof expl === "string" ? expl : (expl && (expl[currentLang()] || expl.en)) || "";
+    setMathText($completeExplanation, explText);
+    $completeExplanation.hidden = !explText;
+    $completeReview.hidden = true;
+
+    // Systems levels (Today's Challenge too): graph both lines meeting at the answer
+    // Straight lines (Today's Challenge too): the line, with its points or its y-intercept
+    const graphShown = (r.level.topic === "system" && showSystemGraph(r.level))
+      || (r.level.topic === "line" && showLineGraph(r.level));
+    // Inequality levels (Today's Challenge too): the answer on a number line
+    const lineShown = r.level.topic === "inequality" && showNumberLine(r.level);
+    // A double inequality's line stops at both ends, so it gets its own line (no "arrow" talk)
+    const graphLineKey = !graphShown ? (r.level.type === "double" ? "chalkyNumberLineRange" : "chalkyNumberLine")
+      : r.level.topic === "line" ? "chalkyLineDrawn" : "chalkyLinesMeet";
+
+    // Buttons: primary = Next level (or Level select / Home when there's nothing next)
+    const next = r.daily ? null : nextLevelAfter(r.level);
+    const toLevels = () => go(`#levels/${r.level.topic}`);
+    if (r.daily) {
+      completeActions = { primary: () => go("#home"), escape: () => go("#home") };
+      $completePrimaryBtn.textContent = t("homeBtn") || "Home";
+    } else if (next) {
+      completeActions = { primary: () => go(playHash(next)), escape: toLevels };
+      $completePrimaryBtn.textContent = t("nextLevelBtn") || "Next level →";
+    } else {
+      completeActions = { primary: toLevels, escape: toLevels };
+      $completePrimaryBtn.textContent = t("levelSelectBtn") || "Level select";
+    }
+    completeActions.retry = () => go(playHash(r.level));
+    completeActions.levels = toLevels;
+    completeActions.watch = watchFromComplete;
+
+    $completeRetryBtn.textContent = t("retryBtn") || "Try again";
+    $completeLevelsBtn.textContent = t("levelSelectBtn") || "Level select";
+    $completeRetryBtn.hidden = r.daily || r.stars === 3;
+    $completeLevelsBtn.hidden = r.daily || !next;
+    $completeRetryBtn.parentElement.hidden = $completeRetryBtn.hidden && $completeLevelsBtn.hidden;
+    $completeWatchBtn.textContent = t("completeWatchBtn") || "See how it's solved";
+    $completeWatchBtn.hidden = r.daily;
+    // 📤 Share: Today's Challenge here; Endless sets up its own in showEndlessSummary().
+    // The text is built at tap time, so it follows a language switch and today's streak.
+    $completeShareBtn.textContent = t("shareBtn") || "📤 Share";
+    $completeShareBtn.hidden = !r.daily;
+    completeActions.shareText = r.daily
+      ? () => dailyShareText({ topicName: t(TOPIC_LABEL_KEYS[r.level.topic]), streak: dailyStreak })
+      : null;
+    const job = ++shareJob;
+    shareBlob = null;
+    sharePending = r.daily
+      ? makeDailyCard({ equation: r.level.equation, topicName: t(TOPIC_LABEL_KEYS[r.level.topic]), tierName, streak: dailyStreak })
+          .then(blob => { if (job === shareJob) shareBlob = blob; return blob; }, () => null)
+      : null;
+
+    // Press Start 2P has no Japanese glyphs — use it only for ASCII titles.
+    $completeKicker.classList.toggle("pixel", /^[\x20-\x7E]*$/.test($completeKicker.textContent));
+    $completeOverlay.hidden = false;
+    $completePrimaryBtn.focus({ preventScroll: true });
+
+    // Biggest moment wins: topic mastered > tier complete > Today's Challenge > normal clear
+    if (r.topicJustMastered) completeChalky("celebrating", "chalkyTopicMastered", { topic: t(TOPIC_LABEL_KEYS[r.level.topic]) }, "celebratingHat");
+    else if (r.tierJustCompleted) completeChalky("celebrating", "chalkyTierDone", { tier: tierName });
+    else if (r.daily) completeChalky("celebrating", dailyStreak > 1 ? "chalkyDailyStreak" : "chalkyDaily", { n: dailyStreak });
+    else if ((graphShown || lineShown) && !REDUCED_MOTION) {
+      completeBuddy.react("thinking", { stay: true });   // watches it draw, then points out the answer
+      afterGraphDrawn(() => completeChalky("happy", graphLineKey));
+    }
+    else if (graphShown || lineShown) completeChalky("happy", graphLineKey);
+    else completeChalky("happy", r.stars === 3 ? "chalky3Star" : "chalkyFewerStars");
+
+    if (r.topicJustMastered || r.tierJustCompleted || r.daily) burstGrandConfetti({ big: r.topicJustMastered });
+    else if (r.streakBonus) sfx.streak();   // the fanfare already covers the big moments
+  }
+
+  // Also hides 📤, so the Mixed Review / Tricky spots summaries (always opened via a route) never show it
+  function hideCompleteOverlay() { $completeOverlay.hidden = true; $completeShareBtn.hidden = true; completeBuddy.stop(); completeBuddy.setSkin(null); $completeKicker.classList.remove("endless-over"); clearSystemGraph(); clearNumberLine(); }
+
+  $completePrimaryBtn.addEventListener("click", () => completeActions.primary && completeActions.primary());
+  $completeRetryBtn.addEventListener("click", () => completeActions.retry && completeActions.retry());
+  $completeLevelsBtn.addEventListener("click", () => completeActions.levels && completeActions.levels());
+  $completeWatchBtn.addEventListener("click", () => completeActions.watch && completeActions.watch());
+  // Uses the picture drawn when the card opened, with no await before shareCard(), so the share sheet / clipboard
+  // still count as part of the tap. Only if the picture isn't ready yet does it wait (rare; on a phone that wait can
+  // cost the tap, and shareCard() then falls back to the text). Closing the share sheet gets no reaction from Chalky.
+  const SHARE_LINES = { shared: "chalkyShared", copiedImage: "chalkyImageCopied", saved: "chalkySaved", copied: "chalkyCopied", failed: "chalkyShareFailed" };
+  $completeShareBtn.addEventListener("click", async () => {
+    if (!completeActions.shareText) return;
+    const job = shareJob;
+    const blob = shareBlob || (sharePending ? await sharePending : null);
+    const outcome = await shareCard({ blob, text: completeActions.shareText() });
+    if (outcome === "cancelled" || $completeOverlay.hidden || job !== shareJob) return;
+    completeChalky(outcome === "failed" ? "oops" : "happy", SHARE_LINES[outcome]);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$completeOverlay.hidden && completeActions.escape) completeActions.escape();
+  });
+
+  // ---------- per-level progress + stars ----------
+  // 3★ = no hint and no wrong taps · 2★ = no hint · 1★ = solved
+  function starsForCurrentAttempt() {
+    if (hintUsedThisLevel) return 1;
+    return wrongThisLevel === 0 ? 3 : 2;
+  }
+
+  // Saves the best result for this level; returns the stars earned this time.
+  function recordLevelResult(level) {
+    const stars = starsForCurrentAttempt();
+    const prev = levelProgress[level.id];
+    if (!prev || stars > prev.stars) levelProgress[level.id] = { stars };
+    saveProgress();
+    return stars;
+  }
+
+  function topicStats(topic) {
+    const levels = LEVELS.filter(l => l.topic === topic);
+    let cleared = 0, stars = 0;
+    levels.forEach(l => {
+      const p = levelProgress[l.id];
+      if (p) { cleared++; stars += p.stars; }
+    });
+    return { total: levels.length, cleared, stars, maxStars: levels.length * 3 };
+  }
+
+  function statsText({ total, cleared, stars, maxStars }) {
+    const label = LLL_I18N.t("clearedLabel") || "cleared";
+    return `${cleared} / ${total} ${label} · ★ ${stars} / ${maxStars}`;
+  }
+
+  function updateHomeCards() {
+    document.querySelectorAll(".topic-card-progress").forEach(el => {
+      const stats = topicStats(el.dataset.progress);
+      el.querySelector(".topic-card-bar-fill").style.width = `${(stats.cleared / stats.total) * 100}%`;
+      el.querySelector(".topic-card-count").textContent = statsText(stats);
+    });
+  }
+
+  // ---------- mixed review ----------
+  // A session = a queue of levels played back to back, then a summary.
+  // buildReviewQueue() takes any pool + length, so checkpoints can reuse it later.
+  const REVIEW_LENGTH = 10;   // levels per session
+  const REVIEW_UNLOCK = 10;   // cleared levels needed before Mixed Review opens
+
+  function shuffled(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function clearedLevels() { return LEVELS.filter(l => levelProgress[l.id]); }
+
+  // Picks n levels with no repeats, one topic at a time (round-robin), so a session
+  // isn't dominated by whichever topic has the most cleared levels.
+  function buildReviewQueue(pool, n) {
+    const byTopic = {};
+    shuffled(pool).forEach(l => (byTopic[l.topic] ||= []).push(l));
+    const topics = shuffled(Object.keys(byTopic));
+    const picks = [];
+    while (picks.length < n && topics.some(tp => byTopic[tp].length)) {
+      for (const tp of topics) {
+        if (picks.length >= n) break;
+        const l = byTopic[tp].pop();
+        if (l) picks.push(l);
+      }
+    }
+    return shuffled(picks);
+  }
+
+  function updateReviewCard() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    const cleared = clearedLevels().length;
+    const locked = cleared < REVIEW_UNLOCK;
+    $reviewCard.disabled = locked;
+    $reviewCard.classList.toggle("locked", locked);
+    if (locked) {
+      $reviewCardStatus.textContent =
+        t("reviewLocked", "🔒 Clear {n} more levels to unlock").split("{n}").join(REVIEW_UNLOCK - cleared);
+    } else {
+      const ready = t("reviewReady", "{n} questions from all topics").split("{n}").join(REVIEW_LENGTH);
+      // Non-breaking spaces keep "Best 110 pts" together when the line wraps on narrow screens
+      const best = reviewBest
+        ? ` · ${t("reviewBest", "Best {n} pts").split("{n}").join(reviewBest).replace(/ /g, "\u00A0")}`
+        : "";
+      $reviewCardStatus.textContent = ready + best;
+    }
+  }
+
+  $reviewCard.addEventListener("click", () => {
+    if (!$reviewCard.disabled) go("#review");
+  });
+
+  function startReview() {
+    review = { levels: buildReviewQueue(clearedLevels(), REVIEW_LENGTH), index: 0, score: 0, results: [] };
+    stepIndex = 0;
+    render();
+  }
+
+  // Runs when the last step of a review level is solved. Stars, streak and achievements are left alone.
+  function finishReviewLevel(correctStep) {
+    if (isEndless()) return finishEndlessLevel(correctStep);
+    const level = currentLevel();
+    review.score += level.basePoints;
+    review.results.push({ topic: level.topic, clean: !hintUsedThisLevel && wrongThisLevel === 0 });
+    $hudScore.textContent = review.score;
+    const session = review;
+    setTimeout(() => {
+      if (review !== session) return;   // player left or restarted in the meantime
+      review.index++;
+      if (review.index < review.levels.length) { stepIndex = 0; render(); }
+      else if (review.practice) showPracticeSummary();
+      else showReviewSummary();
+    }, correctStep.flip ? 1500 : 900);
+  }
+
+  function showReviewSummary() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    const { score: sessionScore, results } = review;
+    const flawless = results.filter(r => r.clean).length;
+    const newBest = reviewBest > 0 && sessionScore > reviewBest;
+    if (sessionScore > reviewBest) { reviewBest = sessionScore; saveProgress(); }
+    unlockAchievement("review_first");
+    if (flawless === results.length) unlockAchievement("review_clean");
+
+    $completeKicker.textContent = t("reviewComplete", "Review complete!");
+    $completeSub.textContent = t("reviewTitle", "Mixed Review");
+    $completeStars.hidden = true;
+    $completeBest.hidden = !newBest;
+    $completeBest.textContent = t("newBest", "New best!");
+    $completePoints.textContent = `${sessionScore} ${t("ptsLabel", "pts")}`;
+    $completeBonus.hidden = true;
+    $completeExplanation.hidden = true;
+    clearSystemGraph();
+    clearNumberLine();
+
+    // One row per topic that came up, in home-screen order: ✓ = flawless, ✗ = hint or wrong move
+    const marksByTopic = {};
+    results.forEach(r => (marksByTopic[r.topic] ||= []).push(r.clean));
+    const topics = Object.keys(TOPIC_LABEL_KEYS).filter(tp => marksByTopic[tp]);
+    let weakest = null, mostSlips = 1;   // nudge only at 2+ slips in one topic
+    topics.forEach(tp => {
+      const slips = marksByTopic[tp].filter(c => !c).length;
+      if (slips > mostSlips) { mostSlips = slips; weakest = tp; }
+    });
+    const topicName = tp => t(TOPIC_LABEL_KEYS[tp], tp);
+    const rows = topics.map(tp => `
+      <div class="review-row">
+        <span class="review-row-name">${topicName(tp)}</span>
+        <span class="review-row-marks">${marksByTopic[tp].map(c =>
+          `<span class="review-mark ${c ? "ok" : "slip"}">${c ? "✓" : "✗"}</span>`).join("")}</span>
+      </div>`).join("");
+
+    let footer = "";
+    if (weakest) {
+      footer = `
+        <p class="review-nudge">${t("reviewNudge", "{topic} tripped you up a few times.").split("{topic}").join(topicName(weakest))}</p>
+        <button class="complete-btn secondary review-practise-btn" data-topic="${weakest}">${
+          t("reviewPractiseBtn", "Practise {topic} →").split("{topic}").join(topicName(weakest))}</button>`;
+    } else if (flawless === results.length) {
+      footer = `<p class="review-nudge">${t("reviewCleanSweep", "Clean sweep!")}</p>`;
+    }
+    $completeReview.innerHTML = `
+      <p class="review-flawless">${t("reviewFlawless", "{n} / {total} flawless")
+        .split("{n}").join(flawless).split("{total}").join(results.length)}</p>
+      <div class="review-rows">${rows}</div>${footer}`;
+    $completeReview.hidden = false;
+
+    completeActions = { primary: () => go("#review"), levels: () => go("#home"), escape: () => go("#home") };
+    $completePrimaryBtn.textContent = t("reviewAgainBtn", "Play again");
+    $completeRetryBtn.hidden = true;
+    $completeLevelsBtn.hidden = false;
+    $completeLevelsBtn.textContent = t("homeBtn", "Home");
+    $completeRetryBtn.parentElement.hidden = false;
+    $completeWatchBtn.hidden = true;
+
+    $completeKicker.classList.toggle("pixel", /^[\x20-\x7E]*$/.test($completeKicker.textContent));
+    $completeOverlay.hidden = false;
+    $completePrimaryBtn.focus({ preventScroll: true });
+    const allClean = flawless === results.length;
+    completeChalky("celebrating", allClean ? "chalkyReviewFlawless" : "chalkyReview", { n: results.length });
+    burstGrandConfetti();   // any finished session gets confetti, not only a flawless one
+  }
+
+  $completeReview.addEventListener("click", (e) => {
+    const btn = e.target.closest(".review-practise-btn");
+    if (btn) go(`#levels/${btn.dataset.topic}`);
+  });
+
+  // ---------- Tricky spots: practice sessions ----------
+  // A Mixed Review round with a `practice` field: no stars, hint and "Show me" still work.
+  // Never touches reviewBest or the Mixed Review achievements.
+  function startPractice(kind) {
+    review = {
+      levels: buildReviewQueue(practicePool(kind), PRACTICE_LENGTH),
+      index: 0, score: 0, results: [],
+      practice: { kind, startN: (mistakes[kind] || {}).n || 0 },
+      slipped: new Set()   // question indexes with a slip of the practised kind
+    };
+    stepIndex = 0;
+    render();
+    buddyReact("happy", { line: buddyLine("trickyStartLine"), ms: 3200 });   // one line at the start only
+  }
+
+  function showPracticeSummary() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    const { kind, startN } = review.practice;
+    const total = review.levels.length;
+    const clean = total - review.slipped.size;
+    const endN = (mistakes[kind] || {}).n || 0;
+
+    $completeKicker.textContent = t("trickyDone", "Practice done!");
+    $completeSub.textContent = trickyLabel(kind);
+    $completeStars.hidden = true;
+    $completeBest.hidden = true;
+    $completePoints.textContent = "";
+    $completeBonus.hidden = true;
+    $completeExplanation.hidden = true;
+    clearSystemGraph();
+    clearNumberLine();
+
+    const rows = review.levels.map((l, i) => {
+      const ok = !review.slipped.has(i);
+      return `
+      <div class="review-row">
+        <span class="review-row-name tricky-q">${i + 1}. ${escapeHtml(l.equation.split("\n").join(", ")).replace(/\^([-−]?\d+)/g, '<span class="pow">$1</span>')}</span>
+        <span class="review-row-marks"><span class="review-mark ${ok ? "ok" : "slip"}">${ok ? "✓" : "✗"}</span></span>
+      </div>`;
+    }).join("");
+    $completeReview.innerHTML = `
+      <p class="review-flawless">${t("trickyClean", "{n} / {total} without that slip")
+        .split("{n}").join(clean).split("{total}").join(total)}</p>
+      <div class="review-rows">${rows}</div>
+      <p class="review-nudge">${t("trickySlipCount", "Slip count: {from} → {to}")
+        .split("{from}").join(startN).split("{to}").join(endN)}</p>`;
+    $completeReview.hidden = false;
+
+    completeActions = { primary: () => go(`#tricky/${kind}`), levels: () => go("#home"), escape: () => go("#home") };
+    $completePrimaryBtn.textContent = t("trickyAgainBtn", "Practise again");
+    $completeRetryBtn.hidden = true;
+    $completeLevelsBtn.hidden = false;
+    $completeLevelsBtn.textContent = t("homeBtn", "Home");
+    $completeRetryBtn.parentElement.hidden = false;
+    $completeWatchBtn.hidden = true;
+
+    $completeKicker.classList.toggle("pixel", /^[\x20-\x7E]*$/.test($completeKicker.textContent));
+    $completeOverlay.hidden = false;
+    $completePrimaryBtn.focus({ preventScroll: true });
+    const allClean = clean === total;
+    completeChalky(allClean ? "celebrating" : "happy", allClean ? "chalkyTrickyClean" : "chalkyTricky");
+    if (allClean) burstGrandConfetti();
+  }
+
+  // ---------- Endless ----------
+  // A Mixed Review session with an `endless` field: questions keep coming until the 3 lives run out.
+  // Every wrong tap costs a life; no hint or "Show me" (📐 formulas still work). Difficulty ramps up:
+  // Q1–5 Easy, Q6–15 Medium, then Hard, random topic each time. "cleared" picks from cleared levels only
+  // (unlocks with Mixed Review), "full" from all 400. Stars and achievements are left alone; slips still
+  // count for Tricky spots. Best run (questions solved) is saved per mode in endlessBest.
+  const ENDLESS_LIVES = 3;
+  const ENDLESS_MODES = ["full"];
+
+  function isEndless() { return !!(inReviewMode && review && review.endless); }
+  function endlessPool(mode) { return mode === "full" ? LEVELS : clearedLevels(); }
+  function endlessUnlocked(mode) { return mode === "full" || clearedLevels().length >= REVIEW_UNLOCK; }
+  function endlessTier(solved) { return solved < 5 ? "easy" : solved < 15 ? "medium" : "hard"; }
+
+  // Next question: the ramp's tier, not played yet this run. Falls back to repeats, then to any tier
+  // (a "cleared" pool may have no Hard levels yet).
+  function pickEndlessLevel() {
+    const e = review.endless;
+    const pool = endlessPool(e.mode);
+    const tier = endlessTier(e.solved);
+    const fresh = l => !e.used.has(l.id);
+    const options = [
+      pool.filter(l => l.difficulty === tier && fresh(l)),
+      pool.filter(l => l.difficulty === tier),
+      pool.filter(fresh),
+      pool
+    ].find(list => list.length);
+    const level = options[Math.floor(Math.random() * options.length)];
+    e.used.add(level.id);
+    return level;
+  }
+
+  function startEndless(mode) {
+    review = {
+      levels: [], index: 0, score: 0, results: [],
+      endless: { mode, lives: ENDLESS_LIVES, solved: 0, used: new Set(), over: false }
+    };
+    review.levels.push(pickEndlessLevel());
+    stepIndex = 0;
+    render();
+    startMusic();   // boss music (sound.js); the run always starts from a tap, so browsers allow it
+    buddyReact("oops", { line: LLL_I18N.t("endlessStartLine") || "Welcome to my lair! Three lives. No hints. Mwahaha!", ms: 3200 });   // "oops" = his laugh in boss skin
+  }
+
+  function endlessModeName(mode) {
+    return mode === "full"
+      ? (LLL_I18N.t("endlessFull") || "Full challenge")
+      : (LLL_I18N.t("endlessCleared") || "Cleared levels");
+  }
+
+  // One pixel heart (11×10): a faint outline, a left and right half split down a jagged crack, and the crack
+  // itself. brand.css shows it full, .breaking (cracks, shakes, halves fall) or .lost (outline only).
+  const HEART_SVG = (() => {
+    const rows = ["..XXX.XXX..", ".XXXXXXXXX.", "XXXXXXXXXXX", "XXXXXXXXXXX", "XXXXXXXXXXX",
+                  ".XXXXXXXXX.", "..XXXXXXX..", "...XXXXX...", "....XXX....", ".....X....."];
+    const split = [5, 5, 6, 5, 4, 5, 6, 5, 5, 6];   // first column of the right half, row by row
+    const shine = ["2,1", "3,1", "1,2", "1,3"];
+    const rect = (x, y, cls = "") => `<rect x="${x}" y="${y}" width="1" height="1"${cls}/>`;
+    let ghost = "", left = "", right = "", crack = "";
+    rows.forEach((row, y) => [...row].forEach((c, x) => {
+      if (c !== "X") return;
+      ghost += rect(x, y);
+      if (shine.includes(`${x},${y}`)) left += rect(x, y, ' class="ph-shine"');
+      else if (x < split[y]) left += rect(x, y);
+      else right += rect(x, y);
+    }));
+    for (let y = 1; y <= 8; y++) crack += rect(y % 2 ? split[y] - 1 : split[y], y);
+    return `<svg viewBox="0 0 11 10" aria-hidden="true"><g class="ph-ghost">${ghost}</g>` +
+      `<g class="ph-half ph-l">${left}</g><g class="ph-half ph-r">${right}</g><g class="ph-crack">${crack}</g></svg>`;
+  })();
+
+  // "🔥 Chalky's Lair · Take on Chalky" plus the hearts, above the step dots.
+  // breaking: the index of the heart that was just lost, so it breaks instead of simply being empty.
+  function setEndlessBanner(breaking = -1) {
+    const e = review.endless;
+    const hearts = Array.from({ length: ENDLESS_LIVES }, (_, i) => {
+      const state = i === breaking ? " breaking" : i >= e.lives ? " lost" : "";
+      return `<span class="px-heart${state}">${HEART_SVG}</span>`;
+    }).join("");
+    $trickyBanner.innerHTML = `<span>🔥 ${LLL_I18N.t("endlessLair") || "Chalky's Lair"} · ${endlessModeName(e.mode)}</span>` +
+      `<span class="endless-hearts" role="img" aria-label="♥ ${e.lives} / ${ENDLESS_LIVES}">${hearts}</span>`;
+  }
+
+  // A wrong tap: one life gone. Returns true when it was the last one (game over).
+  function loseEndlessLife() {
+    const e = review.endless;
+    e.lives--;
+    setEndlessBanner(e.lives);   // the heart just lost cracks and falls apart
+    if (e.lives > 0) return false;
+    e.over = true;
+    stopMusic();
+    sfx.evilLaugh();
+    $eq.classList.remove("wrong-shake");
+    void $eq.offsetWidth;
+    $eq.classList.add("wrong-shake");
+    buddyReact("oops", { line: LLL_I18N.t("endlessOutLine") || "Out of lives!", stay: true });
+    const session = review;
+    setTimeout(() => { if (review === session) showEndlessSummary(); }, 1400);
+    return true;
+  }
+
+  function finishEndlessLevel(correctStep) {
+    const e = review.endless;
+    e.solved++;
+    review.score = e.solved;
+    $hudScore.textContent = review.score;
+    const session = review;
+    setTimeout(() => {
+      if (review !== session) return;   // player left or restarted in the meantime
+      review.levels.push(pickEndlessLevel());
+      review.index++;
+      stepIndex = 0;
+      render();
+    }, correctStep.flip ? 1500 : 900);
+  }
+
+  function showEndlessSummary() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    const { mode, solved } = review.endless;
+    const newBest = solved > 0 && solved > (endlessBest[mode] || 0);
+    if (newBest) { endlessBest[mode] = solved; saveProgress(); }
+
+    $completeKicker.textContent = t("endlessOver", "Game over!");
+    $completeKicker.classList.add("endless-over");
+    $completeSub.textContent = `${t("endlessTitle", "Endless")} · ${endlessModeName(mode)}`;
+    $completeStars.hidden = true;
+    $completeBest.hidden = !newBest;
+    $completeBest.textContent = t("newBest", "New best!");
+    $completePoints.textContent = t("endlessSolved", "{n} solved").split("{n}").join(solved);
+    $completeBonus.hidden = true;
+    $completeExplanation.hidden = true;
+    clearSystemGraph();
+    clearNumberLine();
+    $completeReview.innerHTML = endlessBest[mode]
+      ? `<p class="review-flawless">${t("endlessBest", "Best: {n}").split("{n}").join(endlessBest[mode])}</p>`
+      : "";
+    $completeReview.hidden = !endlessBest[mode];   // no "Best: 0" before a first record
+
+    completeActions = { primary: () => go(`#endless/${mode}`), levels: () => go("#home"), escape: () => go("#home") };
+    // 📤 Share (from 1 solved up, so nobody is dared to "beat 0"). The caption is built at tap time;
+    // the picture is drawn now, so it's ready before the tap (same as Today's Challenge)
+    $completeShareBtn.textContent = t("shareBtn", "📤 Share");
+    $completeShareBtn.hidden = solved === 0;
+    completeActions.shareText = solved ? () => endlessShareText({ solved }) : null;
+    const job = ++shareJob;
+    shareBlob = null;
+    sharePending = solved
+      ? makeEndlessCard({ solved, best: endlessBest[mode], newBest, modeName: endlessModeName(mode) })
+          .then(blob => { if (job === shareJob) shareBlob = blob; return blob; }, () => null)
+      : null;
+    $completePrimaryBtn.textContent = t("reviewAgainBtn", "Play again");
+    $completeRetryBtn.hidden = true;
+    $completeLevelsBtn.hidden = false;
+    $completeLevelsBtn.textContent = t("homeBtn", "Home");
+    $completeRetryBtn.parentElement.hidden = false;
+    $completeWatchBtn.hidden = true;
+
+    $completeKicker.classList.toggle("pixel", /^[\x20-\x7E]*$/.test($completeKicker.textContent));
+    $completeOverlay.hidden = false;
+    $completePrimaryBtn.focus({ preventScroll: true });
+    // buddyLine() picks one of the "a|b" options (LLL_I18N.t() would show them all, pipe included)
+    const lineKey = newBest ? "endlessNewBestLine" : solved === 0 ? "endlessZeroLine" : "endlessDoneLine";
+    const line = buddyLine(lineKey).split("{n}").join(solved);
+    // Boss Chalky on the card too: annoyed by a new record, laughing at anything less
+    completeBuddy.setSkin("boss");
+    completeBuddy.react(newBest ? "celebrating" : "oops", { line, stay: true });
+    if (newBest) burstGrandConfetti();
+  }
+
+  function updateEndlessCard() {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    $endlessCardTitle.textContent = t("endlessTitle", "Endless");
+    $endlessCardStatus.textContent = t("endlessSub", "Keep going until your 3 lives run out");
+    const cleared = clearedLevels().length;
+    $endlessRows.innerHTML = ENDLESS_MODES.map(mode => {
+      const open = endlessUnlocked(mode);
+      const best = endlessBest[mode]
+        ? ` · ${t("endlessBest", "Best: {n}").split("{n}").join(endlessBest[mode])}`
+        : "";
+      const btnText = open
+        ? t("endlessPlayBtn", "Play")
+        : t("endlessLocked", "🔒 {n} more").split("{n}").join(REVIEW_UNLOCK - cleared);
+      return `
+        <div class="tricky-row">
+          <span class="tricky-row-label">${endlessModeName(mode)}<span class="tricky-row-count">${best}</span></span>
+          <button class="tricky-btn${mode === "full" ? " top" : ""}" data-mode="${mode}"${open ? "" : " disabled"}>${btnText}</button>
+        </div>`;
+    }).join("");
+  }
+
+  $endlessRows.addEventListener("click", (e) => {
+    const btn = e.target.closest(".tricky-btn");
+    if (btn && !btn.disabled) go(`#endless/${btn.dataset.mode}`);
+  });
+
+  // ---------- level select ----------
+  const TIERS = ["easy", "medium", "hard"];
+  const TIER_LABEL_KEYS = { easy: "tierEasy", medium: "tierMedium", hard: "tierHard" };
+  const TOPIC_LABEL_KEYS = { equation: "topicEquation", inequality: "topicInequality", brackets: "topicBrackets", quadratic: "topicQuadratic", system: "topicSystem", fraction: "topicFraction", subject: "topicSubject", expression: "topicExpression", factorise: "topicFactorise", indices: "topicIndices", roots: "topicRoots", line: "topicLine", sequence: "topicSequence" };
+  const TOPIC_SAMPLES = { equation: "x + 5 = 12", inequality: "-3x > 12", brackets: "2(x + 3) = 14", quadratic: "x² + 5x + 6 = 0", system: "x + y = 9\n2x - y = 3", fraction: "x/2 + x/3 = 5", subject: "y = 2x + 1", expression: "4x + 3 + 2x", factorise: "(x + 3)(x - 2)", indices: "x^3 × x^4", roots: "(x + 3)² = 16", line: "y = 2x + 3", sequence: "3, 7, 11, ..." };
+
+  // Levels unlock in order within a tier; the first level of every tier is always open.
+  function isUnlocked(level) {
+    const list = levelsFor(level.topic, level.difficulty);
+    const i = list.indexOf(level);
+    return i <= 0 || !!levelProgress[list[i - 1].id];
+  }
+
+  function starSpans(stars) {
+    return [1, 2, 3].map(n => `<span class="star${n <= stars ? " on" : ""}">★</span>`).join("");
+  }
+
+  function renderLevelSelect(topic) {
+    const t = k => LLL_I18N.t(k);
+    $levelsSample.textContent = "";
+    appendWithPowers($levelsSample, TOPIC_SAMPLES[topic], "-");
+    $levelsTitle.textContent = t(TOPIC_LABEL_KEYS[topic]) || topic;
+    $levelsSummary.textContent = statsText(topicStats(topic));
+    $levelsFormulaBtn.hidden = !hasFormulas(topic);
+    $levelsTiers.innerHTML = "";
+
+    TIERS.forEach(tier => {
+      const list = levelsFor(topic, tier);
+      if (!list.length) return;
+      const tierStars = list.reduce((sum, l) => sum + ((levelProgress[l.id] || {}).stars || 0), 0);
+      const nextLevel = list.find(l => !levelProgress[l.id] && isUnlocked(l));
+
+      const block = document.createElement("div");
+      block.className = "tier-block";
+      block.innerHTML = `
+        <div class="tier-block-head">
+          <span class="tier-block-name">${t(TIER_LABEL_KEYS[tier]) || tier}</span>
+          <span class="tier-block-meta">★ ${tierStars} / ${list.length * 3}</span>
+        </div>
+        <div class="level-grid"></div>`;
+      const grid = block.querySelector(".level-grid");
+
+      list.forEach((level, i) => {
+        const result = levelProgress[level.id];
+        const unlocked = isUnlocked(level);
+        const tile = document.createElement("button");
+        tile.className = "level-tile" +
+          (result ? " cleared" : "") + (level === nextLevel ? " next" : "") + (unlocked ? "" : " locked");
+        tile.dataset.level = level.id;
+        tile.disabled = !unlocked;
+        tile.setAttribute("aria-label",
+          `${t("levelLabel") || "Level"} ${i + 1}` + (unlocked ? (result ? ` · ${result.stars}★` : "") : ` · ${t("lockedLabel") || "Locked"}`));
+        tile.innerHTML = `
+          <span class="level-tile-num">${i + 1}</span>
+          <span class="level-tile-stars">${unlocked ? starSpans(result ? result.stars : 0) : "🔒"}</span>`;
+        grid.appendChild(tile);
+      });
+      $levelsTiers.appendChild(block);
+    });
+  }
+
+  $levelsTiers.addEventListener("click", (e) => {
+    const tile = e.target.closest(".level-tile");
+    if (!tile || tile.disabled) return;
+    go(playHash(LEVELS_BY_ID[tile.dataset.level]));
+  });
+
+  $levelsBackBtn.addEventListener("click", () => go("#home"));
+
+  function setBackLabel(key, fallback) {
+    $backBtnLabel.dataset.i18n = key;
+    $backBtnLabel.textContent = LLL_I18N.t(key) || fallback;
+  }
+
+  // ---------- home Chalky ----------
+  // Lines are built from the player's progress, most useful first; tapping him moves to the next one.
+  const homeBuddy = makeBuddy(document.getElementById("homeBuddy"), document.getElementById("homeBubble"), {
+    keepBubble: true,
+    idles: {
+      delay: () => 6000 + Math.random() * 4000,   // one every 6–10 s
+      pick: () => CHALKY_IDLES.home[Math.floor(Math.random() * CHALKY_IDLES.home.length)],
+      canPlay: () => !$screenHome.hidden && !$introOverlay.classList.contains("show") && !document.hidden
+    }
+  });
+  let homeLines = [];
+  let homeLineIdx = 0;
+
+  function buildHomeLines() {
+    const t = k => LLL_I18N.t(k) || "";
+    const fill = (s, vars) => Object.entries(vars).reduce((acc, [k, v]) => acc.split(`{${k}}`).join(v), s);
+    const lines = [];
+    const cleared = clearedLevels().length;
+
+    // The first time the Tricky spots card appears, Chalky points it out (once ever)
+    if (!$trickyCard.hidden && !trickyAnnounced) {
+      lines.push(t("homeTrickyNew"));
+      trickyAnnounced = true;
+      try { localStorage.setItem(TRICKY_ANNOUNCED_KEY, "1"); } catch (e) { /* fail silently */ }
+    }
+    if (!cleared) lines.push(t("homeFirst"));
+    if (!isDailyCompletedToday()) {
+      lines.push(dailyStreak > 0 ? fill(t("homeDailyStreak"), { n: dailyStreak }) : t("homeDaily"));
+    }
+    const toUnlock = REVIEW_UNLOCK - cleared;
+    if (cleared && toUnlock > 0 && toUnlock <= 5) lines.push(fill(t("homeReviewSoon"), { n: toUnlock }));
+
+    // One tier that's started and nearly done (1–3 levels left)
+    const almost = Object.keys(TOPIC_LABEL_KEYS).flatMap(topic => TIERS.map(tier => {
+      const list = levelsFor(topic, tier);
+      const done = list.filter(l => levelProgress[l.id]).length;
+      return { topic, tier, done, left: list.length - done };
+    })).find(x => x.done > 0 && x.left > 0 && x.left <= 3);
+    if (almost) {
+      lines.push(fill(t("homeAlmostTier"), {
+        n: almost.left, topic: t(TOPIC_LABEL_KEYS[almost.topic]), tier: t(TIER_LABEL_KEYS[almost.tier])
+      }));
+    }
+
+    // A topic they haven't touched yet, once they've started another
+    const fresh = Object.keys(TOPIC_LABEL_KEYS).find(tp => !topicStats(tp).cleared);
+    if (cleared && fresh) lines.push(fill(t("homeTryTopic"), { topic: t(TOPIC_LABEL_KEYS[fresh]) }));
+
+    lines.push(...shuffled(t("homeCheer").split("|").filter(Boolean)));   // general encouragement as filler
+    return lines.filter(Boolean);
+  }
+
+  // advance = false: rebuild from current progress and say the top line (arriving home, language switch)
+  // advance = true: next line in the list (tapping Chalky)
+  function homeSay(advance) {
+    if (!advance || !homeLines.length) { homeLines = buildHomeLines(); homeLineIdx = 0; }
+    else homeLineIdx = (homeLineIdx + 1) % homeLines.length;
+    homeBuddy.react("happy", { line: homeLines[homeLineIdx], ms: 900 });
+  }
+
+  // "Tap me!" bubble above Chalky's head, shown until the first tap ever (remembered in the browser)
+  const CHALKY_TAPPED_KEY = "lll_algebra_chalky_tapped";
+  const $homeTapHint = document.getElementById("homeTapHint");
+  let chalkyTapped = false;
+  try { chalkyTapped = localStorage.getItem(CHALKY_TAPPED_KEY) === "1"; } catch (e) { /* fail silently */ }
+  $homeTapHint.hidden = chalkyTapped;
+
+  function onChalkyTap() {
+    homeSay(true);
+    if (chalkyTapped) return;
+    chalkyTapped = true;
+    $homeTapHint.hidden = true;
+    try { localStorage.setItem(CHALKY_TAPPED_KEY, "1"); } catch (e) { /* fail silently */ }
+  }
+
+  // Tapping Chalky or his bubble both give the next line
+  document.getElementById("homeBuddy").addEventListener("click", onChalkyTap);
+  document.getElementById("homeBubble").addEventListener("click", onChalkyTap);
+
+  // ---------- screens + hash routing ----------
+  // Routes: #home · #levels/<topic> · #play/<level id> · #daily · #review · #tricky/<kind>
+  const LEVELS_BY_ID = Object.fromEntries(LEVELS.map(l => [l.id, l]));
+  const SCREENS = { home: $screenHome, levels: $screenLevels, play: $screenPlay };
+
+  function showScreen(name) {
+    Object.entries(SCREENS).forEach(([key, el]) => { el.hidden = key !== name; });
+    document.body.classList.toggle("in-lair", name === "play" && isEndless());   // the volcanic background (brand.css)
+    window.scrollTo(0, 0);
+  }
+
+  function playHash(level) { return `#play/${level.id}`; }
+
+  function go(hash) {
+    if (location.hash === hash) onRoute();
+    else location.hash = hash; // triggers hashchange → onRoute
+  }
+
+  function leaveDaily() {
+    if (!inDailyMode) return;
+    inDailyMode = false;
+    if (regularLevelState) ({ stepIndex, hintUsedThisLevel, wrongThisLevel } = regularLevelState);
+    regularLevelState = null;
+  }
+
+  function leaveReview() {
+    if (!inReviewMode) return;
+    inReviewMode = false;
+    review = null;
+    if (regularLevelState) ({ stepIndex, hintUsedThisLevel, wrongThisLevel } = regularLevelState);
+    regularLevelState = null;
+  }
+
+  function openLevel(level) {
+    leaveDaily();
+    leaveReview();
+    const sameLevel = currentLevel() === level; // resume mid-level if it's the one you left
+    activeDifficulty = level.difficulty;
+    setActiveTopic(level.topic, false);
+    levelIndex = activeLevels.indexOf(level);
+    if (!sameLevel || stepIndex >= level.steps.length) stepIndex = 0;
+    saveProgress();
+    render();
+  }
+
+  function onRoute() {
+    cancelReplay();
+    hideCompleteOverlay();
+    stopMusic();   // boss music only plays during an Endless run; startEndless() starts it again for "Play again"
+    if (!$tipOverlay.hidden) closeTierTip(false);   // left before reading it, so it shows again next time
+    closeFormulaSheet(false);
+    closeSettings(false);
+    if ($tutorialOverlay.classList.contains("show") && !$tutorialOverlay.classList.contains("hiding")) closeTutorial(false);
+    const [screen, arg] = location.hash.replace(/^#/, "").split("/");
+    if (screen === "play" && LEVELS_BY_ID[arg]) {
+      const level = LEVELS_BY_ID[arg];
+      if (!isUnlocked(level)) {               // locked via a typed/bookmarked URL → its level select
+        history.replaceState(null, "", `#levels/${level.topic}`);
+        return onRoute();
+      }
+      openLevel(level);
+      setBackLabel("backLevels", "Levels");
+      showScreen("play");
+      maybeShowTierTip(level);
+    } else if (screen === "levels" && LEVELS_BY_TOPIC_AND_DIFFICULTY[arg]) {
+      leaveDaily();
+      leaveReview();
+      renderLevelSelect(arg);
+      showScreen("levels");
+      // First visit to a topic → its tutorial. Topics already played (from before tutorials existed) are skipped.
+      if (!tutorialsSeen.has(arg) && !topicStats(arg).cleared) openTutorial(arg, true);
+    } else if (screen === "daily" && !isDailyCompletedToday()) {
+      leaveReview();
+      if (!inDailyMode) regularLevelState = { stepIndex, hintUsedThisLevel, wrongThisLevel };
+      inDailyMode = true;
+      dailyLevel = getTodaysLevel();
+      stepIndex = 0;
+      render();
+      setBackLabel("backHome", "Home");
+      showScreen("play");
+    } else if (screen === "review" && clearedLevels().length >= REVIEW_UNLOCK) {
+      leaveDaily();
+      if (!inReviewMode) regularLevelState = { stepIndex, hintUsedThisLevel, wrongThisLevel };
+      inReviewMode = true;
+      startReview();   // always a fresh session, including "Play again" and a page refresh
+      setBackLabel("backHome", "Home");
+      showScreen("play");
+    } else if (screen === "endless" && ENDLESS_MODES.includes(arg) && endlessUnlocked(arg)) {
+      leaveDaily();
+      if (!inReviewMode) regularLevelState = { stepIndex, hintUsedThisLevel, wrongThisLevel };
+      inReviewMode = true;
+      startEndless(arg);   // always a fresh run, including "Play again" and a page refresh
+      setBackLabel("backHome", "Home");
+      showScreen("play");
+    } else if (screen === "tricky" && practicePool(arg).length >= PRACTICE_MIN) {
+      leaveDaily();
+      if (!inReviewMode) regularLevelState = { stepIndex, hintUsedThisLevel, wrongThisLevel };
+      inReviewMode = true;
+      startPractice(arg);   // always a fresh session, including "Practise again" and a page refresh
+      setBackLabel("backHome", "Home");
+      showScreen("play");
+    } else {
+      if (location.hash !== "#home") history.replaceState(null, "", "#home");
+      leaveDaily();
+      leaveReview();
+      updateDailyCard();
+      updateReviewCard();
+      updateHomeCards();
+      updateEndlessCard();
+      updateTrickyCard();   // before homeSay(), so Chalky can announce it the first time
+      showScreen("home");
+      homeSay(false);
+    }
+  }
+
+  window.addEventListener("hashchange", onRoute);
+
+  $topicCards.addEventListener("click", (e) => {
+    const card = e.target.closest(".topic-card");
+    if (!card) return;
+    go(`#levels/${card.dataset.topic}`);
+  });
+
+  $backBtn.addEventListener("click", () => go(inDailyMode || inReviewMode ? "#home" : `#levels/${activeTopic}`));
+
+  // Logo goes home from anywhere; overlays get their own Home button too,
+  // so a topic tutorial never covers the only way back.
+  document.getElementById("brandHomeBtn").addEventListener("click", () => {
+    if ($tutorialOverlay.classList.contains("show")) closeTutorial(false);
+    if ($introOverlay.classList.contains("show")) closeIntro();
+    go("#home");
+  });
+  document.getElementById("tutHomeBtn").addEventListener("click", () => { closeTutorial(false); go("#home"); });
+  document.getElementById("introHomeBtn").addEventListener("click", () => { closeIntro(); go("#home"); });
+
+  // ---------- intro: Chalky introduces himself, then the game ----------
+  // Tap-through steps. On each one Chalky "says" his line, then a small visual appears.
+  // Next works any time (even mid-sentence); Skip closes it; the top-bar ❔ replays it.
+  const INTRO_SEEN_KEY = "lll_algebra_intro_seen";
+  const INTRO_STEPS = ["introWelcome", "introAboutMe", "introHowIHelp", "introTopics", "introStars", "introModes", "introReady"];
+  const $introFade1 = document.getElementById("introFade1");
+  const $introFade2 = document.getElementById("introFade2");
+  const $introSpeech = document.getElementById("introSpeech");
+  const $introVisual = document.getElementById("introVisual");
+  const $introDots = document.getElementById("introDots");
+  const $introNextBtn = document.getElementById("introNextBtn");
+  const $introSkipBtn = document.getElementById("introSkipBtn");
+  const introBuddy = makeBuddy(document.getElementById("introBuddy"), null);
+  let introStep = 0;
+  let introTimers = [];
+
+  function introLater(fn, ms) { introTimers.push(setTimeout(fn, ms)); }
+  function clearIntroTimers() { introTimers.forEach(clearTimeout); introTimers = []; }
+
+  // The small picture under Chalky's line for each step
+  function introVisualHtml(key) {
+    const t = k => LLL_I18N.t(k) || "";
+    if (key === "introAboutMe") {
+      // A little chalkboard he's written on, with his favourite letter picked out
+      return `<div class="intro-chalkboard" aria-hidden="true">
+        <span>2x + 3 = 11</span>
+        <span><span class="chalk-x">x</span> = 4</span>
+      </div>`;
+    }
+    if (key === "introHowIHelp") {
+      // His three faces, so players recognise his reactions in a level
+      const faces = [["happy", "introFaceRight"], ["oops", "introFaceOops"], ["thinking", "introFaceHint"]];
+      return `<div class="intro-faces">${faces.map(([face, label]) => `
+        <div class="intro-face">
+          <span class="intro-face-sprite" aria-hidden="true">${BUDDY_SVG[face]}</span>
+          <span class="intro-face-label">${t(label)}</span>
+        </div>`).join("")}</div>`;
+    }
+    if (key === "introTopics") {
+      return `<div class="intro-topic-list">${Object.keys(TOPIC_LABEL_KEYS).map(tp => `
+        <div class="intro-topic">
+          <span class="topic-card-sample">${TOPIC_SAMPLES[tp].split("\n")[0].replace(/\^(-?\d+)/g, '<span class="pow">$1</span>')}</span>
+          <span class="intro-topic-name">${t(TOPIC_LABEL_KEYS[tp])}</span>
+        </div>`).join("")}</div>`;
+    }
+    if (key === "introStars") return `<div class="intro-big-stars"><span>★</span><span>★</span><span>★</span></div>`;
+    if (key === "introModes") {
+      return `<div class="intro-mode-list">
+        <div class="intro-mode"><span aria-hidden="true">📅</span>${t("dailyTitle")}</div>
+        <div class="intro-mode"><span aria-hidden="true">🔀</span>${t("reviewTitle")}</div>
+        <div class="intro-mode"><span aria-hidden="true">🔥</span>${t("endlessTitle")}</div>
+      </div>`;
+    }
+    if (key === "introReady") return `<div class="intro-big-icon" aria-hidden="true">🏆</div>`;
+    // Welcome: a mini pixel card with the unknown he's about to help you find
+    return `<div class="equation-card pixel-card intro-welcome-card"><p class="equation">x = ?</p></div>`;
+  }
+
+  function showIntroStep(i) {
+    clearIntroTimers();
+    introStep = i;
+    const key = INTRO_STEPS[i];
+    const last = i === INTRO_STEPS.length - 1;
+    const t = k => LLL_I18N.t(k) || "";
+
+    $introDots.innerHTML = INTRO_STEPS.map((_, n) => `<span class="step-dot${n <= i ? " filled" : ""}"></span>`).join("");
+    $introNextBtn.textContent = t(last ? "introStartBtn" : "introNextBtn");
+    $introSkipBtn.textContent = t("tutSkipBtn");
+    $introSkipBtn.hidden = last;
+    $introSpeech.textContent = "";
+    $introVisual.classList.remove("reveal");
+    $introVisual.innerHTML = introVisualHtml(key);
+
+    // Arms up to say hi (first step), a hop for the rest, then he talks and the visual appears
+    introBuddy.react(i === 0 ? "celebrating" : "happy", { ms: 700 });
+    introLater(() => {
+      introBuddy.talk($introSpeech, t(key), () => {
+        $introVisual.classList.add("reveal");
+        if (last) introBuddy.react("celebrating", { stay: true });
+      });
+    }, 600);
+  }
+
+  let introHideTimer = null;
+  function openIntro() {
+    clearTimeout(introHideTimer);
+    clearIntroTimers();
+    $introOverlay.classList.remove("hiding");
+    $introOverlay.classList.add("show");
+    [$introFade1, $introFade2].forEach(el => el.classList.remove("reveal"));
+    introLater(() => $introFade1.classList.add("reveal"), 150);
+    introLater(() => { $introFade2.classList.add("reveal"); showIntroStep(0); }, 450);
+  }
+
+  function closeIntro() {
+    clearIntroTimers();
+    introBuddy.stop();
+    $introOverlay.classList.add("hiding");
+    introHideTimer = setTimeout(() => $introOverlay.classList.remove("show", "hiding"), 400);
+    try { localStorage.setItem(INTRO_SEEN_KEY, "1"); } catch (e) { /* fail silently */ }
+  }
+
+  $introNextBtn.addEventListener("click", () => {
+    if (introStep < INTRO_STEPS.length - 1) showIntroStep(introStep + 1);
+    else closeIntro();
+  });
+  $introSkipBtn.addEventListener("click", closeIntro);
+  $howtoBtn.addEventListener("click", openIntro);
+
+  // ---------- topic tutorials ----------
+  // Shown once per topic on first visit, reopenable from the ❔ on the level-select screen.
+  // Chalky explains the key idea, then a demo level plays step by step using the real game pieces.
+  const TUTORIAL_SEEN_KEY = "lll_algebra_tutorials_seen";
+  const TUT_TIP_COUNT = { equation: 2, inequality: 2, brackets: 2, quadratic: 3, system: 2, fraction: 2, subject: 2, expression: 2, factorise: 3, indices: 2, roots: 2, line: 2, sequence: 2 };
+  const TUT_STEP_MS = 2600;   // time per demo step
+
+  // Demo level per topic: normally the first Easy level, except where that level skips the
+  // topic's key move. Inequalities demos a sign flip; Quadratics demos factorising (Easy is pre-factored).
+  function tutorialDemoLevel(topic) {
+    if (topic === "inequality") {
+      const flipLevel = LEVELS.find(l => l.topic === topic && l.steps.some(s => s.flip));
+      if (flipLevel) return flipLevel;
+    }
+    if (topic === "quadratic" && levelsFor(topic, "medium").length) return levelsFor(topic, "medium")[0];
+    // Formulas: a two-step level, so the demo shows why (y - 1) stays in brackets
+    // Expressions: a two-step level, so the demo collects the letters, then the numbers
+    // Indices: a two-step level (Easy 9, x^2 × x^3 × x^4), so the demo uses the multiply rule twice
+    // Completing the square: a two-step level (Easy 3, (x + 3)² = 16), so the demo shows √ with ±, then solving
+    if (topic === "subject" || topic === "expression" || topic === "indices" || topic === "roots") {
+      const twoStep = levelsFor(topic, "easy").find(l => l.steps.length === 2);
+      if (twoStep) return twoStep;
+    }
+    return levelsFor(topic, "easy")[0];
+  }
+
+  const $tutorialOverlay = document.getElementById("tutorialOverlay");
+  const $tutFade1 = document.getElementById("tutFade1");
+  const $tutFade2 = document.getElementById("tutFade2");
+  const $tutFade3 = document.getElementById("tutFade3");
+  const $tutSample = document.getElementById("tutSample");
+  const $tutTitle = document.getElementById("tutTitle");
+  const $tutBody = document.getElementById("tutBody");
+  const $tutStepDots = document.getElementById("tutStepDots");
+  const $tutEquationCard = document.getElementById("tutEquationCard");
+  const $tutEquation = document.getElementById("tutEquation");
+  const $tutPrompt = document.getElementById("tutPrompt");
+  const $tutChoices = document.getElementById("tutChoices");
+  const $tutTips = document.getElementById("tutTips");
+  const $tutStartBtn = document.getElementById("tutStartBtn");
+  const $tutSkipBtn = document.getElementById("tutSkipBtn");
+  const $levelsHelpBtn = document.getElementById("levelsHelpBtn");
+  const tutBuddy = makeBuddy(document.getElementById("tutBuddy"), null);
+
+  let tutorialsSeen = new Set();
+  try { tutorialsSeen = new Set(JSON.parse(localStorage.getItem(TUTORIAL_SEEN_KEY) || "[]")); } catch (e) { /* fail silently */ }
+  let tutTopic = null;
+  let tutAuto = false;   // true = opened on first visit, so Start goes straight into level 1
+  let tutTimers = [];
+
+  function tutLater(fn, ms) { tutTimers.push(setTimeout(fn, ms)); }
+  function clearTutTimers() { tutTimers.forEach(clearTimeout); tutTimers = []; }
+
+  function markTutorialSeen(topic) {
+    tutorialsSeen.add(topic);
+    try { localStorage.setItem(TUTORIAL_SEEN_KEY, JSON.stringify([...tutorialsSeen])); } catch (e) { /* fail silently */ }
+  }
+
+  // Same pixel ≤ / ≥ handling as the game's equation card, for any element.
+  function setPixelEq(el, text) {
+    setEqLen(el, text);
+    el.textContent = "";
+    for (const ch of eqUnits(text)) {
+      if (ch.length > 1 && ch[0] === "^") {
+        el.appendChild(makePow(ch.slice(1), "-"));
+      } else if (ch.length > 1 && "√{_".includes(ch[0])) {   // a whole root, stacked fraction or subscript
+        appendWithPowers(el, ch, "-");
+      } else if (INEQ_SIGN.test(ch)) {
+        const s = document.createElement("span");
+        s.className = "ineq-sign" + (PIXEL_INEQ[ch] ? " pixel-ineq" : "");
+        s.textContent = PIXEL_INEQ[ch] || ch;
+        el.appendChild(s);
+      } else {
+        el.appendChild(document.createTextNode(ch));
+      }
+    }
+  }
+
+  function fillTutorialText(topic) {
+    const t = k => LLL_I18N.t(k) || "";
+    const base = TOPIC_LABEL_KEYS[topic];
+    $tutSample.textContent = "";
+    appendWithPowers($tutSample, TOPIC_SAMPLES[topic], "-");
+    $tutTitle.textContent = t(base);
+    setMathText($tutBody, t(`${base}TutBody`));
+    $tutTips.innerHTML = "";
+    for (let i = 1; i <= TUT_TIP_COUNT[topic]; i++) {
+      const li = document.createElement("li");
+      li.className = "intro-tip";
+      li.innerHTML = '<span class="intro-tip-icon" aria-hidden="true">💡</span><span class="intro-tip-text"></span>';
+      setMathText(li.lastChild, t(`${base}TutTip${i}`));
+      $tutTips.appendChild(li);
+    }
+    $tutStartBtn.textContent = t(tutAuto ? "tutStartBtn" : "tutGotItBtn");
+    $tutSkipBtn.textContent = t("tutSkipBtn");
+  }
+
+  // Plays every step of the level: show a correct + a wrong choice, tap the correct one,
+  // update the equation. Returns how long the whole demo takes (ms).
+  function runTutorialDemo(level) {
+    const steps = level.steps;
+    $tutStepDots.innerHTML = steps.map(() => '<span class="step-dot"></span>').join("");
+    $tutEquationCard.classList.remove("solved");
+    $tutEquationCard.classList.toggle("system-card", level.topic === "system" || steps.some(s => s.result.includes("\n")));
+    $tutEquation.classList.remove("updating");
+    setPixelEq($tutEquation, level.equation);
+    $tutChoices.innerHTML = "";
+    $tutPrompt.hidden = true;
+
+    steps.forEach((step, i) => {
+      tutLater(() => {
+        const prompt = choicePrompt(level, step);
+        $tutPrompt.hidden = !prompt;
+        $tutPrompt.textContent = prompt;
+
+        const wrong = Array.isArray(step.wrong)
+          ? { action: step.action, value: step.wrong[0] }
+          : makeDistractors(step)[0];
+        $tutChoices.innerHTML = "";
+        const [, correctBtn] = [wrong, { action: step.action, value: step.value }].map(c => {
+          const b = document.createElement("button");
+          b.className = "choice-btn";
+          b.tabIndex = -1;                     // demo only, not interactive
+          b.setAttribute("aria-hidden", "true");
+          const label = actionLabel(c.action, c.value, step.target === "all-parts");
+          if (isLongChoice(label)) b.classList.add("long");
+          appendWithPowers(b, label);
+          $tutChoices.appendChild(b);
+          return b;
+        });
+
+        tutLater(() => correctBtn.classList.add("intro-demo-tap"), 1000);
+        tutLater(() => {
+          correctBtn.classList.remove("intro-demo-tap");
+          correctBtn.classList.add("correct");
+          $tutEquation.classList.add("updating");
+          // Hop on each correct move; arms up on the last one (stays until the tips appear)
+          const last = i === steps.length - 1;
+          tutBuddy.react(last ? "celebrating" : "happy", { ms: 900, stay: last });
+        }, 1500);
+        tutLater(() => {
+          setPixelEq($tutEquation, step.result);
+          $tutEquation.classList.remove("updating");
+          if (step.flip) {   // same turn-around + accent colour as in the game (every sign, for a double inequality)
+            $tutEquation.querySelectorAll(".ineq-sign").forEach(sign => sign.classList.add("flip-cue"));
+          }
+          const dot = $tutStepDots.children[i];
+          dot.classList.add("filled");
+          if (i === steps.length - 1) {
+            dot.classList.add("solved");
+            $tutEquationCard.classList.add("solved");
+          }
+        }, 1750);
+      }, i * TUT_STEP_MS);
+    });
+    return steps.length * TUT_STEP_MS;
+  }
+
+  let tutHideTimer = null;
+  function openTutorial(topic, auto) {
+    clearTimeout(tutHideTimer);
+    clearTutTimers();
+    tutTopic = topic;
+    tutAuto = auto;
+    fillTutorialText(topic);
+    $tutBody.textContent = "";   // typed out by the buddy below
+    tutBuddy.idle();
+    $tutorialOverlay.classList.remove("hiding");
+    $tutorialOverlay.classList.add("show");
+    [$tutFade1, $tutFade2, $tutFade3].forEach(el => el.classList.remove("reveal"));
+    // 1) the buddy explains the key idea  2) the demo plays  3) the tips appear
+    tutLater(() => {
+      $tutFade1.classList.add("reveal");
+      tutBuddy.talk($tutBody, LLL_I18N.t(`${TOPIC_LABEL_KEYS[topic]}TutBody`) || "", () => {
+        tutLater(() => {
+          $tutFade2.classList.add("reveal");
+          const demoMs = runTutorialDemo(tutorialDemoLevel(topic));
+          tutLater(() => { $tutFade3.classList.add("reveal"); tutBuddy.idle(); }, demoMs);
+        }, 300);
+      });
+    }, 400);
+  }
+
+  function closeTutorial(startPlaying) {
+    clearTutTimers();
+    tutBuddy.stop();
+    if (tutTopic) markTutorialSeen(tutTopic);
+    $tutorialOverlay.classList.add("hiding");
+    tutHideTimer = setTimeout(() => $tutorialOverlay.classList.remove("show", "hiding"), 400);
+    if (startPlaying && tutTopic) go(playHash(levelsFor(tutTopic, "easy")[0]));
+  }
+
+  $tutStartBtn.addEventListener("click", () => closeTutorial(tutAuto));
+  $tutSkipBtn.addEventListener("click", () => closeTutorial(false));
+  $levelsHelpBtn.addEventListener("click", () => {
+    const topic = location.hash.split("/")[1];
+    if (LEVELS_BY_TOPIC_AND_DIFFICULTY[topic]) openTutorial(topic, false);
+  });
+
+  // ---------- tier tips ----------
+  // One-time tips from Chalky for tiers that introduce a new move (text + demo in levels.js).
+  // Shown the first time the player opens any level in that tier, before they play.
+  // Marked seen only when dismissed, so leaving before reading it shows it again next time.
+  // Not shown in Today's Challenge or Mixed Review.
+  const TIER_TIPS_SEEN_KEY = "lll_algebra_tier_tips_seen";
+  const $tipOverlay = document.getElementById("tipOverlay");
+  const $tipTag = document.getElementById("tipTag");
+  const $tipText = document.getElementById("tipText");
+  const $tipDemo = document.getElementById("tipDemo");
+  const $tipDemoLabel = document.getElementById("tipDemoLabel");
+  const $tipFromCard = document.getElementById("tipFromCard");
+  const $tipFrom = document.getElementById("tipFrom");
+  const $tipMove = document.getElementById("tipMove");
+  const $tipTo = document.getElementById("tipTo");
+  const $tipPicture = document.getElementById("tipPicture");
+
+  // Small diagrams a tier tip can show above its demo (`picture` in TIER_TIPS). Colours come from brand.css.
+  const TIP_PICTURES = {
+    // x² + 6x as tiles: an x-by-x square and two 3-by-x strips, with the 3-by-3 corner (the 9) missing.
+    // Underneath: the general rule, then (x + 3)² written out, each term coloured like its tile.
+    squareTiles: `<svg viewBox="0 0 230 222" role="img" aria-label="x² + 6x as tiles: a square, two strips of 3x, and a missing 3 × 3 corner worth 9. (x ± n)² = x² ± 2n·x + n², so (x + 3)² = x² + 3x + 3x + 9 = x² + 6x + 9">
+      <text class="tile-edge" x="104" y="9">x</text><text class="tile-edge" x="170" y="9">3</text>
+      <text class="tile-edge" x="46" y="63">x</text><text class="tile-edge" x="46" y="129">3</text>
+      <rect class="tile tile-sq" x="59" y="18" width="90" height="90"/>
+      <rect class="tile tile-strip" x="152" y="18" width="36" height="90"/>
+      <rect class="tile tile-strip" x="59" y="111" width="90" height="36"/>
+      <rect class="tile tile-gap" x="152" y="111" width="36" height="36"/>
+      <text class="tile-label" x="104" y="63">x²</text>
+      <text class="tile-label" x="170" y="63">3x</text>
+      <text class="tile-label" x="104" y="129">3x</text>
+      <text class="tile-label tile-gap-label" x="170" y="129">+9</text>
+      <text class="tile-math tile-rule" x="115" y="170">(x ± n)² = x² ± 2n·x + n²</text>
+      <text class="tile-math" x="115" y="192">(x + 3)² = <tspan class="tile-t-sq">x²</tspan> + <tspan class="tile-t-strip">3x</tspan> + <tspan class="tile-t-strip">3x</tspan> + <tspan class="tile-t-gap">9</tspan></text>
+      <text class="tile-math" x="115" y="214">= x² + 6x + <tspan class="tile-t-gap">9</tspan></text>
+    </svg>`
+  };
+  const $tipOkBtn = document.getElementById("tipOkBtn");
+  const tipBuddy = makeBuddy(document.getElementById("tipBuddy"), null);
+
+  let tierTipsSeen = new Set();
+  try { tierTipsSeen = new Set(JSON.parse(localStorage.getItem(TIER_TIPS_SEEN_KEY) || "[]")); } catch (e) { /* fail silently */ }
+  let tipKey = null;     // e.g. "equation_hard" while the overlay is open
+  let tipTimer = null;
+
+  // Everything except the tip text, which Chalky types out
+  function fillTierTip() {
+    const tip = TIER_TIPS[tipKey];
+    const lang = currentLang();
+    const t = k => LLL_I18N.t(k) || "";
+    const tier = tipKey.split("_")[1];
+    $tipTag.textContent = t("tipTag").split("{tier}").join(t(TIER_LABEL_KEYS[tier]));
+    $tipDemoLabel.textContent = t("tipDemoLabel");
+    $tipPicture.innerHTML = TIP_PICTURES[tip.picture] || "";
+    $tipPicture.hidden = !TIP_PICTURES[tip.picture];
+    setPixelEq($tipFrom, tip.demo.from);
+    $tipFromCard.classList.toggle("system-card", tip.demo.from.includes("\n"));
+    setMathText($tipMove, (tip.demo.move[lang] || tip.demo.move.en).replace(/-(?=\d)/g, "−"));
+    setPixelEq($tipTo, tip.demo.to);
+    $tipOkBtn.textContent = t("tipOkBtn");
+  }
+
+  // typed = Chalky types it, then the demo fades in. Otherwise (language switch) it all shows at once.
+  function showTipText(typed) {
+    const tip = TIER_TIPS[tipKey];
+    const text = tip.text[currentLang()] || tip.text.en;
+    if (typed) {
+      tipBuddy.talk($tipText, text, () => $tipDemo.classList.add("reveal"));
+    } else {
+      tipBuddy.idle();
+      setMathText($tipText, text);
+      $tipDemo.classList.add("reveal");
+    }
+  }
+
+  function maybeShowTierTip(level) {
+    // A level type can have its own tip (Straight lines' graph levels: "line_easy_graph"); otherwise the tier's
+    const tierKey = `${level.topic}_${level.difficulty}`;
+    const typeKey = `${tierKey}_${level.type}`;
+    const key = TIER_TIPS[typeKey] ? typeKey : tierKey;
+    if (!TIER_TIPS[key] || tierTipsSeen.has(key)) return;
+    tipKey = key;
+    fillTierTip();
+    $tipText.textContent = "";
+    $tipDemo.classList.remove("reveal");
+    $tipOverlay.hidden = false;
+    $tipOkBtn.focus({ preventScroll: true });
+    tipBuddy.react("happy", { ms: 600 });   // a hop to say "new thing!", then he talks
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(() => showTipText(true), 500);
+  }
+
+  function closeTierTip(markSeen = true) {
+    clearTimeout(tipTimer);
+    tipBuddy.stop();
+    $tipOverlay.hidden = true;
+    if (markSeen && tipKey) {
+      tierTipsSeen.add(tipKey);
+      try { localStorage.setItem(TIER_TIPS_SEEN_KEY, JSON.stringify([...tierTipsSeen])); } catch (e) { /* fail silently */ }
+    }
+    tipKey = null;
+  }
+
+  $tipOkBtn.addEventListener("click", () => closeTierTip());
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$tipOverlay.hidden) closeTierTip();
+  });
+
+  // ---------- formula sheet ----------
+  // 📐 on level select (next to ❔) and next to Hint during play. Free: it's a reference, not an answer.
+  // Shows the current level's topic (formulas.js), so Mixed Review, Tricky spots and Today's Challenge
+  // follow each question. Topics with no entries get no button. Hidden during "Show me".
+  // Level select: Chalky stands beside the sheet, taking turns reading and writing an x.
+  // Play: no second Chalky; the play-screen one puts his glasses on and reads until it closes.
+  const $formulaTitle = document.getElementById("formulaTitle");
+  const $formulaList = document.getElementById("formulaList");
+  const $formulaOkBtn = document.getElementById("formulaOkBtn");
+  let formulaTopic = null;
+  let formulaInPlay = false;
+  let formulaReadNext = true;
+  const formulaBuddy = makeBuddy(document.getElementById("formulaBuddy"), null, {
+    idles: {
+      delay: () => 2500 + Math.random() * 2000,
+      pick: () => {
+        const anim = formulaReadNext ? CHALKY_IDLES.reading : CHALKY_IDLES.writing;
+        formulaReadNext = !formulaReadNext;
+        return anim;
+      },
+      canPlay: () => !$formulaOverlay.hidden && !document.hidden
+    }
+  });
+
+  function updateFormulaBtn(level = currentLevel()) {
+    $formulaBtn.hidden = replaying || !hasFormulas(level.topic);
+  }
+
+  // Narrow screens: a line may only break after " = " or " → ", so each side stays whole
+  // ("(x + a)(x + b) =" / "x² + (a + b)x + ab", never "(a +" / "b)x").
+  function setFormulaMath(el, text) {
+    el.textContent = "";
+    const parts = text.split(/(?<= [=→]) /);
+    parts.forEach((part, i) => {
+      const span = document.createElement("span");
+      span.className = "nowrap";
+      setMathText(span, part);
+      el.append(span);
+      if (i < parts.length - 1) el.append(" ");
+    });
+  }
+
+  function fillFormulaSheet() {
+    const t = k => LLL_I18N.t(k) || "";
+    const lang = currentLang();
+    $formulaTitle.textContent = t("formulaSheetTitle").split("{topic}").join(t(TOPIC_LABEL_KEYS[formulaTopic]) || formulaTopic);
+    $formulaList.innerHTML = "";
+    TOPIC_FORMULAS[formulaTopic].forEach(entry => {
+      const block = document.createElement("div");
+      block.className = "formula-entry";
+      const name = document.createElement("p");
+      name.className = entry.rule ? "formula-name formula-rule" : "formula-name";
+      name.textContent = entry.rule ? t("formulaSheetRule") : formulaText(entry.name, lang);
+      const math = document.createElement("p");
+      math.className = "formula-math";
+      setFormulaMath(math, formulaText(entry.formula, lang));
+      block.append(name, math);
+      if (entry.example || entry.note) {
+        const ex = document.createElement("p");
+        ex.className = "formula-example";
+        setFormulaMath(ex, entry.example
+          ? t("formulaSheetExample") + formulaText(entry.example, lang)
+          : formulaText(entry.note, lang));
+        block.append(ex);
+      }
+      $formulaList.append(block);
+    });
+    $formulaOkBtn.textContent = t("formulaSheetOk");
+  }
+
+  function openFormulaSheet(topic, inPlay) {
+    if (!hasFormulas(topic)) return;
+    formulaTopic = topic;
+    formulaInPlay = inPlay;
+    fillFormulaSheet();
+    $formulaOverlay.classList.toggle("in-play", inPlay);
+    $formulaOverlay.hidden = false;
+    $formulaOkBtn.focus({ preventScroll: true });
+    if (inPlay) playBuddy.react("idle", { look: "reading", stay: true });
+    else if (REDUCED_MOTION) formulaBuddy.react("idle", { look: "reading", stay: true });   // still pose, no idles
+    else { formulaReadNext = true; formulaBuddy.idle(); }
+  }
+
+  // restoreFocus: back to the 📐 that opened it (not when the sheet closes because the screen changed)
+  function closeFormulaSheet(restoreFocus = true) {
+    if ($formulaOverlay.hidden) return;
+    $formulaOverlay.hidden = true;
+    formulaBuddy.stop();
+    if (formulaInPlay) playBuddy.idle();
+    if (restoreFocus) (formulaInPlay ? $formulaBtn : $levelsFormulaBtn).focus({ preventScroll: true });
+    formulaTopic = null;
+  }
+
+  $levelsFormulaBtn.addEventListener("click", () => openFormulaSheet(location.hash.split("/")[1], false));
+  $formulaBtn.addEventListener("click", () => openFormulaSheet(currentLevel().topic, true));
+  $formulaOkBtn.addEventListener("click", () => closeFormulaSheet());
+  document.getElementById("formulaCloseBtn").addEventListener("click", () => closeFormulaSheet());
+  document.getElementById("formulaBackdrop").addEventListener("click", () => closeFormulaSheet());
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$formulaOverlay.hidden) closeFormulaSheet();
+  });
+
+  // ---------- settings ----------
+  // ⚙️ in the top bar. Sound and theme each keep their own saved key, so changes apply
+  // straight away. Each setting is a small button group; the chosen button is pressed (aria-pressed).
+  // Reset clears every "lll_algebra_" key except sound: progress, plus the intro / tutorial / tip / "Tap me!"
+  // seen flags, so a reset player gets them again. Theme (lll_theme) is kept. Then it reloads.
+  const $settingsBtn = document.getElementById("settingsBtn");
+  const $settingsOverlay = document.getElementById("settingsOverlay");
+  const $settingsMain = document.getElementById("settingsMain");
+  const $settingsConfirm = document.getElementById("settingsConfirm");
+  const $settingsResetBtn = document.getElementById("settingsResetBtn");
+  const $settingsCancelBtn = document.getElementById("settingsCancelBtn");
+  const RESET_PREFIX = "lll_algebra_";
+  const RESET_KEEP = ["lll_algebra_sound"];
+
+  // Fills a button group. options = [[value, label]]; picked = the current value.
+  // An accent pill sits behind the buttons and slides to the pressed one (movePill). The group is rebuilt
+  // after a pick, but the pill is kept, so it slides from where it was; focus moves to the newly pressed button.
+  function fillSeg(el, options, picked, onPick, animate) {
+    let pill = el.querySelector(".seg-pill");
+    if (!pill) {
+      pill = document.createElement("span");
+      pill.className = "seg-pill";
+      pill.setAttribute("aria-hidden", "true");
+      el.appendChild(pill);
+    }
+    el.querySelectorAll(".seg-btn").forEach(b => b.remove());
+    options.forEach(([value, label]) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "seg-btn";
+      b.textContent = label;
+      b.setAttribute("aria-pressed", String(value === picked));
+      b.addEventListener("click", () => {
+        if (value === picked) return;
+        onPick(value);
+        const pressed = el.querySelector('[aria-pressed="true"]');
+        if (pressed) pressed.focus({ preventScroll: true });
+      });
+      el.appendChild(b);
+    });
+    movePill(el, animate);
+  }
+
+  // Puts the pill behind the pressed button. animate: slide there; otherwise jump (opening, resizing).
+  // Needs the overlay on screen, since a hidden group has no size to measure.
+  function movePill(el, animate) {
+    const pill = el.querySelector(".seg-pill");
+    const btn = el.querySelector('[aria-pressed="true"]');
+    if (!pill || !btn) return;
+    pill.classList.toggle("no-anim", !animate);
+    pill.style.transform = `translate(${btn.offsetLeft}px, ${btn.offsetTop}px)`;
+    pill.style.width = `${btn.offsetWidth}px`;
+    pill.style.height = `${btn.offsetHeight}px`;
+    if (!animate) {
+      void pill.offsetWidth;   // apply the jump before transitions come back on
+      pill.classList.remove("no-anim");
+    }
+  }
+
+  function fillSettings(animate = false) {
+    const t = (k, fb) => LLL_I18N.t(k) || fb;
+    fillSeg(document.getElementById("settingsSound"),
+      [[true, t("settingsOn", "On")], [false, t("settingsOff", "Off")]],
+      isSoundOn(), on => { setSoundOn(on); fillSettings(true); }, animate);
+    fillSeg(document.getElementById("settingsTheme"),
+      [["system", t("themeSystem", "System")], ["light", t("themeLight", "Light")], ["dark", t("themeDark", "Dark")]],
+      LLL_THEME.mode(), mode => { LLL_THEME.set(mode); fillSettings(true); }, animate);
+  }
+
+  function openSettings() {
+    $settingsMain.hidden = false;
+    $settingsConfirm.hidden = true;
+    $settingsOverlay.hidden = false;   // shown first, so the pills can measure their buttons
+    fillSettings();
+    document.getElementById("settingsCloseBtn").focus({ preventScroll: true });
+  }
+
+  // restoreFocus: back to ⚙️ (not when Settings closes because the screen changed)
+  function closeSettings(restoreFocus = true) {
+    if ($settingsOverlay.hidden) return;
+    $settingsOverlay.hidden = true;
+    if (restoreFocus) $settingsBtn.focus({ preventScroll: true });
+  }
+
+  function resetProgress() {
+    try {
+      Object.keys(localStorage)
+        .filter(k => k.startsWith(RESET_PREFIX) && !RESET_KEEP.includes(k))
+        .forEach(k => localStorage.removeItem(k));
+    } catch (e) { /* storage unavailable, so there's nothing saved to clear */ }
+    history.replaceState(null, "", "#home");   // without a hashchange, so nothing runs before the reload
+    location.reload();
+  }
+
+  $settingsBtn.addEventListener("click", openSettings);
+  document.getElementById("settingsCloseBtn").addEventListener("click", () => closeSettings());
+  document.getElementById("settingsDoneBtn").addEventListener("click", () => closeSettings());
+  document.getElementById("settingsBackdrop").addEventListener("click", () => closeSettings());
+  // Reset asks first; Cancel is focused, so a stray Enter doesn't wipe anything
+  $settingsResetBtn.addEventListener("click", () => {
+    $settingsMain.hidden = true;
+    $settingsConfirm.hidden = false;
+    $settingsCancelBtn.focus({ preventScroll: true });
+  });
+  $settingsCancelBtn.addEventListener("click", () => {
+    $settingsConfirm.hidden = true;
+    $settingsMain.hidden = false;
+    $settingsResetBtn.focus({ preventScroll: true });
+  });
+  document.getElementById("settingsConfirmBtn").addEventListener("click", resetProgress);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$settingsOverlay.hidden) closeSettings();
+  });
+  // Buttons move when the window resizes (or a group wraps on a narrow phone), so the pills follow
+  window.addEventListener("resize", () => {
+    if (!$settingsOverlay.hidden) document.querySelectorAll("#settingsOverlay .seg").forEach(el => movePill(el, false));
+  });
+
+  initFloatingSymbols();
+  setActiveTopic(activeTopic, false);
+  loadProgress();
+  // Backfill: existing progress unlocks topic / Mixed Review achievements quietly, without a toast flood.
+  // (Clean Sweep can't be backfilled — flawless sessions weren't tracked before.)
+  checkTopicAchievements({ silent: true });
+  if (reviewBest > 0) unlockAchievement("review_first", { silent: true });
+  updateTrophyDot();
+  updateDailyCard();
+  onRoute();
+
+  let hasSeenIntro = false;
+  try { hasSeenIntro = localStorage.getItem(INTRO_SEEN_KEY) === "1"; } catch (e) { /* fail silently */ }
+  if (!hasSeenIntro) openIntro();
+
+  const MIN_DISPLAY_MS = 400;
+  const elapsed = performance.now() - loadStart;
+  const remaining = Math.max(0, MIN_DISPLAY_MS - elapsed);
+
+  setTimeout(() => {
+    const $loadingOverlay = document.getElementById("loadingOverlay");
+    if ($loadingOverlay) {
+      $loadingOverlay.classList.add("hiding");
+      setTimeout(() => $loadingOverlay.remove(), 250);
+    }
+  }, remaining);
+</script>
+<p role="status" style="text-align:center;padding:12px;font:14px system-ui,sans-serif">Class-session data is publicly accessible. Use non-identifying nicknames. <a href="https://ckhor94-hub.github.io/maths-games/math-rush/privacy/">Privacy statement</a>.</p>
+</body>
+</html>

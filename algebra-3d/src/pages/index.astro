@@ -1,0 +1,48 @@
+---
+import App from '../components/App.tsx';
+import '../styles/global.css';
+
+// Link previews (WhatsApp, Telegram, X…). Crawlers don't run JS, so every link, with or
+// without ?q=, gets this same preview.
+const pageUrl = new URL(`${import.meta.env.BASE_URL}/`, Astro.site).href;
+const ogImage = new URL(`${import.meta.env.BASE_URL}/og-image.jpg`, Astro.site).href;
+const shareTitle = '🤯 Can you solve this equation? | Algebra 3D';
+const shareText = 'Learn maths by playing: levels, stars and badges from addition to algebra (ages 8 to 13). And solve equations step by step in 3D. Try it free!';
+---
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Learn maths by playing (ages 8 to 13): addition, multiplication, division, fractions and algebra with levels, stars and badges. And solve equations in 3D, step by step." />
+    <link rel="icon" type="image/png" href={`${import.meta.env.BASE_URL}/favicon.png`} />
+    <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL}/apple-touch-icon.png`} />
+    <link rel="manifest" href={`${import.meta.env.BASE_URL}/manifest.webmanifest`} />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Algebra 3D" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="canonical" href={pageUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Algebra 3D" />
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:title" content={shareTitle} />
+    <meta property="og:description" content={shareText} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Algebra 3D: a balance scale with algebra blocks" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={shareTitle} />
+    <meta name="twitter:description" content={shareText} />
+    <meta name="twitter:image" content={ogImage} />
+    <title>Algebra 3D</title>
+  </head>
+  <body>
+    <App client:only="preact" />
+    <noscript>Algebra 3D needs JavaScript and WebGL.</noscript>
+  <p style="text-align:center;padding:12px;font:14px system-ui,sans-serif"><a href="https://ckhor94-hub.github.io/maths-games/math-rush/privacy/">Privacy statement</a></p>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#635bff">
+  <meta name="description" content="Open-source times-table trainer: clear patterns, practice, and review of the harder facts.">
+  <title>Times tables — Math Rush</title>
+  <link rel="stylesheet" href="app-shell.css"><link rel="stylesheet" href="multiplication.css?v=20261126b">
+  <script src="workspace-embed.js?v=20261209en" data-app="multiplication" data-version="20261209en"></script>
+</head>
+<body>
+<main class="page" inert>
+  <nav class="site-nav" aria-label="Math Rush"><a class="brand" href="math-rush.html">Math Rush</a><div class="nav-links"><a href="math-rush.html">All practice</a><a href="learn.html">Learning guides</a><a href="multiplication.html" class="active">Multiplication</a></div></nav>
+  <header class="hero"><h1>Times tables</h1></header>
+  <header class="embed-intro"><h2>Times tables</h2></header>
+  <div class="facts-tabs" role="tablist" aria-label="Mode"><button id="tab-memorize" role="tab" aria-selected="true" aria-controls="memorize" data-mode="memorize">Learn</button><button id="tab-practice" role="tab" aria-selected="false" aria-controls="practice" data-mode="practice">Practice</button></div>
+  <section class="panel" id="memorize" role="tabpanel" aria-labelledby="tab-memorize">
+    <div class="facts-heading"><div><h2 id="memoTitle"></h2></div></div>
+    <div class="facts-chips" id="memoTables" role="tablist" aria-label="Table"></div>
+    <div class="facts-steps" id="memoLevels" role="group" aria-label="Step"></div>
+    <label class="facts-check" id="memoShuffleWrap"><input type="checkbox" id="memoShuffle"> <span>Shuffled, not in order</span></label>
+    <div id="memoSheet"></div>
+    <div id="memoResult" class="facts-memo-result" role="status"></div>
+    <div class="facts-actions" id="memoActions"></div>
+  </section>
+  <section class="panel" id="practice" role="tabpanel" aria-labelledby="tab-practice" hidden>
+    <div class="facts-heading"><div><h2 id="practiceTitle"></h2></div><div class="facts-settings"><label><span>Question type</span><select id="formatSelect"><option value="multiply">Product</option><option value="missing">Missing factor</option><option value="divide">Related division</option><option value="mix">Mixed</option></select></label></div></div><div class="facts-chips" id="practiceTables" role="group" aria-label="Tables"></div><div id="roundArea"></div>
+  </section>
+  
+  <footer class="facts-footer"><span>Math Rush — open-source maths practice.</span><a href="https://github.com/kamilch1k/math-rush">Source & MIT license ↗</a><a href="https://ckhor94-hub.github.io/maths-games/math-rush/privacy/">Privacy statement</a></footer>
+</main>
+</body>
+</html>

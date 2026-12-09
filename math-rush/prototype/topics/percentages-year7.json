@@ -1,0 +1,443 @@
+{
+  "slug": "percentages-year7",
+  "title": "Percentages",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "lll-algebra",
+    "math-rush",
+    "broken-calculators",
+    "playgrounds"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 18,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pct-01",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "What is 50% of 80?",
+      "options": [
+        "40",
+        "30",
+        "50",
+        "160"
+      ],
+      "correctIndex": 0,
+      "explanation": "50% is one half. Half of 80 is 40.",
+      "commonMistakes": {
+        "30": "halved 60 instead",
+        "50": "used the percent number",
+        "160": "doubled instead of halving"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-02",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "What is 10% of 250?",
+      "options": [
+        "2.5",
+        "25",
+        "2500",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% means divide by 10. 250 ÷ 10 = 25.",
+      "commonMistakes": {
+        "2.5": "divided by 100",
+        "2500": "multiplied by 10",
+        "15": "subtracted 10% as 10 then miscalculated"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-03",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "Write 25% as a fraction in simplest form.",
+      "options": [
+        "25/10",
+        "1/25",
+        "1/4",
+        "4/1"
+      ],
+      "correctIndex": 2,
+      "explanation": "25/100 simplifies to 1/4.",
+      "commonMistakes": {
+        "25/10": "used denominator 10",
+        "1/25": "used the percent as denominator",
+        "4/1": "flipped the fraction"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-04",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "What is 100% of 37?",
+      "options": [
+        "100",
+        "3.7",
+        "0",
+        "37"
+      ],
+      "correctIndex": 3,
+      "explanation": "100% is the whole amount.",
+      "commonMistakes": {
+        "100": "used the percent number",
+        "3.7": "divided by 10",
+        "0": "thought 100% leaves nothing"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-05",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "A $20 shirt is 50% off. What do you pay?",
+      "options": [
+        "$10",
+        "$15",
+        "$20",
+        "$40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half of $20 is $10 off, so you pay $10.",
+      "commonMistakes": {
+        "$15": "took $5 off",
+        "$20": "ignored the discount",
+        "$40": "doubled the price"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-06",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "What percent is 1/2?",
+      "options": [
+        "5%",
+        "50%",
+        "12%",
+        "100%"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/2 = 50/100 = 50%.",
+      "commonMistakes": {
+        "5%": "moved decimal wrongly",
+        "12%": "read 1 and 2 as 12",
+        "100%": "thought half is whole"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-07",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "prompt": "What is 20% of 100?",
+      "options": [
+        "2",
+        "80",
+        "20",
+        "120"
+      ],
+      "correctIndex": 2,
+      "explanation": "20% of 100 is 20.",
+      "commonMistakes": {
+        "2": "divided by 10 extra",
+        "80": "found the remaining 80%",
+        "120": "added 20% on"
+      },
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pct-08",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "What is 15% of 200?",
+      "options": [
+        "15",
+        "35",
+        "300",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "10% of 200 is 20 and 5% is 10, total 30.",
+      "commonMistakes": {
+        "15": "used percent number",
+        "35": "added 15 and 20",
+        "300": "multiplied instead"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-09",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "What is 75% of 60?",
+      "options": [
+        "45",
+        "15",
+        "75",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "75% is 3/4. 60 ÷ 4 × 3 = 45.",
+      "commonMistakes": {
+        "15": "found 25% instead",
+        "75": "used percent number",
+        "40": "used two thirds"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-10",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "A $80 jacket is 25% off. Sale price?",
+      "options": [
+        "$20",
+        "$60",
+        "$55",
+        "$100"
+      ],
+      "correctIndex": 1,
+      "explanation": "25% of 80 is 20 off. 80 − 20 = 60.",
+      "commonMistakes": {
+        "$20": "gave the discount amount only",
+        "$55": "subtracted 25 dollars",
+        "$100": "added 25%"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-11",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "What is 30% of 90?",
+      "options": [
+        "30",
+        "63",
+        "27",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "10% of 90 is 9, times 3 is 27.",
+      "commonMistakes": {
+        "30": "used percent number",
+        "63": "found remaining 70%",
+        "3": "divided by 30"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-12",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "Increase 50 by 10%.",
+      "options": [
+        "60",
+        "45",
+        "5",
+        "55"
+      ],
+      "correctIndex": 3,
+      "explanation": "10% of 50 is 5. 50 + 5 = 55.",
+      "commonMistakes": {
+        "60": "added 10 dollars",
+        "45": "decreased instead",
+        "5": "gave increase only"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-13",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "18 out of 20 on a test is what percent?",
+      "options": [
+        "90%",
+        "18%",
+        "80%",
+        "9%"
+      ],
+      "correctIndex": 0,
+      "explanation": "18/20 = 90/100 = 90%.",
+      "commonMistakes": {
+        "18%": "used numerator",
+        "80%": "subtracted 20",
+        "9%": "decimal place error"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-14",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "prompt": "What is 5% of 400?",
+      "options": [
+        "5",
+        "20",
+        "40",
+        "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% of 400 is 40, half of that is 20.",
+      "commonMistakes": {
+        "5": "used percent number",
+        "40": "found 10%",
+        "200": "found 50%"
+      },
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pct-15",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "A price rises from $40 to $50. Percentage increase?",
+      "options": [
+        "10%",
+        "20%",
+        "25%",
+        "125%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Increase 10 out of original 40 = 25%.",
+      "commonMistakes": {
+        "10%": "used dollar increase as percent",
+        "20%": "divided by new price 50",
+        "125%": "gave new as percent of old"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-16",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "After 20% off, a game costs $64. Original price?",
+      "options": [
+        "$76.80",
+        "$84",
+        "$51.20",
+        "$80"
+      ],
+      "correctIndex": 3,
+      "explanation": "64 is 80% of original. 64 ÷ 0.8 = 80.",
+      "commonMistakes": {
+        "$76.80": "added 20% of 64",
+        "$84": "added 20 dollars",
+        "$51.20": "took 20% off again"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-17",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "What is 12.5% of 96?",
+      "options": [
+        "12",
+        "24",
+        "9.6",
+        "12.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "12.5% is 1/8. 96 ÷ 8 = 12.",
+      "commonMistakes": {
+        "24": "found 25%",
+        "9.6": "found 10%",
+        "12.5": "used percent number"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-18",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "A population of 2,000 grows by 3%. New population?",
+      "options": [
+        "2,003",
+        "2,060",
+        "2,600",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "3% of 2000 is 60. 2000 + 60 = 2060.",
+      "commonMistakes": {
+        "2,003": "added 3",
+        "2,600": "used 30%",
+        "60": "gave growth only"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-19",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "Which is larger: 40% of 150 or 60% of 90?",
+      "options": [
+        "60% of 90",
+        "They are equal",
+        "40% of 150",
+        "Cannot tell"
+      ],
+      "correctIndex": 2,
+      "explanation": "40% of 150 = 60. 60% of 90 = 54.",
+      "commonMistakes": {
+        "60% of 90": "compared percents only",
+        "They are equal": "assumed products equal",
+        "Cannot tell": "missed calculable values"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-20",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "A $120 bike is discounted 10%, then another 10% off the sale price. Final price?",
+      "options": [
+        "$96",
+        "$108",
+        "$100",
+        "$97.20"
+      ],
+      "correctIndex": 3,
+      "explanation": "120 × 0.9 × 0.9 = 97.20.",
+      "commonMistakes": {
+        "$96": "added discounts to 20%",
+        "$108": "applied only first discount",
+        "$100": "rounded discounts wrongly"
+      },
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pct-21",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "prompt": "If 35% of a number is 70, what is the number?",
+      "options": [
+        "200",
+        "105",
+        "245",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "70 ÷ 0.35 = 200.",
+      "commonMistakes": {
+        "105": "added 35",
+        "245": "multiplied 70 by 3.5",
+        "20": "divided by 3.5"
+      },
+      "estimatedSeconds": 90
+    }
+  ]
+}

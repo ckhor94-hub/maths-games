@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  --font-qaaxee: ui-rounded, system-ui, sans-serif;
+  --font-intro: system-ui, sans-serif;
+  --color-algebrawl-cream: #F2D2BD;
+  --color-algebrawl-brown: #562B00;
+  --color-algebrawl-darkbrown: #391F1E;
+  --color-algebrawl-yellow: #FFFFC8;
+  --color-algebrawl-hover: #C4A484;
+  --color-algebrawl-purple: #301934;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #121013;
+  color: #fff;
+  font-family: var(--font-intro);
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.font-qaaxee {
+  font-family: var(--font-qaaxee);
+}
+
+.font-intro {
+  font-family: var(--font-intro);
+}
+
+/* Custom Styled Game Button matching Java Swing design */
+.btn-algebrawl {
+  font-family: var(--font-qaaxee);
+  background-color: #F2D2BD;
+  color: #562B00;
+  border: 2px solid #562B00;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+  text-shadow: 1px 1px 0px rgba(255,255,255,0.4);
+}
+
+.btn-algebrawl:hover:not(:disabled) {
+  background-color: #C4A484;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.btn-algebrawl:active:not(:disabled) {
+  background-color: #b59575;
+  transform: translateY(1px);
+}
+
+.btn-algebrawl:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dark Button Variant */
+.btn-algebrawl-dark {
+  font-family: var(--font-intro);
+  background-color: #562B00;
+  color: #FFFFFF;
+  border: 2px solid #F2D2BD;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.btn-algebrawl-dark:hover:not(:disabled) {
+  background-color: #723b02;
+  transform: translateY(-1px);
+}
+
+/* Vintage Paper / Dialogue Box */
+.paper-box {
+  background-color: #F2D2BD;
+  color: #562B00;
+  border: 2px solid #562B00;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.4);
+}
+
+
+/* Pulsing text animation */
+@keyframes textGlow {
+  0%, 100% { opacity: 1; text-shadow: 0 0 10px rgba(242, 210, 189, 0.7); }
+  50% { opacity: 0.85; text-shadow: 0 0 3px rgba(242, 210, 189, 0.3); }
+}
+
+.animate-glow {
+  animation: textGlow 2s infinite ease-in-out;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #391F1E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F2D2BD;
+  border-radius: 3px;
+}
+
+/* Keep the formula compact so battle controls remain visible. */
+.question-formula .katex-display { margin: 0.15em 0; }

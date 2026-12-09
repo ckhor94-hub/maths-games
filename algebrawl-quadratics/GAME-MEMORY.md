@@ -1,0 +1,194 @@
+# Algebrawl — game memory
+
+Last updated: 2026-12-09. For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
+
+**Read this file first.** It merges the game summary with the full former
+`web/public/prototype/HOW-TO-CHANGE-TOPIC.md` guide (that file is now just a
+redirect stub pointing here). Also see this repo's `README.md` /
+`UPSTREAM-README.md` (upstream credits/licence).
+
+Master memory (all Calvin's maths games): https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md
+Teacher page (links, session codes, boards): https://ckhor94-hub.github.io/maths-games/
+
+**Update rule:** whenever you change this game, a topic, a link, tracking or a
+board, update this file (including the merged topic guide below) and the master
+PROJECT-MEMORY.md in the same push (or same work session if they are in
+different repos). Keep pointers current.
+
+## What this game is
+
+Boss-fight algebra game. Students answer maths questions to damage bosses in
+order Gauss → Newton → Fibonacci; hearts/HP, sounds and boss dialogue are part
+of the game. Start menu first: Play → enemy selection. Do not skip the start
+menu, and do not reload/reset students back to Gauss on victory — defeating a
+boss shows Next Boss and advances; defeat retries the same boss.
+
+## Original vs prototype
+
+- **Original game** (live): https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/
+  Source in `web/` (React/TypeScript/Vite/KaTeX); GitHub Actions builds `web/`
+  and Pages serves the built output.
+- **Prototype** (Calvin's custom topics): files in `web/public/prototype/`,
+  served at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/
+  It is a built copy of the game patched to load a topic file, keeping the
+  look, hearts, boss HP, sounds and mechanics. Topic changes touch only
+  `web/public/prototype/topics/<slug>.json` (plus the teacher manifest in the
+  math-rush repo) — never edit working game files for a topic change.
+- Note: because Pages serves built output, this root `GAME-MEMORY.md` may not
+  be served at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/GAME-MEMORY.md
+  — it lives at the repo root so any AI opening the repo finds it. The stub at
+  `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` is live-served and redirects here.
+
+## Student links and topics
+
+Link format (topic and difficulty baked in; students get one link, no choices):
+
+`https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=percentages&difficulty=auto`
+
+`difficulty` is `auto` (interleaves easy/medium/hard) or `easy|medium|hard`.
+Optional `&session=<code>` enables live teacher tracking (below).
+
+Topics so far (18 questions each, 6 per difficulty band, mixed
+multiple-choice + typed): `quadratics`, `linear-equations`, `percentages`.
+Sample topics are awaiting Calvin's approval — do not treat them as approved
+for class until he says so.
+
+## Questions: schema, typed answers, KaTeX
+
+Full schema is in the merged topic guide below. Essentials:
+
+- Topic file: `{slug,title,yearLevel,subject,strand,games:["algebrawl-quadratics"],difficultyBands:["easy","medium","hard"],difficultyMode:"pick-or-ramp",estimatedMinutes,status,questions:[...]}`
+  at `web/public/prototype/topics/<slug>.json` (slug = lowercase kebab-case).
+- Multiple-choice: `{id,difficulty,type:"multiple-choice",instruction,prompt,latex,options:[4 strings],correctIndex,explanation,estimatedSeconds}`.
+  `latex` and `options` are KaTeX strings with no `$` signs.
+- Typed: `{id,difficulty,type:"typed",instruction:"Type your answer:",prompt,latex,acceptedAnswers:[...],tolerance,placeholder,explanation,estimatedSeconds}`
+  (no `options`/`correctIndex`). Normalisation trims, lowercases, removes
+  spaces/`$`/commas/`%`, strips a leading `x=`, and handles unicode minus, so
+  keep `acceptedAnswers` short and only genuinely acceptable forms.
+- Wrong answers (MC or typed) retry the same question; the explanation shows
+  only after a correct answer — never leak the answer on a wrong attempt.
+- MC distractors must be real common student mistakes, unique, and not
+  mathematically equivalent to the correct option. Recompute every answer
+  independently and validate the JSON before pushing.
+- Explanations/prompts are plain text, not KaTeX: write `x²`, `−`, `×`, never
+  `x^2` or raw LaTeX there. KaTeX fields (`latex`, `options`) keep LaTeX.
+- **Calvin approves questions before they go live.** Show him the set first;
+  keep `status` as `sample-awaiting-teacher-approval` until he approves.
+
+## Session tracking and teacher board
+
+- Adding `&session=<code>` to the student link asks the student for a name
+  (nicknames/first names only) and reports live progress via Firebase Realtime
+  Database (same Firebase project as the maths quiz game) using
+  `web/public/prototype/session-tracker-v2.js`. No session code = nothing sent.
+- Teacher board: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code>
+  Shows bosses defeated (Gauss/Newton/Fibonacci ticks), current boss/topic and
+  last active. It tracks bosses defeated, **not score**. Boss ticks are peaks
+  and must survive a topic switch in the same session.
+- Tracking data comes from the student browser, so it can be faked — fun only,
+  not grades. Never put Firebase config values or any secrets in this file or
+  other docs.
+
+## Rules that apply across Calvin's maths games
+
+- **English only, no language selector** — in the original and the prototype.
+  Australian spelling (e.g. "maths"); natural, complete sentences.
+- **Cache-busting:** if prototype JS changes, rename the asset file (or bump
+  `?v=`) and update `index.html`; reusing a filename lets browsers serve a
+  cached old build. GitHub Pages can take ~10 minutes to update.
+- Edge/Chrome may intermittently show false-positive "dangerous site"
+  warnings for the GitHub Pages site; that is a known false positive, not a
+  compromise.
+
+## Verify live after any push
+
+1. Wait for the GitHub Actions deploy; check the topic JSON and prototype page
+   return HTTP 200.
+2. Browser-test the student link: start menu shows, Play → enemy selection,
+   intro names the topic, first question matches topic/difficulty, no
+   explanation before answering, explanation after a correct answer, wrong
+   answer retries without leaking.
+3. Check nothing clips at short laptop heights (boss dialogue bubble, question
+   panel, logo, modals) — fixes for this landed 2026-12-09.
+4. If tracking changed, test with a throwaway session code and confirm ticks
+   appear on the teacher board.
+
+## Status and known issues (2026-12-09)
+
+- Logo sizing, boss-dialogue clipping and `x²` explanation fixes landed
+  2026-12-09 in both prototype and original (English-only proofread too).
+- Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
+  approval.
+- Firebase test-mode rules expire 7 January 2027 and must be tightened before
+  then, or session tracking (and the quiz game) stops working.
+
+---
+
+# Merged topic guide (formerly `web/public/prototype/HOW-TO-CHANGE-TOPIC.md`)
+
+The full text below was merged into this file on 2026-12-09 at Calvin's
+request so each game's memory MD is self-contained. The old file is now a
+thin redirect stub. Keep this section updated here, not in the stub.
+
+# Algebrawl topic prototype — instructions for AI agents
+
+Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a topic. Calvin does not edit files himself.
+
+## What this is
+- Repo: `ckhor94-hub/maths-games/algebrawl-quadratics`. Live original: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/
+- Pages is built by GitHub Actions from `web/` and serves `web/dist`. Therefore the prototype lives in `web/public/prototype/` in the repo and is served at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/
+- Prototype is a built copy of the real game (React/TypeScript/Vite/KaTeX) with a minimal patch: `?topic=<slug>&difficulty=auto|easy|medium|hard` loads the topic but still shows the start menu (Play → enemy selection); defeating a boss shows Next Boss and advances Gauss → Newton → Fibonacci (defeat retries same boss), all defeated shows champion screen. Do NOT skip the start menu or reload on victory — that reset students to Gauss (fixed 2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`), loads `topics/<slug>.json`, keeps look, hearts, boss HP, sounds and mechanics. Explanation shows after a correct answer only (wrong answers retry the same question, so do not leak the answer).
+- NEVER edit working game files (`web/src/`, workflow, root files) for a topic change. Topic changes touch only `web/public/prototype/topics/<slug>.json` (and teacher manifest, below).
+
+## Add a topic
+1. Slug: lowercase kebab-case, e.g. `linear-equations`, `indices-year9`. File: `web/public/prototype/topics/<slug>.json`.
+2. Schema: `{slug,title,yearLevel,subject,strand,games:["algebrawl-quadratics"],difficultyBands:["easy","medium","hard"],difficultyMode:"pick-or-ramp",estimatedMinutes,status,questions:[...]}`.
+3. Each question is either multiple-choice `{id,difficulty:"easy|medium|hard",type:"multiple-choice",instruction,prompt,latex,options:[4 KaTeX strings],correctIndex,explanation,estimatedSeconds}` or typed (see Typed-answer questions below). `latex` and `options` are KaTeX (no $ signs), e.g. `"latex":"3x+5=20"`, `"options":["x=5","x=3","x=15","x=-5"]`.
+4. At least 15 questions, balanced bands (boss needs 5 correct to win; more questions = replay variety). Wrong options must be common student mistakes, unique, and not mathematically equivalent to the correct option. Recompute every answer independently; validate JSON, 4 unique options, valid correctIndex.
+5. Show questions to Calvin and get approval before pushing. Set `status` to `sample-awaiting-teacher-approval` until he approves.
+6. Commit/push only the topic file (plus teacher manifest). Wait for GitHub Actions deploy, verify topic JSON and page return 200, browser-test: intro names the topic, FIGHT starts, first question matches topic/difficulty, no explanation before answering, explanation after correct.
+7. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add entry game `algebrawl-quadratics`, topic slug, difficulties auto/easy/medium/hard, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's HOW-TO-UPDATE-TEACHER-INDEX.md.
+8. Return student link to Calvin: `https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=<slug>&difficulty=auto`
+
+## Typed-answer questions
+Mixed topics are supported: `multiple-choice` and `typed` questions can be in the same topic file.
+- Typed schema: `{id,difficulty:"easy|medium|hard",type:"typed",instruction:"Type your answer:",prompt,latex,acceptedAnswers:["25"],tolerance:0,placeholder:"Type your answer",explanation,estimatedSeconds}`. No `options`/`correctIndex`.
+- `acceptedAnswers`: list every acceptable form as strings, e.g. `["60","$60"]`, `["1/4","0.25","25%"]` only if all are genuinely acceptable for the prompt. Keep it short; normalisation already trims, lowercases, removes spaces, `$`, commas and `%`, strips a leading variable assignment like `x=`, and treats unicode minus as `-`. So `" $1,200 "` matches `"1200"`, `"x = 5"` matches `"5"`, `"35%"` matches `"35"`.
+- `tolerance` (optional, numeric): absolute tolerance for numeric answers, e.g. `0.01` for money/rounding. Omit or `0` for exact. Only applies when both student input and accepted answer are plain numbers after normalisation.
+- Use typed when the answer is a single number/short expression students should produce, not recognise (percent of a number, solve for x, interest). Use multiple-choice when distractors teach common mistakes, or answer form is messy (fractions in simplest form, multiple solutions, units wording).
+- Validation: recompute answer; check acceptedAnswers contains correct value and no wrong value; test normalisation variants (`$`, `%`, commas, `x=`); ensure prompt states required form/unit if ambiguous; explanation after correct only, wrong retries same question with input cleared, no answer leak.
+- Example: percentages topic mixes 12 multiple-choice + 6 typed (2 per band).
+
+## Rebuilding the prototype itself (only if game code changes)
+Copy `web/src` etc. to a scratch build, patch App/FightEnemy for topic loading, rewrite `./assets/` to `../assets/`, `npm ci --ignore-scripts && npm run build`, copy built `index.html` + `assets/index-*.js/css` into `web/public/prototype/`, rewrite KaTeX font urls in CSS to `../../assets/` (fonts/images are reused from the live game, not duplicated). Keep upstream MIT attribution (see repo README/UPSTREAM-README.md); artwork provenance is not independently verified.
+
+## Queue order and caching
+Questions play in file order within the chosen difficulty band (auto interleaves easy/medium/hard round-robin, preserving order within each band), so place typed questions early if students must reach them before the boss falls (5 correct wins). If the prototype JS changes, rename the asset file and update index.html — reusing the same asset filename lets browsers serve a cached old build that may not support newer topic features.
+
+## Live boss tracking (session code) + teacher board
+- Student link may add `&session=<code>` (letters/numbers/`-`/`_`, e.g. `7B2`): `.../prototype/?topic=percentages&difficulty=auto&session=7B2`. No session = normal game, nothing sent.
+- With a session, `web/public/prototype/session-tracker-v2.js` (loaded by prototype `index.html`, separate from the built game bundle — do not patch the minified bundle for this) asks the student for a name once (stored in localStorage per session), then writes live state via Firebase Realtime Database REST to Calvin's existing maths-quiz-game project under `algebrawl-sessions/<code>/<studentId>`: `{name,currentBoss,bossesDefeated:{gauss,newton,fibonacci},bossesByTopic,defeatedCount,topic,updatedAt}`. Boss defeats are detected from the victory modal/champion screen, Enemy HP 0, and the game's `algebrawl_save_data` (only saves written after the session started, so old defeats are not credited). Heartbeat every 30s for last-active.
+- Teacher board: `web/public/prototype/board/index.html`, live at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code> — polls Firebase every 3s, big table ranked by bosses defeated: name, Boss 1 Gauss / Boss 2 Newton / Boss 3 Fibonacci ticks, fighting now, last active.
+- Teacher index (`ckhor94-hub/maths-games` root) has a session-code box: typed code is appended to every copied student link, Algebrawl rows gain a Teacher board button with the code, code persists in teacher-page localStorage.
+- Caveats: names go to Firebase (nicknames/first names safer, check school policy); state is sent from the student browser so it can be faked — fun only, not grades; Firebase test-mode rules expire 7 January 2027 and must be tightened before then or tracking (and the quiz game) stops. If tracker JS changes, rename the file (cache-bust) and update prototype `index.html`.
+
+## Boss dialogue must not clip (2026-12-09)
+Boss response bubble (explanation + dialogue) is inline-styled `maxWidth:min(460px,92vw)`, `maxHeight:40vh`, `overflowY:auto`, `zIndex:40` so the question panel cannot cover it; intro and victory/defeat dialogue are likewise capped/scrollable. Tailwind CSS is prebuilt — new arbitrary classes will not exist, use inline styles for new layout values. Browser-check a long correct-answer explanation at laptop height.
+
+Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other container was checked at short laptop heights (stage is `overflow-hidden`, aspect 4/3). Inline-style caps/scroll added prototype-only: question panel wrapper `maxHeight:68%` with the panel scrolling internally so a long instruction/formula/options can never push Submit Answer off-stage; long KaTeX in the question formula and in option buttons scrolls horizontally (`overflowX:auto`, `minWidth:0` on grid items/input) instead of widening the stage; intro, victory/defeat and confirm modal cards `maxHeight:100%` + scroll; tutorial image/text may shrink and the text box caps at `30dvh`; About cap is `min(380px,58dvh)`; champion card caps at `58dvh` and its stats row wraps; main-menu logo is width-driven (`min(620px,94vw)`, height auto, capped at `42dvh`, `flexShrink:0` — do not give its container `minHeight:0`/flex-shrink or it collapses to a thumbnail, fixed 2026-12-09 in fix5); game-intro story box caps at `78%` and scrolls. Menu, play menu, name entry and enemy selection fit as-is (short fixed content, wrapping text).
+
+## Audit fixes (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`, tracker `session-tracker-v2.js?v=2`)
+
+- Start-menu logo: sized by width as above; the clip4 container could flex-shrink to a tiny thumbnail.
+- Explanations are plain text in the boss bubble (not KaTeX): write powers with Unicode superscripts
+  (e.g. `x² + 6x + 9`), proper minus `−` and `×`, never caret notation (`x^2`) or raw LaTeX in
+  `explanation`/`prompt`. KaTeX fields (`latex`, `options`) keep normal LaTeX (`x^2`). Typed
+  `acceptedAnswers` are unchanged by explanation wording.
+- Boss ticks are peaks and must survive a topic switch in the same session: tracker v2 merges
+  (OR) local peaks, per-topic peak snapshots (`bossesByTopic`) and the record already on Firebase
+  before every write (read-merge-write), so a switch or stale tab can only add ticks. The board
+  likewise ORs `bossesDefeated` with every `bossesByTopic` snapshot and shows the current topic
+  under the student's name. `bossesByTopic` is a peak snapshot per topic visited, not proof the
+  boss was first beaten on that topic.
+- Student-facing text is English only (Australian spelling, e.g. "maths"): no language selector in
+  the prototype, and dialogue/tutorial/topic wording should be natural, complete sentences.

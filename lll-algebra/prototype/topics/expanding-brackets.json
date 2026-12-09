@@ -1,0 +1,823 @@
+{
+  "slug": "expanding-brackets",
+  "title": "Expanding Brackets",
+  "description": "Expand, then solve for x",
+  "sample": "3(x + 4) = 2x + 20",
+  "tutorialBody": "The number outside the brackets multiplies every term inside — signs included. Expand first, then solve as usual.",
+  "tutorialTips": [
+    "3(x + 4) is 3x + 12, not 3x + 4 — multiply every term.",
+    "A minus outside changes every sign inside: -2(x + 3) = -2x - 6.",
+    "Double brackets: every term in the first multiplies every term in the second."
+  ],
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "lll-algebra"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "levels": [
+    {
+      "id": "custom-expanding-brackets-easy-01",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "2(x + 4) = 18",
+      "answer": 5,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "2x + 8",
+          "target": "left",
+          "result": "2x + 8 = 18",
+          "wrong": [
+            "2x + 4",
+            "x + 8",
+            "2x + 6"
+          ]
+        },
+        {
+          "action": "subtract",
+          "value": 8,
+          "target": "both-sides",
+          "result": "2x = 10"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 5"
+        }
+      ],
+      "hints": [
+        "Expand: 2 multiplies x and 4.",
+        "Undo the + 8.",
+        "Divide both sides by 2."
+      ],
+      "explanation": "2(x + 4) expands to 2x + 8, not 2x + 4 — the 2 multiplies every term inside."
+    },
+    {
+      "id": "custom-expanding-brackets-easy-02",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "3(x - 2) = 15",
+      "answer": 7,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "3x - 6",
+          "target": "left",
+          "result": "3x - 6 = 15",
+          "wrong": [
+            "3x - 2",
+            "x - 6",
+            "3x + 6"
+          ]
+        },
+        {
+          "action": "add",
+          "value": 6,
+          "target": "both-sides",
+          "result": "3x = 21"
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 7"
+        }
+      ],
+      "hints": [
+        "Expand: 3 × x and 3 × (-2).",
+        "Undo the - 6.",
+        "Divide both sides by 3."
+      ],
+      "explanation": "3 × (-2) = -6, so 3(x - 2) = 3x - 6. Then add 6 and divide by 3: x = 7."
+    },
+    {
+      "id": "custom-expanding-brackets-easy-03",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "5(x + 1) = 35",
+      "answer": 6,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "5x + 5",
+          "target": "left",
+          "result": "5x + 5 = 35",
+          "wrong": [
+            "5x + 1",
+            "x + 5",
+            "5x + 6"
+          ]
+        },
+        {
+          "action": "subtract",
+          "value": 5,
+          "target": "both-sides",
+          "result": "5x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 5,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "Expand: 5 × x and 5 × 1.",
+        "Undo the + 5.",
+        "Divide both sides by 5."
+      ],
+      "explanation": "5(x + 1) = 5x + 5. Subtract 5, divide by 5: x = 6."
+    },
+    {
+      "id": "custom-expanding-brackets-easy-04",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "4(x - 3) = 20",
+      "answer": 8,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "4x - 12",
+          "target": "left",
+          "result": "4x - 12 = 20",
+          "wrong": [
+            "4x - 3",
+            "x - 12",
+            "4x + 12"
+          ]
+        },
+        {
+          "action": "add",
+          "value": 12,
+          "target": "both-sides",
+          "result": "4x = 32"
+        },
+        {
+          "action": "divide",
+          "value": 4,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "Expand: 4 × x and 4 × (-3).",
+        "Undo the - 12.",
+        "Divide both sides by 4."
+      ],
+      "explanation": "4 × (-3) = -12, so 4(x - 3) = 4x - 12. Add 12, divide by 4: x = 8."
+    },
+    {
+      "id": "custom-expanding-brackets-easy-05",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "6(x + 2) = 42",
+      "answer": 5,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "6x + 12",
+          "target": "left",
+          "result": "6x + 12 = 42",
+          "wrong": [
+            "6x + 2",
+            "x + 12",
+            "6x + 8"
+          ]
+        },
+        {
+          "action": "subtract",
+          "value": 12,
+          "target": "both-sides",
+          "result": "6x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 6,
+          "target": "both-sides",
+          "result": "x = 5"
+        }
+      ],
+      "hints": [
+        "Expand: 6 × x and 6 × 2.",
+        "Undo the + 12.",
+        "Divide both sides by 6."
+      ],
+      "explanation": "6(x + 2) = 6x + 12. Subtract 12, divide by 6: x = 5."
+    },
+    {
+      "id": "custom-expanding-brackets-easy-06",
+      "difficulty": "easy",
+      "type": "custom",
+      "equation": "2(x - 5) = 12",
+      "answer": 11,
+      "basePoints": 10,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "2x - 10",
+          "target": "left",
+          "result": "2x - 10 = 12",
+          "wrong": [
+            "2x - 5",
+            "x - 10",
+            "2x + 10"
+          ]
+        },
+        {
+          "action": "add",
+          "value": 10,
+          "target": "both-sides",
+          "result": "2x = 22"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 11"
+        }
+      ],
+      "hints": [
+        "Expand: 2 × x and 2 × (-5).",
+        "Undo the - 10.",
+        "Divide both sides by 2."
+      ],
+      "explanation": "2(x - 5) = 2x - 10. Add 10, divide by 2: x = 11."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-07",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "-2(x + 3) = 10",
+      "answer": -8,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "-2x - 6",
+          "target": "left",
+          "result": "-2x - 6 = 10",
+          "wrong": [
+            "-2x + 6",
+            "-2x + 3",
+            "2x - 6"
+          ]
+        },
+        {
+          "action": "add",
+          "value": 6,
+          "target": "both-sides",
+          "result": "-2x = 16"
+        },
+        {
+          "action": "divide",
+          "value": -2,
+          "target": "both-sides",
+          "result": "x = -8"
+        }
+      ],
+      "hints": [
+        "The -2 multiplies both terms, signs included.",
+        "Undo the - 6.",
+        "Divide by -2 — watch the sign."
+      ],
+      "explanation": "-2 × 3 = -6, so -2(x + 3) = -2x - 6, not -2x + 6. Then x = -8."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-08",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "3(x + 4) = 2x + 20",
+      "answer": 8,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "3x + 12",
+          "target": "left",
+          "result": "3x + 12 = 2x + 20",
+          "wrong": [
+            "3x + 4",
+            "x + 12",
+            "3x + 7"
+          ]
+        },
+        {
+          "action": "subtract_x",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x + 12 = 20"
+        },
+        {
+          "action": "subtract",
+          "value": 12,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "Expand the brackets first.",
+        "Subtract 2x from both sides.",
+        "Undo the + 12."
+      ],
+      "explanation": "Expand to 3x + 12 = 2x + 20, collect x (x + 12 = 20), subtract 12: x = 8."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-09",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "4(x - 2) = 2(x + 5)",
+      "answer": 9,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "4x - 8",
+          "target": "left",
+          "result": "4x - 8 = 2(x + 5)",
+          "wrong": [
+            "4x - 2",
+            "x - 8",
+            "4x + 8"
+          ]
+        },
+        {
+          "action": "expand",
+          "value": "2x + 10",
+          "target": "right",
+          "result": "4x - 8 = 2x + 10",
+          "wrong": [
+            "2x + 5",
+            "x + 10",
+            "2x + 7"
+          ]
+        },
+        {
+          "action": "subtract_x",
+          "value": 2,
+          "target": "both-sides",
+          "result": "2x - 8 = 10"
+        },
+        {
+          "action": "add",
+          "value": 8,
+          "target": "both-sides",
+          "result": "2x = 18"
+        },
+        {
+          "action": "divide",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 9"
+        }
+      ],
+      "hints": [
+        "Expand the left brackets.",
+        "Now expand the right brackets.",
+        "Subtract 2x from both sides.",
+        "Undo the - 8.",
+        "Divide both sides by 2."
+      ],
+      "explanation": "Expand both sides: 4x - 8 = 2x + 10. Collect x, add 8, divide by 2: x = 9."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-10",
+      "difficulty": "medium",
+      "type": "custom",
+      "equation": "5(x - 3) + 10 = 25",
+      "answer": 6,
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "5x - 15",
+          "target": "left",
+          "result": "5x - 15 + 10 = 25",
+          "wrong": [
+            "5x - 3",
+            "x - 15",
+            "5x + 15"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "5x - 5",
+          "target": "left",
+          "result": "5x - 5 = 25",
+          "wrong": [
+            "5x - 25",
+            "5x + 5",
+            "10x - 5"
+          ],
+          "collect": "number"
+        },
+        {
+          "action": "add",
+          "value": 5,
+          "target": "both-sides",
+          "result": "5x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 5,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "Expand the brackets; the + 10 outside stays.",
+        "Combine the numbers: -15 + 10.",
+        "Undo the - 5.",
+        "Divide both sides by 5."
+      ],
+      "explanation": "Expand to 5x - 15 + 10 = 25, combine numbers (5x - 5 = 25), then x = 6."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-11",
+      "difficulty": "medium",
+      "type": "expand",
+      "equation": "(x + 4)(x - 3)",
+      "answer": "x² + x - 12",
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "x² - 3x + 4x - 12",
+          "target": "expression",
+          "result": "x² - 3x + 4x - 12",
+          "wrong": [
+            "x² - 12",
+            "x² + 3x + 4x - 12",
+            "x² - 3x + 4x + 12"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "x² + x - 12",
+          "target": "expression",
+          "result": "x² + x - 12",
+          "wrong": [
+            "x² + 7x - 12",
+            "x² - x - 12",
+            "2x² - 12"
+          ],
+          "collect": "x"
+        }
+      ],
+      "hints": [
+        "Multiply each term in the first bracket by each term in the second.",
+        "Collect the x terms: -3x + 4x."
+      ],
+      "explanation": "Four products: x² - 3x + 4x - 12. Collecting -3x + 4x = x gives x² + x - 12."
+    },
+    {
+      "id": "custom-expanding-brackets-medium-12",
+      "difficulty": "medium",
+      "type": "expand",
+      "equation": "2(x + 3) + 3(x - 1)",
+      "answer": "5x + 3",
+      "basePoints": 15,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "2x + 6 + 3x - 3",
+          "target": "expression",
+          "result": "2x + 6 + 3x - 3",
+          "wrong": [
+            "2x + 3 + 3x - 1",
+            "5x + 6 - 3",
+            "2x + 6 + 3x + 3"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "5x + 6 - 3",
+          "target": "expression",
+          "result": "5x + 6 - 3",
+          "wrong": [
+            "5x + 9",
+            "6x + 3",
+            "5x² + 3"
+          ],
+          "collect": "x"
+        },
+        {
+          "action": "simplify",
+          "value": "5x + 3",
+          "target": "expression",
+          "result": "5x + 3",
+          "wrong": [
+            "5x + 9",
+            "5x - 3",
+            "8x"
+          ],
+          "collect": "number"
+        }
+      ],
+      "hints": [
+        "Expand both brackets.",
+        "Collect the x terms: 2x + 3x.",
+        "Collect the numbers: 6 - 3."
+      ],
+      "explanation": "Expand both: 2x + 6 + 3x - 3. Collect x terms (5x) and numbers (+3): 5x + 3."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-13",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "-3(x - 4) = 2x + 7",
+      "answer": 1,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "-3x + 12",
+          "target": "left",
+          "result": "-3x + 12 = 2x + 7",
+          "wrong": [
+            "-3x - 12",
+            "-3x - 4",
+            "3x + 12"
+          ]
+        },
+        {
+          "action": "subtract_x",
+          "value": 2,
+          "target": "both-sides",
+          "result": "-5x + 12 = 7"
+        },
+        {
+          "action": "subtract",
+          "value": 12,
+          "target": "both-sides",
+          "result": "-5x = -5"
+        },
+        {
+          "action": "divide",
+          "value": -5,
+          "target": "both-sides",
+          "result": "x = 1"
+        }
+      ],
+      "hints": [
+        "-3 × (-4) is positive. Expand carefully.",
+        "Subtract 2x from both sides.",
+        "Undo the + 12.",
+        "Divide by -5."
+      ],
+      "explanation": "Minus times minus is plus: -3(x - 4) = -3x + 12. Collecting x gives -5x = -5, so x = 1."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-14",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "4(2x - 3) = 3(x + 6)",
+      "answer": 6,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "8x - 12",
+          "target": "left",
+          "result": "8x - 12 = 3(x + 6)",
+          "wrong": [
+            "8x - 3",
+            "2x - 12",
+            "8x + 12"
+          ]
+        },
+        {
+          "action": "expand",
+          "value": "3x + 18",
+          "target": "right",
+          "result": "8x - 12 = 3x + 18",
+          "wrong": [
+            "3x + 6",
+            "x + 18",
+            "3x + 9"
+          ]
+        },
+        {
+          "action": "subtract_x",
+          "value": 3,
+          "target": "both-sides",
+          "result": "5x - 12 = 18"
+        },
+        {
+          "action": "add",
+          "value": 12,
+          "target": "both-sides",
+          "result": "5x = 30"
+        },
+        {
+          "action": "divide",
+          "value": 5,
+          "target": "both-sides",
+          "result": "x = 6"
+        }
+      ],
+      "hints": [
+        "Expand the left: 4 × 2x and 4 × (-3).",
+        "Expand the right brackets.",
+        "Subtract 3x from both sides.",
+        "Undo the - 12.",
+        "Divide both sides by 5."
+      ],
+      "explanation": "Expand both sides: 8x - 12 = 3x + 18. Collect x (5x = 30): x = 6."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-15",
+      "difficulty": "hard",
+      "type": "expand",
+      "equation": "(x - 5)(x + 2)",
+      "answer": "x² - 3x - 10",
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "x² + 2x - 5x - 10",
+          "target": "expression",
+          "result": "x² + 2x - 5x - 10",
+          "wrong": [
+            "x² - 10",
+            "x² - 2x - 5x - 10",
+            "x² + 2x - 5x + 10"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "x² - 3x - 10",
+          "target": "expression",
+          "result": "x² - 3x - 10",
+          "wrong": [
+            "x² + 3x - 10",
+            "x² - 7x - 10",
+            "2x² - 10"
+          ],
+          "collect": "x"
+        }
+      ],
+      "hints": [
+        "Multiply each pair, keeping signs with their numbers.",
+        "Collect the x terms: 2x - 5x."
+      ],
+      "explanation": "Four products: x² + 2x - 5x - 10. Collecting 2x - 5x = -3x gives x² - 3x - 10."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-16",
+      "difficulty": "hard",
+      "type": "expand",
+      "equation": "(2x + 3)(x - 4)",
+      "answer": "2x² - 5x - 12",
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "2x² - 8x + 3x - 12",
+          "target": "expression",
+          "result": "2x² - 8x + 3x - 12",
+          "wrong": [
+            "2x² - 12",
+            "2x² + 8x + 3x - 12",
+            "2x² - 8x + 3x + 12"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "2x² - 5x - 12",
+          "target": "expression",
+          "result": "2x² - 5x - 12",
+          "wrong": [
+            "2x² + 5x - 12",
+            "2x² - 11x - 12",
+            "3x² - 12"
+          ],
+          "collect": "x"
+        }
+      ],
+      "hints": [
+        "2x multiplies x and -4; then 3 multiplies x and -4.",
+        "Collect the x terms: -8x + 3x."
+      ],
+      "explanation": "Four products: 2x² - 8x + 3x - 12. Collecting -8x + 3x = -5x gives 2x² - 5x - 12."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-17",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "5(x - 2) - 2(x + 3) = 5",
+      "answer": 7,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "5x - 10 - 2x - 6",
+          "target": "left",
+          "result": "5x - 10 - 2x - 6 = 5",
+          "wrong": [
+            "5x - 10 - 2x + 6",
+            "5x - 2 - 2x + 3",
+            "3x - 10 - 6"
+          ]
+        },
+        {
+          "action": "simplify",
+          "value": "3x - 10 - 6",
+          "target": "left",
+          "result": "3x - 10 - 6 = 5",
+          "wrong": [
+            "7x - 10 - 6",
+            "3x² - 10 - 6",
+            "3x - 4"
+          ],
+          "collect": "x"
+        },
+        {
+          "action": "simplify",
+          "value": "3x - 16",
+          "target": "left",
+          "result": "3x - 16 = 5",
+          "wrong": [
+            "3x - 4",
+            "3x + 16",
+            "-13x"
+          ],
+          "collect": "number"
+        },
+        {
+          "action": "add",
+          "value": 16,
+          "target": "both-sides",
+          "result": "3x = 21"
+        },
+        {
+          "action": "divide",
+          "value": 3,
+          "target": "both-sides",
+          "result": "x = 7"
+        }
+      ],
+      "hints": [
+        "Expand both brackets — the -2 changes both signs in the second.",
+        "Collect the x terms: 5x - 2x.",
+        "Collect the numbers: -10 - 6.",
+        "Undo the - 16.",
+        "Divide both sides by 3."
+      ],
+      "explanation": "The -2 multiplies x and +3: -2x - 6, not -2x + 6. So 3x - 16 = 5 and x = 7."
+    },
+    {
+      "id": "custom-expanding-brackets-hard-18",
+      "difficulty": "hard",
+      "type": "custom",
+      "equation": "{1}/{2}(x + 6) = 7",
+      "answer": 8,
+      "basePoints": 20,
+      "steps": [
+        {
+          "action": "expand",
+          "value": "{x}/{2} + 3",
+          "target": "left",
+          "result": "{x}/{2} + 3 = 7",
+          "wrong": [
+            "{x}/{2} + 6",
+            "x + 3",
+            "{x}/{2} - 3"
+          ]
+        },
+        {
+          "action": "subtract",
+          "value": 3,
+          "target": "both-sides",
+          "result": "{x}/{2} = 4"
+        },
+        {
+          "action": "multiply",
+          "value": 2,
+          "target": "both-sides",
+          "result": "x = 8"
+        }
+      ],
+      "hints": [
+        "Half of x and half of 6.",
+        "Undo the + 3.",
+        "Multiply both sides by 2."
+      ],
+      "explanation": "Half multiplies every term: half of x is x/2 and half of 6 is 3. Then x/2 = 4, so x = 8."
+    }
+  ]
+}

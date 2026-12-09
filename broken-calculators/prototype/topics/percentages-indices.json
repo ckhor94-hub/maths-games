@@ -1,0 +1,425 @@
+{
+  "slug": "percentages-indices",
+  "title": "Percentages & Indices",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "broken-calculators"
+  ],
+  "difficultyBands": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "difficultyMode": "pick-or-ramp",
+  "estimatedMinutes": 18,
+  "status": "sample-awaiting-teacher-approval",
+  "description": "Percentage targets as decimals, then squares, cubes and square roots with broken keys.",
+  "howItWorks": "Each puzzle is a target number on the original broken calculator. Find 3 different expressions using only the working keys to earn 3 stars and move on.",
+  "puzzles": [
+    {
+      "id": "pi-01",
+      "difficulty": "easy",
+      "target": 0.5,
+      "brokenKeys": [
+        "."
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(50\\%\\) as a decimal, without the decimal point key. Find 3 different ways.",
+      "solutions": [
+        "5/10",
+        "1/2",
+        "3/6"
+      ],
+      "note": "50% is one half."
+    },
+    {
+      "id": "pi-02",
+      "difficulty": "easy",
+      "target": 0.25,
+      "brokenKeys": [
+        "2",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(25\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "1/4",
+        "10/40",
+        "1-3/4"
+      ],
+      "note": "25% is one quarter."
+    },
+    {
+      "id": "pi-03",
+      "difficulty": "easy",
+      "target": 0.75,
+      "brokenKeys": [
+        "7",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(75\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "3/4",
+        "6/8",
+        "9/12"
+      ],
+      "note": "75% is three quarters."
+    },
+    {
+      "id": "pi-04",
+      "difficulty": "easy",
+      "target": 0.1,
+      "brokenKeys": [
+        "1"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(10\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "2/20",
+        "3/30",
+        "4/40"
+      ],
+      "note": "10% is one tenth."
+    },
+    {
+      "id": "pi-05",
+      "difficulty": "easy",
+      "target": 0.2,
+      "brokenKeys": [
+        "2"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(20\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "1/5",
+        "3/15",
+        "6/30"
+      ],
+      "note": "20% is one fifth."
+    },
+    {
+      "id": "pi-06",
+      "difficulty": "easy",
+      "target": 1.5,
+      "brokenKeys": [
+        "1",
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(150\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "3/2",
+        "6/4",
+        "9/6"
+      ],
+      "note": "Percentages over 100%."
+    },
+    {
+      "id": "pi-07",
+      "difficulty": "medium",
+      "target": 9,
+      "brokenKeys": [
+        "9"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(3^2\\). Find 3 different ways.",
+      "solutions": [
+        "3^2",
+        "√(81)",
+        "3*3"
+      ],
+      "note": "Square and square root undo each other."
+    },
+    {
+      "id": "pi-08",
+      "difficulty": "medium",
+      "target": 16,
+      "brokenKeys": [
+        "1",
+        "6"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(4^2\\). Find 3 different ways.",
+      "solutions": [
+        "4^2",
+        "2^4",
+        "8+8"
+      ],
+      "note": "Same value, different bases."
+    },
+    {
+      "id": "pi-09",
+      "difficulty": "medium",
+      "target": 25,
+      "brokenKeys": [
+        "0"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(5^2\\). Find 3 different ways.",
+      "solutions": [
+        "5^2",
+        "15+15-5",
+        "75/3"
+      ],
+      "note": "Squaring 5."
+    },
+    {
+      "id": "pi-10",
+      "difficulty": "medium",
+      "target": 27,
+      "brokenKeys": [
+        "2",
+        "7"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(3^3\\). Find 3 different ways.",
+      "solutions": [
+        "3^3",
+        "81/3",
+        "9*3"
+      ],
+      "note": "Cubing 3."
+    },
+    {
+      "id": "pi-11",
+      "difficulty": "medium",
+      "target": 32,
+      "brokenKeys": [
+        "3"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(2^5\\). Find 3 different ways.",
+      "solutions": [
+        "2^5",
+        "8*4",
+        "64/2"
+      ],
+      "note": "Powers of 2."
+    },
+    {
+      "id": "pi-12",
+      "difficulty": "medium",
+      "target": 64,
+      "brokenKeys": [
+        "6"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(8^2\\). Find 3 different ways.",
+      "solutions": [
+        "8^2",
+        "4^3",
+        "128/2"
+      ],
+      "note": "Square, cube, and halving."
+    },
+    {
+      "id": "pi-13",
+      "difficulty": "hard",
+      "target": 0.125,
+      "brokenKeys": [
+        "5"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(12.5\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "1/8",
+        "2/16",
+        "(1/2)^3"
+      ],
+      "note": "12.5% is one eighth; also a power of one half."
+    },
+    {
+      "id": "pi-14",
+      "difficulty": "hard",
+      "target": 81,
+      "brokenKeys": [
+        "8",
+        "1"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(9^2\\). Find 3 different ways.",
+      "solutions": [
+        "9^2",
+        "3^4",
+        "27*3"
+      ],
+      "note": "9 squared is also 3 to the power of 4."
+    },
+    {
+      "id": "pi-15",
+      "difficulty": "hard",
+      "target": 0.04,
+      "brokenKeys": [
+        "4"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(4\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "1/25",
+        "2/50",
+        "8/200"
+      ],
+      "note": "4% as a fraction out of 100, simplified."
+    },
+    {
+      "id": "pi-16",
+      "difficulty": "hard",
+      "target": 125,
+      "brokenKeys": [
+        "2"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(5^3\\). Find 3 different ways.",
+      "solutions": [
+        "5^3",
+        "1000/8",
+        "75+50"
+      ],
+      "note": "Cubing 5."
+    },
+    {
+      "id": "pi-17",
+      "difficulty": "hard",
+      "target": 0.9,
+      "brokenKeys": [
+        "9"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(90\\%\\) as a decimal. Find 3 different ways.",
+      "solutions": [
+        "18/20",
+        "27/30",
+        "36/40"
+      ],
+      "note": "90% is nine tenths."
+    },
+    {
+      "id": "pi-18",
+      "difficulty": "hard",
+      "target": 49,
+      "brokenKeys": [
+        "4",
+        "9"
+      ],
+      "extraKeys": [
+        ".",
+        "(",
+        ")",
+        "^",
+        "√"
+      ],
+      "prompt": "Make \\(7^2\\). Find 3 different ways.",
+      "solutions": [
+        "7^2",
+        "70-21",
+        "7*7"
+      ],
+      "note": "Squaring 7 with its digits broken."
+    }
+  ]
+}

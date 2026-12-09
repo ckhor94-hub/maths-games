@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algebrawl — Boss Board</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;margin:0;padding:clamp(1rem,3vw,2rem);overflow-wrap:anywhere;background:#14101a;color:#ffffff}
+h1{font-size:clamp(1.6rem,4.5vw,2.6rem);overflow-wrap:anywhere;margin:0 0 .3rem;color:#F2D2BD}
+.sub{font-size:clamp(1rem,2.4vw,1.3rem);overflow-wrap:anywhere;color:#cccccc;margin-bottom:1.5rem}
+#app{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:clamp(1rem,2.3vw,1.7rem)}
+th,td{padding:.7rem clamp(.4rem,1.2vw,1rem);overflow-wrap:anywhere;min-width:0;text-align:left;border-bottom:2px solid #3a2f45}
+th{color:#F2D2BD}
+.tick{color:#4ade80;font-weight:800;text-align:center}
+.cross{color:#777777;text-align:center}
+td.boss,th.boss{text-align:center}
+.rank{color:#F2D2BD;font-weight:800}
+.empty{font-size:clamp(1.1rem,3vw,1.6rem);overflow-wrap:anywhere;color:#cccccc}
+.err{color:#fca5a5;font-size:1.2rem}
+</style></head><body>
+<h1>⚔️ Algebrawl — Boss Board</h1>
+<div class="sub" id="sub">Loading…</div>
+<div id="app"><p class="empty">Waiting for students…</p></div>
+<script>
+var DB='https://maths-quiz-game-2fc9f-default-rtdb.asia-southeast1.firebasedatabase.app';
+var session=(new URLSearchParams(location.search).get('session')||'').trim();
+var BOSSES=[{id:'gauss',label:'Boss 1<br>Gauss'},{id:'newton',label:'Boss 2<br>Newton'},{id:'fibonacci',label:'Boss 3<br>Fibonacci'}];
+var NAMES={gauss:'Carl Gauss',newton:'Isaac Newton',fibonacci:'Fibonacci'};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function ago(ts){
+  if(!ts) return '—';
+  var s=Math.max(0,Math.round((Date.now()-ts)/1000));
+  if(s<10) return 'now';
+  if(s<60) return s+'s ago';
+  var m=Math.round(s/60); if(m<60) return m+'m ago';
+  return Math.round(m/60)+'h ago';
+}
+function render(data){
+  var rows=Object.keys(data||{}).map(function(k){return data[k];}).filter(function(r){return r&&r.name;});
+  rows.forEach(function(r){
+    // Ticks are peaks across topics: OR the overall record with every
+    // per-topic snapshot so switching topic can never remove a tick.
+    var d={gauss:false,newton:false,fibonacci:false};
+    BOSSES.forEach(function(b){ if(r.bossesDefeated&&r.bossesDefeated[b.id]) d[b.id]=true; });
+    if(r.bossesByTopic) Object.keys(r.bossesByTopic).forEach(function(k){
+      var t=r.bossesByTopic[k]||{}; BOSSES.forEach(function(b){ if(t[b.id]) d[b.id]=true; });
+    });
+    r._defeated=d;
+    r._count=BOSSES.filter(function(b){return d[b.id];}).length;
+  });
+  rows.sort(function(a,b){return b._count-a._count||(b.updatedAt||0)-(a.updatedAt||0)||String(a.name).localeCompare(String(b.name));});
+  document.getElementById('sub').textContent='Session: '+session+' · '+rows.length+' student'+(rows.length===1?'':'s')+' · updates live';
+  if(!rows.length){document.getElementById('app').innerHTML='<p class="empty">No students yet. Share the student link for session '+esc(session)+' and they will appear here.</p>';return;}
+  var h='<table><thead><tr><th>#</th><th>Name</th>'+BOSSES.map(function(b){return '<th class="boss">'+b.label+'</th>';}).join('')
+    +'<th>Fighting now</th><th>Last active</th></tr></thead><tbody>';
+  rows.forEach(function(r,i){
+    var d=r._defeated||{};
+    h+='<tr><td class="rank">'+(i+1)+'</td><td>'+esc(r.name)+(r._count===3?' 👑':'')+'</td>'
+      +BOSSES.map(function(b){return d[b.id]?'<td class="boss tick">✓</td>':'<td class="boss cross">—</td>';}).join('')
+      +'<td>'+esc(NAMES[r.currentBoss]||'—')+'</td><td>'+ago(r.updatedAt)+'</td></tr>';
+  });
+  document.getElementById('app').innerHTML=h+'</tbody></table>';
+}
+function poll(){
+  if(!/^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(session)){
+    document.getElementById('sub').textContent='Add ?session=<code> to this link, e.g. ?session=7B2';
+    document.getElementById('app').innerHTML='';
+    return;
+  }
+  fetch(DB+'/algebrawl-sessions/'+encodeURIComponent(session)+'.json',{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(render)
+    .catch(function(e){
+      document.getElementById('sub').innerHTML='Session: '+esc(session)+' · <span class="err">connection problem, retrying…</span>';
+    });
+}
+poll(); setInterval(poll,3000);
+</script></body></html>
