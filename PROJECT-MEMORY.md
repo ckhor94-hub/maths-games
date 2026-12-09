@@ -29,7 +29,7 @@
 >    lives in its own folder: `math-rush/`, `playgrounds/`, `algebrawl-quadratics/`,
 >    `lll-algebra/`, `broken-calculators/`, `algebra-3d/`, `maths-quiz-game/`, served
 >    at `https://ckhor94-hub.github.io/maths-games/<game>/`. Each folder has its
->    own `GAME-MEMORY.md`. The old per-game repos are superseded and being deleted.
+>    own `GAME-MEMORY.md`. The old per-game repos (and sinerider) were deleted by Calvin on 2026-12-09.
 >    GitHub Pages serves branch `main`, root, with `.nojekyll`; there is no build
 >    step, so built games are committed as built output. Algebrawl: source in
 >    `algebrawl-quadratics/web/`; the served site is the built output at the folder
@@ -309,7 +309,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   (puzzles solved, solutions, attempts). Live 200s verified; session click-through pending parent/Calvin.
 - Pointer: Broken Calculators root `GAME-MEMORY.md` (see Pointers table)
 
-SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master); its old repo `ckhor94-hub/sinerider` is to be deleted by Calvin.
+SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master); its repo was deleted 2026-12-09.
 
 ### Maths Quiz Game — LIVE (separate Kahoot-style game)
 
