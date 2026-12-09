@@ -59,7 +59,7 @@ var sceneHome = function(p) {
     // Large bold title
     p.fill('#4361ee');
     p.noStroke();
-    p.textFont(myFont);
+    p.textFont("GlacialIndifference"); // native canvas text: p5 0.6 draws the opentype font at the wrong size
     p.textStyle(p.BOLD);
     p.textSize(38);
     p.textAlign(p.CENTER, p.CENTER);

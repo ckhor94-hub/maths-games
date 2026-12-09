@@ -16,7 +16,7 @@ var sceneChallengeHub = function(p) {
     p.fill('#ffffff');
     p.rect(0, 0, p.windowWidth, 56);
     p.fill('#4361ee');
-    p.textFont(myFont);
+    p.textFont("GlacialIndifference"); // native canvas text (p5 0.6 draws the opentype font at the wrong size)
     p.textSize(22);
     p.textAlign(p.CENTER, p.CENTER);
     p.text('Challenge Packs', p.windowWidth / 2, 28);
