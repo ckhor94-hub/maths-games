@@ -6,7 +6,7 @@ Reader: Muse / ChatGPT / Claude with GitHub access. Human owner: Calvin Khor, ma
 
 - Repo: `ckhor94-hub/math-rush`, branch `main`.
 - Teacher page: root `index.html` in `ckhor94-hub/maths-games`, live at https://ckhor94-hub.github.io/maths-games/
-- Data: `prototype/teacher/manifest.json`. The page renders games/topics from this file; embedded fallback copy inside `index.html` is only for fetch failure.
+- Data: root `manifest.json` in `ckhor94-hub/maths-games`. The page renders games/topics from this file; embedded fallback copy inside `index.html` is only for fetch failure.
 - Working original game: everything outside `prototype/`. NEVER modify it.
 - Calvin uses this page: find game + topic, tap Copy link, paste for students. Play demo opens the student link.
 
@@ -46,13 +46,13 @@ Rules:
 ## Procedure: adding a topic or game
 
 1. Add/verify the topic first per `prototype/real/HOW-TO-CHANGE-TOPIC.md` (Math Rush) or that game's own instructions. Get Calvin's approval of questions.
-2. Edit `prototype/teacher/manifest.json`: add/update the custom topic entry. Keep existing entries, including every game's default/original row, unless Calvin said remove.
+2. Edit root `manifest.json`: add/update the custom topic entry. Keep existing entries, including every game's default/original row, unless Calvin said remove.
 3. Also update the embedded `FALLBACK_MANIFEST` in root `index.html` in `ckhor94-hub/maths-games` to match, so fallback never shows stale links.
 4. Validate: JSON parses; every wired entry's template expands to a real URL; slug matches an existing topic file; no duplicate game+topic entries.
-5. Push ONLY `prototype/teacher/manifest.json` and (if fallback changed) root `index.html` in `ckhor94-hub/maths-games` to `ckhor94-hub/math-rush` main. Never touch working game files.
+5. Push ONLY root `manifest.json` and (if fallback changed) root `index.html` to `ckhor94-hub/maths-games` main. Never touch working game files.
 6. Verify live (allow ~1 min Pages deploy, retry; cache ~10 min, hard-reload or `?v=<n>`):
    - `GET https://ckhor94-hub.github.io/maths-games/` → 200, new topic row visible with Play demo + Copy link.
-   - `GET .../prototype/teacher/manifest.json` → 200, new entry present.
+   - `GET https://ckhor94-hub.github.io/maths-games/manifest.json` → 200, new entry present.
    - Open the student link from the row; confirm correct topic title (not a fallback), Start works.
    - Confirm original game still loads: `https://ckhor94-hub.github.io/math-rush/`
 7. Return to Calvin: teacher link https://ckhor94-hub.github.io/maths-games/ and the direct student link(s).

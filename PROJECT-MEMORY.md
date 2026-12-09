@@ -27,7 +27,7 @@
 > 6. **Master home (relocated 2026-12-09):** this file and the teacher page
 >    live in the top-level repo `ckhor94-hub/maths-games` (root), above all
 >    game repos — not inside any single game. Old location
->    `math-rush/prototype/teacher/` is a redirect stub only. Note: Claude's
+>    old teacher/master copies in math-rush were removed. Note: Claude's
 >    GitHub App only sees selected repos (maths-quiz-game +
 >    algebrawl-quadratics at last check) until Calvin adds the rest in
 >    GitHub Settings → Applications → Claude; this file is public/live at
