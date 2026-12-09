@@ -1,8 +1,0 @@
-# Forks: keep your own Firebase config.js out of Git.
-# This repo (ckhor94-hub/maths-games/maths-quiz-game) commits its config.js on purpose so
-# GitHub Pages works; this line has no effect on a file already committed. See README.
-config.js
-
-# OS/editor cruft
-.DS_Store
-Thumbs.db
