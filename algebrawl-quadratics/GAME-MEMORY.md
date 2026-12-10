@@ -119,8 +119,7 @@ Full schema is in the merged topic guide below. Essentials:
   2026-12-09 in both prototype and original (English-only proofread too).
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.
-- Firebase test-mode rules expire 7 January 2027 and must be tightened before
-  then, or session tracking (and the quiz game) stops working.
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401.
 
 ---
 
@@ -170,7 +169,7 @@ Questions play in file order within the chosen difficulty band (auto interleaves
 - With a session, `web/public/prototype/session-tracker-v2.js` (loaded by prototype `index.html`, separate from the built game bundle — do not patch the minified bundle for this) asks the student for a name once (stored in localStorage per session), then writes live state via Firebase Realtime Database REST to Calvin's existing maths-quiz-game project under `algebrawl-sessions/<code>/<studentId>`: `{name,currentBoss,bossesDefeated:{gauss,newton,fibonacci},bossesByTopic,defeatedCount,topic,updatedAt}`. Boss defeats are detected from the victory modal/champion screen, Enemy HP 0, and the game's `algebrawl_save_data` (only saves written after the session started, so old defeats are not credited). Heartbeat every 30s for last-active.
 - Teacher board: `web/public/prototype/board/index.html`, live at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code> — polls Firebase every 3s, big table ranked by bosses defeated: name, Boss 1 Gauss / Boss 2 Newton / Boss 3 Fibonacci ticks, fighting now, last active.
 - Teacher index (`ckhor94-hub/maths-games` root) has a session-code box: typed code is appended to every copied student link, Algebrawl rows gain a Teacher board button with the code, code persists in teacher-page localStorage.
-- Caveats: names go to Firebase (nicknames/first names safer, check school policy); state is sent from the student browser so it can be faked — fun only, not grades; Firebase test-mode rules expire 7 January 2027 and must be tightened before then or tracking (and the quiz game) stops. If tracker JS changes, rename the file (cache-bust) and update prototype `index.html`.
+- Caveats: names go to Firebase (nicknames/first names safer, check school policy); state is sent from the student browser so it can be faked — fun only, not grades; Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. If tracker JS changes, rename the file (cache-bust) and update prototype `index.html`.
 
 ## Boss dialogue must not clip (2026-12-09)
 Boss response bubble (explanation + dialogue) is inline-styled `maxWidth:min(460px,92vw)`, `maxHeight:40vh`, `overflowY:auto`, `zIndex:40` so the question panel cannot cover it; intro and victory/defeat dialogue are likewise capped/scrollable. Tailwind CSS is prebuilt — new arbitrary classes will not exist, use inline styles for new layout values. Browser-check a long correct-answer explanation at laptop height.

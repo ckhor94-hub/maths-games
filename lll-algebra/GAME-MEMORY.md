@@ -87,8 +87,7 @@ answer leak. Independently recompute every level before showing Calvin.
   be faked — fun only, not grades.
 - Teacher board: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=<code>
   (ranked live table, polls every 3s).
-- Firebase test-mode rules expire 7 January 2027 and must be tightened before
-  then or tracking stops. Never reproduce Firebase credential/config values
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401. Never reproduce Firebase credential/config values
   in chat or docs.
 
 ## Calvin's rules that bite here
@@ -117,7 +116,6 @@ answer leak. Independently recompute every level before showing Calvin.
 - Known fragility: the loader patches the original by exact string anchors;
   a future original update changing those lines makes the prototype show its
   error banner until anchors are updated (original unaffected).
-- Firebase rules expiry 7 January 2027 (see above).
 
 ## Pointers
 
@@ -219,7 +217,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Student link may carry `&session=<code>` (teacher page session box adds it automatically). With a session, `prototype/session-tracker-v4.js` asks the student's name once, then writes levels solved (total custom-topic levels cleared in the save — baseline subtraction was removed 2026-12-09 because it reported 0 when clearing a level already in the save on replay/rejoin; solve events via the complete overlay are also counted, and sends are delayed after a correct move so the engine's save is read), correct moves, answered moves and topic to Firebase Realtime Database (maths-quiz-game project) under `game-sessions/lll-algebra/<code>/<studentId>` via REST, heartbeat every 30s. No session = nothing sent, game unchanged. Totals accumulate across topics (v4): each topic keeps its own persisted entry (`lll_algebra_session_topics_<session>`), legacy v3 per-topic/difficulty counts are recovered, peaks never go backwards, and the payload carries a per-topic `topics` breakdown the board renders. Switching topic or reloading must never wipe another topic's numbers.
 - Teacher board: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=<code> — ranked live table (total levels solved, correct/answered moves, accuracy, per-topic breakdown with plain topic names, last active), polls every 3s.
 - Tracker reads the prototype save (`lll_algebra_proto_<slug>_progress`, `levelProgress` keys with the `custom-<slug>-` prefix) and counts taps on `#choicesGrid .choice-btn` (`data-correct="1"` = correct move). If save keys, level id prefix or choice-button markup change, update the tracker (new cache-busted filename + script tag in `prototype/index.html`).
-- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase test-mode rules expire 7 January 2027; tighten before then or tracking stops. Do not reproduce Firebase apiKey/config values in chat or docs; read them from the quiz game's committed `config.js` if needed (the tracker needs only the database URL, like the other games' trackers).
+- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Do not reproduce Firebase apiKey/config values in chat or docs; read them from the quiz game's committed `config.js` if needed (the tracker needs only the database URL, like the other games' trackers).
 
 ## Honest limits
 

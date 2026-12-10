@@ -68,8 +68,7 @@
 - Teacher board: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=<code>
   — score (correct), answered, best streak and topic, with peaks kept so replaying or
   switching topic never lowers totals.
-- Firebase test-mode rules expire **7 January 2027** and must be tightened before then
-  or tracking stops. Never copy Firebase apiKey/config values into docs or chat.
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401. Never copy Firebase apiKey/config values into docs or chat.
 
 ## Cache, verification, known issues
 
@@ -203,7 +202,7 @@ GitHub Pages/browsers may cache ~10 minutes. If live page shows old topic/text, 
 - Student link may carry `&session=<code>` (teacher page session box adds it automatically). With a session, `prototype/real/session-tracker-v1.js` asks the student's name once, then writes live score (correct), answered and best streak to Firebase Realtime Database (maths-quiz-game project) under `game-sessions/math-rush/<code>/<studentId>` via REST. No session = nothing sent, game unchanged.
 - Teacher board: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=<code> — ranked live table (score, answered, best streak, topic, last active), polls every 3s.
 - Tracker reads HUD `#score`/`#solved`/`#streak` and keeps peaks, so replaying never lowers board numbers. If HUD ids change, update the tracker (new cache-busted filename, e.g. `session-tracker-v2.js`, and the script tag in `prototype/real/index.html`).
-- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase test-mode rules expire 7 January 2027; tighten before then or tracking stops.
+- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`.
 
 ### Clipping audit (9 Dec 2026)
 

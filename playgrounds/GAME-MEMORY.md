@@ -74,8 +74,7 @@
 - Teacher board: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=<code>
   — session XP, missions done and badges, accumulated across every topic opened in the
   session (pre-session progress excluded), with a per-topic XP/missions breakdown.
-- Firebase test-mode rules expire **7 January 2027** and must be tightened before then
-  or tracking stops. Never copy Firebase apiKey/config values into docs or chat.
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401. Never copy Firebase apiKey/config values into docs or chat.
 
 ## Cache, verification, known issues
 
@@ -140,7 +139,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Student link may carry `&session=<code>` (teacher page session box adds it automatically). With a session, `prototype/session-tracker-v2.js` asks the student's name once, then writes live session XP, missions done and badges to Firebase Realtime Database (maths-quiz-game project) under `game-sessions/playgrounds/<code>/<studentId>` via REST. No session = nothing sent, game unchanged.
 - Teacher board: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=<code> — ranked live table (XP, missions done, badges, topic, last active), polls every 3s.
 - Tracker reads the prototype progress save (`playgrounds-proto-<slug>-<difficulty>-v1`) and subtracts a baseline taken when the session first loads, so progress from before the session is not credited. If the save key/format changes, update the tracker (new cache-busted filename, e.g. `session-tracker-v3.js`, and the script tag in `prototype/index.html`).
-- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase test-mode rules expire 7 January 2027; tighten before then or tracking stops.
+- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`.
 
 ### Clipping audit (9 Dec 2026)
 

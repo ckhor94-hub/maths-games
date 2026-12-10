@@ -91,8 +91,7 @@ decimals). Validate every puzzle in node before showing Calvin.
   comes from the student browser and can be faked — fun only, not grades.
 - Teacher board: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code>
   (ranked live table, polls every 3s).
-- Firebase test-mode rules expire 7 January 2027 and must be tightened before
-  then or tracking stops. Never reproduce Firebase credential/config values
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401. Never reproduce Firebase credential/config values
   in chat or docs.
 
 ## Calvin's rules that bite here
@@ -119,7 +118,6 @@ decimals). Validate every puzzle in node before showing Calvin.
   progress, attempts counted on pointerdown, target wrap, per-topic board
   peaks) passed live-browser re-test.
 - Sample packs `fractions` / `percentages-indices` awaiting Calvin's approval.
-- Firebase rules expiry 7 January 2027 (see above).
 
 ## Pointers
 
@@ -190,7 +188,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Student link may carry `&session=<code>` (teacher page session box adds it automatically). Only then does `prototype/session-tracker-v3.js` ask the student's name (once per session code) and write live metrics to Firebase Realtime Database (maths-quiz-game project) under `game-sessions/broken-calculators/<code>/<studentId>` via REST. No session = no name prompt, nothing sent, game unchanged.
 - Metrics: `puzzlesSolved` (puzzles completed with 3 stars this visit), `solutionsFound` (total stars), `attempts` (presses of the `=` key on custom puzzles), `currentPuzzle`/`totalPuzzles`, `topic`, `difficulty`. The loader exposes them as `window.__bcProtoState`; if that shape changes, update the tracker (new cache-busted filename + script tag).
 - Teacher board: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code> — ranked live table (puzzles solved, solutions, attempts, on puzzle, topic, last active), polls every 3s.
-- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase test-mode rules expire 7 January 2027; tighten before then or tracking stops. Do not reproduce Firebase apiKey/config values in chat or docs; REST needs only the database URL already in the tracker/board.
+- Names go to Firebase: nicknames/first names safer. State comes from the student browser and can be faked — fun only, not grades. Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Do not reproduce Firebase apiKey/config values in chat or docs; REST needs only the database URL already in the tracker/board.
 
 ## Existing packs (samples, awaiting Calvin's approval)
 

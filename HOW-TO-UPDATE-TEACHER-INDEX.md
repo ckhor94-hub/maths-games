@@ -74,7 +74,7 @@ Rules:
 
 ## Session code box + teacher boards
 - Teacher page has a session-code input in the compact top bar (explanation behind the "?" toggle). When a valid code (letters/numbers/`-`/`_`) is typed, every Copy link student URL automatically gets `&session=<code>` appended (other games ignore it), custom-topic cards for Algebrawl, Math Rush, Playgrounds, LLL Algebra and Broken Calculators show a **Board** icon button linking to that game's board with the code included (Algebrawl: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code>; Math Rush: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=<code>; Playgrounds: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=<code>; LLL Algebra: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=<code>; Broken Calculators: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code>). Default/original cards have no board (no tracker), and the code persists in teacher-page localStorage (`teacher_session_code`). Blank code = normal links, no tracking, no board button.
-- Do not remove this when updating the manifest/fallback. Board/tracker details: each game's HOW-TO-CHANGE-TOPIC.md (Live session tracking section). Firebase test-mode rules expire 7 January 2027.
+- Do not remove this when updating the manifest/fallback. Board/tracker details: each game's HOW-TO-CHANGE-TOPIC.md (Live session tracking section). Firebase rules tightened 2026-12-10 (see PROJECT-MEMORY.md); a new game's tracker path needs a new rule.
 
 ## Plain teacher wording (9 Dec 2026)
 

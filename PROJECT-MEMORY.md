@@ -174,9 +174,8 @@ for "last active".
   `401 Permission denied` for every session/quiz path that morning; Calvin
   restored the rules in the Firebase console later on 2026-12-09 and boards
   read/write again (verified). LLL/Broken Calculators trackers still surface
-  a 401 in the student badge/board if rules break again. Rules must still be
-  tightened properly before the 7 January 2027 expiry (below) — restored
-  permissive rules are not a permanent fix; nicknames only.
+  a 401 in the student badge/board if rules break again. Rules were
+  tightened on 2026-12-10 (below); nicknames only.
 - **2026-12-09 LLL tracker fix:** levels solved stayed 0 after clearing a
   custom level (correct moves updated) because the tracker subtracted a
   session baseline — clearing a level already in the save (replay/rejoin)
@@ -188,13 +187,22 @@ for "last active".
   Play/puzzle start did nothing. Prototype `index.html` now polyfills
   `touchStarted` after loading p5 (originals untouched), cache-busted
   `app-proto2.js` / `session-tracker-v2.js`. See that game's MD.
-- **Firebase test-mode rules expire 7 January 2027, 4:58pm Perth.** They must be
-  tightened before then or session tracking **and** the quiz game stop (with a
-  visible error in the quiz game). Until then anyone with the database URL can
-  read/write/delete — no real student data beyond nicknames, trainer PIN is not
-  strong authentication. Also still to check: Google API key restrictions
-  (HTTP referrer `ckhor94-hub.github.io/*`) and Firebase Analytics/measurement ID.
-  Check-in set for Monday 4 January 2027.
+- **Firebase rules tightened 2026-12-10 (no expiry now).** Live rules are in the
+  Firebase console (source of truth); copy in repo-root `firebase-rules.json`.
+  Root and list reads are denied; each path is open only at its own code
+  (`quiz/<4 digits>`, `trainers/<pin>`, `algebrawl-sessions/<code>`,
+  `game-sessions/<game>/<code>`). Tracker records need `name` (max 40 chars) and
+  `updatedAt`; session code max 40 chars, studentId 2-40. Quiz joins, answers and
+  poll votes are write-once; answer points must be <= `settings.basePoints`.
+  **A new game or new database path needs a matching rule (console and
+  `firebase-rules.json`), or its writes get `401 Permission denied`.** Deleting a
+  whole session code, or quiz participants/responses, over REST is blocked: clean
+  up in the Firebase console. Tested 2026-12-10: 50/50 live REST checks, every
+  saved record replayed OK, real data unchanged. Rollback: republish the old
+  test-mode rules in the console (they would expire 7 January 2027). Still open:
+  Google API key restriction (HTTP referrer `ckhor94-hub.github.io/*`) and the
+  Analytics/measurement ID check. Optional next step: Anonymous Auth + App Check
+  (stops anyone with a quiz code overwriting a live quiz).
 
 ## Games — status and links
 
@@ -330,7 +338,7 @@ SineRider removed at Calvin's request 2026-12-09 (off teacher page + this master
   (whole quiz or several). `mcq`: 2–4 options, 0-based `correctIndex`;
   `fib`: `acceptedAnswers`. AI can generate the file; Calvin need not type questions.
 - Host answered-count/leaderboard delay bug fixed and verified live 2026-12-08.
-- Firebase rules expiry / API key / Analytics warnings above apply here too.
+- Firebase rules tightened 2026-12-10 (see session tracking section); API key / Analytics checks still open.
   Client-side scoring means correct answers are readable by participants —
   friendly classroom use only, nicknames only.
 
@@ -373,8 +381,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
    is a false positive. Please re-review and remove it." AI cannot submit this.
    Email draft with these steps was prepared 2026-12-08 and was still unsent;
    do not send/report without Calvin's yes.
-3. **Firebase rules expire 7 January 2027 4:58pm Perth** — tighten before then
-   (check-in 4 January 2027); also check API key restrictions + Analytics.
+3. **Firebase rules tightened 2026-12-10** (done, no expiry). Still to check: API key
+   restrictions + Analytics.
 4. **LLL Algebra and Broken Calculators prototypes** done 2026-12-09 (see above); gameplay/session browser tests pending parent/Calvin.
 5. **Sample topics awaiting Calvin approval:** Math Rush percentages/fractions,
    Algebrawl quadratics/linear-equations/percentages, Playgrounds
@@ -480,7 +488,7 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
     - Algebrawl percentages: the `latex` field is what the game shows, so it now carries the
       full wording (e.g. the jacket question) in both topic JSON copies.
     - Manifest: Algebra 3D link no longer has `?lang=en`.
-    - NOT fixed: Firebase rules (open database; tightening needs a design change, see item 3);
+    - NOT fixed: Firebase rules at that time (tightened later, 2026-12-10, see item 3);
       Algebra 3D explainer card overlaps the 3D scene on small screens (needs a source rebuild).
     - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
       on the select screen can start with another boss.

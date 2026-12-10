@@ -68,8 +68,7 @@ the exact envelope):
   file by name only. Protection comes from Firebase Security Rules.
 - Scoring is client-side and answers are readable from the student browser, so
   results can be faked — friendly classroom use only, not grades.
-- Firebase test-mode rules expire **7 January 2027** and must be tightened
-  before then, or the quiz (and the other games' tracking) stops working.
+- Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Quiz paths: `trainers/<pin>`, `quiz/<4-digit code>` (needs `phase` + `settings`), `participants`, `responses`, `pollSessions`, `pollParticipants`, `pollVotes`. Joins, answers and votes are write-once; points <= `settings.basePoints`. A new database path needs a new rule or it gets 401.
 
 ## Rules that apply across Calvin's maths games
 
@@ -96,7 +95,6 @@ the exact envelope):
 ## Status and known issues (2026-12-09)
 
 - Settings dropdown labels fixed to show in full on 2026-12-09.
-- Firebase rules tightening needed before 7 January 2027 (see above).
 - Client-side scoring / readable answers: known limitation, friendly use only.
 
 ## Merged README detail (features, architecture, security)
@@ -144,8 +142,8 @@ remains the full guide.
 - Low-stakes classroom use, not a hardened public platform. The trainer PIN
   is a shared secret, not a real login: anyone who learns it can view/edit
   saved quizzes. Never publish the PIN or reuse a sensitive password as it.
-- Firebase test-mode rules allow anyone with the database URL to read/write,
-  and expire (current rules expire 7 January 2027) — tighten them before then.
+- Firebase rules were tightened 2026-12-10 (see above). Anyone with a quiz code can
+  still overwrite that live quiz, and answers are readable in the browser.
 - "One vote per participant" / no re-answering are enforced by the app UI, not
   server-side rules; a determined participant could bypass them. Friendly
   audience only.

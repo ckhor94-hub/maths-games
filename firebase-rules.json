@@ -1,0 +1,117 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "trainers": {
+      "$pin": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$pin.length >= 1 && $pin.length <= 100",
+        "quizzes": {},
+        "polls": {},
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "quiz": {
+      "$code": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$code.matches(/^[0-9]{4}$/) && newData.hasChildren(['phase', 'settings'])"
+      }
+    },
+    "pollSessions": {
+      "$code": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$code.matches(/^[0-9]{4}$/)"
+      }
+    },
+    "participants": {
+      "$code": {
+        ".read": true,
+        "$pid": {
+          ".write": "!data.exists() && root.child('quiz/' + $code).exists()",
+          ".validate": "newData.hasChildren(['name', 'joinedAt']) && newData.child('name').isString() && newData.child('name').val().length >= 1 && newData.child('name').val().length <= 40 && newData.child('joinedAt').isNumber()"
+        }
+      }
+    },
+    "pollParticipants": {
+      "$code": {
+        ".read": true,
+        "$pid": {
+          ".write": "!data.exists() && root.child('pollSessions/' + $code).exists()",
+          ".validate": "newData.hasChildren(['name', 'joinedAt']) && newData.child('name').isString() && newData.child('name').val().length >= 1 && newData.child('name').val().length <= 40 && newData.child('joinedAt').isNumber()"
+        }
+      }
+    },
+    "responses": {
+      "$code": {
+        ".read": true,
+        "$idx": {
+          "$pid": {
+            ".write": "!data.exists() && root.child('participants/' + $code + '/' + $pid).exists()",
+            ".validate": "newData.hasChildren(['isCorrect', 'points']) && newData.child('isCorrect').isBoolean() && newData.child('points').isNumber() && newData.child('points').val() >= 0 && newData.child('points').val() <= root.child('quiz/' + $code + '/settings/basePoints').val()"
+          }
+        }
+      }
+    },
+    "pollVotes": {
+      "$code": {
+        ".read": true,
+        "$pid": {
+          ".write": "!data.exists() && root.child('pollParticipants/' + $code + '/' + $pid).exists()",
+          ".validate": "newData.hasChildren(['optionIndex']) && newData.child('optionIndex').isNumber()"
+        }
+      }
+    },
+    "algebrawl-sessions": {
+      "$session": {
+        ".read": "$session.length >= 1 && $session.length <= 40",
+        "$sid": {
+          ".write": "$session.length >= 1 && $session.length <= 40 && $sid.length >= 2 && $sid.length <= 40",
+          ".validate": "newData.hasChildren(['name', 'updatedAt']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+        }
+      }
+    },
+    "game-sessions": {
+      "math-rush": {
+        "$session": {
+          ".read": "$session.length >= 1 && $session.length <= 40",
+          "$sid": {
+            ".write": "$session.length >= 1 && $session.length <= 40 && $sid.length >= 2 && $sid.length <= 40",
+            ".validate": "newData.hasChildren(['name', 'updatedAt']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+          }
+        }
+      },
+      "playgrounds": {
+        "$session": {
+          ".read": "$session.length >= 1 && $session.length <= 40",
+          "$sid": {
+            ".write": "$session.length >= 1 && $session.length <= 40 && $sid.length >= 2 && $sid.length <= 40",
+            ".validate": "newData.hasChildren(['name', 'updatedAt']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+          }
+        }
+      },
+      "lll-algebra": {
+        "$session": {
+          ".read": "$session.length >= 1 && $session.length <= 40",
+          "$sid": {
+            ".write": "$session.length >= 1 && $session.length <= 40 && $sid.length >= 2 && $sid.length <= 40",
+            ".validate": "newData.hasChildren(['name', 'updatedAt']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+          }
+        }
+      },
+      "broken-calculators": {
+        "$session": {
+          ".read": "$session.length >= 1 && $session.length <= 40",
+          "$sid": {
+            ".write": "$session.length >= 1 && $session.length <= 40 && $sid.length >= 2 && $sid.length <= 40",
+            ".validate": "newData.hasChildren(['name', 'updatedAt']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+          }
+        }
+      }
+    }
+  }
+}
