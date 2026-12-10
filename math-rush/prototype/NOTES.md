@@ -28,7 +28,7 @@ Good candidate for generic topic files via a prototype loader page.
 ## Local prototype built 8 Dec 2026
 - `games/math-rush/index.html` — standalone timed-rush page loading the
   percentages-year7 topic (embedded fallback copy), params
-  ?game=math-rush&topic=percentages-year7&difficulty=auto|easy|medium|hard,
+  ?game=math-rush&topic=percentages-year7&difficulty=general|extension (legacy auto/easy/medium/hard still accepted),
   per-question timer from estimatedSeconds, score + speed/streak bonuses,
   immediate feedback with explanation, end screen, explicit white/dark
   colours, Start/Play works in-page (no navigation).

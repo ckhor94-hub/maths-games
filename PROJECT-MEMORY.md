@@ -278,7 +278,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   **Original + prototype English-only since 2026-12-09:** Japanese removed,
   EN/JA selector removed, stored `lll_lang` forced `en`, zero Japanese
   characters in repo text; mechanics unchanged.
-- Topics (18 levels each, 6/6/6, sample-awaiting-teacher-approval):
+- Topics (18 levels each, relabelled 12 general / 6 extension on 10 Dec 2026; new topics aim for about 12 + 12; sample-awaiting-teacher-approval):
   `linear-equations`, `expanding-brackets`. Native step-by-step pick-right-move
   format, native stacked fractions `{top}/{bottom}` (no KaTeX — would break
   pixel font), no typed answers (engine is move-choice only), English only.
@@ -300,7 +300,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   topic+difficulty, attempts counted on pointerdown, board per-topic
   totals+breakdown). **Original checked 2026-12-09: already English-only,
   no language selector**, no original files touched.
-- Packs (18 puzzles each, 6/6/6, sample-awaiting-teacher-approval):
+- Packs (18 puzzles each, relabelled 12 general / 6 extension on 10 Dec 2026; new packs aim for about 12 + 12; sample-awaiting-teacher-approval):
   `fractions`, `percentages-indices`. Target + broken/extra keys, original
   3-different-solutions rule; MC does not fit. KaTeX stacked-fraction prompts.
   Single-band links have only 6 puzzles; `auto` is the 15+ min classroom link.

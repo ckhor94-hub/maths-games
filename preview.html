@@ -61,9 +61,10 @@ function itemHtml(it,kind){
       h+='<div class="answer">Solutions: <b>'+it.solutions.map(esc).join('</b>, <b>')+'</b></div>';
     if(it.note) h+='<p class="explain">'+esc(it.note)+'</p>';
   }else{
-    if(Array.isArray(it.options)&&it.options.length){
+    if(it.type!=='typed'&&Array.isArray(it.options)&&it.options.length){
+      const asMath=!!it.latex;
       h+='<ol class="opts" type="A">'+it.options.map((o,i)=>
-        '<li class="'+(i===it.correctIndex?'correct':'')+'">'+esc(o)+(i===it.correctIndex?' ✓':'')+'</li>').join('')+'</ol>';
+        '<li class="'+(i===it.correctIndex?'correct':'')+'">'+(asMath?'\\('+esc(o)+'\\)':esc(o))+(i===it.correctIndex?' ✓':'')+'</li>').join('')+'</ol>';
     }
     const acc=it.acceptedAnswers||(it.answer!==undefined?[it.answer]:null);
     if(acc&&acc.length) h+='<div class="answer">Accepted answer'+(acc.length>1?'s':'')+': <b>'+acc.map(esc).join('</b>, <b>')+'</b></div>';
@@ -104,7 +105,7 @@ async function load(){
   document.getElementById('app').innerHTML=h;
   if(window.renderMathInElement){
     renderMathInElement(document.getElementById('app'),{
-      delimiters:[{left:'\\(',right:'\\)',display:false},{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],
+      delimiters:[{left:'\\(',right:'\\)',display:false},{left:'$$',right:'$$',display:true}],
       throwOnError:false
     });
   }

@@ -18,6 +18,7 @@ main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:col
 .chip{min-height:44px;padding:0 16px;border-radius:20px;border:1px solid #B4B2A9;background:#fff;color:#1A1A1A;font-size:14px}
 .chip[aria-pressed="true"]{border-color:#0F6E56;background:#0F6E56;color:#fff;font-weight:500}
 #search{width:100%;height:44px;border:1px solid #B4B2A9;border-radius:10px;padding:0 14px;font-size:15px;font-family:inherit;background:#fff}
+.strand+.strand{margin-top:16px}
 .strand h2{margin:0 0 8px;font-size:12px;font-weight:500;color:#5F5E5A;letter-spacing:.04em;text-transform:uppercase}
 .topic{height:44px;padding:0 14px;border-radius:10px;border:1px solid #D3D1C7;background:#fff;color:#1A1A1A;font-size:14px}
 .topic[aria-pressed="true"]{border:2px solid #0F6E56;background:#E1F5EE;color:#085041;font-weight:600}
@@ -475,7 +476,7 @@ function visibleGroups(){
     if(state.year!=='all' && String(g.yearLevel)!==state.year) return false;
     if(state.search && !g.title.toLowerCase().includes(state.search)) return false;
     return true;
-  });
+  }).sort((a,b)=>a.title.localeCompare(b.title));
 }
 function render(){
   const entries=CURRENT_MANIFEST.entries||[];
@@ -487,9 +488,10 @@ function render(){
   document.querySelectorAll('[data-year]').forEach(b=>b.addEventListener('click',()=>{state.year=b.dataset.year;const vis=visibleGroups().filter(g=>g.slug!=='original');if(state.topic!=='original'&&!vis.some(g=>g.slug===state.topic)&&vis.length)state.topic=vis[0].slug;saveState();render();}));
 
   const vis=visibleGroups();
-  if(!vis.some(g=>g.slug===state.topic) && vis.length && !state.search){
-    // Keep the chosen topic if it exists at all; otherwise pick the first visible.
-    if(!topicGroups()[state.topic]) state.topic=vis[0].slug;
+  if(!vis.some(g=>g.slug===state.topic) && vis.length){
+    // While searching, jump to the first match so the cards follow the topic list.
+    // Otherwise keep the chosen topic if it exists at all, else pick the first visible.
+    if(state.search || !topicGroups()[state.topic]) state.topic=vis[0].slug;
   }
   let th='';
   STRANDS.forEach(strand=>{
