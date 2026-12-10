@@ -8,3 +8,5 @@ https://ckhor94-hub.github.io/maths-games/lll-algebra/GAME-MEMORY.md
 
 This stub stays only so old links to `prototype/HOW-TO-CHANGE-TOPIC.md`
 still land somewhere useful. Do not add topic instructions here.
+
+Difficulty (10 Dec 2026): only `general` and `extension` bands — about 12 General and 12 Extension questions/levels/puzzles per new topic. Legacy `auto`/`easy`/`medium` links map to general, `hard` to extension.

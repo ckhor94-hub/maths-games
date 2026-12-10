@@ -48,15 +48,15 @@ Packs. Original: https://ckhor94-hub.github.io/maths-games/broken-calculators/
 
 - One link, no menus/choices for students; it skips the hub straight to
   puzzle 1 of the pack:
-  `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=<slug>&difficulty=auto|easy|medium|hard`
+  `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=<slug>&difficulty=general|extension`
   plus optional `&session=<code>` only for live tracking.
-- `auto` = all 18 puzzles easy → medium → hard (15+ minute activity); a
+- `general` = the 12 general puzzles; `extension` = the 6 extension puzzles; a
   single-band link is only that band's 6 puzzles, so warn Calvin it is
   shorter than 15 minutes.
-- Example: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=auto
+- Example: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
 - Custom packs (samples, awaiting Calvin's approval — status
   `sample-awaiting-teacher-approval`): `fractions` and
-  `percentages-indices`, each 18 puzzles, 6/6/6 easy/medium/hard.
+  `percentages-indices`, each 18 puzzles, 12 general / 6 extension after relabelling.
 
 ## Puzzle schema — summary
 
@@ -152,7 +152,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Prototype lives in `prototype/` at repo root, served at https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/
 - FULL-FEATURE prototype (built 9 Dec 2026): `prototype/index.html` mirrors the original `index.html` but with `<base href="../">`, so the ORIGINAL engine loads untouched from `../` — `libraries/p5.js`, every `scene*.js`, `game.js`, `css/style.css`, fonts in `assets/`. Nothing is reimplemented or dropped: home hub, tutorial, 36 levels, scientific calculator, teacher warm-up, and the built-in Challenge Packs (fractions/decimals, negatives/BODMAS, indices/roots) all work. Without `?topic=` the prototype page is the original game.
 - Multiple-choice does not fit this game. Custom topics are **puzzle packs**: target number + broken keys + extra keys, played on the original calculator scene. Each puzzle needs **3 different expressions** using only working keys (the original 3-star rule) to advance.
-- Student link skips the hub straight to puzzle 1 of the pack: `?topic=<slug>&difficulty=auto|easy|medium|hard` (+ `&session=<code>` only for live tracking). `auto` = all puzzles easy→medium→hard; a band link contains only that band's puzzles (currently 6, so a band link is shorter than 15 minutes — say so). Back from a puzzle goes to the pack grid, which has an "Original game" button back to the untouched hub.
+- Student link skips the hub straight to puzzle 1 of the pack: `?topic=<slug>&difficulty=general|extension` (+ `&session=<code>` only for live tracking). A link contains only that band's puzzles (samples: 12 general / 6 extension, so an extension link is shorter — say so). Back from a puzzle goes to the pack grid, which has an "Original game" button back to the untouched hub.
 - How it hooks in: `prototype/app-proto4.js` fetches `prototype/topics/<slug>.json` and drives the original `calcScreen` exactly like the built-in `startChallengeLevel()` in `game.js` (`brokenKeys`, `target`, `extraKeys`, `levelLabel`, `storageKey`, `backTarget`, `onComplete`, then `makeCalcButtons()` + `makeBrokenKeys()`). Progress persists per topic+difficulty in localStorage `proto_bc_progress_<slug>_<difficulty>` (peak stars, solved ids, found expressions, attempts, position; legacy `proto_bc_<slug>_<difficulty>_<puzzleId>` solved keys still honoured), so reload resumes the first unsolved puzzle with stars/attempts intact. A prompt banner (KaTeX) is inserted above the calculator display; it hides outside custom puzzles.
 - NEVER edit working original files (root `*.js`, `index.html`, `css/`, `assets/`, `libraries/`) for a topic change. Topic changes touch only `prototype/topics/<slug>.json` (plus teacher manifest/master memory, per master file — unless Calvin/the task says not to). Engine changes touch only `prototype/index.html` / a NEW cache-busted `prototype/app-protoN.js`, and must keep every original feature above.
 - Honest limits: the calculator target is always shown as a plain decimal/integer (original topbar), so fraction/percentage prompts also reveal the decimal target; solutions are checked by the original `eval(expr) == target`, so every verified solution must equal the target **exactly** in JS floating point (prefer dyadic decimals like 0.125, 2.75; test `1/25 === 0.04` style cases in node); duplicate expressions don't count toward the 3 stars (original rule); there is no `%` key, so percentages are made as decimals.
@@ -160,12 +160,12 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 ## Add a topic (puzzle pack)
 
 1. Slug: lowercase kebab-case, e.g. `fractions`, `percentages-indices`, `negatives-year8`. File: `prototype/topics/<slug>.json`. Slug in file must match file name.
-2. Schema: `{slug,title,yearLevel,subject,strand,games:["broken-calculators"],difficultyBands:["easy","medium","hard"],difficultyMode:"pick-or-ramp",estimatedMinutes,status,description,howItWorks,puzzles:[...]}`.
-3. Puzzle: `{id,difficulty:"easy|medium|hard",target:number,brokenKeys:[keys],extraKeys:[keys],prompt,solutions:[3 strings],note}`.
+2. Schema: `{slug,title,yearLevel,subject,strand,games:["broken-calculators"],difficultyBands:["general","extension"],difficultyMode:"pick-one-band",estimatedMinutes,status,description,howItWorks,puzzles:[...]}`.
+3. Puzzle: `{id,difficulty:"general|extension",target:number,brokenKeys:[keys],extraKeys:[keys],prompt,solutions:[3 strings],note}`.
    - Base keys always present: digits `0`–`9`, `+ - * /`, plus `CE` and `=` (never breakable). `extraKeys` may add any of `. ( ) ± ^ √` (the original `EXTRA_KEY_DEFS`); anything else is ignored by the engine. `brokenKeys` lists keys (base or extra) that are disabled for that puzzle.
    - `solutions`: exactly 3 **verified** expressions, distinct, using only allowed keys (base + extra − broken). Write them with canonical keys: `*` and `/` (not × ÷), `^` for power, `√(81)` for square root. They are proof the puzzle is solvable 3 ways — they are never shown to students.
    - `prompt`: what to make, e.g. `"Make \\(\\frac{3}{4}\\). Find 3 different ways."` (see KaTeX rules below). `note`: one line on the maths idea (AI/teacher facing, not shown in game).
-4. At least 15 puzzles, balanced bands (samples: 18 = 6/6/6). Difficulty should come from the maths (fraction/percentage/index idea) and the broken keys, not just bigger numbers.
+4. About 12 general + 12 extension puzzles for new topics. Difficulty should come from the maths (fraction/percentage/index idea) and the broken keys, not just bigger numbers.
 5. Validate before showing Calvin (all must pass):
    - JSON parses; ids unique; bands balanced; every `brokenKeys`/`extraKeys` entry is a real key.
    - For every puzzle: 3 distinct solutions, every character an allowed key, and in node `eval(solution.replace(/√/g,'Math.sqrt').replace(/\^/g,'**')) === target` exactly (no tolerance — the game uses `==`).
@@ -174,7 +174,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 7. Push only `prototype/` files (snapshot push, UTF-8 only). Verify live (allow Pages deploy lag): prototype page, topic JSON and board return 200; student link opens straight on puzzle 1 of the pack (not the hub, not another pack); banner shows the prompt with stacked fractions and no raw LaTeX; a verified solution earns a star, a wrong/duplicate expression shakes and earns none; 3 solutions show the congrats overlay and advance; Back shows the pack grid; "Original game" reaches the hub and an original level + a built-in Challenge Pack level still play; original URL still loads.
 8. Cache: GitHub Pages caches ~10 minutes. If JS changes, rename the asset (`app-proto3.js`, `session-tracker-v3.js`) and bump the `?v=` in `prototype/index.html`; never reuse a JS filename for changed code. Tell Calvin to hard-refresh or add `&v=<new>` if he sees the old version.
 9. Update teacher index + master memory per the master file's pointers (manifest row: studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}`, board `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code>`), unless the task explicitly says not to.
-10. Return student link: `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=<slug>&difficulty=auto`
+10. Return student link: `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=<slug>&difficulty=general`
 
 ## Rendering rule — KaTeX LaTeX in \(...\) delimiters
 
@@ -194,8 +194,8 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 
 ## Existing packs (samples, awaiting Calvin's approval)
 
-- `fractions` — 18 puzzles (6/6/6), extra keys `. ( )`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=auto
-- `percentages-indices` — 18 puzzles (6/6/6), extra keys `. ( ) ^ √`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=percentages-indices&difficulty=auto
+- `fractions` — 18 puzzles (12 general / 6 extension), extra keys `. ( )`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
+- `percentages-indices` — 18 puzzles (12 general / 6 extension), extra keys `. ( ) ^ √`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=percentages-indices&difficulty=general
 
 ## Fix 2026-12-09 — Play button / puzzle start (p5 v2 touchStarted)
 
@@ -242,3 +242,9 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 The original (root `index.html`) runs p5 0.6 from `original/` (upstream's p5 2.4 upgrade was untested and broke
 it). The prototype (`prototype/index.html`, `<base href="../">`) loads p5 2.4 from `libraries/` and the root
 `scene*.js` files plus its touchStarted shim, and sets `p5.disableFriendlyErrors`. Keep the two separate.
+
+## General / Extension levels (10 Dec 2026)
+
+- Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
+- Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
+- loader is `prototype/app-proto5.js?v=5`. Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.

@@ -8,17 +8,16 @@
     "algebrawl-quadratics"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 15,
   "status": "sample-awaiting-teacher-approval",
   "questions": [
     {
       "id": "pct-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is 50% of 80?",
@@ -35,7 +34,7 @@
     },
     {
       "id": "pct-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is 10% of 250?",
@@ -49,7 +48,7 @@
     },
     {
       "id": "pct-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 25% as a fraction in simplest form.",
@@ -66,7 +65,7 @@
     },
     {
       "id": "pct-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is 20% of 60?",
@@ -80,7 +79,7 @@
     },
     {
       "id": "pct-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.35 as a percentage.",
@@ -97,7 +96,7 @@
     },
     {
       "id": "pct-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is 75% of 40?",
@@ -114,7 +113,7 @@
     },
     {
       "id": "pct-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $80 jacket is 25% off. What is the sale price?",
@@ -131,7 +130,7 @@
     },
     {
       "id": "pct-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Increase 60 by 15%.",
@@ -145,7 +144,7 @@
     },
     {
       "id": "pct-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What percentage is 18 out of 60?",
@@ -162,7 +161,7 @@
     },
     {
       "id": "pct-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A price rises from $50 to $65. What is the percentage increase?",
@@ -179,7 +178,7 @@
     },
     {
       "id": "pct-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is 35% of 200?",
@@ -193,7 +192,7 @@
     },
     {
       "id": "pct-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Decrease 120 by 10%. What is the answer?",
@@ -210,7 +209,7 @@
     },
     {
       "id": "pct-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 20% discount, a bike costs $240. What was the original price?",
@@ -227,7 +226,7 @@
     },
     {
       "id": "pct-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A value increases by 10%, then decreases by 10%. If the starting value is 100, what is the final value?",
@@ -244,7 +243,7 @@
     },
     {
       "id": "pct-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is 12.5% of 96?",
@@ -258,7 +257,7 @@
     },
     {
       "id": "pct-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simple interest: $500 at 4% per year for 3 years. Interest earned?",
@@ -273,7 +272,7 @@
     },
     {
       "id": "pct-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A population grows from 800 to 920. What is the percentage increase?",
@@ -290,7 +289,7 @@
     },
     {
       "id": "pct-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "GST is 10%. A price including GST is $55. What was the price before GST?",

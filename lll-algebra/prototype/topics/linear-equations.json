@@ -16,17 +16,16 @@
     "lll-algebra"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "levels": [
     {
       "id": "custom-linear-equations-easy-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "x + 7 = 15",
       "answer": 8,
@@ -46,7 +45,7 @@
     },
     {
       "id": "custom-linear-equations-easy-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "x - 6 = 11",
       "answer": 17,
@@ -66,7 +65,7 @@
     },
     {
       "id": "custom-linear-equations-easy-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "4x = 28",
       "answer": 7,
@@ -86,7 +85,7 @@
     },
     {
       "id": "custom-linear-equations-easy-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "{x}/{3} = 5",
       "answer": 15,
@@ -106,7 +105,7 @@
     },
     {
       "id": "custom-linear-equations-easy-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "2x + 5 = 17",
       "answer": 6,
@@ -133,7 +132,7 @@
     },
     {
       "id": "custom-linear-equations-easy-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "3x - 4 = 20",
       "answer": 8,
@@ -160,7 +159,7 @@
     },
     {
       "id": "custom-linear-equations-medium-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "5x + 8 = 38",
       "answer": 6,
@@ -187,7 +186,7 @@
     },
     {
       "id": "custom-linear-equations-medium-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "4x - 9 = 27",
       "answer": 9,
@@ -214,7 +213,7 @@
     },
     {
       "id": "custom-linear-equations-medium-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "{x}/{2} + 3 = 9",
       "answer": 12,
@@ -241,7 +240,7 @@
     },
     {
       "id": "custom-linear-equations-medium-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "2x + 7 = x + 15",
       "answer": 8,
@@ -268,7 +267,7 @@
     },
     {
       "id": "custom-linear-equations-medium-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "7x - 5 = 3x + 19",
       "answer": 6,
@@ -302,7 +301,7 @@
     },
     {
       "id": "custom-linear-equations-medium-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "-3x + 4 = 19",
       "answer": -5,
@@ -329,7 +328,7 @@
     },
     {
       "id": "custom-linear-equations-hard-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "3(x - 2) = 21",
       "answer": 9,
@@ -368,7 +367,7 @@
     },
     {
       "id": "custom-linear-equations-hard-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "{2x}/{3} - 4 = 6",
       "answer": 15,
@@ -402,7 +401,7 @@
     },
     {
       "id": "custom-linear-equations-hard-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "5x - 7 = 2x + 20",
       "answer": 9,
@@ -436,7 +435,7 @@
     },
     {
       "id": "custom-linear-equations-hard-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "4(x + 3) = 2x + 26",
       "answer": 7,
@@ -482,7 +481,7 @@
     },
     {
       "id": "custom-linear-equations-hard-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "{x}/{4} + {x}/{2} = 9",
       "answer": 12,
@@ -526,7 +525,7 @@
     },
     {
       "id": "custom-linear-equations-hard-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "6 - 2x = 3x - 19",
       "answer": 5,

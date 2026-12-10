@@ -8,11 +8,10 @@
     "broken-calculators"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "description": "Percentage targets as decimals, then squares, cubes and square roots with broken keys.",
@@ -20,7 +19,7 @@
   "puzzles": [
     {
       "id": "pi-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.5,
       "brokenKeys": [
         "."
@@ -42,7 +41,7 @@
     },
     {
       "id": "pi-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.25,
       "brokenKeys": [
         "2",
@@ -65,7 +64,7 @@
     },
     {
       "id": "pi-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.75,
       "brokenKeys": [
         "7",
@@ -88,7 +87,7 @@
     },
     {
       "id": "pi-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.1,
       "brokenKeys": [
         "1"
@@ -110,7 +109,7 @@
     },
     {
       "id": "pi-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.2,
       "brokenKeys": [
         "2"
@@ -132,7 +131,7 @@
     },
     {
       "id": "pi-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 1.5,
       "brokenKeys": [
         "1",
@@ -155,7 +154,7 @@
     },
     {
       "id": "pi-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 9,
       "brokenKeys": [
         "9"
@@ -177,7 +176,7 @@
     },
     {
       "id": "pi-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 16,
       "brokenKeys": [
         "1",
@@ -200,7 +199,7 @@
     },
     {
       "id": "pi-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 25,
       "brokenKeys": [
         "0"
@@ -222,7 +221,7 @@
     },
     {
       "id": "pi-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 27,
       "brokenKeys": [
         "2",
@@ -245,7 +244,7 @@
     },
     {
       "id": "pi-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 32,
       "brokenKeys": [
         "3"
@@ -267,7 +266,7 @@
     },
     {
       "id": "pi-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 64,
       "brokenKeys": [
         "6"
@@ -289,7 +288,7 @@
     },
     {
       "id": "pi-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.125,
       "brokenKeys": [
         "5"
@@ -311,7 +310,7 @@
     },
     {
       "id": "pi-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 81,
       "brokenKeys": [
         "8",
@@ -334,7 +333,7 @@
     },
     {
       "id": "pi-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.04,
       "brokenKeys": [
         "4"
@@ -356,7 +355,7 @@
     },
     {
       "id": "pi-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 125,
       "brokenKeys": [
         "2"
@@ -378,7 +377,7 @@
     },
     {
       "id": "pi-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.9,
       "brokenKeys": [
         "9"
@@ -400,7 +399,7 @@
     },
     {
       "id": "pi-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 49,
       "brokenKeys": [
         "4",

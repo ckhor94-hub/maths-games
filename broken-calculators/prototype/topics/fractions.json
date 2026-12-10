@@ -8,11 +8,10 @@
     "broken-calculators"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "description": "Hit fraction targets on a calculator with broken keys — division does the work of the decimal point.",
@@ -20,7 +19,7 @@
   "puzzles": [
     {
       "id": "fr-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.5,
       "brokenKeys": [
         "5"
@@ -40,7 +39,7 @@
     },
     {
       "id": "fr-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.25,
       "brokenKeys": [
         "5"
@@ -60,7 +59,7 @@
     },
     {
       "id": "fr-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.75,
       "brokenKeys": [
         "7",
@@ -81,7 +80,7 @@
     },
     {
       "id": "fr-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 1.5,
       "brokenKeys": [
         "1",
@@ -102,7 +101,7 @@
     },
     {
       "id": "fr-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 2.5,
       "brokenKeys": [
         "."
@@ -122,7 +121,7 @@
     },
     {
       "id": "fr-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "target": 0.2,
       "brokenKeys": [
         "2"
@@ -142,7 +141,7 @@
     },
     {
       "id": "fr-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 0.125,
       "brokenKeys": [
         "5"
@@ -162,7 +161,7 @@
     },
     {
       "id": "fr-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 0.375,
       "brokenKeys": [
         "3",
@@ -184,7 +183,7 @@
     },
     {
       "id": "fr-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 1.25,
       "brokenKeys": [
         "2"
@@ -204,7 +203,7 @@
     },
     {
       "id": "fr-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 2.75,
       "brokenKeys": [
         "2",
@@ -226,7 +225,7 @@
     },
     {
       "id": "fr-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 0.6,
       "brokenKeys": [
         "6"
@@ -246,7 +245,7 @@
     },
     {
       "id": "fr-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "target": 1.2,
       "brokenKeys": [
         "1",
@@ -267,7 +266,7 @@
     },
     {
       "id": "fr-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.0625,
       "brokenKeys": [
         "."
@@ -287,7 +286,7 @@
     },
     {
       "id": "fr-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 3.125,
       "brokenKeys": [
         ".",
@@ -308,7 +307,7 @@
     },
     {
       "id": "fr-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.45,
       "brokenKeys": [
         "4",
@@ -329,7 +328,7 @@
     },
     {
       "id": "fr-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 1.75,
       "brokenKeys": [
         "1"
@@ -349,7 +348,7 @@
     },
     {
       "id": "fr-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 2.4,
       "brokenKeys": [
         "2",
@@ -370,7 +369,7 @@
     },
     {
       "id": "fr-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "target": 0.875,
       "brokenKeys": [
         "5"

@@ -93,7 +93,7 @@
 <script>
 (function(){var q=new URLSearchParams(location.search);
 var slug=(q.get('topic')||'percentages').toLowerCase().replace(/[^a-z0-9-]/g,'')||'percentages';
-var diff=['auto','easy','medium','hard'].includes(q.get('difficulty'))?q.get('difficulty'):'auto';
+var diff=['hard','extension'].includes(q.get('difficulty'))?'extension':'general';
 window.PROGRESS={key:'playgrounds-proto-'+slug+'-'+diff+'-v1',name:'Playgrounds prototype · '+slug+' ('+diff+')'};})();
 </script>
 <script src="../shared/settings.js"></script>
@@ -116,7 +116,7 @@ window.PROGRESS={key:'playgrounds-proto-'+slug+'-'+diff+'-v1',name:'Playgrounds 
 <script src="../math/input/check.js"></script>
 <script src="../math/input/work.js"></script>
 <script src="../math/track.js"></script>
-<script src="app-proto9.js?v=9"></script>
+<script src="app-proto10.js?v=10"></script>
 <script src="session-tracker-v2.js?v=2"></script>
 </body>
 </html>

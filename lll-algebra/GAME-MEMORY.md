@@ -45,15 +45,15 @@ Chalky. Original: https://ckhor94-hub.github.io/maths-games/lll-algebra/
 ## Student links, topics, difficulties
 
 - One link, no menus/choices for students:
-  `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=auto|easy|medium|hard`
+  `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=general|extension`
   plus optional `&session=<code>` only for live tracking.
-- `auto` ramps easy → medium → hard through the custom set (15+ minute
+- `general` serves the 12 general levels; `extension` the 6 extension levels (15+ minute
   activity); a single-band link is only that band's 6 levels, so warn Calvin
   it is shorter.
-- Example: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=auto
+- Example: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=general
 - Custom topics (samples, awaiting Calvin's approval — status
   `sample-awaiting-teacher-approval`): `linear-equations` and
-  `expanding-brackets`, each 18 levels, 6/6/6 easy/medium/hard. Each has
+  `expanding-brackets`, each 18 levels, 12 general / 6 extension after relabelling. Each has
   5 formula-sheet entries injected by the loader; add entries for any new slug.
 
 ## Question (level) schema — summary
@@ -153,7 +153,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
   - `levels-proto-v2.js` imports the original levels from `../levels.js`, fetches `prototype/topics/<slug>.json`, and re-exports merged `LEVELS` / `LEVELS_BY_TOPIC_AND_DIFFICULTY` / `ACHIEVEMENTS` / `TIER_TIPS` plus `CUSTOM_TOPIC` / `CUSTOM_LINK`. The custom set becomes its own topic `custom-<slug>` appended after the 13 built-ins, with its own home card, level select, tutorial and achievements.
   - Small anchored string patches in `app-proto-v3.js` register the custom label/sample/card/tutorial, use prototype-only localStorage keys (`lll_algebra_proto_<slug>_progress` etc., so original progress is never touched), force English (original is English-only, no selector), add custom-topic formula-sheet entries, and route student links straight into the custom set. Every patch anchor is asserted exactly once; if the original file changes shape the loader shows a visible error instead of a half-patched game. If you change a patch, rename the asset (`app-proto-v4.js`, `levels-proto-v3.js`, `session-tracker-v5.js`) and bump the `?v=` in `prototype/index.html` / the import URL in `app-proto-v3.js` — never reuse a JS filename for changed code (GitHub Pages caches ~10 minutes).
   - Everything original keeps working: all 13 topics, Daily Challenge, Mixed Review, Endless, Tricky spots, achievements, stars, hints (−2 pts), "Show me" replay after 2 wrong taps, formula sheets, settings (sound/theme/reset), Chalky. Custom levels can appear in Daily/Review/Endless/Tricky like built-ins. Formula sheet: `app-proto-v3.js` injects entries for `linear-equations` and `expanding-brackets` into `TOPIC_FORMULAS`, so custom levels get the 📐 button like built-ins with formulas. Add entries there for any new custom slug.
-- Student link skips menus and the intro: `?topic=<slug>&difficulty=auto|easy|medium|hard` (+ `&session=<code>` only for tracking). `auto` starts at Easy 1 and ramps easy → medium → hard through the custom set (original Next-level flow). A single-band link starts at that tier and ends at its last custom level. No `?topic=` = normal home screen with the custom card (default topic `linear-equations`). Unknown/broken slug = original game plus a visible "topic could not be loaded" banner.
+- Student link skips menus and the intro: `?topic=<slug>&difficulty=general|extension` (+ `&session=<code>` only for tracking). A link starts at that band's first level and ends at its last custom level (no ramping into the other band). No `?topic=` = normal home screen with the custom card (default topic `linear-equations`). Unknown/broken slug = original game plus a visible "topic could not be loaded" banner.
 - NEVER edit working original files (root `index.html`, `levels.js`, `choices.js`, etc.) for a topic change. Language exception (Calvin 2026-12-09): the original itself is now English-only — Japanese strings removed from `strings.js`/`levels.js`/`formulas.js`, `core/i18n.js` defaults to English and never builds a selector, Settings/top-bar language controls removed, stored `lll_lang` forced to `en`. Do NOT enable the repo's Cloudflare deploy workflow (needs secrets). Topic changes touch only `prototype/topics/<slug>.json` (plus teacher manifest, below).
 
 ## Add a topic
@@ -172,8 +172,8 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
      "subject": "Mathematics",
      "strand": "Number and Algebra",
      "games": ["lll-algebra"],
-     "difficultyBands": ["easy", "medium", "hard"],
-     "difficultyMode": "pick-or-ramp",
+     "difficultyBands": ["general", "extension"],
+     "difficultyMode": "pick-one-band",
      "estimatedMinutes": 18,
      "status": "sample-awaiting-teacher-approval",
      "levels": [ /* level objects, below */ ]
@@ -202,17 +202,17 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
    - Step actions the engine supports (see the vocabulary comment at the top of `../levels.js`): `add`, `subtract`, `multiply`, `divide`, `add_x`, `subtract_x` (numeric `value`; distractors generated, optional `traps: [3 numbers]`), and authored-choice actions `expand`, `simplify`, `factor`, `roots`, etc. (string `value` = correct choice, `wrong` = exactly 3 unique wrong choices that are real student mistakes, optional `wrongKinds`, `target`: `"left"`, `"right"` or `"expression"`, optional `collect: "x"|"number"` for simplify prompts).
    - add/subtract/add_x/subtract_x values are always positive; only multiply/divide may be negative.
    - Maths notation is the engine's own (no KaTeX in this game — do not add it; it would break the pixel font/typewriter): stacked fractions `{x}/{2}` (drawn numerator above denominator), powers `x^3` / `x²`, subscripts `x_1`, roots `√16`. Plain `x/2` stays inline — use `{x}/{2}` when a stacked fraction is wanted. Never put LaTeX (`\frac`) in topic files; it would show raw.
-4. Counts: 18 levels, 6 per band (easy/medium/hard), enough steps for a 15+ minute activity. A single-band link is only that band's 6 levels, so warn Calvin it is shorter than the auto link.
-5. Validate before showing Calvin (all must pass): JSON parses; slug matches file name; 6/6/6 bands; unique ids; hints length = steps length; every `wrong` has 3 unique options, none equal to `value`; independently recompute every level — substitute `answer` into `equation` (or evaluate expression levels at several x values) and check each step's `result` follows from the previous line. The two sample topics were checked this way with a script.
+4. Counts: about 12 general + 12 extension levels for new topics, enough steps for a 15+ minute activity.
+5. Validate before showing Calvin (all must pass): JSON parses; slug matches file name; general/extension bands (about 12 + 12 for new topics); unique ids; hints length = steps length; every `wrong` has 3 unique options, none equal to `value`; independently recompute every level — substitute `answer` into `equation` (or evaluate expression levels at several x values) and check each step's `result` follows from the previous line. The two sample topics were checked this way with a script.
 6. Show questions to Calvin and get approval before pushing. Keep `"status": "sample-awaiting-teacher-approval"` until he approves.
 7. Push only `prototype/topics/<slug>.json` (plus teacher manifest) via the GitHub snapshot-push procedure. Verify live (allow Pages deploy lag): topic JSON returns 200; student link opens straight into custom Easy 1 (title/sample match the topic, not a fallback), wrong tap retries without leaking, hint works, solving shows the explanation and Next level, home screen still lists all 13 built-ins plus the custom card, a built-in topic still plays. If stale, hard-refresh or add `&v=<new>`.
 8. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add LLL Algebra custom rows, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's `HOW-TO-UPDATE-TEACHER-INDEX.md`. Also update the master `PROJECT-MEMORY.md` in the same push whenever a game/topic/tracking status changes.
-9. Return student link: `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=auto`
+9. Return student link: `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=general`
 
 ## Existing topics (samples awaiting Calvin's approval)
 
-- `linear-equations` — 18 levels (6/6/6), 40 steps: one/two-step, stacked-fraction coefficients, x on both sides, negatives, brackets, clearing fractions.
-- `expanding-brackets` — 18 levels (6/6/6), 59 steps: single brackets, negative outside, brackets both sides, double brackets, expand-and-simplify expressions, fractional coefficient.
+- `linear-equations` — 18 levels (12 general / 6 extension), 40 steps: one/two-step, stacked-fraction coefficients, x on both sides, negatives, brackets, clearing fractions.
+- `expanding-brackets` — 18 levels (12 general / 6 extension), 59 steps: single brackets, negative outside, brackets both sides, double brackets, expand-and-simplify expressions, fractional coefficient.
 
 ## Live session tracking (added 9 Dec 2026)
 
@@ -242,3 +242,9 @@ Checked dialogue/Chalky, hints, Show-me, question/move options and feedback agai
 - Original converted to English-only (see language exception above); English sentences proofread for Year 7/8 (e.g. "denominator" taught in place of "the number on the bottom"). Attribution/licence unchanged. Gameplay/mechanics unchanged beyond language and the fixes above.
 - Stacked fractions checked in code: equation/choices via `appendWithPowers`, hints/explanations/formula sheet via `setMathText`, Chalky typewriter now types whole `eqUnits` so `{top}/{bottom}` never shows as raw markup.
 - Old asset files (`app-proto-v1/v2.js`, `levels-proto-v1.js`, `session-tracker-v1/v2/v3.js`) remain in the repo but are no longer loaded; hard-refresh if a cached prototype page shows the loader error banner after this change.
+
+## General / Extension levels (10 Dec 2026)
+
+- Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
+- Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
+- loaders are `prototype/app-proto-v4.js?v=4` + `prototype/levels-proto-v3.js?v=3` (General/Extension tiers added alongside the original easy/medium/hard tiers; originals untouched). Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.

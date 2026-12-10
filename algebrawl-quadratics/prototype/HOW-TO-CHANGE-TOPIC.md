@@ -7,3 +7,5 @@ validation, push scope, verification, student link).
 
 Read that file first. Do not add content here — update `GAME-MEMORY.md`
 instead.
+
+Difficulty (10 Dec 2026): only `general` and `extension` bands — about 12 General and 12 Extension questions/levels/puzzles per new topic. Legacy `auto`/`easy`/`medium` links map to general, `hard` to extension.

@@ -3,22 +3,21 @@
   "title": "Quadratics",
   "yearLevel": 9,
   "subject": "Mathematics",
-  "strand": "Algebra",
+  "strand": "Number and Algebra",
   "games": [
     "algebrawl-quadratics"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 15,
   "status": "sample-awaiting-teacher-approval",
   "questions": [
     {
       "id": "quad-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x+2)(x+3)",
@@ -35,7 +34,7 @@
     },
     {
       "id": "quad-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x+3)(x-2)",
@@ -52,7 +51,7 @@
     },
     {
       "id": "quad-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x-4)(x+5)",
@@ -69,7 +68,7 @@
     },
     {
       "id": "quad-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x+6)(x-1)",
@@ -86,7 +85,7 @@
     },
     {
       "id": "quad-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x-3)(x-4)",
@@ -103,7 +102,7 @@
     },
     {
       "id": "quad-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(x+5)(x+2)",
@@ -120,7 +119,7 @@
     },
     {
       "id": "quad-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²+5x+6",
@@ -137,7 +136,7 @@
     },
     {
       "id": "quad-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²-x-20",
@@ -154,7 +153,7 @@
     },
     {
       "id": "quad-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²+3x-18",
@@ -171,7 +170,7 @@
     },
     {
       "id": "quad-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²-9x+14",
@@ -188,7 +187,7 @@
     },
     {
       "id": "quad-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²+10x+25",
@@ -205,7 +204,7 @@
     },
     {
       "id": "quad-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Factorise:",
       "prompt": "x²-5x-6",
@@ -222,7 +221,7 @@
     },
     {
       "id": "quad-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(2x+3)(x-4)",
@@ -239,7 +238,7 @@
     },
     {
       "id": "quad-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(3x-2)(2x+5)",
@@ -256,7 +255,7 @@
     },
     {
       "id": "quad-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(2x+5)(3x-1)",
@@ -273,7 +272,7 @@
     },
     {
       "id": "quad-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(4x+1)(x+6)",
@@ -290,7 +289,7 @@
     },
     {
       "id": "quad-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(2x-3)(3x+2)",
@@ -307,7 +306,7 @@
     },
     {
       "id": "quad-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Expand and simplify:",
       "prompt": "(3x+4)(2x-5)",

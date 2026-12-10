@@ -59,7 +59,7 @@ activities, no saved progress required).
 - Built-in/original topics stay untouched as the base. Extra custom topics are
   AI-generated, **Calvin approves the questions**, then AI adds them to GitHub and
   returns the student link.
-- Teacher index page lists every game/topic with **Play demo** and **Copy link**
+- Teacher index page lists topics by strand with game cards (**Copy link** and **Preview**)
   buttons, plus a session-code box and Teacher board buttons (see below).
 
 GitHub account: `ckhor94-hub`. Sign-in is via Google ("Continue with Google" with his
@@ -75,7 +75,7 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
    (Algebrawl: `web/public/prototype/`, served at `/algebrawl-quadratics/prototype/`).
    Never edit working original game files for topic/tracking changes. Only move
    prototype work into the real game after Calvin tests and approves it.
-2. **Student link baked in:** `?topic=<slug>&difficulty=auto|easy|medium|hard`
+2. **Student link baked in:** `?topic=<slug>&difficulty=general|extension`
    (+ `&session=<code>` only when tracking a class session). Link skips menus and
    goes straight to the topic. Difficulty is either picked by Calvin in the link
    or `auto` (ramps easy → medium → hard).
@@ -118,7 +118,7 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
   root `manifest.json` with embedded fallback).
 - **Session code box** at the top of the teacher page: Calvin types a code
   (e.g. `7B2`); it persists on that page (localStorage). Every Copy link /
-  Play demo student link then automatically gets `&session=<code>` appended, and
+  copied student link then automatically gets `&session=<code>` appended, and
   custom-topic rows for Algebrawl, Math Rush, Playgrounds, LLL Algebra and
   Broken Calculators show a **Teacher board** button with the code already in the board URL.
 - Blank code = normal student links, **no tracking, nothing sent**.
@@ -204,7 +204,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   non-English ignored, JS cache-bust `?v=20261209en`, tests 45/45.
 - Topics: `percentages-year7` (21 questions), `fractions-year7` (12-question sample)
 - Student link example:
-  https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=auto
+  https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=general
 - Board: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=7B2
 - Pointer: Math Rush root `GAME-MEMORY.md` (see Pointers table)
 
@@ -224,7 +224,7 @@ Sample topics everywhere are awaiting Calvin's approval.
 - Topics (18 each, 6 per difficulty band): `quadratics`, `linear-equations`,
   `percentages` (mixed 12 MC + 6 typed). KaTeX renders properly.
 - Student link example:
-  https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=percentages&difficulty=auto
+  https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=percentages&difficulty=general
   (hard refresh / `&v=3` if cached old build)
 - Board: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=7B2
 - Pointer: Algebrawl root `GAME-MEMORY.md` (see Pointers table)
@@ -245,7 +245,7 @@ Sample topics everywhere are awaiting Calvin's approval.
 - Topics: `percentages`, `fractions` (18 each, 12 MC + 6 typed), KaTeX stacked
   fractions verified live, no raw LaTeX.
 - Student link example:
-  https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=percentages&difficulty=auto
+  https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=percentages&difficulty=general
 - Board: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=7B2
 - Pointer: Playgrounds root `GAME-MEMORY.md` (see Pointers table)
 
@@ -282,7 +282,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   `linear-equations`, `expanding-brackets`. Native step-by-step pick-right-move
   format, native stacked fractions `{top}/{bottom}` (no KaTeX — would break
   pixel font), no typed answers (engine is move-choice only), English only.
-- Student link: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=auto
+- Student link: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=general
 - Board: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=7B2
   (levels solved, accuracy). Live 200s verified; gameplay browser test pending parent/Calvin.
 - Pointer: LLL Algebra root `GAME-MEMORY.md` (see Pointers table)
@@ -304,7 +304,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   `fractions`, `percentages-indices`. Target + broken/extra keys, original
   3-different-solutions rule; MC does not fit. KaTeX stacked-fraction prompts.
   Single-band links have only 6 puzzles; `auto` is the 15+ min classroom link.
-- Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=auto
+- Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
 - Board: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=7B2
   (puzzles solved, solutions, attempts). Live 200s verified; session click-through pending parent/Calvin.
 - Pointer: Broken Calculators root `GAME-MEMORY.md` (see Pointers table)
@@ -475,3 +475,10 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
       Algebra 3D explainer card overlaps the 3D scene on small screens (needs a source rebuild).
     - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
       on the select screen can start with another boss.
+
+## Teacher index redesign (10 Dec 2026)
+
+- Teacher page rebuilt topic-first: Year chips, search, topics grouped by strand, General/Extension switch (hidden for Original games), one card per game (Copy link, Preview, Board icon only with a session code), session code in a compact top bar with "?" help. Remembers year/topic/level in localStorage (`teacher_*`), `#<topicGroup>` hash bookmarks a topic.
+- Only two difficulty levels everywhere: `general` and `extension`. Loaders map legacy `auto`/`easy`/`medium`/invalid → general and `hard` → extension, and serve only the chosen band in file order. Existing sample topics relabelled easy+medium → general, hard → extension (mostly 12/6); new topics should be about 12 General + 12 Extension. Originals outside `prototype/` untouched.
+- New `preview.html?entry=<game>:<topic>` lists every question with answers always shown, grouped General then Extension (MC/typed, LLL levels and Broken Calculators puzzles adapters, KaTeX). Manifest entries now carry `topicGroup`, `strand`, `questionCounts`, `topicFile`; originals use `topicGroup:"original"`.
+- Cache-busted loaders: Playgrounds `app-proto10.js`, Broken Calculators `app-proto5.js`, LLL `app-proto-v4.js` + `levels-proto-v3.js`, Algebrawl `index-ByfJ-02P-gen6.js`; Math Rush loader is inline. Old loader versions left in place.

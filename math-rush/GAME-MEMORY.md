@@ -33,11 +33,10 @@
 ## Student links and topics
 
 - Link format (one link, topic + difficulty baked in, no menus/topic picker):
-  `https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=<slug>&difficulty=auto|easy|medium|hard`
+  `https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=<slug>&difficulty=general|extension`
   plus optional `&session=<code>` for live tracking (below).
-  Example: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=auto
-- `difficulty=auto` = all questions ramping easy → medium → hard; a named band serves
-  only that band.
+  Example: https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=percentages-year7&difficulty=general
+- `difficulty=general|extension` serves only that band, in file order.
 - Current topics (sample sets, awaiting Calvin's approval — do not present as final):
   `percentages-year7` (21 questions), `fractions-year7` (12-question sample).
 - **Calvin approves questions before they are pushed as final.** Sample topics stay
@@ -47,7 +46,7 @@
 
 - Schema is in the merged how-to-change-topic section below. In brief: topic JSON with
   `{slug,title,yearLevel,subject,strand,games,difficultyBands,difficultyMode,estimatedMinutes,status,questions[]}`;
-  each question has `id`, `difficulty` (`easy|medium|hard`), `type`, `prompt`,
+  each question has `id`, `difficulty` (`general|extension`), `type`, `prompt`,
   `explanation`, `estimatedSeconds`. Multiple-choice questions have exactly 4 unique
   `options` and a 0-based `correctIndex`.
 - Wrong multiple-choice options must be real student mistakes, never random, and never
@@ -106,11 +105,11 @@ Reader: Muse / ChatGPT / Claude with GitHub access. Human owner: Calvin Khor, ma
 ### Student link format
 
 ```
-https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=<slug>&difficulty=<auto|easy|medium|hard>
+https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic=<slug>&difficulty=<general|extension>
 ```
 
-- `difficulty=auto`: all questions, ordered easy → medium → hard (ramp). Default if omitted/invalid.
-- `difficulty=easy|medium|hard`: only that band.
+- `difficulty=general`: only the General band, in file order. Default if omitted/invalid (legacy auto/easy/medium also map here).
+- `difficulty=general|extension`: only that band (legacy auto/easy/medium → general, hard → extension).
 - Students get this link only. No menus, no topic picker. Never add one.
 
 ### Topic file schema
@@ -125,8 +124,8 @@ File name: `<slug>.json`, slug = lowercase kebab-case, topic + year, e.g. `perce
   "subject": "Mathematics",
   "strand": "Number and Algebra",
   "games": ["math-rush"],
-  "difficultyBands": ["easy", "medium", "hard"],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyBands": ["general", "extension"],
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "questions": [
@@ -162,7 +161,7 @@ Rules:
 
 - Target activity length: 15+ minutes on laptops, no saved progress.
 - `auto` link: 18–24 questions total, roughly equal bands (e.g. 7/7/7 = 21).
-- Single-band link must still fill time: if Calvin will use `difficulty=easy` etc., make each band ≥ 12 questions, or warn him the band link is short.
+- Single-band link must still fill time: make each band about 12 questions so a single-band link fills the time.
 - Sum of `estimatedSeconds` ≈ `estimatedMinutes` × 60. Check arithmetic.
 
 ### Procedure to add a topic
@@ -221,3 +220,9 @@ GitHub Pages/browsers may cache ~10 minutes. If live page shows old topic/text, 
 - English only: language selector removed from the prototype page, `currentLanguage` stays `'en'`.
 - Language exception (Calvin, 9 Dec 2026): originals-untouched is overridden FOR LANGUAGE ONLY; no gameplay/mechanics changed, attribution kept.
 - English-only completed 9 Dec 2026 (later pass): ALL student-reachable pages are English-only with no language selector and saved non-English preferences ignored — original game (`outputs/math-rush.html`, incl. aria-labels/titles/placeholders), prototype (`prototype/real/index.html`), and surrounding `outputs/` pages (home, learn, workspace, profile, multiplication, derivatives, math-map, runner, settings) plus their JS. Non-English dictionaries (ru/fr/es/de) were REMOVED from the game/prototype files, not just hidden; remaining `currentLanguage === 'ru'` branches contain English duplicates and are unreachable (`currentLanguage` is forced `'en'`). Typed-answer aliases in other languages and Russian-layout keyboard keys (as unicode escapes) remain for answer/key handling only — not displayed. Local JS is cache-busted with `?v=20261209en` on referencing pages; hard-refresh / `&v=` if Pages cache serves an old copy. `npm test` passes (45 tests) after updating language assertions to English-only.
+
+## General / Extension levels (10 Dec 2026)
+
+- Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
+- Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
+- app-proto loader is inline in `prototype/real/index.html` (no renamed asset). Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.

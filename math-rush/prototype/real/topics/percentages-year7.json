@@ -11,17 +11,16 @@
     "playgrounds"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "questions": [
     {
       "id": "pct-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 50% of 80?",
       "options": [
@@ -44,7 +43,7 @@
     },
     {
       "id": "pct-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 10% of 250?",
       "options": [
@@ -67,7 +66,7 @@
     },
     {
       "id": "pct-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Write 25% as a fraction in simplest form.",
       "options": [
@@ -90,7 +89,7 @@
     },
     {
       "id": "pct-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 100% of 37?",
       "options": [
@@ -113,7 +112,7 @@
     },
     {
       "id": "pct-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "A $20 shirt is 50% off. What do you pay?",
       "options": [
@@ -136,7 +135,7 @@
     },
     {
       "id": "pct-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What percent is 1/2?",
       "options": [
@@ -159,7 +158,7 @@
     },
     {
       "id": "pct-07",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 20% of 100?",
       "options": [
@@ -182,7 +181,7 @@
     },
     {
       "id": "pct-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 15% of 200?",
       "options": [
@@ -205,7 +204,7 @@
     },
     {
       "id": "pct-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 75% of 60?",
       "options": [
@@ -228,7 +227,7 @@
     },
     {
       "id": "pct-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "A $80 jacket is 25% off. Sale price?",
       "options": [
@@ -251,7 +250,7 @@
     },
     {
       "id": "pct-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 30% of 90?",
       "options": [
@@ -274,7 +273,7 @@
     },
     {
       "id": "pct-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Increase 50 by 10%.",
       "options": [
@@ -297,7 +296,7 @@
     },
     {
       "id": "pct-13",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "18 out of 20 on a test is what percent?",
       "options": [
@@ -320,7 +319,7 @@
     },
     {
       "id": "pct-14",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "What is 5% of 400?",
       "options": [
@@ -343,7 +342,7 @@
     },
     {
       "id": "pct-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "A price rises from $40 to $50. Percentage increase?",
       "options": [
@@ -366,7 +365,7 @@
     },
     {
       "id": "pct-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "After 20% off, a game costs $64. Original price?",
       "options": [
@@ -389,7 +388,7 @@
     },
     {
       "id": "pct-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "What is 12.5% of 96?",
       "options": [
@@ -412,7 +411,7 @@
     },
     {
       "id": "pct-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "A population of 2,000 grows by 3%. New population?",
       "options": [
@@ -435,7 +434,7 @@
     },
     {
       "id": "pct-19",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "prompt": "Which is larger: 40% of 150 or 60% of 90?",
       "options": [
@@ -455,7 +454,7 @@
     },
     {
       "id": "pct-20",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "A $120 bike is discounted 10%, then another 10% off the sale price. Final price?",
       "options": [
@@ -478,7 +477,7 @@
     },
     {
       "id": "pct-21",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "If 35% of a number is 70, what is the number?",
       "options": [

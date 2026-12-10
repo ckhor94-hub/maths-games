@@ -8,17 +8,16 @@
     "playgrounds"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
   "status": "sample-awaiting-teacher-approval",
   "questions": [
     {
       "id": "f1",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{1}{2}\\) + \\(\\frac{1}{4}\\)?",
       "options": [
@@ -33,7 +32,7 @@
     },
     {
       "id": "f2",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Type your answer: \\(\\frac{3}{4}\\) of 20",
       "acceptedAnswers": [
@@ -44,7 +43,7 @@
     },
     {
       "id": "f3",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "Write \\(\\frac{18}{24}\\) in simplest form.",
       "options": [
@@ -59,7 +58,7 @@
     },
     {
       "id": "f4",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Type your answer: \\(\\frac{1}{5}\\) + \\(\\frac{2}{5}\\) (as a fraction)",
       "acceptedAnswers": [
@@ -70,7 +69,7 @@
     },
     {
       "id": "f5",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "Which is largest?",
       "options": [
@@ -85,7 +84,7 @@
     },
     {
       "id": "f6",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{2}{3}\\) × \\(\\frac{3}{4}\\)?",
       "options": [
@@ -100,7 +99,7 @@
     },
     {
       "id": "f7",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{5}{6}\\) − \\(\\frac{1}{3}\\)?",
       "options": [
@@ -115,7 +114,7 @@
     },
     {
       "id": "f8",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Type your answer: \\(\\frac{7}{8}\\) of 64",
       "acceptedAnswers": [
@@ -126,7 +125,7 @@
     },
     {
       "id": "f9",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{4}{5}\\) ÷ 2?",
       "options": [
@@ -141,7 +140,7 @@
     },
     {
       "id": "f10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "typed",
       "prompt": "Type your answer: \\(\\frac{2}{3}\\) + \\(\\frac{1}{6}\\) (simplest fraction)",
       "acceptedAnswers": [
@@ -152,7 +151,7 @@
     },
     {
       "id": "f11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "A recipe uses \\(\\frac{3}{4}\\) cup. Double it:",
       "options": [
@@ -167,7 +166,7 @@
     },
     {
       "id": "f12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{9}{10}\\) − \\(\\frac{3}{5}\\)?",
       "options": [
@@ -182,7 +181,7 @@
     },
     {
       "id": "f13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "prompt": "What is \\(\\frac{3}{4}\\) ÷ \\(\\frac{2}{3}\\)?",
       "options": [
@@ -197,7 +196,7 @@
     },
     {
       "id": "f14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "Type your answer: \\(\\frac{5}{6}\\) of 90, then add 10",
       "acceptedAnswers": [
@@ -208,7 +207,7 @@
     },
     {
       "id": "f15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "prompt": "Which equals \\(\\frac{7}{12}\\)?",
       "options": [
@@ -223,7 +222,7 @@
     },
     {
       "id": "f16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "typed",
       "prompt": "Type your answer: 1 − \\(\\frac{7}{9}\\) (as a fraction)",
       "acceptedAnswers": [
@@ -234,7 +233,7 @@
     },
     {
       "id": "f17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "prompt": "What is \\(2\\frac{1}{3}\\) + \\(1\\frac{2}{3}\\)?",
       "options": [
@@ -249,7 +248,7 @@
     },
     {
       "id": "f18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "multiple-choice",
       "prompt": "\\(\\frac{3}{5}\\) of a class of 40 are girls. How many boys?",
       "options": [

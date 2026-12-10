@@ -16,17 +16,16 @@
     "lll-algebra"
   ],
   "difficultyBands": [
-    "easy",
-    "medium",
-    "hard"
+    "general",
+    "extension"
   ],
-  "difficultyMode": "pick-or-ramp",
+  "difficultyMode": "pick-one-band",
   "estimatedMinutes": 20,
   "status": "sample-awaiting-teacher-approval",
   "levels": [
     {
       "id": "custom-expanding-brackets-easy-01",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "2(x + 4) = 18",
       "answer": 5,
@@ -65,7 +64,7 @@
     },
     {
       "id": "custom-expanding-brackets-easy-02",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "3(x - 2) = 15",
       "answer": 7,
@@ -104,7 +103,7 @@
     },
     {
       "id": "custom-expanding-brackets-easy-03",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "5(x + 1) = 35",
       "answer": 6,
@@ -143,7 +142,7 @@
     },
     {
       "id": "custom-expanding-brackets-easy-04",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "4(x - 3) = 20",
       "answer": 8,
@@ -182,7 +181,7 @@
     },
     {
       "id": "custom-expanding-brackets-easy-05",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "6(x + 2) = 42",
       "answer": 5,
@@ -221,7 +220,7 @@
     },
     {
       "id": "custom-expanding-brackets-easy-06",
-      "difficulty": "easy",
+      "difficulty": "general",
       "type": "custom",
       "equation": "2(x - 5) = 12",
       "answer": 11,
@@ -260,7 +259,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-07",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "-2(x + 3) = 10",
       "answer": -8,
@@ -299,7 +298,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-08",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "3(x + 4) = 2x + 20",
       "answer": 8,
@@ -338,7 +337,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-09",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "4(x - 2) = 2(x + 5)",
       "answer": 9,
@@ -396,7 +395,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-10",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "custom",
       "equation": "5(x - 3) + 10 = 25",
       "answer": 6,
@@ -448,7 +447,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-11",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "expand",
       "equation": "(x + 4)(x - 3)",
       "answer": "x² + x - 12",
@@ -486,7 +485,7 @@
     },
     {
       "id": "custom-expanding-brackets-medium-12",
-      "difficulty": "medium",
+      "difficulty": "general",
       "type": "expand",
       "equation": "2(x + 3) + 3(x - 1)",
       "answer": "5x + 3",
@@ -537,7 +536,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-13",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "-3(x - 4) = 2x + 7",
       "answer": 1,
@@ -583,7 +582,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-14",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "4(2x - 3) = 3(x + 6)",
       "answer": 6,
@@ -641,7 +640,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-15",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "expand",
       "equation": "(x - 5)(x + 2)",
       "answer": "x² - 3x - 10",
@@ -679,7 +678,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-16",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "expand",
       "equation": "(2x + 3)(x - 4)",
       "answer": "2x² - 5x - 12",
@@ -717,7 +716,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-17",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "5(x - 2) - 2(x + 3) = 5",
       "answer": 7,
@@ -782,7 +781,7 @@
     },
     {
       "id": "custom-expanding-brackets-hard-18",
-      "difficulty": "hard",
+      "difficulty": "extension",
       "type": "custom",
       "equation": "{1}/{2}(x + 6) = 7",
       "answer": 8,

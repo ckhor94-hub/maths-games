@@ -37,11 +37,10 @@
 ## Student links and topics
 
 - Link format (one link, topic + difficulty baked in, no menus/topic picker):
-  `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=<slug>&difficulty=auto|easy|medium|hard`
+  `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=<slug>&difficulty=general|extension`
   plus optional `&session=<code>` for live tracking (below).
-  Example: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=percentages&difficulty=auto
-- `difficulty=auto` = all questions ramping easy → medium → hard; a named band serves
-  only that band's missions.
+  Example: https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=percentages&difficulty=general
+- `difficulty=general|extension` serves only that band, in file order.
 - Current topics (sample sets, awaiting Calvin's approval — do not present as final):
   `percentages` and `fractions`, 18 questions each (12 multiple-choice + 6 typed).
 - **Calvin approves questions before they are pushed as final.** Sample topics stay
@@ -51,7 +50,7 @@
 
 - Schema is in the merged how-to-change-topic section below. In brief: topic JSON with
   `{slug,title,yearLevel,subject,strand,games,difficultyBands,difficultyMode,estimatedMinutes,status,questions[]}`;
-  each question has `id`, `difficulty` (`easy|medium|hard`), `type`, `prompt`,
+  each question has `id`, `difficulty` (`general|extension`), `type`, `prompt`,
   `explanation`, `estimatedSeconds`. Multiple-choice questions have exactly 4 unique
   `options` and a 0-based `correctIndex`.
 - Wrong multiple-choice options must be real student mistakes, never random, and never
@@ -108,21 +107,21 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 - Prototype lives in `prototype/` at repo root, served at https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/
 - FULL-FEATURE prototype (rebuilt 8 Dec 2026): `prototype/index.html` is the original track page and `prototype/app-proto7.js` loads the ORIGINAL engine and content untouched from `../math/` and `../shared/` (track.js, scene/, input/, vendor KaTeX/mathjs/three, shared progress/nav/tiers), then appends ONE custom chapter built from `topics/<slug>.json`. Nothing is reimplemented or dropped: built-in chapters of the host track, interactive scenes/sliders (custom missions reuse the matching built-in chapter's live scene), Quick-fire tab (custom questions join the pool once the custom chapter is finished), Field guide tab (custom card added), field notes, XP/badges/ranks, and saved progress (localStorage key `playgrounds-proto-<slug>-<difficulty>-v1`, plus the original Progress export/import control) all work. Header links reach the Math map and the other tracks (Arithmetic/Algebra/Geometry/Trigonometry) in the original game.
 - Host track: `&track=arithmetic|algebra|geometry|trigonometry` (default arithmetic) chooses which built-in track the custom chapter is appended to.
-- Student link skips straight to the custom chapter: `?topic=<slug>&difficulty=auto|easy|medium|hard` (auto = all bands easy→medium→hard; a band link contains only that band's missions, with its own saved-progress key). Other chapters/tabs remain accessible from there. Wrong answers retry the same mission with no answer leak; explanation shows only after a correct answer. Maths renders with the original game's KaTeX (`../math/vendor/katex/`), fractions stacked numerator above denominator. (`prototype/katex/` from the earlier quest-look prototype is now unused; leave it.)
+- Student link skips straight to the custom chapter: `?topic=<slug>&difficulty=general|extension` (a link contains only that band's missions, with its own saved-progress key). Other chapters/tabs remain accessible from there. Wrong answers retry the same mission with no answer leak; explanation shows only after a correct answer. Maths renders with the original game's KaTeX (`../math/vendor/katex/`), fractions stacked numerator above denominator. (`prototype/katex/` from the earlier quest-look prototype is now unused; leave it.)
 - NEVER edit working game files (`math/`, `shared/`, root files) for a topic change. Topic changes touch only `prototype/topics/<slug>.json` (and teacher manifest, below). Engine changes, if ever needed, touch only `prototype/index.html` / a NEW cache-busted `prototype/app-protoN.js`, and must keep every original feature above — verify scenes, quick-fire, guide, built-in chapters and saved progress still work before pushing.
 - Honest limits: custom missions are MC/typed (the original has no MC kind; they mount through the original work panel), the custom scene is the matching built-in chapter's scene rather than a bespoke one, custom progress is per topic+difficulty link and separate from the original track's save, and only the host track's chapters are in-page (other tracks are one header click away in the original).
 
 ### Add a topic
 1. Slug: lowercase kebab-case, e.g. `percentages`, `indices-year9`. File: `prototype/topics/<slug>.json`.
-2. Schema: `{slug,title,yearLevel,subject,strand,games:["playgrounds"],difficultyBands:["easy","medium","hard"],difficultyMode:"pick-or-ramp",estimatedMinutes,status,questions:[...]}`.
-3. Multiple-choice question: `{id,difficulty:"easy|medium|hard",type:"multiple-choice",prompt,options:[4 strings],correctIndex,explanation,estimatedSeconds}`. Wrong options must be common student mistakes, unique, not equivalent to correct.
+2. Schema: `{slug,title,yearLevel,subject,strand,games:["playgrounds"],difficultyBands:["general","extension"],difficultyMode:"pick-one-band",estimatedMinutes,status,questions:[...]}`.
+3. Multiple-choice question: `{id,difficulty:"general|extension",type:"multiple-choice",prompt,options:[4 strings],correctIndex,explanation,estimatedSeconds}`. Wrong options must be common student mistakes, unique, not equivalent to correct.
 4. Typed question: `{id,difficulty,type:"typed",prompt,acceptedAnswers:[strings],tolerance?:number,explanation,estimatedSeconds}`. Normalisation: trim, case-insensitive, spaces/`$`/commas/`%` removed, leading `x=` stripped, unicode minus handled; tolerance for numeric answers. List fraction forms explicitly (e.g. `"3/4"`); do not rely on equivalence the normaliser cannot see.
 5. At least 15 questions, balanced bands, mixed MC/typed with typed placed early in each band. Recompute every answer independently; validate JSON, unique options, valid correctIndex, non-empty acceptedAnswers.
 6. Show questions to Calvin and get approval before pushing. Set `status` to `sample-awaiting-teacher-approval` until he approves.
 7. Push only the topic file (plus teacher manifest). Verify topic JSON and page return 200 (allow Pages deploy lag). Browser-test: custom chapter opens first and names the topic, built-in chapters still listed, scene sliders move, first mission matches topic, typed question accepts correct and retries wrong without leaking, explanation after correct, Quick-fire and Field guide tabs open, progress/XP saved after answering.
 8. Cache: GitHub Pages serves `max-age=600`. If JS changes, rename the asset file (e.g. `app-proto3.js`) and update `index.html`; never reuse a JS filename for changed code.
 9. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add Playgrounds custom rows, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's HOW-TO-UPDATE-TEACHER-INDEX.md.
-10. Return student link: `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=<slug>&difficulty=auto`
+10. Return student link: `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic=<slug>&difficulty=general`
 
 ### Rendering rule — KaTeX LaTeX in \(...\) delimiters (updated 8 Dec 2026)
 - KaTeX is the original game's bundled copy in `../math/vendor/katex/` (JS + CSS + fonts). No CDN. It renders prompt, options, explanation and feedback. Plain text with no maths still works exactly as written.
@@ -177,3 +176,9 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 Prototype loader is now `app-proto9.js?v=9`: answer-option fractions use displaystyle (readable size), fitKatex measures the
 option box, custom-chapter text says the scene picture is a general explorer. Upstream GitHub/feature-request links removed
 from `index.html` and `shared/nav.js`.
+
+## General / Extension levels (10 Dec 2026)
+
+- Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
+- Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
+- loader is `prototype/app-proto10.js?v=10`. Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.
