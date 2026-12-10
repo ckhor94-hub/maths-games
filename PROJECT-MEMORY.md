@@ -67,6 +67,15 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
 
 ## Calvin's rules (apply to every game)
 
+- **Beta tests (Calvin, 10 Dec 2026):** all unfinished or experimental work goes in the
+  `beta-tests/` folder in this repo first (live check at
+  https://ckhor94-hub.github.io/maths-games/beta-tests/), never straight onto a live
+  path. Calvin checks it there. Once approved, move the files to their real place,
+  update the pointers and this file, and **delete the files in `beta-tests/`** in the same
+  push. Only `beta-tests/README.md` stays. Do not leave old beta copies behind. No extra
+  long-lived branches either: use a short-lived branch only if needed, and delete it after
+  merging.
+
 1. **Originals untouched — LANGUAGE EXCEPTION (Calvin 2026-12-09):** original
    games' text must be English-only, no language selector, sentences proofread
    for Year 7/8; language/selector edits to originals are required, mechanics
@@ -477,6 +486,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
       on the select screen can start with another boss.
 
 ## Teacher index redesign (10 Dec 2026)
+
+- Merged into `main` and live 10 Dec 2026 (checked: teacher page, Preview, student links for all three Fractions games, General and Extension). The `redesign` branch was merged; delete it in GitHub if it still shows.
 
 - Teacher page rebuilt topic-first: Year chips, search, topics grouped by strand, General/Extension switch (hidden for Original games), one card per game (Copy link, Preview, Board icon only with a session code), session code in a compact top bar with "?" help. Remembers year/topic/level in localStorage (`teacher_*`), `#<topicGroup>` hash bookmarks a topic.
 - Only two difficulty levels everywhere: `general` and `extension`. Loaders map legacy `auto`/`easy`/`medium`/invalid → general and `hard` → extension, and serve only the chosen band in file order. Existing sample topics relabelled easy+medium → general, hard → extension (mostly 12/6); new topics should be about 12 General + 12 Extension. Originals outside `prototype/` untouched.
