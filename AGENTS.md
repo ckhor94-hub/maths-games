@@ -13,6 +13,11 @@ of the files being tested into `beta-tests/` (update `beta-tests/` from `main`
 first, never test on a stale copy), then make the experimental changes there.
 No long-lived branches — the old `redesign` branch was deleted 11 Dec 2026.
 
+UI changes: before pushing, screenshot every changed page at ~1280px wide and
+~700px wide, inspect the screenshots yourself, and fix any overflow, overlap,
+misalignment or cut-off text. Do not report a UI change done without having
+looked at it rendered.
+
 Topic building: the full Year 7 and Year 8 topic list (General and Extension) is
 `TOPIC-PLAN-Y7-Y8.md`. Progress is tracked in `TOPIC-STATUS.md` (owned by Claude as
 overseer). Update your row there in the same push as any topic work.

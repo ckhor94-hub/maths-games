@@ -87,6 +87,10 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
   leave old beta copies behind. No long-lived branches (the old `redesign` branch was
   deleted 11 Dec 2026 — test in `beta-tests/` instead): use a short-lived branch only
   if needed, and delete it after merging.
+- **UI screenshot check (Calvin, 11 Dec 2026):** before pushing any UI change,
+  screenshot every changed page at ~1280px wide and ~700px wide, inspect the
+  screenshots yourself, and fix any overflow, overlap, misalignment or cut-off
+  text. Do not report a UI change done without having looked at it rendered.
 
 1. **Originals untouched — LANGUAGE EXCEPTION (Calvin 2026-12-09):** original
    games' text must be English-only, no language selector, sentences proofread
