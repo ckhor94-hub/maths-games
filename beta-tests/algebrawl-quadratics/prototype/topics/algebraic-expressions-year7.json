@@ -1,0 +1,1896 @@
+{
+ "slug": "algebraic-expressions-year7",
+ "title": "Algebraic Expressions",
+ "yearLevel": 7,
+ "subject": "Mathematics",
+ "strand": "Number and Algebra",
+ "games": [
+  "algebrawl-quadratics"
+ ],
+ "difficultyBands": [
+  "general",
+  "extension"
+ ],
+ "difficultyMode": "pick-one-band",
+ "bosses": [
+  "gauss",
+  "newton",
+  "fibonacci"
+ ],
+ "estimatedMinutes": 20,
+ "status": "sample-awaiting-teacher-approval",
+ "questions": [
+  {
+   "id": "alg7-g-gauss-01",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "In 4n + 7, which letter is the variable?",
+   "latex": "\\text{In }4n+7\\text{, which letter is the variable?}",
+   "options": [
+    "n",
+    "4",
+    "7",
+    "\\text{none}"
+   ],
+   "correctIndex": 0,
+   "explanation": "The variable is the letter representing a number, which is n.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-02",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "What is the coefficient of n in 6n + 2? Type the number.",
+   "latex": "\\text{Coefficient of n in }6n+2",
+   "acceptedAnswers": [
+    "6"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "The coefficient is the number multiplying n, which is 6.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-03",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "In 5m − 3, what is the constant term?",
+   "latex": "\\text{In }5m-3\\text{, what is the constant term?}",
+   "options": [
+    "5m",
+    "5",
+    "-3",
+    "3"
+   ],
+   "correctIndex": 2,
+   "explanation": "The constant term is the number on its own, −3.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-04",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "How many terms are in 3a + 5b − 2? Type the number.",
+   "latex": "\\text{How many terms in }3a+5b-2\\text{?}",
+   "acceptedAnswers": [
+    "3"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "The terms are 3a, 5b and −2, so there are 3 terms.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-05",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Write an expression for 5 more than n.",
+   "latex": "\\text{Write an expression for 5 more than n.}",
+   "options": [
+    "n+5",
+    "5n",
+    "n-5",
+    "5-n"
+   ],
+   "correctIndex": 0,
+   "explanation": "Five more than n means start with n and add 5, giving n + 5.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-06",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Write an expression for 3 times g.",
+   "latex": "\\text{Write an expression for 3 times g.}",
+   "options": [
+    "g+3",
+    "3+g",
+    "\\frac{3}{g}",
+    "3g"
+   ],
+   "correctIndex": 3,
+   "explanation": "Three times g is 3 × g, written as 3g.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-07",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Write an expression for n divided by 4.",
+   "latex": "\\text{Write an expression for n divided by 4.}",
+   "options": [
+    "4n",
+    "n-4",
+    "\\frac{n}{4}",
+    "\\frac{4}{n}"
+   ],
+   "correctIndex": 2,
+   "explanation": "n divided by 4 is written as n/4.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-08",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Write an expression for 5 less than n.",
+   "latex": "\\text{Write an expression for 5 less than n.}",
+   "options": [
+    "5n",
+    "n-5",
+    "5-n",
+    "n+5"
+   ],
+   "correctIndex": 1,
+   "explanation": "Five less than n means start with n and subtract 5, giving n − 5.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-09",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which expression is the same as 3 × g?",
+   "latex": "\\text{Which is the same as }3\\times g\\text{?}",
+   "options": [
+    "3g",
+    "3+g",
+    "g3",
+    "\\frac{g}{3}"
+   ],
+   "correctIndex": 0,
+   "explanation": "In algebra, 3 × g is written as 3g with no multiplication sign.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-10",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which expression is the same as g × 3?",
+   "latex": "\\text{Which is the same as }g\\times 3\\text{?}",
+   "options": [
+    "g3",
+    "g+3",
+    "\\frac{3}{g}",
+    "3g"
+   ],
+   "correctIndex": 3,
+   "explanation": "Multiplication can be done in either order, so g × 3 is written as 3g.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-11",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which expression is the same as n ÷ 4?",
+   "latex": "\\text{Which is the same as }n\\div 4\\text{?}",
+   "options": [
+    "4n",
+    "n-4",
+    "\\frac{n}{4}",
+    "\\frac{4}{n}"
+   ],
+   "correctIndex": 2,
+   "explanation": "Division is written as a fraction, so n ÷ 4 is n/4.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-12",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "What is the coefficient of x in x + 9? Type the number.",
+   "latex": "\\text{Coefficient of x in }x+9",
+   "acceptedAnswers": [
+    "1"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "x means 1 × x, so the coefficient is 1.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-13",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A bag holds g chocolates. Which expression shows the chocolates in 4 bags?",
+   "latex": "\\text{A bag holds g chocolates. Chocolates in 4 bags?}",
+   "options": [
+    "4g",
+    "g+4",
+    "\\frac{g}{4}",
+    "4+g"
+   ],
+   "correctIndex": 0,
+   "explanation": "Four bags each hold g chocolates, so the total is 4 × g = 4g.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-14",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Write an expression for double n, then add 1.",
+   "latex": "\\text{Write an expression for double n, then add 1.}",
+   "options": [
+    "n+2",
+    "2(n+1)",
+    "n^2+1",
+    "2n+1"
+   ],
+   "correctIndex": 3,
+   "explanation": "Double n is 2n, and then adding 1 gives 2n + 1.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-15",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "How many terms are in 8p? Type the number.",
+   "latex": "\\text{How many terms in }8p\\text{?}",
+   "acceptedAnswers": [
+    "1"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "8p is a single term, so there is 1 term.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-16",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which word describes the 9 in 2y + 9?",
+   "latex": "\\text{Which word describes the 9 in }2y+9\\text{?}",
+   "options": [
+    "\\text{term in y}",
+    "\\text{constant}",
+    "\\text{coefficient}",
+    "\\text{variable}"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 9 does not change with y, so it is the constant.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-17",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "What is the coefficient of m in 12m − 5? Type the number.",
+   "latex": "\\text{Coefficient of m in }12m-5",
+   "acceptedAnswers": [
+    "12"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "The number multiplying m is 12, so the coefficient is 12.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-gauss-18",
+   "difficulty": "general",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "In 7k + 4, what number is added to 7k? Type the number.",
+   "latex": "\\text{In }7k+4\\text{, what number is added?}",
+   "acceptedAnswers": [
+    "4"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "The expression 7k + 4 adds the constant 4.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-01",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 3g + 2 when g = 4.",
+   "latex": "\\text{Evaluate }3g+2\\text{ when g = 4.}",
+   "acceptedAnswers": [
+    "14"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute g = 4: 3 × 4 + 2 = 12 + 2 = 14.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-02",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 5n − 3 when n = 6.",
+   "latex": "\\text{Evaluate }5n-3\\text{ when n = 6.}",
+   "options": [
+    "33",
+    "8",
+    "56",
+    "27"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute n = 6: 5 × 6 − 3 = 30 − 3 = 27.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-03",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate n + 9 when n = 7.",
+   "latex": "\\text{Evaluate }n+9\\text{ when n = 7.}",
+   "options": [
+    "2",
+    "79",
+    "16",
+    "63"
+   ],
+   "correctIndex": 2,
+   "explanation": "Substitute n = 7: 7 + 9 = 16.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-04",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 4m when m = 8.",
+   "latex": "\\text{Evaluate }4m\\text{ when m = 8.}",
+   "acceptedAnswers": [
+    "32"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "4m means 4 × m, so 4 × 8 = 32.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-05",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 20 − 2x when x = 5.",
+   "latex": "\\text{Evaluate }20-2x\\text{ when x = 5.}",
+   "options": [
+    "10",
+    "90",
+    "30",
+    "13"
+   ],
+   "correctIndex": 0,
+   "explanation": "Multiply first: 2 × 5 = 10, then 20 − 10 = 10.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-06",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "A carry-on bag size is l + w + d. Find the size when l = 55, w = 40 and d = 25.",
+   "latex": "\\text{Bag size l + w + d, l = 55, w = 40, d = 25.}",
+   "acceptedAnswers": [
+    "120"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute the values: 55 + 40 + 25 = 120.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-07",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 6a + 1 when a = 3.",
+   "latex": "\\text{Evaluate }6a+1\\text{ when a = 3.}",
+   "options": [
+    "17",
+    "63",
+    "19",
+    "10"
+   ],
+   "correctIndex": 2,
+   "explanation": "Substitute a = 3: 6 × 3 + 1 = 18 + 1 = 19.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-08",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate n ÷ 4 when n = 28.",
+   "latex": "\\text{Evaluate }\\frac{n}{4}\\text{ when n = 28.}",
+   "acceptedAnswers": [
+    "7"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute n = 28: 28 ÷ 4 = 7.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-09",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2p + 7 when p = 9.",
+   "latex": "\\text{Evaluate }2p+7\\text{ when p = 9.}",
+   "options": [
+    "25",
+    "18",
+    "11",
+    "36"
+   ],
+   "correctIndex": 0,
+   "explanation": "Substitute p = 9: 2 × 9 + 7 = 18 + 7 = 25.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-10",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Tickets cost 8 dollars each plus a 3 dollar booking fee, so the cost is 8t + 3. Find the cost when t = 5.",
+   "latex": "\\text{Cost 8t + 3 dollars. Find the cost when t = 5.}",
+   "options": [
+    "16",
+    "37",
+    "85",
+    "43"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute t = 5: 8 × 5 + 3 = 40 + 3 = 43 dollars.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-11",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 9 − n when n = 4.",
+   "latex": "\\text{Evaluate }9-n\\text{ when n = 4.}",
+   "options": [
+    "-5",
+    "36",
+    "5",
+    "13"
+   ],
+   "correctIndex": 2,
+   "explanation": "Substitute n = 4: 9 − 4 = 5.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-12",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 7b − 6 when b = 4.",
+   "latex": "\\text{Evaluate }7b-6\\text{ when b = 4.}",
+   "options": [
+    "68",
+    "22",
+    "5",
+    "34"
+   ],
+   "correctIndex": 1,
+   "explanation": "Substitute b = 4: 7 × 4 − 6 = 28 − 6 = 22.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-13",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 10 + 3c when c = 6.",
+   "latex": "\\text{Evaluate }10+3c\\text{ when c = 6.}",
+   "acceptedAnswers": [
+    "28"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Multiply first: 3 × 6 = 18, then 10 + 18 = 28.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-14",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A rectangle has perimeter 2l + 2w. Find the perimeter when l = 9 and w = 4.",
+   "latex": "\\text{Perimeter 2l + 2w, l = 9, w = 4.}",
+   "options": [
+    "13",
+    "36",
+    "22",
+    "26"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute: 2 × 9 + 2 × 4 = 18 + 8 = 26.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-15",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 15 ÷ n + 2 when n = 5.",
+   "latex": "\\text{Evaluate }\\frac{15}{n}+2\\text{ when n = 5.}",
+   "options": [
+    "1",
+    "22",
+    "5",
+    "7"
+   ],
+   "correctIndex": 2,
+   "explanation": "Divide first: 15 ÷ 5 = 3, then 3 + 2 = 5.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-16",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 5k + 5 when k = 7.",
+   "latex": "\\text{Evaluate }5k+5\\text{ when k = 7.}",
+   "acceptedAnswers": [
+    "40"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute k = 7: 5 × 7 + 5 = 35 + 5 = 40.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-17",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 3(n + 2) when n = 4.",
+   "latex": "\\text{Evaluate }3(n+2)\\text{ when n = 4.}",
+   "options": [
+    "18",
+    "14",
+    "9",
+    "24"
+   ],
+   "correctIndex": 0,
+   "explanation": "Brackets first: n + 2 = 6, then 3 × 6 = 18.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-newton-18",
+   "difficulty": "general",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 12 − n ÷ 3 when n = 12.",
+   "latex": "\\text{Evaluate }12-\\frac{n}{3}\\text{ when n = 12.}",
+   "options": [
+    "0",
+    "16",
+    "9",
+    "8"
+   ],
+   "correctIndex": 3,
+   "explanation": "Divide first: 12 ÷ 3 = 4, then 12 − 4 = 8.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-01",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "A taxi charges 4 dollars plus 2 dollars per kilometre, so the fare is 4 + 2k. Find the fare for k = 9 kilometres.",
+   "latex": "\\text{Fare 4 + 2k dollars, k = 9.}",
+   "acceptedAnswers": [
+    "22"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute k = 9: 4 + 2 × 9 = 4 + 18 = 22 dollars.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-02",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2(n + 3) when n = 5.",
+   "latex": "\\text{Evaluate }2(n+3)\\text{ when n = 5.}",
+   "options": [
+    "13",
+    "10",
+    "30",
+    "16"
+   ],
+   "correctIndex": 3,
+   "explanation": "Brackets first: 5 + 3 = 8, then 2 × 8 = 16.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-03",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2n + 3 when n = 5.",
+   "latex": "\\text{Evaluate }2n+3\\text{ when n = 5.}",
+   "options": [
+    "10",
+    "7",
+    "13",
+    "16"
+   ],
+   "correctIndex": 2,
+   "explanation": "Multiply first: 2 × 5 = 10, then 10 + 3 = 13.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-04",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate n² when n = 5.",
+   "latex": "\\text{Evaluate }n^2\\text{ when n = 5.}",
+   "acceptedAnswers": [
+    "25"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "n² means n × n, so 5 × 5 = 25.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-05",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate n² + 4 when n = 3.",
+   "latex": "\\text{Evaluate }n^2+4\\text{ when n = 3.}",
+   "options": [
+    "13",
+    "10",
+    "49",
+    "7"
+   ],
+   "correctIndex": 0,
+   "explanation": "Square first: 3² = 9, then 9 + 4 = 13.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-06",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Sam has n stickers. Mia has 3 more than Sam, and together they have n + (n + 3). How many together when n = 8?",
+   "latex": "\\text{Together n + (n + 3), n = 8.}",
+   "options": [
+    "11",
+    "16",
+    "24",
+    "19"
+   ],
+   "correctIndex": 3,
+   "explanation": "Sam has 8 and Mia has 11, so together they have 8 + 11 = 19.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-07",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 4(n − 2) when n = 9.",
+   "latex": "\\text{Evaluate }4(n-2)\\text{ when n = 9.}",
+   "acceptedAnswers": [
+    "28"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 9 − 2 = 7, then 4 × 7 = 28.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-08",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A square garden has side length s metres, so its area is s². What is the area when s = 7?",
+   "latex": "\\text{Area s squared, s = 7.}",
+   "options": [
+    "72",
+    "49",
+    "14",
+    "28"
+   ],
+   "correctIndex": 1,
+   "explanation": "Area is 7 × 7 = 49 square metres.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-09",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 30 ÷ (n + 2) when n = 4.",
+   "latex": "\\text{Evaluate }\\frac{30}{n+2}\\text{ when n = 4.}",
+   "options": [
+    "5",
+    "9",
+    "3",
+    "7"
+   ],
+   "correctIndex": 0,
+   "explanation": "Brackets first: 4 + 2 = 6, then 30 ÷ 6 = 5.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-10",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "A baker makes 6 trays of n rolls and 5 extra rolls, giving 6n + 5 rolls. How many rolls when n = 12?",
+   "latex": "\\text{Rolls 6n + 5, n = 12.}",
+   "acceptedAnswers": [
+    "77"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute n = 12: 6 × 12 + 5 = 72 + 5 = 77 rolls.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-11",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 3n² when n = 2.",
+   "latex": "\\text{Evaluate }3n^2\\text{ when n = 2.}",
+   "options": [
+    "18",
+    "6",
+    "12",
+    "36"
+   ],
+   "correctIndex": 2,
+   "explanation": "Square n first: 2² = 4, then 3 × 4 = 12.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-12",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (n + 1)² when n = 4.",
+   "latex": "\\text{Evaluate }(n+1)^2\\text{ when n = 4.}",
+   "options": [
+    "20",
+    "25",
+    "17",
+    "10"
+   ],
+   "correctIndex": 1,
+   "explanation": "Brackets first: 4 + 1 = 5, then 5² = 25.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-13",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 5(n + 4) − 10 when n = 6.",
+   "latex": "\\text{Evaluate }5(n+4)-10\\text{ when n = 6.}",
+   "acceptedAnswers": [
+    "40"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 5 × 10 = 50, then 50 − 10 = 40.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-14",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A phone plan costs 20 dollars plus 5 dollars per gigabyte, so the cost is 20 + 5g. Which expression shows the cost for g gigabytes?",
+   "latex": "\\text{Phone plan: 20 dollars plus 5 dollars per gigabyte.}",
+   "options": [
+    "25g",
+    "5+20g",
+    "20g+5",
+    "20+5g"
+   ],
+   "correctIndex": 3,
+   "explanation": "The fixed 20 dollars is added to 5 dollars for each gigabyte, giving 20 + 5g.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-15",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate n² − n when n = 6.",
+   "latex": "\\text{Evaluate }n^2-n\\text{ when n = 6.}",
+   "options": [
+    "42",
+    "36",
+    "30",
+    "6"
+   ],
+   "correctIndex": 2,
+   "explanation": "Square first: 6² = 36, then 36 − 6 = 30.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-16",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate (20 − n) ÷ 4 when n = 8.",
+   "latex": "\\text{Evaluate }\\frac{20-n}{4}\\text{ when n = 8.}",
+   "acceptedAnswers": [
+    "3"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 20 − 8 = 12, then 12 ÷ 4 = 3.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-17",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2(n + 3) + n when n = 4.",
+   "latex": "\\text{Evaluate }2(n+3)+n\\text{ when n = 4.}",
+   "options": [
+    "18",
+    "14",
+    "22",
+    "11"
+   ],
+   "correctIndex": 0,
+   "explanation": "Brackets first: 2 × 7 = 14, then 14 + 4 = 18.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-g-fib-18",
+   "difficulty": "general",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A ribbon n centimetres long is cut into 5 equal pieces, then 2 centimetres is trimmed from one piece. Which expression shows that piece?",
+   "latex": "\\text{Ribbon n cm cut into 5 equal pieces, then 2 cm trimmed from one piece.}",
+   "options": [
+    "\\frac{n-2}{5}",
+    "5n-2",
+    "\\frac{5}{n}-2",
+    "\\frac{n}{5}-2"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each piece is n/5 centimetres, and trimming 2 gives n/5 − 2.",
+   "estimatedSeconds": 50
+  },
+  {
+   "id": "alg7-e-gauss-01",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 3g + m when g = 5 and m = 2.",
+   "latex": "\\text{Evaluate }3g+m\\text{ when g = 5, m = 2.}",
+   "acceptedAnswers": [
+    "17"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 3 × 5 + 2 = 15 + 2 = 17.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-02",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2n² when n = 4.",
+   "latex": "\\text{Evaluate }2n^2\\text{ when n = 4.}",
+   "options": [
+    "64",
+    "16",
+    "8",
+    "32"
+   ],
+   "correctIndex": 3,
+   "explanation": "Square n first: 4² = 16, then 2 × 16 = 32.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-03",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (2n)² when n = 4.",
+   "latex": "\\text{Evaluate }(2n)^2\\text{ when n = 4.}",
+   "options": [
+    "16",
+    "24",
+    "64",
+    "32"
+   ],
+   "correctIndex": 2,
+   "explanation": "Brackets first: 2 × 4 = 8, then 8² = 64.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-04",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 4a − 3b when a = 7 and b = 5.",
+   "latex": "\\text{Evaluate }4a-3b\\text{ when a = 7, b = 5.}",
+   "acceptedAnswers": [
+    "13"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 4 × 7 − 3 × 5 = 28 − 15 = 13.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-05",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (n + 6) ÷ 3 when n = 9.",
+   "latex": "\\text{Evaluate }\\frac{n+6}{3}\\text{ when n = 9.}",
+   "options": [
+    "5",
+    "11",
+    "3",
+    "15"
+   ],
+   "correctIndex": 0,
+   "explanation": "Brackets first: 9 + 6 = 15, then 15 ÷ 3 = 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-06",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2(a + b) when a = 6 and b = 4.",
+   "latex": "\\text{Evaluate }2(a+b)\\text{ when a = 6, b = 4.}",
+   "options": [
+    "16",
+    "12",
+    "48",
+    "20"
+   ],
+   "correctIndex": 3,
+   "explanation": "Brackets first: 6 + 4 = 10, then 2 × 10 = 20.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-07",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate n² + m² when n = 3 and m = 4.",
+   "latex": "\\text{Evaluate }n^2+m^2\\text{ when n = 3, m = 4.}",
+   "acceptedAnswers": [
+    "25"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Square each value: 9 + 16 = 25.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-08",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 5x − y when x = 6 and y = 14.",
+   "latex": "\\text{Evaluate }5x-y\\text{ when x = 6, y = 14.}",
+   "options": [
+    "20",
+    "16",
+    "44",
+    "5"
+   ],
+   "correctIndex": 1,
+   "explanation": "Substitute: 5 × 6 − 14 = 30 − 14 = 16.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-09",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 36 ÷ n + m when n = 9 and m = 7.",
+   "latex": "\\text{Evaluate }\\frac{36}{n}+m\\text{ when n = 9, m = 7.}",
+   "options": [
+    "11",
+    "52",
+    "2",
+    "4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Divide first: 36 ÷ 9 = 4, then 4 + 7 = 11.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-10",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 3(n + m) when n = 8 and m = 5.",
+   "latex": "\\text{Evaluate }3(n+m)\\text{ when n = 8, m = 5.}",
+   "acceptedAnswers": [
+    "39"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 8 + 5 = 13, then 3 × 13 = 39.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-11",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (a − b)² when a = 9 and b = 5.",
+   "latex": "\\text{Evaluate }(a-b)^2\\text{ when a = 9, b = 5.}",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "56"
+   ],
+   "correctIndex": 2,
+   "explanation": "Brackets first: 9 − 5 = 4, then 4² = 16.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-12",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2p + 3q when p = 7 and q = 4.",
+   "latex": "\\text{Evaluate }2p+3q\\text{ when p = 7, q = 4.}",
+   "options": [
+    "14",
+    "26",
+    "18",
+    "38"
+   ],
+   "correctIndex": 1,
+   "explanation": "Substitute: 2 × 7 + 3 × 4 = 14 + 12 = 26.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-13",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate (5g + 2m) ÷ 4 when g = 4 and m = 6.",
+   "latex": "\\text{Evaluate }\\frac{5g+2m}{4}\\text{ when g = 4, m = 6.}",
+   "acceptedAnswers": [
+    "8"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Numerator first: 20 + 12 = 32, then 32 ÷ 4 = 8.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-14",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate n³ when n = 3.",
+   "latex": "\\text{Evaluate }n^3\\text{ when n = 3.}",
+   "options": [
+    "9",
+    "6",
+    "33",
+    "27"
+   ],
+   "correctIndex": 3,
+   "explanation": "n³ means n × n × n, so 3 × 3 × 3 = 27.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-15",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 4(n − 3) + m when n = 10 and m = 6.",
+   "latex": "\\text{Evaluate }4(n-3)+m\\text{ when n = 10, m = 6.}",
+   "options": [
+    "28",
+    "52",
+    "34",
+    "43"
+   ],
+   "correctIndex": 2,
+   "explanation": "Brackets first: 4 × 7 = 28, then 28 + 6 = 34.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-16",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 6a ÷ b when a = 10 and b = 4.",
+   "latex": "\\text{Evaluate }\\frac{6a}{b}\\text{ when a = 10, b = 4.}",
+   "acceptedAnswers": [
+    "15"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 6 × 10 = 60, then 60 ÷ 4 = 15.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-17",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2n² − 5 when n = 5.",
+   "latex": "\\text{Evaluate }2n^2-5\\text{ when n = 5.}",
+   "options": [
+    "45",
+    "95",
+    "15",
+    "55"
+   ],
+   "correctIndex": 0,
+   "explanation": "Square first: 2 × 25 = 50, then 50 − 5 = 45.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-gauss-18",
+   "difficulty": "extension",
+   "boss": "gauss",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (m + n)(m − n) when m = 7 and n = 3, by substituting first.",
+   "latex": "\\text{Evaluate }(m+n)(m-n)\\text{ when m = 7, n = 3.}",
+   "options": [
+    "10",
+    "21",
+    "58",
+    "40"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute first: (7 + 3)(7 − 3) = 10 × 4 = 40.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-01",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 4n + 1 when n = 2.5.",
+   "latex": "\\text{Evaluate }4n+1\\text{ when n = 2.5.}",
+   "acceptedAnswers": [
+    "11"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 4 × 2.5 = 10, then 10 + 1 = 11.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-02",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 6m − 2 when m = 1.5.",
+   "latex": "\\text{Evaluate }6m-2\\text{ when m = 1.5.}",
+   "options": [
+    "11",
+    "6.5",
+    "9",
+    "7"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute: 6 × 1.5 = 9, then 9 − 2 = 7.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-03",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 8n when n = 3/4. Give the answer as a whole number.",
+   "latex": "\\text{Evaluate }8n\\text{ when n is three quarters.}",
+   "options": [
+    "11",
+    "24",
+    "6",
+    "2"
+   ],
+   "correctIndex": 2,
+   "explanation": "Eight lots of three quarters is 24 quarters, which is 6.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-04",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 10 − 2x when x = 3.5.",
+   "latex": "\\text{Evaluate }10-2x\\text{ when x = 3.5.}",
+   "acceptedAnswers": [
+    "3"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Multiply first: 2 × 3.5 = 7, then 10 − 7 = 3.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-05",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate n ÷ 2 + 5 when n = 7. Give the answer as a decimal.",
+   "latex": "\\text{Evaluate }\\frac{n}{2}+5\\text{ when n = 7.}",
+   "options": [
+    "8.5",
+    "6",
+    "3.5",
+    "12"
+   ],
+   "correctIndex": 0,
+   "explanation": "Divide first: 7 ÷ 2 = 3.5, then 3.5 + 5 = 8.5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-06",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A plumber charges 80 dollars plus 60 dollars per hour, so the cost is 80 + 60h. Find the cost for h = 2.5 hours.",
+   "latex": "\\text{Plumber cost 80 + 60h dollars, h = 2.5.}",
+   "options": [
+    "200",
+    "142.5",
+    "350",
+    "230"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute: 80 + 60 × 2.5 = 80 + 150 = 230 dollars.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-07",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 3(n + 0.5) when n = 4.5.",
+   "latex": "\\text{Evaluate }3(n+0.5)\\text{ when n = 4.5.}",
+   "acceptedAnswers": [
+    "15"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 4.5 + 0.5 = 5, then 3 × 5 = 15.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-08",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which is larger when n = 6: 3n + 4 or 4n − 5, and by how much?",
+   "latex": "\\text{When n = 6, compare 3n + 4 and 4n − 5.}",
+   "options": [
+    "\\text{3n + 4 is larger by 9}",
+    "\\text{3n + 4 is larger by 3}",
+    "\\text{4n − 5 is larger by 3}",
+    "\\text{They are equal}"
+   ],
+   "correctIndex": 1,
+   "explanation": "When n = 6, 3n + 4 = 22 and 4n − 5 = 19, so 3n + 4 is larger by 3.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-09",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 12n when n = 5/6.",
+   "latex": "\\text{Evaluate }12n\\text{ when n is five sixths.}",
+   "options": [
+    "10",
+    "2",
+    "17",
+    "60"
+   ],
+   "correctIndex": 0,
+   "explanation": "Twelve lots of five sixths is 60 sixths, which is 10.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-10",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 2.5k + 4 when k = 6.",
+   "latex": "\\text{Evaluate }2.5k+4\\text{ when k = 6.}",
+   "options": [
+    "15",
+    "39",
+    "11",
+    "19"
+   ],
+   "correctIndex": 3,
+   "explanation": "Substitute: 2.5 × 6 = 15, then 15 + 4 = 19.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-11",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A tank holds 50 litres and drains at 3 litres per minute, so after t minutes it holds 50 − 3t litres. How much is left after t = 12 minutes?",
+   "latex": "\\text{Tank holds 50 − 3t litres, t = 12.}",
+   "options": [
+    "35",
+    "36",
+    "14",
+    "86"
+   ],
+   "correctIndex": 2,
+   "explanation": "Substitute: 50 − 3 × 12 = 50 − 36 = 14 litres.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-12",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate (n + 3) ÷ 2 when n = 4. Give the answer as a decimal.",
+   "latex": "\\text{Evaluate }\\frac{n+3}{2}\\text{ when n = 4.}",
+   "options": [
+    "7",
+    "3.5",
+    "5",
+    "0.5"
+   ],
+   "correctIndex": 1,
+   "explanation": "Brackets first: 4 + 3 = 7, then 7 ÷ 2 = 3.5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-13",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 5m + 2.5 when m = 3.",
+   "latex": "\\text{Evaluate }5m+2.5\\text{ when m = 3.}",
+   "acceptedAnswers": [
+    "17.5"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 5 × 3 = 15, then 15 + 2.5 = 17.5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-14",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Which expression gives the larger value when n = 10: n² or 9n + 5?",
+   "latex": "\\text{When n = 10, compare n squared and 9n + 5.}",
+   "options": [
+    "\\text{9n + 5 is larger}",
+    "\\text{They are equal}",
+    "\\text{n² is smaller by 5}",
+    "\\text{n² is larger}"
+   ],
+   "correctIndex": 3,
+   "explanation": "When n = 10, n² = 100 and 9n + 5 = 95, so n² is larger.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-15",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 4(n − 1.5) when n = 6.",
+   "latex": "\\text{Evaluate }4(n-1.5)\\text{ when n = 6.}",
+   "acceptedAnswers": [
+    "18"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Brackets first: 6 − 1.5 = 4.5, then 4 × 4.5 = 18.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-16",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A recipe uses 0.4 kg of flour per loaf plus 0.2 kg for dusting, so flour needed is 0.4b + 0.2 kg for b loaves. How much flour for b = 7 loaves?",
+   "latex": "\\text{Flour 0.4b + 0.2 kg, b = 7.}",
+   "options": [
+    "7.6",
+    "3",
+    "2.8",
+    "4.2"
+   ],
+   "correctIndex": 1,
+   "explanation": "Substitute: 0.4 × 7 + 0.2 = 2.8 + 0.2 = 3 kg.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-17",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Evaluate 9 − n² when n = 2.",
+   "latex": "\\text{Evaluate }9-n^2\\text{ when n = 2.}",
+   "options": [
+    "5",
+    "49",
+    "13",
+    "7"
+   ],
+   "correctIndex": 0,
+   "explanation": "Square first: 2² = 4, then 9 − 4 = 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-newton-18",
+   "difficulty": "extension",
+   "boss": "newton",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "Evaluate 7x − 4y when x = 3.5 and y = 2.",
+   "latex": "\\text{Evaluate }7x-4y\\text{ when x = 3.5, y = 2.}",
+   "acceptedAnswers": [
+    "16.5"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Substitute: 7 × 3.5 = 24.5 and 4 × 2 = 8, so 24.5 − 8 = 16.5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-01",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "By testing values, find n so that 4n + 1 = 29.",
+   "latex": "\\text{Find n so that }4n+1=29\\text{.}",
+   "acceptedAnswers": [
+    "7"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Testing n = 7 gives 4 × 7 + 1 = 29, so n = 7.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-02",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A pattern has 5, 9, 13, 17 dots in figures 1, 2, 3, 4. Which expression gives the dots in figure n?",
+   "latex": "\\text{Pattern: 5, 9, 13, 17 dots. Expression for figure n?}",
+   "options": [
+    "5n",
+    "n+4",
+    "4n+5",
+    "4n+1"
+   ],
+   "correctIndex": 3,
+   "explanation": "The pattern grows by 4 each time and figure 1 has 5, so figure n has 4n + 1 dots.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-03",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A table shows n = 1, 2, 3 giving values 7, 10, 13. Which expression matches the table?",
+   "latex": "\\text{Table: n = 1, 2, 3 gives 7, 10, 13. Which expression?}",
+   "options": [
+    "n+6",
+    "3n+7",
+    "3n+4",
+    "7n"
+   ],
+   "correctIndex": 2,
+   "explanation": "The values grow by 3 each time, and 3 × 1 + 4 = 7, so the expression is 3n + 4.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-04",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "By testing values, find n so that 3(n + 2) = 27.",
+   "latex": "\\text{Find n so that }3(n+2)=27\\text{.}",
+   "acceptedAnswers": [
+    "7"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Testing n = 7 gives 3 × 9 = 27, so n = 7.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-05",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Matchsticks make triangles in a row: 3, 5, 7, 9 matches for 1, 2, 3, 4 triangles. Which expression gives the matches for n triangles?",
+   "latex": "\\text{Triangles in a row: 3, 5, 7, 9 matches. Expression for n triangles?}",
+   "options": [
+    "2n+1",
+    "3n",
+    "n+2",
+    "2n+3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Each extra triangle adds 2 matches, and 2 × 1 + 1 = 3, so n triangles need 2n + 1 matches.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-06",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "By testing values, which n makes n² + 3 equal 28?",
+   "latex": "\\text{Which n makes }n^2+3=28\\text{?}",
+   "options": [
+    "25",
+    "12.5",
+    "31",
+    "5"
+   ],
+   "correctIndex": 3,
+   "explanation": "Testing n = 5 gives 25 + 3 = 28, so n = 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-07",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "By testing values, find n so that 50 − 6n = 14.",
+   "latex": "\\text{Find n so that }50-6n=14\\text{.}",
+   "acceptedAnswers": [
+    "6"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Testing n = 6 gives 50 − 36 = 14, so n = 6.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-08",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A hall has rows of chairs. Each row has c chairs and there are 12 rows, plus 5 spare chairs. Which expression shows the total chairs?",
+   "latex": "\\text{12 rows of c chairs, plus 5 spare chairs.}",
+   "options": [
+    "12(c+5)",
+    "12c+5",
+    "17c",
+    "c+17"
+   ],
+   "correctIndex": 1,
+   "explanation": "Twelve rows of c chairs is 12c, plus 5 spares gives 12c + 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-09",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A sequence starts 2, 6, 12, 20 for n = 1, 2, 3, 4. Which expression matches? Test each option.",
+   "latex": "\\text{Sequence: 2, 6, 12, 20 for n = 1, 2, 3, 4. Which expression?}",
+   "options": [
+    "n(n+1)",
+    "4n-2",
+    "n^2+1",
+    "2n^2"
+   ],
+   "correctIndex": 0,
+   "explanation": "Testing n = 3 gives 3 × 4 = 12, and the other options fail for later terms, so n(n + 1) matches.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-10",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "By testing values, find n so that 2n² = 50.",
+   "latex": "\\text{Find n so that }2n^2=50\\text{.}",
+   "acceptedAnswers": [
+    "5"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Testing n = 5 gives 2 × 25 = 50, so n = 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-11",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A table shows x = 2, 4, 6 giving values 11, 21, 31. Which expression matches the table?",
+   "latex": "\\text{Table: x = 2, 4, 6 gives 11, 21, 31. Which expression?}",
+   "options": [
+    "10x-9",
+    "5x+11",
+    "5x+1",
+    "x+9"
+   ],
+   "correctIndex": 2,
+   "explanation": "Testing x = 4 gives 5 × 4 + 1 = 21, so 5x + 1 matches every row.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-12",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "By testing values, which n makes (n + 3)² equal 64?",
+   "latex": "\\text{Which n makes }(n+3)^2=64\\text{?}",
+   "options": [
+    "29",
+    "5",
+    "8",
+    "61"
+   ],
+   "correctIndex": 1,
+   "explanation": "Testing n = 5 gives 8² = 64, so n = 5.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-13",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "A pattern adds 7 each time starting at 4: 4, 11, 18, 25. How many are in figure 10?",
+   "latex": "\\text{Pattern: 4, 11, 18, 25. Figure 10?}",
+   "acceptedAnswers": [
+    "67"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Figure n has 7n − 3, so figure 10 has 70 − 3 = 67.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-14",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A gardener plants n rows with 8 seedlings in each row, then removes 6 seedlings. Which expression shows the seedlings left?",
+   "latex": "\\text{n rows of 8 seedlings, then 6 removed.}",
+   "options": [
+    "8(n-6)",
+    "n-6",
+    "6n-8",
+    "8n-6"
+   ],
+   "correctIndex": 3,
+   "explanation": "There are 8n seedlings at first, and removing 6 gives 8n − 6.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-15",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "By testing values, which n makes 5n − 4 equal 3n + 10?",
+   "latex": "\\text{Which n makes }5n-4=3n+10\\text{?}",
+   "options": [
+    "14",
+    "2",
+    "7",
+    "3"
+   ],
+   "correctIndex": 2,
+   "explanation": "Testing n = 7 gives 31 on both sides, so n = 7.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-16",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "typed",
+   "instruction": "Type your answer:",
+   "prompt": "By testing values, find n so that n ÷ 3 + 5 = 12.",
+   "latex": "\\text{Find n so that }\\frac{n}{3}+5=12\\text{.}",
+   "acceptedAnswers": [
+    "21"
+   ],
+   "tolerance": 0,
+   "placeholder": "Type your answer",
+   "explanation": "Testing n = 21 gives 7 + 5 = 12, so n = 21.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-17",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "Squares are made from tiles: side lengths 1, 2, 3, 4 use 1, 4, 9, 16 tiles. Which expression gives the tiles for side length n?",
+   "latex": "\\text{Tile squares: sides 1, 2, 3, 4 use 1, 4, 9, 16 tiles.}",
+   "options": [
+    "n^2",
+    "2n",
+    "4n",
+    "n+3"
+   ],
+   "correctIndex": 0,
+   "explanation": "The tiles form a square, so side length n needs n × n = n² tiles.",
+   "estimatedSeconds": 75
+  },
+  {
+   "id": "alg7-e-fib-18",
+   "difficulty": "extension",
+   "boss": "fibonacci",
+   "type": "multiple-choice",
+   "instruction": "Choose the correct answer:",
+   "prompt": "A hire shop charges 15 dollars plus 9 dollars per day. Which expression shows the cost for d days, and what is the cost for 6 days?",
+   "latex": "\\text{Hire: 15 dollars plus 9 dollars per day, d days.}",
+   "options": [
+    "\\text{24d, costing 144 dollars}",
+    "\\text{9 + 15d, costing 99 dollars}",
+    "\\text{15 + 9d, costing 54 dollars}",
+    "\\text{15 + 9d, costing 69 dollars}"
+   ],
+   "correctIndex": 3,
+   "explanation": "The cost is 15 + 9d dollars, and for 6 days that is 15 + 54 = 69 dollars.",
+   "estimatedSeconds": 75
+  }
+ ]
+}

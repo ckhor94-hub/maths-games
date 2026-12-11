@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maths games</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F7F7F5;color:#1A1A1A;font-family:Inter,system-ui,sans-serif}
+button{font-family:inherit;cursor:pointer}
+header{display:flex;align-items:center;gap:8px;padding:14px 16px;background:#fff;border-bottom:1px solid #E4E4E0;flex-wrap:wrap}
+header h1{margin:0;font-size:18px;font-weight:600;flex:1}
+header label{font-size:13px;color:#5F5E5A}
+#sessionCode{width:84px;height:40px;border:1px solid #B4B2A9;border-radius:8px;padding:0 8px;font-size:15px;font-family:inherit}
+#helpBtn{width:40px;height:40px;border-radius:20px;border:1px solid #B4B2A9;background:#fff;font-size:15px;color:#444441}
+#sessionHelp{flex-basis:100%;font-size:13px;color:#444441;line-height:1.5}
+main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 16px;border-radius:20px;border:1px solid #B4B2A9;background:#fff;color:#1A1A1A;font-size:14px}
+.chip[aria-pressed="true"]{border-color:#0F6E56;background:#0F6E56;color:#fff;font-weight:500}
+#search{width:100%;height:44px;border:1px solid #B4B2A9;border-radius:10px;padding:0 14px;font-size:15px;font-family:inherit;background:#fff}
+.strand+.strand{margin-top:16px}
+.strand h2{margin:0 0 8px;font-size:12px;font-weight:500;color:#5F5E5A;letter-spacing:.04em;text-transform:uppercase}
+.topic{height:44px;padding:0 14px;border-radius:10px;border:1px solid #D3D1C7;background:#fff;color:#1A1A1A;font-size:14px}
+.topic[aria-pressed="true"]{border:2px solid #0F6E56;background:#E1F5EE;color:#085041;font-weight:600}
+.topic.original{border:1px dashed #888780;color:#444441}
+.topic.original[aria-pressed="true"]{border:2px solid #0F6E56;background:#E1F5EE;color:#085041}
+.level{display:flex;background:#EDEDEA;border-radius:12px;padding:4px;max-width:520px}
+.level button{flex:1;height:44px;border:0;border-radius:9px;background:transparent;color:#5F5E5A;font-size:15px}
+.level button[aria-pressed="true"]{background:#fff;color:#1A1A1A;font-weight:600}
+.heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.heading h2{margin:0;font-size:22px;font-weight:600}
+.heading span{font-size:13px;color:#5F5E5A}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.cards{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#fff;border:1px solid #E4E4E0;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.cardTop{display:flex;align-items:center;gap:8px}
+.card h3{margin:0;font-size:17px;font-weight:600;flex:1;overflow-wrap:anywhere}
+.tag{font-size:12px;font-weight:500;color:#633806;background:#FAEEDA;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.tag.approved{color:#085041;background:#E1F5EE}
+.tag.original{color:#444441;background:#EDEDEA}
+.meta{margin:0;font-size:13px;color:#5F5E5A;line-height:1.45}
+.actions{display:flex;gap:8px;margin-top:auto}
+.copy{flex:1;min-height:44px;border-radius:10px;border:0;background:#0F6E56;color:#fff;font-size:15px;font-weight:500}
+.preview{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #B4B2A9;background:#fff;color:#1A1A1A;font-size:15px;display:inline-flex;align-items:center;text-decoration:none}
+.board{width:44px;height:44px;border-radius:10px;border:1px solid #B4B2A9;background:#fff;display:flex;align-items:center;justify-content:center}
+.empty{color:#5F5E5A;font-size:15px}
+#toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:#111;color:#fff;padding:.6rem 1.2rem;border-radius:8px;display:none;max-width:92vw;text-align:center;z-index:10}
+.sr{position:absolute;left:-9999px}
+</style></head><body>
+<header>
+<h1>Maths games</h1>
+<label for="sessionCode">Session</label>
+<input id="sessionCode" maxlength="64" autocomplete="off" placeholder="e.g. 7B2">
+<button id="helpBtn" type="button" aria-label="What is a session code?" aria-expanded="false">?</button>
+<div id="sessionHelp" hidden>Type a code (e.g. your class, <strong>7B2</strong>) and every copied student link gets it added automatically. Students type their name once and the board button on each card shows live progress. Leave blank for normal links with no tracking.</div>
+</header>
+<main>
+<div class="chips" id="years" role="group" aria-label="Year"></div>
+<div><label class="sr" for="search">Find a topic</label><input id="search" placeholder="Find a topic" autocomplete="off"></div>
+<div id="topics"></div>
+<div class="level" id="level" role="group" aria-label="Level">
+<button type="button" data-level="general">General</button>
+<button type="button" data-level="extension">Extension</button>
+</div>
+<div class="heading"><h2 id="topicTitle"></h2><span id="topicMeta"></span></div>
+<div class="cards" id="cards"></div>
+</main>
+<div id="toast">Copied</div>
+<script>
+const FALLBACK_MANIFEST = {
+ "version": 1,
+ "updated": "2026-12-11",
+ "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
+ "entries": [
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "expanding-brackets",
+   "topicGroup": "expanding-brackets",
+   "title": "Expanding Brackets",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../lll-algebra/prototype/topics/expanding-brackets.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Full original game plus custom algebra level set from link",
+   "topic": "linear-equations",
+   "topicGroup": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../lll-algebra/prototype/topics/linear-equations.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "lll-algebra",
+   "gameName": "LLL Algebra",
+   "note": "Step-by-step equation solving, built-in levels",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/lll-algebra/",
+   "status": "default-original"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "percentages-year7",
+   "topicGroup": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 14,
+    "extension": 7
+   },
+   "topicFile": "../../math-rush/prototype/real/topics/percentages-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Real Math Rush look, custom topic loaded from link",
+   "topic": "fractions-year7",
+   "topicGroup": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 8,
+    "extension": 4
+   },
+   "topicFile": "../../math-rush/prototype/real/topics/fractions-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "math-rush",
+   "gameName": "Math Rush",
+   "note": "Original game, built-in modes",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/",
+   "status": "default-original"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "percentages-indices",
+   "topicGroup": "percentages-indices",
+   "title": "Percentages & Indices",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../broken-calculators/prototype/topics/percentages-indices.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Full original game plus custom broken-keys puzzle pack from link",
+   "topic": "fractions",
+   "topicGroup": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../broken-calculators/prototype/topics/fractions.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "broken-calculators",
+   "gameName": "Broken Calculators",
+   "note": "Target-number puzzles, built-in packs",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/broken-calculators/",
+   "status": "default-original"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "percentages",
+   "topicGroup": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../playgrounds/prototype/topics/percentages.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Full original game (scenes, quick-fire, field guide, saved progress) plus custom topic chapter from link",
+   "topic": "fractions",
+   "topicGroup": "fractions",
+   "title": "Fractions",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../playgrounds/prototype/topics/fractions.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "playgrounds",
+   "gameName": "Playgrounds (Math)",
+   "note": "Guided maths quests, built-in topics",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/playgrounds/math/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebra-3d",
+   "gameName": "Algebra 3D",
+   "note": "3D equation solver and levels (English)",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebra-3d/prototype/",
+   "status": "default-original"
+  },
+  {
+   "game": "maths-quiz-game",
+   "gameName": "Maths Quiz Game",
+   "note": "Live classroom quiz, host on board",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/maths-quiz-game/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Australian quadratics edition",
+   "topic": "default",
+   "topicGroup": "original",
+   "title": "Original topic",
+   "yearLevel": null,
+   "difficulties": [
+    "default"
+   ],
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/",
+   "status": "default-original"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "quadratics",
+   "topicGroup": "quadratics",
+   "title": "Quadratics",
+   "yearLevel": 9,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../algebrawl-quadratics/prototype/topics/quadratics.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Real Algebrawl look, custom topic loaded from link",
+   "topic": "linear-equations",
+   "topicGroup": "linear-equations",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../algebrawl-quadratics/prototype/topics/linear-equations.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Boss fight, custom topic loaded from link",
+   "topic": "percentages",
+   "topicGroup": "percentages",
+   "title": "Percentages",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 12,
+    "extension": 6
+   },
+   "topicFile": "../../algebrawl-quadratics/prototype/topics/percentages.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 algebraic expressions test topic",
+   "topic": "algebraic-expressions-year7",
+   "topicGroup": "algebraic-expressions",
+   "title": "Algebraic Expressions",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/algebraic-expressions-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  }
+ ]
+};
+let SESSION_CODE='';
+try{ SESSION_CODE=(localStorage.getItem('teacher_session_code')||'').trim(); }catch(e){}
+function validSession(c){ return /^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(c); }
+function withSession(url){
+  if(!validSession(SESSION_CODE)) return url;
+  return url+(url.indexOf('?')>=0?'&':'?')+'session='+encodeURIComponent(SESSION_CODE);
+}
+function studentUrl(entry, difficulty){
+  return withSession(entry.studentUrlTemplate.replace('{topic}', encodeURIComponent(entry.topic)).replace('{difficulty}', encodeURIComponent(difficulty)));
+}
+const BOARD_URLS={
+  'algebrawl-quadratics':'https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/',
+  'math-rush':'https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/',
+  'playgrounds':'https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/',
+  'lll-algebra':'https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/',
+  'broken-calculators':'https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/'
+};
+function boardUrl(game){
+  return BOARD_URLS[game]+'?session='+encodeURIComponent(SESSION_CODE);
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',1800);}
+async function copyLink(url, btn){
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){ await navigator.clipboard.writeText(url); }
+    else { throw new Error('no clipboard'); }
+    toast('Copied'); if(btn){const o=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=o,1800);}
+  }catch(e){
+    window.prompt('Copy this student link:', url);
+  }
+}
+const GAME_BLURB={
+  'math-rush':['questions','quick-fire multiple choice and typed'],
+  'broken-calculators':['puzzles','make the target with broken keys'],
+  'playgrounds':['missions','guided questions with scenes'],
+  'lll-algebra':['levels','step-by-step equation solving'],
+  'algebrawl-quadratics':['questions','boss fight, answer to deal damage']
+};
+const STRANDS=['Number and Algebra','Measurement and Geometry','Statistics and Probability'];
+let CURRENT_MANIFEST=FALLBACK_MANIFEST;
+let state={year:'all',topic:'fractions',level:'general',search:''};
+try{
+  state.year=localStorage.getItem('teacher_year')||'all';
+  state.topic=localStorage.getItem('teacher_topic')||state.topic;
+  state.level=localStorage.getItem('teacher_level')==='extension'?'extension':'general';
+}catch(e){}
+if(location.hash.length>1) state.topic=decodeURIComponent(location.hash.slice(1));
+function saveState(){
+  try{
+    localStorage.setItem('teacher_year',state.year);
+    localStorage.setItem('teacher_topic',state.topic);
+    localStorage.setItem('teacher_level',state.level);
+  }catch(e){}
+  try{ history.replaceState(null,'','#'+encodeURIComponent(state.topic)); }catch(e){}
+}
+function topicGroups(){
+  const groups={};
+  (CURRENT_MANIFEST.entries||[]).forEach(e=>{
+    if(!e.studentUrlTemplate) return;
+    const g=e.topicGroup||e.topic;
+    if(!groups[g]) groups[g]={slug:g,title:g==='original'?'Original games':e.title,yearLevel:e.yearLevel,strand:e.strand||'Number and Algebra',entries:[]};
+    groups[g].entries.push(e);
+  });
+  return groups;
+}
+function visibleGroups(){
+  const groups=topicGroups();
+  return Object.values(groups).filter(g=>{
+    if(g.slug==='original') return !state.search || 'original games'.includes(state.search);
+    if(state.year!=='all' && String(g.yearLevel)!==state.year) return false;
+    if(state.search && !g.title.toLowerCase().includes(state.search)) return false;
+    return true;
+  }).sort((a,b)=>a.title.localeCompare(b.title));
+}
+function render(){
+  const entries=CURRENT_MANIFEST.entries||[];
+  const years=[...new Set(entries.filter(e=>e.yearLevel).map(e=>String(e.yearLevel)))].sort();
+  if(state.year!=='all' && !years.includes(state.year)) state.year='all';
+  document.getElementById('years').innerHTML=
+    years.map(y=>'<button type="button" class="chip" data-year="'+y+'" aria-pressed="'+(state.year===y)+'">Year '+y+'</button>').join('')
+    +'<button type="button" class="chip" data-year="all" aria-pressed="'+(state.year==='all')+'">All</button>';
+  document.querySelectorAll('[data-year]').forEach(b=>b.addEventListener('click',()=>{state.year=b.dataset.year;const vis=visibleGroups().filter(g=>g.slug!=='original');if(state.topic!=='original'&&!vis.some(g=>g.slug===state.topic)&&vis.length)state.topic=vis[0].slug;saveState();render();}));
+
+  const vis=visibleGroups();
+  if(!vis.some(g=>g.slug===state.topic) && vis.length){
+    // While searching, jump to the first match so the cards follow the topic list.
+    // Otherwise keep the chosen topic if it exists at all, else pick the first visible.
+    if(state.search || !topicGroups()[state.topic]) state.topic=vis[0].slug;
+  }
+  let th='';
+  STRANDS.forEach(strand=>{
+    const gs=vis.filter(g=>g.slug!=='original' && g.strand===strand);
+    if(!gs.length) return;
+    th+='<section class="strand"><h2>'+esc(strand)+'</h2><div class="chips">'
+      +gs.map(g=>'<button type="button" class="topic" data-topic="'+esc(g.slug)+'" aria-pressed="'+(state.topic===g.slug)+'">'+esc(g.title)+'</button>').join('')
+      +'</div></section>';
+  });
+  const other=vis.filter(g=>g.slug!=='original' && !STRANDS.includes(g.strand));
+  if(other.length){
+    th+='<section class="strand"><h2>Other</h2><div class="chips">'
+      +other.map(g=>'<button type="button" class="topic" data-topic="'+esc(g.slug)+'" aria-pressed="'+(state.topic===g.slug)+'">'+esc(g.title)+'</button>').join('')
+      +'</div></section>';
+  }
+  if(vis.some(g=>g.slug==='original')){
+    th+='<section class="strand"><h2>Other</h2><div class="chips"><button type="button" class="topic original" data-topic="original" aria-pressed="'+(state.topic==='original')+'">Original games</button></div></section>';
+  }
+  document.getElementById('topics').innerHTML=th||'<p class="empty">No topics match.</p>';
+  document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{state.topic=b.dataset.topic;saveState();render();}));
+
+  const isOriginal=state.topic==='original';
+  document.getElementById('level').style.display=isOriginal?'none':'flex';
+  document.querySelectorAll('[data-level]').forEach(b=>{
+    b.setAttribute('aria-pressed',String(state.level===b.dataset.level));
+    b.onclick=()=>{state.level=b.dataset.level;saveState();render();};
+  });
+
+  const group=topicGroups()[state.topic];
+  const cards=document.getElementById('cards');
+  if(!group){
+    document.getElementById('topicTitle').textContent='';
+    document.getElementById('topicMeta').textContent='';
+    cards.innerHTML='<p class="empty">Pick a topic above.</p>';
+    return;
+  }
+  document.getElementById('topicTitle').textContent=group.title;
+  document.getElementById('topicMeta').textContent=
+    (isOriginal?'':('Year '+group.yearLevel+' · '))+group.entries.length+(group.entries.length===1?' game':' games');
+  cards.innerHTML=group.entries.map(e=>{
+    const url=isOriginal?withSession(e.studentUrlTemplate):studentUrl(e,state.level);
+    const tag=isOriginal?'<span class="tag original">Original</span>'
+      :(e.status==='approved'?'<span class="tag approved">Approved</span>':'<span class="tag">Sample</span>');
+    let meta;
+    if(isOriginal){ meta=esc(e.note||'Original game, built-in topics'); }
+    else{
+      const blurb=GAME_BLURB[e.game]||['questions',''];
+      const n=(e.questionCounts&&e.questionCounts[state.level])||0;
+      meta=n+' '+blurb[0]+(blurb[1]?' · '+blurb[1]:'');
+    }
+    const preview=isOriginal?'':'<a class="preview" target="_blank" rel="noopener" href="preview.html?entry='+encodeURIComponent(e.game+':'+e.topic)+'&difficulty='+encodeURIComponent(state.level)+'">Preview</a>';
+    const board=(!isOriginal&&BOARD_URLS[e.game]&&validSession(SESSION_CODE))
+      ?'<a class="board" target="_blank" rel="noopener" aria-label="Teacher board" title="Teacher board" href="'+esc(boardUrl(e.game))+'"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#444441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a>'
+      :'';
+    return '<article class="card"><div class="cardTop"><h3>'+esc(e.gameName.replace(/ \(Math\)$/,''))+'</h3>'+tag+'</div>'
+      +'<p class="meta">'+meta+'</p>'
+      +'<div class="actions"><button type="button" class="copy" data-url="'+esc(url)+'">Copy link</button>'+preview+board+'</div></article>';
+  }).join('');
+  cards.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>copyLink(b.dataset.url,b)));
+}
+const sessionInput=document.getElementById('sessionCode');
+sessionInput.value=SESSION_CODE;
+sessionInput.addEventListener('input',function(){
+  SESSION_CODE=this.value.trim();
+  try{ localStorage.setItem('teacher_session_code',SESSION_CODE); }catch(e){}
+  render();
+});
+document.getElementById('helpBtn').addEventListener('click',function(){
+  const h=document.getElementById('sessionHelp');
+  h.hidden=!h.hidden;
+  this.setAttribute('aria-expanded',String(!h.hidden));
+});
+document.getElementById('search').addEventListener('input',function(){
+  state.search=this.value.trim().toLowerCase();
+  render();
+});
+window.addEventListener('hashchange',()=>{
+  if(location.hash.length>1){ state.topic=decodeURIComponent(location.hash.slice(1)); saveState(); render(); }
+});
+saveState();
+render();
+(async()=>{
+  try{
+    const res=await fetch('manifest.json?v=4',{cache:'no-cache'});
+    if(!res.ok) throw new Error('manifest '+res.status);
+    CURRENT_MANIFEST=await res.json();
+  }catch(e){ CURRENT_MANIFEST=FALLBACK_MANIFEST; }
+  render();
+})();
+</script></body></html>
