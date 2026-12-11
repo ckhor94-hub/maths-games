@@ -45,7 +45,7 @@
    "type": "typed",
    "instruction": "Type your answer:",
    "prompt": "What is the coefficient of n in 6n + 2? Type the number.",
-   "latex": "\\text{Coefficient of n in }6n+2",
+   "latex": "\\text{What is the coefficient of }n\\\\ \\text{in }6n+2\\text{? Type the number.}",
    "acceptedAnswers": [
     "6"
    ],
@@ -95,7 +95,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Write an expression for 5 more than n.",
-   "latex": "\\text{Write an expression for 5 more than n.}",
+   "latex": "\\text{Write an expression for}\\\\ \\text{5 more than }n\\text{.}",
    "options": [
     "n+5",
     "5n",
@@ -116,7 +116,7 @@
    "latex": "\\text{Write an expression for 3 times g.}",
    "options": [
     "g+3",
-    "3+g",
+    "g^3",
     "\\frac{3}{g}",
     "3g"
    ],
@@ -131,7 +131,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Write an expression for n divided by 4.",
-   "latex": "\\text{Write an expression for n divided by 4.}",
+   "latex": "\\text{Write an expression for}\\\\ n\\text{ divided by 4.}",
    "options": [
     "4n",
     "n-4",
@@ -149,7 +149,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Write an expression for 5 less than n.",
-   "latex": "\\text{Write an expression for 5 less than n.}",
+   "latex": "\\text{Write an expression for}\\\\ \\text{5 less than }n\\text{.}",
    "options": [
     "5n",
     "n-5",
@@ -221,7 +221,7 @@
    "type": "typed",
    "instruction": "Type your answer:",
    "prompt": "What is the coefficient of x in x + 9? Type the number.",
-   "latex": "\\text{Coefficient of x in }x+9",
+   "latex": "\\text{What is the coefficient of }x\\\\ \\text{in }x+9\\text{? Type the number.}",
    "acceptedAnswers": [
     "1"
    ],
@@ -237,12 +237,12 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A bag holds g chocolates. Which expression shows the chocolates in 4 bags?",
-   "latex": "\\text{A bag holds g chocolates. Chocolates in 4 bags?}",
+   "latex": "\\text{A bag holds }g\\text{ chocolates.}\\\\ \\text{Which expression shows the}\\\\ \\text{chocolates in 4 bags?}",
    "options": [
     "4g",
     "g+4",
     "\\frac{g}{4}",
-    "4+g"
+    "g^4"
    ],
    "correctIndex": 0,
    "explanation": "Four bags each hold g chocolates, so the total is 4 × g = 4g.",
@@ -255,7 +255,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Write an expression for double n, then add 1.",
-   "latex": "\\text{Write an expression for double n, then add 1.}",
+   "latex": "\\text{Write an expression for double }n\\text{,}\\\\ \\text{then add 1.}",
    "options": [
     "n+2",
     "2(n+1)",
@@ -307,7 +307,7 @@
    "type": "typed",
    "instruction": "Type your answer:",
    "prompt": "What is the coefficient of m in 12m − 5? Type the number.",
-   "latex": "\\text{Coefficient of m in }12m-5",
+   "latex": "\\text{What is the coefficient of }m\\\\ \\text{in }12m-5\\text{? Type the number.}",
    "acceptedAnswers": [
     "12"
    ],
@@ -323,7 +323,7 @@
    "type": "typed",
    "instruction": "Type your answer:",
    "prompt": "In 7k + 4, what number is added to 7k? Type the number.",
-   "latex": "\\text{In }7k+4\\text{, what number is added?}",
+   "latex": "\\text{In }7k+4\\text{, what number is}\\\\ \\text{added to }7k\\text{? Type the number.}",
    "acceptedAnswers": [
     "4"
    ],
@@ -424,14 +424,14 @@
    "boss": "newton",
    "type": "typed",
    "instruction": "Type your answer:",
-   "prompt": "A carry-on bag size is l + w + d. Find the size when l = 55, w = 40 and d = 25.",
-   "latex": "\\text{Bag size l + w + d, l = 55, w = 40, d = 25.}",
+   "prompt": "A carry-on bag size is l + w + d. Find the bag size in cm when l = 55, w = 40 and d = 25.",
+   "latex": "\\text{A carry-on bag size is }l+w+d\\text{.}\\\\ \\text{Find the bag size in cm when}\\\\ l=55\\text{, }w=40\\text{ and }d=25\\text{.}",
    "acceptedAnswers": [
     "120"
    ],
    "tolerance": 0,
    "placeholder": "Type your answer",
-   "explanation": "Substitute the values: 55 + 40 + 25 = 120.",
+   "explanation": "Substitute the values: 55 + 40 + 25 = 120 cm.",
    "estimatedSeconds": 50
   },
   {
@@ -492,8 +492,8 @@
    "boss": "newton",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "Tickets cost 8 dollars each plus a 3 dollar booking fee, so the cost is 8t + 3. Find the cost when t = 5.",
-   "latex": "\\text{Cost 8t + 3 dollars. Find the cost when t = 5.}",
+   "prompt": "Tickets cost 8 dollars each plus a 3 dollar booking fee, so the cost is 8t + 3 dollars. Find the cost when t = 5.",
+   "latex": "\\text{Tickets cost }\\$8\\text{ each plus a }\\$3\\\\ \\text{booking fee, so the cost is }8t+3\\\\ \\text{dollars. Find the cost when }t=5\\text{.}",
    "options": [
     "16",
     "37",
@@ -563,7 +563,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A rectangle has perimeter 2l + 2w. Find the perimeter when l = 9 and w = 4.",
-   "latex": "\\text{Perimeter 2l + 2w, l = 9, w = 4.}",
+   "latex": "\\text{A rectangle has perimeter }2l+2w\\text{.}\\\\ \\text{Find the perimeter when}\\\\ l=9\\text{ and }w=4\\text{.}",
    "options": [
     "13",
     "36",
@@ -650,8 +650,8 @@
    "boss": "fibonacci",
    "type": "typed",
    "instruction": "Type your answer:",
-   "prompt": "A taxi charges 4 dollars plus 2 dollars per kilometre, so the fare is 4 + 2k. Find the fare for k = 9 kilometres.",
-   "latex": "\\text{Fare 4 + 2k dollars, k = 9.}",
+   "prompt": "A taxi charges 4 dollars plus 2 dollars per kilometre, so the fare is 4 + 2k dollars. Find the fare when k = 9.",
+   "latex": "\\text{A taxi charges }\\$4\\text{ plus }\\$2\\text{ per km.}\\\\ \\text{The fare is }4+2k\\text{ dollars.}\\\\ \\text{Find the fare when }k=9\\text{.}",
    "acceptedAnswers": [
     "22"
    ],
@@ -736,8 +736,8 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "Sam has n stickers. Mia has 3 more than Sam, and together they have n + (n + 3). How many together when n = 8?",
-   "latex": "\\text{Together n + (n + 3), n = 8.}",
+   "prompt": "Sam has n stickers. Mia has 3 more than Sam, and together they have n + (n + 3). How many stickers do they have together when n = 8?",
+   "latex": "\\text{Sam has }n\\text{ stickers. Mia has 3}\\\\ \\text{more than Sam, and together they}\\\\ \\text{have }n+(n+3)\\text{. How many together}\\\\ \\text{when }n=8\\text{?}",
    "options": [
     "11",
     "16",
@@ -770,8 +770,8 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A square garden has side length s metres, so its area is s². What is the area when s = 7?",
-   "latex": "\\text{Area s squared, s = 7.}",
+   "prompt": "A square garden has side length s metres, so its area is s² square metres. What is the area in m² when s = 7?",
+   "latex": "\\text{A square garden has side length}\\\\ s\\text{ metres, so its area is }s^2\\\\ \\text{square metres. What is the area}\\\\ \\text{in m}^2\\text{ when }s=7\\text{?}",
    "options": [
     "72",
     "49",
@@ -806,8 +806,8 @@
    "boss": "fibonacci",
    "type": "typed",
    "instruction": "Type your answer:",
-   "prompt": "A baker makes 6 trays of n rolls and 5 extra rolls, giving 6n + 5 rolls. How many rolls when n = 12?",
-   "latex": "\\text{Rolls 6n + 5, n = 12.}",
+   "prompt": "A baker makes 6 trays of n rolls and 5 extra rolls, giving 6n + 5 rolls. How many rolls are there when n = 12?",
+   "latex": "\\text{A baker makes 6 trays of }n\\text{ rolls}\\\\ \\text{and 5 extra rolls, giving }6n+5\\\\ \\text{rolls. How many rolls when }n=12\\text{?}",
    "acceptedAnswers": [
     "77"
    ],
@@ -874,12 +874,12 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A phone plan costs 20 dollars plus 5 dollars per gigabyte, so the cost is 20 + 5g. Which expression shows the cost for g gigabytes?",
-   "latex": "\\text{Phone plan: 20 dollars plus 5 dollars per gigabyte.}",
+   "prompt": "A phone plan costs 20 dollars plus 5 dollars per gigabyte. Which expression gives the cost for g gigabytes?",
+   "latex": "\\text{A phone plan costs }\\$20\\text{ plus }\\$5\\\\ \\text{per gigabyte. Which expression}\\\\ \\text{gives the cost for }g\\text{ gigabytes?}",
    "options": [
     "25g",
     "5+20g",
-    "20g+5",
+    "20(g+5)",
     "20+5g"
    ],
    "correctIndex": 3,
@@ -944,8 +944,8 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A ribbon n centimetres long is cut into 5 equal pieces, then 2 centimetres is trimmed from one piece. Which expression shows that piece?",
-   "latex": "\\text{Ribbon n cm cut into 5 equal pieces, then 2 cm trimmed from one piece.}",
+   "prompt": "A ribbon n centimetres long is cut into 5 equal pieces, then 2 centimetres is trimmed from one piece. Which expression gives the length of the trimmed piece?",
+   "latex": "\\text{A ribbon }n\\text{ cm long is cut into}\\\\ \\text{5 equal pieces, then 2 cm is}\\\\ \\text{trimmed from one piece. Which}\\\\ \\text{expression gives the length of}\\\\ \\text{the trimmed piece?}",
    "options": [
     "\\frac{n-2}{5}",
     "5n-2",
@@ -1309,7 +1309,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Evaluate 8n when n = 3/4. Give the answer as a whole number.",
-   "latex": "\\text{Evaluate }8n\\text{ when n is three quarters.}",
+   "latex": "\\text{Evaluate }8n\\text{ when }n=\\frac{3}{4}\\text{.}\\\\ \\text{Give the answer as a whole number.}",
    "options": [
     "11",
     "24",
@@ -1360,8 +1360,8 @@
    "boss": "newton",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A plumber charges 80 dollars plus 60 dollars per hour, so the cost is 80 + 60h. Find the cost for h = 2.5 hours.",
-   "latex": "\\text{Plumber cost 80 + 60h dollars, h = 2.5.}",
+   "prompt": "A plumber charges 80 dollars plus 60 dollars per hour, so the cost is 80 + 60h dollars. Find the cost for h = 2.5 hours.",
+   "latex": "\\text{A plumber charges }\\$80\\text{ plus }\\$60\\\\ \\text{per hour, so the cost is }80+60h\\\\ \\text{dollars. Find the cost for}\\\\ h=2.5\\text{ hours.}",
    "options": [
     "200",
     "142.5",
@@ -1395,7 +1395,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Which is larger when n = 6: 3n + 4 or 4n − 5, and by how much?",
-   "latex": "\\text{When n = 6, compare 3n + 4 and 4n − 5.}",
+   "latex": "\\text{Which is larger when }n=6\\text{:}\\\\ 3n+4\\text{ or }4n-5\\text{, and by how much?}",
    "options": [
     "\\text{3n + 4 is larger by 9}",
     "\\text{3n + 4 is larger by 3}",
@@ -1413,7 +1413,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Evaluate 12n when n = 5/6.",
-   "latex": "\\text{Evaluate }12n\\text{ when n is five sixths.}",
+   "latex": "\\text{Evaluate }12n\\text{ when }n=\\frac{5}{6}\\text{.}",
    "options": [
     "10",
     "2",
@@ -1449,7 +1449,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A tank holds 50 litres and drains at 3 litres per minute, so after t minutes it holds 50 − 3t litres. How much is left after t = 12 minutes?",
-   "latex": "\\text{Tank holds 50 − 3t litres, t = 12.}",
+   "latex": "\\text{A tank holds 50 litres and drains}\\\\ \\text{at 3 litres per minute, so after}\\\\ t\\text{ minutes it holds }50-3t\\text{ litres.}\\\\ \\text{How much is left after }t=12\\\\ \\text{minutes?}",
    "options": [
     "35",
     "36",
@@ -1501,7 +1501,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Which expression gives the larger value when n = 10: n² or 9n + 5?",
-   "latex": "\\text{When n = 10, compare n squared and 9n + 5.}",
+   "latex": "\\text{Which expression gives the larger}\\\\ \\text{value when }n=10\\text{: }n^2\\text{ or }9n+5\\text{?}",
    "options": [
     "\\text{9n + 5 is larger}",
     "\\text{They are equal}",
@@ -1534,8 +1534,8 @@
    "boss": "newton",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A recipe uses 0.4 kg of flour per loaf plus 0.2 kg for dusting, so flour needed is 0.4b + 0.2 kg for b loaves. How much flour for b = 7 loaves?",
-   "latex": "\\text{Flour 0.4b + 0.2 kg, b = 7.}",
+   "prompt": "A recipe uses 0.4 kg of flour per loaf plus 0.2 kg for dusting, so flour needed is 0.4b + 0.2 kg for b loaves. How much flour is needed for b = 7 loaves?",
+   "latex": "\\text{A recipe uses 0.4 kg of flour per}\\\\ \\text{loaf plus 0.2 kg for dusting, so}\\\\ \\text{flour needed is }0.4b+0.2\\text{ kg for}\\\\ b\\text{ loaves. How much flour for}\\\\ b=7\\text{ loaves?}",
    "options": [
     "7.6",
     "3",
@@ -1603,7 +1603,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A pattern has 5, 9, 13, 17 dots in figures 1, 2, 3, 4. Which expression gives the dots in figure n?",
-   "latex": "\\text{Pattern: 5, 9, 13, 17 dots. Expression for figure n?}",
+   "latex": "\\text{A pattern has 5, 9, 13, 17 dots in}\\\\ \\text{figures 1, 2, 3, 4. Which expression}\\\\ \\text{gives the dots in figure }n\\text{?}",
    "options": [
     "5n",
     "n+4",
@@ -1621,7 +1621,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A table shows n = 1, 2, 3 giving values 7, 10, 13. Which expression matches the table?",
-   "latex": "\\text{Table: n = 1, 2, 3 gives 7, 10, 13. Which expression?}",
+   "latex": "\\text{A table shows }n=1,2,3\\text{ giving}\\\\ \\text{values 7, 10, 13. Which expression}\\\\ \\text{matches the table?}",
    "options": [
     "n+6",
     "3n+7",
@@ -1655,7 +1655,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Matchsticks make triangles in a row: 3, 5, 7, 9 matches for 1, 2, 3, 4 triangles. Which expression gives the matches for n triangles?",
-   "latex": "\\text{Triangles in a row: 3, 5, 7, 9 matches. Expression for n triangles?}",
+   "latex": "\\text{Matchsticks make triangles in a}\\\\ \\text{row: 3, 5, 7, 9 matches for 1, 2, 3, 4}\\\\ \\text{triangles. Which expression gives}\\\\ \\text{the matches for }n\\text{ triangles?}",
    "options": [
     "2n+1",
     "3n",
@@ -1672,16 +1672,16 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "By testing values, which n makes n² + 3 equal 28?",
-   "latex": "\\text{Which n makes }n^2+3=28\\text{?}",
+   "prompt": "By testing values, which n makes 6n − 7 equal 41?",
+   "latex": "\\text{By testing values, which }n\\\\ \\text{makes }6n-7=41\\text{?}",
    "options": [
-    "25",
-    "12.5",
-    "31",
-    "5"
+    "6",
+    "48",
+    "8",
+    "7"
    ],
-   "correctIndex": 3,
-   "explanation": "Testing n = 5 gives 25 + 3 = 28, so n = 5.",
+   "correctIndex": 2,
+   "explanation": "Testing n = 8 gives 6 × 8 − 7 = 48 − 7 = 41, so n = 8.",
    "estimatedSeconds": 75
   },
   {
@@ -1706,8 +1706,8 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A hall has rows of chairs. Each row has c chairs and there are 12 rows, plus 5 spare chairs. Which expression shows the total chairs?",
-   "latex": "\\text{12 rows of c chairs, plus 5 spare chairs.}",
+   "prompt": "A hall has rows of chairs. Each row has c chairs and there are 12 rows, plus 5 spare chairs. Which expression gives the total number of chairs?",
+   "latex": "\\text{A hall has 12 rows of chairs. Each}\\\\ \\text{row has }c\\text{ chairs, plus 5 spare}\\\\ \\text{chairs. Which expression gives}\\\\ \\text{the total number of chairs?}",
    "options": [
     "12(c+5)",
     "12c+5",
@@ -1725,7 +1725,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A sequence starts 2, 6, 12, 20 for n = 1, 2, 3, 4. Which expression matches? Test each option.",
-   "latex": "\\text{Sequence: 2, 6, 12, 20 for n = 1, 2, 3, 4. Which expression?}",
+   "latex": "\\text{A sequence starts 2, 6, 12, 20 for}\\\\ n=1,2,3,4\\text{. Which expression}\\\\ \\text{matches? Test each option.}",
    "options": [
     "n(n+1)",
     "4n-2",
@@ -1742,14 +1742,14 @@
    "boss": "fibonacci",
    "type": "typed",
    "instruction": "Type your answer:",
-   "prompt": "By testing values, find n so that 2n² = 50.",
-   "latex": "\\text{Find n so that }2n^2=50\\text{.}",
+   "prompt": "By testing values, find n so that 7n + 6 = 62.",
+   "latex": "\\text{By testing values, find }n\\\\ \\text{so that }7n+6=62\\text{.}",
    "acceptedAnswers": [
-    "5"
+    "8"
    ],
    "tolerance": 0,
    "placeholder": "Type your answer",
-   "explanation": "Testing n = 5 gives 2 × 25 = 50, so n = 5.",
+   "explanation": "Testing n = 8 gives 7 × 8 + 6 = 56 + 6 = 62, so n = 8.",
    "estimatedSeconds": 75
   },
   {
@@ -1759,7 +1759,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A table shows x = 2, 4, 6 giving values 11, 21, 31. Which expression matches the table?",
-   "latex": "\\text{Table: x = 2, 4, 6 gives 11, 21, 31. Which expression?}",
+   "latex": "\\text{A table shows }x=2,4,6\\text{ giving}\\\\ \\text{values 11, 21, 31. Which expression}\\\\ \\text{matches the table?}",
    "options": [
     "10x-9",
     "5x+11",
@@ -1776,16 +1776,16 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "By testing values, which n makes (n + 3)² equal 64?",
-   "latex": "\\text{Which n makes }(n+3)^2=64\\text{?}",
+   "prompt": "By testing values, which n makes 4(n + 5) equal 52?",
+   "latex": "\\text{By testing values, which }n\\\\ \\text{makes }4(n+5)=52\\text{?}",
    "options": [
-    "29",
-    "5",
+    "13",
     "8",
-    "61"
+    "18",
+    "47"
    ],
    "correctIndex": 1,
-   "explanation": "Testing n = 5 gives 8² = 64, so n = 5.",
+   "explanation": "Testing n = 8 gives 4 × 13 = 52, so n = 8.",
    "estimatedSeconds": 75
   },
   {
@@ -1795,7 +1795,7 @@
    "type": "typed",
    "instruction": "Type your answer:",
    "prompt": "A pattern adds 7 each time starting at 4: 4, 11, 18, 25. How many are in figure 10?",
-   "latex": "\\text{Pattern: 4, 11, 18, 25. Figure 10?}",
+   "latex": "\\text{A pattern adds 7 each time starting}\\\\ \\text{at 4: 4, 11, 18, 25. How many are}\\\\ \\text{in figure 10?}",
    "acceptedAnswers": [
     "67"
    ],
@@ -1810,8 +1810,8 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "A gardener plants n rows with 8 seedlings in each row, then removes 6 seedlings. Which expression shows the seedlings left?",
-   "latex": "\\text{n rows of 8 seedlings, then 6 removed.}",
+   "prompt": "A gardener plants n rows with 8 seedlings in each row, then removes 6 seedlings. Which expression gives the seedlings left?",
+   "latex": "\\text{A gardener plants }n\\text{ rows with 8}\\\\ \\text{seedlings in each row, then removes}\\\\ \\text{6 seedlings. Which expression gives}\\\\ \\text{the seedlings left?}",
    "options": [
     "8(n-6)",
     "n-6",
@@ -1828,16 +1828,16 @@
    "boss": "fibonacci",
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
-   "prompt": "By testing values, which n makes 5n − 4 equal 3n + 10?",
-   "latex": "\\text{Which n makes }5n-4=3n+10\\text{?}",
+   "prompt": "By testing values, which n makes 9n − 5 equal 58?",
+   "latex": "\\text{By testing values, which }n\\\\ \\text{makes }9n-5=58\\text{?}",
    "options": [
-    "14",
-    "2",
+    "6",
+    "63",
     "7",
-    "3"
+    "53"
    ],
    "correctIndex": 2,
-   "explanation": "Testing n = 7 gives 31 on both sides, so n = 7.",
+   "explanation": "Testing n = 7 gives 9 × 7 − 5 = 63 − 5 = 58, so n = 7.",
    "estimatedSeconds": 75
   },
   {
@@ -1863,7 +1863,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "Squares are made from tiles: side lengths 1, 2, 3, 4 use 1, 4, 9, 16 tiles. Which expression gives the tiles for side length n?",
-   "latex": "\\text{Tile squares: sides 1, 2, 3, 4 use 1, 4, 9, 16 tiles.}",
+   "latex": "\\text{Squares are made from tiles: side}\\\\ \\text{lengths 1, 2, 3, 4 use 1, 4, 9, 16}\\\\ \\text{tiles. Which expression gives the}\\\\ \\text{tiles for side length }n\\text{?}",
    "options": [
     "n^2",
     "2n",
@@ -1881,7 +1881,7 @@
    "type": "multiple-choice",
    "instruction": "Choose the correct answer:",
    "prompt": "A hire shop charges 15 dollars plus 9 dollars per day. Which expression shows the cost for d days, and what is the cost for 6 days?",
-   "latex": "\\text{Hire: 15 dollars plus 9 dollars per day, d days.}",
+   "latex": "\\text{A hire shop charges }\\$15\\text{ plus }\\$9\\\\ \\text{per day. Which expression shows}\\\\ \\text{the cost for }d\\text{ days, and what is}\\\\ \\text{the cost for 6 days?}",
    "options": [
     "\\text{24d, costing 144 dollars}",
     "\\text{9 + 15d, costing 99 dollars}",

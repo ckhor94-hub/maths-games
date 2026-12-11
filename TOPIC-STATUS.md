@@ -24,7 +24,7 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 
 | Topic ID | Topic | Year | Game | General | Extension | Stage | Location | Builder | Claude score | Updated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Y7-10 | Algebraic expressions and substitution | 7 | Algebrawl | 54 / 54 | 54 / 54 | fixes-needed | `beta-tests/algebrawl-quadratics/` | Muse | 7/10 | 2026-12-11 | Per-boss code, beta teacher page and all answers correct. Fix list for Muse: `beta-tests/algebrawl-quadratics/FIXES-Y7-10.md` (cut-down `latex` wording in ~16 questions, 3 unanswerable; 4 Year 8 questions). |
+| Y7-10 | Algebraic expressions and substitution | 7 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/` | Muse | 7/10 | 2026-12-11 | Fixes from `beta-tests/algebrawl-quadratics/FIXES-Y7-10.md` done by Muse (full `latex` wording, 4 Year 8 questions replaced, duplicate-mistake distractors fixed); ready for Claude's re-test. |
 | Y7-02 | Percentages | 7 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/percentages.json` | – | – | 2026-12-11 | Old format (no bosses). Rebuild to the 18-per-boss format. |
 | Y8-08 | Linear equations | 8 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/linear-equations.json` | – | – | 2026-12-11 | Old format. Rebuild to the 18-per-boss format. |
 | – | Quadratics (Year 9) | 9 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/quadratics.json` | – | – | 2026-12-11 | Outside the Year 7–8 plan. Leave as is unless Calvin asks. |
