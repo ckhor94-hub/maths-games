@@ -513,3 +513,12 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 - Only two difficulty levels everywhere: `general` and `extension`. Loaders map legacy `auto`/`easy`/`medium`/invalid → general and `hard` → extension, and serve only the chosen band in file order. Existing sample topics relabelled easy+medium → general, hard → extension (mostly 12/6); new topics should be about 12 General + 12 Extension. Originals outside `prototype/` untouched.
 - New `preview.html?entry=<game>:<topic>&difficulty=<general|extension>` lists the selected level's questions with answers always shown (fix 11 Dec 2026: Preview links now pass the teacher page's selected level, so Extension preview no longer opens on General; no `difficulty` parameter shows both bands, General then Extension, and the preview page has General / Extension / All questions links) (MC/typed, LLL levels and Broken Calculators puzzles adapters, KaTeX). Manifest entries now carry `topicGroup`, `strand`, `questionCounts`, `topicFile`; originals use `topicGroup:"original"`.
 - Cache-busted loaders: Playgrounds `app-proto10.js`, Broken Calculators `app-proto5.js`, LLL `app-proto-v4.js` + `levels-proto-v3.js`, Algebrawl `index-ByfJ-02P-gen6.js`; Math Rush loader is inline. Old loader versions left in place.
+
+## Claude Code live testing (11 Dec 2026)
+
+- Live/browser testing is delegated to the `live-tester` subagent in
+  `.claude/agents/live-tester.md`. It runs on Sonnet with its own Playwright
+  browser tools, so the main session stays on its own model and cache.
+- The rule is in `CLAUDE.md`. It applies to Claude Code on the PC and to cloud
+  sessions (e.g. from the phone), since both read this repo.
+- To force it: mention `@agent-live-tester` or say "use the live-tester subagent".
