@@ -60,6 +60,8 @@
 
 ## Live session tracking / teacher board
 
+- **2026-12-11:** Updated the [site privacy statement](https://ckhor94-hub.github.io/maths-games/math-rush/privacy/) to describe the rules introduced on 10 December, including the remaining limits of access by class code or trainer PIN.
+
 - With `&session=<code>` in the student link (the teacher page's session-code box adds
   it automatically), the tracker (`prototype/real/session-tracker-v2.js`) asks the
   student's name once and writes live progress to Firebase Realtime Database. No
