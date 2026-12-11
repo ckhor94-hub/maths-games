@@ -12,3 +12,7 @@ Beta tests: before trying a beta test, first copy the current `main` version
 of the files being tested into `beta-tests/` (update `beta-tests/` from `main`
 first, never test on a stale copy), then make the experimental changes there.
 No long-lived branches — the old `redesign` branch was deleted 11 Dec 2026.
+
+Topic building: the full Year 7 and Year 8 topic list (General and Extension) is
+`TOPIC-PLAN-Y7-Y8.md`. Progress is tracked in `TOPIC-STATUS.md` (owned by Claude as
+overseer). Update your row there in the same push as any topic work.

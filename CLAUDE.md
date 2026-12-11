@@ -7,3 +7,7 @@ Teacher page: https://ckhor94-hub.github.io/maths-games/
 Before working on any game, read PROJECT-MEMORY.md, then that game folder's
 `GAME-MEMORY.md` via its pointers. Update master + game MD in the same push
 as any change.
+
+Topic building: the full Year 7 and Year 8 topic list (General and Extension) is
+`TOPIC-PLAN-Y7-Y8.md`. Progress is tracked in `TOPIC-STATUS.md` (owned by Claude as
+overseer). Update your row there in the same push as any topic work.

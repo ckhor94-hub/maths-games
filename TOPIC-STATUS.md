@@ -1,0 +1,51 @@
+# Topic status tracker
+
+Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their own rows when they finish a stage, in the same push as the work. Claude checks the rows at each audit and corrects them if needed.
+
+- Full topic list and topic IDs: `TOPIC-PLAN-Y7-Y8.md`
+- One row per **topic + game**. Add a row when a build starts. Never delete a row; mark it `dropped` with a note.
+- Dates are AWST (Perth), `YYYY-MM-DD`.
+
+## Stages
+
+| Stage | Meaning |
+| --- | --- |
+| `placeholder` | Old sample set from before the SCSA plan. Not checked against the curriculum. To be rebuilt or replaced. |
+| `planned` | Handover written, builder not started. |
+| `building` | Builder is writing questions or code. |
+| `in-beta` | Pushed to `beta-tests/`, waiting for Claude's test. |
+| `fixes-needed` | Claude tested it; fixes listed in Notes. |
+| `tested` | Claude's checks passed; waiting for Calvin. |
+| `approved` | Calvin approved; ready to move live. |
+| `live` | Moved out of `beta-tests/` to the live game; teacher page updated. |
+| `dropped` | Not going ahead (reason in Notes). |
+
+## Status
+
+| Topic ID | Topic | Year | Game | General | Extension | Stage | Location | Builder | Claude score | Updated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Y7-10 | Algebraic expressions and substitution | 7 | Algebrawl | 0 / 54 | 0 / 54 | planned | `beta-tests/algebrawl-quadratics/` | Muse | – | 2026-12-11 | Test topic. 18 questions per boss per level, `boss` field, per-boss loader patch, beta teacher index. Handover: "Muse Algebrawl Year 7 test topic plan.md". |
+| Y7-02 | Percentages | 7 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/percentages.json` | – | – | 2026-12-11 | Old format (no bosses). Rebuild to the 18-per-boss format. |
+| Y8-08 | Linear equations | 8 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/linear-equations.json` | – | – | 2026-12-11 | Old format. Rebuild to the 18-per-boss format. |
+| – | Quadratics (Year 9) | 9 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/quadratics.json` | – | – | 2026-12-11 | Outside the Year 7–8 plan. Leave as is unless Calvin asks. |
+| Y8-07 | Expanding brackets | 8 | LLL Algebra | 12 | 6 | placeholder | live: `lll-algebra/prototype/topics/expanding-brackets.json` | – | – | 2026-12-11 | |
+| Y8-08 | Linear equations | 8 | LLL Algebra | 12 | 6 | placeholder | live: `lll-algebra/prototype/topics/linear-equations.json` | – | – | 2026-12-11 | |
+| Y7-02 | Percentages | 7 | Math Rush | 14 | 7 | placeholder | live: `math-rush/prototype/real/topics/percentages-year7.json` | – | – | 2026-12-11 | |
+| Y7-03 | Fractions | 7 | Math Rush | 8 | 4 | placeholder | live: `math-rush/prototype/real/topics/fractions-year7.json` | – | – | 2026-12-11 | May map to Y7-01 or Y7-03; decide when rebuilt. |
+| Y8-04 / Y8-05 | Percentages and indices | 8 | Broken Calculators | 12 | 6 | placeholder | live: `broken-calculators/prototype/topics/percentages-indices.json` | – | – | 2026-12-11 | Mixes two plan topics. |
+| Y7-03 | Fractions | 7 | Broken Calculators | 12 | 6 | placeholder | live: `broken-calculators/prototype/topics/fractions.json` | – | – | 2026-12-11 | |
+| Y7-02 | Percentages | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/percentages.json` | – | – | 2026-12-11 | |
+| Y7-03 | Fractions | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/fractions.json` | – | – | 2026-12-11 | |
+
+## Coverage summary
+
+Update this section whenever a row reaches `live`.
+
+- Year 7: 0 of 26 topics live in the SCSA format.
+- Year 8: 0 of 26 topics live in the SCSA format.
+
+## Audit log
+
+Newest first. One line per Claude audit: date, topic and game, score, result.
+
+- 2026-12-11: Tracker created. No SCSA-format topics built yet.

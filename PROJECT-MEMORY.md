@@ -69,6 +69,12 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
 
 ## Calvin's rules (apply to every game)
 
+- **Topic plan and status (Calvin, 11 Dec 2026):** `TOPIC-PLAN-Y7-Y8.md` lists every
+  Year 7 and Year 8 SCSA topic to build at General and Extension level (IDs Y7-01…,
+  Y8-01…). `TOPIC-STATUS.md` tracks each topic + game through the stages placeholder →
+  planned → building → in-beta → tested → approved → live; Claude is the overseer and
+  owns it. Builders update their row in the same push as the work. Algebrawl topics use
+  3 bosses × 18 questions per level, difficulty rising Gauss → Newton → Fibonacci.
 - **Beta tests (Calvin, 10 Dec 2026; updated 11 Dec 2026):** all unfinished or
   experimental work goes in the `beta-tests/` folder in this repo first (live check at
   https://ckhor94-hub.github.io/maths-games/beta-tests/), never straight onto a live
