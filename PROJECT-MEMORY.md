@@ -50,6 +50,8 @@
 
 ## Project goal
 
+- **2026-12-11:** Updated the [site privacy statement](https://ckhor94-hub.github.io/maths-games/math-rush/privacy/) to describe the rules introduced on 10 December, including the remaining limits of access by class code or trainer PIN.
+
 Single-player maths games on Calvin's GitHub Pages (`ckhor94-hub.github.io`) for his
 high-school maths classes (Shenton College, mainly Year 7/8, laptops, 15+ minute
 activities, no saved progress required).
