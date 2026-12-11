@@ -24,7 +24,7 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 
 | Topic ID | Topic | Year | Game | General | Extension | Stage | Location | Builder | Claude score | Updated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Y7-10 | Algebraic expressions and substitution | 7 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/` | Muse | 7/10 | 2026-12-11 | Fixes from `beta-tests/algebrawl-quadratics/FIXES-Y7-10.md` done by Muse (full `latex` wording, 4 Year 8 questions replaced, duplicate-mistake distractors fixed); ready for Claude's re-test. |
+| Y7-10 | Algebraic expressions and substitution | 7 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/` | Muse | 9/10 | 2026-12-11 | Re-test passed on laptop: both levels, own boss sets, answers checked, Preview OK. Phone (390 px): 5 long questions scroll sideways (g-fib-06, e-newton-11, e-fib-05, e-fib-14, e-fib-18); shorten lines to ~28 characters if phones matter. Waiting for Calvin. |
 | Y7-02 | Percentages | 7 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/percentages.json` | – | – | 2026-12-11 | Old format (no bosses). Rebuild to the 18-per-boss format. |
 | Y8-08 | Linear equations | 8 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/linear-equations.json` | – | – | 2026-12-11 | Old format. Rebuild to the 18-per-boss format. |
 | – | Quadratics (Year 9) | 9 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/quadratics.json` | – | – | 2026-12-11 | Outside the Year 7–8 plan. Leave as is unless Calvin asks. |
@@ -48,5 +48,6 @@ Update this section whenever a row reaches `live`.
 
 Newest first. One line per Claude audit: date, topic and game, score, result.
 
+- 2026-12-11: Y7-10 Algebrawl (beta) re-test, 9/10. Muse fixed all items in FIXES-Y7-10.md; play-through passes at both levels; 5 long questions overflow on a phone.
 - 2026-12-11: Y7-10 Algebrawl (beta), 7/10. Game and teacher page pass in play-through (both levels, 3 bosses, own sets, shuffled, no 404s). Question wording and 4 Year 8 questions need fixing.
 - 2026-12-11: Tracker created. No SCSA-format topics built yet.
