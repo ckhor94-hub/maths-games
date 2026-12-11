@@ -2,6 +2,7 @@
 name: live-tester
 description: Runs live/browser testing of the maths games, teacher page and beta tests. Use proactively whenever anything needs testing in a browser.
 model: sonnet
+effort: medium
 mcpServers:
   - playwright:
       type: stdio

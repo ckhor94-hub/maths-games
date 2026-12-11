@@ -514,11 +514,15 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 - New `preview.html?entry=<game>:<topic>&difficulty=<general|extension>` lists the selected level's questions with answers always shown (fix 11 Dec 2026: Preview links now pass the teacher page's selected level, so Extension preview no longer opens on General; no `difficulty` parameter shows both bands, General then Extension, and the preview page has General / Extension / All questions links) (MC/typed, LLL levels and Broken Calculators puzzles adapters, KaTeX). Manifest entries now carry `topicGroup`, `strand`, `questionCounts`, `topicFile`; originals use `topicGroup:"original"`.
 - Cache-busted loaders: Playgrounds `app-proto10.js`, Broken Calculators `app-proto5.js`, LLL `app-proto-v4.js` + `levels-proto-v3.js`, Algebrawl `index-ByfJ-02P-gen6.js`; Math Rush loader is inline. Old loader versions left in place.
 
-## Claude Code live testing (11 Dec 2026)
+## Live testing subagents (11 Dec 2026)
 
-- Live/browser testing is delegated to the `live-tester` subagent in
-  `.claude/agents/live-tester.md`. It runs on Sonnet with its own Playwright
-  browser tools, so the main session stays on its own model and cache.
-- The rule is in `CLAUDE.md`. It applies to Claude Code on the PC and to cloud
-  sessions (e.g. from the phone), since both read this repo.
-- To force it: mention `@agent-live-tester` or say "use the live-tester subagent".
+- Live/browser testing is delegated to a `live-tester` subagent with its own
+  Playwright browser tools, so the main session keeps its own model and cache.
+  - Claude Code: `.claude/agents/live-tester.md` — Sonnet, effort medium.
+    Rule in `CLAUDE.md`.
+  - Codex: `.codex/agents/live-tester.toml` — gpt-6.1-terra, reasoning effort
+    medium. Rule in `AGENTS.md`.
+- Both apply on the PC and in cloud sessions (e.g. from the phone), since both
+  read this repo.
+- To force it: in Claude Code mention `@agent-live-tester`; in Codex ask it to
+  use the live-tester subagent.

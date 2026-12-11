@@ -13,5 +13,5 @@ Topic building: the full Year 7 and Year 8 topic list (General and Extension) is
 overseer). Update your row there in the same push as any topic work.
 
 Live testing: always delegate live/browser testing to the `live-tester` subagent
-(`.claude/agents/live-tester.md`, runs on Sonnet). Never run browser tests in the
+(`.claude/agents/live-tester.md`, runs on Sonnet at medium effort). Never run browser tests in the
 main session.
