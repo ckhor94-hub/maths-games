@@ -22,7 +22,10 @@ h2{margin:12px 0 0;font-size:19px;font-weight:600}
 .steps{margin:0;padding-left:22px;line-height:1.7}
 .keys{font-size:14px;color:#444441}
 .error{color:#7f1d1d}
-@media print{body{background:#fff}.q{break-inside:avoid;border-color:#bbb}}
+.levels{display:flex;gap:8px;flex-wrap:wrap}
+.levels a{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #B4B2A9;background:#fff;color:#1A1A1A;font-size:15px;display:inline-flex;align-items:center;text-decoration:none}
+.levels a[aria-current="true"]{background:#1A1A1A;color:#fff;border-color:#1A1A1A}
+@media print{body{background:#fff}.q{break-inside:avoid;border-color:#bbb}.levels{display:none}}
 </style></head><body>
 <main id="app"><p>Loading preview…</p></main>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
@@ -89,15 +92,33 @@ async function load(){
   const doc=await res.json();
   const kind=doc.levels?'levels':(doc.puzzles?'puzzles':'questions');
   const items=doc[kind]||[];
+  // Respect the level chosen on the teacher page: ?difficulty=general|extension
+  // shows only that band (legacy hard/easy/medium/auto map like the game loaders).
+  // No difficulty parameter keeps the old behaviour: both bands, General first.
+  const rawLevel=(q.get('difficulty')||q.get('level')||'').toLowerCase();
+  const selected=rawLevel?bandOf(rawLevel):null;
+  const bands=selected?[selected]:['general','extension'];
+  const shown=selected?items.filter(it=>bandOf(it.difficulty)===selected):items;
   const counts={};
-  items.forEach(it=>{const t=typeLabel(it,kind).toLowerCase();counts[t]=(counts[t]||0)+1;});
+  shown.forEach(it=>{const t=typeLabel(it,kind).toLowerCase();counts[t]=(counts[t]||0)+1;});
   const unit=kind==='levels'?'levels':(kind==='puzzles'?'puzzles':'questions');
-  const summary=items.length+' '+unit+Object.keys(counts).map(t=>' · '+counts[t]+' '+t).join('');
+  const summary=shown.length+' '+unit+Object.keys(counts).map(t=>' · '+counts[t]+' '+t).join('');
   const gameName=entry?entry.gameName:game;
-  document.title=(doc.title||'Topic')+' preview';
-  let h='<div><h1>'+esc(doc.title||'Topic')+'</h1><p class="sub">'
+  const levelName=selected?(selected==='extension'?'Extension':'General'):null;
+  document.title=(doc.title||'Topic')+(levelName?' '+levelName:'')+' preview';
+  const levelUrl=band=>{
+    const p=new URLSearchParams(q);
+    if(band) p.set('difficulty',band); else p.delete('difficulty');
+    p.delete('level');
+    return 'preview.html?'+p.toString();
+  };
+  let h='<div><h1>'+esc(doc.title||'Topic')+(levelName?' — '+levelName:'')+'</h1><p class="sub">'
     +(doc.yearLevel?'Year '+esc(doc.yearLevel)+' · ':'')+esc(gameName)+' · '+esc(summary)+' · answers shown</p></div>';
-  ['general','extension'].forEach(band=>{
+  h+='<nav class="levels" aria-label="Preview level">'
+    +'<a href="'+esc(levelUrl('general'))+'"'+(selected==='general'?' aria-current="true"':'')+'>General</a>'
+    +'<a href="'+esc(levelUrl('extension'))+'"'+(selected==='extension'?' aria-current="true"':'')+'>Extension</a>'
+    +'<a href="'+esc(levelUrl(null))+'"'+(!selected?' aria-current="true"':'')+'>All questions</a></nav>';
+  bands.forEach(band=>{
     const list=items.filter(it=>bandOf(it.difficulty)===band);
     h+='<h2>'+(band==='general'?'General':'Extension')+' ('+list.length+')</h2>';
     h+=list.length?list.map(it=>itemHtml(it,kind)).join(''):'<p class="sub">No items in this band.</p>';

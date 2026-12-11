@@ -542,7 +542,7 @@ function render(){
       const n=(e.questionCounts&&e.questionCounts[state.level])||0;
       meta=n+' '+blurb[0]+(blurb[1]?' · '+blurb[1]:'');
     }
-    const preview=isOriginal?'':'<a class="preview" target="_blank" rel="noopener" href="preview.html?entry='+encodeURIComponent(e.game+':'+e.topic)+'">Preview</a>';
+    const preview=isOriginal?'':'<a class="preview" target="_blank" rel="noopener" href="preview.html?entry='+encodeURIComponent(e.game+':'+e.topic)+'&difficulty='+encodeURIComponent(state.level)+'">Preview</a>';
     const board=(!isOriginal&&BOARD_URLS[e.game]&&validSession(SESSION_CODE))
       ?'<a class="board" target="_blank" rel="noopener" aria-label="Teacher board" title="Teacher board" href="'+esc(boardUrl(e.game))+'"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#444441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a>'
       :'';

@@ -8,7 +8,7 @@ Reader: Muse / ChatGPT / Claude with GitHub access. Human owner: Calvin Khor, ma
 - Teacher page: root `index.html` in `ckhor94-hub/maths-games`, live at https://ckhor94-hub.github.io/maths-games/
 - Data: root `manifest.json` in `ckhor94-hub/maths-games`. The page renders games/topics from this file; embedded fallback copy inside `index.html` is only for fetch failure.
 - Working original game: everything in a game's folder outside its `prototype/`. NEVER modify it.
-- Calvin uses this page: pick a year, pick a topic (grouped by strand, with a search box), pick General or Extension, then tap Copy link on a game card and paste it for students. Preview opens `preview.html`, listing every question in that topic with answers always shown, grouped under General and Extension. The 7 original games are under "Original games" (no level switch there). The page remembers the last year, topic and level (`teacher_year`, `teacher_topic`, `teacher_level` in localStorage) and supports a `#<topicGroup>` hash.
+- Calvin uses this page: pick a year, pick a topic (grouped by strand, with a search box), pick General or Extension, then tap Copy link on a game card and paste it for students. Preview opens `preview.html?entry=<game>:<topic>&difficulty=<general|extension>` for the level currently selected, listing only that level's questions with answers always shown (General / Extension / All questions links on the preview page switch bands; no `difficulty` parameter shows both bands, General first). The 7 original games are under "Original games" (no level switch there). The page remembers the last year, topic and level (`teacher_year`, `teacher_topic`, `teacher_level` in localStorage) and supports a `#<topicGroup>` hash.
 
 ## Manifest schema
 
@@ -47,7 +47,7 @@ Rules:
 - `topicGroup`: shared slug joining the same topic across games (e.g. Math Rush `fractions-year7` and Playgrounds `fractions` both use `topicGroup: "fractions"`). The page shows one topic chip per group and one card per game in it.
 - `strand`: one of `Number and Algebra`, `Measurement and Geometry`, `Statistics and Probability`; topic chips are grouped under it.
 - `questionCounts`: `{"general": n, "extension": n}` counted from the topic file's questions/levels/puzzles by their `difficulty` band. Recompute whenever a topic file changes.
-- `topicFile`: Pages-relative path to the topic JSON (e.g. `math-rush/prototype/real/topics/fractions-year7.json`); Preview (`preview.html?entry=<game>:<topic>`) fetches it. Every custom entry must have one that exists.
+- `topicFile`: Pages-relative path to the topic JSON (e.g. `math-rush/prototype/real/topics/fractions-year7.json`); Preview (`preview.html?entry=<game>:<topic>&difficulty=<general|extension>`) fetches it and shows only the selected level. Every custom entry must have one that exists.
 - Verify every default URL returns 200 before listing it as working. Current verified defaults (2026-12-08): lll-algebra, math-rush, broken-calculators, playgrounds/math/, maths-quiz-game, algebrawl-quadratics. algebra-3d returned 404 (needs build) — not playable yet.
 - Update `updated` date on every change.
 
