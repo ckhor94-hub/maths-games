@@ -905,8 +905,8 @@
       "latex": "\\text{Tom says }\\frac{1}{2}+\\frac{1}{4}=\\frac{2}{6}\\text{.}\\\\ \\text{What mistake did Tom make?}",
       "options": [
         "\\text{He forgot to simplify}",
-        "\\text{He subtracted instead of adding}",
-        "\\text{He added the tops and the bottoms}",
+        "\\text{He subtracted, not added}",
+        "\\text{He added tops and bottoms}",
         "\\text{There is no mistake}"
       ],
       "correctIndex": 2,

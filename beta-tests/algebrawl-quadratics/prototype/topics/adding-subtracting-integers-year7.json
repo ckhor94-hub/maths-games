@@ -1881,9 +1881,9 @@
       "prompt": "When you subtract a negative integer from any integer, what is true about the answer?",
       "latex": "\\text{When you subtract a negative integer}\\\\ \\text{from any integer, the answer is:}",
       "options": [
-        "\\text{smaller than the starting integer}",
+        "\\text{smaller than the start}",
         "\\text{always negative}",
-        "\\text{larger than the starting integer}",
+        "\\text{larger than the start}",
         "\\text{always positive}"
       ],
       "correctIndex": 2,

@@ -1410,7 +1410,7 @@
       "options": [
         "\\text{Its numerator is bigger}",
         "\\text{Its gap from 1 is smaller}",
-        "\\text{Eighths are bigger than sevenths}",
+        "\\text{Eighths are bigger}",
         "\\text{Both are 1 part off a whole}"
       ],
       "correctIndex": 1,
@@ -1701,13 +1701,13 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Ella says −0.5 > −0.45 because 0.5 > 0.45. Who is correct?",
-      "latex": "\\text{Ella says }{-}0.5>{-}0.45\\text{ because}\\\\ 0.5>0.45\\text{. Who is correct?}",
+      "prompt": "Ella says −0.5 > −0.45 because 0.5 > 0.45. Is she right?",
+      "latex": "\\text{Ella says }{-}0.5>{-}0.45\\text{ because}\\\\ 0.5>0.45\\text{. Is she right?}",
       "options": [
-        "\\text{Ella is right: }0.5>0.45",
-        "\\text{Ella is wrong: they are equal}",
-        "\\text{Ella is wrong: }{-}0.5\\text{ is further left}",
-        "\\text{Ella is wrong: }{-}0.45\\text{ is further left}"
+        "\\text{Yes, }0.5>0.45",
+        "\\text{No, they are equal}",
+        "\\text{No, }{-}0.5\\text{ is further left}",
+        "\\text{No, }{-}0.45\\text{ is further left}"
       ],
       "correctIndex": 2,
       "explanation": "−0.5 is further from 0 on the left side, so −0.5 < −0.45. Ella is wrong.",

@@ -918,10 +918,10 @@
       "prompt": "Lena says five sixths times three quarters is bigger than five sixths. Is she right?",
       "latex": "\\text{Lena says }\\frac{5}{6}\\times\\frac{3}{4}\\text{ is bigger}\\\\ \\text{than }\\frac{5}{6}\\text{. Is she right?}",
       "options": [
-        "\\text{Yes: }\\times\\text{ always makes it bigger}",
-        "\\text{No: }\\times\\text{ by less than 1 makes it smaller}",
-        "\\text{Yes: }\\dfrac{3}{4}\\text{ is close to 1}",
-        "\\text{No: the answer is }\\dfrac{8}{10}"
+        "\\text{Yes, × makes it bigger}",
+        "\\text{No, it is smaller}",
+        "\\text{Yes, }\\dfrac{3}{4}\\text{ is near 1}",
+        "\\text{No, it is }\\dfrac{8}{10}"
       ],
       "correctIndex": 1,
       "explanation": "3/4 is less than 1, so 5/6 × 3/4 is smaller than 5/6. It is 15/24 = 5/8.",
@@ -1686,7 +1686,7 @@
       "options": [
         "\\text{Nothing; }6\\div\\dfrac{1}{2}=3",
         "\\text{It should be }\\dfrac{1}{12}",
-        "\\text{He divided by 2; it should be }12",
+        "\\text{He divided by 2; it is }12",
         "\\text{It should be }6\\dfrac{1}{2}"
       ],
       "correctIndex": 2,

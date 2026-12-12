@@ -1316,9 +1316,9 @@
       "prompt": "Jules solved 2x + 6 = 20 like this: 2x = 26, so x = 13. What went wrong?",
       "latex": "\\text{Jules solved }2x+6=20\\text{ like this:}\\\\ 2x=26\\text{, so }x=13\\text{.}\\\\ \\text{What went wrong?}",
       "options": [
-        "\\text{20 should be divided by 2 first}",
-        "\\text{6 was added instead of subtracted}",
-        "\\text{It should multiply by 2, not divide}",
+        "\\text{Should divide 20 by 2 first}",
+        "\\text{Added 6, not subtracted}",
+        "\\text{Should multiply by 2}",
         "\\text{Nothing, }x=13\\text{ is correct}"
       ],
       "correctIndex": 1,
@@ -1383,13 +1383,13 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which story fits 3n + 4 = 25?",
-      "latex": "\\text{Which story fits }3n+4=25\\text{?}",
+      "prompt": "Which story fits 3n + 4 = 25? (Each bag holds n lollies.)",
+      "latex": "\\text{Which story fits }3n+4=25\\text{?}\\\\ \\text{(Each bag holds }n\\text{ lollies.)}",
       "options": [
-        "4\\text{ bags of }n\\text{ lollies and 3 more make 25}",
-        "3\\text{ bags of }n\\text{ lollies, eat 4, leaves 25}",
-        "n\\text{ lollies shared by 3, plus 4, is 25}",
-        "3\\text{ bags of }n\\text{ lollies and 4 more make 25}"
+        "\\text{4 bags and 3 more make 25}",
+        "\\text{3 bags, eat 4, leaves 25}",
+        "\\text{1 bag shared by 3, plus 4}",
+        "\\text{3 bags and 4 more make 25}"
       ],
       "correctIndex": 3,
       "explanation": "3 bags of n lollies is 3n, and 4 more gives 3n + 4 = 25. Each bag has 7 lollies.",
@@ -1808,10 +1808,10 @@
       "prompt": "Ava solved x/3 + 5 = 11 and got x = 2. What went wrong?",
       "latex": "\\text{Ava solved }\\frac{x}{3}+5=11\\text{ and got }x=2\\text{.}\\\\ \\text{What went wrong?}",
       "options": [
-        "\\text{Added 5 instead of subtracting}",
-        "\\text{Multiplied by 3 before subtracting}",
+        "\\text{Added 5, not subtracted}",
+        "\\text{Multiplied by 3 too early}",
         "\\text{Nothing, }x=2\\text{ is correct}",
-        "\\text{Divided by 3 instead of multiplying}"
+        "\\text{Divided by 3, not multiplied}"
       ],
       "correctIndex": 3,
       "explanation": "x/3 = 11 − 5 = 6. To undo ÷ 3, multiply: x = 18. Ava worked out 6 ÷ 3 = 2 instead.",
