@@ -1,0 +1,1907 @@
+{
+  "slug": "multiplying-dividing-fractions-year7",
+  "title": "Multiplying and Dividing Fractions",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "mfr7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out one third times 6.",
+      "latex": "\\text{Work out }\\frac{1}{3}\\times 6\\text{.}",
+      "options": [
+        "\\dfrac{6}{18}",
+        "2",
+        "\\dfrac{1}{18}",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/3 × 6 means 6 ÷ 3, which is 2.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mfr7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out two fifths times 10. Type a whole number.",
+      "latex": "\\text{Work out }\\frac{2}{5}\\times 10\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 ÷ 5 = 2, then 2 × 2 = 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out one half times one quarter.",
+      "latex": "\\text{Work out }\\frac{1}{2}\\times\\frac{1}{4}\\text{.}",
+      "options": [
+        "\\dfrac{2}{6}",
+        "\\dfrac{1}{6}",
+        "2",
+        "\\dfrac{1}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply the tops and the bottoms: 1 × 1 = 1 and 2 × 4 = 8, so 1/8.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mfr7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which means the same as 3 times one quarter?",
+      "latex": "\\text{Which means the same as }3\\times\\frac{1}{4}\\text{?}",
+      "options": [
+        "\\dfrac{1}{4}+\\dfrac{1}{4}+\\dfrac{1}{4}",
+        "\\dfrac{3}{12}",
+        "3+\\dfrac{1}{4}",
+        "\\dfrac{1}{4}\\div 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 1/4 means three lots of 1/4, so 1/4 + 1/4 + 1/4 = 3/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find one quarter of 20. Type a whole number.",
+      "latex": "\\text{Find }\\frac{1}{4}\\text{ of }20\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/4 of 20 means 20 ÷ 4 = 5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mfr7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out two thirds times one fifth.",
+      "latex": "\\text{Work out }\\frac{2}{3}\\times\\frac{1}{5}\\text{.}",
+      "options": [
+        "\\dfrac{3}{8}",
+        "\\dfrac{10}{3}",
+        "\\dfrac{2}{15}",
+        "\\dfrac{2}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tops: 2 × 1 = 2. Bottoms: 3 × 5 = 15. So 2/15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out three quarters times 8.",
+      "latex": "\\text{Work out }\\frac{3}{4}\\times 8\\text{.}",
+      "options": [
+        "\\dfrac{32}{3}",
+        "24",
+        "6",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 ÷ 4 = 2, then 2 × 3 = 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "3 times two sevenths equals how many sevenths? What number goes in the box?",
+      "latex": "3\\times\\frac{2}{7}=\\frac{\\square}{7}\\\\ \\text{What number goes in the box?}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 lots of 2 sevenths is 6 sevenths, so 6/7. The box is 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is one half of three fifths?",
+      "latex": "\\text{What is }\\frac{1}{2}\\text{ of }\\frac{3}{5}\\text{?}",
+      "options": [
+        "\\dfrac{3}{10}",
+        "\\dfrac{4}{7}",
+        "\\dfrac{6}{5}",
+        "\\dfrac{3}{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Of' means multiply: 1/2 × 3/5 = 3/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 4 times five sixths. Give a mixed number in simplest form.",
+      "latex": "\\text{Work out }4\\times\\frac{5}{6}\\text{.}\\\\ \\text{Give a mixed number in simplest form.}",
+      "options": [
+        "\\dfrac{20}{24}",
+        "1\\dfrac{1}{2}",
+        "4\\dfrac{5}{6}",
+        "3\\dfrac{1}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 × 5/6 = 20/6 = 10/3. 10 ÷ 3 = 3 remainder 1, so 3 1/3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "One third times one quarter equals one over what number? What number goes in the box?",
+      "latex": "\\frac{1}{3}\\times\\frac{1}{4}=\\frac{1}{\\square}\\\\ \\text{What number goes in the box?}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the bottoms: 3 × 4 = 12, so the answer is 1/12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find three eighths of 40 m.",
+      "latex": "\\text{Find }\\frac{3}{8}\\text{ of }40\\text{ m.}",
+      "options": [
+        "5\\text{ m}",
+        "15\\text{ m}",
+        "120\\text{ m}",
+        "25\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "40 ÷ 8 = 5 m, then 3 × 5 = 15 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation gives the same answer as two thirds times 6?",
+      "latex": "\\text{Which calculation gives the same}\\\\ \\text{answer as }\\frac{2}{3}\\times 6\\text{?}",
+      "options": [
+        "6\\div 3\\times 2",
+        "6\\div 2\\times 3",
+        "6\\times 3\\times 2",
+        "6\\div 3\\div 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "2/3 × 6 means divide 6 by 3, then multiply by 2. Both give 4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 5 times three tenths. Type your answer as a decimal.",
+      "latex": "\\text{Work out }5\\times\\frac{3}{10}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "1.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 3/10 = 15/10 = 1.5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out three quarters times two thirds in simplest form.",
+      "latex": "\\text{Work out }\\frac{3}{4}\\times\\frac{2}{3}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\dfrac{5}{7}",
+        "\\dfrac{9}{8}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{6}{7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/4 × 2/3 = 6/12, which simplifies to 1/2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is half of seven eighths?",
+      "latex": "\\text{What is half of }\\frac{7}{8}\\text{?}",
+      "options": [
+        "\\dfrac{8}{10}",
+        "\\dfrac{7}{16}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{7}{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half of 7/8 is 1/2 × 7/8 = 7/16.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find two thirds of 15. Type a whole number.",
+      "latex": "\\text{Find }\\frac{2}{3}\\text{ of }15\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 ÷ 3 = 5, then 2 × 5 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 6 times two ninths in simplest form.",
+      "latex": "\\text{Work out }6\\times\\frac{2}{9}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\dfrac{12}{54}",
+        "\\dfrac{8}{9}",
+        "\\dfrac{1}{27}",
+        "\\dfrac{4}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 × 2/9 = 12/9. Divide top and bottom by 3 to get 4/3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find three fifths of 45 dollars.",
+      "latex": "\\text{Find }\\frac{3}{5}\\text{ of }\\$45\\text{.}",
+      "options": [
+        "\\$9",
+        "\\$27",
+        "\\$135",
+        "\\$18"
+      ],
+      "correctIndex": 1,
+      "explanation": "45 ÷ 5 = 9 dollars, then 3 × 9 = 27 dollars.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find five sixths of 42. Type a whole number.",
+      "latex": "\\text{Find }\\frac{5}{6}\\text{ of }42\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "42 ÷ 6 = 7, then 5 × 7 = 35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out four ninths times three eighths in simplest form.",
+      "latex": "\\text{Work out }\\frac{4}{9}\\times\\frac{3}{8}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\dfrac{7}{17}",
+        "\\dfrac{32}{27}",
+        "\\dfrac{12}{17}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cancel first: 4 and 8 give 1 and 2, 3 and 9 give 1 and 3. So 1/3 × 1/2 = 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jo eats two thirds of half a pizza. What fraction of the whole pizza does Jo eat?",
+      "latex": "\\text{Jo eats }\\frac{2}{3}\\text{ of half a pizza.}\\\\ \\text{What fraction of the whole}\\\\ \\text{pizza does Jo eat?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{4}{3}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2/3 of 1/2 = 2/3 × 1/2 = 2/6 = 1/3 of the pizza.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A netball game lasts 60 minutes. Ava plays three quarters of the game. How many minutes is that? Type the number only.",
+      "latex": "\\text{A netball game lasts }60\\text{ minutes.}\\\\ \\text{Ava plays }\\frac{3}{4}\\text{ of the game. How}\\\\ \\text{many minutes is that? Type the}\\\\ \\text{number only.}",
+      "acceptedAnswers": [
+        "45",
+        "45min",
+        "45minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "60 ÷ 4 = 15, then 3 × 15 = 45 minutes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 7 times three quarters. Give a mixed number.",
+      "latex": "\\text{Work out }7\\times\\frac{3}{4}\\text{.}\\\\ \\text{Give a mixed number.}",
+      "options": [
+        "\\dfrac{21}{28}",
+        "7\\dfrac{3}{4}",
+        "5\\dfrac{1}{4}",
+        "2\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "7 × 3/4 = 21/4. 21 ÷ 4 = 5 remainder 1, so 5 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which product is less than one half?",
+      "latex": "\\text{Which product is less than }\\frac{1}{2}\\text{?}",
+      "options": [
+        "\\dfrac{1}{2}\\times 2",
+        "\\dfrac{1}{2}\\times\\dfrac{5}{4}",
+        "\\dfrac{1}{2}\\times\\dfrac{3}{4}",
+        "\\dfrac{1}{2}\\times 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying by a number less than 1 makes the answer smaller. 1/2 × 3/4 = 3/8, which is less than 1/2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bottle holds 2 L of water. Three eighths of it is drunk. How many mL are drunk? Type the number only.",
+      "latex": "\\text{A bottle holds }2\\text{ L of water.}\\\\ \\frac{3}{8}\\text{ of it is drunk. How many mL}\\\\ \\text{are drunk? Type the number only.}",
+      "acceptedAnswers": [
+        "750",
+        "750ml"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 L = 2000 mL. 2000 ÷ 8 = 250, then 3 × 250 = 750 mL.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out five sixths times three tenths in simplest form.",
+      "latex": "\\text{Work out }\\frac{5}{6}\\times\\frac{3}{10}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{8}{16}",
+        "\\dfrac{25}{9}",
+        "\\dfrac{15}{16}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5/6 × 3/10 = 15/60, which simplifies to 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ferry trip to Rottnest takes 90 minutes. Two fifths of the trip is in open sea. How long is that?",
+      "latex": "\\text{A ferry trip to Rottnest takes}\\\\ 90\\text{ minutes. }\\frac{2}{5}\\text{ of the trip is in}\\\\ \\text{open sea. How long is that?}",
+      "options": [
+        "18\\text{ min}",
+        "180\\text{ min}",
+        "54\\text{ min}",
+        "36\\text{ min}"
+      ],
+      "correctIndex": 3,
+      "explanation": "90 ÷ 5 = 18, then 2 × 18 = 36 minutes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out three quarters times two thirds times 8. Type a whole number.",
+      "latex": "\\text{Work out }\\frac{3}{4}\\times\\frac{2}{3}\\times 8\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/4 × 2/3 = 6/12 = 1/2. Then 1/2 × 8 = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is three quarters of a metre long and two fifths of a metre wide. Find its area in simplest form.",
+      "latex": "\\text{A rectangle is }\\frac{3}{4}\\text{ m long and}\\\\ \\frac{2}{5}\\text{ m wide. Find its area}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\dfrac{5}{9}\\text{ m}^2",
+        "\\dfrac{3}{10}\\text{ m}^2",
+        "\\dfrac{15}{8}\\text{ m}^2",
+        "\\dfrac{23}{20}\\text{ m}^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = length × width = 3/4 × 2/5 = 6/20 = 3/10 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is one third of two sevenths?",
+      "latex": "\\text{What is }\\frac{1}{3}\\text{ of }\\frac{2}{7}\\text{?}",
+      "options": [
+        "\\dfrac{2}{21}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{7}{6}",
+        "\\dfrac{2}{10}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/3 of 2/7 = 1/3 × 2/7 = 2/21.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A class has 28 students. Three sevenths of them walk to school. How many walk? Type a whole number.",
+      "latex": "\\text{A class has }28\\text{ students.}\\\\ \\frac{3}{7}\\text{ of them walk to school.}\\\\ \\text{How many walk? Type a whole number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "28 ÷ 7 = 4, then 3 × 4 = 12 students.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square is split into 3 equal columns and 5 equal rows. Where 2 columns and 4 rows overlap is shaded. What fraction is shaded?",
+      "latex": "\\text{A square is split into }3\\text{ equal}\\\\ \\text{columns and }5\\text{ equal rows. Where}\\\\ 2\\text{ columns and }4\\text{ rows overlap is}\\\\ \\text{shaded. What fraction is shaded?}",
+      "options": [
+        "\\dfrac{6}{8}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{8}{15}",
+        "\\dfrac{5}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The overlap is 2 × 4 = 8 small parts out of 3 × 5 = 15. This shows 2/3 × 4/5 = 8/15.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is bigger: three quarters of 20 or two thirds of 24?",
+      "latex": "\\text{Which is bigger: }\\frac{3}{4}\\text{ of }20\\\\ \\text{or }\\frac{2}{3}\\text{ of }24\\text{?}",
+      "options": [
+        "\\dfrac{3}{4}\\text{ of }20\\text{, by }1",
+        "\\dfrac{2}{3}\\text{ of }24\\text{, by }1",
+        "\\text{They are equal}",
+        "\\dfrac{2}{3}\\text{ of }24\\text{, by }4"
+      ],
+      "correctIndex": 1,
+      "explanation": "3/4 of 20 = 15 and 2/3 of 24 = 16. So 2/3 of 24 is bigger by 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 6 times three quarters. Type your answer as a decimal.",
+      "latex": "\\text{Work out }6\\times\\frac{3}{4}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "4.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 3/4 = 18/4 = 4.5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tank holds 120 L when full. It is five eighths full. How many litres are in it?",
+      "latex": "\\text{A tank holds }120\\text{ L when full.}\\\\ \\text{It is }\\frac{5}{8}\\text{ full. How many litres}\\\\ \\text{are in it?}",
+      "options": [
+        "15\\text{ L}",
+        "45\\text{ L}",
+        "192\\text{ L}",
+        "75\\text{ L}"
+      ],
+      "correctIndex": 3,
+      "explanation": "120 ÷ 8 = 15 L, then 5 × 15 = 75 L.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 32 students, three quarters play a sport. Of those, one third play footy. How many play footy?",
+      "latex": "\\text{Of }32\\text{ students, }\\frac{3}{4}\\text{ play a sport.}\\\\ \\text{Of those, }\\frac{1}{3}\\text{ play footy.}\\\\ \\text{How many play footy?}",
+      "options": [
+        "24",
+        "8",
+        "16",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "3/4 of 32 = 24 play a sport. 1/3 of 24 = 8 play footy.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A recipe uses three quarters of a cup of sugar per batch. How many cups for 10 batches? Type a decimal.",
+      "latex": "\\text{A recipe uses }\\frac{3}{4}\\text{ cup of sugar}\\\\ \\text{per batch. How many cups for}\\\\ 10\\text{ batches? Type a decimal.}",
+      "acceptedAnswers": [
+        "7.5",
+        "7.5cups"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 3/4 = 30/4 = 7.5 cups.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two thirds times what equals eight fifteenths? Which fraction goes in the box?",
+      "latex": "\\frac{2}{3}\\times\\square=\\frac{8}{15}\\\\ \\text{Which fraction goes in the box?}",
+      "options": [
+        "\\dfrac{16}{45}",
+        "\\dfrac{6}{12}",
+        "\\dfrac{4}{15}",
+        "\\dfrac{4}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tops: 2 × 4 = 8. Bottoms: 3 × 5 = 15. So the box is 4/5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia has 60 dollars. She spends one quarter of it on a ticket, then one third of what is left on food. How much is left?",
+      "latex": "\\text{Mia has }\\$60\\text{. She spends }\\frac{1}{4}\\text{ of it}\\\\ \\text{on a ticket, then }\\frac{1}{3}\\text{ of what is}\\\\ \\text{left on food. How much is left?}",
+      "options": [
+        "\\$30",
+        "\\$25",
+        "\\$45",
+        "\\$15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ticket: 1/4 of 60 = 15, leaving 45. Food: 1/3 of 45 = 15, leaving 30 dollars.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mfr7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A board is 3 m long. Five sixths of it is cut off. How many cm are cut off? Type the number only.",
+      "latex": "\\text{A board is }3\\text{ m long. }\\frac{5}{6}\\text{ of it is}\\\\ \\text{cut off. How many cm are cut off?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "250",
+        "250cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 m = 300 cm. 300 ÷ 6 = 50, then 5 × 50 = 250 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Without working it out, which is greater than 20?",
+      "latex": "\\text{Without working it out, which}\\\\ \\text{is greater than }20\\text{?}",
+      "options": [
+        "20\\times\\dfrac{3}{4}",
+        "20\\times\\dfrac{7}{8}",
+        "20\\times\\dfrac{5}{4}",
+        "20\\times 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying by more than 1 makes it bigger. 5/4 is more than 1, so 20 × 5/4 = 25.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bus has 45 seats. Two thirds are taken. At the next stop, one fifth of those people get off. How many seats are taken now?",
+      "latex": "\\text{A bus has }45\\text{ seats. }\\frac{2}{3}\\text{ are taken.}\\\\ \\text{At the next stop, }\\frac{1}{5}\\text{ of those}\\\\ \\text{people get off. How many seats}\\\\ \\text{are taken now?}",
+      "options": [
+        "30",
+        "6",
+        "24",
+        "21"
+      ],
+      "correctIndex": 2,
+      "explanation": "2/3 of 45 = 30 taken. 1/5 of 30 = 6 get off, so 30 − 6 = 24.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mfr7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number over 5, times 20, equals 12? What number goes in the box?",
+      "latex": "\\frac{\\square}{5}\\times 20=12\\\\ \\text{What number goes in the box?}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/5 of 20 is 4, and 3 × 4 = 12. So the box is 3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three eighths of a number is 24. What is the number?",
+      "latex": "\\frac{3}{8}\\text{ of a number is }24\\text{.}\\\\ \\text{What is the number?}",
+      "options": [
+        "64",
+        "9",
+        "72",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "3/8 is 24, so 1/8 is 24 ÷ 3 = 8. The whole is 8 × 8 = 64.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai walks three quarters of a km to school each day. How far is that in 5 days? Give a mixed number.",
+      "latex": "\\text{Kai walks }\\frac{3}{4}\\text{ km to school each}\\\\ \\text{day. How far is that in }5\\text{ days?}\\\\ \\text{Give a mixed number.}",
+      "options": [
+        "\\dfrac{3}{20}\\text{ km}",
+        "\\dfrac{15}{20}\\text{ km}",
+        "5\\dfrac{3}{4}\\text{ km}",
+        "3\\dfrac{3}{4}\\text{ km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 × 3/4 = 15/4. 15 ÷ 4 = 3 remainder 3, so 3 3/4 km.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A canteen makes 120 sandwiches. Two fifths are ham, and three quarters of the ham ones are sold. How many ham sandwiches are sold?",
+      "latex": "\\text{A canteen makes }120\\text{ sandwiches.}\\\\ \\frac{2}{5}\\text{ are ham, and }\\frac{3}{4}\\text{ of the ham}\\\\ \\text{ones are sold. How many ham}\\\\ \\text{sandwiches are sold?}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/5 of 120 = 48 ham. 3/4 of 48 = 36 sold.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mfr7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One half of a choir are in Year 7, and two fifths of those play an instrument. What fraction of the choir are Year 7s who play an instrument?",
+      "latex": "\\frac{1}{2}\\text{ of a choir are in Year 7, and}\\\\ \\frac{2}{5}\\text{ of those play an instrument.}\\\\ \\text{What fraction of the choir are}\\\\ \\text{Year 7s who play an instrument?}",
+      "options": [
+        "\\dfrac{9}{10}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{3}{7}",
+        "\\dfrac{5}{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/5 of 1/2 = 2/5 × 1/2 = 2/10 = 1/5 of the choir.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mfr7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fraction times 12 equals 9. What is the fraction?",
+      "latex": "\\text{A fraction times }12\\text{ equals }9\\text{.}\\\\ \\text{What is the fraction?}",
+      "options": [
+        "\\dfrac{3}{4}",
+        "\\dfrac{4}{3}",
+        "\\dfrac{1}{4}",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/4 of 12 is 3, so 3/4 of 12 is 9. The fraction is 3/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find three quarters of two thirds of 60. Type a whole number.",
+      "latex": "\\text{Find }\\frac{3}{4}\\text{ of }\\frac{2}{3}\\text{ of }60\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/3 of 60 = 40. Then 3/4 of 40 = 30.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 600 g bag of trail mix is one third nuts. One quarter of the nuts are almonds. How many grams are almonds?",
+      "latex": "\\text{A }600\\text{ g bag of trail mix is }\\frac{1}{3}\\\\ \\text{nuts. }\\frac{1}{4}\\text{ of the nuts are almonds.}\\\\ \\text{How many grams are almonds?}",
+      "options": [
+        "200\\text{ g}",
+        "150\\text{ g}",
+        "50\\text{ g}",
+        "350\\text{ g}"
+      ],
+      "correctIndex": 2,
+      "explanation": "1/3 of 600 = 200 g of nuts. 1/4 of 200 = 50 g of almonds.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lena says five sixths times three quarters is bigger than five sixths. Is she right?",
+      "latex": "\\text{Lena says }\\frac{5}{6}\\times\\frac{3}{4}\\text{ is bigger}\\\\ \\text{than }\\frac{5}{6}\\text{. Is she right?}",
+      "options": [
+        "\\text{Yes: }\\times\\text{ always makes it bigger}",
+        "\\text{No: }\\times\\text{ by less than 1 makes it smaller}",
+        "\\text{Yes: }\\dfrac{3}{4}\\text{ is close to 1}",
+        "\\text{No: the answer is }\\dfrac{8}{10}"
+      ],
+      "correctIndex": 1,
+      "explanation": "3/4 is less than 1, so 5/6 × 3/4 is smaller than 5/6. It is 15/24 = 5/8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tom has 45 footy cards. He gives two ninths of them to a friend. How many does he keep? Type a whole number.",
+      "latex": "\\text{Tom has }45\\text{ footy cards. He gives}\\\\ \\frac{2}{9}\\text{ of them to a friend. How many}\\\\ \\text{does he keep? Type a whole number.}",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/9 of 45 = 10 given away, so he keeps 45 − 10 = 35.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tray has 24 muffins. Five eighths are blueberry, and two thirds of those have icing. How many blueberry muffins have no icing?",
+      "latex": "\\text{A tray has }24\\text{ muffins. }\\frac{5}{8}\\text{ are}\\\\ \\text{blueberry, and }\\frac{2}{3}\\text{ of those have}\\\\ \\text{icing. How many blueberry}\\\\ \\text{muffins have no icing?}",
+      "options": [
+        "10",
+        "15",
+        "9",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "5/8 of 24 = 15 blueberry. 2/3 of 15 = 10 iced, so 15 − 10 = 5 have no icing.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out one half divided by 3.",
+      "latex": "\\text{Work out }\\frac{1}{2}\\div 3\\text{.}",
+      "options": [
+        "\\dfrac{3}{2}",
+        "\\dfrac{1}{6}",
+        "6",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing by 3 is the same as × 1/3: 1/2 × 1/3 = 1/6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many quarters are in 3? Type a whole number.",
+      "latex": "\\text{How many quarters are in }3\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each whole has 4 quarters, so 3 ÷ 1/4 = 3 × 4 = 12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out two thirds divided by one sixth.",
+      "latex": "\\text{Work out }\\frac{2}{3}\\div\\frac{1}{6}\\text{.}",
+      "options": [
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Flip the second fraction and multiply: 2/3 × 6/1 = 12/3 = 4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1 and a half times 4.",
+      "latex": "\\text{Work out }1\\frac{1}{2}\\times 4\\text{.}",
+      "options": [
+        "6",
+        "4\\dfrac{1}{2}",
+        "\\dfrac{3}{8}",
+        "5\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 1/2 = 3/2, and 3/2 × 4 = 12/2 = 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 6 divided by two thirds. Type a whole number.",
+      "latex": "\\text{Work out }6\\div\\frac{2}{3}\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 ÷ 2/3 = 6 × 3/2 = 18/2 = 9.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Before multiplying, 2 and three quarters is written as an improper fraction. Which one?",
+      "latex": "\\text{Before multiplying, }2\\frac{3}{4}\\text{ is}\\\\ \\text{written as an improper fraction.}\\\\ \\text{Which one?}",
+      "options": [
+        "\\dfrac{5}{4}",
+        "\\dfrac{10}{4}",
+        "\\dfrac{11}{4}",
+        "\\dfrac{6}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 wholes = 8 quarters, plus 3 quarters = 11 quarters, so 11/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out three fifths divided by 2.",
+      "latex": "\\text{Work out }\\frac{3}{5}\\div 2\\text{.}",
+      "options": [
+        "\\dfrac{6}{5}",
+        "\\dfrac{3}{7}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{10}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/5 ÷ 2 = 3/5 × 1/2 = 3/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mfr7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many thirds are in 5? Type a whole number.",
+      "latex": "\\text{How many }\\frac{1}{3}\\text{s are in }5\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each whole has 3 thirds, so 5 ÷ 1/3 = 5 × 3 = 15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out three quarters divided by three eighths.",
+      "latex": "\\text{Work out }\\frac{3}{4}\\div\\frac{3}{8}\\text{.}",
+      "options": [
+        "2",
+        "\\dfrac{9}{32}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{8}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3/4 ÷ 3/8 = 3/4 × 8/3 = 24/12 = 2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as four fifths divided by two thirds?",
+      "latex": "\\text{Which is the same as }\\frac{4}{5}\\div\\frac{2}{3}\\text{?}",
+      "options": [
+        "\\dfrac{5}{4}\\times\\dfrac{2}{3}",
+        "\\dfrac{4}{5}\\times\\dfrac{2}{3}",
+        "\\dfrac{5}{4}\\times\\dfrac{3}{2}",
+        "\\dfrac{4}{5}\\times\\dfrac{3}{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "To divide by 2/3, keep 4/5, change ÷ to ×, and flip 2/3 to 3/2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 2 and a half times 6. Type a whole number.",
+      "latex": "\\text{Work out }2\\frac{1}{2}\\times 6\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 6 = 12 and 1/2 × 6 = 3, so 12 + 3 = 15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out five sixths divided by 5.",
+      "latex": "\\text{Work out }\\frac{5}{6}\\div 5\\text{.}",
+      "options": [
+        "\\dfrac{25}{6}",
+        "\\dfrac{1}{6}",
+        "6",
+        "\\dfrac{1}{30}"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 sixths shared into 5 equal parts is 1 sixth each: 5/6 ÷ 5 = 1/6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1 and one third times one half.",
+      "latex": "\\text{Work out }1\\frac{1}{3}\\times\\frac{1}{2}\\text{.}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "1\\dfrac{1}{6}",
+        "2\\dfrac{2}{3}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 1/3 = 4/3, and 4/3 × 1/2 = 4/6 = 2/3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out three quarters divided by one eighth. Type a whole number.",
+      "latex": "\\text{Work out }\\frac{3}{4}\\div\\frac{1}{8}\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/4 = 6/8, and there are 6 eighths in 6/8. So the answer is 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2 divided by four fifths.",
+      "latex": "\\text{Work out }2\\div\\frac{4}{5}\\text{.}",
+      "options": [
+        "1\\dfrac{3}{5}",
+        "\\dfrac{2}{5}",
+        "2\\dfrac{1}{2}",
+        "\\dfrac{5}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 ÷ 4/5 = 2 × 5/4 = 10/4 = 2 1/2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2 m rope is cut into pieces two fifths of a metre long. How many pieces?",
+      "latex": "\\text{A }2\\text{ m rope is cut into pieces}\\\\ \\frac{2}{5}\\text{ m long. How many pieces?}",
+      "options": [
+        "\\dfrac{4}{5}",
+        "5",
+        "10",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 ÷ 2/5 = 2 × 5/2 = 10/2 = 5 pieces.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 1 and a quarter times 8. Type a whole number.",
+      "latex": "\\text{Work out }1\\frac{1}{4}\\times 8\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 × 8 = 8 and 1/4 × 8 = 2, so 8 + 2 = 10.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mfr7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3 and one third divided by 5.",
+      "latex": "\\text{Work out }3\\frac{1}{3}\\div 5\\text{.}",
+      "options": [
+        "3\\dfrac{1}{15}",
+        "16\\dfrac{2}{3}",
+        "1\\dfrac{1}{2}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 1/3 = 10/3, and 10/3 ÷ 5 = 10/15 = 2/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1 and a half times 2 and two thirds.",
+      "latex": "\\text{Work out }1\\frac{1}{2}\\times 2\\frac{2}{3}\\text{.}",
+      "options": [
+        "2\\dfrac{1}{3}",
+        "4",
+        "\\dfrac{9}{16}",
+        "4\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 1/2 = 3/2 and 2 2/3 = 8/3. 3/2 × 8/3 = 24/6 = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 5 L jug fills cups that hold one quarter of a litre each. How many cups can be filled? Type a whole number.",
+      "latex": "\\text{A }5\\text{ L jug fills cups that hold}\\\\ \\frac{1}{4}\\text{ L each. How many cups can}\\\\ \\text{be filled? Type a whole number.}",
+      "acceptedAnswers": [
+        "20",
+        "20cups"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 ÷ 1/4 = 5 × 4 = 20 cups.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2 and a quarter divided by three quarters.",
+      "latex": "\\text{Work out }2\\frac{1}{4}\\div\\frac{3}{4}\\text{.}",
+      "options": [
+        "1\\dfrac{11}{16}",
+        "\\dfrac{1}{3}",
+        "2\\dfrac{1}{3}",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 1/4 = 9/4. 9/4 ÷ 3/4 = 9/4 × 4/3 = 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (one half plus one quarter) times 8.",
+      "latex": "\\text{Work out }\\left(\\frac{1}{2}+\\frac{1}{4}\\right)\\times 8\\text{.}",
+      "options": [
+        "6",
+        "2\\dfrac{1}{2}",
+        "2\\dfrac{2}{3}",
+        "\\dfrac{3}{32}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brackets first: 1/2 + 1/4 = 3/4. Then 3/4 × 8 = 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 15 kg sack of rice is packed into bags of 1 and a half kg. How many bags? Type a whole number.",
+      "latex": "\\text{A }15\\text{ kg sack of rice is packed}\\\\ \\text{into bags of }1\\frac{1}{2}\\text{ kg. How many}\\\\ \\text{bags? Type a whole number.}",
+      "acceptedAnswers": [
+        "10",
+        "10bags"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 ÷ 1 1/2 = 15 ÷ 3/2 = 15 × 2/3 = 10 bags.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A recipe needs 2 and a quarter cups of flour. How much flour for two thirds of the recipe?",
+      "latex": "\\text{A recipe needs }2\\frac{1}{4}\\text{ cups of flour.}\\\\ \\text{How much flour for }\\frac{2}{3}\\text{ of the}\\\\ \\text{recipe?}",
+      "options": [
+        "2\\dfrac{1}{6}",
+        "3\\dfrac{3}{8}\\text{ cups}",
+        "1\\dfrac{1}{2}\\text{ cups}",
+        "\\dfrac{3}{4}\\text{ cups}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 1/4 = 9/4. 9/4 × 2/3 = 18/12 = 3/2 = 1 1/2 cups.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Without working it out, which is greater than 6?",
+      "latex": "\\text{Without working it out, which}\\\\ \\text{is greater than }6\\text{?}",
+      "options": [
+        "6\\times\\dfrac{2}{3}",
+        "6\\div\\dfrac{5}{4}",
+        "6\\div\\dfrac{2}{3}",
+        "6\\times\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing by a number less than 1 gives a bigger answer. 6 ÷ 2/3 = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many quarters are in 3 and three quarters? Type a whole number.",
+      "latex": "\\text{How many quarters are in }3\\frac{3}{4}\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 wholes = 12 quarters, plus 3 more = 15 quarters.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mfr7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out five sixths divided by five twelfths times three quarters.",
+      "latex": "\\text{Work out }\\frac{5}{6}\\div\\frac{5}{12}\\times\\frac{3}{4}\\text{.}",
+      "options": [
+        "1\\dfrac{1}{2}",
+        "2\\dfrac{2}{3}",
+        "\\dfrac{25}{96}",
+        "\\dfrac{3}{8}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work left to right: 5/6 ÷ 5/12 = 5/6 × 12/5 = 2. Then 2 × 3/4 = 3/2 = 1 1/2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ribbon 4 and a half metres long is cut into 6 equal pieces. How long is each piece?",
+      "latex": "\\text{A ribbon }4\\frac{1}{2}\\text{ m long is cut into}\\\\ 6\\text{ equal pieces. How long is}\\\\ \\text{each piece?}",
+      "options": [
+        "27\\text{ m}",
+        "1\\dfrac{1}{3}\\text{ m}",
+        "4\\dfrac{1}{12}",
+        "\\dfrac{3}{4}\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 1/2 = 9/2. 9/2 ÷ 6 = 9/12 = 3/4 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two thirds of a number is 18. What is the number? Type a whole number.",
+      "latex": "\\frac{2}{3}\\text{ of a number is }18\\text{.}\\\\ \\text{What is the number?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/3 is 18, so 1/3 is 9 and the whole is 3 × 9 = 27.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2 and two fifths times 1 and a quarter.",
+      "latex": "\\text{Work out }2\\frac{2}{5}\\times 1\\frac{1}{4}\\text{.}",
+      "options": [
+        "2\\dfrac{1}{10}",
+        "3",
+        "1\\dfrac{23}{25}",
+        "3\\dfrac{13}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 2/5 = 12/5 and 1 1/4 = 5/4. 12/5 × 5/4 = 60/20 = 3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation finds how many two thirds of a cup serves are in 4 cups?",
+      "latex": "\\text{Which calculation finds how many}\\\\ \\frac{2}{3}\\text{ cup serves are in }4\\text{ cups?}",
+      "options": [
+        "4\\div\\dfrac{2}{3}",
+        "\\dfrac{2}{3}\\div 4",
+        "4\\times\\dfrac{2}{3}",
+        "4-\\dfrac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "How many 2/3s fit into 4 is a division: 4 ÷ 2/3 = 4 × 3/2 = 6 serves.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (one quarter plus one third) times 24. Type a whole number.",
+      "latex": "\\text{Work out }\\left(\\frac{1}{4}+\\frac{1}{3}\\right)\\times 24\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/4 × 24 = 6 and 1/3 × 24 = 8, so 6 + 8 = 14.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A drive from Perth to Busselton takes 2 and a half hours. Ali drives three fifths of the time. How long is that?",
+      "latex": "\\text{A drive from Perth to Busselton}\\\\ \\text{takes }2\\frac{1}{2}\\text{ hours. Ali drives }\\frac{3}{5}\\\\ \\text{of the time. How long is that?}",
+      "options": [
+        "60\\text{ min}",
+        "150\\text{ min}",
+        "90\\text{ min}",
+        "250\\text{ min}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 1/2 hours = 150 minutes. 1/5 of 150 = 30, so 3/5 = 90 minutes.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3 and a half divided by 1 and three quarters.",
+      "latex": "\\text{Work out }3\\frac{1}{2}\\div 1\\frac{3}{4}\\text{.}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "2",
+        "6\\dfrac{1}{8}",
+        "3\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 1/2 = 7/2 and 1 3/4 = 7/4. 7/2 ÷ 7/4 = 7/2 × 4/7 = 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 9 m plank is cut into shelves three quarters of a metre long. How many shelves? Type a whole number.",
+      "latex": "\\text{A }9\\text{ m plank is cut into shelves}\\\\ \\frac{3}{4}\\text{ m long. How many shelves?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "12",
+        "12shelves"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 ÷ 3/4 = 9 × 4/3 = 36/3 = 12 shelves.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mfr7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tank holds 36 L when it is three quarters full. How much does it hold when full?",
+      "latex": "\\text{A tank holds }36\\text{ L when it is }\\frac{3}{4}\\\\ \\text{full. How much does it hold}\\\\ \\text{when full?}",
+      "options": [
+        "27\\text{ L}",
+        "12\\text{ L}",
+        "144\\text{ L}",
+        "48\\text{ L}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3/4 is 36 L, so 1/4 is 12 L and the full tank is 4 × 12 = 48 L.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mfr7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (three quarters plus 1 and a half) divided by three eighths.",
+      "latex": "\\text{Work out }\\left(\\frac{3}{4}+1\\frac{1}{2}\\right)\\div\\frac{3}{8}\\text{.}",
+      "options": [
+        "4\\dfrac{3}{4}",
+        "6",
+        "\\dfrac{27}{32}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brackets first: 3/4 + 1 1/2 = 9/4. Then 9/4 ÷ 3/8 = 9/4 × 8/3 = 6.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mfr7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Each sausage at a sizzle weighs one eighth of a kg. How many sausages are in 2 and a half kg? Type a whole number.",
+      "latex": "\\text{Each sausage at a sizzle weighs}\\\\ \\frac{1}{8}\\text{ kg. How many sausages are in}\\\\ 2\\frac{1}{2}\\text{ kg? Type a whole number.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 1/2 kg = 20 eighths of a kg, so there are 20 sausages.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three fifths divided by what equals nine tenths? Which fraction goes in the box?",
+      "latex": "\\frac{3}{5}\\div\\square=\\frac{9}{10}\\\\ \\text{Which fraction goes in the box?}",
+      "options": [
+        "\\dfrac{27}{50}",
+        "\\dfrac{3}{2}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Box = 3/5 ÷ 9/10 = 3/5 × 10/9 = 30/45 = 2/3. Check: 3/5 ÷ 2/3 = 9/10.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two thirds of a tank is 48 L. Then one quarter of the full tank is used. How many litres are used?",
+      "latex": "\\frac{2}{3}\\text{ of a tank is }48\\text{ L. Then }\\frac{1}{4}\\\\ \\text{of the full tank is used. How}\\\\ \\text{many litres are used?}",
+      "options": [
+        "18\\text{ L}",
+        "12\\text{ L}",
+        "32\\text{ L}",
+        "24\\text{ L}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2/3 is 48 L, so the full tank is 72 L. 1/4 of 72 = 18 L.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A running track is 400 m. How many metres is 3 and three quarters laps? Type the number only.",
+      "latex": "\\text{A running track is }400\\text{ m. How}\\\\ \\text{many metres is }3\\frac{3}{4}\\text{ laps?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1500",
+        "1500m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 laps = 1200 m and 3/4 of 400 = 300 m, so 1500 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rhys says 6 divided by one half equals 3. What went wrong?",
+      "latex": "\\text{Rhys says }6\\div\\frac{1}{2}=3\\text{.}\\\\ \\text{What went wrong?}",
+      "options": [
+        "\\text{Nothing; }6\\div\\dfrac{1}{2}=3",
+        "\\text{It should be }\\dfrac{1}{12}",
+        "\\text{He divided by 2; it should be }12",
+        "\\text{It should be }6\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 ÷ 1/2 asks how many halves are in 6. There are 12, so the answer is 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rice for 6 people uses 2 and a quarter cups. How many cups for 4 people?",
+      "latex": "\\text{Rice for }6\\text{ people uses }2\\frac{1}{4}\\text{ cups.}\\\\ \\text{How many cups for }4\\text{ people?}",
+      "options": [
+        "3\\dfrac{3}{8}\\text{ cups}",
+        "\\dfrac{3}{8}\\text{ cups}",
+        "1\\dfrac{1}{2}\\text{ cups}",
+        "9\\text{ cups}"
+      ],
+      "correctIndex": 2,
+      "explanation": "One person: 9/4 ÷ 6 = 3/8 cup. Four people: 4 × 3/8 = 12/8 = 1 1/2 cups.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number times three quarters equals 18? What number goes in the box?",
+      "latex": "\\square\\times\\frac{3}{4}=18\\\\ \\text{What number goes in the box?}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Box = 18 ÷ 3/4 = 18 × 4/3 = 24. Check: 3/4 of 24 = 18.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mfr7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Fremantle market stall has 60 mangoes. It sells two fifths in the morning and three quarters of the rest in the afternoon. How many are left?",
+      "latex": "\\text{A Fremantle market stall has }60\\\\ \\text{mangoes. It sells }\\frac{2}{5}\\text{ in the morning}\\\\ \\text{and }\\frac{3}{4}\\text{ of the rest in the afternoon.}\\\\ \\text{How many are left?}",
+      "options": [
+        "9",
+        "27",
+        "36",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Morning: 2/5 of 60 = 24, leaving 36. Afternoon: 3/4 of 36 = 27, leaving 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mfr7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the largest value?",
+      "latex": "\\text{Which has the largest value?}",
+      "options": [
+        "\\dfrac{3}{4}\\times\\dfrac{1}{2}",
+        "\\dfrac{1}{2}\\div\\dfrac{3}{4}",
+        "\\dfrac{3}{4}\\div\\dfrac{3}{2}",
+        "\\dfrac{3}{4}\\div\\dfrac{1}{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3/4 ÷ 1/2 = 3/2. The others are 3/8, 2/3 and 1/2, all less than 3/2.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 4 and a half kg bag of dog food lasts how many days if the dog eats three eighths of a kg a day? Type a whole number.",
+      "latex": "\\text{A }4\\frac{1}{2}\\text{ kg bag of dog food lasts}\\\\ \\text{how many days if the dog eats}\\\\ \\frac{3}{8}\\text{ kg a day? Type a whole number.}",
+      "acceptedAnswers": [
+        "12",
+        "12days"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 1/2 = 9/2. 9/2 ÷ 3/8 = 9/2 × 8/3 = 72/6 = 12 days.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle has area 3 and three quarters square metres and width 1 and a half metres. How long is it?",
+      "latex": "\\text{A rectangle has area }3\\frac{3}{4}\\text{ m}^2\\text{ and}\\\\ \\text{width }1\\frac{1}{2}\\text{ m. How long is it?}",
+      "options": [
+        "5\\dfrac{5}{8}\\text{ m}",
+        "2\\dfrac{1}{2}\\text{ m}",
+        "4\\dfrac{1}{2}\\text{ m}",
+        "\\dfrac{2}{5}\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Length = area ÷ width = 15/4 ÷ 3/2 = 15/4 × 2/3 = 30/12 = 2 1/2 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mfr7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One third of a year group go to camp, and three quarters of the campers go kayaking. If 18 students kayak, how many are in the year group?",
+      "latex": "\\frac{1}{3}\\text{ of a year group go to camp, and}\\\\ \\frac{3}{4}\\text{ of the campers go kayaking. If}\\\\ 18\\text{ students kayak, how many are}\\\\ \\text{in the year group?}",
+      "options": [
+        "72",
+        "24",
+        "54",
+        "4\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kayakers are 1/3 × 3/4 = 1/4 of the year group. 1/4 is 18, so the total is 4 × 18 = 72.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mfr7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (1 and a half plus three quarters) times two fifths. Type your answer as a decimal.",
+      "latex": "\\text{Work out }\\left(1\\frac{1}{2}+\\frac{3}{4}\\right)\\times\\frac{2}{5}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "0.9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Brackets first: 1 1/2 + 3/4 = 9/4. Then 9/4 × 2/5 = 18/20 = 0.9.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A painter has 5 and one third litres of paint and uses two thirds of a litre on each wall. How many walls can be painted?",
+      "latex": "\\text{A painter has }5\\frac{1}{3}\\text{ L of paint and}\\\\ \\text{uses }\\frac{2}{3}\\text{ L on each wall. How many}\\\\ \\text{walls can be painted?}",
+      "options": [
+        "3\\dfrac{5}{9}",
+        "\\dfrac{1}{8}",
+        "8",
+        "7\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 1/3 = 16/3. 16/3 ÷ 2/3 = 16/3 × 3/2 = 8 walls.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mfr7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (one half plus one third) divided by five sixths times three quarters.",
+      "latex": "\\text{Work out }\\left(\\frac{1}{2}+\\frac{1}{3}\\right)\\div\\frac{5}{6}\\times\\frac{3}{4}\\text{.}",
+      "options": [
+        "\\dfrac{4}{3}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{25}{48}",
+        "\\dfrac{9}{25}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brackets: 1/2 + 1/3 = 5/6. Then 5/6 ÷ 5/6 = 1, and 1 × 3/4 = 3/4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mfr7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A canteen has 7 and a half litres of juice. Each cup holds three tenths of a litre. How many cups can be filled? Type a whole number.",
+      "latex": "\\text{A canteen has }7\\frac{1}{2}\\text{ L of juice. Each}\\\\ \\text{cup holds }\\frac{3}{10}\\text{ L. How many cups}\\\\ \\text{can be filled? Type a whole number.}",
+      "acceptedAnswers": [
+        "25",
+        "25cups"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 1/2 = 15/2. 15/2 ÷ 3/10 = 15/2 × 10/3 = 150/6 = 25 cups.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mfr7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three fifths of Year 7s chose surfing, and five sixths of the surfers had surfed before. 12 surfers had not. How many Year 7s are there?",
+      "latex": "\\frac{3}{5}\\text{ of Year 7s chose surfing, and}\\\\ \\frac{5}{6}\\text{ of the surfers had surfed before.}\\\\ 12\\text{ surfers had not. How many}\\\\ \\text{Year 7s are there?}",
+      "options": [
+        "72",
+        "20",
+        "24",
+        "120"
+      ],
+      "correctIndex": 3,
+      "explanation": "1/6 of surfers had not surfed, so there are 6 × 12 = 72 surfers. 3/5 is 72, so 1/5 is 24 and the total is 120.",
+      "estimatedSeconds": 90
+    }
+  ]
+}
