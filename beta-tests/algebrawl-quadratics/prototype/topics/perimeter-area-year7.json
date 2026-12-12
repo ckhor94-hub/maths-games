@@ -1,0 +1,1946 @@
+{
+  "slug": "perimeter-area-year7",
+  "title": "Perimeter and Area",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "per7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has sides of 6 cm. What is its perimeter?",
+      "latex": "\\text{A square has sides of }6\\text{ cm.}\\\\ \\text{What is its perimeter?}",
+      "options": [
+        "36\\text{ cm}",
+        "24\\text{ cm}",
+        "12\\text{ cm}",
+        "18\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A square has 4 equal sides: 4 × 6 = 24 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "per7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 5 cm long and 3 cm wide. Find its area in cm². Type the number only.",
+      "latex": "\\text{A rectangle is }5\\text{ cm long and}\\\\ 3\\text{ cm wide. Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "15",
+        "15cm²",
+        "15cm2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = length × width = 5 × 3 = 15 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "per7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 7 m long and 4 m wide. What is its perimeter?",
+      "latex": "\\text{A rectangle is }7\\text{ m long and }4\\text{ m wide.}\\\\ \\text{What is its perimeter?}",
+      "options": [
+        "28\\text{ m}",
+        "11\\text{ m}",
+        "18\\text{ m}",
+        "22\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add all four sides: 7 + 4 + 7 + 4 = 22 m.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "per7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lina measures the area of her desk. Which unit could she use?",
+      "latex": "\\text{Lina measures the area of her desk.}\\\\ \\text{Which unit could she use?}",
+      "options": [
+        "\\text{m}^{2}",
+        "\\text{m}",
+        "\\text{m}^{3}",
+        "\\text{kg}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area is measured in square units, such as m².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "per7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has sides of 9 m. Find its area in m². Type the number only.",
+      "latex": "\\text{A square has sides of }9\\text{ m.}\\\\ \\text{Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "81",
+        "81m²",
+        "81m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area of a square = side × side = 9 × 9 = 81 m².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides of 5 cm, 7 cm and 9 cm. What is its perimeter?",
+      "latex": "\\text{A triangle has sides of }5\\text{ cm, }7\\text{ cm}\\\\ \\text{and }9\\text{ cm. What is its perimeter?}",
+      "options": [
+        "42\\text{ cm}",
+        "16\\text{ cm}",
+        "21\\text{ cm}",
+        "35\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add the three sides: 5 + 7 + 9 = 21 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 8 cm long and 3 cm wide. What is its area?",
+      "latex": "\\text{A rectangle is }8\\text{ cm long and }3\\text{ cm wide.}\\\\ \\text{What is its area?}",
+      "options": [
+        "22\\text{ cm}^{2}",
+        "11\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = length × width = 8 × 3 = 24 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has a base of 10 cm and a perpendicular height of 6 cm. Find its area in cm². Type the number only.",
+      "latex": "\\text{A triangle has a base of }10\\text{ cm and a}\\\\ \\text{perpendicular height of }6\\text{ cm. Find}\\\\ \\text{its area in cm}^{2}\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "30",
+        "30cm²",
+        "30cm2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle has length l and width w. Which formula gives its area?",
+      "latex": "\\text{A rectangle has length }l\\text{ and width }w\\text{.}\\\\ \\text{Which formula gives its area?}",
+      "options": [
+        "A=l\\times w",
+        "A=2l+2w",
+        "A=l+w",
+        "A=\\dfrac{1}{2}\\times l\\times w"
+      ],
+      "correctIndex": 0,
+      "explanation": "The area of a rectangle is length × width, so A = l × w.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has sides of 5 cm. What is its area?",
+      "latex": "\\text{A square has sides of }5\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "20\\text{ cm}^{2}",
+        "10\\text{ cm}^{2}",
+        "125\\text{ cm}^{2}",
+        "25\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = side × side = 5 × 5 = 25 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 6 m long and 2 m wide. Find its perimeter in metres. Type the number only.",
+      "latex": "\\text{A rectangle is }6\\text{ m long and }2\\text{ m wide.}\\\\ \\text{Find its perimeter in metres.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "16",
+        "16m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add all four sides: 6 + 2 + 6 + 2 = 16 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has a base of 4 cm and a perpendicular height of 7 cm. What is its area?",
+      "latex": "\\text{A triangle has a base of }4\\text{ cm and a}\\\\ \\text{perpendicular height of }7\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "28\\text{ cm}^{2}",
+        "14\\text{ cm}^{2}",
+        "11\\text{ cm}^{2}",
+        "22\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × base × height = ½ × 4 × 7 = 14 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "All three sides of a triangle are 8 cm. What is its perimeter?",
+      "latex": "\\text{All three sides of a triangle are }8\\text{ cm.}\\\\ \\text{What is its perimeter?}",
+      "options": [
+        "24\\text{ cm}",
+        "16\\text{ cm}",
+        "32\\text{ cm}",
+        "64\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three sides of 8 cm: 3 × 8 = 24 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has sides of 12 cm. Find its perimeter in cm. Type the number only.",
+      "latex": "\\text{A square has sides of }12\\text{ cm.}\\\\ \\text{Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "48",
+        "48cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perimeter = 4 × side = 4 × 12 = 48 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 9 cm long and 6 cm wide. What is its area?",
+      "latex": "\\text{A rectangle is }9\\text{ cm long and }6\\text{ cm wide.}\\\\ \\text{What is its area?}",
+      "options": [
+        "30\\text{ cm}^{2}",
+        "15\\text{ cm}^{2}",
+        "54\\text{ cm}^{2}",
+        "27\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = length × width = 9 × 6 = 54 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has base b and perpendicular height h. Which formula gives its area?",
+      "latex": "\\text{A triangle has base }b\\text{ and perpendicular}\\\\ \\text{height }h\\text{. Which formula gives its area?}",
+      "options": [
+        "A=b\\times h",
+        "A=\\dfrac{1}{2}\\times b\\times h",
+        "A=b+h",
+        "A=2\\times b\\times h"
+      ],
+      "correctIndex": 1,
+      "explanation": "A triangle is half of a rectangle, so A = ½ × b × h.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 11 cm long and 4 cm wide. Find its area in cm². Type the number only.",
+      "latex": "\\text{A rectangle is }11\\text{ cm long and }4\\text{ cm}\\\\ \\text{wide. Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "44",
+        "44cm²",
+        "44cm2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = length × width = 11 × 4 = 44 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has sides of 7 m. What is its perimeter?",
+      "latex": "\\text{A square has sides of }7\\text{ m.}\\\\ \\text{What is its perimeter?}",
+      "options": [
+        "49\\text{ m}",
+        "14\\text{ m}",
+        "21\\text{ m}",
+        "28\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perimeter = 4 × side = 4 × 7 = 28 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "per7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular bedroom floor is 6 m long and 5 m wide. What is its area?",
+      "latex": "\\text{A rectangular bedroom floor is }6\\text{ m}\\\\ \\text{long and }5\\text{ m wide. What is its area?}",
+      "options": [
+        "22\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "11\\text{ m}^{2}",
+        "60\\text{ m}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = length × width = 6 × 5 = 30 m².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has sides of 12 cm, 15 cm and 9 cm. Find its perimeter in cm. Type the number only.",
+      "latex": "\\text{A triangle has sides of }12\\text{ cm, }15\\text{ cm}\\\\ \\text{and }9\\text{ cm. Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "36",
+        "36cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the three sides: 12 + 15 + 9 = 36 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square training area has sides of 15 m. What is its area?",
+      "latex": "\\text{A square training area has sides}\\\\ \\text{of }15\\text{ m. What is its area?}",
+      "options": [
+        "60\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "125\\text{ m}^{2}",
+        "225\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = 15 × 15 = 225 m². (10 × 15 = 150 and 5 × 15 = 75.)",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 12 cm long and 5 cm wide. What is its perimeter?",
+      "latex": "\\text{A rectangle is }12\\text{ cm long and }5\\text{ cm}\\\\ \\text{wide. What is its perimeter?}",
+      "options": [
+        "34\\text{ cm}",
+        "60\\text{ cm}",
+        "17\\text{ cm}",
+        "29\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perimeter = 2 × (12 + 5) = 2 × 17 = 34 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has a base of 12 m and a perpendicular height of 5 m. Find its area in m². Type the number only.",
+      "latex": "\\text{A triangle has a base of }12\\text{ m and a}\\\\ \\text{perpendicular height of }5\\text{ m. Find}\\\\ \\text{its area in m}^{2}\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "30",
+        "30m²",
+        "30m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = ½ × 12 × 5 = 30 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has a base of 9 cm and a perpendicular height of 8 cm. What is its area?",
+      "latex": "\\text{A triangle has a base of }9\\text{ cm and a}\\\\ \\text{perpendicular height of }8\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "72\\text{ cm}^{2}",
+        "17\\text{ cm}^{2}",
+        "36\\text{ cm}^{2}",
+        "34\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = ½ × 9 × 8 = ½ × 72 = 36 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular footy banner is 8 m long and 3 m high. What is its area?",
+      "latex": "\\text{A rectangular footy banner is }8\\text{ m}\\\\ \\text{long and }3\\text{ m high. What is its area?}",
+      "options": [
+        "22\\text{ m}^{2}",
+        "11\\text{ m}^{2}",
+        "24\\text{ m}^{2}",
+        "12\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = length × height = 8 × 3 = 24 m².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square tile has sides of 20 cm. Find its area in cm². Type the number only.",
+      "latex": "\\text{A square tile has sides of }20\\text{ cm.}\\\\ \\text{Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "400",
+        "400cm²",
+        "400cm2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 20 × 20 = 400 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 14 cm long and 6 cm wide. What is its perimeter?",
+      "latex": "\\text{A rectangle is }14\\text{ cm long and }6\\text{ cm}\\\\ \\text{wide. What is its perimeter?}",
+      "options": [
+        "40\\text{ cm}",
+        "84\\text{ cm}",
+        "20\\text{ cm}",
+        "34\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perimeter = 2 × (14 + 6) = 2 × 20 = 40 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular garden bed has a base of 6 m and a perpendicular height of 11 m. What is its area?",
+      "latex": "\\text{A triangular garden bed has a base of}\\\\ 6\\text{ m and a perpendicular height of}\\\\ 11\\text{ m. What is its area?}",
+      "options": [
+        "66\\text{ m}^{2}",
+        "17\\text{ m}^{2}",
+        "34\\text{ m}^{2}",
+        "33\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = ½ × 6 × 11 = 3 × 11 = 33 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular garden bed is 9 m long and 4 m wide. Edging goes all the way around it. How many metres of edging? Type the number only.",
+      "latex": "\\text{A rectangular garden bed is }9\\text{ m long}\\\\ \\text{and }4\\text{ m wide. Edging goes all the way}\\\\ \\text{around it. How many metres of edging?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "26",
+        "26m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Edging goes around the outside, so find the perimeter: 2 × (9 + 4) = 26 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has side length s. Which formula gives its perimeter?",
+      "latex": "\\text{A square has side length }s\\text{.}\\\\ \\text{Which formula gives its perimeter?}",
+      "options": [
+        "P=s\\times s",
+        "P=4\\times s",
+        "P=2\\times s",
+        "P=s+4"
+      ],
+      "correctIndex": 1,
+      "explanation": "A square has 4 equal sides, so P = 4 × s.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has two sides of 10 cm and one side of 6 cm. What is its perimeter?",
+      "latex": "\\text{A triangle has two sides of }10\\text{ cm}\\\\ \\text{and one side of }6\\text{ cm. What is its}\\\\ \\text{perimeter?}",
+      "options": [
+        "26\\text{ cm}",
+        "16\\text{ cm}",
+        "22\\text{ cm}",
+        "60\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add all three sides: 10 + 10 + 6 = 26 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular car park is 25 m long and 4 m wide. Find its area in m². Type the number only.",
+      "latex": "\\text{A rectangular car park is }25\\text{ m long}\\\\ \\text{and }4\\text{ m wide. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "100",
+        "100m²",
+        "100m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 25 × 4 = 100 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular shade sail is 15 m long and 4 m wide. What is its area?",
+      "latex": "\\text{A rectangular shade sail is }15\\text{ m}\\\\ \\text{long and }4\\text{ m wide. What is its area?}",
+      "options": [
+        "38\\text{ m}^{2}",
+        "19\\text{ m}^{2}",
+        "60\\text{ m}^{2}",
+        "30\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = 15 × 4 = 60 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has a base of 14 cm and a perpendicular height of 10 cm. What is its area?",
+      "latex": "\\text{A triangle has a base of }14\\text{ cm and a}\\\\ \\text{perpendicular height of }10\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "140\\text{ cm}^{2}",
+        "70\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × 14 × 10 = 7 × 10 = 70 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square photo frame has sides of 18 cm. Find its perimeter in cm. Type the number only.",
+      "latex": "\\text{A square photo frame has sides of}\\\\ 18\\text{ cm. Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "72",
+        "72cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perimeter = 4 × 18 = 72 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular pool is 16 m long and 5 m wide. What is its perimeter?",
+      "latex": "\\text{A rectangular pool is }16\\text{ m long and}\\\\ 5\\text{ m wide. What is its perimeter?}",
+      "options": [
+        "80\\text{ m}",
+        "21\\text{ m}",
+        "37\\text{ m}",
+        "42\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perimeter = 2 × (16 + 5) = 2 × 21 = 42 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular paddock is 30 m by 20 m. Fencing costs 5 dollars per metre. What does it cost to fence all the way around?",
+      "latex": "\\text{A rectangular paddock is }30\\text{ m by }20\\text{ m.}\\\\ \\text{Fencing costs }\\$5\\text{ per metre. What does}\\\\ \\text{it cost to fence all the way around?}",
+      "options": [
+        "\\$3000",
+        "\\$500",
+        "\\$250",
+        "\\$100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perimeter = 2 × (30 + 20) = 100 m. Cost = 100 × 5 = 500 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A room is 5 m by 4 m. Carpet costs 30 dollars per square metre. Find the cost to carpet the whole floor in dollars. Type the number only.",
+      "latex": "\\text{A room is }5\\text{ m by }4\\text{ m. Carpet costs}\\\\ \\$30\\text{ per m}^{2}\\text{. Find the cost to carpet the}\\\\ \\text{whole floor in dollars.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "600",
+        "600dollars"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 5 × 4 = 20 m². Cost = 20 × 30 = 600 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides 10, 17 and 21 cm. Its perpendicular height to the 21 cm side is 8 cm. What is its area?",
+      "latex": "\\text{A triangle has sides }10\\text{, }17\\text{ and }21\\text{ cm.}\\\\ \\text{Its perpendicular height to the }21\\text{ cm}\\\\ \\text{side is }8\\text{ cm. What is its area?}",
+      "options": [
+        "168\\text{ cm}^{2}",
+        "85\\text{ cm}^{2}",
+        "40\\text{ cm}^{2}",
+        "84\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use the 21 cm side as the base, because the height is drawn to it: ½ × 21 × 8 = 84 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Skirting board goes around a 6 m by 4 m room, except for a 1 m doorway. How much skirting board is needed?",
+      "latex": "\\text{Skirting board goes around a }6\\text{ m by}\\\\ 4\\text{ m room, except for a }1\\text{ m doorway.}\\\\ \\text{How much skirting board is needed?}",
+      "options": [
+        "19\\text{ m}",
+        "20\\text{ m}",
+        "21\\text{ m}",
+        "24\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perimeter = 2 × (6 + 4) = 20 m. Leave out the doorway: 20 − 1 = 19 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A wall is 5 m wide and 4 m high. One tin of paint covers 5 square metres. How many tins are needed for one coat? Type a whole number.",
+      "latex": "\\text{A wall is }5\\text{ m wide and }4\\text{ m high. One}\\\\ \\text{tin of paint covers }5\\text{ m}^{2}\\text{. How many}\\\\ \\text{tins are needed for one coat?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4",
+        "4tins"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 5 × 4 = 20 m². Tins = 20 ÷ 5 = 4.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball court is 30 m by 15 m. Ava jogs around the edge twice. How far does she jog?",
+      "latex": "\\text{A netball court is }30\\text{ m by }15\\text{ m. Ava}\\\\ \\text{jogs around the edge twice. How far}\\\\ \\text{does she jog?}",
+      "options": [
+        "90\\text{ m}",
+        "150\\text{ m}",
+        "180\\text{ m}",
+        "900\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Once around = 2 × (30 + 15) = 90 m. Twice = 2 × 90 = 180 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A floor is 8 m by 6 m. One box of tiles covers 4 square metres. How many boxes are needed to tile the floor?",
+      "latex": "\\text{A floor is }8\\text{ m by }6\\text{ m. One box of tiles}\\\\ \\text{covers }4\\text{ m}^{2}\\text{. How many boxes are}\\\\ \\text{needed to tile the floor?}",
+      "options": [
+        "48",
+        "7",
+        "12",
+        "192"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = 8 × 6 = 48 m². Boxes = 48 ÷ 4 = 12.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A ribbon goes once around a square cake with sides of 25 cm, plus 10 cm for a bow. Find its length in cm. Type the number only.",
+      "latex": "\\text{A ribbon goes once around a square}\\\\ \\text{cake with sides of }25\\text{ cm, plus }10\\text{ cm}\\\\ \\text{for a bow. Find its length in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Around the cake: 4 × 25 = 100 cm. Add the bow: 100 + 10 = 110 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular sail has a base of 4 m and a perpendicular height of 5 m. Fabric costs 12 dollars per square metre. Find the cost.",
+      "latex": "\\text{A triangular sail has a base of }4\\text{ m and}\\\\ \\text{a perpendicular height of }5\\text{ m. Fabric}\\\\ \\text{costs }\\$12\\text{ per m}^{2}\\text{. Find the cost.}",
+      "options": [
+        "\\$120",
+        "\\$240",
+        "\\$108",
+        "\\$216"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = ½ × 4 × 5 = 10 m². Cost = 10 × 12 = 120 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 10 cm long and 2 cm wide. Which statement is true?",
+      "latex": "\\text{A rectangle is }10\\text{ cm long and }2\\text{ cm wide.}\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{Perimeter}=20\\text{ cm}",
+        "\\text{Area}=24\\text{ cm}^{2}",
+        "\\text{Perimeter}=12\\text{ cm}",
+        "\\text{Area}=20\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = 10 × 2 = 20 cm². The perimeter is 2 × (10 + 2) = 24 cm, not 20 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular garden has sides of 7 m, 9 m and 12 m. Edging is 4 dollars a metre. Find the cost to edge it in dollars. Type the number only.",
+      "latex": "\\text{A triangular garden has sides of }7\\text{ m,}\\\\ 9\\text{ m and }12\\text{ m. Edging is }\\$4\\text{ a metre.}\\\\ \\text{Find the cost to edge it in dollars.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "112",
+        "112dollars"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perimeter = 7 + 9 + 12 = 28 m. Cost = 28 × 4 = 112 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has sides of 3 cm. Each side is doubled. What is the new area?",
+      "latex": "\\text{A square has sides of }3\\text{ cm. Each side}\\\\ \\text{is doubled. What is the new area?}",
+      "options": [
+        "18\\text{ cm}^{2}",
+        "36\\text{ cm}^{2}",
+        "9\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The new side is 6 cm, so the area is 6 × 6 = 36 cm². That is 4 times the old area, not 2 times.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular sports oval is 100 m long and 60 m wide. What is its area?",
+      "latex": "\\text{A rectangular sports oval is }100\\text{ m long}\\\\ \\text{and }60\\text{ m wide. What is its area?}",
+      "options": [
+        "6000\\text{ m}^{2}",
+        "320\\text{ m}^{2}",
+        "160\\text{ m}^{2}",
+        "600\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = 100 × 60 = 6000 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular block of land has a base of 40 m and a perpendicular height of 30 m. Find its area in m². Type the number only.",
+      "latex": "\\text{A triangular block of land has a base}\\\\ \\text{of }40\\text{ m and a perpendicular height}\\\\ \\text{of }30\\text{ m. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "600",
+        "600m²",
+        "600m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = ½ × 40 × 30 = ½ × 1200 = 600 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sheet holds 30 square stickers. Each sticker is 5 cm by 5 cm. What is the total area of the stickers?",
+      "latex": "\\text{A sheet holds }30\\text{ square stickers. Each}\\\\ \\text{sticker is }5\\text{ cm by }5\\text{ cm. What is the}\\\\ \\text{total area of the stickers?}",
+      "options": [
+        "150\\text{ cm}^{2}",
+        "600\\text{ cm}^{2}",
+        "750\\text{ cm}^{2}",
+        "300\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "One sticker = 5 × 5 = 25 cm². Thirty stickers = 30 × 25 = 750 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular corner shelf has a base of 60 cm and a perpendicular height of 40 cm. What is its area?",
+      "latex": "\\text{A triangular corner shelf has a base of}\\\\ 60\\text{ cm and a perpendicular height of}\\\\ 40\\text{ cm. What is its area?}",
+      "options": [
+        "2400\\text{ cm}^{2}",
+        "1200\\text{ cm}^{2}",
+        "100\\text{ cm}^{2}",
+        "200\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × 60 × 40 = ½ × 2400 = 1200 cm².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A school hall floor is 25 m long and 16 m wide. Find its area in m². Type the number only.",
+      "latex": "\\text{A school hall floor is }25\\text{ m long and}\\\\ 16\\text{ m wide. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "400",
+        "400m²",
+        "400m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 25 × 16 = 400 m². (25 × 4 = 100, and 16 is 4 × 4.)",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square courtyard has sides of 9 m. Pavers cost 20 dollars per square metre. What does it cost to pave the courtyard?",
+      "latex": "\\text{A square courtyard has sides of }9\\text{ m.}\\\\ \\text{Pavers cost }\\$20\\text{ per m}^{2}\\text{. What does it}\\\\ \\text{cost to pave the courtyard?}",
+      "options": [
+        "\\$720",
+        "\\$360",
+        "\\$180",
+        "\\$1620"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = 9 × 9 = 81 m². Cost = 81 × 20 = 1620 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a perimeter of 28 cm. How long is each side?",
+      "latex": "\\text{A square has a perimeter of }28\\text{ cm.}\\\\ \\text{How long is each side?}",
+      "options": [
+        "14\\text{ cm}",
+        "7\\text{ cm}",
+        "112\\text{ cm}",
+        "24\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A square has 4 equal sides: 28 ÷ 4 = 7 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle has an area of 40 cm² and a length of 8 cm. Find its width in cm. Type the number only.",
+      "latex": "\\text{A rectangle has an area of }40\\text{ cm}^{2}\\\\ \\text{and a length of }8\\text{ cm. Find its width}\\\\ \\text{in cm. Type the number only.}",
+      "acceptedAnswers": [
+        "5",
+        "5cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Length × width = 40, so width = 40 ÷ 8 = 5 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1 cm = 10 mm. How many mm² are in 1 cm²?",
+      "latex": "1\\text{ cm}=10\\text{ mm. How many mm}^{2}\\\\ \\text{are in }1\\text{ cm}^{2}\\text{?}",
+      "options": [
+        "10\\text{ mm}^{2}",
+        "1000\\text{ mm}^{2}",
+        "10\\,000\\text{ mm}^{2}",
+        "100\\text{ mm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 cm² is a 10 mm by 10 mm square, so 10 × 10 = 100 mm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 3 m² to cm².",
+      "latex": "\\text{Convert }3\\text{ m}^{2}\\text{ to cm}^{2}\\text{.}",
+      "options": [
+        "30\\,000\\text{ cm}^{2}",
+        "300\\text{ cm}^{2}",
+        "3000\\text{ cm}^{2}",
+        "300\\,000\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 m² = 100 cm × 100 cm = 10 000 cm², so 3 m² = 30 000 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has an area of 36 m². How long is each side in metres? Type the number only.",
+      "latex": "\\text{A square has an area of }36\\text{ m}^{2}\\text{.}\\\\ \\text{How long is each side in metres?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6",
+        "6m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Side × side = 36, and 6 × 6 = 36, so each side is 6 m.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2 cm by 2 cm square is cut from one corner of a 6 cm by 4 cm rectangle. What area is left?",
+      "latex": "\\text{A }2\\text{ cm by }2\\text{ cm square is cut from one}\\\\ \\text{corner of a }6\\text{ cm by }4\\text{ cm rectangle.}\\\\ \\text{What area is left?}",
+      "options": [
+        "24\\text{ cm}^{2}",
+        "28\\text{ cm}^{2}",
+        "20\\text{ cm}^{2}",
+        "16\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rectangle = 6 × 4 = 24 cm². Cut-out = 2 × 2 = 4 cm². Left: 24 − 4 = 20 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A hectare is a square 100 m by 100 m. How many m² are in 1 hectare?",
+      "latex": "\\text{A hectare is a square }100\\text{ m by }100\\text{ m.}\\\\ \\text{How many m}^{2}\\text{ are in }1\\text{ hectare?}",
+      "options": [
+        "100\\text{ m}^{2}",
+        "1000\\text{ m}^{2}",
+        "10\\,000\\text{ m}^{2}",
+        "400\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "100 × 100 = 10 000, so 1 ha = 10 000 m².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 500 mm² to cm². Type the number only.",
+      "latex": "\\text{Convert }500\\text{ mm}^{2}\\text{ to cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "5",
+        "5cm²",
+        "5cm2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 cm² = 100 mm², so divide by 100: 500 ÷ 100 = 5 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has an area of 24 cm² and a base of 8 cm. What is its perpendicular height?",
+      "latex": "\\text{A triangle has an area of }24\\text{ cm}^{2}\\text{ and}\\\\ \\text{a base of }8\\text{ cm. What is its}\\\\ \\text{perpendicular height?}",
+      "options": [
+        "6\\text{ cm}",
+        "3\\text{ cm}",
+        "16\\text{ cm}",
+        "32\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "½ × 8 × height = 24, so 4 × height = 24 and the height is 6 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle has a perimeter of 30 m and a length of 10 m. What is its width?",
+      "latex": "\\text{A rectangle has a perimeter of }30\\text{ m}\\\\ \\text{and a length of }10\\text{ m.}\\\\ \\text{What is its width?}",
+      "options": [
+        "20\\text{ m}",
+        "10\\text{ m}",
+        "3\\text{ m}",
+        "5\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Length + width = 30 ÷ 2 = 15 m, so the width is 15 − 10 = 5 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has a perimeter of 44 cm. How long is each side in cm? Type the number only.",
+      "latex": "\\text{A square has a perimeter of }44\\text{ cm.}\\\\ \\text{How long is each side in cm?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "11",
+        "11cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Four equal sides: 44 ÷ 4 = 11 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "per7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Square: sides of 5 cm. Rectangle: 8 cm by 3 cm. Which has the larger area, and by how much?",
+      "latex": "\\text{Square: sides of }5\\text{ cm. Rectangle: }8\\text{ cm}\\\\ \\text{by }3\\text{ cm. Which has the larger area,}\\\\ \\text{and by how much?}",
+      "options": [
+        "\\text{Rectangle, by }1\\text{ cm}^{2}",
+        "\\text{Square, by }1\\text{ cm}^{2}",
+        "\\text{Rectangle, by }2\\text{ cm}^{2}",
+        "\\text{They are equal}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Square: 5 × 5 = 25 cm². Rectangle: 8 × 3 = 24 cm². The square is larger by 1 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 20 000 cm² to m².",
+      "latex": "\\text{Convert }20\\,000\\text{ cm}^{2}\\text{ to m}^{2}\\text{.}",
+      "options": [
+        "2\\text{ m}^{2}",
+        "200\\text{ m}^{2}",
+        "20\\text{ m}^{2}",
+        "2000\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 m² = 10 000 cm², so divide by 10 000: 20 000 ÷ 10 000 = 2 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A farm paddock is 4 hectares. How many m² is that? Type the number only.",
+      "latex": "\\text{A farm paddock is }4\\text{ hectares.}\\\\ \\text{How many m}^{2}\\text{ is that?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "40000",
+        "40000m²",
+        "40000m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 ha = 10 000 m², so 4 ha = 4 × 10 000 = 40 000 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An L-shape is a 5 m by 2 m rectangle joined to a 3 m by 2 m rectangle, with no overlap. What is its area?",
+      "latex": "\\text{An L-shape is a }5\\text{ m by }2\\text{ m rectangle}\\\\ \\text{joined to a }3\\text{ m by }2\\text{ m rectangle, with}\\\\ \\text{no overlap. What is its area?}",
+      "options": [
+        "60\\text{ m}^{2}",
+        "12\\text{ m}^{2}",
+        "16\\text{ m}^{2}",
+        "10\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add the two areas: 5 × 2 + 3 × 2 = 10 + 6 = 16 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has an area of 64 cm². What is its perimeter?",
+      "latex": "\\text{A square has an area of }64\\text{ cm}^{2}\\text{.}\\\\ \\text{What is its perimeter?}",
+      "options": [
+        "16\\text{ cm}",
+        "32\\text{ cm}",
+        "256\\text{ cm}",
+        "8\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 × 8 = 64, so each side is 8 cm. Perimeter = 4 × 8 = 32 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle has an area of 72 m² and a width of 6 m. Find its length in metres. Type the number only.",
+      "latex": "\\text{A rectangle has an area of }72\\text{ m}^{2}\\\\ \\text{and a width of }6\\text{ m. Find its length}\\\\ \\text{in metres. Type the number only.}",
+      "acceptedAnswers": [
+        "12",
+        "12m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Length × 6 = 72, so length = 72 ÷ 6 = 12 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which area is the same as 3 cm²?",
+      "latex": "\\text{Which area is the same as }3\\text{ cm}^{2}\\text{?}",
+      "options": [
+        "30\\text{ mm}^{2}",
+        "3000\\text{ mm}^{2}",
+        "0.03\\text{ mm}^{2}",
+        "300\\text{ mm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 cm² = 100 mm², so 3 cm² = 3 × 100 = 300 mm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "per7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 4 m by 3 m rectangle is cut from one corner of a 10 m by 8 m rectangle. What is the area of the L-shape left?",
+      "latex": "\\text{A }4\\text{ m by }3\\text{ m rectangle is cut from one}\\\\ \\text{corner of a }10\\text{ m by }8\\text{ m rectangle.}\\\\ \\text{What is the area of the L-shape left?}",
+      "options": [
+        "80\\text{ m}^{2}",
+        "68\\text{ m}^{2}",
+        "92\\text{ m}^{2}",
+        "73\\text{ m}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Big rectangle = 10 × 8 = 80 m². Cut-out = 4 × 3 = 12 m². L-shape = 80 − 12 = 68 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 5 cm by 4 cm rectangle is cut from a corner of a 12 cm by 9 cm rectangle. Find the L-shape's perimeter in cm. Type the number only.",
+      "latex": "\\text{A }5\\text{ cm by }4\\text{ cm rectangle is cut from a}\\\\ \\text{corner of a }12\\text{ cm by }9\\text{ cm rectangle.}\\\\ \\text{Find the L-shape's perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "42",
+        "42cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The six sides are 12, 5, 5, 4, 7 and 9 cm, which add to 42 cm. It is the same as the big rectangle's perimeter.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "per7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 2.5 m² to cm².",
+      "latex": "\\text{Convert }2.5\\text{ m}^{2}\\text{ to cm}^{2}\\text{.}",
+      "options": [
+        "250\\text{ cm}^{2}",
+        "2500\\text{ cm}^{2}",
+        "250\\,000\\text{ cm}^{2}",
+        "25\\,000\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 m² = 10 000 cm², so 2.5 × 10 000 = 25 000 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle has an area of 96 cm² and a width of 8 cm. What is its perimeter?",
+      "latex": "\\text{A rectangle has an area of }96\\text{ cm}^{2}\\text{ and}\\\\ \\text{a width of }8\\text{ cm. What is its perimeter?}",
+      "options": [
+        "40\\text{ cm}",
+        "20\\text{ cm}",
+        "12\\text{ cm}",
+        "192\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Length = 96 ÷ 8 = 12 cm. Perimeter = 2 × (12 + 8) = 40 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A vineyard has an area of 75 000 m². How many hectares is that? Type your answer as a decimal.",
+      "latex": "\\text{A vineyard has an area of }75\\,000\\text{ m}^{2}\\text{.}\\\\ \\text{How many hectares is that?}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "7.5",
+        "7.5ha"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 ha = 10 000 m², so 75 000 ÷ 10 000 = 7.5 ha.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a perimeter of 36 m. What is its area?",
+      "latex": "\\text{A square has a perimeter of }36\\text{ m.}\\\\ \\text{What is its area?}",
+      "options": [
+        "1296\\text{ m}^{2}",
+        "18\\text{ m}^{2}",
+        "81\\text{ m}^{2}",
+        "9\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Side = 36 ÷ 4 = 9 m. Area = 9 × 9 = 81 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has an area of 30 m² and a perpendicular height of 5 m. How long is its base?",
+      "latex": "\\text{A triangle has an area of }30\\text{ m}^{2}\\text{ and a}\\\\ \\text{perpendicular height of }5\\text{ m.}\\\\ \\text{How long is its base?}",
+      "options": [
+        "6\\text{ m}",
+        "25\\text{ m}",
+        "12\\text{ m}",
+        "150\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "½ × base × 5 = 30, so base × 5 = 60 and the base is 12 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An L-shaped deck is a 6 m by 3 m rectangle joined to a 4 m by 2 m rectangle, with no overlap. Find its area in m². Type the number only.",
+      "latex": "\\text{An L-shaped deck is a }6\\text{ m by }3\\text{ m}\\\\ \\text{rectangle joined to a }4\\text{ m by }2\\text{ m}\\\\ \\text{rectangle, with no overlap. Find its}\\\\ \\text{area in m}^{2}\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "26",
+        "26m²",
+        "26m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the two parts: 6 × 3 + 4 × 2 = 18 + 8 = 26 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 12 cm by 3 cm. A square has sides of 6 cm. Which is true?",
+      "latex": "\\text{A rectangle is }12\\text{ cm by }3\\text{ cm. A square}\\\\ \\text{has sides of }6\\text{ cm. Which is true?}",
+      "options": [
+        "\\text{Same area only}",
+        "\\text{Same perimeter only}",
+        "\\text{Same area and perimeter}",
+        "\\text{Square has more area}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both areas are 36 cm². The perimeters are 30 cm and 24 cm, so only the areas match.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 0.6 cm² to mm².",
+      "latex": "\\text{Convert }0.6\\text{ cm}^{2}\\text{ to mm}^{2}\\text{.}",
+      "options": [
+        "6\\text{ mm}^{2}",
+        "600\\text{ mm}^{2}",
+        "0.006\\text{ mm}^{2}",
+        "60\\text{ mm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 cm² = 100 mm², so 0.6 × 100 = 60 mm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "per7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular garden has a perimeter of 26 m and a width of 5 m. Find its area in m². Type the number only.",
+      "latex": "\\text{A rectangular garden has a perimeter}\\\\ \\text{of }26\\text{ m and a width of }5\\text{ m. Find its}\\\\ \\text{area in m}^{2}\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "40",
+        "40m²",
+        "40m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Length + width = 26 ÷ 2 = 13, so the length is 8 m. Area = 8 × 5 = 40 m².",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "per7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular lawn is 40 m by 25 m. What is its area in hectares?",
+      "latex": "\\text{A rectangular lawn is }40\\text{ m by }25\\text{ m.}\\\\ \\text{What is its area in hectares?}",
+      "options": [
+        "1\\text{ ha}",
+        "0.1\\text{ ha}",
+        "0.01\\text{ ha}",
+        "10\\text{ ha}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = 40 × 25 = 1000 m². 1000 ÷ 10 000 = 0.1 ha.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An isosceles triangle has a perimeter of 32 cm and a base of 10 cm. How long is each equal side?",
+      "latex": "\\text{An isosceles triangle has a perimeter}\\\\ \\text{of }32\\text{ cm and a base of }10\\text{ cm. How}\\\\ \\text{long is each equal side?}",
+      "options": [
+        "11\\text{ cm}",
+        "22\\text{ cm}",
+        "16\\text{ cm}",
+        "12\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The two equal sides add to 32 − 10 = 22 cm, so each is 22 ÷ 2 = 11 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Square tiles are 20 cm by 20 cm. How many tiles cover 1 m²? Type a whole number.",
+      "latex": "\\text{Square tiles are }20\\text{ cm by }20\\text{ cm.}\\\\ \\text{How many tiles cover }1\\text{ m}^{2}\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "25",
+        "25tiles"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One tile = 400 cm² and 1 m² = 10 000 cm², so 10 000 ÷ 400 = 25 tiles. (5 rows of 5.)",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "per7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 m by 2 m rectangle is cut from one corner of a 9 m by 7 m rectangle. What is the perimeter of the L-shape left?",
+      "latex": "\\text{A }3\\text{ m by }2\\text{ m rectangle is cut from one}\\\\ \\text{corner of a }9\\text{ m by }7\\text{ m rectangle. What}\\\\ \\text{is the perimeter of the L-shape left?}",
+      "options": [
+        "27\\text{ m}",
+        "37\\text{ m}",
+        "32\\text{ m}",
+        "57\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The six sides are 9, 5, 3, 2, 6 and 7 m, which add to 32 m, the same as the full rectangle.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle's length is 3 times its width. The width is 4 cm. What is its area?",
+      "latex": "\\text{A rectangle's length is }3\\text{ times its}\\\\ \\text{width. The width is }4\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "12\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}",
+        "32\\text{ cm}^{2}",
+        "16\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Length = 3 × 4 = 12 cm. Area = 12 × 4 = 48 cm².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "per7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has an area of 144 cm². Find its perimeter in cm. Type the number only.",
+      "latex": "\\text{A square has an area of }144\\text{ cm}^{2}\\text{.}\\\\ \\text{Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "48",
+        "48cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 × 12 = 144, so each side is 12 cm. Perimeter = 4 × 12 = 48 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "per7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these areas is the largest?",
+      "latex": "\\text{Which of these areas is the largest?}",
+      "options": [
+        "15\\,000\\text{ m}^{2}",
+        "1\\,500\\,000\\text{ cm}^{2}",
+        "30\\,000\\,000\\text{ mm}^{2}",
+        "2\\text{ ha}"
+      ],
+      "correctIndex": 3,
+      "explanation": "In m²: 2 ha = 20 000, 15 000, 1 500 000 cm² = 150, and 30 000 000 mm² = 30. So 2 ha is largest.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "per7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular paddock has an area of 2 hectares. It is 100 m wide. How long is it?",
+      "latex": "\\text{A rectangular paddock has an area of}\\\\ 2\\text{ hectares. It is }100\\text{ m wide. How}\\\\ \\text{long is it?}",
+      "options": [
+        "20\\text{ m}",
+        "200\\text{ m}",
+        "2\\text{ m}",
+        "2000\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 ha = 20 000 m². Length = 20 000 ÷ 100 = 200 m.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "per7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 3 m by 2 m corner is cut from a 7 m by 5 m room, making an L-shape. Carpet costs 40 dollars per square metre. Find the carpet cost in dollars. Type the number only.",
+      "latex": "\\text{A }3\\text{ m by }2\\text{ m corner is cut from a}\\\\ 7\\text{ m by }5\\text{ m room, making an L-shape.}\\\\ \\text{Carpet costs }\\$40\\text{ per m}^{2}\\text{. Find the}\\\\ \\text{carpet cost in dollars (number only).}",
+      "acceptedAnswers": [
+        "1160",
+        "1160dollars"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 7 × 5 − 3 × 2 = 35 − 6 = 29 m². Cost = 29 × 40 = 1160 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 10 cm by 4 cm. A square has the same perimeter. What is the area of the square?",
+      "latex": "\\text{A rectangle is }10\\text{ cm by }4\\text{ cm. A square}\\\\ \\text{has the same perimeter. What is the}\\\\ \\text{area of the square?}",
+      "options": [
+        "40\\text{ cm}^{2}",
+        "784\\text{ cm}^{2}",
+        "196\\text{ cm}^{2}",
+        "49\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perimeter = 2 × (10 + 4) = 28 cm, so the square's side is 28 ÷ 4 = 7 cm. Area = 7 × 7 = 49 cm².",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "per7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle with a base of 12 cm has the same area as a 6 cm by 4 cm rectangle. What is its perpendicular height?",
+      "latex": "\\text{A triangle with a base of }12\\text{ cm has the}\\\\ \\text{same area as a }6\\text{ cm by }4\\text{ cm rectangle.}\\\\ \\text{What is its perpendicular height?}",
+      "options": [
+        "4\\text{ cm}",
+        "2\\text{ cm}",
+        "12\\text{ cm}",
+        "48\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The area is 6 × 4 = 24 cm². ½ × 12 × height = 24, so 6 × height = 24 and the height is 4 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular field is 150 m by 80 m. What is its area in hectares? Type your answer as a decimal.",
+      "latex": "\\text{A rectangular field is }150\\text{ m by }80\\text{ m.}\\\\ \\text{What is its area in hectares?}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "1.2",
+        "1.2ha"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 150 × 80 = 12 000 m². 12 000 ÷ 10 000 = 1.2 ha.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "per7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An 8 m by 5 m pool has a path 1 m wide all the way around it. What is the area of the path?",
+      "latex": "\\text{An }8\\text{ m by }5\\text{ m pool has a path }1\\text{ m wide}\\\\ \\text{all the way around it. What is the}\\\\ \\text{area of the path?}",
+      "options": [
+        "26\\text{ m}^{2}",
+        "70\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "14\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "With the path, the outside is 10 m by 7 m = 70 m². Take away the pool: 70 − 40 = 30 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square is cut from one corner of a 9 m by 6 m rectangle, leaving 50 m². How long is each side of the square?",
+      "latex": "\\text{A square is cut from one corner of a}\\\\ 9\\text{ m by }6\\text{ m rectangle, leaving }50\\text{ m}^{2}\\text{.}\\\\ \\text{How long is each side of the square?}",
+      "options": [
+        "4\\text{ m}",
+        "1\\text{ m}",
+        "2\\text{ m}",
+        "16\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 × 6 = 54, so the square's area is 54 − 50 = 4 m². 2 × 2 = 4, so each side is 2 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A floor is 3 m by 2 m. Square tiles are 50 cm by 50 cm. How many tiles cover the floor exactly? Type a whole number.",
+      "latex": "\\text{A floor is }3\\text{ m by }2\\text{ m. Square tiles are}\\\\ 50\\text{ cm by }50\\text{ cm. How many tiles cover}\\\\ \\text{the floor exactly?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "24",
+        "24tiles"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "50 cm = 0.5 m, so 6 tiles fit along 3 m and 4 tiles fit along 2 m: 6 × 4 = 24 tiles.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 8 cm by 5 cm. Its length and width are both doubled. What is the new area?",
+      "latex": "\\text{A rectangle is }8\\text{ cm by }5\\text{ cm. Its length}\\\\ \\text{and width are both doubled. What is}\\\\ \\text{the new area?}",
+      "options": [
+        "160\\text{ cm}^{2}",
+        "80\\text{ cm}^{2}",
+        "320\\text{ cm}^{2}",
+        "52\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The new rectangle is 16 cm by 10 cm, so the area is 160 cm². That is 4 times 40 cm².",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "per7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular yard is 20 m long with an area of 300 m². Fencing costs 8 dollars per metre. What does it cost to fence around it?",
+      "latex": "\\text{A rectangular yard is }20\\text{ m long with an}\\\\ \\text{area of }300\\text{ m}^{2}\\text{. Fencing costs }\\$8\\text{ per m.}\\\\ \\text{What does it cost to fence around it?}",
+      "options": [
+        "\\$2400",
+        "\\$280",
+        "\\$70",
+        "\\$560"
+      ],
+      "correctIndex": 3,
+      "explanation": "Width = 300 ÷ 20 = 15 m. Perimeter = 2 × (20 + 15) = 70 m. Cost = 70 × 8 = 560 dollars.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "per7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 9 m by 4 m. A square has the same area. Find the perimeter of the square in metres. Type the number only.",
+      "latex": "\\text{A rectangle is }9\\text{ m by }4\\text{ m. A square has}\\\\ \\text{the same area. Find the perimeter of}\\\\ \\text{the square in metres.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "24",
+        "24m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 9 × 4 = 36 m², so the square's side is 6 m. Perimeter = 4 × 6 = 24 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A poster sheet is 30 cm by 20 cm. How many sheets are needed to cover 3 m² of wall with no overlap?",
+      "latex": "\\text{A poster sheet is }30\\text{ cm by }20\\text{ cm. How}\\\\ \\text{many sheets are needed to cover}\\\\ 3\\text{ m}^{2}\\text{ of wall with no overlap?}",
+      "options": [
+        "5",
+        "50",
+        "500",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "One sheet = 600 cm². 3 m² = 30 000 cm². 30 000 ÷ 600 = 50 sheets.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "per7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has a base of 16 m and a perpendicular height of 8 m. A square has the same area. What is its side?",
+      "latex": "\\text{A triangle has a base of }16\\text{ m and a}\\\\ \\text{perpendicular height of }8\\text{ m. A square}\\\\ \\text{has the same area. What is its side?}",
+      "options": [
+        "8\\text{ m}",
+        "64\\text{ m}",
+        "16\\text{ m}",
+        "32\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Triangle area = ½ × 16 × 8 = 64 m². 8 × 8 = 64, so the square's side is 8 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A block of land is 50 m by 40 m. The house covers 300 m² and the rest is garden. Find the garden area in m². Type the number only.",
+      "latex": "\\text{A block of land is }50\\text{ m by }40\\text{ m. The}\\\\ \\text{house covers }300\\text{ m}^{2}\\text{ and the rest is}\\\\ \\text{garden. Find the garden area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1700",
+        "1700m²",
+        "1700m2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Block = 50 × 40 = 2000 m². Garden = 2000 − 300 = 1700 m².",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "per7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rectangle A is 9 cm by 4 cm. Triangle B has base 10 cm and perpendicular height 8 cm. Which has the larger area, and by how much?",
+      "latex": "\\text{Rectangle A is }9\\text{ cm by }4\\text{ cm. Triangle B}\\\\ \\text{has base }10\\text{ cm and perpendicular}\\\\ \\text{height }8\\text{ cm. Which has the larger}\\\\ \\text{area, and by how much?}",
+      "options": [
+        "\\text{A, by }4\\text{ cm}^{2}",
+        "\\text{B, by }44\\text{ cm}^{2}",
+        "\\text{B, by }4\\text{ cm}^{2}",
+        "\\text{B, by }22\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = 9 × 4 = 36 cm². B = ½ × 10 × 8 = 40 cm². B is larger by 4 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 3 times as long as it is wide. Its perimeter is 48 cm. What is its area?",
+      "latex": "\\text{A rectangle is }3\\text{ times as long as it is}\\\\ \\text{wide. Its perimeter is }48\\text{ cm. What is}\\\\ \\text{its area?}",
+      "options": [
+        "432\\text{ cm}^{2}",
+        "108\\text{ cm}^{2}",
+        "144\\text{ cm}^{2}",
+        "72\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perimeter = 8 widths, so the width is 48 ÷ 8 = 6 cm and the length is 18 cm. Area = 18 × 6 = 108 cm².",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "per7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle has an area of 6 cm². Its width is 20 mm. How long is it in mm? Type the number only.",
+      "latex": "\\text{A rectangle has an area of }6\\text{ cm}^{2}\\text{. Its}\\\\ \\text{width is }20\\text{ mm. How long is it in mm?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "30",
+        "30mm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 cm² = 600 mm². Length = 600 ÷ 20 = 30 mm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "per7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a perimeter of 1 m. What is its area in cm²?",
+      "latex": "\\text{A square has a perimeter of }1\\text{ m.}\\\\ \\text{What is its area in cm}^{2}\\text{?}",
+      "options": [
+        "2500\\text{ cm}^{2}",
+        "10\\,000\\text{ cm}^{2}",
+        "6.25\\text{ cm}^{2}",
+        "625\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 m = 100 cm, so each side is 100 ÷ 4 = 25 cm. Area = 25 × 25 = 625 cm².",
+      "estimatedSeconds": 85
+    }
+  ]
+}

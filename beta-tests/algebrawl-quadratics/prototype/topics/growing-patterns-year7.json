@@ -1,0 +1,1896 @@
+{
+  "slug": "growing-patterns-year7",
+  "title": "Growing Patterns and Tables of Values",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pat7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 5, 8, 11, 14, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 5, 8, 11, 14, \\dots\\text{?}",
+      "options": [
+        "18",
+        "17",
+        "15",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pattern adds 3 each time, so 14 + 3 = 17.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the next term in the pattern 6, 10, 14, 18, ….",
+      "latex": "\\text{Type the next term in the pattern}\\\\ 6, 10, 14, 18, \\dots",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The pattern adds 4 each time, so 18 + 4 = 22.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How much is added each time in 7, 13, 19, 25, …?",
+      "latex": "\\text{How much is added each time in}\\\\ 7, 13, 19, 25, \\dots\\text{?}",
+      "options": [
+        "7",
+        "18",
+        "6",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "13 − 7 = 6, and every step adds 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which describes the pattern 3, 7, 11, 15, …?",
+      "latex": "\\text{Which describes the pattern}\\\\ 3, 7, 11, 15, \\dots\\text{?}",
+      "options": [
+        "\\text{Start at 4, add 3}",
+        "\\text{Start at 3, add 3}",
+        "\\text{Start at 3, double}",
+        "\\text{Start at 3, add 4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first term is 3 and each step adds 4: 3, 7, 11, 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 4n + 1. Type the term when n = 6.",
+      "latex": "\\text{A pattern has the rule }4n+1\\text{.}\\\\ \\text{Type the term when }n=6\\text{.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 6 + 1 = 24 + 1 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern has the rule 2n + 3. What is the term when n = 4?",
+      "latex": "\\text{A pattern has the rule }2n+3\\text{.}\\\\ \\text{What is the term when }n=4\\text{?}",
+      "options": [
+        "8",
+        "14",
+        "27",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × 4 + 3 = 8 + 3 = 11.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 3, 5, 7, ?. Find the missing term.",
+      "latex": "\\text{Find the missing term in the table.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 3 & 5 & 7 & ? \\end{array}",
+      "options": [
+        "9",
+        "8",
+        "11",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "The terms go up by 2 each time, so 7 + 2 = 9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 4, ?, 10, 13. Type the missing term.",
+      "latex": "\\text{Type the missing term in the table.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 4 & ? & 10 & 13 \\end{array}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The terms go up by 3 each time, so 4 + 3 = 7 (and 7 + 3 = 10).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The pattern 2, 5, 8, … keeps going. What is the 6th term?",
+      "latex": "\\text{The pattern }2, 5, 8, \\dots\\text{ keeps going.}\\\\ \\text{What is the 6th term?}",
+      "options": [
+        "14",
+        "17",
+        "20",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keep adding 3: 2, 5, 8, 11, 14, 17. The 6th term is 17.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern has the rule 5n + 2. What is the 1st term?",
+      "latex": "\\text{A pattern has the rule }5n+2\\text{.}\\\\ \\text{What is the 1st term?}",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 1st term uses n = 1: 5 × 1 + 2 = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 3n + 2. Type the 10th term.",
+      "latex": "\\text{A pattern has the rule }3n+2\\text{.}\\\\ \\text{Type the 10th term.}",
+      "acceptedAnswers": [
+        "32"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 10 + 2 = 30 + 2 = 32.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Matchstick squares in a row: 1, 2 and 3 squares use 4, 7 and 10 sticks. How many sticks for 4 squares?",
+      "latex": "\\text{Matchstick squares in a row: 1, 2 and 3}\\\\ \\text{squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 4 squares?}",
+      "options": [
+        "13",
+        "16",
+        "12",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each new square adds 3 sticks, so 10 + 3 = 13.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Chairs needed: 2n + 4 for n tables. How many chairs for 3 tables?",
+      "latex": "\\text{Chairs needed: }2n+4\\text{ for }n\\text{ tables.}\\\\ \\text{How many chairs for 3 tables?}",
+      "options": [
+        "14",
+        "10",
+        "27",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × 3 + 4 = 6 + 4 = 10 chairs.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the next term in the pattern 12, 20, 28, 36, ….",
+      "latex": "\\text{Type the next term in the pattern}\\\\ 12, 20, 28, 36, \\dots",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The pattern adds 8 each time, so 36 + 8 = 44.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern starts at 10 and adds 5 each time. What is the 4th term?",
+      "latex": "\\text{A pattern starts at 10 and adds 5}\\\\ \\text{each time. What is the 4th term?}",
+      "options": [
+        "25",
+        "30",
+        "20",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "10, 15, 20, 25. The 4th term is 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pat7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 1, 2, 3, 6; term = 6, 9, 12, ?. The table follows one pattern. What is the term when n = 6?",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 6\\\\ \\hline \\text{Term} & 6 & 9 & 12 & ? \\end{array}\\\\ \\text{What is the term when }n=6\\text{?}",
+      "options": [
+        "15",
+        "18",
+        "21",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "Keep adding 3: 12, 15, 18, 21. So the term at n = 6 is 21.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 5; term = 9, 14, 19, ?. The table follows one pattern. Type the term when n = 5.",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 5\\\\ \\hline \\text{Term} & 9 & 14 & 19 & ? \\end{array}\\\\ \\text{Type the term when }n=5\\text{.}",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Keep adding 5: 19, 24, 29. So the term at n = 5 is 29.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape 1 has 3 tiles. Each new shape has 2 more tiles than the one before. How many tiles in shape 5?",
+      "latex": "\\text{Shape 1 has 3 tiles. Each new shape}\\\\ \\text{has 2 more tiles than the one before.}\\\\ \\text{How many tiles in shape 5?}",
+      "options": [
+        "13",
+        "10",
+        "15",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "3, 5, 7, 9, 11. Shape 5 has 11 tiles.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rule gives the pattern 4, 7, 10, 13, …? (n is the term number)",
+      "latex": "\\text{Which rule gives the pattern}\\\\ 4, 7, 10, 13, \\dots\\text{?}",
+      "options": [
+        "3n+4",
+        "n+3",
+        "3n+1",
+        "4n+3"
+      ],
+      "correctIndex": 2,
+      "explanation": "It adds 3 each time, so start with 3n. When n = 1, 3 × 1 + 1 = 4, so the rule is 3n + 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 5n − 2. Type the 8th term.",
+      "latex": "\\text{A pattern has the rule }5n-2\\text{.}\\\\ \\text{Type the 8th term.}",
+      "acceptedAnswers": [
+        "38"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 8 − 2 = 40 − 2 = 38.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 9, 11, 13, 15. Which rule matches the table?",
+      "latex": "\\text{Which rule matches the table?}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 9 & 11 & 13 & 15 \\end{array}",
+      "options": [
+        "2n+9",
+        "9n+2",
+        "n+8",
+        "2n+7"
+      ],
+      "correctIndex": 3,
+      "explanation": "The terms go up by 2, so start with 2n. Then 2 × 1 + 7 = 9, so the rule is 2n + 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points (term number, term) for the rule 2n + 1 are graphed. Which point is on the graph?",
+      "latex": "\\text{Points (term number, term) for the}\\\\ \\text{rule }2n+1\\text{ are graphed.}\\\\ \\text{Which point is on the graph?}",
+      "options": [
+        "(3, 7)",
+        "(7, 3)",
+        "(3, 6)",
+        "(3, 8)"
+      ],
+      "correctIndex": 0,
+      "explanation": "When n = 3 the term is 2 × 3 + 1 = 7, so the point is (3, 7).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "1 café table seats 4, 2 joined tables seat 6 and 3 seat 8. Seats = 2n + 2. How many seats for 9 tables?",
+      "latex": "\\text{1 café table seats 4, 2 joined tables}\\\\ \\text{seat 6 and 3 seat 8. Seats = }2n+2\\text{.}\\\\ \\text{How many seats for 9 tables?}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 9 + 2 = 18 + 2 = 20 seats.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Stick triangles in a row: 1, 2 and 3 triangles use 3, 5 and 7 sticks. How many sticks for 6 triangles?",
+      "latex": "\\text{Stick triangles in a row: 1, 2 and 3}\\\\ \\text{triangles use 3, 5 and 7 sticks.}\\\\ \\text{How many sticks for 6 triangles?}",
+      "options": [
+        "13",
+        "18",
+        "11",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each triangle adds 2 sticks, so the rule is 2n + 1. 2 × 6 + 1 = 13.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list gives the first four terms of the rule 4n + 2?",
+      "latex": "\\text{Which list gives the first four}\\\\ \\text{terms of the rule }4n+2\\text{?}",
+      "options": [
+        "6, 8, 10, 12",
+        "2, 6, 10, 14",
+        "4, 8, 12, 16",
+        "6, 10, 14, 18"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use n = 1, 2, 3, 4: 4 × 1 + 2 = 6, then 10, 14, 18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 11, ?, 25, 32. Type the missing term.",
+      "latex": "\\text{Type the missing term in the table.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 11 & ? & 25 & 32 \\end{array}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From 25 to 32 is 7, so the pattern adds 7: 11 + 7 = 18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the 10th term of 3, 7, 11, 15, …?",
+      "latex": "\\text{What is the 10th term of}\\\\ 3, 7, 11, 15, \\dots\\text{?}",
+      "options": [
+        "40",
+        "39",
+        "43",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "The rule is 4n − 1, so the 10th term is 4 × 10 − 1 = 39.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rule gives the pattern 8, 10, 12, 14, …?",
+      "latex": "\\text{Which rule gives the pattern}\\\\ 8, 10, 12, 14, \\dots\\text{?}",
+      "options": [
+        "2n+8",
+        "8n+2",
+        "2n+6",
+        "n+7"
+      ],
+      "correctIndex": 2,
+      "explanation": "It adds 2 each time, so start with 2n. 2 × 1 + 6 = 8, so the rule is 2n + 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (6, ?) is on the graph of the rule 3n + 2. Type the missing number.",
+      "latex": "\\text{The point }(6, ?)\\text{ is on the graph of}\\\\ \\text{the rule }3n+2\\text{.}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The point is (n, term). 3 × 6 + 2 = 20, so the point is (6, 20).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball club has 12 balls and buys 5 more each term. Which rule gives the balls after n terms?",
+      "latex": "\\text{A netball club has 12 balls and buys}\\\\ \\text{5 more each term. Which rule gives}\\\\ \\text{the balls after }n\\text{ terms?}",
+      "options": [
+        "12n+5",
+        "5n+12",
+        "17n",
+        "5n+17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each term adds 5 balls, so 5n, plus the 12 they started with: 5n + 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points are (term number, term). Which set of points lies on the graph of the rule 3n?",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set lies on the graph of }3n\\text{?}",
+      "options": [
+        "(3, 1), (6, 2), (9, 3)",
+        "(1, 3), (2, 4), (3, 5)",
+        "(1, 4), (2, 7), (3, 10)",
+        "(1, 3), (2, 6), (3, 9)"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 × 1 = 3, 3 × 2 = 6, 3 × 3 = 9, so (1, 3), (2, 6), (3, 9).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 7n + 3. Type the 12th term.",
+      "latex": "\\text{A pattern has the rule }7n+3\\text{.}\\\\ \\text{Type the 12th term.}",
+      "acceptedAnswers": [
+        "87"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × 12 + 3 = 84 + 3 = 87.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pat7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shapes 1, 2 and 3 use 5, 9 and 13 tiles. How many tiles in shape 10?",
+      "latex": "\\text{Shapes 1, 2 and 3 use 5, 9 and 13 tiles.}\\\\ \\text{How many tiles in shape 10?}",
+      "options": [
+        "50",
+        "45",
+        "41",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each shape adds 4, so the rule is 4n + 1. 4 × 10 + 1 = 41.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the 8th term of 2, 9, 16, 23, …?",
+      "latex": "\\text{What is the 8th term of}\\\\ 2, 9, 16, 23, \\dots\\text{?}",
+      "options": [
+        "44",
+        "51",
+        "56",
+        "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "The rule is 7n − 5. 7 × 8 − 5 = 56 − 5 = 51.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 10; term = 10, 13, 16, ?. The table follows one pattern. Type the term when n = 10.",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 10\\\\ \\hline \\text{Term} & 10 & 13 & 16 & ? \\end{array}\\\\ \\text{Type the term when }n=10\\text{.}",
+      "acceptedAnswers": [
+        "37"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rule is 3n + 7, so the term is 3 × 10 + 7 = 37.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Hexagons of sticks in a row use 6, 11, 16 and 21 sticks. Which rule gives the sticks for n hexagons?",
+      "latex": "\\text{Hexagons of sticks in a row use}\\\\ \\text{6, 11, 16 and 21 sticks. Which rule}\\\\ \\text{gives the sticks for }n\\text{ hexagons?}",
+      "options": [
+        "5n+1",
+        "6n",
+        "5n+6",
+        "n+5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each hexagon adds 5 sticks, so 5n. 5 × 1 + 1 = 6, so the rule is 5n + 1.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A gym charges a 20 dollar joining fee plus 15 dollars per week. Which rule gives the cost in dollars for n weeks?",
+      "latex": "\\text{A gym charges a }\\$20\\text{ joining fee plus}\\\\ \\$15\\text{ per week. Which rule gives}\\\\ \\text{the cost in dollars for }n\\text{ weeks?}",
+      "options": [
+        "20n+15",
+        "35n",
+        "15n+35",
+        "15n+20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each week adds 15, so 15n, plus the 20 dollar fee once: 15n + 20.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pat7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bike hire on Rottnest costs 10 dollars plus 6 dollars per hour. Find the cost for 7 hours. Type the number only.",
+      "latex": "\\text{Bike hire on Rottnest costs }\\$10\\\\ \\text{plus }\\$6\\text{ per hour. Find the cost}\\\\ \\text{for 7 hours. Type the number only.}",
+      "acceptedAnswers": [
+        "52"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 7 + 10 = 42 + 10 = 52 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sticks needed: 3n + 1 for shape n. Which shape number uses 46 sticks?",
+      "latex": "\\text{Sticks needed: }3n+1\\text{ for shape }n\\text{.}\\\\ \\text{Which shape number uses 46 sticks?}",
+      "options": [
+        "45",
+        "139",
+        "15",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "3n + 1 = 46, so 3n = 45 and n = 15. Check: 3 × 15 + 1 = 46.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pat7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pattern has the rule 6n − 1?",
+      "latex": "\\text{Which pattern has the rule }6n-1\\text{?}",
+      "options": [
+        "6, 12, 18, 24",
+        "7, 13, 19, 25",
+        "5, 6, 7, 8",
+        "5, 11, 17, 23"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 × 1 − 1 = 5, 6 × 2 − 1 = 11, so 5, 11, 17, 23.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Joined café tables seat 2n + 2 people for n tables. How many tables are needed to seat 30 people?",
+      "latex": "\\text{Joined café tables seat }2n+2\\text{ people}\\\\ \\text{for }n\\text{ tables. How many tables}\\\\ \\text{are needed to seat 30 people?}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2n + 2 = 30, so 2n = 28 and n = 14 tables.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pat7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tree is 120 cm tall and grows 15 cm each year. How tall will it be after 6 years?",
+      "latex": "\\text{A tree is 120 cm tall and grows}\\\\ \\text{15 cm each year. How tall will it be}\\\\ \\text{after 6 years?}",
+      "options": [
+        "90\\text{ cm}",
+        "225\\text{ cm}",
+        "210\\text{ cm}",
+        "195\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "120 + 15 × 6 = 120 + 90 = 210 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In the pattern 7, 12, 17, 22, …, which term number is 97?",
+      "latex": "\\text{In the pattern }7, 12, 17, 22, \\dots\\text{,}\\\\ \\text{which term number is 97?}",
+      "options": [
+        "18",
+        "19",
+        "487",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "The rule is 5n + 2. 5n + 2 = 97, so 5n = 95 and n = 19.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 4, 10, 16, 22. Type the 12th term of this pattern.",
+      "latex": "\\text{Type the 12th term of this pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 4 & 10 & 16 & 22 \\end{array}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rule is 6n − 2. 6 × 12 − 2 = 72 − 2 = 70.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A linear pattern has graph points (1, 8), (2, 11), (3, 14). Which point is also on the graph?",
+      "latex": "\\text{A linear pattern has graph points}\\\\ (1, 8), (2, 11), (3, 14)\\text{.}\\\\ \\text{Which point is also on the graph?}",
+      "options": [
+        "(20, 5)",
+        "(5, 20)",
+        "(5, 17)",
+        "(5, 23)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The terms go up by 3, so n = 4 gives 17 and n = 5 gives 20: the point (5, 20).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rule gives the pattern 1, 5, 9, 13, …?",
+      "latex": "\\text{Which rule gives the pattern}\\\\ 1, 5, 9, 13, \\dots\\text{?}",
+      "options": [
+        "4n+1",
+        "n+4",
+        "4n-3",
+        "4n-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "It adds 4, so start with 4n. 4 × 1 − 3 = 1, so the rule is 4n − 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (n, 31) is on the graph of the rule 4n + 3. Type the value of n.",
+      "latex": "\\text{The point }(n, 31)\\text{ is on the graph}\\\\ \\text{of the rule }4n+3\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4n + 3 = 31, so 4n = 28 and n = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ari saves the same amount each week. The totals after weeks 1, 2 and 3 are 14, 20 and 26 dollars. In which week will the total be 80 dollars?",
+      "latex": "\\text{Ari saves the same amount each week.}\\\\ \\text{Weeks 1, 2, 3 totals: }\\$14, \\$20, \\$26\\text{.}\\\\ \\text{In which week will the total be }\\$80\\text{?}",
+      "options": [
+        "11",
+        "13",
+        "488",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rule is 6n + 8. 6n + 8 = 80, so 6n = 72 and n = 12. Week 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A row of stick houses: 1 house uses 6 sticks and each extra house adds 5. Which rule gives the sticks for n houses?",
+      "latex": "\\text{A row of stick houses: 1 house uses 6}\\\\ \\text{sticks and each extra house adds 5.}\\\\ \\text{Which rule gives sticks for }n\\text{ houses?}",
+      "options": [
+        "6n",
+        "5n+1",
+        "5n+6",
+        "6n+5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each house adds 5, so 5n. 5 × 1 + 1 = 6 for the first house, so 5n + 1.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 9n + 4. Type the 11th term.",
+      "latex": "\\text{A pattern has the rule }9n+4\\text{.}\\\\ \\text{Type the 11th term.}",
+      "acceptedAnswers": [
+        "103"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 × 11 + 4 = 99 + 4 = 103.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The pattern 3, 7, 11, 15, … keeps going. Which number is NOT in the pattern?",
+      "latex": "\\text{The pattern }3, 7, 11, 15, \\dots\\text{ keeps going.}\\\\ \\text{Which number is NOT in the pattern?}",
+      "options": [
+        "41",
+        "23",
+        "39",
+        "47"
+      ],
+      "correctIndex": 0,
+      "explanation": "The terms are one less than a multiple of 4 (rule 4n − 1). 41 is one more than 40, so it is not a term.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A taxi costs 8, 11 and 14 dollars for 1, 2 and 3 km. The pattern continues. What is the cost for 12 km?",
+      "latex": "\\text{A taxi costs }\\$8, \\$11\\text{ and }\\$14\\text{ for}\\\\ \\text{1, 2 and 3 km. The pattern continues.}\\\\ \\text{What is the cost for 12 km?}",
+      "options": [
+        "\\$41",
+        "\\$36",
+        "\\$44",
+        "\\$17"
+      ],
+      "correctIndex": 0,
+      "explanation": "The rule is 3n + 5. 3 × 12 + 5 = 36 + 5 = 41 dollars.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 5n + 3. Which term number has the value 73?",
+      "latex": "\\text{A pattern has the rule }5n+3\\text{.}\\\\ \\text{Which term number has the value 73?}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5n + 3 = 73, so 5n = 70 and n = 14.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pat7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "For 6, 10, 14, 18, …, a student says the 10th term is 60, since 6 × 10 = 60. What is the correct 10th term?",
+      "latex": "\\text{For }6, 10, 14, 18, \\dots\\text{, a student says}\\\\ \\text{the 10th term is 60, since }6\\times10=60\\text{.}\\\\ \\text{What is the correct 10th term?}",
+      "options": [
+        "42",
+        "60",
+        "40",
+        "46"
+      ],
+      "correctIndex": 0,
+      "explanation": "The pattern adds 4, so the rule is 4n + 2. 4 × 10 + 2 = 42.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 1, 4, 9, 16, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 1, 4, 9, 16, \\dots\\text{?}",
+      "options": [
+        "25",
+        "23",
+        "20",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "These are square numbers: 1², 2², 3², 4², so next is 5² = 25.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the next term in the pattern 3, 6, 12, 24, ….",
+      "latex": "\\text{Type the next term in the pattern}\\\\ 3, 6, 12, 24, \\dots",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each term doubles, so 24 × 2 = 48.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 1, 3, 6, 10, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 1, 3, 6, 10, \\dots\\text{?}",
+      "options": [
+        "14",
+        "13",
+        "15",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "It adds 2, then 3, then 4, so next it adds 5: 10 + 5 = 15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pattern is linear?",
+      "latex": "\\text{Which pattern is linear?}",
+      "options": [
+        "2, 4, 8, 16",
+        "1, 4, 9, 16",
+        "5, 9, 13, 17",
+        "1, 3, 6, 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "A linear pattern adds the same amount each time. 5, 9, 13, 17 adds 4 every step.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The square numbers are 1, 4, 9, 16, … Type the 8th square number.",
+      "latex": "\\text{The square numbers are }1, 4, 9, 16, \\dots\\\\ \\text{Type the 8th square number.}",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 8th square number is 8² = 8 × 8 = 64.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern starts 5, 10, 20, 40 and keeps doubling. What is the 6th term?",
+      "latex": "\\text{A pattern starts 5, 10, 20, 40 and}\\\\ \\text{keeps doubling. What is the 6th term?}",
+      "options": [
+        "80",
+        "60",
+        "30",
+        "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "5, 10, 20, 40, 80, 160. The 6th term is 160.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 2, 5, 10, 17, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 2, 5, 10, 17, \\dots\\text{?}",
+      "options": [
+        "24",
+        "26",
+        "34",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "It adds 3, 5, 7, so next it adds 9: 17 + 9 = 26.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the next term in the pattern 1, 3, 6, 10, 15, ….",
+      "latex": "\\text{Type the next term in the pattern}\\\\ 1, 3, 6, 10, 15, \\dots",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It adds 2, 3, 4, 5, so next it adds 6: 15 + 6 = 21.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pattern is NOT linear?",
+      "latex": "\\text{Which pattern is NOT linear?}",
+      "options": [
+        "4, 7, 10, 13",
+        "3, 6, 12, 24",
+        "6, 12, 18, 24",
+        "10, 15, 20, 25"
+      ],
+      "correctIndex": 1,
+      "explanation": "3, 6, 12, 24 adds 3, then 6, then 12. The steps are not equal, so it is not linear.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern has the rule n² + 1. What is the 5th term?",
+      "latex": "\\text{A pattern has the rule }n^2+1\\text{.}\\\\ \\text{What is the 5th term?}",
+      "options": [
+        "11",
+        "36",
+        "25",
+        "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "5² + 1 = 25 + 1 = 26.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A post has 3 likes on day 1, 6 on day 2 and 12 on day 3. The likes keep doubling. Type the likes on day 6.",
+      "latex": "\\text{A post has 3 likes on day 1, 6 on day 2}\\\\ \\text{and 12 on day 3. The likes keep}\\\\ \\text{doubling. Type the likes on day 6.}",
+      "acceptedAnswers": [
+        "96"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3, 6, 12, 24, 48, 96. Day 6 has 96 likes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape n is a square of tiles, n tiles long and n tiles wide. How many tiles in shape 9?",
+      "latex": "\\text{Shape }n\\text{ is a square of tiles,}\\\\ n\\text{ tiles long and }n\\text{ tiles wide.}\\\\ \\text{How many tiles in shape 9?}",
+      "options": [
+        "18",
+        "36",
+        "81",
+        "72"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shape 9 is 9 by 9, so 9 × 9 = 81 tiles.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which describes the pattern 2, 6, 18, 54, …?",
+      "latex": "\\text{Which describes the pattern}\\\\ 2, 6, 18, 54, \\dots\\text{?}",
+      "options": [
+        "\\text{Start at 2, multiply by 3}",
+        "\\text{Start at 2, add 4}",
+        "\\text{Start at 2, double}",
+        "\\text{Start at 6, multiply by 3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 3 = 6, 6 × 3 = 18, 18 × 3 = 54, so it multiplies by 3 each time.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In the pattern 1, 4, 9, 16, 25, …, which term number is 100?",
+      "latex": "\\text{In the pattern }1, 4, 9, 16, 25, \\dots\\text{,}\\\\ \\text{which term number is 100?}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The terms are square numbers and 10² = 100, so 100 is term 10.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 2, 3, 5, 8, 13, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 2, 3, 5, 8, 13, \\dots\\text{?}",
+      "options": [
+        "18",
+        "26",
+        "19",
+        "21"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each term is the sum of the two before it: 8 + 13 = 21.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rule makes a linear pattern?",
+      "latex": "\\text{Which rule makes a linear pattern?}",
+      "options": [
+        "3n+2",
+        "n^2",
+        "n^2+3",
+        "2^n"
+      ],
+      "correctIndex": 0,
+      "explanation": "3n + 2 adds 3 every time (5, 8, 11, …). The others grow by more and more.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pat7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Type the 7th term.",
+      "latex": "\\text{The pattern }1, 3, 6, 10, \\dots\\text{ adds}\\\\ \\text{2, then 3, then 4, and so on.}\\\\ \\text{Type the 7th term.}",
+      "acceptedAnswers": [
+        "28"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1, 3, 6, 10, 15, 21, 28. The 7th term is 28.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the next term in the pattern 1, 2, 4, 7, 11, …?",
+      "latex": "\\text{What is the next term in the pattern}\\\\ 1, 2, 4, 7, 11, \\dots\\text{?}",
+      "options": [
+        "15",
+        "16",
+        "22",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "It adds 1, 2, 3, 4, so next it adds 5: 11 + 5 = 16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pat7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the 50th term of 3, 5, 7, 9, …?",
+      "latex": "\\text{What is the 50th term of}\\\\ 3, 5, 7, 9, \\dots\\text{?}",
+      "options": [
+        "100",
+        "103",
+        "150",
+        "101"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rule is 2n + 1, so the 50th term is 2 × 50 + 1 = 101.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the 100th term of 6, 10, 14, 18, ….",
+      "latex": "\\text{Type the 100th term of}\\\\ 6, 10, 14, 18, \\dots",
+      "acceptedAnswers": [
+        "402"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rule is 4n + 2, so 4 × 100 + 2 = 402.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 1, 4, 9, 16. Which rule matches the table?",
+      "latex": "\\text{Which rule matches the table?}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 1 & 4 & 9 & 16 \\end{array}",
+      "options": [
+        "3n-2",
+        "n^2",
+        "n+3",
+        "2n"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each term is the term number squared: 1², 2², 3², 4².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points are (term number, term). Which set of points could come from a linear pattern?",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear}\\\\ \\text{pattern?}",
+      "options": [
+        "(1, 2), (2, 4), (3, 8)",
+        "(1, 1), (2, 4), (3, 9)",
+        "(1, 5), (2, 8), (3, 11)",
+        "(1, 1), (2, 3), (3, 6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "5, 8, 11 goes up by 3 every time, so the points lie in a straight line.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Matchstick squares in a row: 1, 2 and 3 squares use 4, 7 and 10 sticks. How many sticks for 50 squares?",
+      "latex": "\\text{Matchstick squares in a row: 1, 2 and 3}\\\\ \\text{squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 50 squares?}",
+      "acceptedAnswers": [
+        "151"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rule is 3n + 1, so 3 × 50 + 1 = 151 sticks.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list gives the first four terms of the rule n² + 2?",
+      "latex": "\\text{Which list gives the first four}\\\\ \\text{terms of the rule }n^2+2\\text{?}",
+      "options": [
+        "3, 6, 11, 18",
+        "3, 4, 5, 6",
+        "4, 6, 8, 10",
+        "9, 16, 25, 36"
+      ],
+      "correctIndex": 0,
+      "explanation": "1² + 2 = 3, 2² + 2 = 6, 3² + 2 = 11, 4² + 2 = 18.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (8, ?) is on the graph of the rule n² − 1. Find the missing number.",
+      "latex": "\\text{The point }(8, ?)\\text{ is on the graph of}\\\\ \\text{the rule }n^2-1\\text{. Find ?}",
+      "options": [
+        "63",
+        "15",
+        "49",
+        "64"
+      ],
+      "correctIndex": 0,
+      "explanation": "8² − 1 = 64 − 1 = 63, so the point is (8, 63).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The pattern 1, 2, 4, 8, … keeps doubling. Type the 10th term.",
+      "latex": "\\text{The pattern }1, 2, 4, 8, \\dots\\text{ keeps}\\\\ \\text{doubling. Type the 10th term.}",
+      "acceptedAnswers": [
+        "512"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1, 2, 4, 8, 16, 32, 64, 128, 256, 512. The 10th term is 512.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern has the rule 5n + 4. Which number is a term of the pattern?",
+      "latex": "\\text{A pattern has the rule }5n+4\\text{.}\\\\ \\text{Which number is a term of the pattern?}",
+      "options": [
+        "100",
+        "104",
+        "105",
+        "102"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 20 + 4 = 104, so 104 is the 20th term. The others are not 4 more than a multiple of 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The points (1, 7), (2, 10), (3, 13), (4, 16) are graphed. Which rule do they follow?",
+      "latex": "\\text{The points }(1, 7), (2, 10)\\text{,}\\\\ (3, 13), (4, 16)\\text{ are graphed.}\\\\ \\text{Which rule do they follow?}",
+      "options": [
+        "3n+7",
+        "7n+3",
+        "3n+4",
+        "n+6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The terms go up by 3, so 3n. 3 × 1 + 4 = 7, so the rule is 3n + 4.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangles of tiles use 1, 3, 6 and 10 tiles. Each new row is 1 tile longer. How many tiles in shape 8?",
+      "latex": "\\text{Triangles of tiles use 1, 3, 6 and 10}\\\\ \\text{tiles. Each new row is 1 tile longer.}\\\\ \\text{How many tiles in shape 8?}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Shape 8 has rows of 1 to 8 tiles: 1 + 2 + … + 8 = 36.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pattern starts at 4 and doubles each time. What is the 6th term?",
+      "latex": "\\text{A pattern starts at 4 and doubles}\\\\ \\text{each time. What is the 6th term?}",
+      "options": [
+        "64",
+        "48",
+        "24",
+        "128"
+      ],
+      "correctIndex": 3,
+      "explanation": "4, 8, 16, 32, 64, 128. The 6th term is 128.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which describes the pattern graphed as (1, 3), (2, 6), (3, 12), (4, 24)?",
+      "latex": "\\text{Which describes the pattern graphed}\\\\ \\text{as }(1, 3), (2, 6),\\\\ (3, 12), (4, 24)\\text{?}",
+      "options": [
+        "\\text{Start at 3, add 3}",
+        "\\text{Start at 3, double}",
+        "\\text{Start at 3, triple}",
+        "\\text{Start at 3, add 6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The terms are 3, 6, 12, 24. Each term is double the one before.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule 4n + 1. Which term number has the value 201?",
+      "latex": "\\text{A pattern has the rule }4n+1\\text{.}\\\\ \\text{Which term number has the value 201?}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4n + 1 = 201, so 4n = 200 and n = 50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is the pattern 2, 6, 12, 20, … linear?",
+      "latex": "\\text{Is the pattern }2, 6, 12, 20, \\dots\\text{ linear?}",
+      "options": [
+        "\\text{Yes, it adds 4 each time}",
+        "\\text{Yes, the steps are equal}",
+        "\\text{No, it doubles each time}",
+        "\\text{No, the steps are 4, 6, 8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The steps are 4, 6 and 8. They are not equal, so the pattern is not linear.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the 100th term of 7, 11, 15, 19, …?",
+      "latex": "\\text{What is the 100th term of}\\\\ 7, 11, 15, 19, \\dots\\text{?}",
+      "options": [
+        "400",
+        "407",
+        "403",
+        "700"
+      ],
+      "correctIndex": 2,
+      "explanation": "The rule is 4n + 3, so 4 × 100 + 3 = 403.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pat7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (n, 45) is on the graph of the rule 2n + 5. Type the value of n.",
+      "latex": "\\text{The point }(n, 45)\\text{ is on the graph}\\\\ \\text{of the rule }2n+5\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2n + 5 = 45, so 2n = 40 and n = 20.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pat7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 2, 5, 10, 17. Which rule matches the table?",
+      "latex": "\\text{Which rule matches the table?}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 2 & 5 & 10 & 17 \\end{array}",
+      "options": [
+        "n^2+1",
+        "3n-1",
+        "n^2",
+        "(n+1)^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each term is one more than a square: 1² + 1 = 2, 2² + 1 = 5, 3² + 1 = 10.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pat7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1 table seats 6: 2 per side, 1 per end. Each joined table adds 4 seats. Which rule gives the seats for n tables?",
+      "latex": "\\text{1 table seats 6: 2 per side, 1 per end.}\\\\ \\text{Each joined table adds 4 seats. Which}\\\\ \\text{rule gives the seats for }n\\text{ tables?}",
+      "options": [
+        "4n+2",
+        "6n",
+        "4n+6",
+        "2n+4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each table adds 4 seats, so 4n, plus the 2 end seats: 4n + 2.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A row of n joined tables seats 4n + 2 people. How many tables are needed to seat 82 people?",
+      "latex": "\\text{A row of }n\\text{ joined tables seats }4n+2\\\\ \\text{people. How many tables are needed}\\\\ \\text{to seat 82 people?}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4n + 2 = 82, so 4n = 80 and n = 20 tables.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pattern A has the rule n² and pattern B has the rule 4n + 5. For which n is A first bigger than B?",
+      "latex": "\\text{Pattern A has the rule }n^2\\text{ and}\\\\ \\text{pattern B has the rule }4n+5\\text{.}\\\\ \\text{For which }n\\text{ is A first bigger than B?}",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "At n = 5 both are 25. At n = 6, A is 36 and B is 29, so A is first bigger at n = 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A linear pattern adds 5 each time. Its 10th term is 57. What is its 1st term?",
+      "latex": "\\text{A linear pattern adds 5 each time.}\\\\ \\text{Its 10th term is 57.}\\\\ \\text{What is its 1st term?}",
+      "options": [
+        "7",
+        "52",
+        "47",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "From term 1 to term 10 there are 9 steps of 5, so 57 − 45 = 12.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a linear pattern the 3rd term is 17 and the 4th term is 22. Type the 20th term.",
+      "latex": "\\text{In a linear pattern the 3rd term is 17}\\\\ \\text{and the 4th term is 22.}\\\\ \\text{Type the 20th term.}",
+      "acceptedAnswers": [
+        "102"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It adds 5, so the 1st term is 7 and the rule is 5n + 2. 5 × 20 + 2 = 102.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape n is a square of tiles, n by n. How many tiles are added to go from shape 9 to shape 10?",
+      "latex": "\\text{Shape }n\\text{ is a square of tiles, }n\\text{ by }n\\text{.}\\\\ \\text{How many tiles are added to go}\\\\ \\text{from shape 9 to shape 10?}",
+      "options": [
+        "1",
+        "19",
+        "10",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "10 × 10 − 9 × 9 = 100 − 81 = 19 tiles.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape n uses 3n + 1 sticks. With 95 sticks, what is the biggest shape number that can be made?",
+      "latex": "\\text{Shape }n\\text{ uses }3n+1\\text{ sticks.}\\\\ \\text{With 95 sticks, what is the biggest}\\\\ \\text{shape number that can be made?}",
+      "options": [
+        "31",
+        "32",
+        "286",
+        "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "Shape 31 uses 3 × 31 + 1 = 94 sticks. Shape 32 needs 97, which is too many.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "1 person sends a message on day 1. Then 2, 4, 8, … send it, doubling each day. On which day do 256 people send it?",
+      "latex": "\\text{1 person sends a message on day 1.}\\\\ \\text{Then 2, 4, 8, … send it, doubling}\\\\ \\text{each day. On which day do 256 send it?}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1, 2, 4, 8, 16, 32, 64, 128, 256: that is day 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The pattern 4, 12, 36, 108, … keeps going. What is the 6th term?",
+      "latex": "\\text{The pattern }4, 12, 36, 108, \\dots\\text{ keeps}\\\\ \\text{going. What is the 6th term?}",
+      "options": [
+        "324",
+        "432",
+        "972",
+        "216"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each term is 3 times the one before: 108 × 3 = 324, then 324 × 3 = 972.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points are (term number, term). Which set could come from a linear pattern? Watch the term numbers.",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear}\\\\ \\text{pattern? Watch the term numbers.}",
+      "options": [
+        "(1, 3), (2, 7), (4, 11)",
+        "(1, 3), (2, 7), (4, 15)",
+        "(1, 2), (2, 4), (4, 16)",
+        "(1, 1), (3, 9), (4, 16)"
+      ],
+      "correctIndex": 1,
+      "explanation": "From n = 2 to n = 4 is 2 steps, and 15 − 7 = 8 is 4 per step, the same as from 3 to 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Which term number is 55?",
+      "latex": "\\text{The pattern }1, 3, 6, 10, \\dots\\text{ adds}\\\\ \\text{2, then 3, then 4, and so on.}\\\\ \\text{Which term number is 55?}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1, 3, 6, 10, 15, 21, 28, 36, 45, 55: 55 is term 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape n uses 3n + 4 sticks. Which is the first shape that needs more than 100 sticks?",
+      "latex": "\\text{Shape }n\\text{ uses }3n+4\\text{ sticks. Which is the}\\\\ \\text{first shape that needs more than}\\\\ \\text{100 sticks?}",
+      "options": [
+        "32",
+        "35",
+        "33",
+        "304"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shape 32 uses exactly 100 sticks. Shape 33 uses 103, the first over 100.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point is on the graph of the rule 2n + 6 and also on the graph of the rule 4n?",
+      "latex": "\\text{Which point is on the graph of the}\\\\ \\text{rule }2n+6\\text{ and also on the graph}\\\\ \\text{of the rule }4n\\text{?}",
+      "options": [
+        "(12, 3)",
+        "(2, 8)",
+        "(3, 12)",
+        "(4, 14)"
+      ],
+      "correctIndex": 2,
+      "explanation": "When n = 3, 2 × 3 + 6 = 12 and 4 × 3 = 12, so (3, 12) is on both.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pat7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pattern has the rule n² + 5. Which term number has the value 149?",
+      "latex": "\\text{A pattern has the rule }n^2+5\\text{.}\\\\ \\text{Which term number has the value 149?}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "n² + 5 = 149, so n² = 144 and n = 12.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Table: n = 2, 4, 6, 8; term = 7, 13, 19, 25. Which rule matches the table?",
+      "latex": "\\text{Which rule matches the table?}\\\\ \\begin{array}{c|cccc} n & 2 & 4 & 6 & 8\\\\ \\hline \\text{Term} & 7 & 13 & 19 & 25 \\end{array}",
+      "options": [
+        "6n-5",
+        "3n+1",
+        "6n+1",
+        "3n+4"
+      ],
+      "correctIndex": 1,
+      "explanation": "n goes up by 2 and the term goes up by 6, so 3 per step: 3n. 3 × 2 + 1 = 7, so 3n + 1.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pat7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Dots form rectangles: 2, 6, 12, 20, 30. Shape n is n rows of n + 1 dots. How many dots in shape 10?",
+      "latex": "\\text{Dots form rectangles: 2, 6, 12, 20, 30.}\\\\ \\text{Shape }n\\text{ is }n\\text{ rows of }n+1\\text{ dots.}\\\\ \\text{How many dots in shape 10?}",
+      "options": [
+        "100",
+        "90",
+        "132",
+        "110"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shape 10 is 10 rows of 11 dots: 10 × 11 = 110.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pat7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Table: n = 1, 2, 3, 4; term = 5, 9, 13, 17. The table follows one pattern. Which term number has the value 401?",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 4\\\\ \\hline \\text{Term} & 5 & 9 & 13 & 17 \\end{array}\\\\ \\text{Which term number has the value 401?}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rule is 4n + 1. 4n + 1 = 401, so 4n = 400 and n = 100.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pat7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After weeks 1, 2, 3, … the totals are: plan A 10, 20, 30, … dollars; plan B 2, 4, 8, … dollars (doubling). After how many weeks is B first ahead?",
+      "latex": "\\text{After weeks 1, 2, 3, … the totals are:}\\\\ \\text{plan A }\\$10, \\$20, \\$30, \\dots\\\\ \\text{plan B }\\$2, \\$4, \\$8, \\dots\\text{ (doubling).}\\\\ \\text{After how many weeks is B first ahead?}",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Week 5: A 50, B 32. Week 6: A 60, B 64. B is first ahead after 6 weeks.",
+      "estimatedSeconds": 90
+    }
+  ]
+}

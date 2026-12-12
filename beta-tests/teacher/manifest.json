@@ -604,6 +604,69 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/squares-cubes-roots-year7.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 growing patterns and tables of values",
+   "topic": "growing-patterns-year7",
+   "topicGroup": "growing-patterns-y7",
+   "title": "Growing Patterns and Tables of Values",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/growing-patterns-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 transaction statements",
+   "topic": "transaction-statements-year7",
+   "topicGroup": "transaction-statements-y7",
+   "title": "Transaction Statements",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/transaction-statements-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 perimeter and area",
+   "topic": "perimeter-area-year7",
+   "topicGroup": "perimeter-area-y7",
+   "title": "Perimeter and Area",
+   "yearLevel": 7,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/perimeter-area-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }

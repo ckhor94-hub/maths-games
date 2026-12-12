@@ -1,0 +1,1928 @@
+{
+  "slug": "transaction-statements-year7",
+  "title": "Transaction Statements",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "txn7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a bank statement, what is a debit?",
+      "latex": "\\text{On a bank statement, a debit is:}",
+      "options": [
+        "\\text{money into the account}",
+        "\\text{the balance at the start}",
+        "\\text{money out of the account}",
+        "\\text{the date of a transaction}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A debit is money taken out of the account, like an EFTPOS purchase or a bill.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "txn7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pocket money of 20 dollars is paid into Ava's bank account. On the statement, is this a debit or a credit?",
+      "latex": "\\text{Pocket money of }\\$20\\text{ is paid into}\\\\ \\text{Ava's bank account. On the statement,}\\\\ \\text{is this a debit or a credit?}",
+      "options": [
+        "\\text{a credit}",
+        "\\text{a debit}",
+        "\\text{the opening balance}",
+        "\\text{the closing balance}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Money paid into an account is a credit.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "txn7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Zoe's balance is 85 dollars. Zoe pays 30 dollars by EFTPOS. What is the new balance? Type the amount in dollars.",
+      "latex": "\\text{Zoe's balance is }\\$85\\text{. Zoe pays }\\$30\\\\ \\text{by EFTPOS. What is the new balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "55",
+        "55.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "An EFTPOS payment is a debit, so subtract: 85 − 30 = 55.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Liam's balance is 40 dollars. A credit of 25 dollars is paid in. What is the new balance?",
+      "latex": "\\text{Liam's balance is }\\$40\\text{.}\\\\ \\text{A credit of }\\$25\\text{ is paid in.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "\\$15",
+        "\\$40",
+        "\\$25",
+        "\\$65"
+      ],
+      "correctIndex": 3,
+      "explanation": "A credit is money in, so add: 40 + 25 = 65.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which column of a statement shows the money left after each transaction?",
+      "latex": "\\text{Which column of a statement shows}\\\\ \\text{the money left after each transaction?}",
+      "options": [
+        "\\text{Debit}",
+        "\\text{Balance}",
+        "\\text{Credit}",
+        "\\text{Description}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Balance column shows how much is in the account after each transaction.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "txn7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 120 dollars. A debit of 45 dollars is the only transaction. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{Opening balance: }\\$120\\text{.}\\\\ \\text{A debit of }\\$45\\text{ is the only transaction.}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "75",
+        "75.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A debit is money out: 120 − 45 = 75.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a statement, what is the balance before any transactions called?",
+      "latex": "\\text{On a statement, the balance before}\\\\ \\text{any transactions is called the:}",
+      "options": [
+        "\\text{closing balance}",
+        "\\text{opening balance}",
+        "\\text{credit}",
+        "\\text{debit}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The opening balance is the amount in the account at the start of the statement.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "txn7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An ATM withdrawal of 50 dollars appears on a statement. Which column is it in?",
+      "latex": "\\text{An ATM withdrawal of }\\$50\\text{ appears on a}\\\\ \\text{statement. Which column is it in?}",
+      "options": [
+        "\\text{Credit}",
+        "\\text{Balance}",
+        "\\text{Date}",
+        "\\text{Debit}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Taking cash out is money leaving the account, so it goes in the Debit column.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "txn7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A balance is 64.50 dollars. A credit of 10 dollars is paid in. What is the new balance? Type the amount in dollars.",
+      "latex": "\\text{A balance is }\\$64.50\\text{. A credit of }\\$10\\\\ \\text{is paid in. What is the new balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "74.50",
+        "74.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A credit is money in: 64.50 + 10 = 74.50.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is money paid into a bank account?",
+      "latex": "\\text{Which of these is money paid}\\\\ \\text{into a bank account?}",
+      "options": [
+        "\\text{Wages from a part-time job}",
+        "\\text{A phone bill}",
+        "\\text{An EFTPOS purchase}",
+        "\\text{An ATM withdrawal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wages are paid into the account, so they are a credit. The others are debits.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ruby's balance is 200 dollars. Ruby buys shoes for 75.50 dollars by EFTPOS. What is the new balance?",
+      "latex": "\\text{Ruby's balance is }\\$200\\text{. Ruby buys}\\\\ \\text{shoes for }\\$75.50\\text{ by EFTPOS.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "\\$275.50",
+        "\\$125.50",
+        "\\$124.50",
+        "\\$75.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "The shoes are a debit: 200 − 75.50 = 124.50.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 50.00; canteen debit 6.50, balance 43.50; pocket money credit 10.00, balance 53.50. What was the balance after the canteen purchase?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$50.00\\\\ \\text{Canteen}&\\$6.50&&\\$43.50\\\\ \\text{Pocket money}&&\\$10.00&\\$53.50\\end{array}\\\\ \\text{Type the balance after the canteen}\\\\ \\text{purchase, in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "43.50",
+        "43.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Read the Balance column on the Canteen row: 43.50. Check: 50 − 6.50 = 43.50.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 120.00; phone bill debit 35.00, balance 85.00; wages credit 60.00, balance 145.00. How much was the phone bill?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120.00\\\\ \\text{Phone bill}&\\$35.00&&\\$85.00\\\\ \\text{Wages}&&\\$60.00&\\$145.00\\end{array}\\\\ \\text{How much was the phone bill?}",
+      "options": [
+        "\\$85",
+        "\\$120",
+        "\\$60",
+        "\\$35"
+      ],
+      "correctIndex": 3,
+      "explanation": "The phone bill is in the Debit column: 35 dollars. The 85 is the balance after it.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a statement, what does the Description (or Details) column tell you?",
+      "latex": "\\text{On a statement, what does the}\\\\ \\text{Description (Details) column tell you?}",
+      "options": [
+        "\\text{How much money is left}",
+        "\\text{What the transaction was}",
+        "\\text{When the transaction happened}",
+        "\\text{The total money paid in}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The description says what each transaction was, like EFTPOS Fremantle or Wages.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Kai's account has 18 dollars. A birthday gift of 7.50 dollars is paid in. What is the new balance? Type the amount in dollars.",
+      "latex": "\\text{Kai's account has }\\$18\\text{. A birthday gift}\\\\ \\text{of }\\$7.50\\text{ is paid in.}\\\\ \\text{What is the new balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "25.50",
+        "25.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The gift is a credit: 18 + 7.50 = 25.50.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transaction makes a balance go down?",
+      "latex": "\\text{Which transaction makes a}\\\\ \\text{balance go down?}",
+      "options": [
+        "\\text{Pocket money of }\\$15",
+        "\\text{Birthday money of }\\$50",
+        "\\text{EFTPOS purchase of }\\$12",
+        "\\text{Wages of }\\$80"
+      ],
+      "correctIndex": 2,
+      "explanation": "An EFTPOS purchase is a debit (money out), so the balance goes down.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is NOT shown on a bank statement?",
+      "latex": "\\text{Which of these is NOT shown}\\\\ \\text{on a bank statement?}",
+      "options": [
+        "\\text{Your PIN}",
+        "\\text{The opening balance}",
+        "\\text{The date of each transaction}",
+        "\\text{The closing balance}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A statement never shows your PIN. Keep your PIN secret.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ella's balance is 150 dollars. A SmartRider top-up of 20 dollars is debited. What is the new balance? Type the amount in dollars.",
+      "latex": "\\text{Ella's balance is }\\$150\\text{. A SmartRider}\\\\ \\text{top-up of }\\$20\\text{ is debited.}\\\\ \\text{What is the new balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "130",
+        "130.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A debit is money out: 150 − 20 = 130.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "txn7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 80 dollars. Then there is a credit of 35 dollars and a debit of 22 dollars. What is the closing balance?",
+      "latex": "\\text{Opening balance: }\\$80\\text{. Then a credit}\\\\ \\text{of }\\$35\\text{ and a debit of }\\$22\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$137",
+        "\\$93",
+        "\\$23",
+        "\\$67"
+      ],
+      "correctIndex": 1,
+      "explanation": "Add the credit and subtract the debit: 80 + 35 − 22 = 93.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: movie ticket debit 18.00, balance 42.00; pocket money credit 15.00, balance 57.00; canteen debit 7.50, balance 49.50. Which transaction was a credit?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Movie ticket}&\\$18.00&&\\$42.00\\\\ \\text{Pocket money}&&\\$15.00&\\$57.00\\\\ \\text{Canteen}&\\$7.50&&\\$49.50\\end{array}\\\\ \\text{Which transaction was a credit?}",
+      "options": [
+        "\\text{Movie ticket}",
+        "\\text{Canteen}",
+        "\\text{All three}",
+        "\\text{Pocket money}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only the pocket money is in the Credit column, and the balance went up after it.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 250 dollars. Wages of 120 dollars are paid in, then a phone bill of 45 dollars is paid. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{Opening balance: }\\$250\\text{.}\\\\ \\text{Wages of }\\$120\\text{ are paid in, then a phone}\\\\ \\text{bill of }\\$45\\text{ is paid. Closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "325",
+        "325.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "250 + 120 = 370, then 370 − 45 = 325.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 90.00; EFTPOS debit 24.00, balance 66.00; pocket money credit 20.00, balance missing. What is the missing balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$90.00\\\\ \\text{EFTPOS}&\\$24.00&&\\$66.00\\\\ \\text{Pocket money}&&\\$20.00&\\textbf{?}\\end{array}\\\\ \\text{What is the missing balance?}",
+      "options": [
+        "\\$86",
+        "\\$46",
+        "\\$110",
+        "\\$134"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pocket money is a credit, so add it to the last balance: 66 + 20 = 86.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia's balance is 62.40 dollars. Mia pays 18.50 dollars by EFTPOS. What is the new balance?",
+      "latex": "\\text{Mia's balance is }\\$62.40\\text{.}\\\\ \\text{Mia pays }\\$18.50\\text{ by EFTPOS.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "\\$80.90",
+        "\\$44.10",
+        "\\$43.90",
+        "\\$44.90"
+      ],
+      "correctIndex": 2,
+      "explanation": "62.40 − 18.50 = 43.90. Borrow a dollar for the cents: 140 − 50 = 90 cents.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 40.00; canteen debit 7.50, balance 32.50; wages credit 60.00, balance missing. Find the missing balance. Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$40.00\\\\ \\text{Canteen}&\\$7.50&&\\$32.50\\\\ \\text{Wages}&&\\$60.00&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "92.50",
+        "92.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Wages are a credit: 32.50 + 60 = 92.50.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jai's debits this week were 12 dollars, 8.50 dollars and 20 dollars. What is the total money out?",
+      "latex": "\\text{Jai's debits this week were }\\$12\\text{,}\\\\ \\$8.50\\text{ and }\\$20\\text{. What is the total}\\\\ \\text{money out?}",
+      "options": [
+        "\\$40.50",
+        "\\$40.00",
+        "\\$28.50",
+        "\\$117.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the debits: 12 + 8.50 + 20 = 40.50.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why should you keep your EFTPOS receipts?",
+      "latex": "\\text{Why should you keep your}\\\\ \\text{EFTPOS receipts?}",
+      "options": [
+        "\\text{To increase your balance}",
+        "\\text{To change the opening balance}",
+        "\\text{To check your statement}",
+        "\\text{Receipts are never useful}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Receipts let you check that each debit on your statement is the right amount.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A balance is 135 dollars. A credit of 40 dollars is paid in, then a debit of 62.50 dollars is paid. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{A balance is }\\$135\\text{. A credit of }\\$40\\\\ \\text{is paid in, then a debit of }\\$62.50\\text{.}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "112.50",
+        "112.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "135 + 40 = 175, then 175 − 62.50 = 112.50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Leo's opening balance was 300 dollars and closing balance was 245 dollars. What happened?",
+      "latex": "\\text{Leo's opening balance was }\\$300\\text{ and the}\\\\ \\text{closing balance was }\\$245\\text{.}\\\\ \\text{What happened?}",
+      "options": [
+        "\\$55\\text{ more came in than out}",
+        "\\$545\\text{ more went out than in}",
+        "\\text{Exactly }\\$245\\text{ was spent}",
+        "\\$55\\text{ more went out than in}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The balance went down by 300 − 245 = 55, so 55 dollars more went out than came in.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A café receipt says 24.80 dollars. The statement shows a debit of 28.40 dollars. What is the difference?",
+      "latex": "\\text{A café receipt says }\\$24.80\\text{. The}\\\\ \\text{statement shows a debit of }\\$28.40\\text{.}\\\\ \\text{What is the difference?}",
+      "options": [
+        "\\$4.40",
+        "\\$3.60",
+        "\\$53.20",
+        "\\$4.60"
+      ],
+      "correctIndex": 1,
+      "explanation": "28.40 − 24.80 = 3.60, so the statement does not match the receipt.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 75 dollars. Credit: pocket money 20 dollars. Debit: movie ticket 16.50 dollars. Type the closing balance.",
+      "latex": "\\text{Opening balance: }\\$75\\text{.}\\\\ \\text{Credit: pocket money }\\$20\\text{.}\\\\ \\text{Debit: movie ticket }\\$16.50\\text{.}\\\\ \\text{Type the closing balance, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "78.50",
+        "78.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "75 + 20 = 95, then 95 − 16.50 = 78.50.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: shoes debit 45.00, balance 30.00; wages credit 60.00, balance 90.00; canteen debit 8.50, balance 81.50. Which row shows the lowest balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Shoes}&\\$45.00&&\\$30.00\\\\ \\text{Wages}&&\\$60.00&\\$90.00\\\\ \\text{Canteen}&\\$8.50&&\\$81.50\\end{array}\\\\ \\text{Which row shows the lowest balance?}",
+      "options": [
+        "\\text{Wages}",
+        "\\text{Canteen}",
+        "\\text{Shoes}",
+        "\\text{They are all equal}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Compare the Balance column: 30.00 after the shoes is the lowest.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement covers 1 June to 30 June. Which date could be on it?",
+      "latex": "\\text{A statement covers 1 June to 30 June.}\\\\ \\text{Which date could be on it?}",
+      "options": [
+        "\\text{15 June}",
+        "\\text{3 July}",
+        "\\text{28 May}",
+        "\\text{1 July}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only transactions in the statement period appear, and 15 June is between 1 June and 30 June.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "txn7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 90 dollars. Debit: phone bill 35 dollars. Debit: SmartRider top-up 25 dollars. Type the closing balance.",
+      "latex": "\\text{Opening balance: }\\$90\\text{.}\\\\ \\text{Debit: phone bill }\\$35\\text{.}\\\\ \\text{Debit: SmartRider top-up }\\$25\\text{.}\\\\ \\text{Type the closing balance, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "30",
+        "30.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both are debits: 90 − 35 − 25 = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these would be in the Credit column of a statement?",
+      "latex": "\\text{Which of these would be in the}\\\\ \\text{Credit column of a statement?}",
+      "options": [
+        "\\text{A music subscription}",
+        "\\text{A refund from a shop}",
+        "\\text{An ATM withdrawal}",
+        "\\text{A phone bill}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A refund is money paid back into your account, so it is a credit.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 150.00; phone bill debit 39.00; wages credit 84.00. What is the closing balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$150.00\\\\ \\text{Phone bill}&\\$39.00&&\\textbf{?}\\\\ \\text{Wages}&&\\$84.00&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$27",
+        "\\$273",
+        "\\$111",
+        "\\$195"
+      ],
+      "correctIndex": 3,
+      "explanation": "150 − 39 = 111, then 111 + 84 = 195.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sam's balance is 47.20 dollars. Sam buys lunch for 12.70 dollars, then gets 30 dollars pocket money. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{Sam's balance is }\\$47.20\\text{. Sam buys lunch}\\\\ \\text{for }\\$12.70\\text{, then gets }\\$30\\text{ pocket money.}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "64.50",
+        "64.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "47.20 − 12.70 = 34.50, then 34.50 + 30 = 64.50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: phone bill debit 45.00, balance 80.00; wages credit 70.00, balance 150.00; canteen debit 6.00, balance 144.00. What was the opening balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$45.00&&\\$80.00\\\\ \\text{Wages}&&\\$70.00&\\$150.00\\\\ \\text{Canteen}&\\$6.00&&\\$144.00\\end{array}\\\\ \\text{What was the opening balance?}",
+      "options": [
+        "\\$35",
+        "\\$80",
+        "\\$45",
+        "\\$125"
+      ],
+      "correctIndex": 3,
+      "explanation": "The phone bill took 45 out and left 80, so the opening balance was 80 + 45 = 125.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a statement, what is the closing balance?",
+      "latex": "\\text{On a statement, the closing}\\\\ \\text{balance is:}",
+      "options": [
+        "\\text{the first balance shown}",
+        "\\text{the balance at the end}",
+        "\\text{the largest balance}",
+        "\\text{the total of the credits}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The closing balance is what is left in the account at the end of the statement period.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 210.00; EFTPOS debit 35.60; wages credit 96.00. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$210.00\\\\ \\text{EFTPOS}&\\$35.60&&\\textbf{?}\\\\ \\text{Wages}&&\\$96.00&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "270.40",
+        "270.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "210 − 35.60 = 174.40, then 174.40 + 96 = 270.40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In March, Ivy's account had credits of 45 dollars, 12.50 dollars and 30 dollars. What was the total money in?",
+      "latex": "\\text{In March, Ivy's account had credits}\\\\ \\text{of }\\$45\\text{, }\\$12.50\\text{ and }\\$30\\text{.}\\\\ \\text{What was the total money in?}",
+      "options": [
+        "\\$87.00",
+        "\\$200.00",
+        "\\$87.50",
+        "\\$75.00"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add the credits: 45 + 12.50 + 30 = 87.50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella earns 15 dollars an hour at a café. Pay for 6 hours goes into an account which had 42 dollars. What is the new balance?",
+      "latex": "\\text{Ella earns }\\$15\\text{ an hour at a café.}\\\\ \\text{Pay for 6 hours goes into an account}\\\\ \\text{which had }\\$42\\text{. What is the new balance?}",
+      "options": [
+        "\\$132",
+        "\\$63",
+        "\\$90",
+        "\\$48"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pay is 6 × 15 = 90, then 42 + 90 = 132.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 58.40 dollars. Credits total 75 dollars. Debits total 63.90 dollars. Type the closing balance.",
+      "latex": "\\text{Opening balance: }\\$58.40\\text{.}\\\\ \\text{Credits total }\\$75\\text{. Debits total }\\$63.90\\text{.}\\\\ \\text{Type the closing balance, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "69.50",
+        "69.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "58.40 + 75 = 133.40, then 133.40 − 63.90 = 69.50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After an ATM withdrawal of 60 dollars, a balance is 25.50 dollars. What was the balance before the withdrawal?",
+      "latex": "\\text{After an ATM withdrawal of }\\$60\\text{,}\\\\ \\text{a balance is }\\$25.50\\text{. What was the}\\\\ \\text{balance before the withdrawal?}",
+      "options": [
+        "\\$34.50",
+        "\\$60.00",
+        "\\$85.50",
+        "\\$25.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Work backwards: put the 60 back. 25.50 + 60 = 85.50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why should you check your bank statement every month?",
+      "latex": "\\text{Why should you check your bank}\\\\ \\text{statement every month?}",
+      "options": [
+        "\\text{To spot unknown payments}",
+        "\\text{To earn more pocket money}",
+        "\\text{To change the dates}",
+        "\\text{To make the balance bigger}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Checking helps you spot payments you did not make, such as a stolen card being used.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 32.00; pocket money credit 20.00, balance 52.00; canteen debit 8.75, balance missing. Find the missing balance. Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$32.00\\\\ \\text{Pocket money}&&\\$20.00&\\$52.00\\\\ \\text{Canteen}&\\$8.75&&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "43.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The canteen is a debit: 52 − 8.75 = 43.25.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 100 dollars. Then there is a debit of 30 dollars, a credit of 50 dollars and a debit of 45 dollars. What is the closing balance?",
+      "latex": "\\text{Opening }\\$100\\text{. Then: debit }\\$30\\text{,}\\\\ \\text{credit }\\$50\\text{, debit }\\$45\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$225",
+        "\\$75",
+        "-\\$25",
+        "\\$120"
+      ],
+      "correctIndex": 1,
+      "explanation": "100 − 30 = 70, 70 + 50 = 120, 120 − 45 = 75.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After one transaction, Jordan's balance went from 140 dollars to 95 dollars. What was the transaction?",
+      "latex": "\\text{After one transaction, Jordan's balance}\\\\ \\text{went from }\\$140\\text{ to }\\$95\\text{. What was it?}",
+      "options": [
+        "\\text{A credit of }\\$45",
+        "\\text{A debit of }\\$95",
+        "\\text{A credit of }\\$235",
+        "\\text{A debit of }\\$45"
+      ],
+      "correctIndex": 3,
+      "explanation": "The balance went down, so it was a debit of 140 − 95 = 45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 20 dollars. Pocket money of 12 dollars is paid in each week for 4 weeks. There are no debits. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{Opening balance: }\\$20\\text{. Pocket money}\\\\ \\text{of }\\$12\\text{ goes in each week for 4 weeks.}\\\\ \\text{There are no debits. Closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "68",
+        "68.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Credits: 4 × 12 = 48. Closing balance: 20 + 48 = 68.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 95.00; concert debit 38.50, balance 56.50; canteen debit 12.00, balance 44.50. How much went out in total?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$95.00\\\\ \\text{Concert}&\\$38.50&&\\$56.50\\\\ \\text{Canteen}&\\$12.00&&\\$44.50\\end{array}\\\\ \\text{How much went out in total?}",
+      "options": [
+        "\\$50.50",
+        "\\$44.50",
+        "\\$26.50",
+        "\\$56.50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the debits: 38.50 + 12 = 50.50. Check: 95 − 44.50 = 50.50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 60 dollars and the closing balance is 60 dollars. Which must be true?",
+      "latex": "\\text{Opening balance: }\\$60\\text{. Closing balance:}\\\\ \\$60\\text{. Which must be true?}",
+      "options": [
+        "\\text{There were no transactions}",
+        "\\text{Every transaction was a credit}",
+        "\\text{Debits were more than credits}",
+        "\\text{Money in equals money out}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The balance did not change, so the credits and debits must add to the same amount. There could still be transactions.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Noah works 4 hours at 14 dollars per hour. The wages go into an account with 37.50 dollars. What is the new balance? Type the amount in dollars.",
+      "latex": "\\text{Noah works 4 hours at }\\$14\\text{ per hour.}\\\\ \\text{The wages go into an account with}\\\\ \\$37.50\\text{. What is the new balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "93.50",
+        "93.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Wages: 4 × 14 = 56. New balance: 37.50 + 56 = 93.50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 48.25 dollars. There is a credit of 20 dollars, then a debit of 31.60 dollars. What is the closing balance?",
+      "latex": "\\text{Opening balance: }\\$48.25\\text{.}\\\\ \\text{Credit }\\$20\\text{, then debit }\\$31.60\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "-\\$3.35",
+        "\\$36.65",
+        "\\$59.85",
+        "\\$99.85"
+      ],
+      "correctIndex": 1,
+      "explanation": "48.25 + 20 = 68.25, then 68.25 − 31.60 = 36.65.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which reason for keeping records is about budgeting?",
+      "latex": "\\text{Which reason for keeping records}\\\\ \\text{is about budgeting?}",
+      "options": [
+        "\\text{Proving a purchase date}",
+        "\\text{Spotting a stolen card}",
+        "\\text{Seeing where your money goes}",
+        "\\text{Finding a bank mistake}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Budgeting means planning your spending, so you need to see where your money goes.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 500.00; bike shop debit 245.00; wages credit 132.50. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$500.00\\\\ \\text{Bike shop}&\\$245.00&&\\textbf{?}\\\\ \\text{Wages}&&\\$132.50&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "387.50",
+        "387.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "500 − 245 = 255, then 255 + 132.50 = 387.50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Tom's balance is 20 dollars. A 35 dollar EFTPOS purchase is allowed to go through. What is the new balance?",
+      "latex": "\\text{Tom's balance is }\\$20\\text{. A }\\$35\\text{ EFTPOS}\\\\ \\text{purchase is allowed to go through.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "-\\$15",
+        "\\$15",
+        "\\$55",
+        "-\\$55"
+      ],
+      "correctIndex": 0,
+      "explanation": "20 − 35 = −15. The account is overdrawn by 15 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows a balance of negative 12 dollars. What does this mean?",
+      "latex": "\\text{A statement shows a balance of }{-}\\$12\\text{.}\\\\ \\text{What does this mean?}",
+      "options": [
+        "\\$12\\text{ is in the account}",
+        "\\$12\\text{ was just paid in}",
+        "\\text{Overdrawn by }\\$12",
+        "\\text{The bank owes you }\\$12"
+      ],
+      "correctIndex": 2,
+      "explanation": "A negative balance means more has gone out than was in the account: it is overdrawn by 12 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A balance was 85 dollars. After one debit, it is 52.40 dollars. How much was the debit? Type the amount in dollars.",
+      "latex": "\\text{A balance was }\\$85\\text{. After one debit,}\\\\ \\text{it is }\\$52.40\\text{. How much was the debit?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "32.60",
+        "32.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The debit is the drop in the balance: 85 − 52.40 = 32.60.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 150 dollars. Credits total 60 dollars. Debits total 95 dollars. What is the closing balance?",
+      "latex": "\\text{Opening }\\$150\\text{. Credits total }\\$60\\text{.}\\\\ \\text{Debits total }\\$95\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$305",
+        "\\$115",
+        "-\\$5",
+        "\\$185"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opening + credits − debits: 150 + 60 − 95 = 115.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 70 dollars, then there is a debit of 25 dollars. The statement shows a balance of 95 dollars. What went wrong?",
+      "latex": "\\text{Opening }\\$70\\text{, then a debit of }\\$25\\text{.}\\\\ \\text{The statement shows a balance of }\\$95\\text{.}\\\\ \\text{What went wrong?}",
+      "options": [
+        "\\text{The debit was taken off twice}",
+        "\\text{Nothing, it is correct}",
+        "\\text{The debit was left out}",
+        "\\text{The debit was added}"
+      ],
+      "correctIndex": 3,
+      "explanation": "70 + 25 = 95, so the debit was added. It should be 70 − 25 = 45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An account is overdrawn: the balance is negative 8.50 dollars. Pocket money of 20 dollars is paid in. What is the new balance?",
+      "latex": "\\text{An account is overdrawn: the balance}\\\\ \\text{is }{-}\\$8.50\\text{. Pocket money of }\\$20\\text{ is paid}\\\\ \\text{in. What is the new balance?}\\\\ \\text{Type the amount, e.g. 12.50 or -4.50.}",
+      "acceptedAnswers": [
+        "11.50",
+        "11.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−8.50 + 20 = 11.50. The first 8.50 clears the overdrawn amount.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 40 dollars. One credit was paid in. The closing balance is 95 dollars. How much was the credit?",
+      "latex": "\\text{Opening balance: }\\$40\\text{. One credit was}\\\\ \\text{paid in. Closing balance: }\\$95\\text{.}\\\\ \\text{How much was the credit?}",
+      "options": [
+        "\\$135",
+        "\\$95",
+        "-\\$55",
+        "\\$55"
+      ],
+      "correctIndex": 3,
+      "explanation": "The credit is the rise in the balance: 95 − 40 = 55.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Your statement shows an 89 dollar payment to a shop you have never used. What should you do first?",
+      "latex": "\\text{Your statement shows an }\\$89\\text{ payment to}\\\\ \\text{a shop you have never used. What}\\\\ \\text{should you do first?}",
+      "options": [
+        "\\text{Ignore it}",
+        "\\text{Contact your bank}",
+        "\\text{Pay the shop }\\$89\\text{ again}",
+        "\\text{Throw the statement away}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A payment you did not make could be fraud, so contact your bank straight away.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is negative 20 dollars. Credit: wages 50 dollars. Debit: canteen 12 dollars. What is the closing balance?",
+      "latex": "\\text{Opening balance: }{-}\\$20\\text{.}\\\\ \\text{Credit: wages }\\$50\\text{.}\\\\ \\text{Debit: canteen }\\$12\\text{.}\\\\ \\text{Type the amount, e.g. 12.50 or -4.50.}",
+      "acceptedAnswers": [
+        "18",
+        "18.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−20 + 50 = 30, then 30 − 12 = 18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A receipt says 45.60 dollars. The statement shows 54.60 dollars for the same purchase. What is the most likely error?",
+      "latex": "\\text{A receipt says }\\$45.60\\text{. The statement}\\\\ \\text{shows }\\$54.60\\text{ for the same purchase.}\\\\ \\text{What is the most likely error?}",
+      "options": [
+        "\\text{It was charged twice}",
+        "\\text{The cents were left off}",
+        "\\text{Two digits were swapped}",
+        "\\text{There is no error}"
+      ],
+      "correctIndex": 2,
+      "explanation": "45.60 became 54.60: the 4 and the 5 were swapped. The statement is 9 dollars too high.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance is 30 dollars. Debits of 18 dollars and 25 dollars are made. What is the new balance?",
+      "latex": "\\text{A balance is }\\$30\\text{. Debits of }\\$18\\text{ and}\\\\ \\$25\\text{ are made. What is the new balance?}",
+      "options": [
+        "-\\$13",
+        "\\$13",
+        "\\$73",
+        "\\$37"
+      ],
+      "correctIndex": 0,
+      "explanation": "30 − 18 = 12, then 12 − 25 = −13. The account is overdrawn.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 120 dollars. Credits total 45 dollars. The closing balance is 80 dollars. What is the total of the debits? Type the amount in dollars.",
+      "latex": "\\text{Opening }\\$120\\text{. Credits total }\\$45\\text{.}\\\\ \\text{Closing balance: }\\$80\\text{.}\\\\ \\text{What is the total of the debits?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "85",
+        "85.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Before debits the balance was 120 + 45 = 165. Debits: 165 − 80 = 85.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 200 dollars, there is a credit of 50 dollars and a debit of 30 dollars. Which calculation gives the closing balance?",
+      "latex": "\\text{Opening }\\$200\\text{, credit }\\$50\\text{, debit }\\$30\\text{.}\\\\ \\text{Which calculation gives the closing}\\\\ \\text{balance?}",
+      "options": [
+        "200-50+30",
+        "200+50-30",
+        "200+50+30",
+        "200-50-30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Closing balance = opening + credits − debits = 200 + 50 − 30 = 220.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance of negative 37.50 dollars becomes 12.50 dollars after one credit. How much was the credit?",
+      "latex": "\\text{A balance of }{-}\\$37.50\\text{ becomes }\\$12.50\\\\ \\text{after one credit.}\\\\ \\text{How much was the credit?}",
+      "options": [
+        "\\$25.00",
+        "\\$12.50",
+        "\\$50.00",
+        "\\$37.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "37.50 brings the balance up to 0, then 12.50 more: 37.50 + 12.50 = 50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A balance is 15 dollars. A phone bill of 42 dollars is debited. What is the new balance?",
+      "latex": "\\text{A balance is }\\$15\\text{. A phone bill of }\\$42\\\\ \\text{is debited. What is the new balance?}\\\\ \\text{Type the amount, e.g. 12.50 or -4.50.}",
+      "acceptedAnswers": [
+        "-27",
+        "-27.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 − 42 = −27. The account is overdrawn by 27 dollars.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 60 dollars, then there is a credit of 25 dollars. The statement shows a balance of 75 dollars. Which is true?",
+      "latex": "\\text{Opening }\\$60\\text{, then a credit of }\\$25\\text{.}\\\\ \\text{The statement shows a balance of }\\$75\\text{.}\\\\ \\text{Which is true?}",
+      "options": [
+        "\\text{It is }\\$10\\text{ too low}",
+        "\\text{It is }\\$10\\text{ too high}",
+        "\\text{It is }\\$25\\text{ too low}",
+        "\\text{It is correct}"
+      ],
+      "correctIndex": 0,
+      "explanation": "It should be 60 + 25 = 85, so 75 is 10 too low.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which balance shows that an account is overdrawn?",
+      "latex": "\\text{Which balance shows that an}\\\\ \\text{account is overdrawn?}",
+      "options": [
+        "\\$0",
+        "\\$5",
+        "\\$50",
+        "-\\$5"
+      ],
+      "correctIndex": 3,
+      "explanation": "An overdrawn account has a balance below zero, so the negative balance is the overdrawn one.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "txn7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "After a debit of 36 dollars, the closing balance is 54 dollars. What was the opening balance? Type the amount in dollars.",
+      "latex": "\\text{After a debit of }\\$36\\text{, the balance}\\\\ \\text{is }\\$54\\text{. What was the opening balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "90",
+        "90.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work backwards: put the debit back. 54 + 36 = 90.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "txn7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 80.00; canteen debit 12.50, balance 67.50; wages credit 40.00, balance 117.50. Which row has a wrong balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$80.00\\\\ \\text{Canteen}&\\$12.50&&\\$67.50\\\\ \\text{Wages}&&\\$40.00&\\$117.50\\end{array}\\\\ \\text{Which row has a wrong balance?}",
+      "options": [
+        "\\text{Canteen}",
+        "\\text{Both rows}",
+        "\\text{Wages}",
+        "\\text{Neither row}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Canteen: 80 − 12.50 = 67.50 is right. Wages: 67.50 + 40 = 107.50, not 117.50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 245 dollars. Credits are 120 dollars and 35.50 dollars. Debits are 89.50 dollars and 60 dollars. What is the closing balance?",
+      "latex": "\\text{Opening }\\$245\\text{. Credits: }\\$120\\text{ and }\\$35.50\\text{.}\\\\ \\text{Debits: }\\$89.50\\text{ and }\\$60\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$550",
+        "\\$239",
+        "\\$6",
+        "\\$251"
+      ],
+      "correctIndex": 3,
+      "explanation": "Credits: 155.50. Debits: 149.50. Closing: 245 + 155.50 − 149.50 = 251.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 64 dollars. Pocket money of 25 dollars is paid in. After one debit, the closing balance is 51.75 dollars. How much was the debit? Type the amount in dollars.",
+      "latex": "\\text{Opening }\\$64\\text{. Pocket money }\\$25\\text{ paid in.}\\\\ \\text{One debit, then closing balance }\\$51.75\\text{.}\\\\ \\text{How much was the debit?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "37.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Before the debit: 64 + 25 = 89. Debit: 89 − 51.75 = 37.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 18.40 dollars. Debits are 25 dollars and 9.60 dollars. There is a credit of 10 dollars. What is the closing balance?",
+      "latex": "\\text{Opening balance: }\\$18.40\\text{.}\\\\ \\text{Debits }\\$25\\text{ and }\\$9.60\\text{. Credit }\\$10\\text{.}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$6.20",
+        "-\\$6.20",
+        "-\\$26.20",
+        "\\$63.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "Debits total 34.60 and the credit is 10. 18.40 + 10 − 34.60 = −6.20, so it is overdrawn.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 14.50 dollar lunch was debited twice by mistake. The closing balance shows 71 dollars. What should it be?",
+      "latex": "\\text{A }\\$14.50\\text{ lunch was debited twice by}\\\\ \\text{mistake. The closing balance shows }\\$71\\text{.}\\\\ \\text{What should it be?}",
+      "options": [
+        "\\$85.50",
+        "\\$56.50",
+        "\\$71.00",
+        "\\$100.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "One extra 14.50 was taken out, so add it back: 71 + 14.50 = 85.50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 120.00; phone bill debit 49.00, balance 71.00; transfer in credit missing, balance 136.00. How much was the transfer in? Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120.00\\\\ \\text{Phone bill}&\\$49.00&&\\$71.00\\\\ \\text{Transfer in}&&\\textbf{?}&\\$136.00\\end{array}\\\\ \\text{How much was the transfer in?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "65",
+        "65.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The credit is the rise in the balance: 136 − 71 = 65.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each week, 15 dollars pocket money goes in and 9 dollars goes out on canteen. The account starts at 20 dollars. What is the balance after 4 weeks?",
+      "latex": "\\text{Each week: }\\$15\\text{ pocket money in and}\\\\ \\$9\\text{ on canteen out. The account starts}\\\\ \\text{at }\\$20\\text{. What is it after 4 weeks?}",
+      "options": [
+        "\\$44",
+        "\\$26",
+        "\\$116",
+        "\\$24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each week the balance rises by 15 − 9 = 6. After 4 weeks: 20 + 4 × 6 = 44.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is 50 dollars, with a credit of 30 dollars and a debit of 20 dollars. The statement shows a closing balance of 100 dollars. What mistake was made?",
+      "latex": "\\text{Opening }\\$50\\text{, credit }\\$30\\text{, debit }\\$20\\text{.}\\\\ \\text{The statement shows a closing balance}\\\\ \\text{of }\\$100\\text{. What mistake was made?}",
+      "options": [
+        "\\text{The credit was subtracted}",
+        "\\text{The debit was added}",
+        "\\text{The opening was left out}",
+        "\\text{No mistake was made}"
+      ],
+      "correctIndex": 1,
+      "explanation": "50 + 30 + 20 = 100, so the debit was added. It should be 50 + 30 − 20 = 60.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An account is overdrawn by 35.50 dollars. How much must be paid in to make the balance 20 dollars? Type the amount in dollars.",
+      "latex": "\\text{An account is overdrawn by }\\$35.50\\text{.}\\\\ \\text{How much must be paid in to make}\\\\ \\text{the balance }\\$20\\text{?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "55.50",
+        "55.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "35.50 brings the balance to 0, then 20 more: 35.50 + 20 = 55.50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After a credit of 45 dollars and a debit of 70 dollars, the balance is 38 dollars. What was the opening balance?",
+      "latex": "\\text{After a credit of }\\$45\\text{ and a debit of}\\\\ \\$70\\text{, the balance is }\\$38\\text{. What was the}\\\\ \\text{opening balance?}",
+      "options": [
+        "\\$13",
+        "\\$153",
+        "\\$108",
+        "\\$63"
+      ],
+      "correctIndex": 3,
+      "explanation": "Work backwards: undo the debit (add 70) and undo the credit (subtract 45). 38 + 70 − 45 = 63.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Debits on a statement are 12.40 dollars, 18.80 dollars and 24 dollars. The matching receipts total 46.20 dollars. Which is true?",
+      "latex": "\\text{Debits on a statement: }\\$12.40\\text{,}\\\\ \\$18.80\\text{ and }\\$24\\text{. The matching receipts}\\\\ \\text{total }\\$46.20\\text{. Which is true?}",
+      "options": [
+        "\\text{Statement is }\\$9\\text{ less}",
+        "\\text{They match}",
+        "\\text{Statement is }\\$9\\text{ more}",
+        "\\text{Statement is }\\$8\\text{ more}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The debits total 55.20. 55.20 − 46.20 = 9, so the statement is 9 dollars more than the receipts.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is negative 14 dollars. There is a credit, then a debit of 22 dollars. The closing balance is 30 dollars. Find the credit. Type the amount in dollars.",
+      "latex": "\\text{Opening balance: }{-}\\$14\\text{.}\\\\ \\text{A credit, then a debit of }\\$22\\text{.}\\\\ \\text{Closing balance: }\\$30\\text{. Find the credit.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "66",
+        "66.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Before the debit the balance was 30 + 22 = 52. From −14 to 52 is a rise of 66.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance is 40 dollars. In order there is a debit of 25 dollars, a debit of 30 dollars and a credit of 50 dollars. When does the account first become overdrawn?",
+      "latex": "\\text{A balance is }\\$40\\text{. In order: debit }\\$25\\text{,}\\\\ \\text{debit }\\$30\\text{, credit }\\$50\\text{. When does the}\\\\ \\text{account first become overdrawn?}",
+      "options": [
+        "\\text{After the first debit}",
+        "\\text{After the credit}",
+        "\\text{It never does}",
+        "\\text{After the second debit}"
+      ],
+      "correctIndex": 3,
+      "explanation": "40 − 25 = 15, then 15 − 30 = −15, so it is overdrawn after the second debit.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the best reason to keep the receipt for a new phone?",
+      "latex": "\\text{What is the best reason to keep the}\\\\ \\text{receipt for a new phone?}",
+      "options": [
+        "\\text{To lower the phone bill}",
+        "\\text{To raise your bank balance}",
+        "\\text{To prove when you bought it}",
+        "\\text{Shops need it back}"
+      ],
+      "correctIndex": 2,
+      "explanation": "If the phone breaks, the receipt proves when and where you bought it, so it can be repaired or replaced.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "txn7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 300 dollars. Credits are 85.50 dollars and 40 dollars. Debits are 120 dollars and 64.25 dollars. What is the closing balance? Type the amount in dollars.",
+      "latex": "\\text{Opening }\\$300\\text{. Credits: }\\$85.50\\text{ and }\\$40\\text{.}\\\\ \\text{Debits: }\\$120\\text{ and }\\$64.25\\text{.}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "241.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Credits: 125.50. Debits: 184.25. Closing: 300 + 125.50 − 184.25 = 241.25.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 200.00; EFTPOS debit 45.80, balance 154.20; wages credit 70.00, balance 214.20. What should the last balance be?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$200.00\\\\ \\text{EFTPOS}&\\$45.80&&\\$154.20\\\\ \\text{Wages}&&\\$70.00&\\$214.20\\end{array}\\\\ \\text{What should the last balance be?}",
+      "options": [
+        "\\$224.20",
+        "\\$214.20",
+        "\\$84.20",
+        "\\$270.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "154.20 + 70 = 224.20, so the statement's 214.20 is 10 dollars too low.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An account is overdrawn with a balance of negative 23.40 dollars. A refund of 15.90 dollars is paid in. What is the new balance?",
+      "latex": "\\text{An account is overdrawn: }{-}\\$23.40\\text{.}\\\\ \\text{A refund of }\\$15.90\\text{ is paid in.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "\\$7.50",
+        "-\\$7.50",
+        "-\\$39.30",
+        "\\$39.30"
+      ],
+      "correctIndex": 1,
+      "explanation": "−23.40 + 15.90 = −7.50. The refund is not enough, so it is still overdrawn.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "txn7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 26.50; EFTPOS debit missing, balance negative 8.50; wages credit 60.00, balance 51.50. How much was the EFTPOS debit? Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$26.50\\\\ \\text{EFTPOS}&\\textbf{?}&&{-}\\$8.50\\\\ \\text{Wages}&&\\$60.00&\\$51.50\\end{array}\\\\ \\text{How much was the EFTPOS debit?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "35",
+        "35.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From 26.50 down to −8.50: 26.50 to 0 is 26.50, then 8.50 more. Debit = 35.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "txn7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In June the opening balance was 180 dollars and the closing balance was 95 dollars. Credits in June totalled 260 dollars. What did the debits total?",
+      "latex": "\\text{June: opening }\\$180\\text{, closing }\\$95\\text{.}\\\\ \\text{Credits in June totalled }\\$260\\text{.}\\\\ \\text{What did the debits total?}",
+      "options": [
+        "\\$175",
+        "\\$345",
+        "\\$85",
+        "\\$535"
+      ],
+      "correctIndex": 1,
+      "explanation": "Before debits: 180 + 260 = 440. Debits: 440 − 95 = 345.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 28.50 dollar credit was entered as a debit. The closing balance shows 40 dollars. What is the correct closing balance?",
+      "latex": "\\text{A }\\$28.50\\text{ credit was entered as a debit.}\\\\ \\text{The closing balance shows }\\$40\\text{.}\\\\ \\text{What is the correct closing balance?}",
+      "options": [
+        "\\$97.00",
+        "\\$68.50",
+        "\\$11.50",
+        "\\$40.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "Undo the wrong debit (+28.50) and add the credit (+28.50): 40 + 57 = 97.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The balance starts at 40 dollars. Each week, 90 dollars wages go in, and 15 dollars phone and 12.50 dollars bus fares go out. What is the balance after 3 weeks? Type the amount in dollars.",
+      "latex": "\\text{Start: }\\$40\\text{. Each week: }\\$90\\text{ wages in,}\\\\ \\$15\\text{ phone and }\\$12.50\\text{ bus fares out.}\\\\ \\text{What is the balance after 3 weeks?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "227.50",
+        "227.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each week: 90 − 15 − 12.50 = 62.50. After 3 weeks: 40 + 3 × 62.50 = 227.50.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: opening 75.00; movie debit 18.50, balance 57.50; pocket money credit 25.00, balance 82.50. One balance is wrong. What is the correct closing balance?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$75.00\\\\ \\text{Movie}&\\$18.50&&\\$57.50\\\\ \\text{Pocket money}&&\\$25.00&\\$82.50\\end{array}\\\\ \\text{One balance is wrong. What is the}\\\\ \\text{correct closing balance?}",
+      "options": [
+        "\\$82.50",
+        "\\$118.50",
+        "\\$81.50",
+        "\\$31.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "75 − 18.50 = 56.50, not 57.50. Then 56.50 + 25 = 81.50.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The opening balance is negative 12 dollars. Credits are 40 dollars and 25 dollars. The closing balance is 18 dollars. What did the debits total?",
+      "latex": "\\text{Opening balance: }{-}\\$12\\text{. Credits: }\\$40\\text{ and}\\\\ \\$25\\text{. Closing balance: }\\$18\\text{.}\\\\ \\text{What did the debits total?}",
+      "options": [
+        "\\$59",
+        "\\$71",
+        "\\$95",
+        "\\$35"
+      ],
+      "correctIndex": 3,
+      "explanation": "Before debits: −12 + 65 = 53. Debits: 53 − 18 = 35.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The balance is negative 46.80 dollars. Then 5 hours of wages at 15 dollars an hour are paid in, and 12.20 dollars is spent at the canteen. What is the new balance?",
+      "latex": "\\text{Balance: }{-}\\$46.80\\text{. Then 5 hours of wages}\\\\ \\text{at }\\$15\\text{ an hour are paid in, and }\\$12.20\\\\ \\text{is spent at the canteen. New balance?}\\\\ \\text{Type the amount, e.g. 12.50 or -4.50.}",
+      "acceptedAnswers": [
+        "16",
+        "16.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Wages: 5 × 15 = 75. −46.80 + 75 = 28.20, then 28.20 − 12.20 = 16.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Your records say your balance is 132.40 dollars. The bank says 123.40 dollars. Which could explain this?",
+      "latex": "\\text{Your records say }\\$132.40\\text{. The bank}\\\\ \\text{says }\\$123.40\\text{. Which could explain this?}",
+      "options": [
+        "\\text{A }\\$9\\text{ refund you didn't record}",
+        "\\text{You recorded a }\\$9\\text{ debit twice}",
+        "\\text{A }\\$9\\text{ fee you didn't record}",
+        "\\text{A }\\$4.50\\text{ fee you didn't record}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The bank's balance is 9 dollars lower, so 9 dollars went out that you did not write down, like a fee.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A statement shows: phone bill debit 35.00, balance 48.20; wages credit missing, balance 120.00; canteen debit 6.40, balance 113.60. How much were the wages?",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$35.00&&\\$48.20\\\\ \\text{Wages}&&\\textbf{?}&\\$120.00\\\\ \\text{Canteen}&\\$6.40&&\\$113.60\\end{array}\\\\ \\text{How much were the wages?}",
+      "options": [
+        "\\$168.20",
+        "\\$120.00",
+        "\\$72.20",
+        "\\$71.80"
+      ],
+      "correctIndex": 3,
+      "explanation": "The wages raised the balance from 48.20 to 120: 120 − 48.20 = 71.80.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 210.50 dollars. Credits are 64 dollars and 25.50 dollars. Debits are 48 dollars and one unknown debit. The closing balance is 199.25 dollars. Type the unknown debit.",
+      "latex": "\\text{Opening }\\$210.50\\text{. Credits }\\$64\\text{ and }\\$25.50\\text{.}\\\\ \\text{Debits: }\\$48\\text{ and one unknown.}\\\\ \\text{Closing balance: }\\$199.25\\text{.}\\\\ \\text{Type the unknown debit, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "52.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "210.50 + 89.50 − 48 = 252. Unknown debit: 252 − 199.25 = 52.75.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "txn7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai has 12 dollars. A 5 dollar account fee is debited each month, and nothing is paid in. How many fees until the account is overdrawn?",
+      "latex": "\\text{Kai has }\\$12\\text{. A }\\$5\\text{ account fee is debited}\\\\ \\text{each month, and nothing is paid in.}\\\\ \\text{How many fees until it is overdrawn?}",
+      "options": [
+        "\\text{3 fees}",
+        "\\text{2 fees}",
+        "\\text{4 fees}",
+        "\\text{12 fees}"
+      ],
+      "correctIndex": 0,
+      "explanation": "After 2 fees: 12 − 10 = 2 dollars. After 3 fees: 12 − 15 = −3, so it is overdrawn after 3 fees.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance column reads 50 dollars, then 38 dollars, then 61 dollars. Which transactions fit?",
+      "latex": "\\text{A balance column reads }\\$50\\text{, then }\\$38\\text{,}\\\\ \\text{then }\\$61\\text{. Which transactions fit?}",
+      "options": [
+        "\\text{Credit }\\$12\\text{, then debit }\\$23",
+        "\\text{Debit }\\$12\\text{, then credit }\\$23",
+        "\\text{Debit }\\$12\\text{, then credit }\\$61",
+        "\\text{Debit }\\$38\\text{, then credit }\\$61"
+      ],
+      "correctIndex": 1,
+      "explanation": "50 to 38 is a drop of 12 (a debit). 38 to 61 is a rise of 23 (a credit).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The opening balance is 15 dollars. Two weekly wages of 84 dollars are paid in. Debits are a phone bill of 30 dollars and four bus top-ups of 10.50 dollars each. Type the closing balance.",
+      "latex": "\\text{Opening }\\$15\\text{. Two weekly wages of }\\$84\\text{ in.}\\\\ \\text{Debits: phone }\\$30\\text{, four bus top-ups}\\\\ \\text{of }\\$10.50\\text{ each.}\\\\ \\text{Type the closing balance, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "111",
+        "111.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Credits: 2 × 84 = 168. Debits: 30 + 4 × 10.50 = 72. Closing: 15 + 168 − 72 = 111.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "txn7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance is 25 dollars. There are two transactions: a debit of 40 dollars and a credit of 30 dollars. Which order keeps the balance at or above 0 dollars?",
+      "latex": "\\text{A balance is }\\$25\\text{. Two transactions: a}\\\\ \\text{debit of }\\$40\\text{ and a credit of }\\$30\\text{. Which}\\\\ \\text{order keeps the balance at or above }\\$0\\text{?}",
+      "options": [
+        "\\text{Credit first, then debit}",
+        "\\text{Debit first, then credit}",
+        "\\text{Either order}",
+        "\\text{Neither order}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Credit first: 25 + 30 = 55, then 55 − 40 = 15. Debit first: 25 − 40 = −15, which is overdrawn.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The receipt says 24.60 dollars but the debit was 26.40 dollars. The closing balance is 140 dollars. If the receipt is right, what should the closing balance be?",
+      "latex": "\\text{The receipt says }\\$24.60\\text{; the debit was}\\\\ \\$26.40\\text{. The closing balance is }\\$140\\text{.}\\\\ \\text{Using the receipt, what should it be?}",
+      "options": [
+        "\\$138.20",
+        "\\$141.80",
+        "\\$140.00",
+        "\\$142.20"
+      ],
+      "correctIndex": 1,
+      "explanation": "The bank took 26.40 − 24.60 = 1.80 too much. Add it back: 140 + 1.80 = 141.80.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Pocket money is the same each week. Over 4 weeks the opening balance is 20 dollars, debits total 38 dollars and the closing balance is 62 dollars. Find the weekly pocket money.",
+      "latex": "\\text{Pocket money is the same each week.}\\\\ \\text{Over 4 weeks: opening }\\$20\\text{, debits }\\$38\\text{,}\\\\ \\text{closing }\\$62\\text{. Find the weekly amount.}\\\\ \\text{Type it in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "20",
+        "20.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Credits total 62 − 20 + 38 = 80. Each week: 80 ÷ 4 = 20.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "txn7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop refund of 35 dollars was entered as a debit instead of a credit. What is the effect on the balance?",
+      "latex": "\\text{A shop refund of }\\$35\\text{ was entered as a}\\\\ \\text{debit instead of a credit. What is the}\\\\ \\text{effect on the balance?}",
+      "options": [
+        "\\text{It is }\\$35\\text{ too low}",
+        "\\text{It is }\\$35\\text{ too high}",
+        "\\text{It is }\\$70\\text{ too high}",
+        "\\text{It is }\\$70\\text{ too low}"
+      ],
+      "correctIndex": 3,
+      "explanation": "35 was taken out instead of put in, so the balance is 35 + 35 = 70 dollars too low.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "txn7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ava moves 45 dollars from savings (310 dollars) to an everyday account (22.50 dollars). What is the total of both balances after the transfer?",
+      "latex": "\\text{Ava moves }\\$45\\text{ from savings (}\\$310\\text{) to}\\\\ \\text{everyday (}\\$22.50\\text{). What is the total of}\\\\ \\text{both balances after the transfer?}",
+      "options": [
+        "\\$287.50",
+        "\\$377.50",
+        "\\$332.50",
+        "\\$242.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Savings is now 265 and everyday is 67.50. Total: 332.50, the same as before, because the money only moved.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "txn7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A statement shows: opening 12.40; phone bill debit 39.90, balance missing; pocket money credit missing, balance 7.50. How much pocket money was paid in? Type the amount in dollars.",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$12.40\\\\ \\text{Phone bill}&\\$39.90&&\\textbf{?}\\\\ \\text{Pocket money}&&\\textbf{?}&\\$7.50\\end{array}\\\\ \\text{How much pocket money was paid in?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "acceptedAnswers": [
+        "35",
+        "35.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "After the phone bill: 12.40 − 39.90 = −27.50. From −27.50 up to 7.50 is a rise of 35.",
+      "estimatedSeconds": 90
+    }
+  ]
+}
