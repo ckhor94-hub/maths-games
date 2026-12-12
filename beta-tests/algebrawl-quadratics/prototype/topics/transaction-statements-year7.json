@@ -222,7 +222,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 50.00; canteen debit 6.50, balance 43.50; pocket money credit 10.00, balance 53.50. What was the balance after the canteen purchase?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$50.00\\\\ \\text{Canteen}&\\$6.50&&\\$43.50\\\\ \\text{Pocket money}&&\\$10.00&\\$53.50\\end{array}\\\\ \\text{Type the balance after the canteen}\\\\ \\text{purchase, in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$50\\\\ \\text{Canteen}&\\$6.50&&\\$43.50\\\\ \\text{Pocket money}&&\\$10&\\$53.50\\end{array}\\\\ \\text{Type the balance after the canteen}\\\\ \\text{purchase, in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "43.50",
         "43.5"
@@ -239,7 +239,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 120.00; phone bill debit 35.00, balance 85.00; wages credit 60.00, balance 145.00. How much was the phone bill?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120.00\\\\ \\text{Phone bill}&\\$35.00&&\\$85.00\\\\ \\text{Wages}&&\\$60.00&\\$145.00\\end{array}\\\\ \\text{How much was the phone bill?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120\\\\ \\text{Phone bill}&\\$35&&\\$85\\\\ \\text{Wages}&&\\$60&\\$145\\end{array}\\\\ \\text{How much was the phone bill?}",
       "options": [
         "\\$85",
         "\\$120",
@@ -363,7 +363,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: movie ticket debit 18.00, balance 42.00; pocket money credit 15.00, balance 57.00; canteen debit 7.50, balance 49.50. Which transaction was a credit?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Movie ticket}&\\$18.00&&\\$42.00\\\\ \\text{Pocket money}&&\\$15.00&\\$57.00\\\\ \\text{Canteen}&\\$7.50&&\\$49.50\\end{array}\\\\ \\text{Which transaction was a credit?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Movie ticket}&\\$18&&\\$42\\\\ \\text{Pocket money}&&\\$15&\\$57\\\\ \\text{Canteen}&\\$7.50&&\\$49.50\\end{array}\\\\ \\text{Which transaction was a credit?}",
       "options": [
         "\\text{Movie ticket}",
         "\\text{Canteen}",
@@ -398,7 +398,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 90.00; EFTPOS debit 24.00, balance 66.00; pocket money credit 20.00, balance missing. What is the missing balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$90.00\\\\ \\text{EFTPOS}&\\$24.00&&\\$66.00\\\\ \\text{Pocket money}&&\\$20.00&\\textbf{?}\\end{array}\\\\ \\text{What is the missing balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$90\\\\ \\text{EFTPOS}&\\$24&&\\$66\\\\ \\text{Pocket money}&&\\$20&\\textbf{?}\\end{array}\\\\ \\text{What is the missing balance?}",
       "options": [
         "\\$86",
         "\\$46",
@@ -434,7 +434,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 40.00; canteen debit 7.50, balance 32.50; wages credit 60.00, balance missing. Find the missing balance. Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$40.00\\\\ \\text{Canteen}&\\$7.50&&\\$32.50\\\\ \\text{Wages}&&\\$60.00&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$40\\\\ \\text{Canteen}&\\$7.50&&\\$32.50\\\\ \\text{Wages}&&\\$60&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "92.50",
         "92.5"
@@ -557,7 +557,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: shoes debit 45.00, balance 30.00; wages credit 60.00, balance 90.00; canteen debit 8.50, balance 81.50. Which row shows the lowest balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Shoes}&\\$45.00&&\\$30.00\\\\ \\text{Wages}&&\\$60.00&\\$90.00\\\\ \\text{Canteen}&\\$8.50&&\\$81.50\\end{array}\\\\ \\text{Which row shows the lowest balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Shoes}&\\$45&&\\$30\\\\ \\text{Wages}&&\\$60&\\$90\\\\ \\text{Canteen}&\\$8.50&&\\$81.50\\end{array}\\\\ \\text{Which row shows the lowest balance?}",
       "options": [
         "\\text{Wages}",
         "\\text{Canteen}",
@@ -628,7 +628,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 150.00; phone bill debit 39.00; wages credit 84.00. What is the closing balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$150.00\\\\ \\text{Phone bill}&\\$39.00&&\\textbf{?}\\\\ \\text{Wages}&&\\$84.00&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$150\\\\ \\text{Phone bill}&\\$39&&\\textbf{?}\\\\ \\text{Wages}&&\\$84&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}",
       "options": [
         "\\$27",
         "\\$273",
@@ -663,7 +663,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: phone bill debit 45.00, balance 80.00; wages credit 70.00, balance 150.00; canteen debit 6.00, balance 144.00. What was the opening balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$45.00&&\\$80.00\\\\ \\text{Wages}&&\\$70.00&\\$150.00\\\\ \\text{Canteen}&\\$6.00&&\\$144.00\\end{array}\\\\ \\text{What was the opening balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$45&&\\$80\\\\ \\text{Wages}&&\\$70&\\$150\\\\ \\text{Canteen}&\\$6&&\\$144\\end{array}\\\\ \\text{What was the opening balance?}",
       "options": [
         "\\$35",
         "\\$80",
@@ -699,7 +699,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 210.00; EFTPOS debit 35.60; wages credit 96.00. What is the closing balance? Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$210.00\\\\ \\text{EFTPOS}&\\$35.60&&\\textbf{?}\\\\ \\text{Wages}&&\\$96.00&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$210\\\\ \\text{EFTPOS}&\\$35.60&&\\textbf{?}\\\\ \\text{Wages}&&\\$96&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "270.40",
         "270.4"
@@ -805,7 +805,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 32.00; pocket money credit 20.00, balance 52.00; canteen debit 8.75, balance missing. Find the missing balance. Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$32.00\\\\ \\text{Pocket money}&&\\$20.00&\\$52.00\\\\ \\text{Canteen}&\\$8.75&&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$32\\\\ \\text{Pocket money}&&\\$20&\\$52\\\\ \\text{Canteen}&\\$8.75&&\\textbf{?}\\end{array}\\\\ \\text{Find the missing balance.}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "43.25"
       ],
@@ -874,7 +874,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 95.00; concert debit 38.50, balance 56.50; canteen debit 12.00, balance 44.50. How much went out in total?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$95.00\\\\ \\text{Concert}&\\$38.50&&\\$56.50\\\\ \\text{Canteen}&\\$12.00&&\\$44.50\\end{array}\\\\ \\text{How much went out in total?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$95\\\\ \\text{Concert}&\\$38.50&&\\$56.50\\\\ \\text{Canteen}&\\$12&&\\$44.50\\end{array}\\\\ \\text{How much went out in total?}",
       "options": [
         "\\$50.50",
         "\\$44.50",
@@ -963,7 +963,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 500.00; bike shop debit 245.00; wages credit 132.50. What is the closing balance? Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$500.00\\\\ \\text{Bike shop}&\\$245.00&&\\textbf{?}\\\\ \\text{Wages}&&\\$132.50&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$500\\\\ \\text{Bike shop}&\\$245&&\\textbf{?}\\\\ \\text{Wages}&&\\$132.50&\\textbf{?}\\end{array}\\\\ \\text{What is the closing balance?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "387.50",
         "387.5"
@@ -1298,7 +1298,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 80.00; canteen debit 12.50, balance 67.50; wages credit 40.00, balance 117.50. Which row has a wrong balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$80.00\\\\ \\text{Canteen}&\\$12.50&&\\$67.50\\\\ \\text{Wages}&&\\$40.00&\\$117.50\\end{array}\\\\ \\text{Which row has a wrong balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$80\\\\ \\text{Canteen}&\\$12.50&&\\$67.50\\\\ \\text{Wages}&&\\$40&\\$117.50\\end{array}\\\\ \\text{Which row has a wrong balance?}",
       "options": [
         "\\text{Canteen}",
         "\\text{Both rows}",
@@ -1386,7 +1386,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 120.00; phone bill debit 49.00, balance 71.00; transfer in credit missing, balance 136.00. How much was the transfer in? Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120.00\\\\ \\text{Phone bill}&\\$49.00&&\\$71.00\\\\ \\text{Transfer in}&&\\textbf{?}&\\$136.00\\end{array}\\\\ \\text{How much was the transfer in?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$120\\\\ \\text{Phone bill}&\\$49&&\\$71\\\\ \\text{Transfer in}&&\\textbf{?}&\\$136\\end{array}\\\\ \\text{How much was the transfer in?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "65",
         "65.00"
@@ -1561,7 +1561,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 200.00; EFTPOS debit 45.80, balance 154.20; wages credit 70.00, balance 214.20. What should the last balance be?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$200.00\\\\ \\text{EFTPOS}&\\$45.80&&\\$154.20\\\\ \\text{Wages}&&\\$70.00&\\$214.20\\end{array}\\\\ \\text{What should the last balance be?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$200\\\\ \\text{EFTPOS}&\\$45.80&&\\$154.20\\\\ \\text{Wages}&&\\$70&\\$214.20\\end{array}\\\\ \\text{What should the last balance be?}",
       "options": [
         "\\$224.20",
         "\\$214.20",
@@ -1597,7 +1597,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A statement shows: opening 26.50; EFTPOS debit missing, balance negative 8.50; wages credit 60.00, balance 51.50. How much was the EFTPOS debit? Type the amount in dollars.",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$26.50\\\\ \\text{EFTPOS}&\\textbf{?}&&{-}\\$8.50\\\\ \\text{Wages}&&\\$60.00&\\$51.50\\end{array}\\\\ \\text{How much was the EFTPOS debit?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$26.50\\\\ \\text{EFTPOS}&\\textbf{?}&&{-}\\$8.50\\\\ \\text{Wages}&&\\$60&\\$51.50\\end{array}\\\\ \\text{How much was the EFTPOS debit?}\\\\ \\text{Type the amount in dollars, e.g. 12.50.}",
       "acceptedAnswers": [
         "35",
         "35.00"
@@ -1667,7 +1667,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: opening 75.00; movie debit 18.50, balance 57.50; pocket money credit 25.00, balance 82.50. One balance is wrong. What is the correct closing balance?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$75.00\\\\ \\text{Movie}&\\$18.50&&\\$57.50\\\\ \\text{Pocket money}&&\\$25.00&\\$82.50\\end{array}\\\\ \\text{One balance is wrong. What is the}\\\\ \\text{correct closing balance?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Opening}&&&\\$75\\\\ \\text{Movie}&\\$18.50&&\\$57.50\\\\ \\text{Pocket money}&&\\$25&\\$82.50\\end{array}\\\\ \\text{One balance is wrong. What is the}\\\\ \\text{correct closing balance?}",
       "options": [
         "\\$82.50",
         "\\$118.50",
@@ -1738,7 +1738,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A statement shows: phone bill debit 35.00, balance 48.20; wages credit missing, balance 120.00; canteen debit 6.40, balance 113.60. How much were the wages?",
-      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$35.00&&\\$48.20\\\\ \\text{Wages}&&\\textbf{?}&\\$120.00\\\\ \\text{Canteen}&\\$6.40&&\\$113.60\\end{array}\\\\ \\text{How much were the wages?}",
+      "latex": "\\begin{array}{lrrr}\\text{Details}&\\text{Debit}&\\text{Credit}&\\text{Balance}\\\\ \\hline \\text{Phone bill}&\\$35&&\\$48.20\\\\ \\text{Wages}&&\\textbf{?}&\\$120\\\\ \\text{Canteen}&\\$6.40&&\\$113.60\\end{array}\\\\ \\text{How much were the wages?}",
       "options": [
         "\\$168.20",
         "\\$120.00",
