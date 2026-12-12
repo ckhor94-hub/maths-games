@@ -1,0 +1,1910 @@
+{
+  "slug": "adding-subtracting-integers-year7",
+  "title": "Adding and Subtracting Integers",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "int7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −3 + 5.",
+      "latex": "\\text{Work out }-3+5\\text{.}",
+      "options": [
+        "-8",
+        "8",
+        "2",
+        "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Start at −3 and move 5 to the right: −3 + 5 = 2.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "int7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the smallest: −7, −2, 0, 4?",
+      "latex": "\\text{Which number is the smallest?}\\\\ -7,\\ -2,\\ 0,\\ 4",
+      "options": [
+        "-7",
+        "-2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "−7 is furthest to the left on the number line, so it is the smallest.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "int7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 4 − 9.",
+      "latex": "\\text{Work out }4-9\\text{.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Start at 4 and move 9 to the left: 4 − 9 = −5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "int7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −6 + 2.",
+      "latex": "\\text{Work out }-6+2\\text{.}",
+      "options": [
+        "-8",
+        "4",
+        "8",
+        "-4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Start at −6 and move 2 to the right: −6 + 2 = −4.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "int7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol goes in the box: −5 [box] −3?",
+      "latex": "\\text{Which symbol makes this true?}\\\\ -5\\ \\square\\ -3",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "\\text{cannot tell}"
+      ],
+      "correctIndex": 1,
+      "explanation": "−5 is to the left of −3 on the number line, so −5 < −3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −2 − 5.",
+      "latex": "\\text{Work out }-2-5\\text{.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Start at −2 and move 5 more to the left: −2 − 5 = −7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a number line, start at −4 and move 6 to the right. Where do you finish?",
+      "latex": "\\text{On a number line, start at }-4\\\\ \\text{and move 6 to the right.}\\\\ \\text{Where do you finish?}",
+      "options": [
+        "-10",
+        "2",
+        "10",
+        "-2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moving right means adding: −4 + 6 = 2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order from smallest to largest: 3, −1, −6, 0.",
+      "latex": "\\text{Order from smallest to largest:}\\\\ 3,\\ -1,\\ -6,\\ 0",
+      "options": [
+        "3,\\ 0,\\ -1,\\ -6",
+        "0,\\ -1,\\ 3,\\ -6",
+        "-1,\\ -6,\\ 0,\\ 3",
+        "-6,\\ -1,\\ 0,\\ 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "On a number line the order is −6, −1, 0, 3. The negative number furthest from zero is the smallest.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −8 + 8.",
+      "latex": "\\text{Work out }-8+8\\text{.}",
+      "acceptedAnswers": [
+        "0"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−8 and 8 are opposites, so −8 + 8 = 0.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "int7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The temperature is −3 °C. It rises by 7 °C. What is the new temperature?",
+      "latex": "\\text{The temperature is }-3^\\circ\\text{C.}\\\\ \\text{It rises by }7^\\circ\\text{C.}\\\\ \\text{What is the new temperature?}",
+      "options": [
+        "4^\\circ\\text{C}",
+        "-10^\\circ\\text{C}",
+        "10^\\circ\\text{C}",
+        "-4^\\circ\\text{C}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A rise means add: −3 + 7 = 4, so it is 4 °C.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 5 less than 2?",
+      "latex": "\\text{Which number is 5 less than 2?}",
+      "options": [
+        "7",
+        "3",
+        "-3",
+        "-7"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 less than 2 means 2 − 5 = −3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −1 − 9.",
+      "latex": "\\text{Work out }-1-9\\text{.}",
+      "acceptedAnswers": [
+        "-10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Start at −1 and move 9 to the left: −1 − 9 = −10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the greatest: −12, −4, −9, −20?",
+      "latex": "\\text{Which number is the greatest?}\\\\ -12,\\ -4,\\ -9,\\ -20",
+      "options": [
+        "-12",
+        "-9",
+        "-20",
+        "-4"
+      ],
+      "correctIndex": 3,
+      "explanation": "−4 is closest to zero, so it is furthest right on the number line and greatest.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −10 + 4.",
+      "latex": "\\text{Work out }-10+4\\text{.}",
+      "options": [
+        "-14",
+        "-6",
+        "14",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Start at −10 and move 4 to the right: −10 + 4 = −6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "On a number line, start at 3 and move 8 to the left. Where do you finish?",
+      "latex": "\\text{On a number line, start at }3\\\\ \\text{and move 8 to the left.}\\\\ \\text{Where do you finish?}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Moving left means subtracting: 3 − 8 = −5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "-8>-3",
+        "-2<-5",
+        "-1>-4",
+        "0<-6"
+      ],
+      "correctIndex": 2,
+      "explanation": "−1 is to the right of −4 on the number line, so −1 > −4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 5 − 12.",
+      "latex": "\\text{Work out }5-12\\text{.}",
+      "options": [
+        "-7",
+        "7",
+        "-17",
+        "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Start at 5 and move 12 to the left: 5 − 12 = −7.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −6 + 10.",
+      "latex": "\\text{Work out }-6+10\\text{.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Start at −6 and move 10 to the right: −6 + 10 = 4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 6 am the temperature is −4 °C. By noon it has risen 9 °C. What is the temperature at noon?",
+      "latex": "\\text{At 6 am the temperature is }-4^\\circ\\text{C.}\\\\ \\text{By noon it has risen }9^\\circ\\text{C.}\\\\ \\text{What is the temperature at noon?}",
+      "options": [
+        "-13^\\circ\\text{C}",
+        "5^\\circ\\text{C}",
+        "13^\\circ\\text{C}",
+        "-5^\\circ\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "−4 + 9 = 5, so it is 5 °C at noon.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ground floor is 0 and floors below ground are negative. A lift on floor 3 goes down 5 floors. Which floor is it on?",
+      "latex": "\\text{Ground floor is 0. Floors below}\\\\ \\text{ground are negative. A lift on floor}\\\\ \\text{3 goes down 5 floors.}\\\\ \\text{Which floor is it on now?}",
+      "options": [
+        "8",
+        "2",
+        "-8",
+        "-2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Going down means subtract: 3 − 5 = −2, which is 2 floors below ground.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In golf, 2 under par is written −2. A golfer scores −2 on day 1 and −3 on day 2. What is the total score?",
+      "latex": "\\text{In golf, 2 under par is written }-2\\text{.}\\\\ \\text{A golfer scores }-2\\text{ on day 1 and}\\\\ -3\\text{ on day 2. What is the total score?}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−2 + (−3) = −5, which is 5 under par.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An account has 15 dollars in it. A payment of 22 dollars is made. What is the new balance?",
+      "latex": "\\text{An account has }\\$15\\text{ in it.}\\\\ \\text{A payment of }\\$22\\text{ is made.}\\\\ \\text{What is the new balance?}",
+      "options": [
+        "-\\$7",
+        "\\$7",
+        "\\$37",
+        "-\\$37"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 − 22 = −7, so the account is 7 dollars overdrawn.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −8 + (−4).",
+      "latex": "\\text{Work out }-8+(-4)\\text{.}",
+      "options": [
+        "-4",
+        "4",
+        "-12",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adding a negative moves left: −8 + (−4) = −8 − 4 = −12.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A freezer is at −18 °C. The power goes off and it warms by 11 °C. What is the temperature now? Type the number only.",
+      "latex": "\\text{A freezer is at }-18^\\circ\\text{C. The power goes}\\\\ \\text{off and it warms by }11^\\circ\\text{C.}\\\\ \\text{What is the temperature now?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-7",
+        "-7°c",
+        "-7°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−18 + 11 = −7, so the freezer is at −7 °C.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A diver is at −12 m, below sea level. The diver rises 5 m. What is the diver's new position?",
+      "latex": "\\text{A diver is at }-12\\text{ m (below sea level).}\\\\ \\text{The diver rises 5 m.}\\\\ \\text{What is the diver's new position?}",
+      "options": [
+        "-7\\text{ m}",
+        "-17\\text{ m}",
+        "7\\text{ m}",
+        "17\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rising means add: −12 + 5 = −7, so the diver is at −7 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order from largest to smallest: −15, 8, −3, 0, −21.",
+      "latex": "\\text{Order from largest to smallest:}\\\\ -15,\\ 8,\\ -3,\\ 0,\\ -21",
+      "options": [
+        "-21,\\ -15,\\ -3,\\ 0,\\ 8",
+        "-21,\\ -15,\\ 8,\\ -3,\\ 0",
+        "8,\\ 0,\\ -3,\\ -15,\\ -21",
+        "8,\\ 0,\\ -21,\\ -15,\\ -3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Largest is furthest right: 8, 0, −3, −15, −21. Of the negatives, −3 is closest to zero, so it is largest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car park lift goes from level −3 up to level 4. How many levels does it go up?",
+      "latex": "\\text{A car park lift goes from level }-3\\\\ \\text{up to level 4.}\\\\ \\text{How many levels does it go up?}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Count up: −3 to 0 is 3 levels and 0 to 4 is 4 levels, so 7 levels.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −5 − 7.",
+      "latex": "\\text{Work out }-5-7\\text{.}",
+      "options": [
+        "2",
+        "-2",
+        "12",
+        "-12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Start at −5 and move 7 more to the left: −5 − 7 = −12.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At midnight it is −6 °C. By 3 am the temperature has fallen another 4 °C. What is the temperature at 3 am?",
+      "latex": "\\text{At midnight it is }-6^\\circ\\text{C. By 3 am the}\\\\ \\text{temperature has fallen another }4^\\circ\\text{C.}\\\\ \\text{What is the temperature at 3 am?}",
+      "options": [
+        "-2^\\circ\\text{C}",
+        "-10^\\circ\\text{C}",
+        "2^\\circ\\text{C}",
+        "10^\\circ\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A fall means subtract: −6 − 4 = −10, so it is −10 °C.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bank balance is −20 dollars, owing 20 dollars. Then 45 dollars is deposited. What is the new balance in dollars?",
+      "latex": "\\text{A bank balance is }-\\$20\\text{ (owing }\\$20\\text{).}\\\\ \\text{Then }\\$45\\text{ is deposited.}\\\\ \\text{What is the new balance in dollars?}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−20 + 45 = 25, so the balance is 25 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Amir is 4 under par (−4) after 9 holes, then goes 6 over par (+6) on the back nine. What is Amir's final score?",
+      "latex": "\\text{Amir is 4 under par }(-4)\\text{ after 9 holes,}\\\\ \\text{then goes 6 over par }(+6)\\text{ on the}\\\\ \\text{back nine. What is Amir's final score?}",
+      "options": [
+        "-10",
+        "10",
+        "2",
+        "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "−4 + 6 = 2, so Amir finishes 2 over par.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 8 more than −13?",
+      "latex": "\\text{Which number is 8 more than }-13\\text{?}",
+      "options": [
+        "-5",
+        "-21",
+        "5",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 more than −13 is −13 + 8 = −5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −15 + 9.",
+      "latex": "\\text{Work out }-15+9\\text{.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Start at −15 and move 9 to the right: −15 + 9 = −6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a number line, how many units apart are −3 and 5?",
+      "latex": "\\text{On a number line, how many units}\\\\ \\text{apart are }-3\\text{ and }5\\text{?}",
+      "options": [
+        "2",
+        "8",
+        "-8",
+        "-2"
+      ],
+      "correctIndex": 1,
+      "explanation": "From −3 to 0 is 3 units and from 0 to 5 is 5 units, so they are 8 units apart.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is equal to −3?",
+      "latex": "\\text{Which of these is equal to }-3\\text{?}",
+      "options": [
+        "5-2",
+        "-5-2",
+        "-1-4",
+        "-5+2"
+      ],
+      "correctIndex": 3,
+      "explanation": "−5 + 2 = −3. The others give 3, −7 and −5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The temperature changes from −7 °C to 2 °C. How many degrees did it rise? Type the number only.",
+      "latex": "\\text{The temperature changes from }-7^\\circ\\text{C}\\\\ \\text{to }2^\\circ\\text{C. How many degrees did it rise?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "9",
+        "9°c",
+        "9°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−7 to 0 is 7 degrees and 0 to 2 is 2 degrees, so it rose 9 degrees.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Overnight minimums: Perth 8 °C, Thredbo −6 °C, Hobart −3 °C, Canberra −1 °C. Which place was coldest?",
+      "latex": "\\text{Overnight minimums:}\\\\ \\begin{array}{l|r} \\text{Perth} & 8^\\circ\\text{C}\\\\ \\text{Thredbo} & -6^\\circ\\text{C}\\\\ \\text{Hobart} & -3^\\circ\\text{C}\\\\ \\text{Canberra} & -1^\\circ\\text{C} \\end{array}\\\\ \\text{Which place was coldest?}",
+      "options": [
+        "\\text{Canberra}",
+        "\\text{Perth}",
+        "\\text{Hobart}",
+        "\\text{Thredbo}"
+      ],
+      "correctIndex": 3,
+      "explanation": "−6 is the lowest temperature, so Thredbo was coldest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The canteen account starts the day at −30 dollars. Sales add 85 dollars. What is the balance at the end?",
+      "latex": "\\text{The canteen account starts the day}\\\\ \\text{at }-\\$30\\text{. Sales add }\\$85\\text{.}\\\\ \\text{What is the balance at the end?}",
+      "options": [
+        "-\\$55",
+        "\\$55",
+        "\\$115",
+        "-\\$115"
+      ],
+      "correctIndex": 1,
+      "explanation": "−30 + 85 = 55, so the balance is 55 dollars.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Kai has 12 dollars and buys shoes for 40 dollars using an overdraft. What is Kai's balance in dollars?",
+      "latex": "\\text{Kai has }\\$12\\text{ and buys shoes for }\\$40\\\\ \\text{using an overdraft.}\\\\ \\text{What is Kai's balance in dollars?}",
+      "acceptedAnswers": [
+        "-28"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 − 40 = −28, so Kai owes 28 dollars.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In golf, the lowest score wins. Mia −3, Leo 2, Priya −5, Sam 0. Who wins?",
+      "latex": "\\text{In golf, the lowest score wins.}\\\\ \\text{Mia }-3,\\ \\text{Leo }2,\\ \\text{Priya }-5,\\ \\text{Sam }0\\\\ \\text{Who wins?}",
+      "options": [
+        "\\text{Sam}",
+        "\\text{Mia}",
+        "\\text{Priya}",
+        "\\text{Leo}"
+      ],
+      "correctIndex": 2,
+      "explanation": "−5 is the lowest score (furthest left on the number line), so Priya wins.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 5 am on Mt Kosciuszko it is −8 °C. It warms by 3 °C each hour for 4 hours. What is the temperature then?",
+      "latex": "\\text{At 5 am on Mt Kosciuszko it is }-8^\\circ\\text{C.}\\\\ \\text{It warms by }3^\\circ\\text{C each hour for 4 hours.}\\\\ \\text{What is the temperature then?}",
+      "options": [
+        "4^\\circ\\text{C}",
+        "-20^\\circ\\text{C}",
+        "-5^\\circ\\text{C}",
+        "-4^\\circ\\text{C}"
+      ],
+      "correctIndex": 0,
+      "explanation": "It warms 3 × 4 = 12 degrees in total. −8 + 12 = 4, so it is 4 °C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A submarine is at −150 m. It rises 60 m. What is its new position? Type the number only.",
+      "latex": "\\text{A submarine is at }-150\\text{ m. It rises 60 m.}\\\\ \\text{What is its new position?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-90",
+        "-90m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−150 + 60 = −90, so the submarine is at −90 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At half-time the Dockers trail by 9 points, a margin of −9. In the second half they outscore their opponents by 14 points. What is the final margin?",
+      "latex": "\\text{At half-time the Dockers trail by 9}\\\\ \\text{points, a margin of }-9\\text{. In the second}\\\\ \\text{half they outscore their opponents}\\\\ \\text{by 14 points. What is the final margin?}",
+      "options": [
+        "-23",
+        "23",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 2,
+      "explanation": "−9 + 14 = 5, so the Dockers win by 5 points.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Overnight lows: −4, 3, −11, 0, −2. Order them. Which one is in the middle?",
+      "latex": "\\text{Overnight lows: }-4,\\ 3,\\ -11,\\ 0,\\ -2\\\\ \\text{Order them. Which one is in the middle?}",
+      "options": [
+        "-2",
+        "-11",
+        "3",
+        "-4"
+      ],
+      "correctIndex": 0,
+      "explanation": "In order: −11, −4, −2, 0, 3. The middle value is −2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A hotel lift goes from floor 9 down to car park level −4. How many floors does it travel?",
+      "latex": "\\text{A hotel lift goes from floor 9 down to}\\\\ \\text{car park level }-4\\text{.}\\\\ \\text{How many floors does it travel?}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 floors down to 0, then 4 more down to −4: 9 + 4 = 13 floors.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Casey Station in Antarctica is −23 °C. Perth is 41 °C warmer. What is the temperature in Perth?",
+      "latex": "\\text{Casey Station in Antarctica is }-23^\\circ\\text{C.}\\\\ \\text{Perth is }41^\\circ\\text{C warmer.}\\\\ \\text{What is the temperature in Perth?}",
+      "options": [
+        "-64^\\circ\\text{C}",
+        "18^\\circ\\text{C}",
+        "64^\\circ\\text{C}",
+        "-18^\\circ\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Warmer means add: −23 + 41 = 18, so Perth is 18 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which change takes the temperature from −6 °C to −1 °C?",
+      "latex": "\\text{Which change takes the temperature}\\\\ \\text{from }-6^\\circ\\text{C to }-1^\\circ\\text{C?}",
+      "options": [
+        "\\text{a fall of }5^\\circ\\text{C}",
+        "\\text{a rise of }7^\\circ\\text{C}",
+        "\\text{a fall of }7^\\circ\\text{C}",
+        "\\text{a rise of }5^\\circ\\text{C}"
+      ],
+      "correctIndex": 3,
+      "explanation": "−1 is 5 to the right of −6 on the number line, so it is a rise of 5 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ella owes a friend 18 dollars, a balance of −18 dollars. Ella pays back 11 dollars. What is Ella's balance now in dollars?",
+      "latex": "\\text{Ella owes a friend }\\$18\\text{ (balance }-\\$18\\text{).}\\\\ \\text{Ella pays back }\\$11\\text{.}\\\\ \\text{What is Ella's balance now in dollars?}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−18 + 11 = −7, so Ella still owes 7 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which integer is exactly halfway between −6 and 2 on a number line?",
+      "latex": "\\text{Which integer is exactly halfway}\\\\ \\text{between }-6\\text{ and }2\\text{ on a number line?}",
+      "options": [
+        "-2",
+        "-4",
+        "4",
+        "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "−6 and 2 are 8 units apart. Half of 8 is 4, and −6 + 4 = −2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In golf, −2 means 2 under par. A golfer is on −2 after the front nine and finishes the round on +1. What was the score for the back nine?",
+      "latex": "\\text{In golf, }-2\\text{ means 2 under par. A golfer}\\\\ \\text{is on }-2\\text{ after the front nine and}\\\\ \\text{finishes the round on }+1\\text{. What was the}\\\\ \\text{score for the back nine?}",
+      "options": [
+        "-3",
+        "-1",
+        "1",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "From −2 up to +1 is a change of 3, so the back nine score was +3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "It is −4 °C at the top of a mountain and 9 °C at the bottom. How many degrees warmer is the bottom? Type the number only.",
+      "latex": "\\text{It is }-4^\\circ\\text{C at the top of a mountain}\\\\ \\text{and }9^\\circ\\text{C at the bottom. How many}\\\\ \\text{degrees warmer is the bottom?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "13",
+        "13°c",
+        "13°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From −4 to 0 is 4 degrees, then 0 to 9 is 9 degrees: 13 degrees warmer.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bank balance is −35 dollars. How much must be deposited to make the balance 50 dollars?",
+      "latex": "\\text{A bank balance is }-\\$35\\text{. How much must}\\\\ \\text{be deposited to make the balance }\\$50\\text{?}",
+      "options": [
+        "\\$15",
+        "\\$85",
+        "\\$50",
+        "\\$35"
+      ],
+      "correctIndex": 1,
+      "explanation": "35 dollars clears the debt, then 50 more: 35 + 50 = 85 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lake Eyre is 15 m below sea level. Mt Meharry in WA is 1249 m above sea level. How many metres higher is Mt Meharry than Lake Eyre?",
+      "latex": "\\text{Lake Eyre is 15 m below sea level.}\\\\ \\text{Mt Meharry in WA is 1249 m above}\\\\ \\text{sea level. How many metres higher}\\\\ \\text{is Mt Meharry than Lake Eyre?}",
+      "options": [
+        "1234\\text{ m}",
+        "1249\\text{ m}",
+        "1264\\text{ m}",
+        "15\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "1249 − (−15) = 1249 + 15 = 1264 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lift starts on floor 5. It goes down 8 floors, then up 2 floors. Which floor is it on now?",
+      "latex": "\\text{A lift starts on floor 5. It goes down}\\\\ \\text{8 floors, then up 2 floors.}\\\\ \\text{Which floor is it on now?}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 − 8 = −3, then −3 + 2 = −1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 5 − (−3).",
+      "latex": "\\text{Work out }5-(-3)\\text{.}",
+      "options": [
+        "8",
+        "2",
+        "-8",
+        "-2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtracting a negative is the same as adding: 5 − (−3) = 5 + 3 = 8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −4 + 7 − 6.",
+      "latex": "\\text{Work out }-4+7-6\\text{.}",
+      "options": [
+        "-17",
+        "5",
+        "-3",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Work left to right: −4 + 7 = 3, then 3 − 6 = −3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −2 + (−6).",
+      "latex": "\\text{Work out }-2+(-6)\\text{.}",
+      "acceptedAnswers": [
+        "-8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Adding a negative moves left: −2 + (−6) = −2 − 6 = −8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −7 − (−2).",
+      "latex": "\\text{Work out }-7-(-2)\\text{.}",
+      "options": [
+        "-9",
+        "-5",
+        "5",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "−7 − (−2) = −7 + 2 = −5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the largest value?",
+      "latex": "\\text{Which has the largest value?}",
+      "options": [
+        "3-8",
+        "-6+5",
+        "-1-1",
+        "-2-(-4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "−2 − (−4) = −2 + 4 = 2. The others are −5, −1 and −2, so 2 is largest.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 8 − (−6).",
+      "latex": "\\text{Work out }8-(-6)\\text{.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 − (−6) = 8 + 6 = 14.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing number: −4 + [box] = 3.",
+      "latex": "\\text{Find the missing number:}\\\\ -4+\\square=3",
+      "options": [
+        "-7",
+        "-1",
+        "1",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "From −4 up to 3 is 7 steps, and −4 + 7 = 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −9 − (−9).",
+      "latex": "\\text{Work out }-9-(-9)\\text{.}",
+      "options": [
+        "-18",
+        "0",
+        "18",
+        "-9"
+      ],
+      "correctIndex": 1,
+      "explanation": "−9 − (−9) = −9 + 9 = 0.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 3 − 5 − 4.",
+      "latex": "\\text{Work out }3-5-4\\text{.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 − 5 = −2, then −2 − 4 = −6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the same value as 6 − (−2)?",
+      "latex": "\\text{Which has the same value as }6-(-2)\\text{?}",
+      "options": [
+        "6-2",
+        "-6+2",
+        "6+2",
+        "-6-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting −2 is the same as adding 2, so 6 − (−2) = 6 + 2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −1 − 2 − 3 + 4.",
+      "latex": "\\text{Work out }-1-2-3+4\\text{.}",
+      "options": [
+        "-2",
+        "2",
+        "-10",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "−1 − 2 − 3 = −6, then −6 + 4 = −2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −10 − (−4).",
+      "latex": "\\text{Work out }-10-(-4)\\text{.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−10 − (−4) = −10 + 4 = −6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing number: [box] − 5 = −2.",
+      "latex": "\\text{Find the missing number:}\\\\ \\square-5=-2",
+      "options": [
+        "-7",
+        "3",
+        "7",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Undo subtracting 5 by adding 5: −2 + 5 = 3. Check: 3 − 5 = −2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −12 + (−3) − (−5).",
+      "latex": "\\text{Work out }-12+(-3)-(-5)\\text{.}",
+      "options": [
+        "-20",
+        "-4",
+        "-10",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "−12 + (−3) = −15, then −15 − (−5) = −15 + 5 = −10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0 − (−7).",
+      "latex": "\\text{Work out }0-(-7)\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0 − (−7) = 0 + 7 = 7.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "int7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol goes in the box: −6 − (−2) [box] −6 + 2?",
+      "latex": "\\text{Which symbol makes this true?}\\\\ -6-(-2)\\ \\square\\ -6+2",
+      "options": [
+        "=",
+        "<",
+        ">",
+        "\\text{cannot tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "−6 − (−2) = −6 + 2 = −4, so both sides are equal.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 15 + (−20) + 5.",
+      "latex": "\\text{Work out }15+(-20)+5\\text{.}",
+      "options": [
+        "-10",
+        "40",
+        "-30",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "15 + (−20) = −5, then −5 + 5 = 0.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −5 + 9 − (−3).",
+      "latex": "\\text{Work out }-5+9-(-3)\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−5 + 9 = 4, then 4 − (−3) = 4 + 3 = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the difference between −7 °C and 5 °C?",
+      "latex": "\\text{What is the difference between}\\\\ -7^\\circ\\text{C and }5^\\circ\\text{C?}",
+      "options": [
+        "-2^\\circ\\text{C}",
+        "2^\\circ\\text{C}",
+        "12^\\circ\\text{C}",
+        "-12^\\circ\\text{C}"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 − (−7) = 5 + 7 = 12, so they are 12 degrees apart.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An account starts at 40 dollars. Then: withdraw 65 dollars, deposit 30 dollars, withdraw 20 dollars. What is the balance?",
+      "latex": "\\text{An account starts at }\\$40\\text{. Then:}\\\\ \\text{withdraw }\\$65\\text{, deposit }\\$30\\text{,}\\\\ \\text{withdraw }\\$20\\text{. What is the balance?}",
+      "options": [
+        "\\$15",
+        "-\\$75",
+        "-\\$45",
+        "-\\$15"
+      ],
+      "correctIndex": 3,
+      "explanation": "40 − 65 = −25, −25 + 30 = 5, 5 − 20 = −15. The balance is −15 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Overnight the temperature fell from 3 °C to −8 °C. How many degrees did it fall? Type the number only.",
+      "latex": "\\text{Overnight the temperature fell from}\\\\ 3^\\circ\\text{C to }-8^\\circ\\text{C. How many degrees}\\\\ \\text{did it fall? Type the number only.}",
+      "acceptedAnswers": [
+        "11",
+        "11°c",
+        "11°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 down to 0 is 3 degrees, then 0 down to −8 is 8 degrees: 11 degrees.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Use the commutative and associative laws to work out −17 + 46 + 17.",
+      "latex": "\\text{Use the commutative and associative}\\\\ \\text{laws to work out }-17+46+17\\text{.}",
+      "options": [
+        "12",
+        "46",
+        "-80",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "Regroup: (−17 + 17) + 46 = 0 + 46 = 46.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A golfer's scores for four rounds are −3, +2, −4 and +1. What is the total?",
+      "latex": "\\text{A golfer's scores for four rounds}\\\\ \\text{are }-3,\\ +2,\\ -4\\text{ and }+1\\text{.}\\\\ \\text{What is the total score?}",
+      "options": [
+        "-4",
+        "4",
+        "-10",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negatives: −3 + (−4) = −7. Positives: 2 + 1 = 3. Total: −7 + 3 = −4.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A mine lift is at −40 m. It goes down 25 m, then up 52 m. What is its new position? Type the number only.",
+      "latex": "\\text{A mine lift is at }-40\\text{ m. It goes down}\\\\ 25\\text{ m, then up }52\\text{ m. What is its new}\\\\ \\text{position? Type the number only.}",
+      "acceptedAnswers": [
+        "-13",
+        "-13m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−40 − 25 = −65, then −65 + 52 = −13, so it is at −13 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is always true for any integers a and b?",
+      "latex": "\\text{Which is always true for any}\\\\ \\text{integers }a\\text{ and }b\\text{?}",
+      "options": [
+        "a+b=b+a",
+        "a-b=b-a",
+        "a-b<a",
+        "a+b>a"
+      ],
+      "correctIndex": 0,
+      "explanation": "Addition is commutative, so a + b = b + a always. The others fail, e.g. a = 2, b = −3 gives 2 − (−3) = 5, which is not less than 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Temperatures in °C: −9, 4, −2, 7, −5. What is the difference between the highest and lowest temperature?",
+      "latex": "\\text{Temperatures (}^\\circ\\text{C): }-9,\\ 4,\\ -2,\\ 7,\\ -5\\\\ \\text{What is the difference between the}\\\\ \\text{highest and lowest temperature?}",
+      "options": [
+        "-2",
+        "16",
+        "13",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Highest 7, lowest −9. 7 − (−9) = 7 + 9 = 16.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing number: [box] − (−6) = 2.",
+      "latex": "\\text{Find the missing number:}\\\\ \\square-(-6)=2",
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtracting −6 is adding 6, so the missing number + 6 = 2. It is 2 − 6 = −4.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A balance is −28 dollars. After a deposit, the balance is 15 dollars. How much was deposited?",
+      "latex": "\\text{A balance is }-\\$28\\text{. After a deposit,}\\\\ \\text{the balance is }\\$15\\text{.}\\\\ \\text{How much was deposited?}",
+      "options": [
+        "\\$13",
+        "\\$28",
+        "\\$15",
+        "\\$43"
+      ],
+      "correctIndex": 3,
+      "explanation": "28 dollars brings it to 0, then 15 more: 28 + 15 = 43 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The temperature rises from −12 °C to −5 °C. Which calculation gives the size of the rise?",
+      "latex": "\\text{The temperature rises from }-12^\\circ\\text{C}\\\\ \\text{to }-5^\\circ\\text{C. Which calculation gives}\\\\ \\text{the size of the rise?}",
+      "options": [
+        "-12-(-5)",
+        "-5+(-12)",
+        "-5-(-12)",
+        "12+5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rise = final − start = −5 − (−12) = −5 + 12 = 7 degrees.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −6 + 14 − 9 + (−3).",
+      "latex": "\\text{Work out }-6+14-9+(-3)\\text{.}",
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−6 + 14 = 8, 8 − 9 = −1, −1 + (−3) = −4.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cleaner starts on floor 7, goes down 9 floors, up 4 floors, then down 5 floors. Which floor is the cleaner on now?",
+      "latex": "\\text{A cleaner starts on floor 7, goes}\\\\ \\text{down 9 floors, up 4 floors, then}\\\\ \\text{down 5 floors.}\\\\ \\text{Which floor is the cleaner on now?}",
+      "options": [
+        "25",
+        "-11",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "7 − 9 = −2, −2 + 4 = 2, 2 − 5 = −3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of temperatures are exactly 9 °C apart?",
+      "latex": "\\text{Which pair of temperatures are}\\\\ \\text{exactly }9^\\circ\\text{C apart?}",
+      "options": [
+        "-2\\text{ and }11",
+        "-13\\text{ and }4",
+        "-4\\text{ and }5",
+        "-1\\text{ and }10"
+      ],
+      "correctIndex": 2,
+      "explanation": "From −4 to 0 is 4 and from 0 to 5 is 5, so they are 9 apart. The others are 13, 17 and 11 apart.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Nadia's balance is −14 dollars. A 6 dollar fee is charged, then 50 dollars is deposited. What is the balance now in dollars?",
+      "latex": "\\text{Nadia's balance is }-\\$14\\text{. A }\\$6\\text{ fee is}\\\\ \\text{charged, then }\\$50\\text{ is deposited.}\\\\ \\text{What is the balance now in dollars?}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−14 − 6 = −20, then −20 + 50 = 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −8 − (−3) + 6 − (−4).",
+      "latex": "\\text{Work out }-8-(-3)+6-(-4)\\text{.}",
+      "options": [
+        "5",
+        "-9",
+        "-3",
+        "-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "−8 + 3 + 6 + 4 = 5. Each subtract-a-negative becomes an add.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A seagull is 30 m above sea level. A diver is 18 m below sea level. How many metres apart are they vertically?",
+      "latex": "\\text{A seagull is 30 m above sea level. A}\\\\ \\text{diver is 18 m below sea level. How}\\\\ \\text{many metres apart are they vertically?}",
+      "options": [
+        "12",
+        "48",
+        "-48",
+        "-12"
+      ],
+      "correctIndex": 1,
+      "explanation": "30 − (−18) = 30 + 18 = 48 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing number: −15 + [box] = −6.",
+      "latex": "\\text{Find the missing number:}\\\\ -15+\\square=-6",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From −15 up to −6 is 9 steps. Check: −15 + 9 = −6.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "int7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 6 am it was −5 °C. It rose 13 °C by 2 pm, then fell 10 °C by 10 pm. By midnight it fell another 3 °C. What was the temperature at midnight?",
+      "latex": "\\text{At 6 am it was }-5^\\circ\\text{C. It rose }13^\\circ\\text{C by}\\\\ \\text{2 pm, then fell }10^\\circ\\text{C by 10 pm. By}\\\\ \\text{midnight it fell another }3^\\circ\\text{C. What was}\\\\ \\text{the temperature at midnight?}",
+      "options": [
+        "15^\\circ\\text{C}",
+        "-5^\\circ\\text{C}",
+        "5^\\circ\\text{C}",
+        "-2^\\circ\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "−5 + 13 = 8, 8 − 10 = −2, −2 − 3 = −5. It was −5 °C.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a is a negative integer and b is a positive integer. Which is always negative?",
+      "latex": "a\\text{ is a negative integer and }b\\text{ is a}\\\\ \\text{positive integer. Which is always}\\\\ \\text{negative?}",
+      "options": [
+        "a-b",
+        "a+b",
+        "b-a",
+        "a+10"
+      ],
+      "correctIndex": 0,
+      "explanation": "a is already below zero, and subtracting a positive b moves further left, so a − b is always negative.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "After a drop of 14 °C, the temperature was −9 °C. What was it before the drop? Type the number only.",
+      "latex": "\\text{After a drop of }14^\\circ\\text{C, the temperature}\\\\ \\text{was }-9^\\circ\\text{C. What was it before the}\\\\ \\text{drop? Type the number only.}",
+      "acceptedAnswers": [
+        "5",
+        "5°c",
+        "5°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo the drop by adding 14: −9 + 14 = 5. Check: 5 − 14 = −9.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bank statement: opening balance −25 dollars, deposit 80, withdrawal 47, deposit 15, withdrawal 30. What is the closing balance?",
+      "latex": "\\text{Bank statement:}\\\\ \\begin{array}{l|r} \\text{Opening balance} & -\\$25\\\\ \\text{Deposit} & \\$80\\\\ \\text{Withdrawal} & \\$47\\\\ \\text{Deposit} & \\$15\\\\ \\text{Withdrawal} & \\$30 \\end{array}\\\\ \\text{What is the closing balance?}",
+      "options": [
+        "\\$7",
+        "\\$43",
+        "-\\$7",
+        "-\\$22"
+      ],
+      "correctIndex": 2,
+      "explanation": "−25 + 80 = 55, 55 − 47 = 8, 8 + 15 = 23, 23 − 30 = −7. Closing balance is −7 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the same value as −9 − 4 + 9?",
+      "latex": "\\text{Which has the same value as }-9-4+9\\text{?}",
+      "options": [
+        "-9-(4+9)",
+        "9-4+9",
+        "-9+4+9",
+        "-9+9-4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The terms can be reordered with their signs: −9 − 4 + 9 = −9 + 9 − 4 = −4.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing number: [box] − 8 + (−3) = −6.",
+      "latex": "\\text{Find the missing number:}\\\\ \\square-8+(-3)=-6",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work backwards: −6 + 3 = −3, then −3 + 8 = 5. Check: 5 − 8 + (−3) = −6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Par for a golf course is 72. Kim scores 69, 74 and 71 in three rounds. What is the total score compared with par?",
+      "latex": "\\text{Par for a golf course is 72. Kim scores}\\\\ 69,\\ 74\\text{ and }71\\text{ in three rounds. What is}\\\\ \\text{the total score compared with par?}",
+      "options": [
+        "2",
+        "-6",
+        "-2",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each round: −3, +2, −1. Total: −3 + 2 − 1 = −2, which is 2 under par.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two integers have a sum of −3 and a difference of 11. What are they?",
+      "latex": "\\text{Two integers have a sum of }-3\\text{ and a}\\\\ \\text{difference of 11. What are they?}",
+      "options": [
+        "-4\\text{ and }7",
+        "8\\text{ and }-11",
+        "-7\\text{ and }-4",
+        "4\\text{ and }-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 + (−7) = −3 and 4 − (−7) = 11, so the integers are 4 and −7.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "int7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lift goes down 6 floors, up 4 floors, then down 7 floors to floor −5. Which floor did it start on?",
+      "latex": "\\text{A lift goes down 6 floors, up 4 floors,}\\\\ \\text{then down 7 floors to floor }-5\\text{.}\\\\ \\text{Which floor did it start on?}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work backwards: −5 + 7 = 2, 2 − 4 = −2, −2 + 6 = 4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam says subtracting always gives a smaller answer. Which calculation shows that Sam is wrong?",
+      "latex": "\\text{Sam says subtracting always gives a}\\\\ \\text{smaller answer. Which calculation}\\\\ \\text{shows that Sam is wrong?}",
+      "options": [
+        "6-(-2)=8",
+        "6-2=4",
+        "-6-2=-8",
+        "0-6=-6"
+      ],
+      "correctIndex": 0,
+      "explanation": "6 − (−2) = 8, and 8 is bigger than 6. Subtracting a negative makes the answer larger.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A freezer at −25 °C warms by 4 °C each hour. After how many whole hours is it first warmer than −16 °C?",
+      "latex": "\\text{A freezer at }-25^\\circ\\text{C warms by }4^\\circ\\text{C each}\\\\ \\text{hour. After how many whole hours is it}\\\\ \\text{first warmer than }-16^\\circ\\text{C?}",
+      "options": [
+        "2\\text{ hours}",
+        "3\\text{ hours}",
+        "9\\text{ hours}",
+        "4\\text{ hours}"
+      ],
+      "correctIndex": 1,
+      "explanation": "After 2 hours: −25 + 8 = −17, not warmer yet. After 3 hours: −25 + 12 = −13, which is warmer than −16.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "int7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing number: [box] + (−9) − (−4) = 1.",
+      "latex": "\\text{Find the missing number:}\\\\ \\square+(-9)-(-4)=1",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Adding −9 then subtracting −4 is −9 + 4 = −5 overall. So the missing number − 5 = 1, giving 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Use the commutative and associative laws to work out −38 + 27 + 38 − 27 + 9.",
+      "latex": "\\text{Use the commutative and associative}\\\\ \\text{laws to work out:}\\\\ -38+27+38-27+9",
+      "options": [
+        "9",
+        "-9",
+        "63",
+        "-67"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pair opposites: (−38 + 38) + (27 − 27) + 9 = 0 + 0 + 9 = 9.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A = 3 − (−2), B = −4 − 1, C = −2 + (−1), D = 0 − (−4). Order from smallest to largest.",
+      "latex": "A=3-(-2),\\ \\ B=-4-1\\\\ C=-2+(-1),\\ \\ D=0-(-4)\\\\ \\text{Order from smallest to largest.}",
+      "options": [
+        "B,\\ D,\\ C,\\ A",
+        "B,\\ C,\\ D,\\ A",
+        "A,\\ D,\\ C,\\ B",
+        "A,\\ B,\\ C,\\ D"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = 5, B = −5, C = −3, D = 4. Smallest to largest: B, C, D, A.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "On Mars, a rover records a high of −18 °C and a low of −73 °C. What is the difference? Type the number only.",
+      "latex": "\\text{On Mars, a rover records a high of }-18^\\circ\\text{C}\\\\ \\text{and a low of }-73^\\circ\\text{C. What is the}\\\\ \\text{difference? Type the number only.}",
+      "acceptedAnswers": [
+        "55",
+        "55°c",
+        "55°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−18 − (−73) = −18 + 73 = 55 degrees.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "int7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Theo buys lunch for 14 dollars, then gets 25 dollars pocket money. Theo's balance is now −3 dollars. What was the balance at the start?",
+      "latex": "\\text{Theo buys lunch for }\\$14\\text{, then gets }\\$25\\\\ \\text{pocket money. Theo's balance is now}\\\\ -\\$3\\text{. What was the balance at the start?}",
+      "options": [
+        "\\$8",
+        "\\$36",
+        "-\\$42",
+        "-\\$14"
+      ],
+      "correctIndex": 3,
+      "explanation": "Work backwards: −3 − 25 = −28, then −28 + 14 = −14. The start balance was −14 dollars.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "int7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "When you subtract a negative integer from any integer, what is true about the answer?",
+      "latex": "\\text{When you subtract a negative integer}\\\\ \\text{from any integer, the answer is:}",
+      "options": [
+        "\\text{smaller than the starting integer}",
+        "\\text{always negative}",
+        "\\text{larger than the starting integer}",
+        "\\text{always positive}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting a negative is adding a positive, so the answer is always larger. For example, −9 − (−2) = −7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "After 3 rounds a golfer's total is −4. Round 1 was +2 and round 2 was −5. What was the score in round 3?",
+      "latex": "\\text{After 3 rounds a golfer's total is }-4\\text{.}\\\\ \\text{Round 1 was }+2\\text{ and round 2 was }-5\\text{.}\\\\ \\text{What was the score in round 3?}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rounds 1 and 2 total 2 + (−5) = −3. Then −3 + round 3 = −4, so round 3 = −1.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

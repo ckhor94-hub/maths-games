@@ -46,6 +46,10 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y7-24 | Mean, median, mode and range | Statistics and Probability | Calculate measures and justify which best reflects the data | Calculate each measure for a small dataset | Missing value from a given mean; choose the best measure; effect of a change | High | |
 | Y7-25 | Data displays and Venn diagrams | Statistics and Probability | Stem-and-leaf plots, dot plots, column graphs; represent data in Venn diagrams with relative frequencies | Read values from a display | Compare displays; relative frequencies from Venn diagrams | Medium | |
 | Y7-26 | Averages in the media | Statistics and Probability | Critically analyse statistical statements about mean, median and mode | Which average was used? | Is the claim misleading, and why? (multiple choice) | Low | |
+| Y7-27 | Adding and subtracting fractions | Number and Algebra | Add and subtract positive fractions with related and unrelated denominators | Related denominators; simplify answers | Unrelated denominators; mixed numbers; contexts and missing values | High | |
+| Y7-28 | Order of operations and mental strategies | Number and Algebra | Associative, commutative and distributive laws, partitioning, inverse operations, order of operations, equality and inequality, for the four operations on whole numbers, positive fractions and decimals, and adding and subtracting integers | Order of operations with whole numbers; choose a strategy | Brackets with fractions and decimals; true/false number sentences; reasoning about strategies | High | |
+
+**Added 12 Dec 2026 (Calvin: align with the 2027 Year 7 course outline and SCSA):** Y7-27 and Y7-28 come from the school's 2027 Year 7 Mathematics General course outline (draft), which teaches both at year level and which no earlier row covered. The outline also lists some content beyond Year 7 (for example multiplying and dividing negative integers, and areas of parallelograms, trapeziums, rhombuses and kites); those stay out of the Year 7 topics.
 
 ## Year 8
 

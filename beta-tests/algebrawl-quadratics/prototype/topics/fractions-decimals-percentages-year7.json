@@ -1,0 +1,1910 @@
+{
+  "slug": "fractions-decimals-percentages-year7",
+  "title": "Fractions, Decimals and Percentages",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "fdp7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write one half as a decimal.",
+      "latex": "\\text{Write }\\frac{1}{2}\\text{ as a decimal.}",
+      "options": [
+        "0.12",
+        "0.5",
+        "0.2",
+        "1.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 ÷ 2 = 0.5, so ½ = 0.5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.3 as a fraction. Type it like 1/5.",
+      "latex": "\\text{Write }0.3\\text{ as a fraction.}\\\\ \\text{Type it like 1/5.}",
+      "acceptedAnswers": [
+        "3/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.3 is 3 tenths, so 0.3 = 3/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write one quarter as a percentage.",
+      "latex": "\\text{Write }\\frac{1}{4}\\text{ as a percentage.}",
+      "options": [
+        "4\\%",
+        "14\\%",
+        "40\\%",
+        "25\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "¼ = 25/100, and 25 hundredths is 25%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 75% as a fraction in simplest form.",
+      "latex": "\\text{Write }75\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\frac{3}{4}",
+        "\\frac{7}{5}",
+        "\\frac{75}{10}",
+        "\\frac{1}{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "75% = 75/100. Divide top and bottom by 25 to get 3/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 40% as a decimal.",
+      "latex": "\\text{Write }40\\%\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40% = 40 ÷ 100 = 0.4.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.25 as a percentage.",
+      "latex": "\\text{Write }0.25\\text{ as a percentage.}",
+      "options": [
+        "2.5\\%",
+        "0.25\\%",
+        "25\\%",
+        "250\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply by 100: 0.25 × 100 = 25, so 0.25 = 25%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write three tenths as a percentage.",
+      "latex": "\\text{Write }\\frac{3}{10}\\text{ as a percentage.}",
+      "options": [
+        "3\\%",
+        "310\\%",
+        "30\\%",
+        "0.3\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/10 = 30/100, which is 30%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write three quarters as a decimal.",
+      "latex": "\\text{Write }\\frac{3}{4}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/4 = 75/100 = 0.75.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which fraction is equal to 0.7?",
+      "latex": "\\text{Which fraction is equal to }0.7\\text{?}",
+      "options": [
+        "\\frac{7}{10}",
+        "\\frac{7}{100}",
+        "\\frac{1}{7}",
+        "\\frac{10}{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 7 is in the tenths place, so 0.7 = 7/10.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write two fifths as a decimal.",
+      "latex": "\\text{Write }\\frac{2}{5}\\text{ as a decimal.}",
+      "options": [
+        "2.5",
+        "0.25",
+        "0.2",
+        "0.4"
+      ],
+      "correctIndex": 3,
+      "explanation": "2/5 = 4/10, which is 0.4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 50% as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }50\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "50% = 50/100, which simplifies to 1/2.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write one fifth as a percentage.",
+      "latex": "\\text{Write }\\frac{1}{5}\\text{ as a percentage.}",
+      "options": [
+        "5\\%",
+        "20\\%",
+        "15\\%",
+        "50\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/5 = 20/100, so 1/5 = 20%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 60% as a decimal.",
+      "latex": "\\text{Write }60\\%\\text{ as a decimal.}",
+      "options": [
+        "0.6",
+        "0.06",
+        "6",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "60% = 60 ÷ 100 = 0.6.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.25 as a fraction in simplest form. Type it like 3/5.",
+      "latex": "\\text{Write }0.25\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/5.}",
+      "acceptedAnswers": [
+        "1/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.25 = 25/100. Divide top and bottom by 25 to get 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write six eighths in simplest form.",
+      "latex": "\\text{Write }\\frac{6}{8}\\text{ in simplest form.}",
+      "options": [
+        "\\frac{3}{8}",
+        "\\frac{4}{3}",
+        "\\frac{3}{4}",
+        "\\frac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide top and bottom by 2: 6/8 = 3/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which percentage is equal to 0.1?",
+      "latex": "\\text{Which percentage is equal to }0.1\\text{?}",
+      "options": [
+        "1\\%",
+        "10\\%",
+        "0.1\\%",
+        "100\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.1 is one tenth, and 1/10 = 10/100 = 10%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 20% as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }20\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "1/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20% = 20/100. Divide top and bottom by 20 to get 1/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write four hundredths as a percentage.",
+      "latex": "\\text{Write }\\frac{4}{100}\\text{ as a percentage.}",
+      "options": [
+        "40\\%",
+        "0.04\\%",
+        "400\\%",
+        "4\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Per cent means out of 100, so 4/100 = 4%.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "fdp7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 10% of 80 dollars.",
+      "latex": "\\text{Find }10\\%\\text{ of }\\$80\\text{.}",
+      "options": [
+        "\\$10",
+        "\\$8",
+        "\\$0.80",
+        "\\$800"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% means divide by 10: 80 ÷ 10 = 8 dollars.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find 50% of 64 kg. Type the number only.",
+      "latex": "\\text{Find }50\\%\\text{ of }64\\text{ kg.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "32",
+        "32kg"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "50% is one half, and half of 64 is 32 kg.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 25% of 120.",
+      "latex": "\\text{Find }25\\%\\text{ of }120\\text{.}",
+      "options": [
+        "25",
+        "40",
+        "60",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "25% is one quarter: 120 ÷ 4 = 30.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 20% of 45.",
+      "latex": "\\text{Find }20\\%\\text{ of }45\\text{.}",
+      "options": [
+        "9",
+        "4.5",
+        "25",
+        "225"
+      ],
+      "correctIndex": 0,
+      "explanation": "10% of 45 is 4.5, so 20% is 2 × 4.5 = 9.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 7 out of 10 as a percentage. Type the number only.",
+      "latex": "\\text{Write }7\\text{ out of }10\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "70",
+        "70%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7/10 = 70/100, which is 70%.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "fdp7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 15 out of 20 as a percentage.",
+      "latex": "\\text{Write }15\\text{ out of }20\\text{ as a percentage.}",
+      "options": [
+        "15\\%",
+        "30\\%",
+        "75\\%",
+        "5\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply top and bottom by 5: 15/20 = 75/100 = 75%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 18 out of 25 as a percentage.",
+      "latex": "\\text{Write }18\\text{ out of }25\\text{ as a percentage.}",
+      "options": [
+        "18\\%",
+        "36\\%",
+        "72\\%",
+        "43\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply top and bottom by 4: 18/25 = 72/100 = 72%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.35 as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }0.35\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "7/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.35 = 35/100. Divide top and bottom by 5 to get 7/20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A science test is out of 50. Mia scores 43. What is her score as a percentage?",
+      "latex": "\\text{A science test is out of }50\\text{.}\\\\ \\text{Mia scores }43\\text{. What is her}\\\\ \\text{score as a percentage?}",
+      "options": [
+        "86\\%",
+        "43\\%",
+        "7\\%",
+        "93\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply top and bottom by 2: 43/50 = 86/100 = 86%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 25% of 2 kg, in grams.",
+      "latex": "\\text{Find }25\\%\\text{ of }2\\text{ kg, in grams.}",
+      "options": [
+        "0.5\\text{ g}",
+        "50\\text{ g}",
+        "8000\\text{ g}",
+        "500\\text{ g}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 kg = 2000 g, and 25% is a quarter: 2000 ÷ 4 = 500 g.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find 10% of 35 dollars. Type the amount in dollars.",
+      "latex": "\\text{Find }10\\%\\text{ of }\\$35\\text{.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "3.5",
+        "3.50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% means divide by 10: 35 ÷ 10 = 3.50 dollars.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 45% as a fraction in simplest form.",
+      "latex": "\\text{Write }45\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\frac{4}{5}",
+        "\\frac{9}{20}",
+        "\\frac{9}{10}",
+        "\\frac{11}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "45% = 45/100. Divide top and bottom by 5 to get 9/20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.08 as a percentage.",
+      "latex": "\\text{Write }0.08\\text{ as a percentage.}",
+      "options": [
+        "8\\%",
+        "80\\%",
+        "0.8\\%",
+        "0.08\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.08 is 8 hundredths, so 0.08 = 8%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 13 out of 20 as a percentage. Type the number only.",
+      "latex": "\\text{Write }13\\text{ out of }20\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "65",
+        "65%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply top and bottom by 5: 13/20 = 65/100 = 65%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 5% of 60.",
+      "latex": "\\text{Find }5\\%\\text{ of }60\\text{.}",
+      "options": [
+        "6",
+        "12",
+        "3",
+        "0.3"
+      ],
+      "correctIndex": 2,
+      "explanation": "10% of 60 is 6, so 5% is half of that: 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write nine twentieths as a decimal.",
+      "latex": "\\text{Write }\\frac{9}{20}\\text{ as a decimal.}",
+      "options": [
+        "0.9",
+        "0.45",
+        "9.2",
+        "0.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply top and bottom by 5: 9/20 = 45/100 = 0.45.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write three fifths as a percentage. Type the number only.",
+      "latex": "\\text{Write }\\frac{3}{5}\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "60",
+        "60%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply top and bottom by 20: 3/5 = 60/100 = 60%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "fdp7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The canteen sold 40 pies. 25% were vegetarian. How many were vegetarian?",
+      "latex": "\\text{The canteen sold }40\\text{ pies.}\\\\ 25\\%\\text{ were vegetarian.}\\\\ \\text{How many were vegetarian?}",
+      "options": [
+        "25",
+        "15",
+        "4",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "25% is a quarter: 40 ÷ 4 = 10 pies.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Rottnest ferry has 50 seats. 35 seats are taken. What percentage of the seats are taken?",
+      "latex": "\\text{A Rottnest ferry has }50\\text{ seats.}\\\\ 35\\text{ seats are taken. What percentage}\\\\ \\text{of the seats are taken?}",
+      "options": [
+        "35\\%",
+        "70\\%",
+        "15\\%",
+        "30\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "35/50 = 70/100, so 70% of the seats are taken.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sausage sizzle has 60 sausages. 20% are vegetarian. How many are vegetarian?",
+      "latex": "\\text{A sausage sizzle has }60\\text{ sausages.}\\\\ 20\\%\\text{ are vegetarian. How many}\\\\ \\text{are vegetarian?}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% of 60 is 6, so 20% is 12 sausages.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the largest: 0.4, three tenths, 35% or one quarter?",
+      "latex": "\\text{Which number is the largest?}\\\\ 0.4,\\ \\frac{3}{10},\\ 35\\%,\\ \\frac{1}{4}",
+      "options": [
+        "\\frac{3}{10}",
+        "35\\%",
+        "\\frac{1}{4}",
+        "0.4"
+      ],
+      "correctIndex": 3,
+      "explanation": "As percentages: 0.4 = 40%, 3/10 = 30%, ¼ = 25%. So 0.4 is the largest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A footy team won 15 of its 20 games. What fraction did it win? Give the simplest form, typed like 2/5.",
+      "latex": "\\text{A footy team won }15\\text{ of its }20\\text{ games.}\\\\ \\text{What fraction did it win? Give the}\\\\ \\text{simplest form, typed like 2/5.}",
+      "acceptedAnswers": [
+        "3/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15/20: divide top and bottom by 5 to get 3/4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A surf club has 80 members. 25% are juniors. How many juniors are there?",
+      "latex": "\\text{A surf club has }80\\text{ members.}\\\\ 25\\%\\text{ are juniors.}\\\\ \\text{How many juniors are there?}",
+      "options": [
+        "20",
+        "25",
+        "55",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "25% is a quarter: 80 ÷ 4 = 20 juniors.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order from smallest to largest: 0.3, one quarter, 40%.",
+      "latex": "\\text{Order from smallest to largest:}\\\\ 0.3,\\ \\frac{1}{4},\\ 40\\%",
+      "options": [
+        "40\\%,\\ 0.3,\\ \\frac{1}{4}",
+        "0.3,\\ \\frac{1}{4},\\ 40\\%",
+        "\\frac{1}{4},\\ 0.3,\\ 40\\%",
+        "0.3,\\ 40\\%,\\ \\frac{1}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "As percentages: ¼ = 25%, 0.3 = 30%, 40%. So the order is ¼, 0.3, 40%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A netball goal shooter scores 18 goals from 20 shots. What percentage of shots went in? Type the number only.",
+      "latex": "\\text{A netball goal shooter scores}\\\\ 18\\text{ goals from }20\\text{ shots. What}\\\\ \\text{percentage of shots went in?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18/20 = 90/100, so 90% of shots went in.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cap costs 40 dollars. In a sale, the discount is 25% of the price. How many dollars is the discount?",
+      "latex": "\\text{A cap costs }\\$40\\text{. In a sale, the}\\\\ \\text{discount is }25\\%\\text{ of the price.}\\\\ \\text{How many dollars is the discount?}",
+      "options": [
+        "\\$25",
+        "\\$4",
+        "\\$10",
+        "\\$20"
+      ],
+      "correctIndex": 2,
+      "explanation": "25% is a quarter: 40 ÷ 4 = 10 dollars off.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair is NOT equal: 0.6 and three fifths, 0.05 and 5%, one eighth and 0.18, 1.5 and 150%?",
+      "latex": "\\text{Which pair is NOT equal?}",
+      "options": [
+        "\\frac{1}{8}\\text{ and }0.18",
+        "0.6\\text{ and }\\frac{3}{5}",
+        "0.05\\text{ and }5\\%",
+        "1.5\\text{ and }150\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/8 = 1 ÷ 8 = 0.125, not 0.18. The other pairs are all equal.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A class has 25 students. 40% walk to school. How many walk to school?",
+      "latex": "\\text{A class has }25\\text{ students.}\\\\ 40\\%\\text{ walk to school.}\\\\ \\text{How many walk to school?}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% of 25 is 2.5, so 40% is 4 × 2.5 = 10 students.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai scores 21 out of 25 in spelling and 17 out of 20 in maths. Which result is better?",
+      "latex": "\\text{Kai scores }21\\text{ out of }25\\text{ in spelling}\\\\ \\text{and }17\\text{ out of }20\\text{ in maths.}\\\\ \\text{Which result is better?}",
+      "options": [
+        "\\text{Spelling, }84\\%",
+        "\\text{Spelling, as }21>17",
+        "\\text{They are the same}",
+        "\\text{Maths, }85\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Spelling: 21/25 = 84/100 = 84%. Maths: 17/20 = 85/100 = 85%. Maths is better.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2 L water bottle is 30% full. How many mL of water are in it?",
+      "latex": "\\text{A }2\\text{ L water bottle is }30\\%\\text{ full.}\\\\ \\text{How many mL of water are in it?}",
+      "options": [
+        "60\\text{ mL}",
+        "600\\text{ mL}",
+        "300\\text{ mL}",
+        "1400\\text{ mL}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 L = 2000 mL. 10% is 200 mL, so 30% is 600 mL.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "There are 50 people at Cottesloe Beach. 12 are swimming. What percentage are swimming?",
+      "latex": "\\text{There are }50\\text{ people at Cottesloe}\\\\ \\text{Beach. }12\\text{ are swimming. What}\\\\ \\text{percentage are swimming?}",
+      "options": [
+        "24\\%",
+        "12\\%",
+        "38\\%",
+        "6\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply top and bottom by 2: 12/50 = 24/100 = 24%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 25% of 60?",
+      "latex": "\\text{Which is the same as }25\\%\\text{ of }60\\text{?}",
+      "options": [
+        "\\frac{1}{25}\\text{ of }60",
+        "60-25",
+        "\\frac{1}{4}\\text{ of }60",
+        "2.5\\times 60"
+      ],
+      "correctIndex": 2,
+      "explanation": "25% = 25/100 = 1/4, so 25% of 60 is ¼ of 60 = 15.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pizza is cut into 8 equal slices. Ari eats 2 slices. What percentage of the pizza did Ari eat?",
+      "latex": "\\text{A pizza is cut into }8\\text{ equal slices.}\\\\ \\text{Ari eats }2\\text{ slices. What percentage}\\\\ \\text{of the pizza did Ari eat?}",
+      "options": [
+        "20\\%",
+        "25\\%",
+        "75\\%",
+        "16\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/8 = 1/4, and ¼ = 25%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "7 out of 20 students play cricket. What percentage play cricket? Type the number only.",
+      "latex": "7\\text{ out of }20\\text{ students play cricket.}\\\\ \\text{What percentage play cricket?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "35",
+        "35%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply top and bottom by 5: 7/20 = 35/100 = 35%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A school fundraiser aims for 200 dollars. So far it has raised 50 dollars. What percentage of the goal is that?",
+      "latex": "\\text{A school fundraiser aims for }\\$200\\text{.}\\\\ \\text{So far it has raised }\\$50\\text{. What}\\\\ \\text{percentage of the goal is that?}",
+      "options": [
+        "50\\%",
+        "4\\%",
+        "75\\%",
+        "25\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "50/200 = 1/4, and ¼ = 25%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A jar has 20 lollies. 5 are red and the rest are green. What percentage are green? Type the number only.",
+      "latex": "\\text{A jar has }20\\text{ lollies. }5\\text{ are red}\\\\ \\text{and the rest are green. What}\\\\ \\text{percentage are green?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "75",
+        "75%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20 − 5 = 15 green. 15/20 = 75/100 = 75%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write three eighths as a decimal.",
+      "latex": "\\text{Write }\\frac{3}{8}\\text{ as a decimal.}",
+      "options": [
+        "0.38",
+        "0.375",
+        "0.83",
+        "0.625"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/8 = 0.125, so 3/8 = 3 × 0.125 = 0.375.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.125 as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }0.125\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "1/8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.125 = 125/1000. Divide top and bottom by 125 to get 1/8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 12.5% as a decimal.",
+      "latex": "\\text{Write }12.5\\%\\text{ as a decimal.}",
+      "options": [
+        "1.25",
+        "0.0125",
+        "12.5",
+        "0.125"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide by 100: 12.5 ÷ 100 = 0.125.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write seven fortieths as a percentage.",
+      "latex": "\\text{Write }\\frac{7}{40}\\text{ as a percentage.}",
+      "options": [
+        "17.5\\%",
+        "1.75\\%",
+        "74\\%",
+        "28\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/40 = 2.5%, so 7/40 = 7 × 2.5% = 17.5%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.06 as a percentage. Type the number only.",
+      "latex": "\\text{Write }0.06\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6",
+        "6%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.06 is 6 hundredths, so it is 6%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 160% as a decimal.",
+      "latex": "\\text{Write }160\\%\\text{ as a decimal.}",
+      "options": [
+        "0.16",
+        "16",
+        "1.6",
+        "0.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide by 100: 160 ÷ 100 = 1.6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 1.2 as a percentage.",
+      "latex": "\\text{Write }1.2\\text{ as a percentage.}",
+      "options": [
+        "12\\%",
+        "1.2\\%",
+        "120\\%",
+        "102\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply by 100: 1.2 × 100 = 120, so 1.2 = 120%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write seven eighths as a decimal.",
+      "latex": "\\text{Write }\\frac{7}{8}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.875"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/8 = 0.125, so 7/8 = 7 × 0.125 = 0.875.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.04 as a fraction in simplest form.",
+      "latex": "\\text{Write }0.04\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\frac{1}{25}",
+        "\\frac{2}{5}",
+        "\\frac{1}{4}",
+        "\\frac{1}{50}"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.04 = 4/100. Divide top and bottom by 4 to get 1/25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 135% as a fraction in simplest form.",
+      "latex": "\\text{Write }135\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "options": [
+        "\\frac{7}{20}",
+        "\\frac{135}{10}",
+        "\\frac{20}{27}",
+        "\\frac{27}{20}"
+      ],
+      "correctIndex": 3,
+      "explanation": "135% = 135/100. Divide top and bottom by 5 to get 27/20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write three fortieths as a decimal.",
+      "latex": "\\text{Write }\\frac{3}{40}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.075"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/40 = 0.025, so 3/40 = 3 × 0.025 = 0.075.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.625 as a percentage.",
+      "latex": "\\text{Write }0.625\\text{ as a percentage.}",
+      "options": [
+        "6.25\\%",
+        "62.5\\%",
+        "625\\%",
+        "62\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply by 100: 0.625 × 100 = 62.5, so it is 62.5%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write three twentieths as a percentage.",
+      "latex": "\\text{Write }\\frac{3}{20}\\text{ as a percentage.}",
+      "options": [
+        "15\\%",
+        "1.5\\%",
+        "32\\%",
+        "60\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply top and bottom by 5: 3/20 = 15/100 = 15%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 2.5% as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }2.5\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "1/40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2.5% = 2.5/100 = 25/1000. Divide top and bottom by 25 to get 1/40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write eleven twenty-fifths as a decimal.",
+      "latex": "\\text{Write }\\frac{11}{25}\\text{ as a decimal.}",
+      "options": [
+        "0.1125",
+        "0.36",
+        "0.44",
+        "0.22"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply top and bottom by 4: 11/25 = 44/100 = 0.44.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "fdp7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the largest: three eighths, 0.38, 37% or 0.3?",
+      "latex": "\\text{Which number is the largest?}\\\\ \\frac{3}{8},\\ 0.38,\\ 37\\%,\\ 0.3",
+      "options": [
+        "\\frac{3}{8}",
+        "0.38",
+        "37\\%",
+        "0.3"
+      ],
+      "correctIndex": 1,
+      "explanation": "As decimals: 3/8 = 0.375, 37% = 0.37 and 0.3. The largest is 0.38.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 6% as a fraction in simplest form. Type it like 3/4.",
+      "latex": "\\text{Write }6\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "acceptedAnswers": [
+        "3/50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6% = 6/100. Divide top and bottom by 2 to get 3/50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.005 as a percentage.",
+      "latex": "\\text{Write }0.005\\text{ as a percentage.}",
+      "options": [
+        "5\\%",
+        "50\\%",
+        "0.05\\%",
+        "0.5\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply by 100: 0.005 × 100 = 0.5, so it is 0.5%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 15% of 80.",
+      "latex": "\\text{Find }15\\%\\text{ of }80\\text{.}",
+      "options": [
+        "8",
+        "12",
+        "4",
+        "120"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% of 80 is 8 and 5% is 4, so 15% is 8 + 4 = 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "fdp7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find 35% of 60.",
+      "latex": "\\text{Find }35\\%\\text{ of }60\\text{.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% of 60 is 6, so 30% is 18 and 5% is 3. 18 + 3 = 21.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 12.5% of 64.",
+      "latex": "\\text{Find }12.5\\%\\text{ of }64\\text{.}",
+      "options": [
+        "6.4",
+        "16",
+        "4",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "12.5% = 1/8, and 64 ÷ 8 = 8.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 2.5% of 400.",
+      "latex": "\\text{Find }2.5\\%\\text{ of }400\\text{.}",
+      "options": [
+        "10",
+        "100",
+        "1",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "1% of 400 is 4, so 2.5% is 2.5 × 4 = 10.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 14 out of 40 as a percentage. Type the number only.",
+      "latex": "\\text{Write }14\\text{ out of }40\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "35",
+        "35%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14/40 = 7/20 = 35/100, which is 35%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 52 out of 80 as a percentage.",
+      "latex": "\\text{Write }52\\text{ out of }80\\text{ as a percentage.}",
+      "options": [
+        "52\\%",
+        "28\\%",
+        "65\\%",
+        "35\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "52/80 = 13/20 = 65/100, which is 65%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 90 out of 120 as a percentage.",
+      "latex": "\\text{Write }90\\text{ out of }120\\text{ as a percentage.}",
+      "options": [
+        "90\\%",
+        "30\\%",
+        "75\\%",
+        "25\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "90/120 = 3/4, and ¾ = 75%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find 15% of 240 dollars. Type the amount in dollars.",
+      "latex": "\\text{Find }15\\%\\text{ of }\\$240\\text{.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% of 240 is 24 and 5% is 12, so 15% is 36 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 185 out of 250 as a percentage.",
+      "latex": "\\text{Write }185\\text{ out of }250\\text{ as a percentage.}",
+      "options": [
+        "74\\%",
+        "18.5\\%",
+        "65\\%",
+        "26\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Divide top and bottom by 5 to get 37/50, then double: 74/100 = 74%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the quickest correct way to find 25% of 36?",
+      "latex": "\\text{Which is the quickest correct way}\\\\ \\text{to find }25\\%\\text{ of }36\\text{?}",
+      "options": [
+        "36\\times 25",
+        "36\\div 25",
+        "36\\times 4",
+        "36\\div 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "25% = 1/4, so divide by 4: 36 ÷ 4 = 9.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find 12.5% of 48.",
+      "latex": "\\text{Find }12.5\\%\\text{ of }48\\text{.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12.5% = 1/8, and 48 ÷ 8 = 6.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the smallest: seven twentieths, 0.36, 34% or three eighths?",
+      "latex": "\\text{Which number is the smallest?}\\\\ \\frac{7}{20},\\ 0.36,\\ 34\\%,\\ \\frac{3}{8}",
+      "options": [
+        "\\frac{7}{20}",
+        "34\\%",
+        "0.36",
+        "\\frac{3}{8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "As percentages: 7/20 = 35%, 0.36 = 36%, 3/8 = 37.5%. So 34% is the smallest.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A surfboard leash costs 80 dollars. The shop gives 2.5% of the price back as store credit. How many dollars of credit is that?",
+      "latex": "\\text{A surfboard leash costs }\\$80\\text{.}\\\\ \\text{The shop gives }2.5\\%\\text{ of the price}\\\\ \\text{back as store credit. How many}\\\\ \\text{dollars of credit is that?}",
+      "options": [
+        "\\$2",
+        "\\$20",
+        "\\$0.20",
+        "\\$8"
+      ],
+      "correctIndex": 0,
+      "explanation": "1% of 80 is 0.80 dollars, so 2.5% is 2.5 × 0.80 = 2 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 200 g as a percentage of 1 kg. Type the number only.",
+      "latex": "\\text{Write }200\\text{ g as a percentage}\\\\ \\text{of }1\\text{ kg. Type the number only.}",
+      "acceptedAnswers": [
+        "20",
+        "20%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 kg = 1000 g. 200/1000 = 20/100 = 20%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 45 minutes as a percentage of 1 hour.",
+      "latex": "\\text{Write }45\\text{ minutes as a percentage}\\\\ \\text{of }1\\text{ hour.}",
+      "options": [
+        "45\\%",
+        "15\\%",
+        "75\\%",
+        "25\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 hour = 60 minutes. 45/60 = 3/4 = 75%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find 35% of 120.",
+      "latex": "\\text{Find }35\\%\\text{ of }120\\text{.}",
+      "options": [
+        "36",
+        "42",
+        "85",
+        "4.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% of 120 is 12, so 30% is 36 and 5% is 6. 36 + 6 = 42.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write three eighths as a percentage. Type the number only.",
+      "latex": "\\text{Write }\\frac{3}{8}\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "37.5",
+        "37.5%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/8 = 12.5%, so 3/8 = 3 × 12.5% = 37.5%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "fdp7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which gives 15% of 60?",
+      "latex": "\\text{Which gives }15\\%\\text{ of }60\\text{?}",
+      "options": [
+        "10\\%\\text{ of }60+5",
+        "15\\times 60",
+        "60\\div 15",
+        "10\\%\\text{ of }60+5\\%\\text{ of }60"
+      ],
+      "correctIndex": 3,
+      "explanation": "15% = 10% + 5%. 10% of 60 is 6 and 5% is 3, so 15% of 60 is 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "fdp7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "30% of a number is 12. What is the number?",
+      "latex": "30\\%\\text{ of a number is }12\\text{.}\\\\ \\text{What is the number?}",
+      "options": [
+        "3.6",
+        "40",
+        "36",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "10% of the number is 12 ÷ 3 = 4, so 100% is 4 × 10 = 40.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "fdp7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Fremantle cafe sold 240 coffees. 35% were flat whites. How many flat whites were sold?",
+      "latex": "\\text{A Fremantle cafe sold }240\\text{ coffees.}\\\\ 35\\%\\text{ were flat whites. How many}\\\\ \\text{flat whites were sold?}",
+      "acceptedAnswers": [
+        "84"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10% of 240 is 24, so 30% is 72 and 5% is 12. 72 + 12 = 84.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella scores 34 out of 40 on Test A and 42 out of 50 on Test B. Which result is better?",
+      "latex": "\\text{Ella scores }34\\text{ out of }40\\text{ on Test A}\\\\ \\text{and }42\\text{ out of }50\\text{ on Test B.}\\\\ \\text{Which result is better?}",
+      "options": [
+        "\\text{Test B, }84\\%",
+        "\\text{Test B, as }42>34",
+        "\\text{They are the same}",
+        "\\text{Test A, }85\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Test A: 34/40 = 85/100 = 85%. Test B: 42/50 = 84/100 = 84%. Test A is better.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "80 students were surveyed. 12.5% ride a bike to school. How many ride a bike?",
+      "latex": "80\\text{ students were surveyed.}\\\\ 12.5\\%\\text{ ride a bike to school.}\\\\ \\text{How many ride a bike?}",
+      "options": [
+        "10",
+        "8",
+        "20",
+        "70"
+      ],
+      "correctIndex": 0,
+      "explanation": "12.5% = 1/8, and 80 ÷ 8 = 10 students.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "fdp7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "25% of a number is 18. What is the number?",
+      "latex": "25\\%\\text{ of a number is }18\\text{.}\\\\ \\text{What is the number?}",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "25% is a quarter, so the whole is 4 × 18 = 72.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "fdp7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A school has 1200 students. 2.5% are away today. How many students are away?",
+      "latex": "\\text{A school has }1200\\text{ students.}\\\\ 2.5\\%\\text{ are away today.}\\\\ \\text{How many students are away?}",
+      "options": [
+        "300",
+        "3",
+        "30",
+        "120"
+      ],
+      "correctIndex": 2,
+      "explanation": "1% of 1200 is 12, so 2.5% is 2.5 × 12 = 30 students.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is larger: three eighths of 64, or 40% of 60?",
+      "latex": "\\text{Which is larger: }\\frac{3}{8}\\text{ of }64\\\\ \\text{or }40\\%\\text{ of }60\\text{?}",
+      "options": [
+        "\\frac{3}{8}\\text{ of }64",
+        "40\\%\\text{ of }60",
+        "\\text{They are equal}",
+        "\\text{It is impossible to tell}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/8 of 64 = 3 × 8 = 24. 40% of 60 = 4 × 6 = 24. They are equal.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "fdp7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 18 as a percentage of 120. Type the number only.",
+      "latex": "\\text{Write }18\\text{ as a percentage of }120\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "15",
+        "15%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18/120 = 3/20 = 15/100, which is 15%.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "fdp7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A footy club has 250 members. 60 are juniors. What percentage are NOT juniors?",
+      "latex": "\\text{A footy club has }250\\text{ members.}\\\\ 60\\text{ are juniors. What percentage}\\\\ \\text{are NOT juniors?}",
+      "options": [
+        "76\\%",
+        "24\\%",
+        "40\\%",
+        "190\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "250 − 60 = 190 are not juniors. 190/250 = 76/100 = 76%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "fdp7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "15% of the price of a towel is 6 dollars. What is the full price?",
+      "latex": "15\\%\\text{ of the price of a towel is }\\$6\\text{.}\\\\ \\text{What is the full price?}",
+      "options": [
+        "\\$0.90",
+        "\\$90",
+        "\\$2.50",
+        "\\$40"
+      ],
+      "correctIndex": 3,
+      "explanation": "15% is 6 dollars, so 5% is 2 dollars and 100% is 20 × 2 = 40 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "fdp7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag holds 2.5 kg of flour. 12.5% of it is used. How many grams are used? Type the number only.",
+      "latex": "\\text{A bag holds }2.5\\text{ kg of flour.}\\\\ 12.5\\%\\text{ of it is used. How many}\\\\ \\text{grams are used? Type the number only.}",
+      "acceptedAnswers": [
+        "312.5",
+        "312.5g"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2.5 kg = 2500 g. 12.5% = 1/8, and 2500 ÷ 8 = 312.5 g.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "fdp7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best way to find 37.5% of 48?",
+      "latex": "\\text{Which is the best way to find}\\\\ 37.5\\%\\text{ of }48\\text{?}",
+      "options": [
+        "0.375+48",
+        "\\frac{3}{8}\\times 48",
+        "48\\div 37.5",
+        "37.5\\times 48"
+      ],
+      "correctIndex": 1,
+      "explanation": "37.5% = 3/8, so find 3/8 of 48: 48 ÷ 8 = 6, then 3 × 6 = 18.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tank holds 160 L when full. It now has 64 L in it. What percentage full is it?",
+      "latex": "\\text{A tank holds }160\\text{ L when full.}\\\\ \\text{It now has }64\\text{ L in it.}\\\\ \\text{What percentage full is it?}",
+      "options": [
+        "40\\%",
+        "64\\%",
+        "60\\%",
+        "96\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "64/160 = 4/10 = 40/100, so it is 40% full.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "40% of a class is 10 students. How many students are in the class?",
+      "latex": "40\\%\\text{ of a class is }10\\text{ students.}\\\\ \\text{How many students are in the class?}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40% is 10 students, so 10% is 2.5 and 100% is 25 students.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "fdp7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A jacket costs 80 dollars with 15% off. Shoes cost 60 dollars with 25% off. Which has the bigger discount in dollars?",
+      "latex": "\\text{A jacket costs }\\$80\\text{ with }15\\%\\text{ off.}\\\\ \\text{Shoes cost }\\$60\\text{ with }25\\%\\text{ off.}\\\\ \\text{Which has the bigger discount}\\\\ \\text{in dollars?}",
+      "options": [
+        "\\text{Jacket, by }\\$3",
+        "\\text{Shoes, by }\\$10",
+        "\\text{Shoes, by }\\$3",
+        "\\text{They are equal}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jacket: 15% of 80 = 12 dollars. Shoes: 25% of 60 = 15 dollars. Shoes save 3 dollars more.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "fdp7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fun run is 4 km long. Sam has run 2.6 km. What percentage of the run is done?",
+      "latex": "\\text{A fun run is }4\\text{ km long. Sam has}\\\\ \\text{run }2.6\\text{ km. What percentage}\\\\ \\text{of the run is done?}",
+      "options": [
+        "26\\%",
+        "65\\%",
+        "35\\%",
+        "2.6\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "2.6/4 = 0.65 (divide by 2 twice: 1.3, then 0.65), which is 65%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "fdp7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "7 out of 40 people chose Rottnest for a holiday. Write this as a decimal.",
+      "latex": "7\\text{ out of }40\\text{ people chose Rottnest}\\\\ \\text{for a holiday. Write this as a}\\\\ \\text{decimal.}",
+      "acceptedAnswers": [
+        "0.175"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/40 = 0.025, so 7/40 = 7 × 0.025 = 0.175.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "fdp7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order from smallest to largest: seven eighths, 0.85, 88%, 0.8.",
+      "latex": "\\text{Order from smallest to largest:}\\\\ \\frac{7}{8},\\ 0.85,\\ 88\\%,\\ 0.8",
+      "options": [
+        "0.8,\\ 0.85,\\ 88\\%,\\ \\frac{7}{8}",
+        "0.85,\\ 0.8,\\ \\frac{7}{8},\\ 88\\%",
+        "\\frac{7}{8},\\ 0.8,\\ 0.85,\\ 88\\%",
+        "0.8,\\ 0.85,\\ \\frac{7}{8},\\ 88\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "As percentages: 0.8 = 80%, 0.85 = 85%, 7/8 = 87.5%, 88%. So 0.8, 0.85, 7/8, 88%.",
+      "estimatedSeconds": 90
+    }
+  ]
+}

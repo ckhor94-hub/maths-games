@@ -509,6 +509,22 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
     - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
       on the select screen can start with another boss.
 
+## Year 7 Algebrawl topics build (12 Dec 2026)
+
+- Calvin (12 Dec 2026): build Algebrawl topic files for every Year 7 topic, in batches of 3, all in the cloud (nothing on his PC);
+  test and fix each topic in the cloud browser before the next batch; merge each batch's beta files into `main` so he can play
+  them; align every topic with SCSA Year 7 and the school's 2027 Year 7 Mathematics General course outline (draft). General =
+  at-year-level content; Extension = same topic deeper, still Year 7 only. Moving anything live still needs Calvin's approval.
+- Two topics were added to `TOPIC-PLAN-Y7-Y8.md` from the outline: Y7-27 Adding and subtracting fractions, Y7-28 Order of operations
+  and mental strategies (28 Year 7 topics now).
+- Files: `beta-tests/algebrawl-quadratics/prototype/topics/<slug>.json` (slugs end `-year7`), one entry each in
+  `beta-tests/teacher/manifest.json`. Same format as Y7-10: 108 questions, 18 per boss per level, 12 multiple-choice + 6 typed.
+  Progress per topic is in `TOPIC-STATUS.md`.
+- Beta links: there is no `beta-tests/` index page (that URL 404s). Use the beta teacher page
+  https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/ or a student link
+  `https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic=<slug>&difficulty=general|extension`.
+- Batch progress: batch 1 (linear-equations-year7, adding-subtracting-integers-year7, fractions-decimals-percentages-year7) in beta.
+
 ## Teacher index redesign (10 Dec 2026)
 
 - Merged into `main` and live 10 Dec 2026 (checked: teacher page, Preview, student links for all three Fractions games, General and Extension). The `redesign` branch was merged and deleted 11 Dec 2026; test redesigns in `beta-tests/` instead (copy current `main` there first — see Beta tests rule above).

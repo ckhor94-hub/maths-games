@@ -36,12 +36,15 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y7-03 | Fractions | 7 | Broken Calculators | 12 | 6 | placeholder | live: `broken-calculators/prototype/topics/fractions.json` | – | – | 2026-12-11 | |
 | Y7-02 | Percentages | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/percentages.json` | – | – | 2026-12-11 | |
 | Y7-03 | Fractions | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/fractions.json` | – | – | 2026-12-11 | |
+| Y7-11 | Solving simple linear equations | 7 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/` (`linear-equations-year7`) | Claude | – | 2026-12-12 | Written to the per-boss format (3 bosses × 18 per level), checked against the 2027 Year 7 course outline and SCSA. SCSA code not found (the scope and sequence PDF lists none). Live play-test pending. |
+| Y7-05 | Adding and subtracting integers | 7 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/` (`adding-subtracting-integers-year7`) | Claude | – | 2026-12-12 | Written to the per-boss format (3 bosses × 18 per level), checked against the 2027 Year 7 course outline and SCSA. SCSA code not found (the scope and sequence PDF lists none). Live play-test pending. |
+| Y7-02 | Fractions, decimals and percentages | 7 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/` (`fractions-decimals-percentages-year7`) | Claude | – | 2026-12-12 | Written to the per-boss format (3 bosses × 18 per level), checked against the 2027 Year 7 course outline and SCSA. SCSA code not found (the scope and sequence PDF lists none). Live play-test pending. |
 
 ## Coverage summary
 
 Update this section whenever a row reaches `live`.
 
-- Year 7: 0 of 26 topics live in the SCSA format.
+- Year 7: 0 of 28 topics live in the SCSA format.
 - Year 8: 0 of 26 topics live in the SCSA format.
 
 ## Audit log

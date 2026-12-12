@@ -197,3 +197,6 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - asset is `prototype/assets/index-ByfJ-02P-gen6.js?v=6` (also copied to `web/public/prototype/`). Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.
+- 12 Dec 2026: Year 7 topics are being built in `beta-tests/algebrawl-quadratics/prototype/topics/` (slugs ending `-year7`, per-boss
+  format like `algebraic-expressions-year7`), batch by batch; see master `PROJECT-MEMORY.md` "Year 7 Algebrawl topics build" and
+  `TOPIC-STATUS.md`. The per-boss loader (`index-ByfJ-02P-perboss7.js`) is still beta-only; it moves live with the first approved topic.

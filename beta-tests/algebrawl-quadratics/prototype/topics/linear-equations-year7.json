@@ -1,0 +1,1910 @@
+{
+  "slug": "linear-equations-year7",
+  "title": "Solving Linear Equations",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "eqn7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x + 7 = 15.",
+      "latex": "\\text{Solve }x+7=15\\text{.}",
+      "options": [
+        "x=8",
+        "x=22",
+        "x=15",
+        "x=7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 7 from both sides: x = 15 − 7 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve n − 6 = 9. Type the value of n.",
+      "latex": "\\text{Solve }n-6=9\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 6 to both sides: n = 9 + 6 = 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 4m = 28.",
+      "latex": "\\text{Solve }4m=28\\text{.}",
+      "options": [
+        "m=24",
+        "m=112",
+        "m=7",
+        "m=32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide both sides by 4: m = 28 ÷ 4 = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x/3 = 6.",
+      "latex": "\\text{Solve }\\frac{x}{3}=6\\text{.}",
+      "options": [
+        "x=2",
+        "x=3",
+        "x=18",
+        "x=9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply both sides by 3: x = 6 × 3 = 18.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 5p = 45. Type the value of p.",
+      "latex": "\\text{Solve }5p=45\\text{.}\\\\ \\text{Type the value of }p\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Divide both sides by 5: p = 45 ÷ 5 = 9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve x + 9 = 20, what should you do to both sides?",
+      "latex": "\\text{To solve }x+9=20\\text{, what should}\\\\ \\text{you do to both sides?}",
+      "options": [
+        "\\text{Subtract 9}",
+        "\\text{Add 9}",
+        "\\text{Divide by 9}",
+        "\\text{Subtract 20}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtracting is the inverse of adding, so subtract 9 from both sides: x = 11.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve 6y = 42, what should you do to both sides?",
+      "latex": "\\text{To solve }6y=42\\text{, what should}\\\\ \\text{you do to both sides?}",
+      "options": [
+        "\\text{Divide by 6}",
+        "\\text{Subtract 6}",
+        "\\text{Multiply by 6}",
+        "\\text{Divide by 42}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6y means 6 × y. Dividing is the inverse of multiplying, so divide by 6: y = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve k + 12 = 30. Type the value of k.",
+      "latex": "\\text{Solve }k+12=30\\text{.}\\\\ \\text{Type the value of }k\\text{.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 12 from both sides: k = 30 − 12 = 18.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of x makes x + 8 = 15 true?",
+      "latex": "\\text{Which value of }x\\text{ makes}\\\\ x+8=15\\text{ true?}",
+      "options": [
+        "23",
+        "15",
+        "8",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Check: 7 + 8 = 15, so x = 7 makes the equation true.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 20 = y + 13.",
+      "latex": "\\text{Solve }20=y+13\\text{.}",
+      "options": [
+        "y=33",
+        "y=7",
+        "y=20",
+        "y=13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 13 from both sides: y = 20 − 13 = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve m/5 = 4. Type the value of m.",
+      "latex": "\\text{Solve }\\frac{m}{5}=4\\text{.}\\\\ \\text{Type the value of }m\\text{.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both sides by 5: m = 4 × 5 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve x/4 = 8, what should you do to both sides?",
+      "latex": "\\text{To solve }\\frac{x}{4}=8\\text{, what should}\\\\ \\text{you do to both sides?}",
+      "options": [
+        "\\text{Divide by 4}",
+        "\\text{Multiply by 4}",
+        "\\text{Subtract 4}",
+        "\\text{Multiply by 8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "x/4 means x ÷ 4. Multiplying is the inverse of dividing, so multiply by 4: x = 32.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 7n = 56.",
+      "latex": "\\text{Solve }7n=56\\text{.}",
+      "options": [
+        "n=49",
+        "n=392",
+        "n=63",
+        "n=8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide both sides by 7: n = 56 ÷ 7 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I think of a number and add 15. The answer is 32. What is my number?",
+      "latex": "\\text{I think of a number and add 15.}\\\\ \\text{The answer is 32.}\\\\ \\text{What is my number?}",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo adding 15 by subtracting 15: 32 − 15 = 17.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation means 'a number n plus 6 equals 20'?",
+      "latex": "\\text{Which equation means }\\\\ \\text{“a number }n\\text{ plus 6 equals 20”?}",
+      "options": [
+        "6n=20",
+        "n-6=20",
+        "n+6=20",
+        "n+20=6"
+      ],
+      "correctIndex": 2,
+      "explanation": "n plus 6 is n + 6, and equals 20 gives n + 6 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x − 18 = 7.",
+      "latex": "\\text{Solve }x-18=7\\text{.}",
+      "options": [
+        "x=7",
+        "x=11",
+        "x=18",
+        "x=25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add 18 to both sides: x = 7 + 18 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 3k = 39. Type the value of k.",
+      "latex": "\\text{Solve }3k=39\\text{.}\\\\ \\text{Type the value of }k\\text{.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Divide both sides by 3: k = 39 ÷ 3 = 13.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "eqn7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 2x + 1 = 9.",
+      "latex": "\\text{Solve }2x+1=9\\text{.}",
+      "options": [
+        "x=5",
+        "x=4",
+        "x=8",
+        "x=6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 1 from both sides: 2x = 8. Divide by 2: x = 4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "eqn7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 3x + 5 = 20.",
+      "latex": "\\text{Solve }3x+5=20\\text{.}",
+      "options": [
+        "x=15",
+        "x=12",
+        "x=5",
+        "x=25"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 2n − 7 = 11. Type the value of n.",
+      "latex": "\\text{Solve }2n-7=11\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 7 to both sides: 2n = 18. Divide by 2: n = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve 4x + 3 = 31, what is the first step?",
+      "latex": "\\text{To solve }4x+3=31\\text{,}\\\\ \\text{what is the first step?}",
+      "options": [
+        "\\text{Divide both sides by 4}",
+        "\\text{Add 3 to both sides}",
+        "\\text{Subtract 4 from both sides}",
+        "\\text{Subtract 3 from both sides}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Undo the last operation first: subtract 3 to get 4x = 28, then divide by 4 to get x = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x/2 + 3 = 10.",
+      "latex": "\\text{Solve }\\frac{x}{2}+3=10\\text{.}",
+      "options": [
+        "x=26",
+        "x=17",
+        "x=14",
+        "x=7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtract 3 from both sides: x/2 = 7. Multiply by 2: x = 14.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Subtract 5 from both sides of 3m + 5 = 26. Which equation is left?",
+      "latex": "\\text{Subtract 5 from both sides of}\\\\ 3m+5=26\\text{. Which equation is left?}",
+      "options": [
+        "3m=21",
+        "3m=31",
+        "m=21",
+        "3m=26"
+      ],
+      "correctIndex": 0,
+      "explanation": "3m + 5 − 5 = 3m and 26 − 5 = 21, so 3m = 21.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 5k + 4 = 39. Type the value of k.",
+      "latex": "\\text{Solve }5k+4=39\\text{.}\\\\ \\text{Type the value of }k\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 4 from both sides: 5k = 35. Divide by 5: k = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ari says x = 7 solves 4x − 3 = 25. Which check by substitution is correct?",
+      "latex": "\\text{Ari says }x=7\\text{ solves }4x-3=25\\text{.}\\\\ \\text{Which check by substitution is correct?}",
+      "options": [
+        "4\\times7-3=25\\text{, so yes}",
+        "4+7-3=8\\text{, so no}",
+        "47-3=44\\text{, so no}",
+        "4\\times7+3=31\\text{, so no}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substitute x = 7: 4 × 7 − 3 = 25. The right side is 25, so x = 7 is a solution.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 6 + 4y = 30.",
+      "latex": "\\text{Solve }6+4y=30\\text{.}",
+      "options": [
+        "y=9",
+        "y=24",
+        "y=96",
+        "y=6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract 6 from both sides: 4y = 24. Divide by 4: y = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve p/3 − 2 = 5. Type the value of p.",
+      "latex": "\\text{Solve }\\frac{p}{3}-2=5\\text{.}\\\\ \\text{Type the value of }p\\text{.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 2 to both sides: p/3 = 7. Multiply by 3: p = 21.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve x/4 + 6 = 9, which order of steps is correct?",
+      "latex": "\\text{To solve }\\frac{x}{4}+6=9\\text{,}\\\\ \\text{which order of steps is correct?}",
+      "options": [
+        "\\text{Multiply by 4, then subtract 6}",
+        "\\text{Subtract 6, then multiply by 4}",
+        "\\text{Add 6, then divide by 4}",
+        "\\text{Subtract 6, then divide by 4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Backtrack: undo + 6 first (x/4 = 3), then undo ÷ 4 by multiplying (x = 12).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 7x − 4 = 45.",
+      "latex": "\\text{Solve }7x-4=45\\text{.}",
+      "options": [
+        "x=49",
+        "x=7",
+        "x=42",
+        "x=41"
+      ],
+      "correctIndex": 1,
+      "explanation": "Add 4 to both sides: 7x = 49. Divide by 7: x = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bo says x = 6 solves 3x + 5 = 20. Check: what does 3x + 5 equal when x = 6?",
+      "latex": "\\text{Bo says }x=6\\text{ solves }3x+5=20\\text{.}\\\\ \\text{Check: what does }3x+5\\text{ equal}\\\\ \\text{when }x=6\\text{?}",
+      "acceptedAnswers": [
+        "23"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 6 + 5 = 18 + 5 = 23. That is not 20, so x = 6 is not a solution.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of n makes 4n − 2 = 22 true?",
+      "latex": "\\text{Which value of }n\\text{ makes}\\\\ 4n-2=22\\text{ true?}",
+      "options": [
+        "5",
+        "24",
+        "6",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "Check: 4 × 6 − 2 = 22, so n = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation has the solution x = 3?",
+      "latex": "\\text{Which equation has the solution }x=3\\text{?}",
+      "options": [
+        "2x+5=12",
+        "5x-4=9",
+        "\\frac{x}{3}+4=6",
+        "4x+2=14"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substitute x = 3 into 4x + 2 = 14: the left side equals 14, which matches the right side.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I think of a number, multiply it by 4 and add 7. The answer is 35. What is my number?",
+      "latex": "\\text{I think of a number, multiply it}\\\\ \\text{by 4 and add 7. The answer is 35.}\\\\ \\text{What is my number?}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Backtrack: 35 − 7 = 28, then 28 ÷ 4 = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 8m + 9 = 65.",
+      "latex": "\\text{Solve }8m+9=65\\text{.}",
+      "options": [
+        "m=56",
+        "m=7",
+        "m=48",
+        "m=74"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 9 from both sides: 8m = 56. Divide by 8: m = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 23 = 3x + 2.",
+      "latex": "\\text{Solve }23=3x+2\\text{.}",
+      "options": [
+        "x=7",
+        "x=21",
+        "x=18",
+        "x=25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 2 from both sides: 3x = 21. Divide by 3: x = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve n/6 + 4 = 9. Type the value of n.",
+      "latex": "\\text{Solve }\\frac{n}{6}+4=9\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 4 from both sides: n/6 = 5. Multiply by 6: n = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "eqn7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Footy tickets cost t dollars each. Three tickets plus a 5 dollar booking fee cost 47 dollars. Which equation matches?",
+      "latex": "\\text{Footy tickets cost }\\$t\\text{ each. Three}\\\\ \\text{tickets plus a }\\$5\\text{ booking fee cost}\\\\ \\$47\\text{. Which equation matches?}",
+      "options": [
+        "5t+3=47",
+        "3t+5=47",
+        "3t-5=47",
+        "\\frac{t}{3}+5=47"
+      ],
+      "correctIndex": 1,
+      "explanation": "Three tickets cost 3t, and the fee adds 5, so 3t + 5 = 47.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Pies cost the same price each. 4 pies and a 3 dollar drink cost 23 dollars. Find the price of one pie. Type the number of dollars.",
+      "latex": "\\text{Pies cost the same price each.}\\\\ \\text{4 pies and a }\\$3\\text{ drink cost }\\$23\\text{.}\\\\ \\text{Find the price of one pie.}\\\\ \\text{Type the number of dollars.}",
+      "acceptedAnswers": [
+        "5",
+        "5.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4p + 3 = 23, so 4p = 20 and p = 5. One pie costs 5 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "I think of a number, divide it by 3, then subtract 4. The answer is 5. What is my number?",
+      "latex": "\\text{I think of a number, divide it by 3,}\\\\ \\text{then subtract 4. The answer is 5.}\\\\ \\text{What is my number?}",
+      "options": [
+        "3",
+        "27",
+        "19",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Backtrack: 5 + 4 = 9, then 9 × 3 = 27.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Surf lessons cost 20 dollars each, plus a 10 dollar board hire fee. Kai paid 90 dollars. How many lessons did Kai have?",
+      "latex": "\\text{Surf lessons cost }\\$20\\text{ each, plus a}\\\\ \\$10\\text{ board hire fee. Kai paid }\\$90\\text{.}\\\\ \\text{How many lessons did Kai have?}",
+      "options": [
+        "5",
+        "80",
+        "4.5",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "20L + 10 = 90, so 20L = 80 and L = 4 lessons.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Jo has some stickers. She gets 8 more and now has 31. Solve s + 8 = 31 to find how many she had at the start.",
+      "latex": "\\text{Jo has some stickers. She gets}\\\\ \\text{8 more and now has 31.}\\\\ \\text{Solve }s+8=31\\text{ to find how many}\\\\ \\text{she had at the start.}",
+      "acceptedAnswers": [
+        "23"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "s = 31 − 8 = 23 stickers.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a perimeter of 52 cm. Solve 4s = 52 to find the length of one side.",
+      "latex": "\\text{A square has a perimeter of 52 cm.}\\\\ \\text{Solve }4s=52\\text{ to find the length}\\\\ \\text{of one side.}",
+      "options": [
+        "48\\text{ cm}",
+        "208\\text{ cm}",
+        "13\\text{ cm}",
+        "56\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide both sides by 4: s = 52 ÷ 4 = 13 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "'I think of a number, double it and subtract 5. The answer is 17.' Which equation matches?",
+      "latex": "\\text{“I think of a number, double it and}\\\\ \\text{subtract 5. The answer is 17.”}\\\\ \\text{Which equation matches?}",
+      "options": [
+        "2n-5=17",
+        "2n+5=17",
+        "\\frac{n}{2}-5=17",
+        "5n-2=17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Double the number is 2n, then subtract 5: 2n − 5 = 17.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I think of a number, multiply it by 6, then add 9. The answer is 57. What is my number?",
+      "latex": "\\text{I think of a number, multiply it}\\\\ \\text{by 6, then add 9. The answer is 57.}\\\\ \\text{What is my number?}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Backtrack: 57 − 9 = 48, then 48 ÷ 6 = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Perth taxi charges 4 dollars plus 2 dollars per km. A ride cost 22 dollars. How many kilometres was the ride?",
+      "latex": "\\text{A Perth taxi charges }\\$4\\text{ plus }\\$2\\\\ \\text{per km. A ride cost }\\$22\\text{.}\\\\ \\text{How many kilometres was the ride?}",
+      "options": [
+        "13\\text{ km}",
+        "18\\text{ km}",
+        "7\\text{ km}",
+        "9\\text{ km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2k + 4 = 22, so 2k = 18 and k = 9 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Rottnest trip costs 8 dollars per student, plus 20 dollars for bike hire. The total is 140 dollars. How many students went?",
+      "latex": "\\text{A Rottnest trip costs }\\$8\\text{ per student,}\\\\ \\text{plus }\\$20\\text{ for bike hire.}\\\\ \\text{The total is }\\$140\\text{.}\\\\ \\text{How many students went?}",
+      "options": [
+        "15",
+        "20",
+        "120",
+        "17.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "8n + 20 = 140, so 8n = 120 and n = 15 students.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ella saved the same amount each week for 6 weeks. Then she got 15 dollars as a gift. She now has 93 dollars. How much did she save each week? Type the number of dollars.",
+      "latex": "\\text{Ella saved the same amount each}\\\\ \\text{week for 6 weeks. Then she got }\\$15\\\\ \\text{as a gift. She now has }\\$93\\text{.}\\\\ \\text{How much did she save each week?}\\\\ \\text{Type the number of dollars.}",
+      "acceptedAnswers": [
+        "13",
+        "13.00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6s + 15 = 93, so 6s = 78 and s = 13 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ty says x = 9 solves 6x − 9 = 39. Which check by substitution is correct?",
+      "latex": "\\text{Ty says }x=9\\text{ solves }6x-9=39\\text{.}\\\\ \\text{Which check by substitution is correct?}",
+      "options": [
+        "6+9-9=6\\text{, so no}",
+        "69-9=60\\text{, so no}",
+        "6\\times9+9=63\\text{, so no}",
+        "6\\times9-9=45\\text{, so no}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substitute x = 9: 6 × 9 − 9 = 45. The right side is 39, so x = 9 is not a solution.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of x makes 5x + 5 = 40 true?",
+      "latex": "\\text{Which value of }x\\text{ makes}\\\\ 5x+5=40\\text{ true?}",
+      "options": [
+        "9",
+        "7",
+        "35",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "5x = 40 − 5 = 35, so x = 35 ÷ 5 = 7. Check: 5 × 7 + 5 = 40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I think of a number, divide it by 5, then add 7. The answer is 11. What is my number?",
+      "latex": "\\text{I think of a number, divide it by 5,}\\\\ \\text{then add 7. The answer is 11.}\\\\ \\text{What is my number?}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Backtrack: 11 − 7 = 4, then 4 × 5 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A phone plan costs 15 dollars per month plus a 30 dollar sign-up fee. After how many months will Sam have paid 120 dollars in total?",
+      "latex": "\\text{A phone plan costs }\\$15\\text{ per month}\\\\ \\text{plus a }\\$30\\text{ sign-up fee.}\\\\ \\text{After how many months will Sam}\\\\ \\text{have paid }\\$120\\text{ in total?}",
+      "options": [
+        "6",
+        "10",
+        "90",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "15m + 30 = 120, so 15m = 90 and m = 6 months.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number divided by 4, plus 3, equals 10. Which equation matches?",
+      "latex": "\\text{A number divided by 4, plus 3,}\\\\ \\text{equals 10. Which equation matches?}",
+      "options": [
+        "4n+3=10",
+        "\\frac{4}{n}+3=10",
+        "\\frac{n}{4}+3=10",
+        "\\frac{n}{4}-3=10"
+      ],
+      "correctIndex": 2,
+      "explanation": "A number divided by 4 is n/4, then plus 3: n/4 + 3 = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "At a sausage sizzle, sausages sell for 3 dollars each. The cash box started with 40 dollars and now has 190 dollars. How many sausages were sold?",
+      "latex": "\\text{At a sausage sizzle, sausages sell}\\\\ \\text{for }\\$3\\text{ each. The cash box started}\\\\ \\text{with }\\$40\\text{ and now has }\\$190\\text{.}\\\\ \\text{How many sausages were sold?}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3s + 40 = 190, so 3s = 150 and s = 50 sausages.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball team scored the same number of goals in each of 4 quarters, plus 2 in extra time. They scored 46 goals in total. How many goals in each quarter?",
+      "latex": "\\text{A netball team scored the same}\\\\ \\text{number of goals in each of 4}\\\\ \\text{quarters, plus 2 in extra time.}\\\\ \\text{They scored 46 goals in total.}\\\\ \\text{How many goals in each quarter?}",
+      "options": [
+        "12",
+        "44",
+        "11",
+        "9.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "4g + 2 = 46, so 4g = 44 and g = 11 goals.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x + 9 = 4.",
+      "latex": "\\text{Solve }x+9=4\\text{.}",
+      "options": [
+        "x=-5",
+        "x=13",
+        "x=5",
+        "x=4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 9 from both sides: x = 4 − 9 = −5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 2x = 7. Type the answer as a decimal.",
+      "latex": "\\text{Solve }2x=7\\text{.}\\\\ \\text{Type the answer as a decimal.}",
+      "acceptedAnswers": [
+        "7/2",
+        "3.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Divide both sides by 2: x = 7 ÷ 2 = 3.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 4m = 3.",
+      "latex": "\\text{Solve }4m=3\\text{.}",
+      "options": [
+        "m=-1",
+        "m=12",
+        "m=\\frac{3}{4}",
+        "m=\\frac{4}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide both sides by 4: m = 3 ÷ 4 = 3/4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve n − 3.5 = 2.8.",
+      "latex": "\\text{Solve }n-3.5=2.8\\text{.}",
+      "options": [
+        "n=0.7",
+        "n=5.13",
+        "n=6.3",
+        "n=2.8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add 3.5 to both sides: n = 2.8 + 3.5 = 6.3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve x/4 = 2.5. Type the value of x.",
+      "latex": "\\text{Solve }\\frac{x}{4}=2.5\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both sides by 4: x = 2.5 × 4 = 10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The temperature rose by 7 °C to reach 2 °C. Solve t + 7 = 2 to find the starting temperature.",
+      "latex": "\\text{The temperature rose by 7 °C to}\\\\ \\text{reach 2 °C. Solve }t+7=2\\text{ to find}\\\\ \\text{the starting temperature.}",
+      "options": [
+        "9\\text{ °C}",
+        "5\\text{ °C}",
+        "2\\text{ °C}",
+        "-5\\text{ °C}"
+      ],
+      "correctIndex": 3,
+      "explanation": "t = 2 − 7 = −5. It started at −5 °C.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 5x + 2 = 4.",
+      "latex": "\\text{Solve }5x+2=4\\text{.}",
+      "options": [
+        "x=\\frac{2}{5}",
+        "x=\\frac{6}{5}",
+        "x=2",
+        "x=\\frac{4}{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 2 from both sides: 5x = 2. Divide by 5: x = 2/5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "eqn7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve k − 4 = −9. Type the value of k.",
+      "latex": "\\text{Solve }k-4=-9\\text{.}\\\\ \\text{Type the value of }k\\text{.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 4 to both sides: k = −9 + 4 = −5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of x is a solution of 4x − 3 = 7?",
+      "latex": "\\text{Which value of }x\\text{ is a solution}\\\\ \\text{of }4x-3=7\\text{?}",
+      "options": [
+        "1",
+        "2.5",
+        "10",
+        "4.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "4x = 10, so x = 2.5. Check: 4 × 2.5 − 3 = 10 − 3 = 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "eqn7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x + 2/5 = 4/5.",
+      "latex": "\\text{Solve }x+\\frac{2}{5}=\\frac{4}{5}\\text{.}",
+      "options": [
+        "x=\\frac{6}{5}",
+        "x=\\frac{4}{5}",
+        "x=\\frac{8}{25}",
+        "x=\\frac{2}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract 2/5 from both sides: x = 4/5 − 2/5 = 2/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 3x + 1 = 3. Type the answer as a simplest fraction.",
+      "latex": "\\text{Solve }3x+1=3\\text{.}\\\\ \\text{Type the answer as a simplest fraction.}",
+      "acceptedAnswers": [
+        "2/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 1 from both sides: 3x = 2. Divide by 3: x = 2/3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "eqn7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation has the solution x = −4?",
+      "latex": "\\text{Which equation has the solution }x=-4\\text{?}",
+      "options": [
+        "x+9=5",
+        "x+5=9",
+        "x-9=5",
+        "4x=16"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substitute x = −4 into x + 9 = 5: the left side equals 5, which matches the right side.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 2x − 5 = 4.",
+      "latex": "\\text{Solve }2x-5=4\\text{.}",
+      "options": [
+        "x=9",
+        "x=7",
+        "x=4.5",
+        "x=2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add 5 to both sides: 2x = 9. Divide by 2: x = 4.5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "eqn7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve n + 15 = 6. Type the value of n.",
+      "latex": "\\text{Solve }n+15=6\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "-9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 15 from both sides: n = 6 − 15 = −9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To solve x/5 − 1.5 = 2, what is the first step?",
+      "latex": "\\text{To solve }\\frac{x}{5}-1.5=2\\text{,}\\\\ \\text{what is the first step?}",
+      "options": [
+        "\\text{Multiply both sides by 5}",
+        "\\text{Add 1.5 to both sides}",
+        "\\text{Subtract 1.5 from both sides}",
+        "\\text{Divide both sides by 5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Undo the last operation first: add 1.5 to get x/5 = 3.5, then multiply by 5: x = 17.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 8p = 20.",
+      "latex": "\\text{Solve }8p=20\\text{.}",
+      "options": [
+        "p=12",
+        "p=160",
+        "p=0.4",
+        "p=2.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide both sides by 8: p = 20 ÷ 8 = 2.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve x/2 = 1.8. Type the value of x.",
+      "latex": "\\text{Solve }\\frac{x}{2}=1.8\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
+      "acceptedAnswers": [
+        "18/5",
+        "3.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both sides by 2: x = 1.8 × 2 = 3.6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "eqn7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 10x + 3 = 8.",
+      "latex": "\\text{Solve }10x+3=8\\text{.}",
+      "options": [
+        "x=1.1",
+        "x=0.5",
+        "x=5",
+        "x=0.8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract 3 from both sides: 10x = 5. Divide by 10: x = 0.5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "eqn7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 4x + 7 = 10.",
+      "latex": "\\text{Solve }4x+7=10\\text{.}",
+      "options": [
+        "x=\\frac{17}{4}",
+        "x=3",
+        "x=\\frac{3}{4}",
+        "x=\\frac{5}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtract 7 from both sides: 4x = 3. Divide by 4: x = 3/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve n/3 + 2.5 = 4. Type the value of n.",
+      "latex": "\\text{Solve }\\frac{n}{3}+2.5=4\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "acceptedAnswers": [
+        "9/2",
+        "4.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 2.5 from both sides: n/3 = 1.5. Multiply by 3: n = 4.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jules solved 2x + 6 = 20 like this: 2x = 26, so x = 13. What went wrong?",
+      "latex": "\\text{Jules solved }2x+6=20\\text{ like this:}\\\\ 2x=26\\text{, so }x=13\\text{.}\\\\ \\text{What went wrong?}",
+      "options": [
+        "\\text{20 should be divided by 2 first}",
+        "\\text{6 was added instead of subtracted}",
+        "\\text{It should multiply by 2, not divide}",
+        "\\text{Nothing, }x=13\\text{ is correct}"
+      ],
+      "correctIndex": 1,
+      "explanation": "To undo + 6 you subtract 6: 2x = 14, so x = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x = 4 is the solution of ax + 3 = 23. What is the value of a?",
+      "latex": "x=4\\text{ is the solution of }ax+3=23\\text{.}\\\\ \\text{What is the value of }a\\text{?}",
+      "options": [
+        "a=6.5",
+        "a=20",
+        "a=80",
+        "a=5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substitute x = 4: 4a + 3 = 23, so 4a = 20 and a = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the number c so that x = 6 is the solution of 3x + c = 25.",
+      "latex": "\\text{Find the number }c\\text{ so that }x=6\\\\ \\text{is the solution of }3x+c=25\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Substitute x = 6: 18 + c = 25, so c = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 6m − 1.5 = 7.5.",
+      "latex": "\\text{Solve }6m-1.5=7.5\\text{.}",
+      "options": [
+        "m=1",
+        "m=1.5",
+        "m=9",
+        "m=2.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "Add 1.5 to both sides: 6m = 9. Divide by 6: m = 1.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which story fits 3n + 4 = 25?",
+      "latex": "\\text{Which story fits }3n+4=25\\text{?}",
+      "options": [
+        "4\\text{ bags of }n\\text{ lollies and 3 more make 25}",
+        "3\\text{ bags of }n\\text{ lollies, eat 4, leaves 25}",
+        "n\\text{ lollies shared by 3, plus 4, is 25}",
+        "3\\text{ bags of }n\\text{ lollies and 4 more make 25}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 bags of n lollies is 3n, and 4 more gives 3n + 4 = 25. Each bag has 7 lollies.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 5x − 4 = 0. Type a simplest fraction or a decimal.",
+      "latex": "\\text{Solve }5x-4=0\\text{.}\\\\ \\text{Type a simplest fraction or a decimal.}",
+      "acceptedAnswers": [
+        "4/5",
+        "0.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 4 to both sides: 5x = 4. Divide by 5: x = 4/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 2 + 3x = 3.5.",
+      "latex": "\\text{Solve }2+3x=3.5\\text{.}",
+      "options": [
+        "x=0.5",
+        "x=0.25",
+        "x=1.5",
+        "x=4.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 2 from both sides: 3x = 1.5. Divide by 3: x = 0.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lena solved x/4 − 3 = 2 like this: x/4 = 5, so x = 5/4. What is the correct solution?",
+      "latex": "\\text{Lena solved }\\frac{x}{4}-3=2\\text{ like this:}\\\\ \\frac{x}{4}=5\\text{, so }x=\\frac{5}{4}\\text{.}\\\\ \\text{What is the correct solution?}",
+      "options": [
+        "x=20",
+        "x=\\frac{5}{4}",
+        "x=11",
+        "x=5"
+      ],
+      "correctIndex": 0,
+      "explanation": "x/4 = 5 is right, but then multiply by 4: x = 5 × 4 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I think of a number, halve it, then subtract 3.5. The answer is 4. What is my number?",
+      "latex": "\\text{I think of a number, halve it, then}\\\\ \\text{subtract 3.5. The answer is 4.}\\\\ \\text{What is my number?}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Backtrack: 4 + 3.5 = 7.5, then 7.5 × 2 = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation has the solution x = 1/2?",
+      "latex": "\\text{Which equation has the solution }x=\\frac{1}{2}\\text{?}",
+      "options": [
+        "2x+1=3",
+        "4x-1=3",
+        "4x+1=3",
+        "6x+1=3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Substitute x = 1/2 into 4x + 1 = 3: the left side equals 3, which matches the right side.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve 9 = x/2 + 7.5.",
+      "latex": "\\text{Solve }9=\\frac{x}{2}+7.5\\text{.}",
+      "options": [
+        "x=33",
+        "x=0.75",
+        "x=10.5",
+        "x=3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract 7.5 from both sides: x/2 = 1.5. Multiply by 2: x = 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Solve 6n + 5 = 8. Type a simplest fraction or a decimal.",
+      "latex": "\\text{Solve }6n+5=8\\text{.}\\\\ \\text{Type a simplest fraction or a decimal.}",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract 5 from both sides: 6n = 3. Divide by 6: n = 1/2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Start with x, multiply by 5, then subtract 2. The result is 10.5. What is x?",
+      "latex": "\\text{Start with }x\\text{, multiply by 5, then}\\\\ \\text{subtract 2. The result is 10.5.}\\\\ \\text{What is }x\\text{?}",
+      "options": [
+        "x=1.7",
+        "x=12.5",
+        "x=2.5",
+        "x=4.1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Backtrack: 10.5 + 2 = 12.5, then 12.5 ÷ 5 = 2.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pia says x = −3 solves x + 10 = 7. Which check is correct?",
+      "latex": "\\text{Pia says }x=-3\\text{ solves }x+10=7\\text{.}\\\\ \\text{Which check is correct?}",
+      "options": [
+        "3+10=13\\text{, so no}",
+        "-3+10=7\\text{, so yes}",
+        "-3-10=-13\\text{, so no}",
+        "-3+10=-7\\text{, so no}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Start at −3 and add 10: −3 + 10 = 7. That matches the right side, so x = −3 is a solution.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the number c so that x = 1.5 is the solution of 2x + c = 10.",
+      "latex": "\\text{Find the number }c\\text{ so that }x=1.5\\\\ \\text{is the solution of }2x+c=10\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Substitute x = 1.5: 3 + c = 10, so c = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "eqn7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Solve x/5 + 0.5 = 2.",
+      "latex": "\\text{Solve }\\frac{x}{5}+0.5=2\\text{.}",
+      "options": [
+        "x=7.5",
+        "x=12.5",
+        "x=0.3",
+        "x=9.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract 0.5 from both sides: x/5 = 1.5. Multiply by 5: x = 7.5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "eqn7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia is 4 years older than twice her brother's age. Mia is 18. How old is her brother?",
+      "latex": "\\text{Mia is 4 years older than twice}\\\\ \\text{her brother's age. Mia is 18.}\\\\ \\text{How old is her brother?}",
+      "options": [
+        "7",
+        "11",
+        "14",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "2b + 4 = 18, so 2b = 14 and b = 7. Her brother is 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 7 cm wide and has a perimeter of 46 cm. Find its length. Type the number of cm.",
+      "latex": "\\text{A rectangle is 7 cm wide and has}\\\\ \\text{a perimeter of 46 cm. Find its}\\\\ \\text{length. Type the number of cm.}",
+      "acceptedAnswers": [
+        "16",
+        "16cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2l + 2 × 7 = 46, so 2l + 14 = 46, 2l = 32 and l = 16 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rottnest bike hire costs 18 dollars plus 6.50 dollars per hour. Zoe paid 44 dollars. Which equation finds the hours h?",
+      "latex": "\\text{Rottnest bike hire costs }\\$18\\text{ plus}\\\\ \\$6.50\\text{ per hour. Zoe paid }\\$44\\text{.}\\\\ \\text{Which equation finds the hours }h\\text{?}",
+      "options": [
+        "6.5h+18=44",
+        "18h+6.5=44",
+        "6.5h-18=44",
+        "\\frac{h}{6.5}+18=44"
+      ],
+      "correctIndex": 0,
+      "explanation": "h hours cost 6.5h, plus the 18 dollar fee: 6.5h + 18 = 44. So 6.5h = 26 and h = 4 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A taxi charges 3.50 dollars plus 2 dollars per km. A trip cost 19.50 dollars. How long was the trip?",
+      "latex": "\\text{A taxi charges }\\$3.50\\text{ plus }\\$2\\text{ per km.}\\\\ \\text{A trip cost }\\$19.50\\text{.}\\\\ \\text{How long was the trip?}",
+      "options": [
+        "8\\text{ km}",
+        "11.5\\text{ km}",
+        "16\\text{ km}",
+        "6.25\\text{ km}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2k + 3.5 = 19.5, so 2k = 16 and k = 8 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tom deposits 45 dollars and his balance becomes 20 dollars. What was his balance before? Type a whole number (it may be negative).",
+      "latex": "\\text{Tom deposits }\\$45\\text{ and his balance}\\\\ \\text{becomes }\\$20\\text{. What was his balance}\\\\ \\text{before? Type a whole number}\\\\ \\text{(it may be negative).}",
+      "acceptedAnswers": [
+        "-25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b + 45 = 20, so b = 20 − 45 = −25. He was 25 dollars overdrawn.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ravi thinks of a number, divides it by 4, then adds 2.5. The answer is 6. What is Ravi's number?",
+      "latex": "\\text{Ravi thinks of a number, divides it}\\\\ \\text{by 4, then adds 2.5. The answer}\\\\ \\text{is 6. What is Ravi's number?}",
+      "options": [
+        "34",
+        "0.875",
+        "14",
+        "21.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Backtrack: 6 − 2.5 = 3.5, then 3.5 × 4 = 14.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Equation A: 3x + 4 = 19. Equation B: x/2 − 1 = 2. Which statement is true?",
+      "latex": "\\text{Equation A: }3x+4=19\\\\ \\text{Equation B: }\\frac{x}{2}-1=2\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{A has the larger solution}",
+        "\\text{They have the same solution}",
+        "\\text{B has the larger solution}",
+        "\\text{B has no whole-number solution}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A: 3x = 15, so x = 5. B: x/2 = 3, so x = 6. B's solution is larger.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Three movie tickets and a 4.50 dollar popcorn cost 54 dollars. Find the price of one ticket in dollars.",
+      "latex": "\\text{Three movie tickets and a }\\$4.50\\\\ \\text{popcorn cost }\\$54\\text{. Find the price}\\\\ \\text{of one ticket in dollars.}",
+      "acceptedAnswers": [
+        "33/2",
+        "16.5",
+        "16.50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3t + 4.5 = 54, so 3t = 49.5 and t = 16.5. A ticket costs 16.50 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 12 m long and has a perimeter of 40 m. Which equation finds the width w?",
+      "latex": "\\text{A rectangle is 12 m long and has a}\\\\ \\text{perimeter of 40 m. Which equation}\\\\ \\text{finds the width }w\\text{?}",
+      "options": [
+        "2w+12=40",
+        "2w+24=40",
+        "w+12=40",
+        "12w=40"
+      ],
+      "correctIndex": 1,
+      "explanation": "The perimeter is two widths plus two lengths: 2w + 24 = 40, so 2w = 16 and w = 8 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A plumber charges a 50 dollar call-out fee plus 40 dollars per hour. A bill was 190 dollars. How many hours did the job take?",
+      "latex": "\\text{A plumber charges a }\\$50\\text{ call-out fee}\\\\ \\text{plus }\\$40\\text{ per hour. A bill was }\\$190\\text{.}\\\\ \\text{How many hours did the job take?}",
+      "options": [
+        "6",
+        "3.5",
+        "140",
+        "4.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "40h + 50 = 190, so 40h = 140 and h = 3.5 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "On Bluff Knoll the temperature rose by 6 °C to reach 4 °C. What was the starting temperature? Type the number only.",
+      "latex": "\\text{On Bluff Knoll the temperature rose}\\\\ \\text{by 6 °C to reach 4 °C. What was}\\\\ \\text{the starting temperature?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-2",
+        "-2°c"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "t + 6 = 4, so t = 4 − 6 = −2 °C.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At the canteen, 5 wraps and a 2.50 dollar juice cost 20 dollars in total. How much is one wrap?",
+      "latex": "\\text{At the canteen, 5 wraps and a}\\\\ \\$2.50\\text{ juice cost }\\$20\\text{ in total.}\\\\ \\text{How much is one wrap?}",
+      "options": [
+        "\\$4.50",
+        "\\$3.50",
+        "\\$17.50",
+        "\\$1.50"
+      ],
+      "correctIndex": 1,
+      "explanation": "5w + 2.5 = 20, so 5w = 17.5 and w = 3.5. One wrap costs 3.50 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ava solved x/3 + 5 = 11 and got x = 2. What went wrong?",
+      "latex": "\\text{Ava solved }\\frac{x}{3}+5=11\\text{ and got }x=2\\text{.}\\\\ \\text{What went wrong?}",
+      "options": [
+        "\\text{Added 5 instead of subtracting}",
+        "\\text{Multiplied by 3 before subtracting}",
+        "\\text{Nothing, }x=2\\text{ is correct}",
+        "\\text{Divided by 3 instead of multiplying}"
+      ],
+      "correctIndex": 3,
+      "explanation": "x/3 = 11 − 5 = 6. To undo ÷ 3, multiply: x = 18. Ava worked out 6 ÷ 3 = 2 instead.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle is 15.5 cm long and has a perimeter of 50 cm. Find its width. Type the number of cm.",
+      "latex": "\\text{A rectangle is 15.5 cm long and has}\\\\ \\text{a perimeter of 50 cm. Find its}\\\\ \\text{width. Type the number of cm.}",
+      "acceptedAnswers": [
+        "19/2",
+        "9.5",
+        "19/2cm",
+        "9.5cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2w + 31 = 50, so 2w = 19 and w = 9.5 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "I think of a number, multiply it by 8, then add 5. The answer is 7. What is my number?",
+      "latex": "\\text{I think of a number, multiply it by}\\\\ \\text{8, then add 5. The answer is 7.}\\\\ \\text{What is my number?}",
+      "options": [
+        "\\frac{3}{2}",
+        "2",
+        "\\frac{7}{8}",
+        "\\frac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Backtrack: 7 − 5 = 2, then 2 ÷ 8 = 1/4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation has a negative solution?",
+      "latex": "\\text{Which equation has a}\\\\ \\text{negative solution?}",
+      "options": [
+        "x-12=7",
+        "7x=12",
+        "\\frac{x}{7}=12",
+        "x+12=7"
+      ],
+      "correctIndex": 3,
+      "explanation": "x + 12 = 7 gives x = 7 − 12 = −5. The others give 19, 12/7 and 84.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Dad's age is 4 more than 3 times Kim's age. Dad is 43. How old is Kim?",
+      "latex": "\\text{Dad's age is 4 more than 3 times}\\\\ \\text{Kim's age. Dad is 43.}\\\\ \\text{How old is Kim?}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3k + 4 = 43, so 3k = 39 and k = 13. Kim is 13.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "eqn7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In footy, a goal is 6 points and a behind is 1 point. A team kicked 9 behinds and scored 75 points. How many goals did they kick?",
+      "latex": "\\text{In footy, a goal is 6 points and a}\\\\ \\text{behind is 1 point. A team kicked}\\\\ \\text{9 behinds and scored 75 points.}\\\\ \\text{How many goals did they kick?}",
+      "options": [
+        "14",
+        "66",
+        "11",
+        "3.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "6g + 9 = 75, so 6g = 66 and g = 11 goals.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
