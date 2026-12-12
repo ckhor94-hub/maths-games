@@ -541,6 +541,69 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/ratios-year7.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 index notation and powers of 10",
+   "topic": "index-notation-year7",
+   "topicGroup": "index-notation-y7",
+   "title": "Index Notation and Powers of 10",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/index-notation-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 prime factorisation",
+   "topic": "prime-factorisation-year7",
+   "topicGroup": "prime-factorisation-y7",
+   "title": "Prime Factorisation",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/prime-factorisation-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 squares, cubes and roots",
+   "topic": "squares-cubes-roots-year7",
+   "topicGroup": "squares-cubes-roots-y7",
+   "title": "Squares, Cubes and Roots",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/squares-cubes-roots-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }

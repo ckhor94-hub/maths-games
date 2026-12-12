@@ -1,0 +1,1898 @@
+{
+  "slug": "index-notation-year7",
+  "title": "Index Notation and Powers of 10",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "idx7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 5³, which number is the base?",
+      "latex": "\\text{In }5^{3}\\text{, which number is the base?}",
+      "options": [
+        "3",
+        "125",
+        "5",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "The base is the number being multiplied, 5. The index 3 says how many 5s: 5³ = 5 × 5 × 5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 7⁴, which number is the index?",
+      "latex": "\\text{In }7^{4}\\text{, which number is the index?}",
+      "options": [
+        "4",
+        "7",
+        "28",
+        "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "The index is the small raised number, 4. It says 7 is multiplied by itself 4 times.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2³.",
+      "latex": "\\text{Evaluate }2^{3}\\text{.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ means three 2s multiplied: 2 × 2 × 2 = 8.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 6 × 6 × 6 × 6 in index form.",
+      "latex": "\\text{Write }6\\times 6\\times 6\\times 6\\text{ in index form.}",
+      "options": [
+        "4^{6}",
+        "6\\times 4",
+        "6^{3}",
+        "6^{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are four 6s multiplied, so the base is 6 and the index is 4: 6⁴.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 3².",
+      "latex": "\\text{Evaluate }3^{2}\\text{.}",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "3² means 3 × 3 = 9, not 3 × 2.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 10³.",
+      "latex": "\\text{Evaluate }10^{3}\\text{.}",
+      "acceptedAnswers": [
+        "1000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 10 × 10 = 1000. That is 1 followed by 3 zeros.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is 4³ written as repeated multiplication?",
+      "latex": "\\text{Which is }4^{3}\\text{ written as}\\\\ \\text{repeated multiplication?}",
+      "options": [
+        "4\\times 3",
+        "4\\times 4\\times 4",
+        "3\\times 3\\times 3\\times 3",
+        "4\\times 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The index 3 means three 4s multiplied together: 4 × 4 × 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 5².",
+      "latex": "\\text{Evaluate }5^{2}\\text{.}",
+      "options": [
+        "10",
+        "32",
+        "7",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "5² means 5 × 5 = 25.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2 × 2 × 2 × 2 × 2 = 2 to the power n. What is n? Type the index.",
+      "latex": "2\\times 2\\times 2\\times 2\\times 2=2^{n}\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are five 2s multiplied, so the index is 5: 2⁵.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 10².",
+      "latex": "\\text{Evaluate }10^{2}\\text{.}",
+      "options": [
+        "100",
+        "20",
+        "1000",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "10² means 10 × 10 = 100.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 10⁶ as an ordinary number.",
+      "latex": "\\text{Write }10^{6}\\text{ as an ordinary number.}",
+      "options": [
+        "100\\,000",
+        "60",
+        "1\\,000\\,000",
+        "10\\,000\\,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "10⁶ is six 10s multiplied: 1 followed by 6 zeros, which is 1 000 000.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 4².",
+      "latex": "\\text{Evaluate }4^{2}\\text{.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4² means 4 × 4 = 16.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "idx7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is three to the power of four?",
+      "latex": "\\text{Which is }\\textit{three to the power of four}\\text{?}",
+      "options": [
+        "4^{3}",
+        "3\\times 4",
+        "34",
+        "3^{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Three is the base and four is the index, so it is 3⁴ = 3 × 3 × 3 × 3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 2⁴.",
+      "latex": "\\text{Evaluate }2^{4}\\text{.}",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "2⁴ means four 2s multiplied: 2 × 2 × 2 × 2 = 16.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 10 × 10 × 10 × 10 as an ordinary number.",
+      "latex": "\\text{Write }10\\times 10\\times 10\\times 10\\\\ \\text{as an ordinary number.}",
+      "acceptedAnswers": [
+        "10000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Four 10s multiplied give 1 followed by 4 zeros: 10 000.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 6².",
+      "latex": "\\text{Evaluate }6^{2}\\text{.}",
+      "options": [
+        "12",
+        "64",
+        "36",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "6² means 6 × 6 = 36.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How do you say 10⁴ as a number?",
+      "latex": "\\text{How do you say }10^{4}\\text{ as a number?}",
+      "options": [
+        "\\text{ten thousand}",
+        "\\text{one thousand}",
+        "\\text{forty}",
+        "\\text{one hundred thousand}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10⁴ = 10 × 10 × 10 × 10 = 10 000, which is ten thousand.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 3³.",
+      "latex": "\\text{Evaluate }3^{3}\\text{.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3³ means three 3s multiplied: 3 × 3 × 3 = 27.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 2⁵.",
+      "latex": "\\text{Evaluate }2^{5}\\text{.}",
+      "options": [
+        "10",
+        "32",
+        "25",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "2⁵ means five 2s multiplied: 2 × 2 × 2 × 2 × 2 = 32.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 10 × 10 × 10 × 10 × 10 in index form.",
+      "latex": "\\text{Write }10\\times 10\\times 10\\times 10\\times 10\\\\ \\text{in index form.}",
+      "options": [
+        "5^{10}",
+        "10\\times 5",
+        "10^{4}",
+        "10^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are five 10s multiplied, so the base is 10 and the index is 5: 10⁵.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 3⁴.",
+      "latex": "\\text{Evaluate }3^{4}\\text{.}",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3⁴ means four 3s multiplied: 3 × 3 × 3 × 3 = 81.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 10⁵ as an ordinary number.",
+      "latex": "\\text{Write }10^{5}\\text{ as an ordinary number.}",
+      "options": [
+        "100\\,000",
+        "10\\,000",
+        "50",
+        "1\\,000\\,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "10⁵ is 1 followed by 5 zeros: 100 000.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which power of 10 is equal to 10 000?",
+      "latex": "\\text{Which power of 10 is equal to }10\\,000\\text{?}",
+      "options": [
+        "10^{5}",
+        "4^{10}",
+        "10^{4}",
+        "10^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 000 is 1 followed by 4 zeros, so it is four 10s multiplied: 10⁴.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 5³.",
+      "latex": "\\text{Evaluate }5^{3}\\text{.}",
+      "acceptedAnswers": [
+        "125"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5³ means three 5s multiplied: 5 × 5 × 5 = 125.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 2³ × 5.",
+      "latex": "\\text{Evaluate }2^{3}\\times 5\\text{.}",
+      "options": [
+        "40",
+        "30",
+        "1000",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work out the power first: 2³ = 8. Then 8 × 5 = 40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 4³.",
+      "latex": "\\text{Evaluate }4^{3}\\text{.}",
+      "options": [
+        "12",
+        "81",
+        "64",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "4³ means three 4s multiplied: 4 × 4 × 4 = 64.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "10 to the power n = 1 000 000. What is n? Type the index.",
+      "latex": "10^{n}=1\\,000\\,000\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 000 000 is 1 followed by 6 zeros, so it is 10⁶ and n = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 10² + 10³.",
+      "latex": "\\text{Evaluate }10^{2}+10^{3}\\text{.}",
+      "options": [
+        "100\\,000",
+        "50",
+        "11\\,000",
+        "1100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Work out each power, then add: 100 + 1000 = 1100.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 7².",
+      "latex": "\\text{Evaluate }7^{2}\\text{.}",
+      "options": [
+        "14",
+        "49",
+        "128",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "7² means 7 × 7 = 49.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2⁶.",
+      "latex": "\\text{Evaluate }2^{6}\\text{.}",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2⁶ means six 2s multiplied: 2 × 2 × 2 × 2 × 2 × 2 = 64.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 3² × 2².",
+      "latex": "\\text{Evaluate }3^{2}\\times 2^{2}\\text{.}",
+      "options": [
+        "24",
+        "13",
+        "36",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Work out each power first: 3² = 9 and 2² = 4. Then 9 × 4 = 36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 10³ − 10².",
+      "latex": "\\text{Evaluate }10^{3}-10^{2}\\text{.}",
+      "options": [
+        "900",
+        "10",
+        "1100",
+        "9000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work out each power first: 1000 − 100 = 900.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2³ + 3².",
+      "latex": "\\text{Evaluate }2^{3}+3^{2}\\text{.}",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work out each power first: 2³ = 8 and 3² = 9. Then 8 + 9 = 17.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 8².",
+      "latex": "\\text{Evaluate }8^{2}\\text{.}",
+      "options": [
+        "16",
+        "64",
+        "256",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "8² means 8 × 8 = 64.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 5 × 5 × 5 × 5.",
+      "latex": "\\text{Work out }5\\times 5\\times 5\\times 5\\text{.}",
+      "options": [
+        "20",
+        "125",
+        "1024",
+        "625"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 × 5 = 25, 25 × 5 = 125, 125 × 5 = 625. In index form this is 5⁴.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 11².",
+      "latex": "\\text{Evaluate }11^{2}\\text{.}",
+      "acceptedAnswers": [
+        "121"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11² means 11 × 11 = 121.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In round 1, a student tells 2 friends. Each round, every new listener tells 2 more. How many hear in round 5?",
+      "latex": "\\text{In round 1, a student tells 2 friends.}\\\\ \\text{Each round, every new listener tells}\\\\ \\text{2 more. How many hear in round 5?}",
+      "options": [
+        "10",
+        "25",
+        "16",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "The number doubles each round: 2, 4, 8, 16, 32. That is 2⁵ = 32.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A big cube is 4 small cubes long, 4 wide and 4 high. Which gives the number of small cubes?",
+      "latex": "\\text{A big cube is 4 small cubes long, 4 wide}\\\\ \\text{and 4 high. Which gives the number}\\\\ \\text{of small cubes?}",
+      "options": [
+        "3^{4}",
+        "4^{3}",
+        "4\\times 3",
+        "4^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Number of cubes = 4 × 4 × 4 = 4³ = 64.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A box holds 10 packets. Each packet holds 10 bags, and each bag holds 10 lollies. How many lollies are in the box?",
+      "latex": "\\text{A box holds 10 packets. Each packet}\\\\ \\text{holds 10 bags, and each bag holds}\\\\ \\text{10 lollies. How many lollies are there?}",
+      "acceptedAnswers": [
+        "1000",
+        "1000lollies"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 10 × 10 = 10³ = 1000 lollies.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A stadium screen has 10² rows of 10² lights. How many lights is that?",
+      "latex": "\\text{A stadium screen has }10^{2}\\text{ rows}\\\\ \\text{of }10^{2}\\text{ lights. How many lights?}",
+      "options": [
+        "200",
+        "1000",
+        "10\\,000",
+        "100\\,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "10² = 100, so there are 100 × 100 = 10 000 lights.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 2⁴ + 2³.",
+      "latex": "\\text{Evaluate }2^{4}+2^{3}\\text{.}",
+      "options": [
+        "24",
+        "128",
+        "14",
+        "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work out each power first: 2⁴ = 16 and 2³ = 8. Then 16 + 8 = 24.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 3³ − 2³.",
+      "latex": "\\text{Evaluate }3^{3}-2^{3}\\text{.}",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work out each power first: 3³ = 27 and 2³ = 8. Then 27 − 8 = 19.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sienna saves 2 dollars in week 1. Each week she saves double the week before. How much does she save in week 6?",
+      "latex": "\\text{Sienna saves }\\$2\\text{ in week 1. Each week}\\\\ \\text{she saves double the week before.}\\\\ \\text{How much does she save in week 6?}",
+      "options": [
+        "\\$12",
+        "\\$32",
+        "\\$64",
+        "\\$126"
+      ],
+      "correctIndex": 2,
+      "explanation": "Week 1 to 6: 2, 4, 8, 16, 32, 64. Week 6 is 2⁶ = 64 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 2³ × 3².",
+      "latex": "\\text{Evaluate }2^{3}\\times 3^{2}\\text{.}",
+      "options": [
+        "72",
+        "36",
+        "17",
+        "7776"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work out each power first: 2³ = 8 and 3² = 9. Then 8 × 9 = 72.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 3⁵ as an ordinary number.",
+      "latex": "\\text{Write }3^{5}\\text{ as an ordinary number.}",
+      "acceptedAnswers": [
+        "243"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Keep multiplying by 3: 3, 9, 27, 81, 243. So 3⁵ = 243.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is NOT a power of 2?",
+      "latex": "\\text{Which number is NOT a power of 2?}",
+      "options": [
+        "64",
+        "48",
+        "32",
+        "128"
+      ],
+      "correctIndex": 1,
+      "explanation": "32 = 2⁵, 64 = 2⁶ and 128 = 2⁷. 48 = 32 + 16, so it is not a power of 2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1 km is 10³ m and 1 m is 10² cm. How many centimetres are in 1 km?",
+      "latex": "\\text{1 km is }10^{3}\\text{ m and 1 m is }10^{2}\\text{ cm.}\\\\ \\text{How many centimetres are in 1 km?}",
+      "options": [
+        "1\\,000\\,000",
+        "1100",
+        "10\\,000",
+        "100\\,000"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 km = 1000 m and each metre is 100 cm, so 1000 × 100 = 100 000 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 4⁴ as an ordinary number.",
+      "latex": "\\text{Write }4^{4}\\text{ as an ordinary number.}",
+      "acceptedAnswers": [
+        "256"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 = 16, 16 × 4 = 64, 64 × 4 = 256. So 4⁴ = 256.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is equal to 1000?",
+      "latex": "\\text{Which of these is equal to }1000\\text{?}",
+      "options": [
+        "10^{3}",
+        "2^{10}",
+        "3^{10}",
+        "10^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10³ = 10 × 10 × 10 = 1000. Careful: 2¹⁰ = 1024, which is close but not equal.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "You have 2 parents, 4 grandparents and 8 great-grandparents. How many great-great-grandparents do you have?",
+      "latex": "\\text{You have 2 parents, 4 grandparents and}\\\\ \\text{8 great-grandparents. How many}\\\\ \\text{great-great-grandparents do you have?}",
+      "options": [
+        "8",
+        "32",
+        "30",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each generation doubles: 2, 4, 8, 16. Great-great-grandparents: 2⁴ = 16.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2 to the power n = 128. What is n? Type the index.",
+      "latex": "2^{n}=128\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Keep doubling: 2, 4, 8, 16, 32, 64, 128. That is seven 2s, so n = 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella writes 2³ = 6. What mistake did she make?",
+      "latex": "\\text{Ella writes }2^{3}=6\\text{.}\\\\ \\text{What mistake did she make?}",
+      "options": [
+        "\\text{Added }2+3",
+        "\\text{Multiplied }2\\times 3",
+        "\\text{Swapped base and index}",
+        "\\text{No mistake}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2³ means 2 × 2 × 2 = 8. Ella multiplied 2 × 3 instead.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 6 × 6 × 6 × 2 × 2 in index form.",
+      "latex": "\\text{Write }6\\times 6\\times 6\\times 2\\times 2\\text{ in index form.}",
+      "options": [
+        "6^{2}\\times 2^{3}",
+        "18\\times 4",
+        "6^{3}\\times 2^{2}",
+        "6^{3}+2^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are three 6s and two 2s multiplied, so it is 6³ × 2².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A big cube is 6 small cubes long, 6 wide and 6 high. How many small cubes are there?",
+      "latex": "\\text{A big cube is 6 small cubes long,}\\\\ \\text{6 wide and 6 high.}\\\\ \\text{How many small cubes are there?}",
+      "acceptedAnswers": [
+        "216",
+        "216cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 6 × 6 = 6³ = 216 small cubes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is larger, 2⁵ or 5²?",
+      "latex": "\\text{Which is larger, }2^{5}\\text{ or }5^{2}\\text{?}",
+      "options": [
+        "2^{5}",
+        "5^{2}",
+        "\\text{They are equal}",
+        "\\text{Cannot tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2⁵ = 32 and 5² = 25, so 2⁵ is larger.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 3 × 10² + 4 × 10 + 7 as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 3\\times 10^{2}+4\\times 10+7",
+      "options": [
+        "3047",
+        "3470",
+        "347",
+        "3407"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 × 100 + 4 × 10 + 7 = 300 + 40 + 7 = 347.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times larger is 10⁵ than 10³?",
+      "latex": "\\text{How many times larger is }10^{5}\\\\ \\text{than }10^{3}\\text{?}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10⁵ = 100 000 and 10³ = 1000. 100 000 ÷ 1000 = 100, so it is 100 times larger.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 4 × 10³.",
+      "latex": "\\text{Evaluate }4\\times 10^{3}\\text{.}",
+      "options": [
+        "120",
+        "4000",
+        "64\\,000",
+        "400"
+      ],
+      "correctIndex": 1,
+      "explanation": "10³ = 1000, so 4 × 1000 = 4000.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "idx7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the expanded form of 5208?",
+      "latex": "\\text{Which is the expanded form of }5208\\text{?}",
+      "options": [
+        "5\\times 10^{3}+2\\times 10^{2}+8\\times 10",
+        "5\\times 10^{4}+2\\times 10^{3}+8",
+        "5\\times 10^{3}+2\\times 10+8",
+        "5\\times 10^{3}+2\\times 10^{2}+8"
+      ],
+      "correctIndex": 3,
+      "explanation": "5208 has 5 thousands, 2 hundreds, 0 tens and 8 ones: 5 × 10³ + 2 × 10² + 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 6 × 10⁴ + 3 × 10² + 9 as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 6\\times 10^{4}+3\\times 10^{2}+9",
+      "acceptedAnswers": [
+        "60309"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "60 000 + 300 + 9 = 60 309.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol makes 2⁶ ? 6² true?",
+      "latex": "\\text{Which symbol makes this true?}\\\\ 2^{6}\\;\\square\\;6^{2}",
+      "options": [
+        "<",
+        "=",
+        "\\text{Cannot tell}",
+        ">"
+      ],
+      "correctIndex": 3,
+      "explanation": "2⁶ = 64 and 6² = 36. 64 is greater than 36, so 2⁶ > 6².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many times larger is 10⁶ than 10²?",
+      "latex": "\\text{How many times larger is }10^{6}\\\\ \\text{than }10^{2}\\text{?}",
+      "options": [
+        "4",
+        "10\\,000",
+        "1000",
+        "100\\,000\\,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "10⁶ = 1 000 000 and 10² = 100. 1 000 000 ÷ 100 = 10 000.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "7 × 10 to the power n = 70 000. What is n? Type the index.",
+      "latex": "7\\times 10^{n}=70\\,000\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "70 000 = 7 × 10 000, and 10 000 = 10⁴, so n = 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the smallest?",
+      "latex": "\\text{Which of these is the smallest?}",
+      "options": [
+        "2^{5}",
+        "3^{3}",
+        "5^{2}",
+        "4^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2⁵ = 32, 3³ = 27, 5² = 25 and 4³ = 64. The smallest is 5² = 25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 9 × 10² + 5 as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 9\\times 10^{2}+5",
+      "options": [
+        "905",
+        "950",
+        "9005",
+        "9050"
+      ],
+      "correctIndex": 0,
+      "explanation": "9 × 100 + 5 = 900 + 5 = 905. There are no tens.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "idx7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2⁵ − 5².",
+      "latex": "\\text{Evaluate }2^{5}-5^{2}\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2⁵ = 32 and 5² = 25, so 32 − 25 = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is NOT equal to 64?",
+      "latex": "\\text{Which of these is NOT equal to }64\\text{?}",
+      "options": [
+        "2^{6}",
+        "6^{2}",
+        "4^{3}",
+        "8^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2⁶, 4³ and 8² all equal 64, but 6² = 36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 30 000 using a power of 10.",
+      "latex": "\\text{Write }30\\,000\\text{ using a power of 10.}",
+      "options": [
+        "3\\times 10^{5}",
+        "30^{4}",
+        "3\\times 10^{4}",
+        "3^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "30 000 = 3 × 10 000, and 10 000 = 10⁴, so it is 3 × 10⁴.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times larger is 10⁴ than 10?",
+      "latex": "\\text{How many times larger is }10^{4}\\\\ \\text{than }10\\text{?}",
+      "acceptedAnswers": [
+        "1000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10⁴ = 10 000, and 10 000 ÷ 10 = 1000.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in order from smallest to largest: 3², 2³, 2⁴?",
+      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest?}",
+      "options": [
+        "2^{3},\\ 3^{2},\\ 2^{4}",
+        "3^{2},\\ 2^{3},\\ 2^{4}",
+        "2^{4},\\ 3^{2},\\ 2^{3}",
+        "2^{3},\\ 2^{4},\\ 3^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2³ = 8, 3² = 9 and 2⁴ = 16, so the order is 2³, 3², 2⁴.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 8 × 10³ + 6 × 10 as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 8\\times 10^{3}+6\\times 10",
+      "options": [
+        "8600",
+        "80\\,060",
+        "806",
+        "8060"
+      ],
+      "correctIndex": 3,
+      "explanation": "8 × 1000 + 6 × 10 = 8000 + 60 = 8060.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4 × 10² + n × 10 + 3 = 453. What is n?",
+      "latex": "4\\times 10^{2}+n\\times 10+3=453\\\\ \\text{What is }n\\text{?}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 100 = 400 and 453 − 400 − 3 = 50 = 5 × 10, so n = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth Stadium seats about 6 × 10⁴ people. Write this as an ordinary number.",
+      "latex": "\\text{Perth Stadium seats about }6\\times 10^{4}\\\\ \\text{people. Write this as a number.}",
+      "options": [
+        "600\\,000",
+        "240",
+        "60\\,000",
+        "6000"
+      ],
+      "correctIndex": 2,
+      "explanation": "10⁴ = 10 000, so 6 × 10 000 = 60 000 people.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is larger, 2¹⁰ or 10³?",
+      "latex": "\\text{Which is larger, }2^{10}\\text{ or }10^{3}\\text{?}",
+      "options": [
+        "10^{3}",
+        "\\text{They are equal}",
+        "\\text{Cannot tell}",
+        "2^{10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doubling ten times gives 2¹⁰ = 1024, and 10³ = 1000. So 2¹⁰ is larger.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times larger is 5 × 10⁴ than 5 × 10²?",
+      "latex": "\\text{How many times larger is }5\\times 10^{4}\\\\ \\text{than }5\\times 10^{2}\\text{?}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 10⁴ = 50 000 and 5 × 10² = 500. 50 000 ÷ 500 = 100.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "3 to the power n = 81. What is n?",
+      "latex": "3^{n}=81\\text{. What is }n\\text{?}",
+      "options": [
+        "27",
+        "4",
+        "9",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 3 × 3 × 3 = 81. That is four 3s, so n = 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "idx7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The crowd at a Dockers game was 4 × 10⁴ + 5 × 10³ people. How many people is that?",
+      "latex": "\\text{The crowd at a Dockers game was}\\\\ 4\\times 10^{4}+5\\times 10^{3}\\text{ people.}\\\\ \\text{How many people is that?}",
+      "options": [
+        "45\\,000",
+        "4500",
+        "450\\,000",
+        "40\\,005"
+      ],
+      "correctIndex": 0,
+      "explanation": "40 000 + 5000 = 45 000 people.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "5 to the power n = 625. What is n? Type the index.",
+      "latex": "5^{n}=625\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5, 25, 125, 625. That is four 5s multiplied, so n = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Put 2⁶, 6², 3⁴ in order from smallest to largest.",
+      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest?}\\\\ 2^{6},\\ 6^{2},\\ 3^{4}",
+      "options": [
+        "6^{2},\\ 2^{6},\\ 3^{4}",
+        "2^{6},\\ 6^{2},\\ 3^{4}",
+        "3^{4},\\ 2^{6},\\ 6^{2}",
+        "6^{2},\\ 3^{4},\\ 2^{6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6² = 36, 2⁶ = 64 and 3⁴ = 81, so the order is 6², 2⁶, 3⁴.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the smallest whole number n so that 2 to the power n is more than 100?",
+      "latex": "\\text{What is the smallest whole number }n\\\\ \\text{so that }2^{n}\\text{ is more than }100\\text{?}",
+      "options": [
+        "6",
+        "7",
+        "50",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "2⁶ = 64 is less than 100, but 2⁷ = 128 is more. So n = 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 3 × 10³ + 5 × 10² + 2.",
+      "latex": "\\text{Evaluate }3\\times 10^{3}+5\\times 10^{2}+2\\text{.}",
+      "acceptedAnswers": [
+        "3502"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3000 + 500 + 2 = 3502.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the expanded form of 40 605?",
+      "latex": "\\text{Which is the expanded form of }40\\,605\\text{?}",
+      "options": [
+        "4\\times 10^{4}+6\\times 10^{3}+5",
+        "4\\times 10^{3}+6\\times 10^{2}+5",
+        "4\\times 10^{4}+6\\times 10+5",
+        "4\\times 10^{4}+6\\times 10^{2}+5"
+      ],
+      "correctIndex": 3,
+      "explanation": "40 605 has 4 ten thousands, 6 hundreds and 5 ones: 4 × 10⁴ + 6 × 10² + 5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A blue whale has a mass of about 10⁵ kg. A sheep is about 10² kg. How many times heavier is the whale?",
+      "latex": "\\text{A blue whale has a mass of about }10^{5}\\text{ kg.}\\\\ \\text{A sheep is about }10^{2}\\text{ kg. How many}\\\\ \\text{times heavier is the whale?}",
+      "options": [
+        "3",
+        "7",
+        "1000",
+        "100"
+      ],
+      "correctIndex": 2,
+      "explanation": "10⁵ = 100 000 and 10² = 100. 100 000 ÷ 100 = 1000 times heavier.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 5³ − 10².",
+      "latex": "\\text{Evaluate }5^{3}-10^{2}\\text{.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5³ = 125 and 10² = 100, so 125 − 100 = 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the largest: 2⁷, 3⁵, 4³, 5³?",
+      "latex": "\\text{Which of these is the largest?}",
+      "options": [
+        "2^{7}",
+        "4^{3}",
+        "5^{3}",
+        "3^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2⁷ = 128, 3⁵ = 243, 4³ = 64 and 5³ = 125. The largest is 3⁵.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol makes 3 × 10⁴ ? 4 × 10³ true?",
+      "latex": "\\text{Which symbol makes this true?}\\\\ 3\\times 10^{4}\\;\\square\\;4\\times 10^{3}",
+      "options": [
+        "<",
+        "=",
+        ">",
+        "\\text{Cannot tell}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 × 10⁴ = 30 000 and 4 × 10³ = 4000. So 3 × 10⁴ is greater.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times larger is 6 × 10⁵ than 3 × 10²?",
+      "latex": "\\text{How many times larger is }6\\times 10^{5}\\\\ \\text{than }3\\times 10^{2}\\text{?}",
+      "acceptedAnswers": [
+        "2000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 10⁵ = 600 000 and 3 × 10² = 300. 600 000 ÷ 300 = 2000.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "2^{4}=4^{2}",
+        "2^{3}=3^{2}",
+        "2^{5}=5^{2}",
+        "3^{4}=4^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2⁴ = 16 and 4² = 16, so they are equal. The others are not: 8 and 9, 32 and 25, 81 and 64.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "idx7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 10³ times larger than 52?",
+      "latex": "\\text{Which number is }10^{3}\\text{ times larger}\\\\ \\text{than }52\\text{?}",
+      "options": [
+        "5200",
+        "52\\,000",
+        "520\\,000",
+        "156"
+      ],
+      "correctIndex": 1,
+      "explanation": "10³ = 1000, and 52 × 1000 = 52 000.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "idx7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 7 × 10⁴ + 2 × 10³ + 5 × 10 as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 7\\times 10^{4}+2\\times 10^{3}+5\\times 10",
+      "acceptedAnswers": [
+        "72050"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "70 000 + 2000 + 50 = 72 050. There are no hundreds or ones.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On day 1, 3 people hear some news. Each day, every new listener tells 3 new people. How many hear it on day 4?",
+      "latex": "\\text{On day 1, 3 people hear some news. Each}\\\\ \\text{day, every new listener tells 3 new}\\\\ \\text{people. How many hear it on day 4?}",
+      "options": [
+        "12",
+        "81",
+        "64",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each day is 3 times the day before: 3, 9, 27, 81. Day 4 is 3⁴ = 81.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many times larger is 2⁶ than 2³?",
+      "latex": "\\text{How many times larger is }2^{6}\\\\ \\text{than }2^{3}\\text{?}",
+      "options": [
+        "8",
+        "3",
+        "2",
+        "56"
+      ],
+      "correctIndex": 0,
+      "explanation": "2⁶ = 64 and 2³ = 8. 64 ÷ 8 = 8, so it is 8 times larger.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4 to the power n = 256. What is n? Type the index.",
+      "latex": "4^{n}=256\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4, 16, 64, 256. That is four 4s multiplied, so n = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is the greatest: 2¹⁰, 4⁴, 10³, 3⁶?",
+      "latex": "\\text{Which of these numbers is the greatest?}",
+      "options": [
+        "4^{4}",
+        "10^{3}",
+        "2^{10}",
+        "3^{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2¹⁰ = 1024, 4⁴ = 256, 10³ = 1000 and 3⁶ = 729. The greatest is 2¹⁰.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "idx7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Josh writes 10⁴ = 1000. What is wrong?",
+      "latex": "\\text{Josh writes }10^{4}=1000\\text{.}\\\\ \\text{What is wrong?}",
+      "options": [
+        "\\text{One zero too many}",
+        "\\text{It should be }40",
+        "\\text{Nothing is wrong}",
+        "\\text{One zero too few}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10⁴ is 1 followed by 4 zeros: 10 000. Josh wrote only 3 zeros.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "3 × 10 to the power n + 4 × 10² + 5 = 30 405. What is n?",
+      "latex": "3\\times 10^{n}+4\\times 10^{2}+5=30\\,405\\\\ \\text{What is }n\\text{?}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "30 405 − 405 = 30 000 = 3 × 10 000, and 10 000 = 10⁴. So n = 4.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "idx7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to 2³ + 1?",
+      "latex": "\\text{Which is equal to }2^{3}+1\\text{?}",
+      "options": [
+        "2^{4}",
+        "9^{2}",
+        "3^{2}",
+        "3^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2³ + 1 = 8 + 1 = 9, and 3² = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "idx7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A board has 1 grain on square 1, 2 on square 2, 4 on square 3, and so on. How many grains are on square 9?",
+      "latex": "\\text{A board has 1 grain on square 1, 2 on}\\\\ \\text{square 2, 4 on square 3, and so on.}\\\\ \\text{How many grains are on square 9?}",
+      "options": [
+        "512",
+        "18",
+        "81",
+        "256"
+      ],
+      "correctIndex": 3,
+      "explanation": "The grains double on each square. Square 9 is 8 doublings after square 1: 2⁸ = 256.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "idx7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times larger is 4 × 10⁵ than 8 × 10³?",
+      "latex": "\\text{How many times larger is }4\\times 10^{5}\\\\ \\text{than }8\\times 10^{3}\\text{?}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 10⁵ = 400 000 and 8 × 10³ = 8000. 400 000 ÷ 8000 = 50.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number is between 2⁹ and 3⁶. Which could it be?",
+      "latex": "\\text{A number is between }2^{9}\\text{ and }3^{6}\\text{.}\\\\ \\text{Which could it be?}",
+      "options": [
+        "600",
+        "500",
+        "800",
+        "1000"
+      ],
+      "correctIndex": 0,
+      "explanation": "2⁹ = 512 and 3⁶ = 729. Only 600 is between 512 and 729.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Flying from Perth to Sydney is about 3 × 10³ km, and 1 km = 10³ m. About how many metres is that?",
+      "latex": "\\text{Flying from Perth to Sydney is about}\\\\ 3\\times 10^{3}\\text{ km, and 1 km}=10^{3}\\text{ m.}\\\\ \\text{About how many metres is that?}",
+      "options": [
+        "300\\,000",
+        "3\\,000\\,000",
+        "3\\,000\\,000\\,000",
+        "4000"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 10³ km = 3000 km. 3000 × 1000 = 3 000 000 m.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 2 × 10⁵ + 3 × 10³ + 8 × 10² as an ordinary number.",
+      "latex": "\\text{Write as an ordinary number:}\\\\ 2\\times 10^{5}+3\\times 10^{3}+8\\times 10^{2}",
+      "acceptedAnswers": [
+        "203800"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "200 000 + 3000 + 800 = 203 800.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the smallest whole number n so that 3 to the power n is more than 500?",
+      "latex": "\\text{What is the smallest whole number }n\\\\ \\text{so that }3^{n}\\text{ is more than }500\\text{?}",
+      "options": [
+        "6",
+        "5",
+        "167",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "3⁵ = 243 is less than 500, but 3⁶ = 729 is more. So n = 6.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Written as an ordinary number, how many digits does 5 × 10⁷ have?",
+      "latex": "\\text{Written as an ordinary number, how}\\\\ \\text{many digits does }5\\times 10^{7}\\text{ have?}",
+      "options": [
+        "7",
+        "8",
+        "12",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 10⁷ is 5 followed by 7 zeros: 50 000 000. That is 8 digits.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "idx7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "a × 10³ + b × 10 = 6080, where a and b are digits. What is a + b?",
+      "latex": "a\\times 10^{3}+b\\times 10=6080\\text{, where}\\\\ a\\text{ and }b\\text{ are digits. What is }a+b\\text{?}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6080 = 6 × 1000 + 8 × 10, so a = 6 and b = 8. Then a + b = 14.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is false?",
+      "latex": "\\text{Which statement is false?}",
+      "options": [
+        "2^{5}>5^{2}",
+        "3^{4}>4^{3}",
+        "2^{6}>6^{2}",
+        "2^{3}>3^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2³ = 8 and 3² = 9, so 2³ is smaller than 3². The other three are true.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "idx7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A school has 10³ students. Each brings 2³ cans to a food drive. How many cans is that?",
+      "latex": "\\text{A school has }10^{3}\\text{ students. Each brings}\\\\ 2^{3}\\text{ cans to a food drive.}\\\\ \\text{How many cans is that?}",
+      "options": [
+        "6000",
+        "1008",
+        "8000",
+        "800"
+      ],
+      "correctIndex": 2,
+      "explanation": "10³ = 1000 and 2³ = 8, so 1000 × 8 = 8000 cans.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "idx7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2 to the power n + 3 = 131. What is n? Type the index.",
+      "latex": "2^{n}+3=131\\\\ \\text{What is }n\\text{? Type the index.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 to the power n must be 131 − 3 = 128. Doubling: 2, 4, 8, 16, 32, 64, 128, so n = 7.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "slug": "prime-factorisation-year7",
+  "title": "Prime Factorisation",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pfa7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is prime?",
+      "latex": "\\text{Which of these numbers is prime?}",
+      "options": [
+        "21",
+        "27",
+        "23",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "23 has only two factors, 1 and 23. The others are 3 × 7, 3 × 9 and 5 × 5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is composite?",
+      "latex": "\\text{Which of these numbers is composite?}",
+      "options": [
+        "15",
+        "1",
+        "13",
+        "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 = 3 × 5, so it has more than two factors. 1 is neither prime nor composite.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many prime numbers are there between 10 and 20?",
+      "latex": "\\text{How many prime numbers are there}\\\\ \\text{between 10 and 20?}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The primes are 11, 13, 17 and 19, so there are 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list shows all the factors of 12?",
+      "latex": "\\text{Which list shows all the factors of }12\\text{?}",
+      "options": [
+        "2,3,4,6",
+        "1,2,3,4,12",
+        "12,24,36,48",
+        "1,2,3,4,6,12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Factor pairs of 12 are 1 × 12, 2 × 6 and 3 × 4, so the factors are 1, 2, 3, 4, 6 and 12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a multiple of 7?",
+      "latex": "\\text{Which of these is a multiple of }7\\text{?}",
+      "options": [
+        "17",
+        "35",
+        "27",
+        "47"
+      ],
+      "correctIndex": 1,
+      "explanation": "35 = 7 × 5, so 35 is in the 7 times table. Ending in 7 does not make a multiple of 7.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the 5th multiple of 8?",
+      "latex": "\\text{What is the 5th multiple of }8\\text{?}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The multiples of 8 are 8, 16, 24, 32, 40, so the 5th is 40.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The number 1 has only one factor. What type of number is 1?",
+      "latex": "\\text{The number 1 has only one factor.}\\\\ \\text{What type of number is 1?}",
+      "options": [
+        "\\text{Prime}",
+        "\\text{Neither prime nor composite}",
+        "\\text{Composite}",
+        "\\text{Both}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A prime has exactly two factors and a composite has more than two. 1 has only one factor, so it is neither.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a factor of 30?",
+      "latex": "\\text{Which of these is a factor of }30\\text{?}",
+      "options": [
+        "4",
+        "9",
+        "60",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "30 ÷ 6 = 5 with nothing left over, so 6 is a factor. 60 is a multiple of 30, not a factor.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the only even prime number.",
+      "latex": "\\text{Type the only even prime number.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 has exactly two factors, 1 and 2. Every other even number has 2 as an extra factor.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "pfa7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is NOT prime?",
+      "latex": "\\text{Which of these numbers is NOT prime?}",
+      "options": [
+        "39",
+        "29",
+        "31",
+        "37"
+      ],
+      "correctIndex": 0,
+      "explanation": "39 = 3 × 13, so it has more than two factors. 29, 31 and 37 are prime.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why is 9 a composite number?",
+      "latex": "\\text{Why is 9 a composite number?}",
+      "options": [
+        "\\text{It is an odd number}",
+        "\\text{It is less than 10}",
+        "\\text{It has factors 1, 3 and 9}",
+        "\\text{It ends in the digit 9}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A composite number has more than two factors. 9 has three: 1, 3 and 9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the largest prime number less than 30?",
+      "latex": "\\text{What is the largest prime number}\\\\ \\text{less than }30\\text{?}",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "28 = 4 × 7 is not prime, but 29 has only the factors 1 and 29.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is a multiple of both 4 and 6?",
+      "latex": "\\text{Which number is a multiple of}\\\\ \\text{both }4\\text{ and }6\\text{?}",
+      "options": [
+        "10",
+        "18",
+        "30",
+        "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "24 = 4 × 6, so it is in both the 4 and 6 times tables. 18 and 30 are not multiples of 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree splits 20 into 4 × 5. Which number still needs to split?",
+      "latex": "\\text{A factor tree splits 20 into }4\\times 5\\text{.}\\\\ \\text{Which number still needs to split?}",
+      "options": [
+        "5",
+        "4",
+        "20",
+        "\\text{None}"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 is prime, so that branch stops. 4 is composite, so it splits into 2 × 2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A factor tree ends with the primes 2, 3 and 7. What number did the tree start with?",
+      "latex": "\\text{A factor tree ends with the primes}\\\\ 2, 3\\text{ and }7\\text{. What number did}\\\\ \\text{the tree start with?}",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the primes: 2 × 3 × 7 = 42.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What number is 2 × 5 × 5?",
+      "latex": "\\text{What number is }2\\times 5\\times 5\\text{?}",
+      "options": [
+        "12",
+        "20",
+        "50",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 5 = 10 and 10 × 5 = 50.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pfa7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of numbers are both prime?",
+      "latex": "\\text{Which pair of numbers are both prime?}",
+      "options": [
+        "3\\text{ and }11",
+        "2\\text{ and }9",
+        "1\\text{ and }7",
+        "5\\text{ and }15"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 and 11 each have exactly two factors. 9 and 15 are composite, and 1 is not prime.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many factors does 16 have?",
+      "latex": "\\text{How many factors does }16\\text{ have?}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The factors of 16 are 1, 2, 4, 8 and 16, so there are 5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree splits 36 into 4 × 9. What is the prime factorisation of 36?",
+      "latex": "\\text{A factor tree splits 36 into }4\\times 9\\text{.}\\\\ \\text{What is the prime factorisation of }36\\text{?}",
+      "options": [
+        "2\\times 2\\times 9",
+        "2\\times 2\\times 3\\times 3",
+        "2\\times 3",
+        "2\\times 3\\times 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 splits into 2 × 2 and 9 splits into 3 × 3, so 36 = 2 × 2 × 3 × 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 30?",
+      "latex": "\\text{Which is the prime factorisation of }30\\text{?}",
+      "options": [
+        "1\\times 2\\times 3\\times 5",
+        "2\\times 15",
+        "2\\times 2\\times 3\\times 5",
+        "2\\times 3\\times 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "30 = 2 × 15 and 15 = 3 × 5, so 30 = 2 × 3 × 5. 1 is not prime, so it is not included.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number has the prime factorisation 2 × 2 × 3 × 5?",
+      "latex": "\\text{What number has the prime factorisation}\\\\ 2\\times 2\\times 3\\times 5\\text{?}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 2 = 4, 4 × 3 = 12 and 12 × 5 = 60.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree splits 48 into 6 × 8. What is the prime factorisation of 48?",
+      "latex": "\\text{A factor tree splits 48 into }6\\times 8\\text{.}\\\\ \\text{What is the prime factorisation of }48\\text{?}",
+      "options": [
+        "2\\times 2\\times 2\\times 2\\times 3",
+        "2\\times 2\\times 2\\times 3",
+        "2\\times 3\\times 8",
+        "2\\times 2\\times 2\\times 2\\times 2\\times 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "6 = 2 × 3 and 8 = 2 × 2 × 2, so 48 = 2 × 2 × 2 × 2 × 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 18 as a product of prime factors.",
+      "latex": "\\text{Write 18 as a product of prime factors.}",
+      "options": [
+        "2\\times 9",
+        "3\\times 3",
+        "2\\times 3\\times 3",
+        "2\\times 2\\times 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 = 2 × 9 and 9 = 3 × 3, so 18 = 2 × 3 × 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing prime: 60 = 2 × 2 × ? × 5.",
+      "latex": "\\text{Find the missing prime.}\\\\ 60=2\\times 2\\times \\square\\times 5",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 2 × 5 = 20, and 60 ÷ 20 = 3. So the missing prime is 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number has the prime factors 2 × 3 × 3 × 5?",
+      "latex": "\\text{Which number has the prime factors}\\\\ 2\\times 3\\times 3\\times 5\\text{?}",
+      "options": [
+        "90",
+        "13",
+        "45",
+        "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 3 = 6, 6 × 3 = 18 and 18 × 5 = 90.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number has 2 as its only prime factor?",
+      "latex": "\\text{Which number has 2 as its}\\\\ \\text{only prime factor?}",
+      "options": [
+        "24",
+        "36",
+        "32",
+        "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "32 = 2 × 2 × 2 × 2 × 2. The others also have 3 or 5 as a prime factor.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many different prime factors does 42 have?",
+      "latex": "\\text{How many different prime factors}\\\\ \\text{does }42\\text{ have?}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "42 = 2 × 3 × 7, so it has 3 different prime factors.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 50 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }50\\\\ \\text{in index form?}",
+      "options": [
+        "2^{2}\\times 5",
+        "5^{2}",
+        "2\\times 25",
+        "2\\times 5^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "50 = 2 × 25 = 2 × 5 × 5. Two 5s are written 5², so 50 = 2 × 5².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 28 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }28\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 7",
+        "2^{2}\\times 7",
+        "2^{3}\\times 7",
+        "4\\times 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "28 = 4 × 7 = 2 × 2 × 7, so 28 = 2² × 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number is 2 cubed times 5?",
+      "latex": "\\text{What number is }2^{3}\\times 5\\text{?}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ = 2 × 2 × 2 = 8, and 8 × 5 = 40.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree splits 100 into 10 × 10, then each 10 into 2 × 5. Which shows 100 as primes in index form?",
+      "latex": "\\text{A factor tree splits 100 into }10\\times 10\\text{,}\\\\ \\text{then each 10 into }2\\times 5\\text{. Which shows}\\\\ \\text{100 as primes in index form?}",
+      "options": [
+        "2\\times 5",
+        "10^{2}",
+        "2^{2}\\times 5^{2}",
+        "2^{2}\\times 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tree ends with 2, 2, 5 and 5. Two 2s and two 5s give 100 = 2² × 5².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is prime: 51, 53, 57, 91?",
+      "latex": "\\text{Which of these numbers is prime?}\\\\ 51,\\ 53,\\ 57,\\ 91",
+      "options": [
+        "53",
+        "51",
+        "57",
+        "91"
+      ],
+      "correctIndex": 0,
+      "explanation": "51 = 3 × 17, 57 = 3 × 19 and 91 = 7 × 13. Only 53 has exactly two factors.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing prime: 45 = 3 × 3 × ?.",
+      "latex": "\\text{Find the missing prime.}\\\\ 45=3\\times 3\\times \\square",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 3 = 9 and 45 ÷ 9 = 5, so the missing prime is 5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "pfa7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree splits 72 into 8 × 9. Which is the prime factorisation of 72 in index form?",
+      "latex": "\\text{A factor tree splits 72 into }8\\times 9\\text{.}\\\\ \\text{Which is the prime factorisation of 72}\\\\ \\text{in index form?}",
+      "options": [
+        "2^{2}\\times 3^{3}",
+        "2^{3}\\times 3^{2}",
+        "2^{3}\\times 3",
+        "2\\times 3^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 = 2 × 2 × 2 = 2³ and 9 = 3 × 3 = 3², so 72 = 2³ × 3².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the smallest number with three different prime factors?",
+      "latex": "\\text{What is the smallest number with}\\\\ \\text{three different prime factors?}",
+      "options": [
+        "6",
+        "12",
+        "105",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use the three smallest primes: 2 × 3 × 5 = 30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number is 3 squared times 7?",
+      "latex": "\\text{What number is }3^{2}\\times 7\\text{?}",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3² = 3 × 3 = 9, and 9 × 7 = 63.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 84 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }84\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 3\\times 7",
+        "2^{2}\\times 21",
+        "2^{3}\\times 3\\times 7",
+        "2^{2}\\times 3\\times 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "84 = 4 × 21 = 2 × 2 × 3 × 7, so 84 = 2² × 3 × 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball club has 23 players. They can't make equal teams of more than one player, except one team of 23. Why?",
+      "latex": "\\text{A netball club has 23 players. They}\\\\ \\text{can't make equal teams of more than one}\\\\ \\text{player, except one team of 23. Why?}",
+      "options": [
+        "23\\text{ is odd}",
+        "23\\text{ is prime}",
+        "23\\text{ is composite}",
+        "23\\text{ is more than 20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "23 is prime, so its only factors are 1 and 23. No other team size divides it exactly.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "91 chairs are set out in equal rows. There are at least 2 rows, at least 2 chairs per row, and more rows than chairs per row. How many rows?",
+      "latex": "\\text{91 chairs are set out in equal rows.}\\\\ \\text{There are at least 2 rows, at least 2}\\\\ \\text{chairs per row, and more rows than}\\\\ \\text{chairs per row. How many rows?}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "91 = 7 × 13 and both are prime, so the only choice is 13 rows of 7 chairs.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number between 90 and 100 is prime?",
+      "latex": "\\text{Which number between 90 and 100}\\\\ \\text{is prime?}",
+      "options": [
+        "91",
+        "93",
+        "97",
+        "99"
+      ],
+      "correctIndex": 2,
+      "explanation": "91 = 7 × 13, 93 = 3 × 31 and 99 = 9 × 11. Only 97 is prime.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 96 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }96\\\\ \\text{in index form?}",
+      "options": [
+        "2^{5}\\times 3",
+        "2^{4}\\times 3",
+        "2^{3}\\times 12",
+        "2^{5}\\times 3^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "96 = 2 × 2 × 2 × 2 × 2 × 3. Five 2s give 96 = 2⁵ × 3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the smallest prime number greater than 50?",
+      "latex": "\\text{What is the smallest prime number}\\\\ \\text{greater than }50\\text{?}",
+      "acceptedAnswers": [
+        "53"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "51 = 3 × 17 and 52 is even, but 53 has only the factors 1 and 53.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers has exactly two factors?",
+      "latex": "\\text{Which of these numbers has}\\\\ \\text{exactly two factors?}",
+      "options": [
+        "1",
+        "9",
+        "17",
+        "21"
+      ],
+      "correctIndex": 2,
+      "explanation": "17 has only 1 and 17 as factors, so it is prime. 1 has one factor, 9 has three and 21 has four.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 98 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }98\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 7^{2}",
+        "2^{2}\\times 7",
+        "7^{2}",
+        "2\\times 49"
+      ],
+      "correctIndex": 0,
+      "explanation": "98 = 2 × 49 = 2 × 7 × 7, so 98 = 2 × 7².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing prime: 2 squared times ? = 44.",
+      "latex": "\\text{Find the missing prime.}\\\\ 2^{2}\\times \\square=44",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2² = 4 and 44 ÷ 4 = 11, so the missing prime is 11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list shows all the prime numbers between 20 and 40?",
+      "latex": "\\text{Which list shows all the prime}\\\\ \\text{numbers between 20 and 40?}",
+      "options": [
+        "21,23,29,31,37",
+        "23,29,31,37",
+        "23,29,31,37,39",
+        "23,27,29,31,37"
+      ],
+      "correctIndex": 1,
+      "explanation": "21 = 3 × 7, 27 = 3 × 9 and 39 = 3 × 13 are composite. The primes are 23, 29, 31 and 37.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 64 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }64\\\\ \\text{in index form?}",
+      "options": [
+        "8^{2}",
+        "2^{5}",
+        "6^{2}",
+        "2^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "64 = 2 × 2 × 2 × 2 × 2 × 2, which is six 2s, so 64 = 2⁶. 8² = 64 too, but 8 is not prime.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many factors does 36 have?",
+      "latex": "\\text{How many factors does }36\\text{ have?}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Factor pairs: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6. That gives 9 factors (6 is counted once).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At a footy carnival there are 2 times 3 squared times 5 players. How many players are there?",
+      "latex": "\\text{At a footy carnival there are}\\\\ 2\\times 3^{2}\\times 5\\text{ players. How many}\\\\ \\text{players are there?}",
+      "options": [
+        "90",
+        "60",
+        "30",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "3² = 9, so 2 × 9 × 5 = 90 players.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam says 51 is prime. Which fact shows Sam is wrong?",
+      "latex": "\\text{Sam says 51 is prime. Which fact}\\\\ \\text{shows Sam is wrong?}",
+      "options": [
+        "51\\text{ is odd}",
+        "51=1\\times 51",
+        "51\\text{ ends in 1}",
+        "51=3\\times 17"
+      ],
+      "correctIndex": 3,
+      "explanation": "51 = 3 × 17, so 51 has factors other than 1 and itself. That makes it composite.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I am a two-digit prime less than 30. My digits add to 10. What number am I?",
+      "latex": "\\text{I am a two-digit prime less than 30.}\\\\ \\text{My digits add to 10. What number am I?}",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Two-digit numbers under 30 with digit sum 10 are 19 and 28. 28 is even, so the answer is 19.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 90 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }90\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 3\\times 5",
+        "2\\times 3^{2}\\times 5",
+        "2\\times 3^{2}",
+        "2\\times 5\\times 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "90 = 9 × 10 = 3 × 3 × 2 × 5, so 90 = 2 × 3² × 5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A factor tree for 60 ends with the primes 2, 2, 3 and 5. Which is its prime factorisation in index form?",
+      "latex": "\\text{A factor tree for 60 ends with the}\\\\ \\text{primes 2, 2, 3 and 5. Which is its}\\\\ \\text{prime factorisation in index form?}",
+      "options": [
+        "2\\times 3\\times 5",
+        "3\\times 4\\times 5",
+        "2^{2}\\times 3\\times 5",
+        "2^{3}\\times 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are two 2s, one 3 and one 5, so 60 = 2² × 3 × 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the largest prime factor of 95?",
+      "latex": "\\text{What is the largest prime factor of }95\\text{?}",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "95 = 5 × 19 and both are prime, so the largest prime factor is 19.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 360 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }360\\\\ \\text{in index form?}",
+      "options": [
+        "2^{3}\\times 3^{2}\\times 5",
+        "2^{2}\\times 3^{2}\\times 5",
+        "2^{3}\\times 3\\times 5",
+        "2^{3}\\times 5\\times 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "360 = 8 × 45 = 2 × 2 × 2 × 3 × 3 × 5, so 360 = 2³ × 3² × 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 2 squared times 3 times 7?",
+      "latex": "\\text{Which number is }2^{2}\\times 3\\times 7\\text{?}",
+      "options": [
+        "42",
+        "168",
+        "84",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "2² = 4, then 4 × 3 = 12 and 12 × 7 = 84.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Which number has the prime factorisation 2 to the power 4 times 3?",
+      "latex": "\\text{Which number has the prime}\\\\ \\text{factorisation }2^{4}\\times 3\\text{?}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2⁴ = 2 × 2 × 2 × 2 = 16, and 16 × 3 = 48.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 200 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }200\\\\ \\text{in index form?}",
+      "options": [
+        "2^{2}\\times 5^{3}",
+        "2^{3}\\times 5^{2}",
+        "2^{2}\\times 5^{2}",
+        "2^{3}\\times 25"
+      ],
+      "correctIndex": 1,
+      "explanation": "200 = 8 × 25 = 2 × 2 × 2 × 5 × 5, so 200 = 2³ × 5².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a factor of 2 cubed times 5?",
+      "latex": "\\text{Which of these is a factor of }2^{3}\\times 5\\text{?}",
+      "options": [
+        "16",
+        "15",
+        "25",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "10 = 2 × 5 uses primes that are in 2³ × 5. 16 needs four 2s, 15 needs a 3 and 25 needs two 5s.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing prime: 2 cubed times ? = 56.",
+      "latex": "\\text{Find the missing prime.}\\\\ 2^{3}\\times \\square=56",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ = 8 and 56 ÷ 8 = 7, so the missing prime is 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 150 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }150\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 3\\times 5",
+        "3\\times 5^{2}",
+        "2\\times 3\\times 25",
+        "2\\times 3\\times 5^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "150 = 2 × 75 = 2 × 3 × 25 = 2 × 3 × 5 × 5, so 150 = 2 × 3 × 5².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is prime: 87, 89, 91, 93?",
+      "latex": "\\text{Which of these numbers is prime?}\\\\ 87,\\ 89,\\ 91,\\ 93",
+      "options": [
+        "87",
+        "89",
+        "91",
+        "93"
+      ],
+      "correctIndex": 1,
+      "explanation": "87 = 3 × 29, 91 = 7 × 13 and 93 = 3 × 31. Only 89 is prime.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many different prime factors does 210 have?",
+      "latex": "\\text{How many different prime factors}\\\\ \\text{does }210\\text{ have?}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "210 = 2 × 3 × 5 × 7, so it has 4 different prime factors.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 3 squared times 11?",
+      "latex": "\\text{Which number is }3^{2}\\times 11\\text{?}",
+      "options": [
+        "66",
+        "33",
+        "99",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "3² = 9 and 9 × 11 = 99.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number has only 3 and 5 as its prime factors?",
+      "latex": "\\text{Which number has only 3 and 5}\\\\ \\text{as its prime factors?}",
+      "options": [
+        "45",
+        "30",
+        "35",
+        "33"
+      ],
+      "correctIndex": 0,
+      "explanation": "45 = 3² × 5. 30 also has a factor 2, 35 has a 7 and 33 has an 11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "12 = 2 squared times 3 and 18 = 2 times 3 squared. What is the HCF of 12 and 18?",
+      "latex": "12=2^{2}\\times 3\\text{ and }18=2\\times 3^{2}\\text{.}\\\\ \\text{What is the HCF of 12 and 18?}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both share one 2 and one 3, so the HCF is 2 × 3 = 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 132 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }132\\\\ \\text{in index form?}",
+      "options": [
+        "2\\times 3\\times 11",
+        "2^{2}\\times 3\\times 11",
+        "2^{2}\\times 33",
+        "2^{3}\\times 3\\times 11"
+      ],
+      "correctIndex": 1,
+      "explanation": "132 = 4 × 33 = 2 × 2 × 3 × 11, so 132 = 2² × 3 × 11.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the largest prime factor of 2 to the power 5 times 3 squared times 7?",
+      "latex": "\\text{What is the largest prime factor}\\\\ \\text{of }2^{5}\\times 3^{2}\\times 7\\text{?}",
+      "options": [
+        "5",
+        "32",
+        "7",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "The prime factors are 2, 3 and 7, so the largest is 7. The 5 is an index, not a factor.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4 = 2 squared and 6 = 2 times 3. What is the LCM of 4 and 6?",
+      "latex": "4=2^{2}\\text{ and }6=2\\times 3\\text{.}\\\\ \\text{What is the LCM of 4 and 6?}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Take the highest power of each prime: 2² × 3 = 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 2 × 3 × 5 × 7?",
+      "latex": "\\text{Which number is }2\\times 3\\times 5\\times 7\\text{?}",
+      "options": [
+        "210",
+        "17",
+        "105",
+        "42"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 3 = 6, 6 × 5 = 30 and 30 × 7 = 210.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 24 = 2 cubed times 3, what does 2 cubed mean?",
+      "latex": "\\text{In }24=2^{3}\\times 3\\text{, what does }2^{3}\\text{ mean?}",
+      "options": [
+        "2\\times 3",
+        "2+2+2",
+        "3\\times 3",
+        "2\\times 2\\times 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "The index 3 tells you how many 2s are multiplied: 2³ = 2 × 2 × 2 = 8. Check: 8 × 3 = 24.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pfa7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What number is 2 squared times 3 squared times 5?",
+      "latex": "\\text{What number is }2^{2}\\times 3^{2}\\times 5\\text{?}",
+      "acceptedAnswers": [
+        "180"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2² = 4 and 3² = 9. Then 4 × 9 = 36 and 36 × 5 = 180.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the HCF of 2 cubed times 3 times 5 and 2 squared times 3 squared.",
+      "latex": "\\text{Find the HCF of }2^{3}\\times 3\\times 5\\\\ \\text{and }2^{2}\\times 3^{2}\\text{.}",
+      "options": [
+        "360",
+        "4",
+        "12",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Take the lowest power of each shared prime: 2² × 3 = 12. 5 is not shared.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the LCM of 2 squared times 3 and 2 times 3 times 5.",
+      "latex": "\\text{Find the LCM of }2^{2}\\times 3\\text{ and }2\\times 3\\times 5\\text{.}",
+      "options": [
+        "6",
+        "360",
+        "30",
+        "60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Take the highest power of each prime: 2² × 3 × 5 = 60.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "36 = 2 squared times 3 squared and 60 = 2 squared times 3 times 5. What is the HCF of 36 and 60?",
+      "latex": "36=2^{2}\\times 3^{2}\\text{ and }60=2^{2}\\times 3\\times 5\\text{.}\\\\ \\text{What is the HCF of 36 and 60?}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Shared primes with the lowest powers: 2² × 3 = 12.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "N = 2 squared times 3 squared times 7. Which of these is NOT a factor of N?",
+      "latex": "N=2^{2}\\times 3^{2}\\times 7\\text{. Which of these}\\\\ \\text{is NOT a factor of }N\\text{?}",
+      "options": [
+        "12",
+        "8",
+        "18",
+        "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 = 2³ needs three 2s, but N has only two. 12, 18 and 21 all fit inside N.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is divisible by 2, 3 and 5?",
+      "latex": "\\text{Which number is divisible by}\\\\ 2\\text{, }3\\text{ and }5\\text{?}",
+      "options": [
+        "90",
+        "45",
+        "80",
+        "75"
+      ],
+      "correctIndex": 0,
+      "explanation": "90 = 2 × 3² × 5 has 2, 3 and 5 as prime factors. 45 and 75 are odd, and 80 has no 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "8 = 2 cubed and 12 = 2 squared times 3. What is the LCM of 8 and 12?",
+      "latex": "8=2^{3}\\text{ and }12=2^{2}\\times 3\\text{.}\\\\ \\text{What is the LCM of 8 and 12?}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Highest powers: 2³ × 3 = 24.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 2 times 3 cubed?",
+      "latex": "\\text{Which number is }2\\times 3^{3}\\text{?}",
+      "options": [
+        "54",
+        "18",
+        "216",
+        "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "3³ = 3 × 3 × 3 = 27, and 2 × 27 = 54.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "24 = 2 cubed times 3. What is the smallest whole number to multiply 24 by to get a multiple of 9?",
+      "latex": "24=2^{3}\\times 3\\text{. What is the smallest}\\\\ \\text{whole number to multiply 24 by to}\\\\ \\text{get a multiple of 9?}",
+      "options": [
+        "9",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "9 = 3 × 3 and 24 has only one 3, so it needs one more 3. 24 × 3 = 72 = 9 × 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing prime: 2 times 3 squared times ? = 198.",
+      "latex": "\\text{Find the missing prime.}\\\\ 2\\times 3^{2}\\times \\square=198",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 3² = 18 and 198 ÷ 18 = 11, so the missing prime is 11.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the prime factorisation of 252 in index form?",
+      "latex": "\\text{Which is the prime factorisation of }252\\\\ \\text{in index form?}",
+      "options": [
+        "2^{2}\\times 3\\times 7",
+        "2^{2}\\times 63",
+        "2\\times 3\\times 7",
+        "2^{2}\\times 3^{2}\\times 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "252 = 4 × 63 = 2 × 2 × 3 × 3 × 7, so 252 = 2² × 3² × 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is a multiple of 2 squared times 3?",
+      "latex": "\\text{Which number is a multiple of}\\\\ 2^{2}\\times 3\\text{?}",
+      "options": [
+        "30",
+        "42",
+        "60",
+        "66"
+      ],
+      "correctIndex": 2,
+      "explanation": "2² × 3 = 12, and 60 = 12 × 5. The others have only one 2 as a prime factor.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two buses leave Perth Busport at 8 am. One leaves every 6 minutes, the other every 10 minutes. How many minutes until they next leave together? Type the number.",
+      "latex": "\\text{Two buses leave Perth Busport at 8 am.}\\\\ \\text{One leaves every 6 min, the other every}\\\\ \\text{10 min. How many minutes until they}\\\\ \\text{next leave together? Type the number.}",
+      "acceptedAnswers": [
+        "30",
+        "30min",
+        "30minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 = 2 × 3 and 10 = 2 × 5, so the LCM is 2 × 3 × 5 = 30 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "24 red and 36 blue bibs are shared into identical packs, none left over. What is the greatest number of packs?",
+      "latex": "\\text{24 red and 36 blue bibs are shared}\\\\ \\text{into identical packs, none left over.}\\\\ \\text{What is the greatest number of packs?}",
+      "options": [
+        "72",
+        "6",
+        "60",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "24 = 2³ × 3 and 36 = 2² × 3², so the HCF is 2² × 3 = 12 packs.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the HCF of 2 to the power 4 times 3 and 2 squared times 3 cubed.",
+      "latex": "\\text{Find the HCF of }2^{4}\\times 3\\text{ and }2^{2}\\times 3^{3}\\text{.}",
+      "options": [
+        "2^{4}\\times 3^{3}",
+        "2\\times 3",
+        "2^{2}\\times 3",
+        "2^{4}\\times 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Take the lower power of each prime: 2² and 3, so the HCF is 2² × 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "N = 2 times 5 cubed. What is N?",
+      "latex": "N=2\\times 5^{3}\\text{. What is }N\\text{?}",
+      "acceptedAnswers": [
+        "250"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5³ = 5 × 5 × 5 = 125, and 2 × 125 = 250.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pfa7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is NOT divisible by 6?",
+      "latex": "\\text{Which of these numbers is NOT}\\\\ \\text{divisible by 6?}",
+      "options": [
+        "3^{2}\\times 5",
+        "2\\times 3^{2}",
+        "2^{2}\\times 3",
+        "2\\times 3\\times 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "6 = 2 × 3, so the number needs a factor 2 and a factor 3. 3² × 5 has no 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "12 = 2 squared times 3 and 18 = 2 times 3 squared. What is the LCM of 12 and 18?",
+      "latex": "12=2^{2}\\times 3\\text{ and }18=2\\times 3^{2}\\text{.}\\\\ \\text{What is the LCM of 12 and 18?}",
+      "options": [
+        "6",
+        "36",
+        "216",
+        "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Highest powers: 2² × 3² = 4 × 9 = 36.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "pfa7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the HCF of 2 squared times 3 times 5 and 2 times 3 squared times 5.",
+      "latex": "\\text{Find the HCF of }2^{2}\\times 3\\times 5\\\\ \\text{and }2\\times 3^{2}\\times 5\\text{.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Lowest power of each shared prime: 2 × 3 × 5 = 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two Rottnest lighthouses flash every 12 seconds and 20 seconds. They flash together now. How many seconds until they next flash together?",
+      "latex": "\\text{Two Rottnest lighthouses flash every}\\\\ \\text{12 s and 20 s. They flash together now.}\\\\ \\text{How many seconds until they next do?}",
+      "options": [
+        "4",
+        "60",
+        "240",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 = 2² × 3 and 20 = 2² × 5, so the LCM is 2² × 3 × 5 = 60 seconds.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these numbers is a perfect square?",
+      "latex": "\\text{Which of these numbers is a perfect}\\\\ \\text{square?}",
+      "options": [
+        "2^{4}\\times 3^{2}",
+        "2^{3}\\times 3^{2}",
+        "2^{2}\\times 3^{2}\\times 5",
+        "2\\times 3^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a square every prime appears an even number of times. 2⁴ × 3² = (2² × 3) × (2² × 3) = 12 × 12 = 144.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pfa7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "84 Year 7s and 126 Year 8s are put into identical groups, with the same mix in each. What is the greatest number of groups possible?",
+      "latex": "\\text{84 Year 7s and 126 Year 8s are put into}\\\\ \\text{identical groups, with the same mix in}\\\\ \\text{each. What is the greatest number of}\\\\ \\text{groups possible?}",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, so the HCF is 2 × 3 × 7 = 42 groups.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pfa7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number has 5 as a prime factor but not 2. What must its last digit be?",
+      "latex": "\\text{A number has 5 as a prime factor but}\\\\ \\text{not 2. What must its last digit be?}",
+      "options": [
+        "0",
+        "0\\text{ or }5",
+        "5",
+        "\\text{Any odd digit}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A multiple of 5 ends in 0 or 5. With no factor 2 it is odd, so it must end in 5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is 2 squared times 3 cubed?",
+      "latex": "\\text{Which number is }2^{2}\\times 3^{3}\\text{?}",
+      "options": [
+        "72",
+        "36",
+        "31",
+        "108"
+      ],
+      "correctIndex": 3,
+      "explanation": "2² = 4 and 3³ = 27, so 4 × 27 = 108.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the smallest number greater than 10 that has exactly 3 factors?",
+      "latex": "\\text{What is the smallest number greater}\\\\ \\text{than 10 that has exactly 3 factors?}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A number with exactly 3 factors is a prime squared, like 4 = 2² and 9 = 3². The next is 5² = 25 (factors 1, 5, 25).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pfa7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "I am between 50 and 70. My only prime factors are 2 and 3, and both appear. What number am I?",
+      "latex": "\\text{I am between 50 and 70. My only prime}\\\\ \\text{factors are 2 and 3, and both appear.}\\\\ \\text{What number am I?}",
+      "options": [
+        "64",
+        "60",
+        "54",
+        "66"
+      ],
+      "correctIndex": 2,
+      "explanation": "54 = 2 × 3³. 64 = 2⁶ has no 3, 60 has a 5 and 66 has an 11.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is true for every prime number greater than 2?",
+      "latex": "\\text{Which is true for every prime}\\\\ \\text{number greater than 2?}",
+      "options": [
+        "\\text{It ends in 1, 3, 7 or 9}",
+        "\\text{It has three factors}",
+        "\\text{It is less than 100}",
+        "\\text{It is odd}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Any even number above 2 has 2 as a factor, so it is not prime. 5 ends in 5 and 101 is a prime over 100.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sausages come in packs of 12 and bread in packs of 20. What is the smallest number of sausages that matches the slices of bread, with none left over?",
+      "latex": "\\text{Sausages come in packs of 12 and bread}\\\\ \\text{in packs of 20. What is the smallest}\\\\ \\text{number of sausages that matches the}\\\\ \\text{slices of bread, with none left over?}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 = 2² × 3 and 20 = 2² × 5, so the LCM is 2² × 3 × 5 = 60 sausages.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pfa7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An 84 cm by 60 cm board is covered with equal square tiles, none cut. What is the largest possible side length in cm?",
+      "latex": "\\text{A }84\\text{ cm by }60\\text{ cm board is covered with}\\\\ \\text{equal square tiles, none cut. What is}\\\\ \\text{the largest side length in cm?}",
+      "options": [
+        "12",
+        "6",
+        "420",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "84 = 2² × 3 × 7 and 60 = 2² × 3 × 5, so the HCF is 2² × 3 = 12 cm.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "pfa7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "48 = 2 to the power a times 3. What is the value of a?",
+      "latex": "48=2^{a}\\times 3\\text{. What is the value of }a\\text{?}",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "48 ÷ 3 = 16 = 2 × 2 × 2 × 2 = 2⁴, so a = 4.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the smallest number divisible by every whole number from 1 to 6?",
+      "latex": "\\text{What is the smallest number divisible}\\\\ \\text{by every whole number from 1 to 6?}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 = 2², 5 and 6 = 2 × 3 need 2² × 3 × 5 = 60. 60 is also divisible by 1, 2 and 3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pfa7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number has exactly four factors?",
+      "latex": "\\text{Which number has exactly four factors?}",
+      "options": [
+        "15",
+        "9",
+        "12",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 = 3 × 5 has factors 1, 3, 5, 15. 9 has three, 12 has six and 16 has five.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pfa7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers have HCF 2 squared times 3 and LCM 2 cubed times 3 squared times 5. One is 2 cubed times 3. Which is the other?",
+      "latex": "\\text{Two numbers have HCF }2^{2}\\times 3\\text{ and LCM}\\\\ 2^{3}\\times 3^{2}\\times 5\\text{. One is }2^{3}\\times 3\\text{.}\\\\ \\text{Which is the other?}",
+      "options": [
+        "2^{3}\\times 3^{2}\\times 5",
+        "2^{2}\\times 3^{2}\\times 5",
+        "2^{2}\\times 3\\times 5",
+        "3^{2}\\times 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "The other needs exactly 2² (for the HCF), 3² and 5 (for the LCM), so it is 2² × 3² × 5 = 180.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "pfa7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing index: 2 to the power ? times 5 = 80.",
+      "latex": "\\text{Find the missing index.}\\\\ 2^{\\square}\\times 5=80",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "80 ÷ 5 = 16 and 16 = 2 × 2 × 2 × 2 = 2⁴, so the index is 4.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the smallest number that is a multiple of both 2 squared times 3 and 2 times 5?",
+      "latex": "\\text{What is the smallest number that is}\\\\ \\text{a multiple of both }2^{2}\\times 3\\text{ and }2\\times 5\\text{?}",
+      "options": [
+        "120",
+        "2",
+        "30",
+        "60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Highest power of each prime: 2² × 3 × 5 = 60.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the product of the first four prime numbers?",
+      "latex": "\\text{What is the product of the first}\\\\ \\text{four prime numbers?}",
+      "options": [
+        "1155",
+        "30",
+        "210",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first four primes are 2, 3, 5 and 7 (1 is not prime). 2 × 3 × 5 × 7 = 210.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "pfa7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many factors does 2 cubed times 3 have?",
+      "latex": "\\text{How many factors does }2^{3}\\times 3\\text{ have?}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ × 3 = 24. Factor pairs: 1 × 24, 2 × 12, 3 × 8, 4 × 6, so 24 has 8 factors.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

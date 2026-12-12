@@ -1,0 +1,1904 @@
+{
+  "slug": "squares-cubes-roots-year7",
+  "title": "Squares, Cubes and Roots",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "sqr7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 6².",
+      "latex": "\\text{Work out }6^2\\text{.}",
+      "options": [
+        "12",
+        "8",
+        "36",
+        "216"
+      ],
+      "correctIndex": 2,
+      "explanation": "6² means 6 × 6, which is 36.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 5 × 5?",
+      "latex": "\\text{Which is the same as }5\\times 5\\text{?}",
+      "options": [
+        "5^2",
+        "2^5",
+        "5^3",
+        "5\\times 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 × 5 is 5 multiplied by itself, so it is 5², which equals 25.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 9².",
+      "latex": "\\text{Work out }9^2\\text{.}",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9² = 9 × 9 = 81.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √49.",
+      "latex": "\\text{Work out }\\sqrt{49}\\text{.}",
+      "options": [
+        "24.5",
+        "8",
+        "2401",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "7 × 7 = 49, so √49 = 7.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2³.",
+      "latex": "\\text{Work out }2^3\\text{.}",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "2³ means 2 × 2 × 2 = 8.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √100.",
+      "latex": "\\text{Work out }\\sqrt{100}\\text{.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 10 = 100, so √100 = 10.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3³.",
+      "latex": "\\text{Work out }3^3\\text{.}",
+      "options": [
+        "9",
+        "27",
+        "6",
+        "81"
+      ],
+      "correctIndex": 1,
+      "explanation": "3³ means 3 × 3 × 3. 3 × 3 = 9, then 9 × 3 = 27.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out the cube root of 27.",
+      "latex": "\\text{Work out }\\sqrt[3]{27}\\text{.}",
+      "options": [
+        "9",
+        "13.5",
+        "19683",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 × 3 × 3 = 27, so ∛27 = 3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 7².",
+      "latex": "\\text{Work out }7^2\\text{.}",
+      "acceptedAnswers": [
+        "49"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7² = 7 × 7 = 49.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a square number?",
+      "latex": "\\text{Which of these is a square number?}",
+      "options": [
+        "36",
+        "18",
+        "24",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "36 = 6 × 6, so 36 is a square number.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 4 × 4 × 4?",
+      "latex": "\\text{Which is the same as }4\\times 4\\times 4\\text{?}",
+      "options": [
+        "4^2",
+        "3^4",
+        "4^3",
+        "4\\times 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 is multiplied by itself 3 times, so it is 4³, which equals 64.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 10².",
+      "latex": "\\text{Work out }10^2\\text{.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10² = 10 × 10 = 100.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "sqr7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √81.",
+      "latex": "\\text{Work out }\\sqrt{81}\\text{.}",
+      "options": [
+        "40.5",
+        "27",
+        "6561",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 × 9 = 81, so √81 = 9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a cube number?",
+      "latex": "\\text{Which of these is a cube number?}",
+      "options": [
+        "9",
+        "27",
+        "16",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "27 = 3 × 3 × 3, so 27 is a cube number.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out the cube root of 8.",
+      "latex": "\\text{Work out }\\sqrt[3]{8}\\text{.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 2 × 2 = 8, so ∛8 = 2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 8²?",
+      "latex": "\\text{Which is the same as }8^2\\text{?}",
+      "options": [
+        "8\\times 2",
+        "2\\times 2\\times 2",
+        "8\\times 8",
+        "8\\times 8\\times 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "8² means 8 multiplied by itself: 8 × 8 = 64.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 11².",
+      "latex": "\\text{Work out }11^2\\text{.}",
+      "options": [
+        "121",
+        "22",
+        "13",
+        "1331"
+      ],
+      "correctIndex": 0,
+      "explanation": "11² = 11 × 11 = 121.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √64.",
+      "latex": "\\text{Work out }\\sqrt{64}\\text{.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 × 8 = 64, so √64 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 13².",
+      "latex": "\\text{Work out }13^2\\text{.}",
+      "options": [
+        "26",
+        "169",
+        "139",
+        "196"
+      ],
+      "correctIndex": 1,
+      "explanation": "13 × 13 = 130 + 39 = 169.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √144.",
+      "latex": "\\text{Work out }\\sqrt{144}\\text{.}",
+      "options": [
+        "72",
+        "14",
+        "48",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "12 × 12 = 144, so √144 = 12.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 5³.",
+      "latex": "\\text{Work out }5^3\\text{.}",
+      "acceptedAnswers": [
+        "125"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 5 = 25, then 25 × 5 = 125.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out the cube root of 1000.",
+      "latex": "\\text{Work out }\\sqrt[3]{1000}\\text{.}",
+      "options": [
+        "10",
+        "100",
+        "500",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 × 10 × 10 = 1000, so ∛1000 = 10.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is NOT a square number?",
+      "latex": "\\text{Which of these is NOT a square number?}",
+      "options": [
+        "121",
+        "144",
+        "160",
+        "169"
+      ],
+      "correctIndex": 2,
+      "explanation": "121 = 11², 144 = 12² and 169 = 13². 160 is between 12² and 13², so it is not square.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 15².",
+      "latex": "\\text{Work out }15^2\\text{.}",
+      "acceptedAnswers": [
+        "225"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 × 15 = 150 + 75 = 225.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √196.",
+      "latex": "\\text{Work out }\\sqrt{196}\\text{.}",
+      "options": [
+        "14",
+        "98",
+        "16",
+        "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "14 × 14 = 196, so √196 = 14.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 10³.",
+      "latex": "\\text{Work out }10^3\\text{.}",
+      "options": [
+        "30",
+        "100",
+        "1000",
+        "10000"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 × 10 × 10 = 1000.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sqr7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √169.",
+      "latex": "\\text{Work out }\\sqrt{169}\\text{.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "13 × 13 = 169, so √169 = 13.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a cube number: 25, 49, 100 or 125?",
+      "latex": "\\text{Which of these is a cube number?}\\\\ 25,\\ 49,\\ 100,\\ 125",
+      "options": [
+        "25",
+        "49",
+        "100",
+        "125"
+      ],
+      "correctIndex": 3,
+      "explanation": "125 = 5 × 5 × 5 = 5³. The others are square numbers.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 12².",
+      "latex": "\\text{Work out }12^2\\text{.}",
+      "options": [
+        "24",
+        "144",
+        "124",
+        "1728"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 × 12 = 120 + 24 = 144.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out the cube root of 125.",
+      "latex": "\\text{Work out }\\sqrt[3]{125}\\text{.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 5 × 5 = 125, so ∛125 = 5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about 121 is true?",
+      "latex": "\\text{Which statement about }121\\text{ is true?}",
+      "options": [
+        "11^2=22",
+        "\\sqrt{121}=60.5",
+        "\\sqrt{121}=11",
+        "12^2=121"
+      ],
+      "correctIndex": 2,
+      "explanation": "11 × 11 = 121, so √121 = 11.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 14².",
+      "latex": "\\text{Work out }14^2\\text{.}",
+      "options": [
+        "196",
+        "28",
+        "186",
+        "169"
+      ],
+      "correctIndex": 0,
+      "explanation": "14 × 14 = 140 + 56 = 196.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 3² + 4².",
+      "latex": "\\text{Work out }3^2+4^2\\text{.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3² = 9 and 4² = 16, so 9 + 16 = 25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair are both cube numbers?",
+      "latex": "\\text{Which pair are both cube numbers?}",
+      "options": [
+        "9\\text{ and }27",
+        "8\\text{ and }27",
+        "8\\text{ and }16",
+        "1\\text{ and }4"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 = 2³ and 27 = 3³. 9, 16 and 4 are square numbers, not cube numbers.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √225.",
+      "latex": "\\text{Work out }\\sqrt{225}\\text{.}",
+      "options": [
+        "112.5",
+        "25",
+        "75",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "15 × 15 = 225, so √225 = 15.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √36 + √25.",
+      "latex": "\\text{Work out }\\sqrt{36}+\\sqrt{25}\\text{.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√36 = 6 and √25 = 5, so 6 + 5 = 11.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square tile has sides of 9 cm. What is its area?",
+      "latex": "\\text{A square tile has sides of }9\\text{ cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "36\\text{ cm}^{2}",
+        "18\\text{ cm}^{2}",
+        "729\\text{ cm}^{2}",
+        "81\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area of a square = side × side = 9 × 9 = 81 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube-shaped box has edges of 3 cm. What is its volume?",
+      "latex": "\\text{A cube-shaped box has edges of }3\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "9\\text{ cm}^{3}",
+        "27\\text{ cm}^{3}",
+        "81\\text{ cm}^{3}",
+        "6\\text{ cm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume of a cube = edge × edge × edge = 3 × 3 × 3 = 27 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A school hall has chairs set out in 13 rows of 13. How many chairs are there?",
+      "latex": "\\text{A school hall has chairs set out in}\\\\ 13\\text{ rows of }13\\text{.}\\\\ \\text{How many chairs are there?}",
+      "acceptedAnswers": [
+        "169"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "13 rows of 13 is 13² = 169 chairs.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What are the next two square numbers after 1, 4, 9, 16?",
+      "latex": "\\text{What are the next two square numbers}\\\\ \\text{after }1,\\ 4,\\ 9,\\ 16\\text{?}",
+      "options": [
+        "20\\text{ and }24",
+        "23\\text{ and }30",
+        "25\\text{ and }36",
+        "25\\text{ and }34"
+      ],
+      "correctIndex": 2,
+      "explanation": "5² = 25 and 6² = 36. The gaps grow by 2 each time: 3, 5, 7, 9, 11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2³ + 3².",
+      "latex": "\\text{Work out }2^3+3^2\\text{.}",
+      "options": [
+        "17",
+        "12",
+        "14",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "2³ = 8 and 3² = 9, so 8 + 9 = 17.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 10² − 8².",
+      "latex": "\\text{Work out }10^2-8^2\\text{.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10² = 100 and 8² = 64, so 100 − 64 = 36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √144 − √49.",
+      "latex": "\\text{Work out }\\sqrt{144}-\\sqrt{49}\\text{.}",
+      "options": [
+        "95",
+        "47.5",
+        "5",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "√144 = 12 and √49 = 7, so 12 − 7 = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is both a square number and a cube number?",
+      "latex": "\\text{Which number is both a square}\\\\ \\text{number and a cube number?}",
+      "options": [
+        "64",
+        "16",
+        "27",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "64 = 8 × 8 = 8² and 64 = 4 × 4 × 4 = 4³.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A big cube is made from small cubes, with 4 small cubes along each edge. How many small cubes are used?",
+      "latex": "\\text{A big cube is made from small cubes,}\\\\ \\text{with }4\\text{ small cubes along each edge.}\\\\ \\text{How many small cubes are used?}",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 = 16 cubes in each layer, and 4 layers: 4³ = 64.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 6 × 6 × 6?",
+      "latex": "\\text{Which is the same as }6\\times 6\\times 6\\text{?}",
+      "options": [
+        "6^2",
+        "6^3",
+        "3^6",
+        "6\\times 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 is multiplied by itself 3 times, so it is 6³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square training grid at netball has sides of 15 m. What is its area?",
+      "latex": "\\text{A square training grid at netball has}\\\\ \\text{sides of }15\\text{ m. What is its area?}",
+      "options": [
+        "60\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "125\\text{ m}^{2}",
+        "225\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "15 × 15 = 150 + 75 = 225 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √121 × √4.",
+      "latex": "\\text{Work out }\\sqrt{121}\\times\\sqrt{4}\\text{.}",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√121 = 11 and √4 = 2, so 11 × 2 = 22.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these has the greatest value: 3³, 5², √169 or 2³?",
+      "latex": "\\text{Which of these has the greatest value?}",
+      "options": [
+        "3^3",
+        "5^2",
+        "\\sqrt{169}",
+        "2^3"
+      ],
+      "correctIndex": 0,
+      "explanation": "3³ = 27, 5² = 25, √169 = 13 and 2³ = 8. So 3³ is the largest.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam writes 4³ = 12. What did Sam do wrong?",
+      "latex": "\\text{Sam writes }4^3=12\\text{.}\\\\ \\text{What did Sam do wrong?}",
+      "options": [
+        "\\text{Nothing: }4^3=12",
+        "\\text{Did }3\\times 3\\times 3\\times 3",
+        "\\text{It should be }16",
+        "\\text{Did }4\\times 3\\text{, not }4\\times 4\\times 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "4³ means 4 × 4 × 4 = 64. Sam multiplied 4 by 3 instead.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 5³ − 10².",
+      "latex": "\\text{Work out }5^3-10^2\\text{.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5³ = 125 and 10² = 100, so 125 − 100 = 25.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A box holds 5 layers of cubes. Each layer is 5 rows of 5 cubes. How many cubes are in the box?",
+      "latex": "\\text{A box holds }5\\text{ layers of cubes. Each}\\\\ \\text{layer is }5\\text{ rows of }5\\text{ cubes.}\\\\ \\text{How many cubes are in the box?}",
+      "options": [
+        "15",
+        "125",
+        "25",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "One layer is 5 × 5 = 25 cubes. 5 layers: 25 × 5 = 125 = 5³.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the same value as √64?",
+      "latex": "\\text{Which has the same value as }\\sqrt{64}\\text{?}",
+      "options": [
+        "8^2",
+        "32",
+        "2^3",
+        "\\sqrt[3]{64}"
+      ],
+      "correctIndex": 2,
+      "explanation": "√64 = 8, and 2³ = 2 × 2 × 2 = 8 too.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A chessboard has 8 rows of 8 squares. How many squares are on 3 boards?",
+      "latex": "\\text{A chessboard has }8\\text{ rows of }8\\text{ squares.}\\\\ \\text{How many squares are on }3\\text{ boards?}",
+      "acceptedAnswers": [
+        "192"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One board has 8² = 64 squares, so 3 boards have 3 × 64 = 192.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sqr7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "√50 lies between which two whole numbers?",
+      "latex": "\\sqrt{50}\\text{ lies between which two}\\\\ \\text{whole numbers?}",
+      "options": [
+        "7\\text{ and }8",
+        "25\\text{ and }26",
+        "49\\text{ and }64",
+        "6\\text{ and }7"
+      ],
+      "correctIndex": 0,
+      "explanation": "7² = 49 and 8² = 64. 50 is between 49 and 64, so √50 is between 7 and 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has an area of 81 cm². How long is each side?",
+      "latex": "\\text{A square has an area of }81\\text{ cm}^{2}\\text{.}\\\\ \\text{How long is each side?}",
+      "options": [
+        "40.5\\text{ cm}",
+        "20.25\\text{ cm}",
+        "9\\text{ cm}",
+        "27\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 × 9 = 81, so each side is √81 = 9 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a volume of 64 cm³. How long is each edge in cm? Type the number only.",
+      "latex": "\\text{A cube has a volume of }64\\text{ cm}^{3}\\text{.}\\\\ \\text{How long is each edge in cm?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "4",
+        "4cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 × 4 = 64, so each edge is ∛64 = 4 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which whole number is closest to √30?",
+      "latex": "\\text{Which whole number is closest}\\\\ \\text{to }\\sqrt{30}\\text{?}",
+      "options": [
+        "6",
+        "5",
+        "15",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "5² = 25 and 6² = 36. 30 is 5 away from 25 and 6 away from 36, so √30 is closest to 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Compare √64 and 2³.",
+      "latex": "\\text{Compare }\\sqrt{64}\\text{ and }2^3\\text{.}",
+      "options": [
+        "\\sqrt{64}\\text{ is greater}",
+        "2^3\\text{ is greater}",
+        "\\text{Neither is a whole number}",
+        "\\text{They are equal}"
+      ],
+      "correctIndex": 3,
+      "explanation": "√64 = 8 and 2³ = 8, so they are equal.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out the square root of (9 + 16).",
+      "latex": "\\text{Work out }\\sqrt{9+16}\\text{.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add first: 9 + 16 = 25. Then √25 = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √9 + √16.",
+      "latex": "\\text{Work out }\\sqrt{9}+\\sqrt{16}\\text{.}",
+      "options": [
+        "5",
+        "25",
+        "12.5",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "√9 = 3 and √16 = 4, so 3 + 4 = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "√20 lies between which two whole numbers?",
+      "latex": "\\sqrt{20}\\text{ lies between which two}\\\\ \\text{whole numbers?}",
+      "options": [
+        "10\\text{ and }11",
+        "4\\text{ and }5",
+        "16\\text{ and }25",
+        "5\\text{ and }6"
+      ],
+      "correctIndex": 1,
+      "explanation": "4² = 16 and 5² = 25. 20 is between them, so √20 is between 4 and 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square garden bed has an area of 36 m². How long is each side? Type the number of metres.",
+      "latex": "\\text{A square garden bed has an area}\\\\ \\text{of }36\\text{ m}^{2}\\text{. How long is each side?}\\\\ \\text{Type the number of metres.}",
+      "acceptedAnswers": [
+        "6",
+        "6m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 6 = 36, so each side is 6 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which whole number is closest to √90?",
+      "latex": "\\text{Which whole number is closest}\\\\ \\text{to }\\sqrt{90}\\text{?}",
+      "options": [
+        "10",
+        "45",
+        "9",
+        "81"
+      ],
+      "correctIndex": 2,
+      "explanation": "9² = 81 and 10² = 100. 90 is 9 away from 81 and 10 away from 100, so √90 is closest to 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has edges of 10 cm. What is its volume?",
+      "latex": "\\text{A cube has edges of }10\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "1000\\text{ cm}^{3}",
+        "30\\text{ cm}^{3}",
+        "100\\text{ cm}^{3}",
+        "300\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 × 10 × 10 = 1000 cm³.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "sqr7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Which whole number multiplied by itself gives 225?",
+      "latex": "\\text{Which whole number multiplied}\\\\ \\text{by itself gives }225\\text{?}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 × 15 = 225, so the number is 15.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the smallest: √49, 2³, ∛125 or 3²?",
+      "latex": "\\text{Which of these is the smallest?}",
+      "options": [
+        "\\sqrt{49}",
+        "\\sqrt[3]{125}",
+        "2^3",
+        "3^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "√49 = 7, 2³ = 8, ∛125 = 5 and 3² = 9. So ∛125 is the smallest.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sqr7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out the square root of (100 − 36).",
+      "latex": "\\text{Work out }\\sqrt{100-36}\\text{.}",
+      "options": [
+        "4",
+        "64",
+        "8",
+        "32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtract first: 100 − 36 = 64. Then √64 = 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 2³ × 5².",
+      "latex": "\\text{Work out }2^3\\times 5^2\\text{.}",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ = 8 and 5² = 25, so 8 × 25 = 200.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "√70 lies between 8 and 9. Which is true?",
+      "latex": "\\sqrt{70}\\text{ lies between }8\\text{ and }9\\text{.}\\\\ \\text{Which is true?}",
+      "options": [
+        "\\text{It is closer to }8",
+        "\\text{It is closer to }9",
+        "\\text{It is exactly }8.5",
+        "\\text{It is equal to }35"
+      ],
+      "correctIndex": 0,
+      "explanation": "8² = 64 and 9² = 81. 70 is 6 away from 64 but 11 away from 81, so √70 is closer to 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a whole number: √27, ∛9, ∛64 or √8?",
+      "latex": "\\text{Which of these is a whole number?}",
+      "options": [
+        "\\sqrt{27}",
+        "\\sqrt[3]{9}",
+        "\\sqrt{8}",
+        "\\sqrt[3]{64}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 × 4 × 4 = 64, so ∛64 = 4. 27 and 8 are cubes, not squares, and 9 is a square, not a cube.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "√75 lies between two consecutive whole numbers. Type the smaller one.",
+      "latex": "\\sqrt{75}\\text{ lies between two consecutive}\\\\ \\text{whole numbers. Type the smaller one.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8² = 64 and 9² = 81. 75 is between them, so √75 is between 8 and 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square courtyard in Fremantle has an area of 121 m². What is its perimeter?",
+      "latex": "\\text{A square courtyard in Fremantle has an}\\\\ \\text{area of }121\\text{ m}^{2}\\text{. What is its perimeter?}",
+      "options": [
+        "11\\text{ m}",
+        "30.25\\text{ m}",
+        "44\\text{ m}",
+        "22\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each side is √121 = 11 m. The perimeter is 4 × 11 = 44 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out the square root of (36 + 64).",
+      "latex": "\\text{Work out }\\sqrt{36+64}\\text{.}",
+      "options": [
+        "14",
+        "100",
+        "50",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add first: 36 + 64 = 100. Then √100 = 10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube-shaped box has a volume of 1000 cm³. How long is each edge? Type the number of cm.",
+      "latex": "\\text{A cube-shaped box has a volume of}\\\\ 1000\\text{ cm}^{3}\\text{. How long is each edge?}\\\\ \\text{Type the number of cm.}",
+      "acceptedAnswers": [
+        "10",
+        "10cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 10 × 10 = 1000, so each edge is 10 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order 2³, √49, 3², ∛125 from smallest to largest.",
+      "latex": "\\text{Order }2^3,\\ \\sqrt{49},\\ 3^2,\\ \\sqrt[3]{125}\\\\ \\text{from smallest to largest.}",
+      "options": [
+        "3^2,\\ 2^3,\\ \\sqrt{49},\\ \\sqrt[3]{125}",
+        "\\sqrt[3]{125},\\ \\sqrt{49},\\ 2^3,\\ 3^2",
+        "2^3,\\ 3^2,\\ \\sqrt{49},\\ \\sqrt[3]{125}",
+        "\\sqrt[3]{125},\\ \\sqrt{49},\\ 3^2,\\ 2^3"
+      ],
+      "correctIndex": 1,
+      "explanation": "∛125 = 5, √49 = 7, 2³ = 8 and 3² = 9.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which whole number is closest to √130?",
+      "latex": "\\text{Which whole number is closest}\\\\ \\text{to }\\sqrt{130}\\text{?}",
+      "options": [
+        "11",
+        "12",
+        "65",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "11² = 121 and 12² = 144. 130 is 9 away from 121 and 14 away from 144, so √130 is closest to 11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square sandpit has a perimeter of 24 m. What is its area? Type the number of square metres.",
+      "latex": "\\text{A square sandpit has a perimeter}\\\\ \\text{of }24\\text{ m. What is its area?}\\\\ \\text{Type the number of square metres.}",
+      "acceptedAnswers": [
+        "36",
+        "36m2",
+        "36m²"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each side is 24 ÷ 4 = 6 m. The area is 6 × 6 = 36 m².",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square tile has an area of 400 cm². How long is each side?",
+      "latex": "\\text{A square tile has an area of}\\\\ 400\\text{ cm}^{2}\\text{. How long is each side?}",
+      "options": [
+        "20\\text{ cm}",
+        "200\\text{ cm}",
+        "100\\text{ cm}",
+        "2\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "20 × 20 = 400, so each side is 20 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is greater: √25 + √144 or the square root of (25 + 144)?",
+      "latex": "\\text{Which is greater?}\\\\ \\sqrt{25}+\\sqrt{144}\\text{ or }\\sqrt{25+144}",
+      "options": [
+        "\\sqrt{25+144}",
+        "\\sqrt{25}+\\sqrt{144}",
+        "\\text{Equal: both are }17",
+        "\\text{Equal: both are }13"
+      ],
+      "correctIndex": 1,
+      "explanation": "√25 + √144 = 5 + 12 = 17, but √(25 + 144) = √169 = 13. So √25 + √144 is greater.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "√200 lies between two consecutive whole numbers. Type the smaller one.",
+      "latex": "\\sqrt{200}\\text{ lies between two consecutive}\\\\ \\text{whole numbers. Type the smaller one.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14² = 196 and 15² = 225. 200 is between them, so √200 is between 14 and 15.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two cubes have edges of 2 cm and 3 cm. What is their total volume?",
+      "latex": "\\text{Two cubes have edges of }2\\text{ cm and }3\\text{ cm.}\\\\ \\text{What is their total volume?}",
+      "options": [
+        "125\\text{ cm}^{3}",
+        "13\\text{ cm}^{3}",
+        "15\\text{ cm}^{3}",
+        "35\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2³ = 8 cm³ and 3³ = 27 cm³, so the total is 8 + 27 = 35 cm³.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which whole number is NOT between √10 and √50?",
+      "latex": "\\text{Which whole number is NOT between}\\\\ \\sqrt{10}\\text{ and }\\sqrt{50}\\text{?}",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Square each one: 16, 36 and 49 are between 10 and 50, but 8² = 64 is not.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sqr7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square vegetable patch has an area of 169 m². How long is one side? Type the number of metres.",
+      "latex": "\\text{A square vegetable patch has an}\\\\ \\text{area of }169\\text{ m}^{2}\\text{. How long is one}\\\\ \\text{side? Type the number of metres.}",
+      "acceptedAnswers": [
+        "13",
+        "13m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "13 × 13 = 169, so one side is 13 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has an area of 16 cm². A cube has edges of that same length. What is the volume of the cube?",
+      "latex": "\\text{A square has an area of }16\\text{ cm}^{2}\\text{.}\\\\ \\text{A cube has edges of that same length.}\\\\ \\text{What is the volume of the cube?}",
+      "options": [
+        "16\\text{ cm}^{3}",
+        "256\\text{ cm}^{3}",
+        "48\\text{ cm}^{3}",
+        "64\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The side is √16 = 4 cm, so the volume is 4³ = 64 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sqr7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which square number is greater than 50, less than 100 and even?",
+      "latex": "\\text{Which square number is greater than}\\\\ 50\\text{, less than }100\\text{ and even?}",
+      "options": [
+        "36",
+        "81",
+        "64",
+        "100"
+      ],
+      "correctIndex": 2,
+      "explanation": "The square numbers between 50 and 100 are 64 and 81. Only 64 is even.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √144 − ∛64.",
+      "latex": "\\text{Work out }\\sqrt{144}-\\sqrt[3]{64}\\text{.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√144 = 12 and ∛64 = 4, so 12 − 4 = 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sqr7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square photo has an area of 225 cm². It is cut into 9 equal squares, 3 by 3. How long is each small square's side?",
+      "latex": "\\text{A square photo has an area of }225\\text{ cm}^{2}\\text{.}\\\\ \\text{It is cut into }9\\text{ equal squares, }3\\text{ by }3\\text{.}\\\\ \\text{How long is each small square's side?}",
+      "options": [
+        "5\\text{ cm}",
+        "25\\text{ cm}",
+        "15\\text{ cm}",
+        "7.5\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The big side is √225 = 15 cm. 3 small squares fit along it, so each is 15 ÷ 3 = 5 cm.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "sqr7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which square root lies between 6 and 7?",
+      "latex": "\\text{Which square root lies between}\\\\ 6\\text{ and }7\\text{?}",
+      "options": [
+        "\\sqrt{30}",
+        "\\sqrt{40}",
+        "\\sqrt{50}",
+        "\\sqrt{13}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6² = 36 and 7² = 49. Only 40 is between 36 and 49.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A large cube is made from 125 small cubes. How many small cubes are along each edge?",
+      "latex": "\\text{A large cube is made from }125\\text{ small}\\\\ \\text{cubes. How many small cubes are}\\\\ \\text{along each edge?}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 5 × 5 = 125, so there are 5 small cubes along each edge.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "sqr7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order 3³, 5², 2³, √196 from smallest to largest.",
+      "latex": "\\text{Order }3^3,\\ 5^2,\\ 2^3,\\ \\sqrt{196}\\\\ \\text{from smallest to largest.}",
+      "options": [
+        "3^3,\\ 5^2,\\ \\sqrt{196},\\ 2^3",
+        "2^3,\\ \\sqrt{196},\\ 5^2,\\ 3^3",
+        "2^3,\\ 3^3,\\ 5^2,\\ \\sqrt{196}",
+        "2^3,\\ \\sqrt{196},\\ 3^3,\\ 5^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "2³ = 8, √196 = 14, 5² = 25 and 3³ = 27.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "sqr7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square lawn has an area of 196 m². Fencing costs 5 dollars per metre. What does it cost to fence all 4 sides?",
+      "latex": "\\text{A square lawn has an area of }196\\text{ m}^{2}\\text{.}\\\\ \\text{Fencing costs }\\$5\\text{ per metre. What does}\\\\ \\text{it cost to fence all 4 sides?}",
+      "options": [
+        "\\$280",
+        "\\$980",
+        "\\$70",
+        "\\$140"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each side is √196 = 14 m. Perimeter = 4 × 14 = 56 m. Cost = 56 × 5 = 280 dollars.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many whole numbers lie between √50 and √150?",
+      "latex": "\\text{How many whole numbers lie}\\\\ \\text{between }\\sqrt{50}\\text{ and }\\sqrt{150}\\text{?}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√50 is just over 7 and √150 is just over 12. The whole numbers between are 8, 9, 10, 11 and 12.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out both sides. Which statement is true?",
+      "latex": "\\text{Work out both sides. Which}\\\\ \\text{statement is true?}",
+      "options": [
+        "\\sqrt{16+9}=\\sqrt{16}+\\sqrt{9}",
+        "\\sqrt{16}-\\sqrt{9}=\\sqrt{7}",
+        "\\sqrt{16\\times 9}=\\sqrt{16}\\times\\sqrt{9}",
+        "\\sqrt{16}=8"
+      ],
+      "correctIndex": 2,
+      "explanation": "√(16 × 9) = √144 = 12, and √16 × √9 = 4 × 3 = 12. The others are false, e.g. √25 = 5 but 4 + 3 = 7.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A stack of 4 identical cube boxes is 20 cm tall. What is the volume of one box?",
+      "latex": "\\text{A stack of }4\\text{ identical cube boxes is}\\\\ 20\\text{ cm tall. What is the volume of}\\\\ \\text{one box?}",
+      "options": [
+        "25\\text{ cm}^{3}",
+        "8000\\text{ cm}^{3}",
+        "500\\text{ cm}^{3}",
+        "125\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each box is 20 ÷ 4 = 5 cm tall, so its volume is 5³ = 125 cm³.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four squares, each with area 81 cm², are put in a row to make a rectangle. What is its perimeter in cm? Type the number only.",
+      "latex": "\\text{Four squares, each with area }81\\text{ cm}^{2}\\text{,}\\\\ \\text{are put in a row to make a rectangle.}\\\\ \\text{What is its perimeter in cm?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each side is √81 = 9 cm. The rectangle is 36 cm by 9 cm, so the perimeter is 36 + 9 + 36 + 9 = 90 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sqr7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many whole numbers have a square root between 5 and 6?",
+      "latex": "\\text{How many whole numbers have a square}\\\\ \\text{root between }5\\text{ and }6\\text{?}",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "5² = 25 and 6² = 36. The numbers 26 to 35 work, which is 10 numbers.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "sqr7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Order √50, 6, 2³, √40 from smallest to largest.",
+      "latex": "\\text{Order }\\sqrt{50},\\ 6,\\ 2^3,\\ \\sqrt{40}\\\\ \\text{from smallest to largest.}",
+      "options": [
+        "6,\\ 2^3,\\ \\sqrt{40},\\ \\sqrt{50}",
+        "2^3,\\ \\sqrt{50},\\ \\sqrt{40},\\ 6",
+        "\\sqrt{40},\\ 6,\\ \\sqrt{50},\\ 2^3",
+        "6,\\ \\sqrt{40},\\ \\sqrt{50},\\ 2^3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Square each: 6² = 36, (√40)² = 40, (√50)² = 50, 8² = 64. So 6, √40, √50, 2³.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a volume of 1000 cm³. It is cut into small cubes with 2 cm edges. How many small cubes are there?",
+      "latex": "\\text{A cube has a volume of }1000\\text{ cm}^{3}\\text{. It is}\\\\ \\text{cut into small cubes with }2\\text{ cm edges.}\\\\ \\text{How many small cubes are there?}",
+      "acceptedAnswers": [
+        "125"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The big edge is ∛1000 = 10 cm, so 10 ÷ 2 = 5 small cubes fit along each edge: 5³ = 125.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sqr7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "√200 + √9 lies between which two whole numbers?",
+      "latex": "\\sqrt{200}+\\sqrt{9}\\text{ lies between which}\\\\ \\text{two whole numbers?}",
+      "options": [
+        "17\\text{ and }18",
+        "14\\text{ and }15",
+        "103\\text{ and }104",
+        "16\\text{ and }17"
+      ],
+      "correctIndex": 0,
+      "explanation": "√200 is between 14 and 15 (14² = 196, 15² = 225). Adding √9 = 3 gives between 17 and 18.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The sides of a square are doubled from 6 cm to 12 cm. How many times bigger is the area?",
+      "latex": "\\text{The sides of a square are doubled}\\\\ \\text{from }6\\text{ cm to }12\\text{ cm. How many times}\\\\ \\text{bigger is the area?}",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "The area goes from 6² = 36 to 12² = 144 cm², and 144 ÷ 36 = 4.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two cubes have volumes of 8 cm³ and 125 cm³. How much longer is the bigger cube's edge? Type the number of cm.",
+      "latex": "\\text{Two cubes have volumes of }8\\text{ cm}^{3}\\text{ and}\\\\ 125\\text{ cm}^{3}\\text{. How much longer is the}\\\\ \\text{bigger cube's edge?}\\\\ \\text{Type the number of cm.}",
+      "acceptedAnswers": [
+        "3",
+        "3cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The edges are ∛8 = 2 cm and ∛125 = 5 cm, so the difference is 3 cm.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has the same perimeter as a 10 m by 6 m rectangle. What is the area of the square?",
+      "latex": "\\text{A square has the same perimeter as a}\\\\ 10\\text{ m by }6\\text{ m rectangle.}\\\\ \\text{What is the area of the square?}",
+      "options": [
+        "64\\text{ m}^{2}",
+        "60\\text{ m}^{2}",
+        "32\\text{ m}^{2}",
+        "256\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The perimeter is 10 + 6 + 10 + 6 = 32 m, so each side is 32 ÷ 4 = 8 m. Area = 8² = 64 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sqr7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the largest: √81 + √16, √(81 + 16), 4², 3 × ∛125?",
+      "latex": "\\text{Which of these is the largest?}",
+      "options": [
+        "\\sqrt{81}+\\sqrt{16}",
+        "4^2",
+        "\\sqrt{81+16}",
+        "3\\times\\sqrt[3]{125}"
+      ],
+      "correctIndex": 1,
+      "explanation": "√81 + √16 = 13, √97 is less than 10, 4² = 16 and 3 × ∛125 = 15. So 4² is the largest.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sqr7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square vegetable patch has area 64 m². Posts go every 2 m around the edge, including the corners. How many posts?",
+      "latex": "\\text{A square vegetable patch has area }64\\text{ m}^{2}\\text{.}\\\\ \\text{Posts go every }2\\text{ m around the edge,}\\\\ \\text{including the corners. How many posts?}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each side is √64 = 8 m, so the perimeter is 32 m. A post every 2 m around a closed loop gives 32 ÷ 2 = 16 posts.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "sqr7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai estimates that √90 is about 45. What is wrong?",
+      "latex": "\\text{Kai estimates that }\\sqrt{90}\\text{ is about }45\\text{.}\\\\ \\text{What is wrong?}",
+      "options": [
+        "\\text{Halved it; nearest is }10",
+        "\\text{Nothing: }45\\text{ is right}",
+        "\\text{It should be }90\\times 2",
+        "\\text{Halved it; nearest is }9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kai halved 90. 9² = 81 and 10² = 100, and 90 is closer to 81, so √90 is closest to 9.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "sqr7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has an area of 49 cm². Another square has sides 3 cm longer. What is the area of the new square?",
+      "latex": "\\text{A square has an area of }49\\text{ cm}^{2}\\text{. Another}\\\\ \\text{square has sides }3\\text{ cm longer.}\\\\ \\text{What is the area of the new square?}",
+      "options": [
+        "52\\text{ cm}^{2}",
+        "58\\text{ cm}^{2}",
+        "100\\text{ cm}^{2}",
+        "10\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first side is √49 = 7 cm. The new side is 10 cm, so the area is 10² = 100 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sqr7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many square numbers are greater than 1 and less than 200?",
+      "latex": "\\text{How many square numbers are greater}\\\\ \\text{than }1\\text{ and less than }200\\text{?}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "They are 2², 3², … up to 14² = 196, because 15² = 225 is too big. That is 13 numbers.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
