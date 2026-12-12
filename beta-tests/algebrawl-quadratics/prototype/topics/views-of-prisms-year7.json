@@ -1,0 +1,1934 @@
+{
+  "slug": "views-of-prisms-year7",
+  "title": "Views of Prisms",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "vws7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is box-shaped. How many faces does it have?",
+      "latex": "\\text{A rectangular prism is box-shaped.}\\\\ \\text{How many faces does it have?}",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "A rectangular prism has 6 faces: top, bottom, front, back, left and right.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many vertices (corners) does a rectangular prism have? Type a whole number.",
+      "latex": "\\text{How many vertices (corners) does a}\\\\ \\text{rectangular prism have?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "8",
+        "8vertices"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 corners on the top face and 4 on the bottom face: 8 vertices.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many edges does a cube have?",
+      "latex": "\\text{How many edges does a cube have?}",
+      "options": [
+        "6",
+        "8",
+        "24",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 edges on top, 4 on the bottom and 4 upright edges: 12 edges.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. One row: 2, 3, 4. How many cubes are there?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 4\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}",
+      "options": [
+        "9",
+        "3",
+        "4",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the stack heights: 2 + 3 + 4 = 9 cubes.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 2; front row 2, 1. How many cubes are there? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the heights: 1 + 2 + 2 + 1 = 6 cubes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. One row: 1, 3, 2. What are the front view heights, left to right?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "options": [
+        "2,\\ 3,\\ 1",
+        "1,\\ 2,\\ 3",
+        "1,\\ 3,\\ 2",
+        "3,\\ 3,\\ 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the front you see each stack at its own height: 1, 3, 2 from left to right.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which view looks straight down on an object from above?",
+      "latex": "\\text{Which view looks straight down}\\\\ \\text{on an object from above?}",
+      "options": [
+        "\\text{front view}",
+        "\\text{side view}",
+        "\\text{top view}",
+        "\\text{net}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Looking straight down from above gives the top view (also called the plan view).",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism of cubes is 3 long, 2 deep and 2 high. How many squares do you see in its front view? Type a whole number.",
+      "latex": "\\text{A solid prism of cubes is 3 long, 2 deep}\\\\ \\text{and 2 high. How many squares do you}\\\\ \\text{see in its front view?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From the front you see the length and the height: 3 × 2 = 6 squares.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; front row 2, 3. How tall is the front view, in squares?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}",
+      "options": [
+        "3",
+        "7",
+        "2",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "The front view is as tall as the tallest stack, which is 3 cubes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 0, 2; front row 3, 1, 1. How many squares are in the top view?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 0 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the top view?}",
+      "options": [
+        "6",
+        "8",
+        "3",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "From above you see one square for each stack. The 0 space is empty, so 5 squares.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 2, 1, 1; front row 3, 2, 1. How many cubes are there? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10",
+        "10cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the heights: 2 + 1 + 1 + 3 + 2 + 1 = 10 cubes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube sits flat on a table. What shape is its front view?",
+      "latex": "\\text{A cube sits flat on a table.}\\\\ \\text{What shape is its front view?}",
+      "options": [
+        "\\text{cube}",
+        "\\text{square}",
+        "\\text{triangle}",
+        "\\text{hexagon}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Looking straight at one face of a cube, you see a square.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "vws7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of cubes is 4 long, 2 deep and 1 high. What size is its top view?",
+      "latex": "\\text{A solid prism of cubes is 4 long, 2 deep}\\\\ \\text{and 1 high. What size is its top view?}",
+      "options": [
+        "\\text{4 by 2 squares}",
+        "\\text{4 by 1 squares}",
+        "\\text{2 by 1 squares}",
+        "\\text{2 by 2 squares}"
+      ],
+      "correctIndex": 0,
+      "explanation": "From above you see the length and the depth: a 4 by 2 rectangle of squares.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "At each vertex (corner) of a cube, how many faces meet? Type a whole number.",
+      "latex": "\\text{At each vertex (corner) of a cube, how}\\\\ \\text{many faces meet?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "3",
+        "3faces"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "At a corner, the top (or bottom), one side and the front (or back) meet: 3 faces.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vws7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1; front row 1, 2. What are the front view heights, left to right?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "options": [
+        "1,\\ 2",
+        "4,\\ 3",
+        "3,\\ 2",
+        "3,\\ 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each column shows its tallest stack: left column 3, right column 2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many cubes does it use?",
+      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many cubes does it use?}",
+      "options": [
+        "9",
+        "24",
+        "12",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each layer has 4 × 3 = 12 cubes, and there are 2 layers: 24 cubes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 0, 2, 1; front row 1, 0, 3. How many squares are in the top view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 0 & 2 & 1\\\\ \\hline 1 & 0 & 3\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the top view?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4",
+        "4squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Count the spaces that have cubes. Two spaces are 0, so 6 − 2 = 4 squares.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A big cube is made of 8 small cubes (2 by 2 by 2). How many squares are in its front view?",
+      "latex": "\\text{A big cube is made of 8 small cubes}\\\\ \\text{(2 by 2 by 2). How many squares are in}\\\\ \\text{its front view?}",
+      "options": [
+        "8",
+        "2",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the front you see 2 across and 2 up: 2 × 2 = 4 squares.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; front row 2, 1, 3. What are the front view heights, left to right?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "options": [
+        "2,\\ 1,\\ 3",
+        "2,\\ 2,\\ 3",
+        "3,\\ 3,\\ 4",
+        "1,\\ 2,\\ 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take the taller stack in each column: 2, 2 and 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 2, 3, 1; front row 1, 2, 2. How many cubes are there? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "11",
+        "11cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Back row 2 + 3 + 1 = 6, front row 1 + 2 + 2 = 5. Total 11 cubes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1; middle row 2, 2; front row 1, 1. How many squares are in the front view?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "options": [
+        "10",
+        "2",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "The left column's tallest stack is 3 and the right column's is 2: 3 + 2 = 5 squares.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 3, 1; front row 2, 1, 1. Looking from the right side, what are the heights from front to back?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "options": [
+        "2,\\ 3",
+        "3,\\ 2",
+        "4,\\ 5",
+        "1,\\ 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "From the side each row shows its tallest stack: front row 2, back row 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many squares are in its top view? Type a whole number.",
+      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many squares are in}\\\\ \\text{its top view? Type a whole number.}",
+      "acceptedAnswers": [
+        "12",
+        "12squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From above you see the length and the depth: 4 × 3 = 12 squares.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of cubes is 5 long, 2 deep and 3 high. Which view is 2 squares wide and 3 squares tall?",
+      "latex": "\\text{A solid prism of cubes is 5 long, 2 deep}\\\\ \\text{and 3 high. Which view is 2 squares}\\\\ \\text{wide and 3 squares tall?}",
+      "options": [
+        "\\text{front view}",
+        "\\text{top view}",
+        "\\text{side view}",
+        "\\text{bottom view}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The side view shows the depth (2) and the height (3). The front view is 5 wide and 3 tall.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 0, 1; front row 3, 2, 2. Which view has the most squares?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 1\\\\ \\hline 3 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view has the most squares?}",
+      "options": [
+        "\\text{side view}",
+        "\\text{top view}",
+        "\\text{front view}",
+        "\\text{all the same}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Front view 3 + 2 + 2 = 7 squares, side view 3 + 2 = 5, top view 5. The front view has the most.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 3; front row 1, 2, 2. How many squares are in the front view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7",
+        "7squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The columns show their tallest stacks: 2, 2 and 3. That is 2 + 2 + 3 = 7 squares.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism's front view is 4 squares wide and 2 tall. Its side view is 3 wide and 2 tall. How many cubes is it made of?",
+      "latex": "\\text{A solid prism's front view is 4 squares}\\\\ \\text{wide, 2 tall. Its side view is 3 wide,}\\\\ \\text{2 tall. How many cubes is it made of?}",
+      "options": [
+        "24",
+        "14",
+        "8",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is 4 long, 3 deep and 2 high: 4 × 3 × 2 = 24 cubes.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A row of stacks has this front view, top row to bottom row: □■□ / □■■ / ■■■. (■ = square seen, □ = empty.) What are the stack heights, left to right?",
+      "latex": "\\text{A row of stacks has this front view.}\\\\ \\blacksquare\\text{ = square seen, }\\square\\text{ = empty.}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\square&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{What are the heights, left to right?}",
+      "options": [
+        "2,\\ 3,\\ 1",
+        "1,\\ 2,\\ 3",
+        "2,\\ 0,\\ 1",
+        "1,\\ 3,\\ 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Count the shaded squares in each column: 1, 3 and 2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 4, 2; front row 3, 2, 1. How tall is the front view, in squares? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 4 & 2\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4",
+        "4squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The front view is as tall as the tallest stack, which has 4 cubes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism's faces come in opposite, parallel pairs. How many pairs are there?",
+      "latex": "\\text{A rectangular prism's faces come in}\\\\ \\text{opposite, parallel pairs.}\\\\ \\text{How many pairs are there?}",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top and bottom, front and back, left and right: 3 pairs.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of cubes is 6 long, 2 deep and 1 high. How many squares are in its front view?",
+      "latex": "\\text{A solid prism of cubes is 6 long, 2 deep}\\\\ \\text{and 1 high. How many squares are in its}\\\\ \\text{front view?}",
+      "options": [
+        "6",
+        "12",
+        "2",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "From the front you see the length and the height: 6 × 1 = 6 squares.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "vws7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; middle row 2, 1; front row 3, 2. How many squares are in the right side view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 1\\\\ \\hline 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each row shows its tallest stack: front 3, middle 2, back 1. That is 6 squares.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 2, 2; front row 2, 1, 1. How many more cubes are needed so every stack is 2 high?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 2 high?}",
+      "options": [
+        "9",
+        "12",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Every stack 2 high needs 6 × 2 = 12 cubes. There are 9, so add 12 − 9 = 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 1; front row 2, 2, 2. Which describes the front view?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 1\\\\ \\hline 2 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
+      "options": [
+        "\\text{3 wide, 1 tall}",
+        "\\text{3 wide, 2 tall}",
+        "\\text{2 wide, 2 tall}",
+        "\\text{3 wide, 3 tall}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The front view has 3 columns, each 2 squares tall: 3 wide, 2 tall.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism uses 30 cubes. It is 5 cubes long and 3 cubes deep. How many cubes high is it? Type a whole number.",
+      "latex": "\\text{A solid prism uses 30 cubes. It is 5}\\\\ \\text{cubes long and 3 cubes deep. How many}\\\\ \\text{cubes high is it? Type a whole number.}",
+      "acceptedAnswers": [
+        "2",
+        "2high",
+        "2cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One layer has 5 × 3 = 15 cubes. 30 ÷ 15 = 2 layers, so it is 2 cubes high.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1; middle row 1, 1; front row 4, 2. The right side view is how many squares wide?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 2 & 1\\\\ \\hline 1 & 1\\\\ \\hline 4 & 2\\\\ \\hline\\end{array}\\\\ \\text{The right side view is how many}\\\\ \\text{squares wide?}",
+      "options": [
+        "2",
+        "4",
+        "11",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the right you see one column for each row of the map: 3 rows, so 3 squares wide.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jai builds a city block from cubes. Top view: numbers are stack heights. back row 1, 0, 2; middle row 2, 1, 3; front row 1, 1, 2. How many cubes did Jai use?",
+      "latex": "\\text{Jai builds a city block from cubes.}\\\\ \\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 0 & 2\\\\ \\hline 2 & 1 & 3\\\\ \\hline 1 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes did Jai use?}",
+      "options": [
+        "8",
+        "13",
+        "9",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Add every height: 3 + 6 + 4 = 13 cubes.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cube-shaped boxes in a Fremantle shed form a solid prism 4 long, 3 deep and 3 high. How many boxes are there? Type a whole number.",
+      "latex": "\\text{Cube-shaped boxes in a Fremantle shed}\\\\ \\text{form a solid prism 4 long, 3 deep and}\\\\ \\text{3 high. How many boxes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "36",
+        "36boxes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One layer is 4 × 3 = 12 boxes. 3 layers: 12 × 3 = 36 boxes.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; middle row 2, 1, 1; front row 3, 1, 2. Looking from the right side, what are the heights from front to back?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "options": [
+        "2,\\ 2,\\ 3",
+        "6,\\ 4,\\ 4",
+        "2,\\ 1,\\ 1",
+        "3,\\ 2,\\ 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each row shows its tallest stack: front row 3, middle row 2, back row 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 2, 1; front row 2, 3, 2. How many more cubes are needed so every stack is 3 high?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 3 high?}",
+      "options": [
+        "7",
+        "11",
+        "18",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Six stacks 3 high need 18 cubes. There are 11, so add 18 − 11 = 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 0; middle row 1, 3, 1; front row 2, 1, 2. How many squares are in the front view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7",
+        "7squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The tallest stack in each column is 2, 3 and 2: 2 + 3 + 2 = 7 squares.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism's top view is 5 by 2 squares. Its front view is 5 wide and 3 tall. How many cubes is it made of?",
+      "latex": "\\text{A solid prism's top view is 5 by 2.}\\\\ \\text{Its front view is 5 wide and 3 tall.}\\\\ \\text{How many cubes is it made of?}",
+      "options": [
+        "25",
+        "15",
+        "30",
+        "150"
+      ],
+      "correctIndex": 2,
+      "explanation": "The top view gives one layer of 5 × 2 = 10 cubes. The front view shows 3 layers: 10 × 3 = 30.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 1; front row 1, 1, 1. Which view has the fewest squares?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 1\\\\ \\hline 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view has the fewest squares?}",
+      "options": [
+        "\\text{front view}",
+        "\\text{top view}",
+        "\\text{side view}",
+        "\\text{all the same}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Front view 3 + 1 + 1 = 5, side view 1 + 3 = 4, top view 6. The side view has the fewest.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 2, 0, 3; front row 1, 2, 2. How many more cubes are needed so every space has a stack 3 high? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every}\\\\ \\text{space has a stack 3 high?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "8",
+        "8cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Six spaces 3 high need 18 cubes. There are 10, so add 18 − 10 = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A stack's front view, top row to bottom row: □■□ / ■■□ / ■■■ (■ = seen). Which stack map gives it? The front is the bottom row of each map.",
+      "latex": "\\text{A stack's front view (}\\blacksquare\\text{ = square seen):}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{Which stack map gives it?}\\\\ \\text{(Front = bottom row.)}",
+      "options": [
+        "\\begin{array}{ccc}2&1&1\\\\1&3&1\\end{array}",
+        "\\begin{array}{ccc}1&2&1\\\\2&1&1\\end{array}",
+        "\\begin{array}{ccc}1&1&2\\\\1&3&1\\end{array}",
+        "\\begin{array}{ccc}1&1&1\\\\2&3&2\\end{array}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The front view shows the tallest stack in each column: 2, 3, 1. Only back row 2, 1, 1 with front row 1, 3, 1 gives that.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam looks at a box-shaped prism from one spot. What is the most faces Sam can see at once?",
+      "latex": "\\text{Sam looks at a box-shaped prism from}\\\\ \\text{one spot. What is the most faces}\\\\ \\text{Sam can see at once?}",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "From a corner view you can see one face from each opposite pair: 3 faces. The other 3 face away.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Layers of cubes: bottom 4 by 2, middle 2 by 2, top 1 by 2. How many cubes in all? Type a whole number.",
+      "latex": "\\text{Layers of cubes: bottom 4 by 2,}\\\\ \\text{middle 2 by 2, top 1 by 2.}\\\\ \\text{How many cubes in all?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "14",
+        "14cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 + 4 + 2 = 14 cubes.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cube stairs. Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 3; front row 1, 2, 3. Looking from the right side, what are the heights from front to back?",
+      "latex": "\\text{Cube stairs.}\\\\ \\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 3\\\\ \\hline 1 & 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "options": [
+        "1,\\ 2,\\ 3",
+        "3,\\ 3",
+        "6,\\ 6",
+        "1,\\ 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each row's tallest stack is 3, so the side view is 3, 3. The shorter stacks hide behind.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of 24 cubes has a top view of 4 by 3 squares. How many cubes high is it?",
+      "latex": "\\text{A solid prism of 24 cubes has a top view}\\\\ \\text{of 4 by 3 squares. How many cubes high}\\\\ \\text{is it?}",
+      "options": [
+        "2",
+        "12",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "The top view shows 4 × 3 = 12 cubes in each layer. 24 ÷ 12 = 2 layers high.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 2; middle row 3, 1; front row 2, 2. How many cubes must be removed so every stack is 1 high? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes must be removed so every}\\\\ \\text{stack is 1 high? Type a whole number.}",
+      "acceptedAnswers": [
+        "5",
+        "5cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are 11 cubes. Six stacks 1 high is 6 cubes, so remove 11 − 6 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 1; middle row 1, 1, 3; front row 1, 2, 1. What are the front view heights, left to right?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 1 & 1 & 3\\\\ \\hline 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "options": [
+        "1,\\ 2,\\ 1",
+        "4,\\ 4,\\ 5",
+        "2,\\ 2,\\ 3",
+        "3,\\ 2,\\ 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Take the tallest stack in each column: 2, 2 and 3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cube hay bales are stacked 6 long, 2 deep and 3 high. How many bales can you see from the front?",
+      "latex": "\\text{Cube hay bales are stacked 6 long,}\\\\ \\text{2 deep and 3 high. How many bales can}\\\\ \\text{you see from the front?}",
+      "options": [
+        "36",
+        "18",
+        "12",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "From the front you see 6 across and 3 up: 6 × 3 = 18 bales. The back row is hidden.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism's front view is 4 wide and 3 tall. Its side view is 2 wide and 3 tall. How many cubes is it made of? Type a whole number.",
+      "latex": "\\text{A solid prism's front view is 4 wide,}\\\\ \\text{3 tall. Its side view: 2 wide, 3 tall.}\\\\ \\text{How many cubes is it made of?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "24",
+        "24cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It is 4 long, 2 deep and 3 high: 4 × 2 × 3 = 24 cubes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 2; front row 2, 1, 1. Which is the front view? (■ = seen)",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which is the front view? (}\\blacksquare\\text{ = seen)}",
+      "options": [
+        "\\begin{array}{ccc}\\blacksquare&\\square&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\blacksquare&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The tallest stack in each column is 2, 1, 2, so the outer columns are 2 tall.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has an L-shaped front face with 6 sides and goes straight back. How many faces does it have?",
+      "latex": "\\text{A prism has an L-shaped front face}\\\\ \\text{(6 sides) and goes straight back.}\\\\ \\text{How many faces does it have?}",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 faces go around the sides, plus the front and back L faces: 6 + 2 = 8 faces.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 0, 2, 1; middle row 2, 1, 3, 1; front row 1, 1, 2, 0. How many cubes are there? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 0 & 2 & 1\\\\ \\hline 2 & 1 & 3 & 1\\\\ \\hline 1 & 1 & 2 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "15",
+        "15cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rows: 4 + 7 + 4 = 15 cubes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 0; middle row 1, 2, 1; front row 2, 1, 3. How many squares are in the front view?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 0\\\\ \\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "options": [
+        "14",
+        "6",
+        "9",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "The tallest stack in each column is 3, 2 and 3: 3 + 2 + 3 = 8 squares.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 1, 1; middle row 1, 2, 1, 2; front row 1, 1, 1, 1. Looking from the right side, what are the heights from front to back?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 3 & 1 & 1 & 1\\\\ \\hline 1 & 2 & 1 & 2\\\\ \\hline 1 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "options": [
+        "1,\\ 2,\\ 3",
+        "3,\\ 2,\\ 1",
+        "4,\\ 6,\\ 6",
+        "3,\\ 2,\\ 1,\\ 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each row shows its tallest stack: front row 1, middle row 2, back row 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism of cubes is 5 long, 4 deep and 3 high. How many squares are in its right side view? Type a whole number.",
+      "latex": "\\text{A solid prism of cubes is 5 long, 4 deep}\\\\ \\text{and 3 high. How many squares are in its}\\\\ \\text{right side view? Type a whole number.}",
+      "acceptedAnswers": [
+        "12",
+        "12squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The side view shows the depth and the height: 4 × 3 = 12 squares.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which stack map has front view heights 3, 1, 2 (left to right)? Numbers are stack heights; the front is the bottom row.",
+      "latex": "\\text{Which stack map has front view}\\\\ \\text{heights }3, 1, 2\\text{ (left to right)?}\\\\ \\text{Numbers = heights. Front = bottom row.}",
+      "options": [
+        "\\begin{array}{ccc}2&1&1\\\\1&1&2\\end{array}",
+        "\\begin{array}{ccc}1&2&1\\\\3&1&1\\end{array}",
+        "\\begin{array}{ccc}1&1&2\\\\3&1&1\\end{array}",
+        "\\begin{array}{ccc}3&1&2\\\\2&2&1\\end{array}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each column's tallest stack must be 3, 1, 2. Only back row 1, 1, 2 with front row 3, 1, 1 gives that.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many squares are in its front, side and top views altogether?",
+      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many squares are in its}\\\\ \\text{front, side and top views altogether?}",
+      "options": [
+        "24",
+        "52",
+        "26",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Front 4 × 2 = 8, side 3 × 2 = 6, top 4 × 3 = 12. Total 8 + 6 + 12 = 26 squares.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 2, 1; middle row 1, 3, 1; front row 2, 1, 1. How many squares are in the right side view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 2 & 1\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "acceptedAnswers": [
+        "7",
+        "7squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each row shows its tallest stack: front 2, middle 3, back 2. That is 7 squares.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. back row 0, 1, 0; middle row 1, 3, 1; front row 0, 1, 0. How many cubes can't be seen from directly above?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 0 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 0 & 1 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from}\\\\ \\text{directly above?}",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "From above you see the top cube of each of the 5 stacks. 7 cubes − 5 seen = 2 hidden.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 1, 2; front row 3, 1, 1, 1. Which describes the front view?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 1 & 1 & 2\\\\ \\hline 3 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
+      "options": [
+        "\\text{2 wide, 3 tall}",
+        "\\text{4 wide, 2 tall}",
+        "\\text{4 wide, 4 tall}",
+        "\\text{4 wide, 3 tall}"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are 4 columns and the tallest stack is 3, so the front view is 4 wide, 3 tall.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 2, 1, 2; front row 3, 1, 2, 1. How many more cubes are needed so every stack is 3 high? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 1 & 2\\\\ \\hline 3 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 3 high? Type a number.}",
+      "acceptedAnswers": [
+        "11",
+        "11cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Eight stacks 3 high need 24 cubes. There are 13, so add 24 − 13 = 11.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "You look straight down on a rectangular prism lying flat. How many of its faces can you see?",
+      "latex": "\\text{You look straight down on a rectangular}\\\\ \\text{prism lying flat. How many of its faces}\\\\ \\text{can you see?}",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Looking straight down you see only the top face. The side faces are edge-on.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; middle row 3, 2; front row 2, 4. Looking from the right side, what are the heights from front to back?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 3 & 2\\\\ \\hline 2 & 4\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "options": [
+        "4,\\ 3,\\ 1",
+        "1,\\ 3,\\ 4",
+        "6,\\ 5,\\ 2",
+        "4,\\ 2,\\ 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each row shows its tallest stack: front 4, middle 3, back 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 0, 1; middle row 2, 1, 1, 3; front row 1, 1, 2, 1. How many squares are in the front view? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 0 & 1\\\\ \\hline 2 & 1 & 1 & 3\\\\ \\hline 1 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9",
+        "9squares"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The tallest stack in each column is 2, 2, 2 and 3: 9 squares.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A layer of cubes is 3 wide and 2 deep. 2 more cubes sit on its left end, one behind the other. Which is its front view?",
+      "latex": "\\text{A layer of cubes is 3 wide and 2 deep.}\\\\ \\text{2 more cubes sit on its left end, one}\\\\ \\text{behind the other. Pick the front view.}",
+      "options": [
+        "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\blacksquare&\\square&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both extra cubes are in the left column, one hiding the other, so only the left column is 2 tall.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vws7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism of 36 cubes has a front view 6 wide and 2 tall. How many cubes deep is it?",
+      "latex": "\\text{A solid prism of 36 cubes has a front}\\\\ \\text{view 6 wide and 2 tall. How many cubes}\\\\ \\text{deep is it?}",
+      "options": [
+        "6",
+        "3",
+        "18",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "The front view shows 6 × 2 = 12 cubes in each slice. 36 ÷ 12 = 3 cubes deep.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. back row 1, 3, 2; middle row 2, 0, 1; front row 1, 2, 2. How many cubes are there? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline 2 & 0 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "14",
+        "14cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rows: 6 + 3 + 5 = 14 cubes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vws7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism's front view is 3 wide and 2 tall. Its top view is 3 wide and 2 deep. What is its side view?",
+      "latex": "\\text{A solid prism's front view is 3 wide,}\\\\ \\text{2 tall. Its top view is 3 wide, 2 deep.}\\\\ \\text{What is its side view?}",
+      "options": [
+        "\\text{3 wide, 2 tall}",
+        "\\text{2 wide, 3 tall}",
+        "\\text{3 wide, 3 tall}",
+        "\\text{2 wide, 2 tall}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The side view shows the depth (2, from the top view) and the height (2, from the front view).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 2 by 2 base; some spaces may be empty. Front view heights 2, 1 (left to right). Right side view heights 2, 1 (front to back). What is the fewest cubes possible?",
+      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Put a stack of 2 at the front left and 1 cube at the back right. Both views work with 3 cubes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 3 by 3 by 3 cube is made of 27 small cubes. How many small cubes can't be seen from any direction, even from below? Type a whole number.",
+      "latex": "\\text{A 3 by 3 by 3 cube is made of 27 small}\\\\ \\text{cubes. How many can't be seen from}\\\\ \\text{any direction, even from below?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "1",
+        "1cube",
+        "1cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only the centre cube touches no outside face: 1 × 1 × 1 = 1 cube.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 2 by 2 base; some spaces may be empty. Front view heights 2, 1 (left to right). Right side view heights 2, 1 (front to back). What is the most cubes possible?",
+      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "options": [
+        "3",
+        "8",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Front left can be 2. Each other space can be at most 1 without changing a view: 2 + 1 + 1 + 1 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 2, 1; front row 1, 2, 2. How many cubes can't be seen from the front?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 2 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen}\\\\ \\text{from the front?}",
+      "options": [
+        "4",
+        "7",
+        "11",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 cubes. The front view shows 3 + 2 + 2 = 7 of them, so 11 − 7 = 4 are hidden.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A prism has an L-shaped front face with 6 sides and goes straight back. How many edges does it have? Type a whole number.",
+      "latex": "\\text{A prism has an L-shaped front face}\\\\ \\text{(6 sides) and goes straight back.}\\\\ \\text{How many edges does it have?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "18",
+        "18edges"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 edges on the front face, 6 on the back face and 6 joining them: 18 edges.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 by 2 by 2 prism of cubes has a 1 by 2 by 1 block of cubes on top at one end. How many cubes are there altogether?",
+      "latex": "\\text{A 3 by 2 by 2 prism of cubes has a}\\\\ \\text{1 by 2 by 1 block of cubes on top at}\\\\ \\text{one end. How many cubes altogether?}",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "The prism has 3 × 2 × 2 = 12 cubes and the block has 1 × 2 × 1 = 2: 14 cubes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. back row 2, 3, 1; front row 1, 2, 2. How many cubes can't be seen from directly above?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from}\\\\ \\text{directly above?}",
+      "options": [
+        "6",
+        "11",
+        "5",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "From above you see 1 cube per stack, 6 in all. 11 cubes − 6 = 5 hidden.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 1, 2 (left to right). Right side view heights 3, 2 (front to back). What is the fewest cubes? Type a whole number.",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }3, 2\\text{ (front to back)}\\\\ \\text{Fewest cubes? Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Front row: 3 at the left and 1 in the middle. Back row: 2 at the right. 3 + 1 + 2 = 6 cubes.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism of cubes is 4 long, 3 deep and 2 high. It is on a table. Looking from all 4 sides and the top, how many cubes are hidden?",
+      "latex": "\\text{A cube prism: 4 long, 3 deep, 2 high.}\\\\ \\text{It is on a table. Looking from 4 sides}\\\\ \\text{and the top, how many cubes are hidden?}",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only bottom-layer cubes away from the edges are hidden: (4 − 2) × (3 − 2) = 2 cubes.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A model of Perth apartments. Top view: numbers are stack heights. The front is the bottom row. back row 2, 4, 1; front row 3, 1, 2. How many squares are in the front view?",
+      "latex": "\\text{A model of Perth apartments.}\\\\ \\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 4 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "options": [
+        "13",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tallest in each column: 3, 4, 2. That is 3 + 4 + 2 = 9 squares.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 3, 1; middle row 1, 1, 2; front row 3, 1, 1. How many cubes can't be seen from the front? Type a whole number.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 1 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
+      "acceptedAnswers": [
+        "7",
+        "7cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 cubes. The front view shows 3 + 3 + 2 = 8, so 15 − 8 = 7 are hidden.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. Map A: back row 0, 3; front row 2, 1. Map B: back row 3, 0; front row 1, 2. Which view is the same for A and B?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 0 & 3\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 3 & 0\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view is the same for A and B?}",
+      "options": [
+        "\\text{front view}",
+        "\\text{right side view}",
+        "\\text{top view}",
+        "\\text{none of them}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both side views are 2, 3 (front to back). The front views are 2, 3 and 3, 2, and the empty spaces differ from above.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has an L-shaped front face with 6 sides and goes straight back. How many vertices does it have?",
+      "latex": "\\text{A prism has an L-shaped front face}\\\\ \\text{(6 sides) and goes straight back.}\\\\ \\text{How many vertices does it have?}",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "6 corners on the front face and 6 on the back face: 12 vertices.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "vws7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism's front view is 5 wide and 3 tall. Its top view is 5 wide and 4 deep. How many cubes can't be seen from the front? Type a whole number.",
+      "latex": "\\text{A solid prism's front view is 5 wide,}\\\\ \\text{3 tall. Its top view is 5 wide, 4 deep.}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
+      "acceptedAnswers": [
+        "45",
+        "45cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It has 5 × 4 × 3 = 60 cubes. The front view shows 5 × 3 = 15, so 60 − 15 = 45 are hidden.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "vws7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 by 3 by 3 cube of small cubes is painted on the outside. How many small cubes have paint on exactly 3 faces?",
+      "latex": "\\text{A 3 by 3 by 3 cube of small cubes is}\\\\ \\text{painted outside. How many small cubes}\\\\ \\text{have paint on exactly 3 faces?}",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only corner cubes show 3 faces. A cube has 8 vertices, so 8 small cubes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 2, 2, 2. Right side view heights 2, 2. What is the most cubes possible?",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 2, 2\\text{ (left to right)}\\\\ \\text{Right view: }2, 2\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "options": [
+        "6",
+        "12",
+        "10",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every space can hold a stack of 2 without changing either view: 6 × 2 = 12 cubes.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cube stairs: layer 1 is 4 by 3 cubes, layer 2 is 4 by 2 at the back, layer 3 is 4 by 1 at the back. How many cubes? Type a whole number.",
+      "latex": "\\text{Cube stairs: layer 1 is 4 by 3 cubes,}\\\\ \\text{layer 2 is 4 by 2 at the back, layer 3}\\\\ \\text{is 4 by 1 at the back. How many cubes?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "24",
+        "24cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 + 8 + 4 = 24 cubes.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "vws7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The front view of a stack of cubes has 7 squares. There are 10 cubes. How many cubes are hidden from the front?",
+      "latex": "\\text{The front view of a stack of cubes has}\\\\ \\text{7 squares. There are 10 cubes. How many}\\\\ \\text{cubes are hidden from the front?}",
+      "options": [
+        "17",
+        "10",
+        "7",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each square in the front view is one cube you can see. 10 − 7 = 3 cubes are hidden.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vws7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 2, 1 (left to right). Right side view heights 3, 1 (front to back). What is the most cubes possible?",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 2, 1\\text{ (left to right)}\\\\ \\text{Right view: }3, 1\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "options": [
+        "6",
+        "9",
+        "18",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "The back row can only be 1 high: 3 cubes. The front row is 3, 2, 1: 6 cubes. Most is 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cubes stand on a 3 by 3 base; some spaces may be empty. Front view heights 2, 2, 1 (left to right). Right side view heights 2, 1, 1 (front to back). What is the fewest cubes? Type a whole number.",
+      "latex": "\\text{3 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1, 1\\text{ (front to back)}\\\\ \\text{Fewest cubes? Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Two stacks of 2 in the front row cover both 2s. One cube in the middle row and one in the back row (right column) cover the 1s: 6 cubes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Front view heights 2, 3 (left to right). Right side view heights 2, 3 (front to back). Which stack map fits? Numbers are heights; the front is the bottom row.",
+      "latex": "\\text{Front view: }2, 3\\text{ (left to right).}\\\\ \\text{Right view: }2, 3\\text{ (front to back).}\\\\ \\text{Which map fits? Front = bottom row.}",
+      "options": [
+        "\\begin{array}{cc}2&1\\\\1&3\\end{array}",
+        "\\begin{array}{cc}3&1\\\\1&2\\end{array}",
+        "\\begin{array}{cc}1&2\\\\2&1\\end{array}",
+        "\\begin{array}{cc}1&3\\\\2&1\\end{array}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 3 must be in the right column and the back row. The front row's tallest must be 2. Only back row 1, 3 with front row 2, 1 does both.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism of cubes is 5 long, 4 deep and 3 high. It is on the floor. Looking from all 4 sides and the top, how many cubes are hidden?",
+      "latex": "\\text{A cube prism: 5 long, 4 deep, 3 high.}\\\\ \\text{On the floor, looking from 4 sides}\\\\ \\text{and the top, how many cubes are hidden?}",
+      "options": [
+        "12",
+        "6",
+        "24",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hidden cubes are inside the outer walls and below the top layer: 3 × 2 × 2 = 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 4 by 4 by 4 cube of small cubes is painted on the outside. How many small cubes have no paint at all? Type a whole number.",
+      "latex": "\\text{A 4 by 4 by 4 cube of small cubes is}\\\\ \\text{painted on the outside. How many small}\\\\ \\text{cubes have no paint at all?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "8",
+        "8cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The unpainted cubes form an inside cube 2 by 2 by 2: 8 cubes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each space on a 2 by 3 base has cubes. Front view heights 2, 1, 2 (left to right). Right side view heights 2, 1 (front to back). How many cubes are there?",
+      "latex": "\\text{Each space on a 2 by 3 base has cubes.}\\\\ \\text{Front view: }2, 1, 2\\text{ (left to right).}\\\\ \\text{Right view: }2, 1\\text{ (front to back).}\\\\ \\text{How many cubes are there?}",
+      "options": [
+        "5",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The back row can only be 1 high: 3 cubes. The front row must be 2, 1, 2: 5 cubes. Total 8.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A slab of cubes is 4 long, 2 deep and 1 high. A 2 by 2 by 2 cube sits on its right end. How many squares are in the front view?",
+      "latex": "\\text{A cube slab is 4 long, 2 deep, 1 high.}\\\\ \\text{A 2 by 2 by 2 cube is on its right end.}\\\\ \\text{How many squares are in the front view?}",
+      "options": [
+        "16",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Front view heights are 1, 1, 3, 3 (the cube adds 2 to the right columns): 8 squares.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 1, 2 (left to right). Right side view heights 3, 2 (front to back). What is the most cubes possible? Type a whole number.",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }3, 2\\text{ (front to back)}\\\\ \\text{Most cubes? Type a whole number.}",
+      "acceptedAnswers": [
+        "11",
+        "11cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Front row: 3, 1, 2 (6 cubes). The back row can be at most 2 high: 2, 1, 2 (5 cubes). 6 + 5 = 11.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid prism's front view has 12 squares, its side view has 8 and its top view has 6. How many cubes is it made of?",
+      "latex": "\\text{A solid prism's front view has 12}\\\\ \\text{squares, its side view 8 and its top}\\\\ \\text{view 6. How many cubes is it made of?}",
+      "options": [
+        "24",
+        "26",
+        "96",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Try 3 long, 2 deep, 4 high: front 3 × 4 = 12, side 2 × 4 = 8, top 3 × 2 = 6. So 3 × 2 × 4 = 24 cubes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 3 rows by 2 columns base; some spaces may be empty. Front view heights 2, 3 (left to right). Right side view heights 3, 1, 1 (front to back). What is the fewest cubes possible?",
+      "latex": "\\text{3 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 3\\text{ (left to right)}\\\\ \\text{Right view: }3, 1, 1\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "options": [
+        "9",
+        "10",
+        "18",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Front row: 2 and 3 (covers the 2 and the 3). Middle and back rows: 1 cube each. 5 + 1 + 1 = 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 3 by 3 by 3 cube of 27 small cubes is on a table. Looking from all four sides and the top, how many small cubes can you see? Type a whole number.",
+      "latex": "\\text{A 3 by 3 by 3 cube of 27 small cubes is}\\\\ \\text{on a table. Looking from all four sides}\\\\ \\text{and the top, how many small cubes can}\\\\ \\text{you see? Type a whole number.}",
+      "acceptedAnswers": [
+        "25",
+        "25cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Hidden cubes are the middle column of the bottom two layers: 2. So 27 − 2 = 25 can be seen.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. Map A (back row 1, 1; front row 1, 2) changes to map B (back row 1, 2; front row 1, 1). Which view changes?",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\text{Map A changes to map B.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view changes?}",
+      "options": [
+        "\\text{front view}",
+        "\\text{right side view}",
+        "\\text{top view}",
+        "\\text{no view changes}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The extra cube moved from front to back. The side view goes from 2, 1 to 1, 2 (front to back). The front and top views stay the same.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "vws7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 by 3 by 3 cube of small cubes is painted on the outside. How many small cubes have paint on exactly one face?",
+      "latex": "\\text{A 3 by 3 by 3 cube of small cubes is}\\\\ \\text{painted outside. How many small cubes}\\\\ \\text{have paint on exactly one face?}",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only the centre cube of each face has one painted face. A cube has 6 faces, so 6.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "vws7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 2, 1, 2 (left to right). Right side view heights 2, 2 (front to back). What is the most cubes possible? Type a whole number.",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }2, 2\\text{ (front to back)}\\\\ \\text{Most cubes? Type a whole number.}",
+      "acceptedAnswers": [
+        "10",
+        "10cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The outer columns can hold stacks of 2 in both rows (8 cubes). The middle column only 1 per row (2 cubes). 8 + 2 = 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; front row 3, 1, 2. Which picture is the right side view? The left of the picture is the front.",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view? (Left = front.)}",
+      "options": [
+        "\\begin{array}{cc}\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{cc}\\square&\\square\\\\\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{cc}\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\end{array}",
+        "\\begin{array}{cc}\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\end{array}"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the right, each row shows its tallest stack: front row 3, back row 2.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "vws7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 3, 3. Right side view heights 3, 3. What is the fewest cubes possible?",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 3, 3\\text{ (left to right)}\\\\ \\text{Right view: }3, 3\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "options": [
+        "18",
+        "9",
+        "6",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each column needs one stack of 3, and each row needs one too. Three stacks of 3 can do it (two in one row, one in the other): 9 cubes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vws7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A solid prism's front view has 10 squares, its side view has 15 and its top view has 6. How many cubes is it made of? Type a whole number.",
+      "latex": "\\text{A solid prism's front view has 10}\\\\ \\text{squares, its side view 15 and its top}\\\\ \\text{view 6. How many cubes is it made of?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "30",
+        "30cubes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It is 2 long, 3 deep and 5 high: 2 × 5 = 10, 3 × 5 = 15, 2 × 3 = 6. So 2 × 3 × 5 = 30 cubes.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "vws7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The front view of a stack of cubes has 9 squares. Which must be true?",
+      "latex": "\\text{The front view of a stack of cubes has}\\\\ \\text{9 squares. Which must be true?}",
+      "options": [
+        "\\text{exactly 9 cubes}",
+        "\\text{at most 9 cubes}",
+        "\\text{9 squares in side view}",
+        "\\text{at least 9 cubes}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each front square is one cube you can see, but more cubes may hide behind. So there are at least 9.",
+      "estimatedSeconds": 75
+    }
+  ]
+}

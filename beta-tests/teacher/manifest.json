@@ -667,6 +667,69 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/perimeter-area-year7.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 volume of rectangular prisms",
+   "topic": "volume-prisms-year7",
+   "topicGroup": "volume-prisms-y7",
+   "title": "Volume of Rectangular Prisms",
+   "yearLevel": 7,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/volume-prisms-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 views of prisms",
+   "topic": "views-of-prisms-year7",
+   "topicGroup": "views-of-prisms-y7",
+   "title": "Views of Prisms",
+   "yearLevel": 7,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/views-of-prisms-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 geometry language and notation",
+   "topic": "geometry-language-year7",
+   "topicGroup": "geometry-language-y7",
+   "title": "Geometry Language and Notation",
+   "yearLevel": 7,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/geometry-language-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }
