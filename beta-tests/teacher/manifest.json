@@ -478,6 +478,69 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/multiplying-dividing-fractions-year7.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 decimals, rounding and estimation",
+   "topic": "decimals-rounding-estimation-year7",
+   "topicGroup": "decimals-rounding-estimation-y7",
+   "title": "Decimals, Rounding and Estimation",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/decimals-rounding-estimation-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 order of operations and mental strategies",
+   "topic": "order-of-operations-year7",
+   "topicGroup": "order-of-operations-y7",
+   "title": "Order of Operations and Mental Strategies",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/order-of-operations-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: per-boss question sets, Year 7 ratios",
+   "topic": "ratios-year7",
+   "topicGroup": "ratios-y7",
+   "title": "Ratios",
+   "yearLevel": 7,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/ratios-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }

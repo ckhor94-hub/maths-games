@@ -1,0 +1,1905 @@
+{
+  "slug": "decimals-rounding-estimation-year7",
+  "title": "Decimals, Rounding and Estimation",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "dec7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3.45 times 10.",
+      "latex": "\\text{Work out }3.45\\times 10\\text{.}",
+      "options": [
+        "345",
+        "34.5",
+        "0.345",
+        "13.45"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying by 10 moves each digit one place to the left: 3.45 × 10 = 34.5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.7 times 100. Type a whole number.",
+      "latex": "\\text{Work out }0.7\\times 100\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiplying by 100 moves each digit two places left: 0.7 × 100 = 70.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 56.2 divided by 10.",
+      "latex": "\\text{Work out }56.2\\div 10\\text{.}",
+      "options": [
+        "562",
+        "0.562",
+        "46.2",
+        "5.62"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dividing by 10 moves each digit one place to the right: 56.2 ÷ 10 = 5.62.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 4.368 to 1 decimal place.",
+      "latex": "\\text{Round }4.368\\text{ to 1 decimal place.}",
+      "options": [
+        "4.4",
+        "4.3",
+        "4.37",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Look at the hundredths digit: 6 is 5 or more, so round the 3 up. 4.368 ≈ 4.4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 2.4 times 3. Type a decimal.",
+      "latex": "\\text{Work out }2.4\\times 3\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "7.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "24 × 3 = 72, and 2.4 has 1 decimal place, so 2.4 × 3 = 7.2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 7.25 times 100.",
+      "latex": "\\text{Work out }7.25\\times 100\\text{.}",
+      "options": [
+        "72.5",
+        "7250",
+        "725",
+        "0.0725"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying by 100 moves each digit two places left: 7.25 × 100 = 725.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 4 times 0.3.",
+      "latex": "\\text{Work out }4\\times 0.3\\text{.}",
+      "options": [
+        "12",
+        "0.12",
+        "1.2",
+        "4.3"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × 3 tenths = 12 tenths, which is 1.2.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 6.82 to 1 decimal place.",
+      "latex": "\\text{Round }6.82\\text{ to 1 decimal place.}",
+      "acceptedAnswers": [
+        "6.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The hundredths digit is 2, which is less than 5, so keep the 8. 6.82 ≈ 6.8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 840 divided by 100.",
+      "latex": "\\text{Work out }840\\div 100\\text{.}",
+      "options": [
+        "8.4",
+        "84",
+        "0.84",
+        "740"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing by 100 moves each digit two places right: 840 ÷ 100 = 8.4.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dec7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 2.947 to 2 decimal places.",
+      "latex": "\\text{Round }2.947\\text{ to 2 decimal places.}",
+      "options": [
+        "2.94",
+        "2.9",
+        "3",
+        "2.95"
+      ],
+      "correctIndex": 3,
+      "explanation": "The thousandths digit is 7, so round the 4 up to 5. 2.947 ≈ 2.95.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.8 times 6. Type a decimal.",
+      "latex": "\\text{Work out }0.8\\times 6\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "4.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 tenths × 6 = 48 tenths, which is 4.8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 9.6 divided by 3.",
+      "latex": "\\text{Work out }9.6\\div 3\\text{.}",
+      "options": [
+        "3.02",
+        "3.2",
+        "32",
+        "6.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "9 ÷ 3 = 3 and 6 tenths ÷ 3 = 2 tenths, so 9.6 ÷ 3 = 3.2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.045 times 1000.",
+      "latex": "\\text{Work out }0.045\\times 1000\\text{.}",
+      "options": [
+        "45",
+        "4.5",
+        "450",
+        "0.45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying by 1000 moves each digit three places left: 0.045 × 1000 = 45.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 3.8 divided by 10. Type a decimal.",
+      "latex": "\\text{Work out }3.8\\div 10\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.38"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Dividing by 10 moves each digit one place right: 3.8 ÷ 10 = 0.38.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.483 to 1 decimal place.",
+      "latex": "\\text{Round }0.483\\text{ to 1 decimal place.}",
+      "options": [
+        "0.4",
+        "0.48",
+        "0.5",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The hundredths digit is 8, so round the 4 up to 5. 0.483 ≈ 0.5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3 times 2.15.",
+      "latex": "\\text{Work out }3\\times 2.15\\text{.}",
+      "options": [
+        "6.15",
+        "6.45",
+        "64.5",
+        "5.15"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 2 = 6 and 3 × 0.15 = 0.45, so 3 × 2.15 = 6.45.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 4.2 times 100. Type a whole number.",
+      "latex": "\\text{Work out }4.2\\times 100\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "420"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Move each digit two places left and fill the gap with a zero: 4.2 × 100 = 420.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.9 divided by 3.",
+      "latex": "\\text{Work out }0.9\\div 3\\text{.}",
+      "options": [
+        "3",
+        "0.03",
+        "2.7",
+        "0.3"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 tenths ÷ 3 = 3 tenths, so 0.9 ÷ 3 = 0.3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 6 times 2.35.",
+      "latex": "\\text{Work out }6\\times 2.35\\text{.}",
+      "options": [
+        "12.35",
+        "14.1",
+        "141",
+        "1.41"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 × 2 = 12 and 6 × 0.35 = 2.1, so 6 × 2.35 = 14.1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 7.2 divided by 4. Type a decimal.",
+      "latex": "\\text{Work out }7.2\\div 4\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "1.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "72 ÷ 4 = 18, so 7.2 ÷ 4 = 1.8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 15.0849 to 2 decimal places.",
+      "latex": "\\text{Round }15.0849\\text{ to 2 decimal places.}",
+      "options": [
+        "15.09",
+        "15.1",
+        "15.085",
+        "15.08"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only look at the thousandths digit, 4. It is less than 5, so 15.0849 ≈ 15.08.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sausages at a sausage sizzle cost 2.50 dollars each. What do 7 sausages cost?",
+      "latex": "\\text{Sausages at a sausage sizzle cost}\\\\ \\$2.50\\text{ each. What do 7 sausages cost?}",
+      "options": [
+        "\\$17.50",
+        "\\$14.50",
+        "\\$175.00",
+        "\\$9.50"
+      ],
+      "correctIndex": 0,
+      "explanation": "7 × 2.50 = 17.50, so 7 sausages cost 17.50 dollars.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 12.6 divided by 3. Type a decimal.",
+      "latex": "\\text{Work out }12.6\\div 3\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "4.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 ÷ 3 = 4 and 0.6 ÷ 3 = 0.2, so 12.6 ÷ 3 = 4.2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.38 times 20.",
+      "latex": "\\text{Work out }0.38\\times 20\\text{.}",
+      "options": [
+        "76",
+        "0.76",
+        "7.6",
+        "20.38"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.38 × 2 = 0.76, then × 10 gives 7.6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 18.649 to 1 decimal place.",
+      "latex": "\\text{Round }18.649\\text{ to 1 decimal place.}",
+      "options": [
+        "18.7",
+        "18.65",
+        "18.6",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only look at the hundredths digit, 4. It is less than 5, so 18.649 ≈ 18.6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 2.4 m plank is cut into 6 equal pieces. How long is each piece in metres? Type the number only, as a decimal.",
+      "latex": "\\text{A }2.4\\text{ m plank is cut into 6 equal}\\\\ \\text{pieces. How long is each piece in m?}\\\\ \\text{Type the number only, as a decimal.}",
+      "acceptedAnswers": [
+        "0.4",
+        "0.4m"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "24 ÷ 6 = 4, so 2.4 ÷ 6 = 0.4 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 47.3 divided by 100.",
+      "latex": "\\text{Work out }47.3\\div 100\\text{.}",
+      "options": [
+        "0.473",
+        "4.73",
+        "4730",
+        "0.0473"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing by 100 moves each digit two places right: 47.3 ÷ 100 = 0.473.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag of potatoes has a mass of 3.75 kg. What is its mass in grams?",
+      "latex": "\\text{A bag of potatoes has a mass of}\\\\ 3.75\\text{ kg. What is its mass in grams?}",
+      "options": [
+        "375\\text{ g}",
+        "37500\\text{ g}",
+        "0.00375\\text{ g}",
+        "3750\\text{ g}"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are 1000 g in 1 kg, so 3.75 × 1000 = 3750 g.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 9.6372 to 2 decimal places.",
+      "latex": "\\text{Round }9.6372\\text{ to 2 decimal places.}",
+      "acceptedAnswers": [
+        "9.64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The thousandths digit is 7, so round the 3 up to 4. 9.6372 ≈ 9.64.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "13.80 dollars is shared equally between 4 friends. How much does each friend get?",
+      "latex": "\\$13.80\\text{ is shared equally between}\\\\ \\text{4 friends. How much does each get?}",
+      "options": [
+        "\\$34.50",
+        "\\$3.45",
+        "\\$55.20",
+        "\\$9.80"
+      ],
+      "correctIndex": 1,
+      "explanation": "13.80 ÷ 4 = 3.45, so each friend gets 3.45 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.25 times 12.",
+      "latex": "\\text{Work out }0.25\\times 12\\text{.}",
+      "options": [
+        "3",
+        "0.3",
+        "30",
+        "12.25"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.25 is a quarter, and a quarter of 12 is 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times bigger is 45.6 than 0.456? Type a whole number.",
+      "latex": "\\text{How many times bigger is }45.6\\\\ \\text{than }0.456\\text{? Type a whole number.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The digits moved two places left, so 45.6 is 100 times bigger than 0.456.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.5555 to 3 decimal places.",
+      "latex": "\\text{Round }0.5555\\text{ to 3 decimal places.}",
+      "options": [
+        "0.555",
+        "0.56",
+        "0.556",
+        "0.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The fourth decimal digit is 5, so round up. 0.5555 ≈ 0.556.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1.2 litres of juice is shared equally into 8 cups. How much is in each cup?",
+      "latex": "1.2\\text{ L of juice is shared equally}\\\\ \\text{into 8 cups. How much is in each cup?}",
+      "options": [
+        "9.6\\text{ L}",
+        "0.15\\text{ L}",
+        "1.5\\text{ L}",
+        "0.015\\text{ L}"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 ÷ 8 = 1.5, so 1.2 ÷ 8 = 0.15 L.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 8 times 0.45. Type a decimal.",
+      "latex": "\\text{Work out }8\\times 0.45\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "3.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 × 45 = 360, and 0.45 has 2 decimal places, so 8 × 0.45 = 3.60 = 3.6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2.5 divided by 1000.",
+      "latex": "\\text{Work out }2.5\\div 1000\\text{.}",
+      "options": [
+        "0.025",
+        "2500",
+        "0.00025",
+        "0.0025"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dividing by 1000 moves each digit three places right: 2.5 ÷ 1000 = 0.0025.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Muffins cost 3.40 dollars each at the canteen. Ava buys 3 and pays with a 20 dollar note. How much change does she get?",
+      "latex": "\\text{Muffins cost }\\$3.40\\text{ each at the}\\\\ \\text{canteen. Ava buys 3 and pays with}\\\\ \\text{a }\\$20\\text{ note. How much change?}",
+      "options": [
+        "\\$10.20",
+        "\\$9.80",
+        "\\$16.60",
+        "\\$9.20"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 3.40 = 10.20 dollars. Change: 20 − 10.20 = 9.80 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A number is multiplied by 100. The answer is 37. What was the number? Type a decimal.",
+      "latex": "\\text{A number is multiplied by 100.}\\\\ \\text{The answer is 37. What was the}\\\\ \\text{number? Type a decimal.}",
+      "acceptedAnswers": [
+        "0.37"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo × 100 by dividing by 100: 37 ÷ 100 = 0.37.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 22 divided by 8 as a decimal.",
+      "latex": "\\text{Work out }22\\div 8\\text{ as a decimal.}",
+      "options": [
+        "2.6",
+        "2.8",
+        "0.275",
+        "2.75"
+      ],
+      "correctIndex": 3,
+      "explanation": "22 ÷ 8 = 2 remainder 6. 6 ÷ 8 = 0.75, so 22 ÷ 8 = 2.75 (not 2.6).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.0962 to 2 decimal places.",
+      "latex": "\\text{Round }0.0962\\text{ to 2 decimal places.}",
+      "options": [
+        "0.10",
+        "0.09",
+        "0.096",
+        "0.010"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 9 rounds up to 10, so carry: 0.0962 ≈ 0.10. Keep the zero to show 2 decimal places.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Petrol costs 1.85 dollars per litre. How much do 40 litres cost? Type the number of dollars only.",
+      "latex": "\\text{Petrol costs }\\$1.85\\text{ per litre. How}\\\\ \\text{much do 40 litres cost?}\\\\ \\text{Type the number of dollars only.}",
+      "acceptedAnswers": [
+        "74"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1.85 × 4 = 7.40, so 1.85 × 40 = 74 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2 kg bag of rice is split equally into 8 smaller bags. How many grams are in each small bag?",
+      "latex": "\\text{A 2 kg bag of rice is split equally}\\\\ \\text{into 8 smaller bags. How many grams}\\\\ \\text{are in each small bag?}",
+      "options": [
+        "0.25\\text{ g}",
+        "4000\\text{ g}",
+        "250\\text{ g}",
+        "25\\text{ g}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 ÷ 8 = 0.25 kg, and 0.25 × 1000 = 250 g.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number is divided by 10. The answer is 0.46. What was the number?",
+      "latex": "\\text{A number is divided by 10. The}\\\\ \\text{answer is }0.46\\text{. What was the number?}",
+      "options": [
+        "0.046",
+        "46",
+        "4.6",
+        "10.46"
+      ],
+      "correctIndex": 2,
+      "explanation": "Undo ÷ 10 by multiplying by 10: 0.46 × 10 = 4.6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 3.14159 to 3 decimal places.",
+      "latex": "\\text{Round }3.14159\\text{ to 3 decimal places.}",
+      "acceptedAnswers": [
+        "3.142"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The fourth decimal digit is 5, so round the 1 up to 2. 3.14159 ≈ 3.142.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Seven netball players share a 52.50 dollar bill equally. How much does each player pay?",
+      "latex": "\\text{Seven netball players share a}\\\\ \\$52.50\\text{ bill equally. How much}\\\\ \\text{does each player pay?}",
+      "options": [
+        "\\$7.50",
+        "\\$7.05",
+        "\\$75.00",
+        "\\$367.50"
+      ],
+      "correctIndex": 0,
+      "explanation": "52.50 ÷ 7 = 7.50, so each player pays 7.50 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round each price to the nearest dollar to estimate the total: 3.95 dollars + 6.10 dollars + 2.85 dollars.",
+      "latex": "\\text{Round each price to the nearest dollar}\\\\ \\text{to estimate the total:}\\\\ \\$3.95+\\$6.10+\\$2.85",
+      "options": [
+        "\\$11",
+        "\\$14",
+        "\\$12.90",
+        "\\$13"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 + 6 + 3 = 13 dollars. The exact total, 12.90 dollars, is close to this.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.035 times 200. Type a whole number.",
+      "latex": "\\text{Work out }0.035\\times 200\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.035 × 2 = 0.07, then × 100 gives 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A carton of 12 eggs costs 6.60 dollars. What does one egg cost, in cents?",
+      "latex": "\\text{A carton of 12 eggs costs }\\$6.60\\text{.}\\\\ \\text{What does one egg cost, in cents?}",
+      "options": [
+        "0.55\\text{ c}",
+        "55\\text{ c}",
+        "5.5\\text{ c}",
+        "550\\text{ c}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6.60 ÷ 12 = 0.55 dollars, which is 55 cents.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three friends share a 25 dollar bill equally. How much does each pay, to the nearest cent?",
+      "latex": "\\text{Three friends share a }\\$25\\text{ bill equally.}\\\\ \\text{How much does each pay, to the}\\\\ \\text{nearest cent?}",
+      "options": [
+        "\\$8.33",
+        "\\$8.10",
+        "\\$8.34",
+        "\\$75.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "25 ÷ 3 = 8.333..., and the third decimal digit is 3, so round down to 8.33 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Jordan rides 3.75 km to school and the same distance home, 5 days a week. How many km is that? Type a decimal.",
+      "latex": "\\text{Jordan rides }3.75\\text{ km to school and}\\\\ \\text{the same distance home, 5 days a week.}\\\\ \\text{How many km is that? Type a decimal.}",
+      "acceptedAnswers": [
+        "37.5",
+        "37.5km"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each day is 3.75 × 2 = 7.5 km. Then 7.5 × 5 = 37.5 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lena runs 100 m in 14.386 seconds. Round her time to 1 decimal place.",
+      "latex": "\\text{Lena runs 100 m in }14.386\\text{ seconds.}\\\\ \\text{Round her time to 1 decimal place.}",
+      "options": [
+        "14.3\\text{ s}",
+        "14.39\\text{ s}",
+        "14.4\\text{ s}",
+        "14\\text{ s}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The hundredths digit is 8, so round the 3 up to 4: 14.4 seconds.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sheet of paper is 0.12 mm thick. How thick is a stack of 1000 sheets, in centimetres?",
+      "latex": "\\text{A sheet of paper is }0.12\\text{ mm thick.}\\\\ \\text{How thick is a stack of 1000 sheets,}\\\\ \\text{in centimetres?}",
+      "options": [
+        "120\\text{ cm}",
+        "12\\text{ cm}",
+        "1.2\\text{ cm}",
+        "0.12\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.12 × 1000 = 120 mm. There are 10 mm in 1 cm, so 120 ÷ 10 = 12 cm.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 9.45 divided by 5. Type a decimal.",
+      "latex": "\\text{Work out }9.45\\div 5\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "1.89"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9.45 ÷ 5: 9 ÷ 5 = 1 r 4, 44 ÷ 5 = 8 r 4, 45 ÷ 5 = 9. So 1.89.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four surf lessons cost 142 dollars in total. What does one lesson cost?",
+      "latex": "\\text{Four surf lessons cost }\\$142\\text{ in total.}\\\\ \\text{What does one lesson cost?}",
+      "options": [
+        "\\$35.20",
+        "\\$35.05",
+        "\\$568.00",
+        "\\$35.50"
+      ],
+      "correctIndex": 3,
+      "explanation": "142 ÷ 4 = 35 remainder 2, and 2 ÷ 4 = 0.50, so one lesson costs 35.50 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.3 times 0.2.",
+      "latex": "\\text{Work out }0.3\\times 0.2\\text{.}",
+      "options": [
+        "0.6",
+        "0.06",
+        "0.5",
+        "0.006"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 2 = 6. There are 2 decimal places in total, so 0.3 × 0.2 = 0.06.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.4 times 0.4. Type a decimal.",
+      "latex": "\\text{Work out }0.4\\times 0.4\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 = 16 with 2 decimal places in total, so 0.4 × 0.4 = 0.16.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 6 divided by 0.2.",
+      "latex": "\\text{Work out }6\\div 0.2\\text{.}",
+      "options": [
+        "3",
+        "1.2",
+        "300",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "How many 0.2s fit in 6? There are 5 in each 1, so 6 × 5 = 30.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1.2 times 0.5.",
+      "latex": "\\text{Work out }1.2\\times 0.5\\text{.}",
+      "options": [
+        "0.6",
+        "6",
+        "0.06",
+        "1.7"
+      ],
+      "correctIndex": 0,
+      "explanation": "× 0.5 is the same as halving: half of 1.2 is 0.6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 2.4 divided by 0.6. Type a whole number.",
+      "latex": "\\text{Work out }2.4\\div 0.6\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both by 10: 24 ÷ 6 = 4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round each number to the nearest whole number to estimate 4.9 times 7.1.",
+      "latex": "\\text{Round each number to the nearest}\\\\ \\text{whole number to estimate }4.9\\times 7.1\\text{.}",
+      "options": [
+        "28",
+        "40",
+        "35",
+        "3.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "4.9 ≈ 5 and 7.1 ≈ 7, so the estimate is 5 × 7 = 35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round each number to the nearest whole number to estimate 31.8 divided by 4.1.",
+      "latex": "\\text{Round each number to the nearest}\\\\ \\text{whole number to estimate }31.8\\div 4.1\\text{.}",
+      "options": [
+        "7",
+        "80",
+        "8",
+        "128"
+      ],
+      "correctIndex": 2,
+      "explanation": "31.8 ≈ 32 and 4.1 ≈ 4, so the estimate is 32 ÷ 4 = 8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.5 times 0.08. Type a decimal.",
+      "latex": "\\text{Work out }0.5\\times 0.08\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.04"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 8 = 40 with 3 decimal places in total: 0.040 = 0.04. Or halve 0.08.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.9 divided by 0.3.",
+      "latex": "\\text{Work out }0.9\\div 0.3\\text{.}",
+      "options": [
+        "3",
+        "0.3",
+        "0.27",
+        "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply both by 10: 9 ÷ 3 = 3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation gives the same answer as 4.5 divided by 0.5?",
+      "latex": "\\text{Which calculation gives the same}\\\\ \\text{answer as }4.5\\div 0.5\\text{?}",
+      "options": [
+        "4.5\\div 5",
+        "4.5\\times 0.5",
+        "450\\div 5",
+        "45\\div 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply both numbers by 10 and the answer stays the same: 45 ÷ 5 = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 1.5 times 0.3. Type a decimal.",
+      "latex": "\\text{Work out }1.5\\times 0.3\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 × 3 = 45 with 2 decimal places in total, so 1.5 × 0.3 = 0.45.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3.2 times 0.1.",
+      "latex": "\\text{Work out }3.2\\times 0.1\\text{.}",
+      "options": [
+        "32",
+        "0.32",
+        "3.3",
+        "0.032"
+      ],
+      "correctIndex": 1,
+      "explanation": "× 0.1 is the same as ÷ 10, so 3.2 × 0.1 = 0.32.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dec7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.8 divided by 0.04.",
+      "latex": "\\text{Work out }0.8\\div 0.04\\text{.}",
+      "options": [
+        "20",
+        "2",
+        "0.2",
+        "0.032"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply both by 100: 80 ÷ 4 = 20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round each number to the nearest whole number to estimate 19.7 times 3.2. Type a whole number.",
+      "latex": "\\text{Round each number to the nearest}\\\\ \\text{whole number to estimate }19.7\\times 3.2\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "19.7 ≈ 20 and 3.2 ≈ 3, so the estimate is 20 × 3 = 60.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2.5 times 0.4.",
+      "latex": "\\text{Work out }2.5\\times 0.4\\text{.}",
+      "options": [
+        "0.1",
+        "10",
+        "1",
+        "2.9"
+      ],
+      "correctIndex": 2,
+      "explanation": "25 × 4 = 100 with 2 decimal places in total: 1.00, which is 1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation gives an answer greater than 8?",
+      "latex": "\\text{Which calculation gives an answer}\\\\ \\text{greater than 8?}",
+      "options": [
+        "8\\times 0.5",
+        "8\\div 0.5",
+        "8\\times 0.9",
+        "8\\div 1.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing by a number less than 1 makes the answer bigger: 8 ÷ 0.5 = 16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dec7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 3.6 divided by 0.4. Type a whole number.",
+      "latex": "\\text{Work out }3.6\\div 0.4\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both by 10: 36 ÷ 4 = 9.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0.6 times 0.7.",
+      "latex": "\\text{Work out }0.6\\times 0.7\\text{.}",
+      "options": [
+        "4.2",
+        "1.3",
+        "0.042",
+        "0.42"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 × 7 = 42 with 2 decimal places in total, so 0.6 × 0.7 = 0.42.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dec7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2.3 times 1.4.",
+      "latex": "\\text{Work out }2.3\\times 1.4\\text{.}",
+      "options": [
+        "32.2",
+        "3.22",
+        "2.12",
+        "3.7"
+      ],
+      "correctIndex": 1,
+      "explanation": "23 × 14 = 322 with 2 decimal places in total, so 2.3 × 1.4 = 3.22.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 4.8 divided by 0.06. Type a whole number.",
+      "latex": "\\text{Work out }4.8\\div 0.06\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both by 100: 480 ÷ 6 = 80.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 5.997 to 2 decimal places.",
+      "latex": "\\text{Round }5.997\\text{ to 2 decimal places.}",
+      "options": [
+        "5.99",
+        "5.910",
+        "5.100",
+        "6.00"
+      ],
+      "correctIndex": 3,
+      "explanation": "5.99 rounds up to 6.00 because the 9s carry over. Keep both zeros to show 2 decimal places.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai says 3.9 times 6.2 equals 241.8. Use an estimate to choose the correct answer.",
+      "latex": "\\text{Kai says }3.9\\times 6.2=241.8\\text{.}\\\\ \\text{Use an estimate to choose the}\\\\ \\text{correct answer.}",
+      "options": [
+        "24.18",
+        "241.8",
+        "2.418",
+        "2418"
+      ],
+      "correctIndex": 0,
+      "explanation": "Estimate: 4 × 6 = 24. So 3.9 × 6.2 = 24.18, not 241.8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.12 times 0.3. Type a decimal.",
+      "latex": "\\text{Work out }0.12\\times 0.3\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.036"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 × 3 = 36 with 3 decimal places in total, so 0.12 × 0.3 = 0.036.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 7.5 divided by 0.25.",
+      "latex": "\\text{Work out }7.5\\div 0.25\\text{.}",
+      "options": [
+        "3",
+        "1.875",
+        "30",
+        "300"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are 4 quarters in each 1, so 7.5 ÷ 0.25 = 7.5 × 4 = 30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 48.7 to the nearest ten and 0.52 to 1 decimal place. Use them to estimate 48.7 divided by 0.52.",
+      "latex": "\\text{Round }48.7\\text{ to the nearest ten and}\\\\ 0.52\\text{ to 1 decimal place. Use them}\\\\ \\text{to estimate }48.7\\div 0.52\\text{.}",
+      "options": [
+        "25",
+        "10",
+        "100",
+        "1000"
+      ],
+      "correctIndex": 2,
+      "explanation": "48.7 ≈ 50 and 0.52 ≈ 0.5. 50 ÷ 0.5 = 100, since there are two halves in every 1.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 2.4 m length of timber is cut into pieces 0.3 m long. How many pieces are there? Type a whole number.",
+      "latex": "\\text{A }2.4\\text{ m length of timber is cut into}\\\\ \\text{pieces }0.3\\text{ m long. How many pieces?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "8",
+        "8pieces"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2.4 ÷ 0.3 is the same as 24 ÷ 3 = 8 pieces.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1.25 times 0.6.",
+      "latex": "\\text{Work out }1.25\\times 0.6\\text{.}",
+      "options": [
+        "0.75",
+        "7.5",
+        "0.075",
+        "1.85"
+      ],
+      "correctIndex": 0,
+      "explanation": "125 × 6 = 750 with 3 decimal places in total: 0.750 = 0.75.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.49 to 1 decimal place and 81 to the nearest ten. Use them to estimate 0.49 times 81.",
+      "latex": "\\text{Round }0.49\\text{ to 1 decimal place and}\\\\ 81\\text{ to the nearest ten. Use them to}\\\\ \\text{estimate }0.49\\times 81\\text{.}",
+      "options": [
+        "4",
+        "400",
+        "160",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.49 ≈ 0.5 and 81 ≈ 80. 0.5 × 80 is half of 80, which is 40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.36 divided by 0.004. Type a whole number.",
+      "latex": "\\text{Work out }0.36\\div 0.004\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply both by 1000: 360 ÷ 4 = 90.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Grapes cost 6.40 dollars per kg. What do 0.75 kg of grapes cost?",
+      "latex": "\\text{Grapes cost }\\$6.40\\text{ per kg. What do}\\\\ 0.75\\text{ kg of grapes cost?}",
+      "options": [
+        "\\$48.00",
+        "\\$4.80",
+        "\\$0.48",
+        "\\$7.15"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.75 is three quarters. A quarter of 6.40 is 1.60, so 3 × 1.60 = 4.80 dollars.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Box times 0.4 equals 2.8. What number goes in the box?",
+      "latex": "\\square\\times 0.4=2.8\\\\ \\text{What number goes in the box?}",
+      "options": [
+        "7",
+        "1.12",
+        "0.7",
+        "70"
+      ],
+      "correctIndex": 0,
+      "explanation": "Undo × 0.4 by dividing: 2.8 ÷ 0.4 = 28 ÷ 4 = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 3.5 times 0.24. Type a decimal.",
+      "latex": "\\text{Work out }3.5\\times 0.24\\text{.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.84"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "35 × 24 = 840 with 3 decimal places in total: 0.840 = 0.84.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation gives an answer less than 5?",
+      "latex": "\\text{Which calculation gives an answer}\\\\ \\text{less than 5?}",
+      "options": [
+        "5\\div 0.8",
+        "5\\times 1.2",
+        "5\\times 0.8",
+        "5\\div 0.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying by a number less than 1 makes the answer smaller: 5 × 0.8 = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dec7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.04968 to 3 decimal places.",
+      "latex": "\\text{Round }0.04968\\text{ to 3 decimal places.}",
+      "options": [
+        "0.049",
+        "0.050",
+        "0.0497",
+        "0.040"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 6 makes the 9 round up, which carries: 0.04968 ≈ 0.050. Keep the last zero to show 3 places.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dec7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tap pours 0.45 L of water per second. How many litres does it pour in 1.5 minutes? Type the number only, as a decimal.",
+      "latex": "\\text{A tap pours }0.45\\text{ L of water per second.}\\\\ \\text{How many litres in }1.5\\text{ minutes?}\\\\ \\text{Type the number only, as a decimal.}",
+      "acceptedAnswers": [
+        "40.5",
+        "40.5L"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1.5 minutes is 90 seconds. 0.45 × 90 = 40.5 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Fuel costs 1.979 dollars per litre. What do 10 litres cost, to the nearest cent?",
+      "latex": "\\text{Fuel costs }\\$1.979\\text{ per litre. What do}\\\\ 10\\text{ litres cost, to the nearest cent?}",
+      "options": [
+        "\\$19.80",
+        "\\$197.90",
+        "\\$1.98",
+        "\\$19.79"
+      ],
+      "correctIndex": 3,
+      "explanation": "1.979 × 10 = 19.79 dollars exactly. Rounding the price first to 1.98 gives the wrong 19.80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bike hire on Rottnest costs 12.50 dollars per hour. What does it cost to hire a bike for 2.5 hours?",
+      "latex": "\\text{Bike hire on Rottnest costs }\\$12.50\\\\ \\text{per hour. What does it cost to hire}\\\\ \\text{a bike for }2.5\\text{ hours?}",
+      "options": [
+        "\\$312.50",
+        "\\$31.25",
+        "\\$25.00",
+        "\\$15.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 hours cost 25 dollars and half an hour costs 6.25 dollars. Total: 31.25 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many 0.15 L cups can be filled from a 4.5 L jug of cordial? Type a whole number.",
+      "latex": "\\text{How many }0.15\\text{ L cups can be filled}\\\\ \\text{from a }4.5\\text{ L jug of cordial?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "30",
+        "30cups"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4.5 ÷ 0.15: multiply both by 100 to get 450 ÷ 15 = 30 cups.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Brand A sells 2 kg of flour for 7.80 dollars. Brand B sells 0.5 kg of flour for 2.10 dollars. How much more per kg does Brand B cost?",
+      "latex": "\\text{Brand A: 2 kg of flour for }\\$7.80\\text{.}\\\\ \\text{Brand B: }0.5\\text{ kg of flour for }\\$2.10\\text{.}\\\\ \\text{How much more per kg is Brand B?}",
+      "options": [
+        "\\$5.70",
+        "\\$2.85",
+        "\\$3.00",
+        "\\$0.30"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 7.80 ÷ 2 = 3.90 dollars per kg. B: 2.10 ÷ 0.5 = 4.20 dollars per kg. 4.20 − 3.90 = 0.30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dec7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation has an answer closest to 20?",
+      "latex": "\\text{Which calculation has an answer}\\\\ \\text{closest to 20?}",
+      "options": [
+        "41.2\\times 0.48",
+        "41.2\\div 0.48",
+        "4.12\\times 0.48",
+        "412\\times 0.48"
+      ],
+      "correctIndex": 0,
+      "explanation": "41.2 × 0.48 is about 40 × 0.5 = 20. The others are about 80, 2 and 200.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number rounded to 1 decimal place is 4.3. Which could be the number?",
+      "latex": "\\text{A number rounded to 1 decimal place}\\\\ \\text{is }4.3\\text{. Which could be the number?}",
+      "options": [
+        "4.35",
+        "4.24",
+        "4.26",
+        "4.215"
+      ],
+      "correctIndex": 2,
+      "explanation": "4.26 rounds up to 4.3. 4.35 rounds to 4.4, and 4.24 and 4.215 round to 4.2.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the smallest number with 2 decimal places that rounds to 6.4, to 1 decimal place?",
+      "latex": "\\text{What is the smallest number with}\\\\ \\text{2 decimal places that rounds to }6.4\\\\ \\text{(to 1 decimal place)?}",
+      "acceptedAnswers": [
+        "6.35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6.35 rounds up to 6.4, but 6.34 rounds down to 6.3. So the smallest is 6.35.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dec7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A calculator shows 0.84 divided by 0.4 equals 0.21. Use an estimate to choose the correct answer.",
+      "latex": "\\text{A calculator shows }0.84\\div 0.4=0.21\\text{.}\\\\ \\text{Use an estimate to choose the}\\\\ \\text{correct answer.}",
+      "options": [
+        "0.21",
+        "21",
+        "2.1",
+        "0.336"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.84 is about 0.8, and 0.8 ÷ 0.4 = 2. So the answer is 2.1, not 0.21.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "At the canteen, Noor buys 3 drinks at 2.85 dollars and 2 wraps at 6.40 dollars. She pays 25 dollars. How much change does she get? Type the dollars only.",
+      "latex": "\\text{At the canteen, Noor buys 3 drinks at}\\\\ \\$2.85\\text{ and 2 wraps at }\\$6.40\\text{.}\\\\ \\text{She pays }\\$25\\text{. How much change?}\\\\ \\text{Type the number of dollars only.}",
+      "acceptedAnswers": [
+        "3.65"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Drinks: 3 × 2.85 = 8.55. Wraps: 2 × 6.40 = 12.80. Total 21.35, so change is 25 − 21.35 = 3.65 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dec7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Turf costs 12.50 dollars per square metre. A lawn is a rectangle 4.2 m by 2 m. What does the turf for the lawn cost?",
+      "latex": "\\text{Turf costs }\\$12.50\\text{ per m}^2\\text{. A lawn is a}\\\\ \\text{rectangle }4.2\\text{ m by 2 m. What does}\\\\ \\text{the turf for the lawn cost?}",
+      "options": [
+        "\\$105.00",
+        "\\$52.50",
+        "\\$10.50",
+        "\\$1050.00"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = 4.2 × 2 = 8.4 m². Cost = 8.4 × 12.50 = 105 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dec7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Box divided by 0.5 equals 7.4. What number goes in the box?",
+      "latex": "\\square\\div 0.5=7.4\\\\ \\text{What number goes in the box?}",
+      "options": [
+        "14.8",
+        "0.37",
+        "37",
+        "3.7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Undo ÷ 0.5 by multiplying by 0.5: 7.4 × 0.5 = 3.7. Check: 3.7 ÷ 0.5 = 7.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dec7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A small car uses 0.08 L of fuel per km. How many km can it go on 6 L? Type a whole number.",
+      "latex": "\\text{A small car uses }0.08\\text{ L of fuel per km.}\\\\ \\text{How many km can it go on 6 L?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "75",
+        "75km"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 ÷ 0.08: multiply both by 100 to get 600 ÷ 8 = 75 km.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dec7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One Australian dollar buys 0.65 US dollars. How many US dollars do you get for 40 Australian dollars?",
+      "latex": "\\text{One Australian dollar buys }0.65\\text{ US}\\\\ \\text{dollars. How many US dollars do}\\\\ \\text{you get for 40 Australian dollars?}",
+      "options": [
+        "2.6",
+        "26",
+        "260",
+        "40.65"
+      ],
+      "correctIndex": 1,
+      "explanation": "40 × 0.65: 4 × 0.65 = 2.6, then × 10 gives 26 US dollars.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which calculation gives the largest answer?",
+      "latex": "\\text{Which calculation gives the}\\\\ \\text{largest answer?}",
+      "options": [
+        "0.3\\div 0.3",
+        "0.3\\times 0.3",
+        "0.3+0.3",
+        "0.3\\div 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.3 ÷ 0.3 = 1. The others are 0.09, 0.6 and 0.1.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A student worked out 4.56 times 2.5 but forgot the decimal point and wrote 1140. What is the answer?",
+      "latex": "\\text{A student worked out }4.56\\times 2.5\\\\ \\text{but forgot the decimal point and}\\\\ \\text{wrote 1140. What is the answer?}",
+      "options": [
+        "114",
+        "1.14",
+        "11.4",
+        "0.114"
+      ],
+      "correctIndex": 2,
+      "explanation": "Estimate: 4.56 × 2.5 is about 5 × 2.5 = 12.5. So the answer is 11.4.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dec7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Eight footy tickets cost 14.95 dollars each. Estimate the total using 15 dollars each. How much too high is the estimate? Type the answer in cents.",
+      "latex": "\\text{Eight footy tickets cost }\\$14.95\\text{ each.}\\\\ \\text{Estimate the total using }\\$15\\text{ each.}\\\\ \\text{How much too high is the estimate?}\\\\ \\text{Type the answer in cents.}",
+      "acceptedAnswers": [
+        "40",
+        "40c",
+        "40cents"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each estimate is 5 cents too high, and 8 × 5 = 40 cents. (120 − 119.60 = 0.40 dollars.)",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dec7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Thandi multiplies a number by 0.5 and gets 3.6. What would she get if she divided the number by 0.5 instead?",
+      "latex": "\\text{Thandi multiplies a number by }0.5\\\\ \\text{and gets }3.6\\text{. What would she get if she}\\\\ \\text{divided the number by }0.5\\text{ instead?}",
+      "options": [
+        "7.2",
+        "14.4",
+        "1.8",
+        "3.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "The number is 3.6 ÷ 0.5 = 7.2. Then 7.2 ÷ 0.5 = 14.4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dec7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A snail moves 0.6 cm each second. How many seconds does it take to move 4.5 cm? Type a decimal.",
+      "latex": "\\text{A snail moves }0.6\\text{ cm each second.}\\\\ \\text{How many seconds to move }4.5\\text{ cm?}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "7.5",
+        "7.5s"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4.5 ÷ 0.6 = 45 ÷ 6 = 7.5 seconds.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dec7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A swimmer at Cottesloe swims 0.05 km each minute. How many minutes does it take to swim 1.2 km?",
+      "latex": "\\text{A swimmer at Cottesloe swims }0.05\\text{ km}\\\\ \\text{each minute. How many minutes does}\\\\ \\text{it take to swim }1.2\\text{ km?}",
+      "options": [
+        "0.06\\text{ min}",
+        "2.4\\text{ min}",
+        "240\\text{ min}",
+        "24\\text{ min}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1.2 ÷ 0.05: multiply both by 100 to get 120 ÷ 5 = 24 minutes.",
+      "estimatedSeconds": 80
+    }
+  ]
+}
