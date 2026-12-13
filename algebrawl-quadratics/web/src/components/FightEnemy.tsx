@@ -134,6 +134,8 @@ export const FightEnemy: React.FC<FightEnemyProps> = ({
     if (userAnswer === '') { setDialogueText('Choose an answer.'); return; }
     const isCorrect = Number(userAnswer) === currentQuestion.answer;
 
+    const feedback = `${isCorrect ? "Correct!" : "Incorrect."}\n${enemy.getDialogue(isCorrect)}`;
+
     if (isCorrect) {
       sound.playCorrect();
       setIsEnemyHit(true);
@@ -146,7 +148,7 @@ export const FightEnemy: React.FC<FightEnemyProps> = ({
       const newQIndex = questionIndex + 1;
       setQuestionIndex(newQIndex);
 
-      setDialogueText(`Correct!\n${enemy.getDialogue(true)}`);
+      setDialogueText(feedback);
 
       if (newEnemyHp <= 0) {
         // Victory!
@@ -179,7 +181,7 @@ export const FightEnemy: React.FC<FightEnemyProps> = ({
       const newPlayerHp = Math.max(0, playerHp - 1);
       setPlayerHp(newPlayerHp);
 
-      setDialogueText(`Incorrect.\n${enemy.getDialogue(false)}`);
+      setDialogueText(feedback);
 
       if (newPlayerHp <= 0) {
         // Defeat!
@@ -203,7 +205,7 @@ export const FightEnemy: React.FC<FightEnemyProps> = ({
 
     // Clear dialogue after 3 seconds
     setTimeout(() => {
-      setDialogueText((prev) => (prev.includes(enemy.getDialogue(isCorrect)) ? '' : prev));
+      setDialogueText((prev) => (prev === feedback ? '' : prev));
     }, 3000);
   };
 
@@ -285,9 +287,13 @@ export const FightEnemy: React.FC<FightEnemyProps> = ({
           />
         </div>
 
-        {/* Floating Dialogue Reaction Bubble */}
+        {/* Dialogue stays inside the boss row */}
         {dialogueText && (
-          <div className="absolute right-4 top-16 sm:right-12 sm:top-20 max-w-[260px] bg-[#391F1E]/95 border-2 border-[#FFFFC8] text-[#FFFFC8] p-3.5 rounded-xl shadow-2xl text-sm sm:text-base font-intro whitespace-pre-line animate-in fade-in zoom-in-90 duration-150">
+          <div
+            role="status"
+            style={{ marginLeft: 8, maxWidth: "min(260px, 65%)", maxHeight: "100%", minWidth: 0, overflow: "auto", overflowWrap: "anywhere" }}
+            className="bg-[#391F1E]/95 border-2 border-[#FFFFC8] text-[#FFFFC8] p-3.5 rounded-xl shadow-2xl text-sm sm:text-base font-intro whitespace-pre-line animate-in fade-in zoom-in-90 duration-150"
+          >
             {dialogueText}
           </div>
         )}

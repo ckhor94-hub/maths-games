@@ -1,3 +1,4 @@
+import { pickBossDialogue } from "./bossDialogue";
 import type { QuestionData } from '../types';
 import { EnemyBase } from './Enemy';
 
@@ -178,9 +179,19 @@ export class Gauss extends EnemyBase {
   }
 
   public getDialogue(isCorrect: boolean): string {
-    return isCorrect
-      ? '"Not bad, but I\'ll still win!"'
-      : '"As expected! You\'re no match for my equations!"';
+    return pickBossDialogue(isCorrect ? [
+      "\"Not bad, but I'll still win!\"",
+      "\"Lucky guess? I summed 1 to 100 faster as a boy!\"",
+      "\"Correct... but one point is just noise on my bell curve.\"",
+      "\"Fine work, but I measured the Earth itself!\"",
+      "\"I found Ceres hiding in the sky. I'll find your mistakes too!\"",
+    ] : [
+      "\"As expected! You're no match for my equations!\"",
+      "\"Wrong! Even my elimination method can't save you now.\"",
+      "\"That answer sits way out on the tail of my bell curve!\"",
+      "\"Wrong! I drew a perfect 17-sided shape. Can you not do this?\"",
+      "\"Wrong! I never publish work with a mistake in it.\"",
+    ]);
   }
 
   public getWinningDialogue(isDefeated: boolean): string {

@@ -15,6 +15,7 @@ h2{margin:12px 0 0;font-size:19px;font-weight:600}
 .type{font-size:12px;font-weight:500;color:#5F5E5A;letter-spacing:.04em;text-transform:uppercase}
 .prompt{font-size:16px;line-height:1.5}
 .opts{margin:0;padding-left:22px;line-height:1.7}
+.opts li:has(.mfrac){padding-block:.25rem}
 .opts .correct{font-weight:600;color:#085041}
 .answer{font-size:15px}
 .answer b{color:#085041}
@@ -80,7 +81,7 @@ async function load(){
   let file=q.get('file'), game=q.get('game')||'', entry=null;
   if(q.get('entry')){
     const parts=q.get('entry').split(':'); game=parts[0];
-    const res=await fetch('manifest.json?v=4',{cache:'no-cache'});
+    const res=await fetch('manifest.json?v=5',{cache:'no-cache'});
     const man=await res.json();
     entry=(man.entries||[]).find(e=>e.game===parts[0]&&e.topic===parts.slice(1).join(':'));
     if(!entry) throw new Error('topic not found in manifest');
@@ -118,10 +119,21 @@ async function load(){
     +'<a href="'+esc(levelUrl('general'))+'"'+(selected==='general'?' aria-current="true"':'')+'>General</a>'
     +'<a href="'+esc(levelUrl('extension'))+'"'+(selected==='extension'?' aria-current="true"':'')+'>Extension</a>'
     +'<a href="'+esc(levelUrl(null))+'"'+(!selected?' aria-current="true"':'')+'>All questions</a></nav>';
+  const BOSSES=[['gauss','Boss 1 Gauss'],['newton','Boss 2 Newton'],['fibonacci','Boss 3 Fibonacci']];
   bands.forEach(band=>{
     const list=items.filter(it=>bandOf(it.difficulty)===band);
     h+='<h2>'+(band==='general'?'General':'Extension')+' ('+list.length+')</h2>';
-    h+=list.length?list.map(it=>itemHtml(it,kind)).join(''):'<p class="sub">No items in this band.</p>';
+    if(list.some(it=>it.boss)){
+      BOSSES.forEach(([boss,label])=>{
+        const bl=list.filter(it=>it.boss===boss);
+        h+='<h2>'+label+' ('+bl.length+')</h2>';
+        h+=bl.length?bl.map(it=>itemHtml(it,kind)).join(''):'<p class="sub">No items for this boss.</p>';
+      });
+      const rest=list.filter(it=>!BOSSES.some(([boss])=>it.boss===boss));
+      if(rest.length) h+=rest.map(it=>itemHtml(it,kind)).join('');
+    }else{
+      h+=list.length?list.map(it=>itemHtml(it,kind)).join(''):'<p class="sub">No items in this band.</p>';
+    }
   });
   document.getElementById('app').innerHTML=h;
   if(window.renderMathInElement){

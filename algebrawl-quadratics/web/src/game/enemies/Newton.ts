@@ -1,3 +1,4 @@
+import { pickBossDialogue } from "./bossDialogue";
 import type { QuestionData } from '../types';
 import { EnemyBase } from './Enemy';
 
@@ -136,9 +137,19 @@ export class Newton extends EnemyBase {
   }
 
   public getDialogue(isCorrect: boolean): string {
-    return isCorrect
-      ? '"Ah, a clever mind! Well done!"'
-      : '"Another mistake. Your defeat is only a matter of time."';
+    return pickBossDialogue(isCorrect ? [
+      "\"Ah, a clever mind! Well done!\"",
+      "\"You must be standing on the shoulders of giants.\"",
+      "\"Correct. Even my apple didn't fall that neatly!\"",
+      "\"Correct, but my first law says I keep on moving!\"",
+      "\"Impressive. That answer belongs in my Principia.\"",
+    ] : [
+      "\"Another mistake. Your defeat is only a matter of time.\"",
+      "\"For every answer, an equal and opposite mistake!\"",
+      "\"Wrong! Gravity is pulling your score back down.\"",
+      "\"I invented calculus, and you got that wrong?\"",
+      "\"Even my prism can't make that answer shine.\"",
+    ]);
   }
 
   public getWinningDialogue(isDefeated: boolean): string {

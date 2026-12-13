@@ -1,3 +1,4 @@
+import { pickBossDialogue } from "./bossDialogue";
 import type { QuestionData } from '../types';
 import { EnemyBase } from './Enemy';
 
@@ -102,9 +103,19 @@ export class Fibonacci extends EnemyBase {
   }
 
   public getDialogue(isCorrect: boolean): string {
-    return isCorrect
-      ? '"You\'ve solved the puzzle with finesse"'
-      : '"Feel the force of my wrath!"';
+    return pickBossDialogue(isCorrect ? [
+      "\"You've solved the puzzle with finesse\"",
+      "\"Correct! Your skill grows like my rabbits: 1, 1, 2, 3, 5...\"",
+      "\"A golden answer, almost as fine as the golden ratio.\"",
+      "\"Well done. You add up as neatly as my sequence.\"",
+      "\"Correct! You'd have made a fine merchant in Pisa.\"",
+    ] : [
+      "\"Feel the force of my wrath!\"",
+      "\"Wrong! Even the Leaning Tower stands straighter than that!\"",
+      "\"Wrong! That answer is far from golden.\"",
+      "\"Your answer is spiralling out of control!\"",
+      "\"1, 1, 2, 3, 5, 8... and you still missed it!\"",
+    ]);
   }
 
   public getWinningDialogue(isDefeated: boolean): string {

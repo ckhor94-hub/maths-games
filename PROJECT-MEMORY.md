@@ -509,30 +509,24 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
     - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
       on the select screen can start with another boss.
 
-## Year 7 Algebrawl topics build (12 Dec 2026)
+## Year 7 Algebrawl release (13 Dec 2026)
 
-- 13 Dec 2026 (beta only): layout v18 replaces the timed KaTeX shrink-and-hide
-  fitter. Prose wraps at the current width, compound maths stays intact and
-  can scroll within its box if too wide, and tall question/option content
-  scrolls above the separate Lives and Submit controls. Feedback has its
-  own space beside the boss. The beta saves and resumes each topic and
-  difficulty independently. See the Algebrawl game memory and
-  `beta-tests/algebrawl-quadratics/BETA-TEST-RESULTS-Y7.md`.
-
-- Calvin (12 Dec 2026): build Algebrawl topic files for every Year 7 topic, in batches of 3, all in the cloud (nothing on his PC);
-  test and fix each topic in the cloud browser before the next batch; merge each batch's beta files into `main` so he can play
-  them; align every topic with SCSA Year 7 and the school's 2027 Year 7 Mathematics General course outline (draft). General =
-  at-year-level content; Extension = same topic deeper, still Year 7 only. Moving anything live still needs Calvin's approval.
-- Two topics were added to `TOPIC-PLAN-Y7-Y8.md` from the outline: Y7-27 Adding and subtracting fractions, Y7-28 Order of operations
-  and mental strategies (28 Year 7 topics now).
-- Files: `beta-tests/algebrawl-quadratics/prototype/topics/<slug>.json` (slugs end `-year7`), one entry each in
-  `beta-tests/teacher/manifest.json`. Same format as Y7-10: 108 questions, 18 per boss per level, 12 multiple-choice + 6 typed.
-  Progress per topic is in `TOPIC-STATUS.md`.
-- Beta links: there is no `beta-tests/` index page (that URL 404s). Use the beta teacher page
-  https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/ or a student link
-  `https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic=<slug>&difficulty=general|extension`.
-- Batch progress: batch 1 (linear-equations-year7, adding-subtracting-integers-year7, fractions-decimals-percentages-year7) tested 8/10 in the cloud browser, fixes re-checked, awaiting approval. Batch 2 (comparing-ordering-numbers-year7, adding-subtracting-fractions-year7, multiplying-dividing-fractions-year7) tested 8 to 8.5/10 in the cloud browser; long answer options (over 30 characters) shortened in batches 1 and 2. Batch 3 (decimals-rounding-estimation-year7, order-of-operations-year7, ratios-year7) tested 8 to 9/10. Batch 4 (index-notation-year7, prime-factorisation-year7, squares-cubes-roots-year7) tested 9/10. Batch 5 (growing-patterns-year7, transaction-statements-year7, perimeter-area-year7) tested 8 to 9/10 after table fixes. Batch 6 (volume-prisms-year7 9, geometry-language-year7 9, views-of-prisms-year7 8) tested. Batch 7 (triangles-year7 9, angles-parallel-lines-year7 9, transformations-year7 8.5) tested 13 Dec. Batch 8 tested 13 Dec: single-stage-probability-year7 9, mean-median-mode-range-year7 9, relative-frequency-year7 7 (tall tables scrolled at 700px after a question change; loader v=16 re-fits to the panel after render, re-check pending). Batch 9 (data-displays-venn-year7 9, averages-in-media-year7 9, time-zones-year7 9) tested 13 Dec; relative-frequency re-check 8 (one table question shows a few-pixel scrollbar at 700px). All 27 new Year 7 topics are in beta and tested; none live. The historical audit used perboss8 v=16. Waiting on Calvin's approval to move topics and boss lines live. Browser beta-test handover for Muse (13 Dec): `beta-tests/algebrawl-quadratics/HANDOVER-Y7-BETA-TEST.md`; results go in `BETA-TEST-RESULTS-Y7.md` beside it.
-- Boss lines (Calvin, 12 Dec 2026): in every Algebrawl version, the answer feedback shows "Correct!" or "Incorrect." and then the boss's line only (no worked solution). Each boss has 5 correct and 5 wrong lines tied to that mathematician, picked at random (never the same line twice in a row). In beta: `beta-tests/algebrawl-quadratics/prototype/` (loader `index-ByfJ-02P-layout18.js`) and a beta copy of the original game at `beta-tests/algebrawl-quadratics/original/` (`index-BHSIyAze-lines1.js`). Lines are listed in `algebrawl-quadratics/GAME-MEMORY.md`; sent to Calvin 12 Dec for his OK before testing and moving live. Live original, live prototype (`gen6`) and `web/src` source are unchanged until Calvin approves.
+- Calvin approved all 28 Year 7 beta topics for release. The teacher index
+  and Preview now use the production topic files and student links. Each
+  topic has 108 questions (18 per boss per level, 12 multiple-choice and 6 typed
+  per boss per level). Files live in `algebrawl-quadratics/prototype/topics/`
+  and are mirrored in `algebrawl-quadratics/web/public/prototype/topics/`.
+  `TOPIC-STATUS.md` records the promotion.
+- Prototype v19 promotes the layout and progress fixes tested in beta v18.
+  Prose wraps on resize, wide compound maths can scroll locally, and tall
+  question/option content scrolls above Lives and Submit. Saves are scoped
+  to topic and normalised difficulty. The existing scoped beta save keys are
+  retained for continuity. Historical results are in
+  `algebrawl-quadratics/testing/BETA-TEST-RESULTS-Y7.md`.
+- The original game and topic prototype both use five correct and five wrong
+  lines per boss. Show the verdict plus a random boss line, excluding the
+  previous line, with no worked solution or answer reveal. The original ships
+  `index-BHSIyAze-lines19.js?v=19`; its source follows the same rules.
 
 ## Teacher index redesign (10 Dec 2026)
 
