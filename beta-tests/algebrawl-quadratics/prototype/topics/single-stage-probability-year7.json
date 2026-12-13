@@ -1,0 +1,1911 @@
+{
+  "slug": "single-stage-probability-year7",
+  "title": "Single-Stage Probability",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "prb7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed. Which word best describes the chance of a head?",
+      "latex": "\\text{A fair coin is tossed. Which word best}\\\\ \\text{describes the chance of a head?}",
+      "options": [
+        "\\text{certain}",
+        "\\text{even chance}",
+        "\\text{unlikely}",
+        "\\text{impossible}"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are 2 equally likely outcomes and 1 is a head, so it is an even chance (½).",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A standard die is rolled once. How many outcomes are in the sample space? Type a whole number.",
+      "latex": "\\text{A standard die is rolled once. How many}\\\\ \\text{outcomes are in the sample space?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6",
+        "6outcomes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The sample space is {1, 2, 3, 4, 5, 6}, so there are 6 outcomes.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair six-sided die is rolled once. What is the probability of rolling a 4?",
+      "latex": "\\text{A fair six-sided die is rolled once.}\\\\ \\text{What is the probability of rolling a }4\\text{?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{5}{6}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "One outcome out of 6 equally likely outcomes is a 4, so P(4) = 1/6.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which event is impossible?",
+      "latex": "\\text{Which event is impossible?}",
+      "options": [
+        "\\text{Rolling a 7 on a die}",
+        "\\text{Rolling an even number}",
+        "\\text{Tossing a head}",
+        "\\text{Rolling less than 7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A standard die only shows 1 to 6, so rolling a 7 can never happen.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair coin is tossed once. What is the probability of a head? Type your answer as a decimal.",
+      "latex": "\\text{A fair coin is tossed once. What is the}\\\\ \\text{probability of a head?}\\\\ \\text{Type your answer as a decimal.}",
+      "acceptedAnswers": [
+        "0.5",
+        "1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 of the 2 equal outcomes is a head: 1/2 = 0.5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 4 equal sectors: red, blue, green and yellow. What is the probability it lands on green?",
+      "latex": "\\text{A spinner has }4\\text{ equal sectors: red,}\\\\ \\text{blue, green and yellow. What is the}\\\\ \\text{probability it lands on green?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Green is 1 of 4 equal sectors, so P(green) = 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 5 equal sectors numbered 1 to 5. Which is its sample space?",
+      "latex": "\\text{A spinner has }5\\text{ equal sectors numbered}\\\\ 1\\text{ to }5\\text{. Which is its sample space?}",
+      "options": [
+        "\\{1, 5\\}",
+        "\\{0, 1, 2, 3, 4, 5\\}",
+        "\\{1, 2, 3, 4, 5\\}",
+        "\\{1, 2, 3, 4\\}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The sample space lists every possible outcome: 1, 2, 3, 4 and 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag holds 3 red and 7 blue marbles. One marble is taken at random. Find the probability it is red. Type a fraction in simplest form, like 2/5.",
+      "latex": "\\text{A bag holds }3\\text{ red and }7\\text{ blue marbles.}\\\\ \\text{One marble is taken at random. Find}\\\\ \\text{the probability it is red. Type a}\\\\ \\text{fraction in simplest form, like 2/5.}",
+      "acceptedAnswers": [
+        "3/10",
+        "0.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are 3 + 7 = 10 marbles and 3 are red, so P(red) = 3/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An event has a probability of 0. Which word describes it?",
+      "latex": "\\text{An event has a probability of }0\\text{.}\\\\ \\text{Which word describes it?}",
+      "options": [
+        "\\text{impossible}",
+        "\\text{certain}",
+        "\\text{even chance}",
+        "\\text{unlikely}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A probability of 0 means the event can never happen: impossible.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An event has a probability of 0.9. Which word describes it best?",
+      "latex": "\\text{An event has a probability of }0.9\\text{.}\\\\ \\text{Which word describes it best?}",
+      "options": [
+        "\\text{unlikely}",
+        "\\text{certain}",
+        "\\text{impossible}",
+        "\\text{likely}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.9 is more than 0.5 but less than 1, so the event is likely.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "prb7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled once. What is the probability of an even number? Type a fraction in simplest form.",
+      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{probability of an even number?}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The even numbers are 2, 4 and 6: 3/6 = 1/2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The letters of PERTH are on 5 cards, one each. A card is picked at random. What is the probability it shows T?",
+      "latex": "\\text{The letters of PERTH are on }5\\text{ cards,}\\\\ \\text{one each. A card is picked at random.}\\\\ \\text{What is the probability it shows T?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{4}{5}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "T is 1 of the 5 cards, so P(T) = 1/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. What is the probability of a number greater than 4?",
+      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{probability of a number greater than }4\\text{?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The numbers greater than 4 are 5 and 6: 2/6 = 1/3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue and 1 green. Find the probability of red. Type a fraction in simplest form.",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue and }1\\text{ green.}\\\\ \\text{Find the probability of red. Type a}\\\\ \\text{fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/8",
+        "0.375"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Red is 3 of the 8 equal sectors, so P(red) = 3/8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance of rain in Perth tomorrow is 1/4. Write this as a percentage.",
+      "latex": "\\text{The chance of rain in Perth tomorrow}\\\\ \\text{is }\\frac{1}{4}\\text{. Write this as a percentage.}",
+      "options": [
+        "14\\%",
+        "40\\%",
+        "25\\%",
+        "4\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "1/4 = 25/100 = 25%.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number can NOT be a probability?",
+      "latex": "\\text{Which number can NOT be a probability?}",
+      "options": [
+        "0",
+        "1.2",
+        "0.75",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Probabilities go from 0 to 1. The number 1.2 is greater than 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 10 equal sectors numbered 1 to 10. What is the probability it lands on 7? Type a decimal.",
+      "latex": "\\text{A spinner has }10\\text{ equal sectors numbered}\\\\ 1\\text{ to }10\\text{. What is the probability it}\\\\ \\text{lands on }7\\text{? Type a decimal.}",
+      "acceptedAnswers": [
+        "0.1",
+        "1/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 is 1 of 10 equal sectors: 1/10 = 0.1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag holds 2 red, 2 blue and 2 white marbles. One is taken at random. Which statement is true?",
+      "latex": "\\text{A bag holds }2\\text{ red, }2\\text{ blue and }2\\text{ white}\\\\ \\text{marbles. One is taken at random.}\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{Red is the most likely}",
+        "\\text{White is impossible}",
+        "\\text{Blue is certain}",
+        "\\text{Each colour is equally likely}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each colour has 2 of the 6 marbles, so each has probability 2/6 = 1/3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. What is the probability of a prime number?",
+      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{probability of a prime number?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The primes are 2, 3 and 5 (1 is not prime): 3/6 = 1/2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 4 red, 5 green and 1 white counter. One is taken at random. What is the probability it is green?",
+      "latex": "\\text{A bag has }4\\text{ red, }5\\text{ green and }1\\text{ white}\\\\ \\text{counter. One is taken at random. What}\\\\ \\text{is the probability it is green?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are 4 + 5 + 1 = 10 counters and 5 are green: 5/10 = 1/2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled once. What is the probability of NOT rolling a 6? Type a fraction in simplest form.",
+      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{probability of NOT rolling a }6\\text{?}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(not 6) = 1 − 1/6 = 5/6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue and 1 green. What is the probability of NOT red?",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue and }1\\text{ green.}\\\\ \\text{What is the probability of NOT red?}",
+      "options": [
+        "\\dfrac{5}{8}",
+        "\\dfrac{3}{8}",
+        "\\dfrac{5}{3}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 of the 8 sectors are not red, so P(not red) = 1 − 3/8 = 5/8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed 50 times. How many heads would you expect?",
+      "latex": "\\text{A fair coin is tossed }50\\text{ times. How many}\\\\ \\text{heads would you expect?}",
+      "options": [
+        "50",
+        "100",
+        "25",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expected heads = 1/2 × 50 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 60 times. How many times would you expect a 3? Type a whole number.",
+      "latex": "\\text{A fair die is rolled }60\\text{ times. How many}\\\\ \\text{times would you expect a }3\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(3) = 1/6, and 1/6 × 60 = 10.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance a netball shot misses is 0.35. Write this as a fraction in simplest form.",
+      "latex": "\\text{The chance a netball shot misses is}\\\\ 0.35\\text{. Write this as a fraction in}\\\\ \\text{simplest form.}",
+      "options": [
+        "\\dfrac{7}{2}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{7}{20}",
+        "\\dfrac{1}{35}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.35 = 35/100. Divide top and bottom by 5 to get 7/20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. Which word best describes rolling a number less than 3?",
+      "latex": "\\text{A fair die is rolled once. Which word}\\\\ \\text{best describes rolling a number less}\\\\ \\text{than }3\\text{?}",
+      "options": [
+        "\\text{unlikely}",
+        "\\text{likely}",
+        "\\text{even chance}",
+        "\\text{impossible}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only 1 and 2 are less than 3, so P = 2/6 = 1/3. That is less than ½, so unlikely.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 6 blue and 4 orange balls. One is taken at random. What is the probability, as a percentage, that it is orange? Type the number only.",
+      "latex": "\\text{A bag has }6\\text{ blue and }4\\text{ orange balls.}\\\\ \\text{One is taken at random. What is the}\\\\ \\text{probability, as a percentage, that it}\\\\ \\text{is orange? Type the number only.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 of the 10 balls are orange: 4/10 = 40/100 = 40%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 10 equal sectors numbered 1 to 10. Find the probability of landing on a multiple of 3.",
+      "latex": "\\text{A spinner has }10\\text{ equal sectors numbered}\\\\ 1\\text{ to }10\\text{. Find the probability of}\\\\ \\text{landing on a multiple of }3\\text{.}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{3}{10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The multiples of 3 are 3, 6 and 9, so P = 3/10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. Which event is the most likely?",
+      "latex": "\\text{A fair die is rolled once.}\\\\ \\text{Which event is the most likely?}",
+      "options": [
+        "\\text{Rolling a 6}",
+        "\\text{Rolling more than 2}",
+        "\\text{Rolling an odd number}",
+        "\\text{Rolling a 1 or a 2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "More than 2 means 3, 4, 5 or 6: P = 4/6. That beats 3/6, 2/6 and 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A school canteen raffle sells 200 tickets. Jordan buys 5. What is the probability Jordan wins? Type a fraction in simplest form.",
+      "latex": "\\text{A school canteen raffle sells }200\\\\ \\text{tickets. Jordan buys }5\\text{. What is the}\\\\ \\text{probability Jordan wins? Type a}\\\\ \\text{fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/40",
+        "0.025"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P = 5/200. Divide top and bottom by 5 to get 1/40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The probability a bus to Fremantle is on time is 3/5. What is the probability it is NOT on time?",
+      "latex": "\\text{The probability a bus to Fremantle is on}\\\\ \\text{time is }\\frac{3}{5}\\text{. What is the probability it}\\\\ \\text{is NOT on time?}",
+      "options": [
+        "\\dfrac{2}{5}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{5}{3}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "P(not on time) = 1 − 3/5 = 2/5.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "prb7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A letter is picked at random from the word AUSTRALIA. What is the probability it is an A?",
+      "latex": "\\text{A letter is picked at random from the}\\\\ \\text{word AUSTRALIA. What is the}\\\\ \\text{probability it is an A?}",
+      "options": [
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{7}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "AUSTRALIA has 9 letters and 3 are A: 3/9 = 1/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 5 equal sectors and 2 are yellow. It is spun 100 times. How many yellows would you expect? Type a whole number.",
+      "latex": "\\text{A spinner has }5\\text{ equal sectors and }2\\text{ are}\\\\ \\text{yellow. It is spun }100\\text{ times. How many}\\\\ \\text{yellows would you expect?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(yellow) = 2/5, and 2/5 × 100 = 40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 9 are shuffled and one is picked. What is the probability it is an even number?",
+      "latex": "\\text{Cards numbered }1\\text{ to }9\\text{ are shuffled and}\\\\ \\text{one is picked. What is the probability}\\\\ \\text{it is an even number?}",
+      "options": [
+        "\\dfrac{5}{9}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{4}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The even cards are 2, 4, 6 and 8: 4 out of 9, so 4/9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance of a sunny day at Rottnest is 70%. Write this as a decimal.",
+      "latex": "\\text{The chance of a sunny day at Rottnest}\\\\ \\text{is }70\\%\\text{. Write this as a decimal.}",
+      "options": [
+        "0.07",
+        "7",
+        "0.3",
+        "0.7"
+      ],
+      "correctIndex": 3,
+      "explanation": "70% = 70/100 = 0.7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "prb7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 4 red, 5 green and 11 black marbles. One is taken at random. Find the probability it is NOT black. Type a decimal.",
+      "latex": "\\text{A bag has }4\\text{ red, }5\\text{ green and }11\\text{ black}\\\\ \\text{marbles. One is taken at random. Find}\\\\ \\text{the probability it is NOT black.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.45",
+        "9/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 of the 20 marbles are not black: 9/20 = 45/100 = 0.45.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 12 equal sectors: 5 red, 4 blue and 3 white. What is the probability it does NOT land on red?",
+      "latex": "\\text{A spinner has }12\\text{ equal sectors: }5\\text{ red,}\\\\ 4\\text{ blue and }3\\text{ white. What is the}\\\\ \\text{probability it does NOT land on red?}",
+      "options": [
+        "\\dfrac{5}{12}",
+        "\\dfrac{7}{12}",
+        "\\dfrac{7}{5}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 + 3 = 7 sectors are not red, so P(not red) = 7/12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 300 times. How many even numbers would you expect? Type a whole number.",
+      "latex": "\\text{A fair die is rolled }300\\text{ times. How many}\\\\ \\text{even numbers would you expect?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "150"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(even) = 3/6 = 1/2, and 1/2 × 300 = 150.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 20 marbles. The probability of picking red is 1/4. How many red marbles are in the bag?",
+      "latex": "\\text{A bag has }20\\text{ marbles. The probability of}\\\\ \\text{picking red is }\\frac{1}{4}\\text{. How many red}\\\\ \\text{marbles are in the bag?}",
+      "options": [
+        "4",
+        "15",
+        "80",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "1/4 of 20 is 20 ÷ 4 = 5 red marbles.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Spinner A: 4 equal sectors, 1 green. Spinner B: 10 equal sectors, 3 green. Which is more likely to land on green?",
+      "latex": "\\text{Spinner A: }4\\text{ equal sectors, }1\\text{ green.}\\\\ \\text{Spinner B: }10\\text{ equal sectors, }3\\text{ green.}\\\\ \\text{Which is more likely to land on green?}",
+      "options": [
+        "\\text{Spinner B}",
+        "\\text{Spinner A}",
+        "\\text{Equally likely}",
+        "\\text{Cannot tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A: 1/4 = 0.25. B: 3/10 = 0.3. Since 0.3 > 0.25, Spinner B is more likely.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on red with probability 0.15. It is spun 200 times. How many reds would you expect? Type a whole number.",
+      "latex": "\\text{A spinner lands on red with probability}\\\\ 0.15\\text{. It is spun }200\\text{ times. How many}\\\\ \\text{reds would you expect?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.15 × 200 = 30 reds.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A jar has 8 strawberry and 12 lime lollies. One is picked at random. What is P(lime) as a percentage?",
+      "latex": "\\text{A jar has }8\\text{ strawberry and }12\\text{ lime}\\\\ \\text{lollies. One is picked at random. What}\\\\ \\text{is P(lime) as a percentage?}",
+      "options": [
+        "40\\%",
+        "12\\%",
+        "60\\%",
+        "20\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "12 of 20 lollies are lime: 12/20 = 60/100 = 60%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a class of 28, 26 like footy. One is picked at random. Which word best describes picking a footy fan?",
+      "latex": "\\text{In a class of }28\\text{, }26\\text{ like footy. One is}\\\\ \\text{picked at random. Which word best}\\\\ \\text{describes picking a footy fan?}",
+      "options": [
+        "\\text{certain}",
+        "\\text{even chance}",
+        "\\text{likely}",
+        "\\text{unlikely}"
+      ],
+      "correctIndex": 2,
+      "explanation": "P = 26/28, which is close to 1 but not 1 (2 students do not like footy). So it is likely.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sausage sizzle raffle sells 150 tickets. Ari's chance of winning is 2/25. How many tickets did Ari buy? Type a whole number.",
+      "latex": "\\text{A sausage sizzle raffle sells }150\\\\ \\text{tickets. Ari's chance of winning is}\\\\ \\frac{2}{25}\\text{. How many tickets did Ari buy? Type}\\\\ \\text{a whole number.}",
+      "acceptedAnswers": [
+        "12",
+        "12tickets"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/25 of 150: 150 ÷ 25 = 6, and 6 × 2 = 12 tickets.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled 90 times. How many times would you expect a number greater than 4?",
+      "latex": "\\text{A fair die is rolled }90\\text{ times. How many}\\\\ \\text{times would you expect a number}\\\\ \\text{greater than }4\\text{?}",
+      "options": [
+        "30",
+        "15",
+        "45",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "Greater than 4 means 5 or 6: P = 2/6 = 1/3. Then 1/3 × 90 = 30.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue, 1 green. How many times as likely is blue as green?",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue, }1\\text{ green. How many times as}\\\\ \\text{likely is blue as green?}",
+      "options": [
+        "3",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(blue) = 4/8 and P(green) = 1/8. 4 ÷ 1 = 4, so blue is 4 times as likely.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A box has 25 tickets: 7 blue, 8 red and the rest yellow. One is drawn at random. Find the probability it is yellow. Type a decimal.",
+      "latex": "\\text{A box has }25\\text{ tickets: }7\\text{ blue, }8\\text{ red and}\\\\ \\text{the rest yellow. One is drawn at}\\\\ \\text{random. Find the probability it is}\\\\ \\text{yellow. Type a decimal.}",
+      "acceptedAnswers": [
+        "0.4",
+        "2/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Yellow: 25 − 7 − 8 = 10. P = 10/25 = 40/100 = 0.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 8 equal sectors and 1 is purple. Write the probability of purple as a decimal.",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors and }1\\text{ is}\\\\ \\text{purple. Write the probability of purple}\\\\ \\text{as a decimal.}",
+      "options": [
+        "0.18",
+        "0.125",
+        "0.8",
+        "0.875"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/8 = 1 ÷ 8 = 0.125.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 4 equal sectors, 1 red. How many spins would you need to expect 15 reds?",
+      "latex": "\\text{A spinner has }4\\text{ equal sectors, }1\\text{ red.}\\\\ \\text{How many spins would you need to}\\\\ \\text{expect }15\\text{ reds?}",
+      "options": [
+        "60",
+        "15",
+        "19",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/4 of the spins should be red, so 15 × 4 = 60 spins.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 20 equal sectors and 7 are orange. What is the probability of orange as a percentage? Type the number only.",
+      "latex": "\\text{A spinner has }20\\text{ equal sectors and }7\\\\ \\text{are orange. What is the probability of}\\\\ \\text{orange as a percentage? Type the number}\\\\ \\text{only.}",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7/20 = 35/100 = 35%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 4 red, 6 blue and 10 white beads. Which event has the same chance as picking white?",
+      "latex": "\\text{A bag has }4\\text{ red, }6\\text{ blue and }10\\text{ white}\\\\ \\text{beads. Which event has the same chance}\\\\ \\text{as picking white?}",
+      "options": [
+        "\\text{Picking blue}",
+        "\\text{Picking red}",
+        "\\text{Picking not white}",
+        "\\text{Picking not blue}"
+      ],
+      "correctIndex": 2,
+      "explanation": "P(white) = 10/20. Not white is 4 + 6 = 10 beads, also 10/20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance of rain on any day in September is 20%. In 30 days, how many rainy days would you expect?",
+      "latex": "\\text{The chance of rain on any day in}\\\\ \\text{September is }20\\%\\text{. In }30\\text{ days, how many}\\\\ \\text{rainy days would you expect?}",
+      "options": [
+        "24",
+        "6",
+        "20",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "20% = 0.2, and 0.2 × 30 = 6 days.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 10 to 25 are shuffled and one is picked. How many outcomes are in the sample space?",
+      "latex": "\\text{Cards numbered }10\\text{ to }25\\text{ are shuffled and}\\\\ \\text{one is picked. How many outcomes are}\\\\ \\text{in the sample space?}",
+      "options": [
+        "15",
+        "25",
+        "14",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Count 10, 11, ..., 25: that is 25 − 10 + 1 = 16 outcomes.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 20 marbles. P(blue) is 2/5 and P(red) is 1/4. The rest are green. How many green marbles are there? Type a whole number.",
+      "latex": "\\text{A bag has }20\\text{ marbles. P(blue) is }\\frac{2}{5}\\text{ and}\\\\ \\text{P(red) is }\\frac{1}{4}\\text{. The rest are green.}\\\\ \\text{How many green marbles are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Blue: 2/5 × 20 = 8. Red: 1/4 × 20 = 5. Green: 20 − 8 − 5 = 7.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. What is the probability of rolling a factor of 6?",
+      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{probability of rolling a factor of }6\\text{?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The factors of 6 are 1, 2, 3 and 6: 4/6 = 2/3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cards numbered 1 to 12 are shuffled and one is picked. Find the probability it is a multiple of 4. Type a fraction in simplest form.",
+      "latex": "\\text{Cards numbered }1\\text{ to }12\\text{ are shuffled and}\\\\ \\text{one is picked. Find the probability it}\\\\ \\text{is a multiple of }4\\text{. Type a fraction in}\\\\ \\text{simplest form.}",
+      "acceptedAnswers": [
+        "1/4",
+        "0.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The multiples of 4 are 4, 8 and 12: 3/12 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The probability that a Perth summer day tops 35 degrees C is 0.37. What is the probability that it does not?",
+      "latex": "\\text{The probability that a Perth summer day}\\\\ \\text{tops }35^\\circ\\text{C is }0.37\\text{. What is the}\\\\ \\text{probability that it does not?}",
+      "options": [
+        "0.73",
+        "0.37",
+        "0.67",
+        "0.63"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(not) = 1 − 0.37 = 0.63.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which probability shows the most likely event?",
+      "latex": "\\text{Which probability shows the most}\\\\ \\text{likely event?}",
+      "options": [
+        "\\dfrac{5}{8}",
+        "0.6",
+        "61\\%",
+        "\\dfrac{4}{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5/8 = 0.625, which beats 0.61, 0.6 and 4/7 (about 0.57).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue and 1 green. It is spun 40 times. How many blues would you expect? Type a whole number.",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue and }1\\text{ green.}\\\\ \\text{It is spun }40\\text{ times. How many blues}\\\\ \\text{would you expect? Type a whole number.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(blue) = 4/8 = 1/2, and 1/2 × 40 = 20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. Which event has a probability of 1/3?",
+      "latex": "\\text{A fair die is rolled once. Which event}\\\\ \\text{has a probability of }\\frac{1}{3}\\text{?}",
+      "options": [
+        "\\text{Rolling an even number}",
+        "\\text{Rolling a 3}",
+        "\\text{Rolling more than 4}",
+        "\\text{Rolling less than 5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "More than 4 means 5 or 6: 2/6 = 1/3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At a bake sale, 7 of 20 cupcakes are chocolate. One is picked at random. What is P(chocolate) as a percentage?",
+      "latex": "\\text{At a bake sale, }7\\text{ of }20\\text{ cupcakes are}\\\\ \\text{chocolate. One is picked at random.}\\\\ \\text{What is P(chocolate) as a percentage?}",
+      "options": [
+        "7\\%",
+        "0.35\\%",
+        "35\\%",
+        "65\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "7/20 = 35/100 = 35%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The probability that Sam's surfboard fin snaps this season is 2/7. Find the probability it does not snap. Type a fraction in simplest form.",
+      "latex": "\\text{The probability that Sam's surfboard fin}\\\\ \\text{snaps this season is }\\frac{2}{7}\\text{. Find the}\\\\ \\text{probability it does not snap. Type a}\\\\ \\text{fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(not snap) = 1 − 2/7 = 5/7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue, 1 green. Which word best describes landing on blue?",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue, }1\\text{ green. Which word best}\\\\ \\text{describes landing on blue?}",
+      "options": [
+        "\\text{even chance}",
+        "\\text{likely}",
+        "\\text{unlikely}",
+        "\\text{certain}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blue is 4 of the 8 sectors, so P(blue) = 1/2: an even chance.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 30 are shuffled and one is picked. What is the probability that it has a digit 3?",
+      "latex": "\\text{Cards numbered }1\\text{ to }30\\text{ are shuffled and}\\\\ \\text{one is picked. What is the probability}\\\\ \\text{that it has a digit 3?}",
+      "options": [
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{30}",
+        "\\dfrac{13}{15}",
+        "\\dfrac{2}{15}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3, 13, 23 and 30 have a digit 3: 4/30 = 2/15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 240 times. How many times would you expect a 1? Type a whole number.",
+      "latex": "\\text{A fair die is rolled }240\\text{ times. How many}\\\\ \\text{times would you expect a }1\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(1) = 1/6, and 240 ÷ 6 = 40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has red and blue tokens in the ratio 2:3. One is taken at random. What is the probability it is blue?",
+      "latex": "\\text{A bag has red and blue tokens in the}\\\\ \\text{ratio }2:3\\text{. One is taken at random. What}\\\\ \\text{is the probability it is blue?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{3}{2}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are 2 + 3 = 5 parts and 3 are blue, so P(blue) = 3/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ten-sided die has faces numbered 0 to 9. How many outcomes are in the sample space when it is rolled once?",
+      "latex": "\\text{A ten-sided die has faces numbered }0\\text{ to}\\\\ 9\\text{. How many outcomes are in the sample}\\\\ \\text{space when it is rolled once?}",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "The outcomes are 0, 1, 2, ..., 9. Counting 0 as well gives 10 outcomes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner is red, blue or green. P(red) is 0.3 and P(blue) is 0.45. Find P(green). Type a decimal.",
+      "latex": "\\text{A spinner is red, blue or green.}\\\\ \\text{P(red) is }0.3\\text{ and P(blue) is }0.45\\text{.}\\\\ \\text{Find P(green). Type a decimal.}",
+      "acceptedAnswers": [
+        "0.25",
+        "1/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The probabilities add to 1: 1 − 0.3 − 0.45 = 0.25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At a school fair, 15% of scratch cards win. Out of 60 cards, how many would you expect to win?",
+      "latex": "\\text{At a school fair, }15\\%\\text{ of scratch cards}\\\\ \\text{win. Out of }60\\text{ cards, how many would}\\\\ \\text{you expect to win?}",
+      "options": [
+        "15",
+        "51",
+        "9",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "15% of 60: 10% is 6 and 5% is 3, so 9 cards.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which spinner with equal sectors has P(red) = 0.4?",
+      "latex": "\\text{Which spinner with equal sectors has}\\\\ \\text{P(red) }=0.4\\text{?}",
+      "options": [
+        "\\text{4 sectors, 1 red}",
+        "\\text{5 sectors, 2 red}",
+        "\\text{10 sectors, 6 red}",
+        "\\text{6 sectors, 4 red}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/5 = 4/10 = 0.4. The others are 0.25, 0.6 and 2/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 40 jellybeans. The probability of picking black is 1/8. How many black jellybeans are there? Type a whole number.",
+      "latex": "\\text{A bag has }40\\text{ jellybeans. The probability}\\\\ \\text{of picking black is }\\frac{1}{8}\\text{. How many black}\\\\ \\text{jellybeans are there?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/8 of 40 is 40 ÷ 8 = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance of a sea breeze is 65% on Saturday and 3/5 on Sunday. On which day is a sea breeze more likely?",
+      "latex": "\\text{The chance of a sea breeze is }65\\%\\text{ on}\\\\ \\text{Saturday and }\\frac{3}{5}\\text{ on Sunday. On which day}\\\\ \\text{is a sea breeze more likely?}",
+      "options": [
+        "\\text{Sunday}",
+        "\\text{Equally likely}",
+        "\\text{Cannot tell}",
+        "\\text{Saturday}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3/5 = 60%. Since 65% > 60%, Saturday is more likely.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is red, blue or green. P(red) is 0.25 and P(blue) is 0.4. What is the probability of NOT green?",
+      "latex": "\\text{A spinner is red, blue or green. P(red)}\\\\ \\text{is }0.25\\text{ and P(blue) is }0.4\\text{. What is the}\\\\ \\text{probability of NOT green?}",
+      "options": [
+        "0.35",
+        "0.65",
+        "0.75",
+        "0.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(green) = 1 − 0.25 − 0.4 = 0.35, so P(not green) = 1 − 0.35 = 0.65.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The chance a Rottnest ferry is late is 0.08. Over 50 trips, how many late trips would you expect? Type a whole number.",
+      "latex": "\\text{The chance a Rottnest ferry is late is}\\\\ 0.08\\text{. Over }50\\text{ trips, how many late}\\\\ \\text{trips would you expect?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.08 × 50 = 4 late trips.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "prb7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 5 red marbles and some others. P(red) is 1/6. How many marbles are in the bag altogether?",
+      "latex": "\\text{A bag has }5\\text{ red marbles and some others.}\\\\ \\text{P(red) is }\\frac{1}{6}\\text{. How many marbles are in}\\\\ \\text{the bag altogether?}",
+      "options": [
+        "11",
+        "6",
+        "25",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 is 1/6 of the total, so the total is 5 × 6 = 30.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 10 equal sectors. In 200 spins you expect 60 reds. How many sectors are red?",
+      "latex": "\\text{A spinner has }10\\text{ equal sectors. In }200\\\\ \\text{spins you expect }60\\text{ reds. How many}\\\\ \\text{sectors are red?}",
+      "options": [
+        "3",
+        "6",
+        "30",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "P(red) = 60/200 = 3/10, so 3 of the 10 sectors are red.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 8 equal sectors and 3 are blue. Write P(blue) as a percentage. Type the number only, like 12.5",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors and }3\\text{ are}\\\\ \\text{blue. Write P(blue) as a percentage.}\\\\ \\text{Type the number only, like 12.5}",
+      "acceptedAnswers": [
+        "37.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/8 = 3 ÷ 8 = 0.375 = 37.5%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bag A: 3 red, 5 blue. Bag B: 4 red, 8 blue. One ball is taken from a bag. Which bag gives a better chance of red?",
+      "latex": "\\text{Bag A: }3\\text{ red, }5\\text{ blue. Bag B: }4\\text{ red,}\\\\ 8\\text{ blue. One ball is taken from a bag.}\\\\ \\text{Which bag gives a better chance of red?}",
+      "options": [
+        "\\text{Bag B}",
+        "\\text{Same chance}",
+        "\\text{Bag A}",
+        "\\text{Cannot tell}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bag A: 3/8 = 0.375. Bag B: 4/12 = 1/3 ≈ 0.33. Bag A is better.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance of hail on a summer day in Perth is 0.02. Which word best fits?",
+      "latex": "\\text{The chance of hail on a summer day in}\\\\ \\text{Perth is }0.02\\text{. Which word best fits?}",
+      "options": [
+        "\\text{impossible}",
+        "\\text{even chance}",
+        "\\text{unlikely}",
+        "\\text{likely}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.02 is very close to 0 but not 0, so hail is unlikely, not impossible.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "prb7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled once. Find the probability of rolling a factor of 12. Type a fraction in simplest form.",
+      "latex": "\\text{A fair die is rolled once. Find the}\\\\ \\text{probability of rolling a factor of }12\\text{.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1, 2, 3, 4 and 6 are factors of 12 (5 is not): 5/6.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is red, blue or green. Which set could NOT be P(red), P(blue) and P(green)?",
+      "latex": "\\text{A spinner is red, blue or green. Which}\\\\ \\text{set could NOT be P(red), P(blue)}\\\\ \\text{and P(green)?}",
+      "options": [
+        "0.4,\\ 0.4,\\ 0.3",
+        "0.2,\\ 0.3,\\ 0.5",
+        "\\dfrac{1}{4},\\ \\dfrac{1}{4},\\ \\dfrac{1}{2}",
+        "30\\%,\\ 30\\%,\\ 40\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "The probabilities must add to 1. But 0.4 + 0.4 + 0.3 = 1.1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance a student buys a pie at the canteen is 3/8. Out of 240 students, how many would you expect to buy a pie?",
+      "latex": "\\text{The chance a student buys a pie at the}\\\\ \\text{canteen is }\\frac{3}{8}\\text{. Out of }240\\text{ students, how}\\\\ \\text{many would you expect to buy a pie?}",
+      "options": [
+        "150",
+        "80",
+        "30",
+        "90"
+      ],
+      "correctIndex": 3,
+      "explanation": "240 ÷ 8 = 30, and 30 × 3 = 90 students.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue and 1 green. In 200 spins, how many more blues than greens would you expect? Type a number.",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue and }1\\text{ green.}\\\\ \\text{In }200\\text{ spins, how many more blues than}\\\\ \\text{greens would you expect? Type a number.}",
+      "acceptedAnswers": [
+        "75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Blue: 4/8 × 200 = 100. Green: 1/8 × 200 = 25. 100 − 25 = 75.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 24 marbles. P(green) is 0.375. How many green marbles are there?",
+      "latex": "\\text{A bag has }24\\text{ marbles. P(green) is }0.375\\text{.}\\\\ \\text{How many green marbles are there?}",
+      "options": [
+        "15",
+        "9",
+        "8",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.375 = 3/8. 24 ÷ 8 = 3, and 3 × 3 = 9 green marbles.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner lands on yellow with probability 12.5%. In 400 spins, how many yellows would you expect?",
+      "latex": "\\text{A spinner lands on yellow with}\\\\ \\text{probability }12.5\\%\\text{. In }400\\text{ spins, how}\\\\ \\text{many yellows would you expect?}",
+      "options": [
+        "50",
+        "350",
+        "32",
+        "125"
+      ],
+      "correctIndex": 0,
+      "explanation": "12.5% = 1/8, and 400 ÷ 8 = 50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The probability that a Year 7 student is NOT in a sports team is 0.72. What is the probability, as a percentage, that they are? Type the number only.",
+      "latex": "\\text{The probability that a Year 7 student}\\\\ \\text{is NOT in a sports team is }0.72\\text{. What}\\\\ \\text{is the probability, as a percentage,}\\\\ \\text{that they are? Type the number only.}",
+      "acceptedAnswers": [
+        "28"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 − 0.72 = 0.28 = 28%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "prb7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 20 are shuffled and one is picked. What is the probability it is a square number?",
+      "latex": "\\text{Cards numbered }1\\text{ to }20\\text{ are shuffled and}\\\\ \\text{one is picked. What is the probability}\\\\ \\text{it is a square number?}",
+      "options": [
+        "\\dfrac{3}{20}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{4}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The squares are 1, 4, 9 and 16: 4/20 = 1/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is red, blue or green. P(red) is 1/3 and P(blue) is 1/4. What is P(green)?",
+      "latex": "\\text{A spinner is red, blue or green. P(red)}\\\\ \\text{is }\\frac{1}{3}\\text{ and P(blue) is }\\frac{1}{4}\\text{. What is}\\\\ \\text{P(green)?}",
+      "options": [
+        "\\dfrac{7}{12}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{5}{7}",
+        "\\dfrac{2}{7}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/3 + 1/4 = 4/12 + 3/12 = 7/12, so P(green) = 1 − 7/12 = 5/12.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has red, blue and yellow counters in the ratio 2:3:5. One is taken at random. Find P(blue). Type a decimal.",
+      "latex": "\\text{A bag has red, blue and yellow counters}\\\\ \\text{in the ratio }2:3:5\\text{. One is taken at}\\\\ \\text{random. Find P(blue). Type a decimal.}",
+      "acceptedAnswers": [
+        "0.3",
+        "3/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are 2 + 3 + 5 = 10 parts and 3 are blue: 3/10 = 0.3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "prb7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is more likely: a 6 on a fair six-sided die, or more than 8 on a fair ten-sided die numbered 1 to 10?",
+      "latex": "\\text{Which is more likely: a }6\\text{ on a fair}\\\\ \\text{six-sided die, or more than }8\\text{ on a fair}\\\\ \\text{ten-sided die numbered }1\\text{ to }10\\text{?}",
+      "options": [
+        "\\text{6 on the six-sided}",
+        "\\text{Equally likely}",
+        "\\text{Cannot tell}",
+        "\\text{More than 8 on the ten-sided}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Six-sided: 1/6. Ten-sided: 9 or 10, so 2/10 = 1/5. Since 1/5 > 1/6, the ten-sided die wins.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 8 equal sectors: 3 red, 4 blue, 1 green. Which repaint makes red and blue equally likely?",
+      "latex": "\\text{A spinner has }8\\text{ equal sectors: }3\\text{ red,}\\\\ 4\\text{ blue, }1\\text{ green. Which repaint makes}\\\\ \\text{red and blue equally likely?}",
+      "options": [
+        "\\text{One red sector to blue}",
+        "\\text{One green sector to red}",
+        "\\text{One red sector to green}",
+        "\\text{One blue sector to red}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Green to red gives 4 red and 4 blue, so P(red) = P(blue) = 4/8.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 4 red, 6 blue and 10 white marbles. How many red marbles must be added to make P(red) = 1/2? Type a whole number.",
+      "latex": "\\text{A bag has }4\\text{ red, }6\\text{ blue and }10\\text{ white}\\\\ \\text{marbles. How many red marbles must be}\\\\ \\text{added to make P(red) }=\\frac{1}{2}\\text{?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Red must equal the 16 others, so add 16 − 4 = 12 red marbles.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 250 spins, a spinner is expected to land on blue 100 times. What is P(blue)?",
+      "latex": "\\text{In }250\\text{ spins, a spinner is expected to}\\\\ \\text{land on blue }100\\text{ times. What is}\\\\ \\text{P(blue)?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(blue) = 100/250 = 2/5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A) = 3/8, P(B) = 0.4 and P(C) = 35%. Order the events from least likely to most likely.",
+      "latex": "\\text{P(A) }=\\frac{3}{8}\\text{, P(B) }=0.4\\text{ and P(C) }=35\\%\\text{.}\\\\ \\text{Order the events from least likely to}\\\\ \\text{most likely.}",
+      "options": [
+        "C,\\ A,\\ B",
+        "A,\\ B,\\ C",
+        "B,\\ A,\\ C",
+        "C,\\ B,\\ A"
+      ],
+      "correctIndex": 0,
+      "explanation": "As decimals: A = 0.375, B = 0.4, C = 0.35. So C, then A, then B.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a class of 30, the chance a random student walks to school is 0.4 and rides is 1/3. The rest come by car. How many come by car? Type a whole number.",
+      "latex": "\\text{In a class of }30\\text{, the chance a random}\\\\ \\text{student walks to school is }0.4\\text{ and}\\\\ \\text{rides is }\\frac{1}{3}\\text{. The rest come by car. How}\\\\ \\text{many come by car? Type a whole number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Walk: 0.4 × 30 = 12. Ride: 1/3 × 30 = 10. Car: 30 − 12 − 10 = 8.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "prb7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is red, blue or green. Red is twice as likely as blue, and green is as likely as blue. What is P(red)?",
+      "latex": "\\text{A spinner is red, blue or green. Red is}\\\\ \\text{twice as likely as blue, and green is}\\\\ \\text{as likely as blue. What is P(red)?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Red : blue : green = 2 : 1 : 1, which is 4 parts. Red is 2 of 4 parts, so 1/2.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled 120 times. How many rolls would you expect NOT to be a 5?",
+      "latex": "\\text{A fair die is rolled }120\\text{ times. How many}\\\\ \\text{rolls would you expect NOT to be a }5\\text{?}",
+      "options": [
+        "20",
+        "96",
+        "100",
+        "115"
+      ],
+      "correctIndex": 2,
+      "explanation": "P(not 5) = 5/6. 120 ÷ 6 = 20, and 20 × 5 = 100.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A letter is picked at random from the word KOOKABURRA. Find the probability it is a vowel. Type a decimal.",
+      "latex": "\\text{A letter is picked at random from the}\\\\ \\text{word KOOKABURRA. Find the probability}\\\\ \\text{it is a vowel. Type a decimal.}",
+      "acceptedAnswers": [
+        "0.5",
+        "1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "KOOKABURRA has 10 letters; the vowels are O, O, A, U, A. So 5/10 = 0.5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has equal sectors. P(red) is 3/8 and P(blue) is 1/4. What is the smallest number of sectors it could have?",
+      "latex": "\\text{A spinner has equal sectors. P(red) }=\\frac{3}{8}\\\\ \\text{and P(blue) }=\\frac{1}{4}\\text{. What is the smallest}\\\\ \\text{number of sectors it could have?}",
+      "options": [
+        "8",
+        "12",
+        "32",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "3/8 needs eighths, and 1/4 = 2/8. So 8 sectors works: 3 red, 2 blue, 3 other.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 5 blue balls. Which change makes red MORE likely than blue?",
+      "latex": "\\text{A bag has }3\\text{ red and }5\\text{ blue balls. Which}\\\\ \\text{change makes red MORE likely than blue?}",
+      "options": [
+        "\\text{Add 2 red balls}",
+        "\\text{Remove 1 blue ball}",
+        "\\text{Add 2 red and 1 blue}",
+        "\\text{Add 3 red balls}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adding 3 red gives 6 red and 5 blue, so red is more likely. Adding 2 red only makes them equal.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 6 equal sectors. In 90 spins, red is expected 45 times. How many sectors are red? Type a whole number.",
+      "latex": "\\text{A spinner has }6\\text{ equal sectors. In }90\\\\ \\text{spins, red is expected }45\\text{ times. How}\\\\ \\text{many sectors are red? Type a whole}\\\\ \\text{number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(red) = 45/90 = 1/2, and 1/2 of 6 sectors is 3.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The chance the Eagles win is 55% and the chance of a draw is 5%. What is the probability they lose, as a decimal?",
+      "latex": "\\text{The chance the Eagles win is }55\\%\\text{ and the}\\\\ \\text{chance of a draw is }5\\%\\text{. What is the}\\\\ \\text{probability they lose, as a decimal?}",
+      "options": [
+        "0.45",
+        "0.4",
+        "0.6",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "100% − 55% − 5% = 40% = 0.4.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At a sausage sizzle, P(a customer wants onions) is 3/5. Out of 150 customers, how many would you expect NOT to?",
+      "latex": "\\text{At a sausage sizzle, P(a customer wants}\\\\ \\text{onions) is }\\frac{3}{5}\\text{. Out of }150\\text{ customers,}\\\\ \\text{how many would you expect NOT to?}",
+      "options": [
+        "60",
+        "90",
+        "50",
+        "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "P(no onions) = 2/5. 150 ÷ 5 = 30, and 30 × 2 = 60.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has only blue and white marbles. P(blue) is 0.35 and there are 26 white marbles. How many marbles in total? Type a whole number.",
+      "latex": "\\text{A bag has only blue and white marbles.}\\\\ \\text{P(blue) is }0.35\\text{ and there are }26\\text{ white}\\\\ \\text{marbles. How many marbles in total?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "40",
+        "40marbles"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(white) = 0.65, so 26 is 65% of the total. 1% is 0.4, so 100% is 40 marbles.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "prb7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin lands heads 5 times in a row. What is the probability of a head on the next toss?",
+      "latex": "\\text{A fair coin lands heads }5\\text{ times in a}\\\\ \\text{row. What is the probability of a head}\\\\ \\text{on the next toss?}",
+      "options": [
+        "\\text{Less than }\\dfrac{1}{2}",
+        "\\text{More than }\\dfrac{1}{2}",
+        "\\dfrac{1}{2}",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The coin has no memory. Each toss still has 2 equal outcomes, so P(head) = 1/2.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "prb7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 40 are shuffled and one is picked. What is the probability it is a multiple of 6?",
+      "latex": "\\text{Cards numbered }1\\text{ to }40\\text{ are shuffled and}\\\\ \\text{one is picked. What is the probability}\\\\ \\text{it is a multiple of }6\\text{?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{3}{20}",
+        "\\dfrac{1}{8}",
+        "\\dfrac{17}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6, 12, 18, 24, 30 and 36: 6 cards, so 6/40 = 3/20.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "prb7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 60 counters: 35% are red, 1/4 are blue and the rest are yellow. What is P(yellow) as a percentage?",
+      "latex": "\\text{A bag has }60\\text{ counters: }35\\%\\text{ are red, }\\frac{1}{4}\\\\ \\text{are blue and the rest are yellow. What}\\\\ \\text{is P(yellow) as a percentage?}",
+      "options": [
+        "24\\%",
+        "65\\%",
+        "75\\%",
+        "40\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Red 35% and blue 25% make 60%, so yellow is 100% − 60% = 40%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "prb7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 10 equal sectors, each red or blue. In 300 spins, you expect 60 more reds than blues. How many sectors are red? Type a whole number.",
+      "latex": "\\text{A spinner has }10\\text{ equal sectors, each red}\\\\ \\text{or blue. In }300\\text{ spins, you expect }60\\\\ \\text{more reds than blues. How many sectors}\\\\ \\text{are red? Type a whole number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each sector is expected 30 times in 300 spins. 60 more means 2 more red sectors: 6 red, 4 blue.",
+      "estimatedSeconds": 90
+    }
+  ]
+}

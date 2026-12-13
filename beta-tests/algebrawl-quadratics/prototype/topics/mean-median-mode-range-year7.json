@@ -1,0 +1,1902 @@
+{
+  "slug": "mean-median-mode-range-year7",
+  "title": "Mean, Median, Mode and Range",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "mmm7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the range of these numbers: 4, 9, 2, 7, 5.",
+      "latex": "\\text{Find the range of these numbers.}\\\\ 4, 9, 2, 7, 5",
+      "options": [
+        "9",
+        "7",
+        "1",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Range = largest − smallest = 9 − 2 = 7.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the mode of these numbers: 3, 5, 5, 2, 8, 5, 1. Type a whole number.",
+      "latex": "\\text{Find the mode of these numbers.}\\\\ 3, 5, 5, 2, 8, 5, 1\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 appears three times, more than any other value, so the mode is 5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the mean of these numbers: 1, 3, 4, 8, 9.",
+      "latex": "\\text{Find the mean of these numbers.}\\\\ 1, 3, 4, 8, 9",
+      "options": [
+        "25",
+        "4",
+        "8",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 1 + 3 + 4 + 8 + 9 = 25. Mean = 25 ÷ 5 = 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the median of these numbers: 7, 2, 9, 4, 10.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 7, 2, 9, 4, 10",
+      "options": [
+        "7",
+        "9",
+        "6.4",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "In order: 2, 4, 7, 9, 10. The middle value is 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the range of these numbers: 12, 18, 15, 10, 20. Type a whole number.",
+      "latex": "\\text{Find the range of these numbers.}\\\\ 12, 18, 15, 10, 20\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = 20 − 10 = 10.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the mode of these numbers: 4, 6, 6, 7, 9, 9, 9.",
+      "latex": "\\text{Find the mode of these numbers.}\\\\ 4, 6, 6, 7, 9, 9, 9",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 appears three times, more often than any other value. The mode is 9.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the mean of these numbers: 3, 6, 6, 9, 11.",
+      "latex": "\\text{Find the mean of these numbers.}\\\\ 3, 6, 6, 9, 11",
+      "options": [
+        "35",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 3 + 6 + 6 + 9 + 11 = 35. Mean = 35 ÷ 5 = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the mean of these numbers: 5, 7, 9, 3, 6. Type a whole number.",
+      "latex": "\\text{Find the mean of these numbers.}\\\\ 5, 7, 9, 3, 6\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 5 + 7 + 9 + 3 + 6 = 30. Mean = 30 ÷ 5 = 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What should you do first to find the median of a list of numbers?",
+      "latex": "\\text{What should you do first to find}\\\\ \\text{the median of a list of numbers?}",
+      "options": [
+        "\\text{Put them in order}",
+        "\\text{Add them all up}",
+        "\\text{Find the most common}",
+        "\\text{Take smallest from largest}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The median is the middle value, so first put the numbers in order from smallest to largest.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the median of these numbers: 2, 4, 6, 10.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 2, 4, 6, 10",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "There are two middle values, 4 and 6. The median is halfway between: (4 + 6) ÷ 2 = 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the mode of these numbers: 11, 14, 12, 14, 13, 11, 14. Type a whole number.",
+      "latex": "\\text{Find the mode of these numbers.}\\\\ 11, 14, 12, 14, 13, 11, 14\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 appears three times and 11 only twice, so the mode is 14.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Top temperatures in Perth last week, in degrees Celsius: 18, 25, 21, 30, 23. Find the range.",
+      "latex": "\\text{Top temperatures in Perth last week}\\\\ \\text{(degrees Celsius): }18, 25, 21, 30, 23\\\\ \\text{Find the range.}",
+      "options": [
+        "30^\\circ\\text{C}",
+        "12^\\circ\\text{C}",
+        "48^\\circ\\text{C}",
+        "5^\\circ\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Range = highest − lowest = 30 − 18 = 12 °C.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "No value appears more than once in a data set. What is its mode?",
+      "latex": "\\text{No value appears more than once in}\\\\ \\text{a data set. What is its mode?}",
+      "options": [
+        "\\text{There is no mode}",
+        "0",
+        "\\text{The middle value}",
+        "\\text{The largest value}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The mode is the most common value. If no value repeats, there is no mode.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the median of these numbers: 3, 8, 5, 1, 9. Type a whole number.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 3, 8, 5, 1, 9\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 1, 3, 5, 8, 9. The middle value is 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the mean of these numbers: 10, 20, 20, 30, 70.",
+      "latex": "\\text{Find the mean of these numbers.}\\\\ 10, 20, 20, 30, 70",
+      "options": [
+        "150",
+        "20",
+        "30",
+        "60"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 150. Mean = 150 ÷ 5 = 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "mmm7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which measure is the middle value when the data are in order?",
+      "latex": "\\text{Which measure is the middle value}\\\\ \\text{when the data are in order?}",
+      "options": [
+        "\\text{Mean}",
+        "\\text{Median}",
+        "\\text{Mode}",
+        "\\text{Range}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The median is the middle value of ordered data.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the range of these numbers: 7, 2, 11, 6, 4, 9. Type a whole number.",
+      "latex": "\\text{Find the range of these numbers.}\\\\ 7, 2, 11, 6, 4, 9\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = 11 − 2 = 9.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the range of these numbers: 5, 5, 5, 5.",
+      "latex": "\\text{Find the range of these numbers.}\\\\ 5, 5, 5, 5",
+      "options": [
+        "5",
+        "20",
+        "4",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Largest and smallest are both 5, so the range is 5 − 5 = 0.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mmm7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball team scored these goals in 6 games: 12, 15, 9, 14, 15, 13. Find the mean number of goals.",
+      "latex": "\\text{A netball team scored these goals in}\\\\ \\text{6 games: }12, 15, 9, 14, 15, 13\\\\ \\text{Find the mean number of goals.}",
+      "options": [
+        "15",
+        "13",
+        "13.5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total = 78 goals. Mean = 78 ÷ 6 = 13 goals.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the median of these numbers: 8, 3, 6, 10, 4, 7. Type a decimal.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 8, 3, 6, 10, 4, 7\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "6.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 3, 4, 6, 7, 8, 10. The middle two are 6 and 7, so the median is 6.5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shoe sizes of 8 students: 7, 8, 8, 9, 7, 10, 8, 7. What is the mode?",
+      "latex": "\\text{Shoe sizes of 8 students:}\\\\ 7, 8, 8, 9, 7, 10, 8, 7\\\\ \\text{What is the mode?}",
+      "options": [
+        "8",
+        "7.5",
+        "\\text{No mode}",
+        "7\\text{ and }8"
+      ],
+      "correctIndex": 3,
+      "explanation": "7 and 8 each appear three times, so there are two modes: 7 and 8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rainfall over 5 days, in mm: 1, 2, 3.5, 4, 4.5. Find the mean daily rainfall.",
+      "latex": "\\text{Rainfall over 5 days, in mm:}\\\\ 1, 2, 3.5, 4, 4.5\\\\ \\text{Find the mean daily rainfall.}",
+      "options": [
+        "3\\text{ mm}",
+        "15\\text{ mm}",
+        "3.5\\text{ mm}",
+        "3.75\\text{ mm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 15 mm. Mean = 15 ÷ 5 = 3 mm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Minutes spent waiting for a bus: 7, 9, 10, 12, 8, 14. Find the mean. Type a whole number.",
+      "latex": "\\text{Minutes spent waiting for a bus:}\\\\ 7, 9, 10, 12, 8, 14\\\\ \\text{Find the mean. Type a whole number.}",
+      "acceptedAnswers": [
+        "10",
+        "10minutes",
+        "10min"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 60 minutes. Mean = 60 ÷ 6 = 10 minutes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Overnight temperatures in Canberra in degrees Celsius: −3, 5, 2, −1, 4. Find the range.",
+      "latex": "\\text{Overnight temperatures in Canberra,}\\\\ \\text{in degrees Celsius: }{-}3, 5, 2, -1, 4\\\\ \\text{Find the range.}",
+      "options": [
+        "2^\\circ\\text{C}",
+        "5^\\circ\\text{C}",
+        "8^\\circ\\text{C}",
+        "-8^\\circ\\text{C}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Range = 5 − (−3) = 5 + 3 = 8 °C.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the median of these numbers: 15, 20, 11, 19, 13, 17.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 15, 20, 11, 19, 13, 17",
+      "options": [
+        "15",
+        "32",
+        "16",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "In order: 11, 13, 15, 17, 19, 20. Median = (15 + 17) ÷ 2 = 16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Number of siblings for 9 students: 0, 2, 1, 3, 1, 2, 1, 0, 1. Find the mode. Type a whole number.",
+      "latex": "\\text{Number of siblings for 9 students:}\\\\ 0, 2, 1, 3, 1, 2, 1, 0, 1\\\\ \\text{Find the mode. Type a whole number.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 appears four times, more than any other value. The mode is 1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Books read by 6 friends this term: 3, 5, 6, 8, 9, 8. Find the mean.",
+      "latex": "\\text{Books read by 6 friends this term:}\\\\ 3, 5, 6, 8, 9, 8\\\\ \\text{Find the mean.}",
+      "options": [
+        "6.5",
+        "7",
+        "8",
+        "7.8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 39 books. Mean = 39 ÷ 6 = 6.5 books.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Test marks out of 20: 14, 17, 12, 19, 18. Find the mean mark.",
+      "latex": "\\text{Test marks out of 20:}\\\\ 14, 17, 12, 19, 18\\\\ \\text{Find the mean mark.}",
+      "options": [
+        "17",
+        "7",
+        "20",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 80. Mean = 80 ÷ 5 = 16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Heights of 6 students in cm: 152, 147, 160, 155, 149, 158. Find the range. Type the number only.",
+      "latex": "\\text{Heights of 6 students in cm:}\\\\ 152, 147, 160, 155, 149, 158\\\\ \\text{Find the range. Type the number only.}",
+      "acceptedAnswers": [
+        "13",
+        "13cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = 160 − 147 = 13 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true for 3, 4, 4, 5, 9?",
+      "latex": "\\text{Which statement is true for}\\\\ 3, 4, 4, 5, 9\\text{?}",
+      "options": [
+        "\\text{The median is 5}",
+        "\\text{The mean is 5}",
+        "\\text{The mode is 5}",
+        "\\text{The range is 5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean = 25 ÷ 5 = 5. The median and mode are 4, and the range is 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Long jumps in metres: 1.4, 2.2, 1.6, 3.0. Find the median jump.",
+      "latex": "\\text{Long jumps in metres:}\\\\ 1.4, 2.2, 1.6, 3.0\\\\ \\text{Find the median jump.}",
+      "options": [
+        "1.9\\text{ m}",
+        "3.8\\text{ m}",
+        "2.05\\text{ m}",
+        "1.6\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In order: 1.4, 1.6, 2.2, 3.0. Median = (1.6 + 2.2) ÷ 2 = 1.9 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Prices of 5 snacks: 2.50, 3, 4.50, 3 and 2 dollars. Find the mean price. Type the number of dollars only.",
+      "latex": "\\text{Prices of 5 snacks: }\\$2.50, \\$3, \\$4.50,\\\\ \\$3\\text{ and }\\$2\\text{. Find the mean price.}\\\\ \\text{Type the number of dollars only.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 15 dollars. Mean = 15 ÷ 5 = 3 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Favourite sports of 7 students: footy, netball, soccer, footy, cricket, netball, footy. What is the mode?",
+      "latex": "\\text{Favourite sports of 7 students: footy,}\\\\ \\text{netball, soccer, footy, cricket,}\\\\ \\text{netball, footy. What is the mode?}",
+      "options": [
+        "\\text{Netball}",
+        "\\text{Soccer}",
+        "\\text{Footy}",
+        "\\text{No mode}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Footy appears three times, more than any other sport. The mode works for words, not just numbers.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which data set has a range of 6?",
+      "latex": "\\text{Which data set has a range of 6?}",
+      "options": [
+        "1, 6, 8",
+        "3, 4, 9",
+        "4, 6, 8",
+        "2, 3, 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "For 3, 4, 9 the range is 9 − 3 = 6. A 6 in the list does not make the range 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the median of these numbers: 21, 25, 18, 30, 24, 27. Type a decimal.",
+      "latex": "\\text{Find the median of these numbers.}\\\\ 21, 25, 18, 30, 24, 27\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "24.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 18, 21, 24, 25, 27, 30. Median = (24 + 25) ÷ 2 = 24.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points scored in 8 basketball quarters: 5, 7, 6, 8, 4, 9, 9, 0. Find the mean.",
+      "latex": "\\text{Points scored in 8 basketball quarters:}\\\\ 5, 7, 6, 8, 4, 9, 9, 0\\\\ \\text{Find the mean.}",
+      "options": [
+        "48",
+        "6.5",
+        "9",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 48 points. Mean = 48 ÷ 8 = 6 points.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Wave heights at Cottesloe over 5 days, in metres: 0.5, 1.8, 1.0, 0.9, 1.8. Find the mean wave height.",
+      "latex": "\\text{Wave heights at Cottesloe over 5 days,}\\\\ \\text{in metres: }0.5, 1.8, 1.0, 0.9, 1.8\\\\ \\text{Find the mean wave height.}",
+      "options": [
+        "1\\text{ m}",
+        "1.2\\text{ m}",
+        "1.8\\text{ m}",
+        "1.5\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total = 6.0 m. Mean = 6.0 ÷ 5 = 1.2 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "For the data 2, 3, 5, 6, 14, how much bigger is the mean than the median? Type a whole number.",
+      "latex": "\\text{For the data }2, 3, 5, 6, 14\\text{, how much}\\\\ \\text{bigger is the mean than the median?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Mean = 30 ÷ 5 = 6. Median = 5. Difference = 6 − 5 = 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ari scored 12, 15, 9, 14 goals. Bo scored 11, 13, 13, 15. Who has the higher mean, and by how much?",
+      "latex": "\\text{Ari scored 12, 15, 9, 14 goals. Bo}\\\\ \\text{scored 11, 13, 13, 15. Who has the}\\\\ \\text{higher mean, and by how much?}",
+      "options": [
+        "\\text{Ari, by 0.5}",
+        "\\text{Bo, by 2}",
+        "\\text{Same mean}",
+        "\\text{Bo, by 0.5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ari: 50 ÷ 4 = 12.5. Bo: 52 ÷ 4 = 13. Bo's mean is higher by 0.5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the median of these 10 numbers: 4, 9, 2, 7, 7, 3, 8, 5, 10, 6.",
+      "latex": "\\text{Find the median of these 10 numbers.}\\\\ 4, 9, 2, 7, 7, 3, 8, 5, 10, 6",
+      "options": [
+        "6.5",
+        "5",
+        "7",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "In order: 2, 3, 4, 5, 6, 7, 7, 8, 9, 10. Median = (6 + 7) ÷ 2 = 6.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Pies sold at the canteen over 8 days: 24, 30, 18, 27, 33, 21, 25, 22. Find the mean. Type a whole number.",
+      "latex": "\\text{Pies sold at the canteen over 8 days:}\\\\ 24, 30, 18, 27, 33, 21, 25, 22\\\\ \\text{Find the mean. Type a whole number.}",
+      "acceptedAnswers": [
+        "25",
+        "25pies"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 200 pies. Mean = 200 ÷ 8 = 25 pies.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "For 6, 8, 8, 10, 13, which measure has the largest value?",
+      "latex": "\\text{For }6, 8, 8, 10, 13\\text{, which measure}\\\\ \\text{has the largest value?}",
+      "options": [
+        "\\text{Median}",
+        "\\text{Mode}",
+        "\\text{Mean}",
+        "\\text{Range}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mean = 45 ÷ 5 = 9. Median = 8, mode = 8, range = 7. The mean is largest.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jai's mini golf scores in 6 rounds: 34, 41, 38, 36, 41, 35. Find the median score.",
+      "latex": "\\text{Jai's mini golf scores in 6 rounds:}\\\\ 34, 41, 38, 36, 41, 35\\\\ \\text{Find the median score.}",
+      "options": [
+        "37.5",
+        "41",
+        "37",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "In order: 34, 35, 36, 38, 41, 41. Median = (36 + 38) ÷ 2 = 37.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Times for a 100 m sprint in seconds: 12.4, 11.8, 13.1, 12.0, 12.9. Find the range. Type a decimal.",
+      "latex": "\\text{Times for a 100 m sprint in seconds:}\\\\ 12.4, 11.8, 13.1, 12.0, 12.9\\\\ \\text{Find the range. Type a decimal.}",
+      "acceptedAnswers": [
+        "1.3",
+        "1.3s",
+        "1.3seconds"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = 13.1 − 11.8 = 1.3 seconds.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which data set has a mean of 5?",
+      "latex": "\\text{Which data set has a mean of 5?}",
+      "options": [
+        "3, 5, 7, 5",
+        "5, 5, 6, 8",
+        "1, 5, 10",
+        "5, 6, 7, 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 + 5 + 7 + 5 = 20, and 20 ÷ 4 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "11 values are written in order. Which value is the median?",
+      "latex": "\\text{11 values are written in order.}\\\\ \\text{Which value is the median?}",
+      "options": [
+        "\\text{The 5.5th value}",
+        "\\text{The 5th value}",
+        "\\text{Average of 5th and 6th}",
+        "\\text{The 6th value}"
+      ],
+      "correctIndex": 3,
+      "explanation": "With 11 values there are 5 on each side of the middle, so the median is the 6th value.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Daily top temperatures in Albany, in degrees Celsius: 17, 20, 15, 22, 19, 18. Find the mean. Type a decimal.",
+      "latex": "\\text{Daily top temperatures in Albany, in}\\\\ \\text{degrees Celsius: }17, 20, 15, 22, 19, 18\\\\ \\text{Find the mean. Type a decimal.}",
+      "acceptedAnswers": [
+        "18.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 111. Mean = 111 ÷ 6 = 18.5 °C.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the mode of these numbers: 6, 9, 6, 2, 9, 4, 2, 6, 9.",
+      "latex": "\\text{Find the mode of these numbers.}\\\\ 6, 9, 6, 2, 9, 4, 2, 6, 9",
+      "options": [
+        "6",
+        "6\\text{ and }9",
+        "7.5",
+        "2, 6\\text{ and }9"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 and 9 each appear three times, and 2 only twice. So there are two modes: 6 and 9.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai's mean score in 5 cricket innings is 20 runs. How many runs did Kai score altogether?",
+      "latex": "\\text{Kai's mean score in 5 cricket innings}\\\\ \\text{is 20 runs. How many runs did Kai}\\\\ \\text{score altogether?}",
+      "options": [
+        "100\\text{ runs}",
+        "25\\text{ runs}",
+        "4\\text{ runs}",
+        "15\\text{ runs}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = mean × number of innings = 20 × 5 = 100 runs.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the median of these 8 numbers: 45, 52, 38, 60, 41, 55, 49, 47. Type a whole number.",
+      "latex": "\\text{Find the median of these 8 numbers.}\\\\ 45, 52, 38, 60, 41, 55, 49, 47\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 38, 41, 45, 47, 49, 52, 55, 60. Median = (47 + 49) ÷ 2 = 48.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Prices of 5 drinks: 4.50, 3.20, 6.10, 5 and 2.80 dollars. Find the range of the prices.",
+      "latex": "\\text{Prices of 5 drinks: }\\$4.50, \\$3.20,\\\\ \\$6.10, \\$5\\text{ and }\\$2.80\\text{.}\\\\ \\text{Find the range of the prices.}",
+      "options": [
+        "\\$6.10",
+        "\\$8.90",
+        "\\$3.30",
+        "\\$1.70"
+      ],
+      "correctIndex": 2,
+      "explanation": "Range = 6.10 − 2.80 = 3.30 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about 2, 4, 4, 6, 9 is false?",
+      "latex": "\\text{Which statement about}\\\\ 2, 4, 4, 6, 9\\text{ is FALSE?}",
+      "options": [
+        "\\text{Median} = \\text{mode}",
+        "\\text{The mean is 4}",
+        "\\text{Mean} > \\text{median}",
+        "\\text{The range is 7}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean = 25 ÷ 5 = 5, not 4. The median and mode are both 4, and the range is 9 − 2 = 7.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the mean of these 10 numbers: 3, 7, 5, 8, 6, 4, 9, 5, 7, 6. Type a whole number.",
+      "latex": "\\text{Find the mean of these 10 numbers.}\\\\ 3, 7, 5, 8, 6, 4, 9, 5, 7, 6\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 60. Mean = 60 ÷ 10 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Six students spent 2, 8, 5, 8, 9 and 4 dollars at the sausage sizzle. Find the mean amount spent.",
+      "latex": "\\text{Six students spent }\\$2, \\$8, \\$5, \\$8,\\\\ \\$9\\text{ and }\\$4\\text{ at the sausage sizzle.}\\\\ \\text{Find the mean amount spent.}",
+      "options": [
+        "\\$6.50",
+        "\\$8",
+        "\\$7.20",
+        "\\$6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 36 dollars. Mean = 36 ÷ 6 = 6 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 4 numbers is 6. Three of them are 5, 7 and 4. Find the fourth number.",
+      "latex": "\\text{The mean of 4 numbers is 6. Three of}\\\\ \\text{them are 5, 7 and 4. Find the fourth.}",
+      "options": [
+        "6",
+        "8",
+        "16",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total = 6 × 4 = 24. The three add to 16, so the fourth is 24 − 16 = 8.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Quiz scores: score 1 has frequency 2, score 2 has frequency 3, score 3 has frequency 5. What is the mode? Type a whole number.",
+      "latex": "\\text{Scores in a quiz:}\\\\ \\begin{array}{c|ccc} \\text{Score} & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 \\end{array}\\\\ \\text{What is the mode? Type a whole number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Score 3 has the highest frequency (5), so the mode is 3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A class records each student's favourite colour. Which measure suits these data best?",
+      "latex": "\\text{A class records each student's}\\\\ \\text{favourite colour. Which measure suits}\\\\ \\text{these data best?}",
+      "options": [
+        "\\text{Mean: uses every value}",
+        "\\text{Median: the middle one}",
+        "\\text{Range: shows the spread}",
+        "\\text{Mode: data are words}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Colours are categories, not numbers. You can't add or order them, but you can find the most common.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 4, 6 and 8 is 6. Another 6 is added to the list. What happens to the mean?",
+      "latex": "\\text{The mean of 4, 6 and 8 is 6. Another}\\\\ \\text{6 is added to the list. What happens}\\\\ \\text{to the mean?}",
+      "options": [
+        "\\text{It stays the same}",
+        "\\text{It goes up}",
+        "\\text{It goes down}",
+        "\\text{It doubles}"
+      ],
+      "correctIndex": 0,
+      "explanation": "New total = 24 and there are 4 numbers. 24 ÷ 4 = 6, so the mean stays 6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 5 numbers is 10. Four of them are 8, 12, 7 and 11. Find the fifth number. Type a whole number.",
+      "latex": "\\text{The mean of 5 numbers is 10. Four of}\\\\ \\text{them are 8, 12, 7 and 11.}\\\\ \\text{Find the fifth number.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 10 × 5 = 50. The four add to 38, so the fifth is 50 − 38 = 12.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pets owned by students: 0 pets has frequency 3, 1 pet has frequency 6, 3 pets has frequency 2. Find the range of the number of pets.",
+      "latex": "\\text{Pets owned by students:}\\\\ \\begin{array}{c|ccc} \\text{Pets} & 0 & 1 & 3\\\\ \\hline \\text{Frequency} & 3 & 6 & 2 \\end{array}\\\\ \\text{Find the range of the number of pets.}",
+      "options": [
+        "4",
+        "11",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The range uses the data values, not the frequencies: 3 − 0 = 3 pets.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "For 5, 6, 7, 8, 44 the mean is 14. The 44 is removed. Find the new mean.",
+      "latex": "\\text{For 5, 6, 7, 8, 44 the mean is 14.}\\\\ \\text{The 44 is removed. Find the new mean.}",
+      "options": [
+        "14",
+        "7",
+        "6.5",
+        "5.2"
+      ],
+      "correctIndex": 2,
+      "explanation": "New total = 26 and there are 4 numbers left. 26 ÷ 4 = 6.5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 6 numbers is 4.5. What is their total? Type a whole number.",
+      "latex": "\\text{The mean of 6 numbers is 4.5.}\\\\ \\text{What is their total?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = mean × count = 4.5 × 6 = 27.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five house prices, in thousands of dollars: 520, 540, 560, 580, 2900. Which measure shows a typical price?",
+      "latex": "\\text{Five house prices, in thousands of}\\\\ \\text{dollars: 520, 540, 560, 580, 2900.}\\\\ \\text{Which measure shows a typical price?}",
+      "options": [
+        "\\text{Median: 2900 is an outlier}",
+        "\\text{Mean: it uses all prices}",
+        "\\text{Mode: most common price}",
+        "\\text{Range: shows the spread}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 2900 drags the mean up to 1020. The median, 560, is a better typical price.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 3, 5, 7, 9, 11 the 11 is changed to 21. What happens to the median?",
+      "latex": "\\text{In 3, 5, 7, 9, 11 the 11 is changed to}\\\\ \\text{21. What happens to the median?}",
+      "options": [
+        "\\text{It goes up by 10}",
+        "\\text{It goes up by 2}",
+        "\\text{It goes down}",
+        "\\text{It stays the same}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The middle value is still 7, so the median doesn't change. (The mean goes up by 2.)",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Goals per game: 2 goals has frequency 3, 3 goals has frequency 1, 4 goals has frequency 3. Find the median. Type a whole number.",
+      "latex": "\\text{Goals scored per game:}\\\\ \\begin{array}{c|ccc} \\text{Goals} & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 3 & 1 & 3 \\end{array}\\\\ \\text{Find the median. Type a whole number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 7 values in order are 2, 2, 2, 3, 4, 4, 4. The middle (4th) value is 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 2, 4, 6, 8 is 5. Each number is increased by 3. Find the new mean.",
+      "latex": "\\text{The mean of 2, 4, 6, 8 is 5. Each number}\\\\ \\text{is increased by 3. Find the new mean.}",
+      "options": [
+        "5",
+        "8",
+        "5.75",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every value goes up by 3, so the mean goes up by 3: 5 + 3 = 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 100 is added to the data 4, 5, 6, 6. Which measure stays the same?",
+      "latex": "\\text{A 100 is added to the data 4, 5, 6, 6.}\\\\ \\text{Which measure stays the same?}",
+      "options": [
+        "\\text{Mode}",
+        "\\text{Mean}",
+        "\\text{Median}",
+        "\\text{Range}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The mode is still 6. The mean, the median (5.5 to 6) and the range all change.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 4, 7 and a missing number is 6. What is the missing number? Type a whole number.",
+      "latex": "\\text{The mean of }4, 7\\text{ and }\\square\\text{ is 6.}\\\\ \\text{What number goes in the box?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 6 × 3 = 18. 18 − 4 − 7 = 7.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Value 2 has frequency 3 and value 6 has frequency 1. Find the mean.",
+      "latex": "\\text{A table of data:}\\\\ \\begin{array}{c|cc} \\text{Value} & 2 & 6\\\\ \\hline \\text{Frequency} & 3 & 1 \\end{array}\\\\ \\text{Find the mean.}",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "The data are 2, 2, 2, 6. Total = 12, and 12 ÷ 4 = 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A data set has a range of 15. The smallest value is 8. Find the largest value.",
+      "latex": "\\text{A data set has a range of 15. The}\\\\ \\text{smallest value is 8. Find the largest.}",
+      "options": [
+        "7",
+        "23",
+        "15",
+        "11.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Range = largest − smallest, so largest = 8 + 15 = 23.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mmm7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four numbers in order: 3, 5, a missing number, 12. The median is 6. What is the missing number? Type a whole number.",
+      "latex": "\\text{Four numbers in order: }3, 5, \\square, 12\\\\ \\text{The median is 6. What number goes}\\\\ \\text{in the box? Type a whole number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(5 + box) ÷ 2 = 6, so 5 + box = 12 and the box is 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 6 numbers is 5. The number 12 is added. Find the new mean.",
+      "latex": "\\text{The mean of 6 numbers is 5. The number}\\\\ \\text{12 is added. Find the new mean.}",
+      "options": [
+        "8.5",
+        "7",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Old total = 30. New total = 42 with 7 numbers. 42 ÷ 7 = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "mmm7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 6 test scores is 15. Five of them are 12, 18, 14, 16 and 13. Find the sixth score.",
+      "latex": "\\text{The mean of 6 test scores is 15. Five}\\\\ \\text{of them are 12, 18, 14, 16 and 13.}\\\\ \\text{Find the sixth score.}",
+      "options": [
+        "15",
+        "17",
+        "73",
+        "14.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total = 15 × 6 = 90. The five add to 73, so the sixth is 90 − 73 = 17.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Siblings of 10 students: 0 siblings frequency 4, 1 sibling frequency 1, 2 siblings frequency 5. Find the median. Type a decimal.",
+      "latex": "\\text{Siblings of 10 students:}\\\\ \\begin{array}{c|ccc} \\text{Siblings} & 0 & 1 & 2\\\\ \\hline \\text{Frequency} & 4 & 1 & 5 \\end{array}\\\\ \\text{Find the median. Type a decimal.}",
+      "acceptedAnswers": [
+        "1.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 0, 0, 0, 0, 1, 2, 2, 2, 2, 2. The 5th and 6th values are 1 and 2, so the median is 1.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shoe shop wants to know which size to order the most of. Which measure should it use?",
+      "latex": "\\text{A shoe shop wants to know which size}\\\\ \\text{to order the most of. Which measure}\\\\ \\text{should it use?}",
+      "options": [
+        "\\text{Mean: average size}",
+        "\\text{Median: middle size}",
+        "\\text{Range: spread of sizes}",
+        "\\text{Mode: best-selling size}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The shop needs the size that sells most often, which is the mode. A mean like 8.3 isn't a real size.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In the data 12, 15, 15, 18, 20 the 20 should be 30. Which measures change when it is fixed?",
+      "latex": "\\text{In the data 12, 15, 15, 18, 20 the 20}\\\\ \\text{should be 30. Which measures change}\\\\ \\text{when it is fixed?}",
+      "options": [
+        "\\text{Mean and range}",
+        "\\text{Mean only}",
+        "\\text{Median and mode}",
+        "\\text{All four}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The middle value (15) and the most common (15) stay the same. The total and the largest value change.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 5 numbers is 7.2. Four of them are 6, 8, 5 and 9. Find the fifth number. Type a whole number.",
+      "latex": "\\text{The mean of 5 numbers is 7.2. Four of}\\\\ \\text{them are 6, 8, 5 and 9.}\\\\ \\text{Find the fifth number.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 7.2 × 5 = 36. The four add to 28, so the fifth is 36 − 28 = 8.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals in 10 games: 1 goal frequency 3, 2 goals frequency 5, 4 goals frequency 2. Find the mean number of goals.",
+      "latex": "\\text{Goals scored in 10 games:}\\\\ \\begin{array}{c|ccc} \\text{Goals} & 1 & 2 & 4\\\\ \\hline \\text{Frequency} & 3 & 5 & 2 \\end{array}\\\\ \\text{Find the mean number of goals.}",
+      "options": [
+        "2",
+        "21",
+        "2.1",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total goals = 1×3 + 2×5 + 4×2 = 21. Mean = 21 ÷ 10 = 2.1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 2, 8, 9, 10, 11 is 8. The 2 is removed. By how much does the mean go up?",
+      "latex": "\\text{The mean of 2, 8, 9, 10, 11 is 8. The 2}\\\\ \\text{is removed. By how much does the}\\\\ \\text{mean go up?}",
+      "options": [
+        "9.5",
+        "2",
+        "1.5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "New mean = 38 ÷ 4 = 9.5. It goes up by 9.5 − 8 = 1.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4 students have a mean mark of 10. 6 other students have a mean of 15. Find the mean of all 10 students. Type a whole number.",
+      "latex": "\\text{4 students have a mean mark of 10.}\\\\ \\text{6 other students have a mean of 15.}\\\\ \\text{Find the mean of all 10 students.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Totals: 4 × 10 = 40 and 6 × 15 = 90. Mean = 130 ÷ 10 = 13.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coach wants to know how consistent a bowler's scores are. Which measure helps most?",
+      "latex": "\\text{A coach wants to know how consistent}\\\\ \\text{a bowler's scores are. Which measure}\\\\ \\text{helps most?}",
+      "options": [
+        "\\text{Range: shows the spread}",
+        "\\text{Mean: the typical score}",
+        "\\text{Mode: most common score}",
+        "\\text{Median: the middle score}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Consistency is about how spread out the scores are. A small range means consistent scores.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data 3, 5, 10 have a range of 7. Every value is doubled. Find the new range.",
+      "latex": "\\text{The data 3, 5, 10 have a range of 7.}\\\\ \\text{Every value is doubled. Find the}\\\\ \\text{new range.}",
+      "options": [
+        "7",
+        "17",
+        "20",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "New data: 6, 10, 20. Range = 20 − 6 = 14, which is double 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 6 numbers is 8. Five of them are 5, 9, 10, 6 and 11. Find the sixth number. Type a whole number.",
+      "latex": "\\text{The mean of 6 numbers is 8. Five of}\\\\ \\text{them are 5, 9, 10, 6 and 11.}\\\\ \\text{Find the sixth number.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 8 × 6 = 48. The five add to 41, so the sixth is 48 − 41 = 7.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Spelling test scores: 5 frequency 4, 6 frequency 7, 7 frequency 2. What is the mode score?",
+      "latex": "\\text{Scores in a spelling test:}\\\\ \\begin{array}{c|ccc} \\text{Score} & 5 & 6 & 7\\\\ \\hline \\text{Frequency} & 4 & 7 & 2 \\end{array}\\\\ \\text{What is the mode score?}",
+      "options": [
+        "7",
+        "6",
+        "13",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Score 6 has the highest frequency (7), so the mode is 6. The 7 is how many, not the score.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five friends put their money together and share it equally. Which measure gives each person's share?",
+      "latex": "\\text{Five friends put their money together}\\\\ \\text{and share it equally. Which measure}\\\\ \\text{gives each person's share?}",
+      "options": [
+        "\\text{Mean}",
+        "\\text{Median}",
+        "\\text{Mode}",
+        "\\text{Range}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sharing a total equally is exactly what the mean does: total ÷ number of people.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "mmm7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The data 4, 7, 9, 12 have a median of 8. A 10 is added. Find the new median. Type a whole number.",
+      "latex": "\\text{The data 4, 7, 9, 12 have a median of 8.}\\\\ \\text{A 10 is added. Find the new median.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "New list in order: 4, 7, 9, 10, 12. The middle value is 9.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 5 numbers is 12. A 20 is removed. Find the mean of the rest.",
+      "latex": "\\text{The mean of 5 numbers is 12. A 20 is}\\\\ \\text{removed. Find the mean of the rest.}",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 60. Without the 20 it is 40, shared by 4 numbers: 40 ÷ 4 = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which data set has a mean of 6 and a median of 5?",
+      "latex": "\\text{Which data set has a mean of 6 and}\\\\ \\text{a median of 5?}",
+      "options": [
+        "4, 6, 8",
+        "3, 5, 10",
+        "2, 5, 8",
+        "5, 6, 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "3, 5, 10: the middle value is 5, and 18 ÷ 3 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The range of 4 numbers is 9. Three are 5, 8 and 11. The fourth is the smallest. Find it. Type a whole number.",
+      "latex": "\\text{The range of 4 numbers is 9. Three}\\\\ \\text{are 5, 8 and 11. The fourth is the}\\\\ \\text{smallest. Find it.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Largest is 11, so smallest = 11 − 9 = 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mmm7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "For 10, 12, 13, 15, 50, how much bigger is the mean than the median?",
+      "latex": "\\text{For 10, 12, 13, 15, 50, how much bigger}\\\\ \\text{is the mean than the median?}",
+      "options": [
+        "37",
+        "40",
+        "20",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mean = 100 ÷ 5 = 20. Median = 13. 20 − 13 = 7. The outlier 50 pulls the mean up.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 5 numbers is 6. A sixth number is added and the mean becomes 7. Find the sixth number.",
+      "latex": "\\text{The mean of 5 numbers is 6. A sixth}\\\\ \\text{number is added and the mean becomes}\\\\ \\text{7. Find the sixth number.}",
+      "options": [
+        "7",
+        "12",
+        "1",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Old total = 5 × 6 = 30. New total = 6 × 7 = 42. Sixth number = 42 − 30 = 12.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cars owned by 20 families: 1 car frequency 5, 2 cars frequency 8, 3 cars frequency 7. Find the mean. Type a decimal.",
+      "latex": "\\text{Cars owned by 20 families:}\\\\ \\begin{array}{c|ccc} \\text{Cars} & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 5 & 8 & 7 \\end{array}\\\\ \\text{Find the mean. Type a decimal.}",
+      "acceptedAnswers": [
+        "2.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total cars = 5 + 16 + 21 = 42. Mean = 42 ÷ 20 = 2.1.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mmm7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Minutes taken to get to school: 8, 10, 11, 12, 13, 60. Which measure shows a typical time?",
+      "latex": "\\text{Minutes taken to get to school:}\\\\ 8, 10, 11, 12, 13, 60\\\\ \\text{Which measure shows a typical time?}",
+      "options": [
+        "\\text{Mean: it uses all six}",
+        "\\text{Mode: most common time}",
+        "\\text{Range: it is 52}",
+        "\\text{Median: 60 is an outlier}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 60 pulls the mean up to 19, more than 5 students take. The median, 11.5, is typical. There is no mode.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mmm7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One of 5 numbers is changed and the mean goes up by 2. By how much did that number go up?",
+      "latex": "\\text{One of 5 numbers is changed and the}\\\\ \\text{mean goes up by 2. By how much did}\\\\ \\text{that number go up?}",
+      "options": [
+        "10",
+        "2",
+        "0.4",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "The mean goes up by 2 for 5 numbers, so the total goes up by 2 × 5 = 10.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 4 numbers is 10. Two are 6 and 8. The other two are equal. Find one of them. Type a whole number.",
+      "latex": "\\text{The mean of 4 numbers is 10. Two are}\\\\ \\text{6 and 8. The other two are equal.}\\\\ \\text{Find one of them.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 40. 40 − 6 − 8 = 26 for the two equal numbers, so each is 26 ÷ 2 = 13.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mmm7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points in 12 rounds: 1 point frequency 5, 2 points frequency 1, 5 points frequency 6. Find the median.",
+      "latex": "\\text{Points in 12 rounds of a game:}\\\\ \\begin{array}{c|ccc} \\text{Points} & 1 & 2 & 5\\\\ \\hline \\text{Frequency} & 5 & 1 & 6 \\end{array}\\\\ \\text{Find the median.}",
+      "options": [
+        "5",
+        "2",
+        "3.5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "In order, the 6th value is 2 and the 7th is 5. Median = (2 + 5) ÷ 2 = 3.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mmm7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 41 is added to 4, 6, 6, 8, 11. Which measure goes up the most?",
+      "latex": "\\text{A 41 is added to 4, 6, 6, 8, 11.}\\\\ \\text{Which measure goes up the most?}",
+      "options": [
+        "\\text{Mean}",
+        "\\text{Median}",
+        "\\text{Range}",
+        "\\text{Mode}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Range goes from 7 to 37 (up 30). Mean goes from 7 to 12.7, median from 6 to 7, and the mode stays 6.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mmm7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "12 students in 7A have a mean of 70. 8 students in 7B have a mean of 80. Find the mean of all 20 students. Type a whole number.",
+      "latex": "\\text{12 students in 7A have a mean of 70.}\\\\ \\text{8 students in 7B have a mean of 80.}\\\\ \\text{Find the mean of all 20 students.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "74"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Totals: 12 × 70 = 840 and 8 × 80 = 640. Mean = 1480 ÷ 20 = 74.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "mmm7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five café staff earn 900 dollars a week. The owner earns 4000 dollars. Which measure makes the pay look highest?",
+      "latex": "\\text{Five café staff earn \\$900 a week. The}\\\\ \\text{owner earns \\$4000. Which measure makes}\\\\ \\text{the pay look highest?}",
+      "options": [
+        "\\text{Mean: 4000 pulls it up}",
+        "\\text{Median: the middle wage}",
+        "\\text{Mode: most common wage}",
+        "\\text{None: they are equal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mean = 8500 ÷ 6 ≈ 1417 dollars. The median and mode are both 900.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mmm7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which set has mode 4, median 5 and mean 6?",
+      "latex": "\\text{Which set has mode 4, median 5}\\\\ \\text{and mean 6?}",
+      "options": [
+        "4, 4, 5, 6, 6",
+        "4, 4, 6, 7, 9",
+        "3, 4, 5, 8, 10",
+        "4, 4, 5, 8, 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 appears twice, the middle value is 5, and 30 ÷ 5 = 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mmm7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 6 numbers is 10. One is removed and the mean of the rest is 11. Which number was removed? Type a whole number.",
+      "latex": "\\text{The mean of 6 numbers is 10. One is}\\\\ \\text{removed and the mean of the rest is 11.}\\\\ \\text{Which number was removed?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Old total = 60. New total = 5 × 11 = 55. Removed number = 60 − 55 = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mmm7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Scores 1, 2 and 3 have frequencies 4, a missing number, and 2. The only mode is 2. Find the smallest number that can be the missing frequency.",
+      "latex": "\\begin{array}{c|ccc} \\text{Score} & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 4 & \\square & 2 \\end{array}\\\\ \\text{The only mode is 2. Find the smallest}\\\\ \\text{number that can go in the box.}",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Score 2 must appear more often than score 1 (4 times), so it needs at least 5.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "mmm7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In the data 3, 6, 8, 10, 13 the 6 is changed to 12. Find the new median.",
+      "latex": "\\text{In the data 3, 6, 8, 10, 13 the 6 is}\\\\ \\text{changed to 12. Find the new median.}",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "9.2"
+      ],
+      "correctIndex": 0,
+      "explanation": "New list in order: 3, 8, 10, 12, 13. The middle value is 10.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The data are 4, 6, 8 and x. x is the largest value, and the mean equals the median. Find x. Type a whole number.",
+      "latex": "\\text{The data are 4, 6, 8 and }x\\text{.}\\\\ x\\text{ is the largest value, and the mean}\\\\ \\text{equals the median. Find }x\\text{.}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "With x largest, the median is (6 + 8) ÷ 2 = 7. So the total is 4 × 7 = 28, and x = 28 − 18 = 10.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "mmm7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two archers have the same mean score. Archer A has a range of 4. Archer B has a range of 15. Who is more consistent?",
+      "latex": "\\text{Two archers have the same mean score.}\\\\ \\text{Archer A has a range of 4 and Archer B}\\\\ \\text{a range of 15. Who is more consistent?}",
+      "options": [
+        "\\text{B: bigger range}",
+        "\\text{Same: equal means}",
+        "\\text{A: smaller range}",
+        "\\text{Can't tell at all}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A smaller range means the scores are closer together, so Archer A is more consistent.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "mmm7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 7 numbers is 12. The number 4 is added. Find the new mean.",
+      "latex": "\\text{The mean of 7 numbers is 12. The number}\\\\ \\text{4 is added. Find the new mean.}",
+      "options": [
+        "8",
+        "11",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Old total = 84. New total = 88 with 8 numbers. 88 ÷ 8 = 11.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "mmm7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "From 5, 8, 9, 12, 15 one number is removed. The mean of the other four is 10. Which number was removed? Type a whole number.",
+      "latex": "\\text{From 5, 8, 9, 12, 15 one number is}\\\\ \\text{removed. The mean of the other four is}\\\\ \\text{10. Which number was removed?}\\\\ \\text{Type a whole number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 49. Four numbers with mean 10 add to 40, so 49 − 40 = 9 was removed.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "mmm7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each score in 3, 5, 5, 8, 11 goes up by 4. Which measure stays the same?",
+      "latex": "\\text{Each score in 3, 5, 5, 8, 11 goes}\\\\ \\text{up by 4. Which measure stays the same?}",
+      "options": [
+        "\\text{Mean}",
+        "\\text{Median}",
+        "\\text{Mode}",
+        "\\text{Range}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Every score moves up by 4, so the mean, median and mode all go up by 4. The gap from smallest to largest stays 8.",
+      "estimatedSeconds": 75
+    }
+  ]
+}
