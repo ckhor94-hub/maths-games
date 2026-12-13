@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8"><title>KaTeX table fit check (beta diagnostic)</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<style>body{font-family:sans-serif;background:#222;color:#eee}.box{width:600px;font-size:20px;font-weight:bold;overflow-x:auto;overflow-y:hidden;border:1px solid #888;margin:6px 0}.box .katex-display{margin:.15em 0}pre{font-size:13px;white-space:pre-wrap}</style></head><body>
+<style>body{font-family:sans-serif;background:#222;color:#eee}.box{width:600px;font-size:20px;font-weight:bold;letter-spacing:.025em;overflow-x:auto;overflow-y:hidden;border:1px solid #888;margin:6px 0}.box .katex-display{margin:.15em 0}pre{font-size:13px;white-space:pre-wrap}</style></head><body>
 <h3>Diagnostic</h3><div id="out"></div>
 <script>
 const V={
@@ -18,6 +18,6 @@ for(const [k,s] of Object.entries(V)){const d=document.createElement('div');d.cl
  try{katex.render(s,d,{displayMode:true,throwOnError:false,strict:'ignore'})}catch(e){rep+=k+' ERR '+e.message+'\n';continue}
  const r=d.getBoundingClientRect();const kd=d.querySelector('.katex-html');const kr=kd?kd.getBoundingClientRect():r;
  let wide=[];d.querySelectorAll('*').forEach(el=>{const b=el.getBoundingClientRect();if(b.right>r.right+1||b.left<r.left-1||b.width>r.width)wide.push(el.className+' w='+Math.round(b.width)+' L='+Math.round(b.left-r.left)+' R='+Math.round(b.right-r.left))});
- rep+=`${k}: scrollW=${d.scrollWidth} clientW=${d.clientWidth} scrollH=${d.scrollHeight} clientH=${d.clientHeight} katexHtmlW=${Math.round(kr.width)} tooWide(${wide.length}): ${wide.slice(0,6).join(' | ')}\n`;}
+ const bw=Math.max(...[...d.querySelectorAll('.katex-html>.base')].map(b=>Math.round(b.getBoundingClientRect().width)));rep+=`${k}: baseMaxW=${bw} scrollW=${d.scrollWidth} clientW=${d.clientWidth} scrollH=${d.scrollHeight} clientH=${d.clientHeight} katexHtmlW=${Math.round(kr.width)} tooWide(${wide.length}): ${wide.slice(0,6).join(' | ')}\n`;}
 const p=document.createElement('pre');p.id='report';p.textContent=rep;document.body.prepend(p);
 </script></body></html>
