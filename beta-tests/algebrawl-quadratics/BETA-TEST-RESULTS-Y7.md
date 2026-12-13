@@ -76,3 +76,42 @@ Beta Continue reads a save scoped to the topic slug and normalised General or
 Extension level. Shared legacy saves lack the metadata needed to assign
 them to a custom topic. The no-topic game retains its existing save.
 The Year 7 question banks and answer keys were left untouched.
+
+---
+
+# Batch 2 (2026-12-13 AWST)
+
+7 more topics tested: General + Extension, all 3 bosses, a few questions per boss minimum. 210 questions checked. Average score 8.4/10.
+
+## Scores (out of 10, General / Extension)
+
+| Topic | General | Extension |
+|---|---|---|
+| Decimals, Rounding and Estimation | 9 | 8 |
+| Order of Operations | 9 | 9 |
+| Ratios | 6 | 9 |
+| Index Notation | 9 | 8 |
+| Prime Factorisation | 9 | 8 |
+| Squares, Cubes and Roots | 9 | 8 |
+| Growing Patterns | 9 | 8 |
+
+## Clipping
+
+- No question or option clipping found in 210 questions at ~400px viewport width. (1280px and 700px still not verified — browser fixed-width.)
+- Near miss: Order of Operations, Extension — denominators tight against the panel edge; watch at other widths.
+- UI clipping (not questions): title screen / boss-select text clips. For Codex/Claude to fix with the shared-layout clipping fix.
+
+## Major issue
+
+- Ratios, General, Gauss: duplicate walkers/riders question with inverted answer key in one entry. Needs fixing before this topic goes live — Calvin to approve corrected question.
+
+## Beyond Year 7 flags (for Calvin to decide)
+
+- Index Notation, Extension: exponential content.
+- Prime Factorisation: divisor-count content.
+- Squares, Cubes and Roots: surd law content.
+- Growing Patterns: n² content.
+
+## Feedback
+
+- Feedback rules pass: correct shows "Correct!" plus a random boss line, no worked solution; wrong shows "Incorrect." plus a random boss line, no answer given away; same line never twice in a row.
