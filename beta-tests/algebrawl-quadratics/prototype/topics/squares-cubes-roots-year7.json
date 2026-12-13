@@ -946,8 +946,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A chessboard has 8 rows of 8 squares. How many squares are on 3 boards?",
-      "latex": "\\text{A chessboard has }8\\text{ rows of }8\\text{ squares.}\\\\ \\text{How many squares are on }3\\text{ boards?}",
+      "prompt": "A chessboard has 8 rows of 8 squares. How many small squares are on 3 boards?",
+      "latex": "\\text{A chessboard has }8\\text{ rows of }8\\text{ squares.}\\\\ \\text{How many small squares are on }3\\text{ boards?}",
       "acceptedAnswers": [
         "192"
       ],

@@ -115,3 +115,11 @@ The Year 7 question banks and answer keys were left untouched.
 ## Feedback
 
 - Feedback rules pass: correct shows "Correct!" plus a random boss line, no worked solution; wrong shows "Incorrect." plus a random boss line, no answer given away; same line never twice in a row.
+
+## Answer-key audit of batches 1–2 (13 Dec 2026, Calvin approved)
+
+All 14 topic files checked question by question (1,512 questions): prompt, options/accepted answers, correctIndex and explanation. **No wrong answer keys, no duplicate prompts, no duplicate options, exactly one correct option per MC question.**
+
+- Ratios "major issue" above is **not in the topic file**: the walkers/riders question (`rat7-g-gauss-06`, 12 walk, 9 ride) appears once, keyed 4:3, correct. The likely confusion is `rat7-g-fib-01` (class of 28, 12 girls, girls:boys) which uses the identical option set with the opposite correct answer 3:4. Both keys are correct for their own prompts. If it truly appeared twice in one Gauss fight with opposite marking, that is a game-pool/click issue, not a data error — retest in browser to confirm.
+- Small fixes applied in the same push: LaTeX now includes the list in idx7-e-gauss-16, idx7-e-newton-13, idx7-e-fib-04 and fdp7-g-fib-09; missing units added to distractors in mfr7-e-newton-06 (cups) and mfr7-e-newton-10 (m); sqr7-g-fib-18 now says "small squares".
+- Borderline, left for Calvin: eqn7-g-newton-03 / eqn7-e-gauss-15 "first step" distractors are also valid first steps (divide/multiply first); near-duplicate conversions in Algebraic Expressions General Gauss (3g asked three ways, n/4 twice); Growing Patterns Extension Gauss reuses triangular/square sequences; typed-answer variant leniency is inconsistent (some accept fraction+decimal, some only one form).

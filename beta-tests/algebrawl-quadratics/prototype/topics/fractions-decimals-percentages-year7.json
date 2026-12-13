@@ -795,7 +795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which pair is NOT equal: 0.6 and three fifths, 0.05 and 5%, one eighth and 0.18, 1.5 and 150%?",
-      "latex": "\\text{Which pair is NOT equal?}",
+      "latex": "\\text{Which pair is NOT equal:}\\\\ 0.6\\text{ and }\\dfrac{3}{5},\\ 0.05\\text{ and }5\\%,\\\\ \\dfrac{1}{8}\\text{ and }0.18,\\ 1.5\\text{ and }150\\%\\text{?}",
       "options": [
         "\\dfrac{1}{8}\\text{ and }0.18",
         "0.6\\text{ and }\\dfrac{3}{5}",

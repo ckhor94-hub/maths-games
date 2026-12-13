@@ -1225,7 +1225,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which list is in order from smallest to largest: 3², 2³, 2⁴?",
-      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest?}",
+      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest: }3^{2},\\ 2^{3},\\ 2^{4}\\text{?}",
       "options": [
         "2^{3},\\ 3^{2},\\ 2^{4}",
         "3^{2},\\ 2^{3},\\ 2^{4}",
@@ -1485,7 +1485,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these is the largest: 2⁷, 3⁵, 4³, 5³?",
-      "latex": "\\text{Which of these is the largest?}",
+      "latex": "\\text{Which of these is the largest:}\\\\ 2^{7},\\ 3^{5},\\ 4^{3},\\ 5^{3}\\text{?}",
       "options": [
         "2^{7}",
         "4^{3}",
@@ -1641,7 +1641,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these numbers is the greatest: 2¹⁰, 4⁴, 10³, 3⁶?",
-      "latex": "\\text{Which of these numbers is the greatest?}",
+      "latex": "\\text{Which of these numbers is the greatest:}\\\\ 2^{10},\\ 4^{4},\\ 10^{3},\\ 3^{6}\\text{?}",
       "options": [
         "4^{4}",
         "10^{3}",
