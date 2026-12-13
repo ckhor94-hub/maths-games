@@ -115,7 +115,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. One row: 1, 3, 2. What are the front view heights, left to right?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
       "options": [
         "2,\\ 3,\\ 1",
         "1,\\ 2,\\ 3",
@@ -168,7 +168,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; front row 2, 3. How tall is the front view, in squares?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}",
       "options": [
         "3",
         "7",
@@ -274,7 +274,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1; front row 1, 2. What are the front view heights, left to right?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
       "options": [
         "1,\\ 2",
         "4,\\ 3",
@@ -345,7 +345,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; front row 2, 1, 3. What are the front view heights, left to right?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
       "options": [
         "2,\\ 1,\\ 3",
         "2,\\ 2,\\ 3",
@@ -380,7 +380,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1; middle row 2, 2; front row 1, 1. How many squares are in the front view?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
       "options": [
         "10",
         "2",
@@ -398,7 +398,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 3, 1; front row 2, 1, 1. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "2,\\ 3",
         "3,\\ 2",
@@ -451,7 +451,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 0, 1; front row 3, 2, 2. Which view has the most squares?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 1\\\\ \\hline 3 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view has the most squares?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 1\\\\ \\hline 3 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view has the most squares?}",
       "options": [
         "\\text{side view}",
         "\\text{top view}",
@@ -469,7 +469,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 3; front row 1, 2, 2. How many squares are in the front view? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7squares"
@@ -522,7 +522,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 4, 2; front row 3, 2, 1. How tall is the front view, in squares? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 4 & 2\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 4 & 2\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How tall is the front view, in squares?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "4",
         "4squares"
@@ -575,7 +575,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; middle row 2, 1; front row 3, 2. How many squares are in the right side view? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 1\\\\ \\hline 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 1\\\\ \\hline 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6squares"
@@ -610,7 +610,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 1; front row 2, 2, 2. Which describes the front view?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 1\\\\ \\hline 2 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 1\\\\ \\hline 2 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
       "options": [
         "\\text{3 wide, 1 tall}",
         "\\text{3 wide, 2 tall}",
@@ -646,7 +646,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1; middle row 1, 1; front row 4, 2. The right side view is how many squares wide?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 2 & 1\\\\ \\hline 1 & 1\\\\ \\hline 4 & 2\\\\ \\hline\\end{array}\\\\ \\text{The right side view is how many}\\\\ \\text{squares wide?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 2 & 1\\\\ \\hline 1 & 1\\\\ \\hline 4 & 2\\\\ \\hline\\end{array}\\\\ \\text{The right side view is how many}\\\\ \\text{squares wide?}",
       "options": [
         "2",
         "4",
@@ -699,7 +699,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; middle row 2, 1, 1; front row 3, 1, 2. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "2,\\ 2,\\ 3",
         "6,\\ 4,\\ 4",
@@ -735,7 +735,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 0; middle row 1, 3, 1; front row 2, 1, 2. How many squares are in the front view? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7squares"
@@ -770,7 +770,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 1; front row 1, 1, 1. Which view has the fewest squares?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 1\\\\ \\hline 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view has the fewest squares?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 1\\\\ \\hline 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view has the fewest squares?}",
       "options": [
         "\\text{front view}",
         "\\text{top view}",
@@ -858,7 +858,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cube stairs. Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 3; front row 1, 2, 3. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Cube stairs.}\\\\ \\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 3\\\\ \\hline 1 & 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Cube stairs.}\\\\ \\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 3\\\\ \\hline 1 & 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "1,\\ 2,\\ 3",
         "3,\\ 3",
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1, 1; middle row 1, 1, 3; front row 1, 2, 1. What are the front view heights, left to right?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 1 & 1 & 3\\\\ \\hline 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 1 & 1 & 3\\\\ \\hline 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{Front view heights, left to right?}",
       "options": [
         "1,\\ 2,\\ 1",
         "4,\\ 4,\\ 5",
@@ -964,7 +964,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 2; front row 2, 1, 1. Which is the front view? (■ = seen)",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which is the front view? (}\\blacksquare\\text{ = seen)}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which is the front view? (}\\blacksquare\\text{ = seen)}",
       "options": [
         "\\begin{array}{ccc}\\blacksquare&\\square&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
         "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
@@ -1017,7 +1017,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 0; middle row 1, 2, 1; front row 2, 1, 3. How many squares are in the front view?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 0\\\\ \\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 1 & 0\\\\ \\hline 1 & 2 & 1\\\\ \\hline 2 & 1 & 3\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
       "options": [
         "14",
         "6",
@@ -1035,7 +1035,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 1, 1, 1; middle row 1, 2, 1, 2; front row 1, 1, 1, 1. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 3 & 1 & 1 & 1\\\\ \\hline 1 & 2 & 1 & 2\\\\ \\hline 1 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 3 & 1 & 1 & 1\\\\ \\hline 1 & 2 & 1 & 2\\\\ \\hline 1 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "1,\\ 2,\\ 3",
         "3,\\ 2,\\ 1",
@@ -1070,7 +1070,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which stack map has front view heights 3, 1, 2 (left to right)? Numbers are stack heights; the front is the bottom row.",
-      "latex": "\\text{Which stack map has front view}\\\\ \\text{heights }3, 1, 2\\text{ (left to right)?}\\\\ \\text{Numbers = heights. Front = bottom row.}",
+      "latex": "\\text{Front view heights: }3, 1, 2\\text{.}\\\\ \\text{Which stack map? (Front = bottom row.)}",
       "options": [
         "\\begin{array}{ccc}2&1&1\\\\1&1&2\\end{array}",
         "\\begin{array}{ccc}1&2&1\\\\3&1&1\\end{array}",
@@ -1106,7 +1106,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 2, 1; middle row 1, 3, 1; front row 2, 1, 1. How many squares are in the right side view? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 2 & 1\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 2 & 1\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7squares"
@@ -1141,7 +1141,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 1, 2; front row 3, 1, 1, 1. Which describes the front view?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 1 & 1 & 2\\\\ \\hline 3 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 1 & 1 & 2\\\\ \\hline 3 & 1 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which describes the front view?}",
       "options": [
         "\\text{2 wide, 3 tall}",
         "\\text{4 wide, 2 tall}",
@@ -1194,7 +1194,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; middle row 3, 2; front row 2, 4. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 3 & 2\\\\ \\hline 2 & 4\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 3 & 2\\\\ \\hline 2 & 4\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "4,\\ 3,\\ 1",
         "1,\\ 3,\\ 4",
@@ -1212,7 +1212,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 0, 1; middle row 2, 1, 1, 3; front row 1, 1, 2, 1. How many squares are in the front view? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 0 & 1\\\\ \\hline 2 & 1 & 1 & 3\\\\ \\hline 1 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 0 & 1\\\\ \\hline 2 & 1 & 1 & 3\\\\ \\hline 1 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "9",
         "9squares"
@@ -1229,7 +1229,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A layer of cubes is 3 wide and 2 deep. 2 more cubes sit on its left end, one behind the other. Which is its front view?",
-      "latex": "\\text{A layer of cubes is 3 wide and 2 deep.}\\\\ \\text{2 more cubes sit on its left end, one}\\\\ \\text{behind the other. Pick the front view.}",
+      "latex": "\\text{A layer of cubes is 3 wide, 2 deep.}\\\\ \\text{2 more sit on its left end, one behind}\\\\ \\text{the other. Front view? (}\\blacksquare\\text{ = seen)}",
       "options": [
         "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
         "\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
@@ -1354,7 +1354,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 2, 1; front row 1, 2, 2. How many cubes can't be seen from the front?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 2 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen}\\\\ \\text{from the front?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 2 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen}\\\\ \\text{from the front?}",
       "options": [
         "4",
         "7",
@@ -1460,7 +1460,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A model of Perth apartments. Top view: numbers are stack heights. The front is the bottom row. back row 2, 4, 1; front row 3, 1, 2. How many squares are in the front view?",
-      "latex": "\\text{A model of Perth apartments.}\\\\ \\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 4 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "latex": "\\text{A model of Perth apartments.}\\\\ \\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 4 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
       "options": [
         "13",
         "6",
@@ -1478,7 +1478,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 3, 1; middle row 1, 1, 2; front row 3, 1, 1. How many cubes can't be seen from the front? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 1 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 1 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7cubes"
@@ -1495,7 +1495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. Map A: back row 0, 3; front row 2, 1. Map B: back row 3, 0; front row 1, 2. Which view is the same for A and B?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 0 & 3\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 3 & 0\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view is the same for A and B?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 0 & 3\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 3 & 0\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Which view is the same for A and B?}",
       "options": [
         "\\text{front view}",
         "\\text{right side view}",
@@ -1813,7 +1813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. Map A (back row 1, 1; front row 1, 2) changes to map B (back row 1, 2; front row 1, 1). Which view changes?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\text{Map A changes to map B.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view changes?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\text{Map A changes to map B.}\\\\ \\text{A: }\\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 1 & 2\\\\ \\hline\\end{array}\\quad\\text{B: }\\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which view changes?}",
       "options": [
         "\\text{front view}",
         "\\text{right side view}",
@@ -1866,7 +1866,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 1; front row 3, 1, 2. Which picture is the right side view? The left of the picture is the front.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\text{The front is the bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view? (Left = front.)}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{Right side view? (Left = front.)}",
       "options": [
         "\\begin{array}{cc}\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare\\end{array}",
         "\\begin{array}{cc}\\square&\\square\\\\\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare\\end{array}",

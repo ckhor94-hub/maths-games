@@ -1,0 +1,1968 @@
+{
+  "slug": "triangles-year7",
+  "title": "Triangles",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "tri7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The three angles inside any triangle add up to how many degrees?",
+      "latex": "\\text{The three angles inside any}\\\\ \\text{triangle add up to how many degrees?}",
+      "options": [
+        "360^\\circ",
+        "180^\\circ",
+        "90^\\circ",
+        "270^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "The interior angles of every triangle add up to 180°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, angle A = 50° and angle B = 70°. Find angle C. Type the number only.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=50^\\circ\\text{ and}\\\\ \\angle B=70^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "60",
+        "60°",
+        "60degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 50° − 70° = 60°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides 5 cm, 5 cm and 5 cm. Name it by its sides.",
+      "latex": "\\text{A triangle has sides }5\\text{ cm, }5\\text{ cm}\\\\ \\text{and }5\\text{ cm. Name it by its sides.}",
+      "options": [
+        "\\text{scalene}",
+        "\\text{right-angled}",
+        "\\text{obtuse}",
+        "\\text{equilateral}"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three sides are equal, so it is equilateral.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 90°, 35° and 55°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles }90^\\circ\\text{, }35^\\circ\\text{ and}\\\\ 55^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{right-angled}",
+        "\\text{acute}",
+        "\\text{obtuse}",
+        "\\text{isosceles}"
+      ],
+      "correctIndex": 0,
+      "explanation": "One angle is exactly 90°, so it is a right-angled triangle.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle PQR, angle P = 90° and angle Q = 40°. Find angle R. Type the number only.",
+      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=90^\\circ\\text{ and}\\\\ \\angle Q=40^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "50",
+        "50°",
+        "50degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 90° − 40° = 50°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides 6 cm, 6 cm and 4 cm. Name it by its sides.",
+      "latex": "\\text{A triangle has sides }6\\text{ cm, }6\\text{ cm}\\\\ \\text{and }4\\text{ cm. Name it by its sides.}",
+      "options": [
+        "\\text{equilateral}",
+        "\\text{scalene}",
+        "\\text{isosceles}",
+        "\\text{right-angled}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exactly two sides are equal (6 cm and 6 cm), so it is isosceles.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 60°, 60° and 60°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles }60^\\circ\\text{, }60^\\circ\\text{ and}\\\\ 60^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{right-angled}",
+        "\\text{obtuse}",
+        "\\text{acute}",
+        "\\text{scalene}"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three angles are less than 90°, so it is an acute triangle.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle XYZ, angle X = 45° and angle Y = 45°. Find angle Z. Type the number only.",
+      "latex": "\\text{In triangle }XYZ\\text{, }\\angle X=45^\\circ\\text{ and}\\\\ \\angle Y=45^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90°",
+        "90degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 45° − 45° = 90°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 110°, 40° and 30°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles }110^\\circ\\text{, }40^\\circ\\\\ \\text{and }30^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{obtuse}",
+        "\\text{acute}",
+        "\\text{right-angled}",
+        "\\text{equilateral}"
+      ],
+      "correctIndex": 0,
+      "explanation": "One angle (110°) is between 90° and 180°, so it is an obtuse triangle.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides 7 cm, 9 cm and 12 cm. Name it by its sides.",
+      "latex": "\\text{A triangle has sides }7\\text{ cm, }9\\text{ cm}\\\\ \\text{and }12\\text{ cm. Name it by its sides.}",
+      "options": [
+        "\\text{isosceles}",
+        "\\text{equilateral}",
+        "\\text{right-angled}",
+        "\\text{scalene}"
+      ],
+      "correctIndex": 3,
+      "explanation": "No two sides are equal, so it is scalene.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle DEF, angle D = 100° and angle E = 30°. Find angle F. Type the number only.",
+      "latex": "\\text{In triangle }DEF\\text{, }\\angle D=100^\\circ\\text{ and}\\\\ \\angle E=30^\\circ\\text{. Find }\\angle F\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "50",
+        "50°",
+        "50degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 100° − 30° = 50°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle A = 65° and angle B = 25°. Find angle C.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=65^\\circ\\text{ and}\\\\ \\angle B=25^\\circ\\text{. Find }\\angle C\\text{.}",
+      "options": [
+        "270^\\circ",
+        "90^\\circ",
+        "115^\\circ",
+        "100^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "65° + 25° = 90°, and 180° − 90° = 90°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many equal sides does a scalene triangle have?",
+      "latex": "\\text{How many equal sides does a}\\\\ \\text{scalene triangle have?}",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scalene means no two sides are equal, so there are 0 equal sides.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle KLM, angle K = 35° and angle L = 85°. Find angle M. Type the number only.",
+      "latex": "\\text{In triangle }KLM\\text{, }\\angle K=35^\\circ\\text{ and}\\\\ \\angle L=85^\\circ\\text{. Find }\\angle M\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "60",
+        "60°",
+        "60degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "35° + 85° = 120°, and 180° − 120° = 60°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "All three angles in an equilateral triangle are equal. How big is each?",
+      "latex": "\\text{All three angles in an equilateral}\\\\ \\text{triangle are equal. How big is each?}",
+      "options": [
+        "180^\\circ",
+        "90^\\circ",
+        "60^\\circ",
+        "120^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The three equal angles share 180°: 180° ÷ 3 = 60°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tri7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 80°, 50° and 50°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles }80^\\circ\\text{, }50^\\circ\\text{ and}\\\\ 50^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{right-angled}",
+        "\\text{acute}",
+        "\\text{obtuse}",
+        "\\text{equilateral}"
+      ],
+      "correctIndex": 1,
+      "explanation": "All three angles are less than 90°, so it is an acute triangle.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle MNP, angle M = 120° and angle N = 25°. Find angle P. Type the number only.",
+      "latex": "\\text{In triangle }MNP\\text{, }\\angle M=120^\\circ\\text{ and}\\\\ \\angle N=25^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "35",
+        "35°",
+        "35degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "120° + 25° = 145°, and 180° − 145° = 35°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a right-angled triangle, what do the other two angles add up to?",
+      "latex": "\\text{In a right-angled triangle, what do}\\\\ \\text{the other two angles add up to?}",
+      "options": [
+        "180^\\circ",
+        "270^\\circ",
+        "45^\\circ",
+        "90^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The right angle uses 90° of the 180°, so the other two add to 180° − 90° = 90°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tri7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle A = 48° and angle B = 67°. Find angle C.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=48^\\circ\\text{ and}\\\\ \\angle B=67^\\circ\\text{. Find }\\angle C\\text{.}",
+      "options": [
+        "245^\\circ",
+        "65^\\circ",
+        "115^\\circ",
+        "75^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "48° + 67° = 115°, and 180° − 115° = 65°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle PQR, angle P = 73° and angle Q = 58°. Find angle R. Type the number only.",
+      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=73^\\circ\\text{ and}\\\\ \\angle Q=58^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "49",
+        "49°",
+        "49degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "73° + 58° = 131°, and 180° − 131° = 49°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, AB = AC and angle A = 90°. Name it by its sides and angles.",
+      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle A=90^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "options": [
+        "\\text{right scalene}",
+        "\\text{acute isosceles}",
+        "\\text{obtuse isosceles}",
+        "\\text{right isosceles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two equal sides make it isosceles, and the 90° angle makes it right-angled.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which three angles could be the angles of a triangle?",
+      "latex": "\\text{Which three angles could be the}\\\\ \\text{angles of a triangle?}",
+      "options": [
+        "35^\\circ,\\ 65^\\circ,\\ 80^\\circ",
+        "45^\\circ,\\ 55^\\circ,\\ 70^\\circ",
+        "60^\\circ,\\ 60^\\circ,\\ 70^\\circ",
+        "100^\\circ,\\ 50^\\circ,\\ 50^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only 35° + 65° + 80° adds to 180°. The others add to 170°, 190° and 200°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle XYZ, angle X = 26° and angle Y = 94°. Find angle Z. Type the number only.",
+      "latex": "\\text{In triangle }XYZ\\text{, }\\angle X=26^\\circ\\text{ and}\\\\ \\angle Y=94^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "60",
+        "60°",
+        "60degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "26° + 94° = 120°, and 180° − 120° = 60°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles of 25° and 35°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles of }25^\\circ\\text{ and }35^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
+      "options": [
+        "\\text{acute}",
+        "\\text{right-angled}",
+        "\\text{obtuse}",
+        "\\text{equilateral}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The third angle is 180° − 25° − 35° = 120°, which is obtuse, so the triangle is obtuse.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle B = 90° and angle C = 18°. Find angle A.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle B=90^\\circ\\text{ and}\\\\ \\angle C=18^\\circ\\text{. Find }\\angle A\\text{.}",
+      "options": [
+        "252^\\circ",
+        "108^\\circ",
+        "72^\\circ",
+        "162^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "180° − 90° − 18° = 72°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has angles of 37° and 53°. Find the third angle. Type the number only.",
+      "latex": "\\text{A triangle has angles of }37^\\circ\\text{ and }53^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90°",
+        "90degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "37° + 53° = 90°, and 180° − 90° = 90°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which triangle cannot exist? A triangle with ...",
+      "latex": "\\text{Which triangle cannot exist?}\\\\ \\text{A triangle with ...}",
+      "options": [
+        "\\text{two right angles}",
+        "\\text{one right angle}",
+        "\\text{one obtuse angle}",
+        "\\text{three acute angles}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two right angles already make 180°, leaving 0° for the third angle. That is impossible.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle DEF, angle D = 62° and angle E = 59°. Name it by its sides and angles.",
+      "latex": "\\text{In triangle }DEF\\text{, }\\angle D=62^\\circ\\text{ and}\\\\ \\angle E=59^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "options": [
+        "\\text{acute scalene}",
+        "\\text{obtuse isosceles}",
+        "\\text{right isosceles}",
+        "\\text{acute isosceles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "∠F = 180° − 62° − 59° = 59°. Two equal angles mean two equal sides, and all angles are under 90°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle GHI, angle G = 105° and angle H = 48°. Find angle I. Type the number only.",
+      "latex": "\\text{In triangle }GHI\\text{, }\\angle G=105^\\circ\\text{ and}\\\\ \\angle H=48^\\circ\\text{. Find }\\angle I\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "27",
+        "27°",
+        "27degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "105° + 48° = 153°, and 180° − 153° = 27°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 30°, 60° and 90°. Name it by its sides.",
+      "latex": "\\text{A triangle has angles }30^\\circ\\text{, }60^\\circ\\text{ and}\\\\ 90^\\circ\\text{. Name it by its sides.}",
+      "options": [
+        "\\text{isosceles}",
+        "\\text{scalene}",
+        "\\text{equilateral}",
+        "\\text{right-angled}"
+      ],
+      "correctIndex": 1,
+      "explanation": "All three angles are different, so all three sides are different. It is scalene.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Tear the three corners off a paper triangle and place them side by side. What do they make?",
+      "latex": "\\text{Tear the three corners off a paper}\\\\ \\text{triangle and place them side by side.}\\\\ \\text{What do they make?}",
+      "options": [
+        "\\text{a straight angle}",
+        "\\text{a right angle}",
+        "\\text{a full turn}",
+        "\\text{a reflex angle}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The three angles add to 180°, which is a straight angle (a straight line).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, angle A = 44° and angle B = 44°. Find angle C. Type the number only.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=44^\\circ\\text{ and}\\\\ \\angle B=44^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "92",
+        "92°",
+        "92degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "44° + 44° = 88°, and 180° − 88° = 92°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle RST, angle R = 128° and angle S = 19°. Find angle T.",
+      "latex": "\\text{In triangle }RST\\text{, }\\angle R=128^\\circ\\text{ and}\\\\ \\angle S=19^\\circ\\text{. Find }\\angle T\\text{.}",
+      "options": [
+        "213^\\circ",
+        "147^\\circ",
+        "33^\\circ",
+        "43^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "128° + 19° = 147°, and 180° − 147° = 33°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Can a triangle have angles of 95° and 90°?",
+      "latex": "\\text{Can a triangle have angles of}\\\\ 95^\\circ\\text{ and }90^\\circ\\text{?}",
+      "options": [
+        "\\text{Yes: the third is }175^\\circ",
+        "\\text{No: they add to over }180^\\circ",
+        "\\text{Yes: the third is }5^\\circ",
+        "\\text{Yes: it is obtuse}"
+      ],
+      "correctIndex": 1,
+      "explanation": "95° + 90° = 185°, which is already more than 180°. No angle is left for the third corner.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC has a right angle at B. Angle A = 27°. Find angle C. Type the number only.",
+      "latex": "\\text{Triangle }ABC\\text{ has a right angle at }B\\text{.}\\\\ \\angle A=27^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "63",
+        "63°",
+        "63degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 90° − 27° = 63°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which type of triangle cannot exist?",
+      "latex": "\\text{Which type of triangle cannot exist?}",
+      "options": [
+        "\\text{a right isosceles}",
+        "\\text{an obtuse isosceles}",
+        "\\text{an acute scalene}",
+        "\\text{an obtuse equilateral}"
+      ],
+      "correctIndex": 3,
+      "explanation": "An equilateral triangle has three 60° angles, so it is always acute. It can never be obtuse.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A roof frame is a triangle. The two angles at the gutters are each 35°. Find the angle at the top.",
+      "latex": "\\text{A roof frame is a triangle. The two}\\\\ \\text{angles at the gutters are each }35^\\circ\\text{.}\\\\ \\text{Find the angle at the top.}",
+      "options": [
+        "290^\\circ",
+        "110^\\circ",
+        "145^\\circ",
+        "70^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "35° + 35° = 70°, and 180° − 70° = 110°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sail is a right-angled triangle. One of its other angles is 38°. Find the third angle. Type the number only.",
+      "latex": "\\text{A sail is a right-angled triangle.}\\\\ \\text{One of its other angles is }38^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "52",
+        "52°",
+        "52degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The angles are 90°, 38° and the third: 180° − 90° − 38° = 52°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ferry route is a triangle. It has 48° at Fremantle and 71° at Rottnest. Find the angle at Hillarys.",
+      "latex": "\\text{A ferry route is a triangle. It has}\\\\ 48^\\circ\\text{ at Fremantle and }71^\\circ\\text{ at Rottnest.}\\\\ \\text{Find the angle at Hillarys.}",
+      "options": [
+        "241^\\circ",
+        "119^\\circ",
+        "51^\\circ",
+        "61^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "48° + 71° = 119°, and 180° − 119° = 61°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles of 40° and 50°. Name it by its angles.",
+      "latex": "\\text{A triangle has angles of }40^\\circ\\text{ and }50^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
+      "options": [
+        "\\text{right-angled}",
+        "\\text{acute}",
+        "\\text{obtuse}",
+        "\\text{equilateral}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The third angle is 180° − 40° − 50° = 90°, so the triangle is right-angled.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two angles of a triangle add up to 132°. Find the third angle. Type the number only.",
+      "latex": "\\text{Two angles of a triangle add up}\\\\ \\text{to }132^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "48",
+        "48°",
+        "48degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 132° = 48°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true for every triangle?",
+      "latex": "\\text{Which statement is true for}\\\\ \\text{every triangle?}",
+      "options": [
+        "\\text{It always has a right angle}",
+        "\\text{It can have two obtuse angles}",
+        "\\text{At least two angles are acute}",
+        "\\text{Every isosceles one is acute}"
+      ],
+      "correctIndex": 2,
+      "explanation": "If two angles were 90° or more, they would use up 180° on their own. So at least two angles are acute.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle B = 40° and angle A is 30° bigger than angle B. Find angle C.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle B=40^\\circ\\text{ and }\\angle A\\\\ \\text{is }30^\\circ\\text{ bigger than }\\angle B\\text{. Find }\\angle C\\text{.}",
+      "options": [
+        "110^\\circ",
+        "140^\\circ",
+        "70^\\circ",
+        "250^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠A = 40° + 30° = 70°. Then ∠C = 180° − 70° − 40° = 70°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A corner shelf is a right-angled triangle. One other angle is 45°. Find the third angle. Type the number only.",
+      "latex": "\\text{A corner shelf is a right-angled}\\\\ \\text{triangle. One other angle is }45^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "45",
+        "45°",
+        "45degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 90° − 45° = 45°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The largest angle in a triangle is 89°. Name it by its angles.",
+      "latex": "\\text{The largest angle in a triangle is}\\\\ 89^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{acute}",
+        "\\text{right-angled}",
+        "\\text{obtuse}",
+        "\\text{cannot tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The largest angle is less than 90°, so every angle is less than 90°. It is acute.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle A = 90°. Which could be the size of angle B?",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=90^\\circ\\text{.}\\\\ \\text{Which could be the size of }\\angle B\\text{?}",
+      "options": [
+        "90^\\circ",
+        "95^\\circ",
+        "120^\\circ",
+        "45^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "∠B and ∠C must share 180° − 90° = 90°, so ∠B is less than 90°. Only 45° works.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has angles 58°, 64° and x°. Find x. Type the number only.",
+      "latex": "\\text{A triangle has angles }58^\\circ\\text{, }64^\\circ\\text{ and }x^\\circ\\text{.}\\\\ \\text{Find }x\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "58",
+        "58°",
+        "58degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "58° + 64° = 122°, and 180° − 122° = 58°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Angle A = 50° and angle B = 60°, so angle C = 70°. Which reason explains this?",
+      "latex": "\\angle A=50^\\circ\\text{ and }\\angle B=60^\\circ\\text{, so }\\angle C=70^\\circ\\text{.}\\\\ \\text{Which reason explains this?}",
+      "options": [
+        "\\text{Angles at a point}",
+        "\\text{Angle sum of a triangle}",
+        "\\text{Angles on a straight line}",
+        "\\text{Equal sides, equal angles}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The angles in a triangle add to 180°: 180° − 50° − 60° = 70°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ramp, the ground and an upright wall make a right-angled triangle. The ramp meets the ground at 12°. Find the angle between the ramp and the wall.",
+      "latex": "\\text{A ramp, the ground and an upright}\\\\ \\text{wall make a right-angled triangle. The}\\\\ \\text{ramp meets the ground at }12^\\circ\\text{. Find the}\\\\ \\text{angle between the ramp and the wall.}",
+      "options": [
+        "78^\\circ",
+        "168^\\circ",
+        "258^\\circ",
+        "102^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "The wall meets the ground at 90°. So 180° − 90° − 12° = 78°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two angles of a triangle are 47° and 89°. Find the third angle. Type the number only.",
+      "latex": "\\text{Two angles of a triangle are }47^\\circ\\\\ \\text{and }89^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "44",
+        "44°",
+        "44degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "47° + 89° = 136°, and 180° − 136° = 44°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which angles make an obtuse triangle?",
+      "latex": "\\text{Which angles make an obtuse}\\\\ \\text{triangle?}",
+      "options": [
+        "80^\\circ,\\ 60^\\circ,\\ 40^\\circ",
+        "90^\\circ,\\ 50^\\circ,\\ 40^\\circ",
+        "100^\\circ,\\ 45^\\circ,\\ 35^\\circ",
+        "100^\\circ,\\ 50^\\circ,\\ 40^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "100° + 45° + 35° = 180° and 100° is obtuse. The set 100°, 50°, 40° adds to 190°, so it is not a triangle.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ava says a triangle has angles 70°, 60° and 60°. Why is she wrong?",
+      "latex": "\\text{Ava says a triangle has angles }70^\\circ\\text{,}\\\\ 60^\\circ\\text{ and }60^\\circ\\text{. Why is she wrong?}",
+      "options": [
+        "\\text{Two angles can't be equal}",
+        "\\text{They add to }190^\\circ",
+        "\\text{It has no right angle}",
+        "\\text{They add to }120^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "70° + 60° + 60° = 190°, but a triangle's angles must add to 180°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle-shaped garden bed in Kings Park has angles of 72° and 39°. Find the third angle. Type the number only.",
+      "latex": "\\text{A triangle-shaped garden bed in}\\\\ \\text{Kings Park has angles of }72^\\circ\\text{ and }39^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "69",
+        "69°",
+        "69degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "72° + 39° = 111°, and 180° − 111° = 69°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles of 20° and 70°. Name it by its sides and angles.",
+      "latex": "\\text{A triangle has angles of }20^\\circ\\text{ and }70^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
+      "options": [
+        "\\text{right isosceles}",
+        "\\text{acute scalene}",
+        "\\text{obtuse scalene}",
+        "\\text{right scalene}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The third angle is 180° − 20° − 70° = 90°. All three angles differ, so it is a right scalene triangle.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, AB = AC and angle A = 40°. Find angle B.",
+      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle A=40^\\circ\\text{. Find }\\angle B\\text{.}",
+      "options": [
+        "140^\\circ",
+        "70^\\circ",
+        "40^\\circ",
+        "160^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "AB = AC, so ∠B = ∠C. They share 180° − 40° = 140°, so ∠B = 140° ÷ 2 = 70°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An isosceles triangle has two base angles of 65° each. Find the third angle. Type the number only.",
+      "latex": "\\text{An isosceles triangle has two}\\\\ \\text{base angles of }65^\\circ\\text{ each.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "50",
+        "50°",
+        "50degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° − 65° − 65° = 50°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 50° and angle B = 60°. Find the exterior angle ACD.",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=50^\\circ\\text{ and }\\angle B=60^\\circ\\text{.}\\\\ \\text{Find the exterior angle }\\angle ACD\\text{.}",
+      "options": [
+        "70^\\circ",
+        "250^\\circ",
+        "130^\\circ",
+        "110^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The exterior angle equals the two opposite interior angles: 50° + 60° = 110°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the size of an exterior angle of an equilateral triangle.",
+      "latex": "\\text{Find the size of an exterior angle}\\\\ \\text{of an equilateral triangle.}",
+      "options": [
+        "120^\\circ",
+        "60^\\circ",
+        "300^\\circ",
+        "180^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each interior angle is 60°. The exterior angle is 180° − 60° = 120°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle PQR, PQ = PR and angle Q = 52°. Find angle P. Type the number only.",
+      "latex": "\\text{In triangle }PQR\\text{, }PQ=PR\\text{ and}\\\\ \\angle Q=52^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "76",
+        "76°",
+        "76degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "PQ = PR, so ∠R = ∠Q = 52°. ∠P = 180° − 52° − 52° = 76°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An exterior angle of a triangle is 130°. One opposite interior angle is 50°. Find the other one.",
+      "latex": "\\text{An exterior angle of a triangle is}\\\\ 130^\\circ\\text{. One opposite interior angle}\\\\ \\text{is }50^\\circ\\text{. Find the other one.}",
+      "options": [
+        "180^\\circ",
+        "50^\\circ",
+        "80^\\circ",
+        "100^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The exterior angle equals the sum of the two opposite interior angles: 130° − 50° = 80°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B, C, D lie on a line. Which reason gives angle ACD = angle A + angle B?",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=\\angle A+\\angle B\\text{?}",
+      "options": [
+        "\\text{Angles at a point}",
+        "\\text{Equal sides, equal angles}",
+        "\\text{Exterior angle of a triangle}",
+        "\\text{Angles in a right angle}"
+      ],
+      "correctIndex": 2,
+      "explanation": "An exterior angle of a triangle equals the sum of the two opposite interior angles.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, angle A = 38° and angle B = 67°. Side BC is extended to D. Find angle ACD. Type the number only.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=38^\\circ\\text{ and}\\\\ \\angle B=67^\\circ\\text{. Side }BC\\text{ is extended to }D\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "105",
+        "105°",
+        "105degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The exterior angle equals 38° + 67° = 105°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle C = 90° and AC = BC. Find angle A.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle C=90^\\circ\\text{ and}\\\\ AC=BC\\text{. Find }\\angle A\\text{.}",
+      "options": [
+        "45^\\circ",
+        "90^\\circ",
+        "60^\\circ",
+        "135^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "AC = BC, so ∠A = ∠B. They share 180° − 90° = 90°, so each is 45°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The exterior angle at C of triangle ABC is 70°. Name it by its angles.",
+      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }70^\\circ\\text{. Name it by its angles.}",
+      "options": [
+        "\\text{acute}",
+        "\\text{right-angled}",
+        "\\text{equilateral}",
+        "\\text{obtuse}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The interior angle at C is 180° − 70° = 110°, which is obtuse. So the triangle is obtuse.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The exterior angle at C of triangle ABC is 125°. Find the interior angle C. Type the number only.",
+      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }125^\\circ\\text{. Find the interior }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "55",
+        "55°",
+        "55degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The interior and exterior angles make a straight line: 180° − 125° = 55°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An isosceles triangle has an angle of 100°. What size is each other angle?",
+      "latex": "\\text{An isosceles triangle has an angle of}\\\\ 100^\\circ\\text{. What size is each other angle?}",
+      "options": [
+        "100^\\circ",
+        "40^\\circ",
+        "80^\\circ",
+        "50^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two 100° angles would be over 180°, so 100° is the top angle. The other two share 80°: 40° each.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, AB = AC, so angle B = angle C. Which reason explains this?",
+      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{, so }\\angle B=\\angle C\\text{.}\\\\ \\text{Which reason explains this?}",
+      "options": [
+        "\\text{Base angles of isosceles}",
+        "\\text{Angle sum of a triangle}",
+        "\\text{Exterior angle of a triangle}",
+        "\\text{Angles on a straight line}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In an isosceles triangle, the angles opposite the equal sides (the base angles) are equal.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle XYZ, XY = XZ and angle X = 36°. Find angle Y. Type the number only.",
+      "latex": "\\text{In triangle }XYZ\\text{, }XY=XZ\\text{ and}\\\\ \\angle X=36^\\circ\\text{. Find }\\angle Y\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "72",
+        "72°",
+        "72degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∠Y = ∠Z, and they share 180° − 36° = 144°. So ∠Y = 72°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle A = angle B. The exterior angle at C is 140°. Find angle A.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=\\angle B\\text{. The exterior}\\\\ \\text{angle at }C\\text{ is }140^\\circ\\text{. Find }\\angle A\\text{.}",
+      "options": [
+        "40^\\circ",
+        "140^\\circ",
+        "70^\\circ",
+        "110^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The exterior angle equals ∠A + ∠B, so 2 × ∠A = 140° and ∠A = 70°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has angles 40°, 70° and 70°. Name it by its sides.",
+      "latex": "\\text{A triangle has angles }40^\\circ\\text{, }70^\\circ\\text{ and}\\\\ 70^\\circ\\text{. Name it by its sides.}",
+      "options": [
+        "\\text{equilateral}",
+        "\\text{isosceles}",
+        "\\text{scalene}",
+        "\\text{right-angled}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two equal angles sit opposite two equal sides, so it is isosceles.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tri7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, the exterior angle at B is 115° and angle A = 60°. Find angle C. Type the number only.",
+      "latex": "\\text{In triangle }ABC\\text{, the exterior angle}\\\\ \\text{at }B\\text{ is }115^\\circ\\text{ and }\\angle A=60^\\circ\\text{.}\\\\ \\text{Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "55",
+        "55°",
+        "55degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The exterior angle at B equals ∠A + ∠C, so ∠C = 115° − 60° = 55°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tri7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which could be the angles of an isosceles triangle?",
+      "latex": "\\text{Which could be the angles of an}\\\\ \\text{isosceles triangle?}",
+      "options": [
+        "30^\\circ,\\ 60^\\circ,\\ 90^\\circ",
+        "50^\\circ,\\ 60^\\circ,\\ 70^\\circ",
+        "70^\\circ,\\ 70^\\circ,\\ 50^\\circ",
+        "20^\\circ,\\ 80^\\circ,\\ 80^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "20° + 80° + 80° = 180° with two equal angles. 70°, 70°, 50° adds to 190°, so it is not a triangle.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The angles of a triangle are x°, 2x° and 3x°. Find the largest angle.",
+      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }2x^\\circ\\\\ \\text{and }3x^\\circ\\text{. Find the largest angle.}",
+      "options": [
+        "30^\\circ",
+        "90^\\circ",
+        "60^\\circ",
+        "180^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "x + 2x + 3x = 6x = 180°, so x = 30. The largest angle is 3 × 30° = 90°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle PQR, PQ = PR and angle P = 48°. Find angle Q. Type the number only.",
+      "latex": "\\text{In triangle }PQR\\text{, }PQ=PR\\text{ and}\\\\ \\angle P=48^\\circ\\text{. Find }\\angle Q\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "66",
+        "66°",
+        "66degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∠Q = ∠R, and they share 180° − 48° = 132°. So ∠Q = 66°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 45° and angle ACD = 120°. Find angle B.",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=45^\\circ\\text{ and }\\angle ACD=120^\\circ\\text{.}\\\\ \\text{Find }\\angle B\\text{.}",
+      "options": [
+        "165^\\circ",
+        "60^\\circ",
+        "135^\\circ",
+        "75^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The exterior angle ∠ACD = ∠A + ∠B, so ∠B = 120° − 45° = 75°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle C = 90° and angle A is twice angle B. Find angle B.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle C=90^\\circ\\text{ and}\\\\ \\angle A\\text{ is twice }\\angle B\\text{. Find }\\angle B\\text{.}",
+      "options": [
+        "30^\\circ",
+        "60^\\circ",
+        "45^\\circ",
+        "15^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "∠A + ∠B = 90°, and ∠A + ∠B = 3 × ∠B. So ∠B = 90° ÷ 3 = 30°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The angles of a triangle are 2x°, 3x° and 4x°. Find x. Type the number only.",
+      "latex": "\\text{The angles of a triangle are }2x^\\circ\\text{,}\\\\ 3x^\\circ\\text{ and }4x^\\circ\\text{. Find }x\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "20",
+        "20°",
+        "20degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2x + 3x + 4x = 9x = 180, so x = 20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, AB = AC and angle A = 50°. BC is extended to D. Find angle ACD.",
+      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and }\\angle A=50^\\circ\\text{.}\\\\ BC\\text{ is extended to }D\\text{. Find }\\angle ACD\\text{.}",
+      "options": [
+        "65^\\circ",
+        "130^\\circ",
+        "115^\\circ",
+        "230^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠B = ∠C = (180° − 50°) ÷ 2 = 65°. So ∠ACD = 180° − 65° = 115°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B, C, D lie on a line. Which reason gives angle ACD = 180° − angle ACB?",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=180^\\circ-\\angle ACB\\text{?}",
+      "options": [
+        "\\text{Angle sum of a triangle}",
+        "\\text{Exterior angle of a triangle}",
+        "\\text{Angles on a straight line}",
+        "\\text{Angles at a point}"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠ACB and ∠ACD sit together on the straight line BCD, so they add to 180°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An isosceles triangle has a top angle of 30°. A base side is extended. Find the exterior angle at that base. Type the number only.",
+      "latex": "\\text{An isosceles triangle has a top angle}\\\\ \\text{of }30^\\circ\\text{. A base side is extended.}\\\\ \\text{Find the exterior angle at that base.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "105",
+        "105°",
+        "105degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each base angle is (180° − 30°) ÷ 2 = 75°. The exterior angle is 180° − 75° = 105°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "C is on line BD and angle ACB = 70°. In triangle ACD, angle D = 35°. Find angle CAD.",
+      "latex": "C\\text{ is on line }BD\\text{ and }\\angle ACB=70^\\circ\\text{.}\\\\ \\text{In triangle }ACD\\text{, }\\angle D=35^\\circ\\text{.}\\\\ \\text{Find }\\angle CAD\\text{.}",
+      "options": [
+        "35^\\circ",
+        "75^\\circ",
+        "145^\\circ",
+        "110^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "∠ACD = 180° − 70° = 110°. Then ∠CAD = 180° − 110° − 35° = 35°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, AB = AC and angle B = 30°. Name it by its sides and angles.",
+      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle B=30^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "options": [
+        "\\text{acute isosceles}",
+        "\\text{right isosceles}",
+        "\\text{obtuse scalene}",
+        "\\text{obtuse isosceles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "∠C = ∠B = 30°, so ∠A = 180° − 60° = 120°. It is an obtuse isosceles triangle.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 64° and angle B = 57°. Find angle ACD. Type the number only.",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=64^\\circ\\text{ and }\\angle B=57^\\circ\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "121",
+        "121°",
+        "121degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The exterior angle equals 64° + 57° = 121°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tri7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three identical isosceles triangles meet at point O and fill the full turn. Their top angles are at O. Find a base angle.",
+      "latex": "\\text{Three identical isosceles triangles}\\\\ \\text{meet at point }O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at }O\\text{.}\\\\ \\text{Find a base angle.}",
+      "options": [
+        "60^\\circ",
+        "30^\\circ",
+        "120^\\circ",
+        "45^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each top angle is 360° ÷ 3 = 120°. Each base angle is (180° − 120°) ÷ 2 = 30°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tri7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, angle A = 70° and the exterior angle at C is 130°. Name the triangle by its sides.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=70^\\circ\\text{ and the}\\\\ \\text{exterior angle at }C\\text{ is }130^\\circ\\text{.}\\\\ \\text{Name the triangle by its sides.}",
+      "options": [
+        "\\text{scalene}",
+        "\\text{isosceles}",
+        "\\text{equilateral}",
+        "\\text{right-angled}"
+      ],
+      "correctIndex": 0,
+      "explanation": "∠C = 180° − 130° = 50° and ∠B = 130° − 70° = 60°. Angles 70°, 60°, 50° all differ, so it is scalene.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The angles of a triangle are x°, 4x° and 5x°. Find the largest angle. Type the number only.",
+      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }4x^\\circ\\\\ \\text{and }5x^\\circ\\text{. Find the largest angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90°",
+        "90degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x + 4x + 5x = 10x = 180, so x = 18. The largest is 5 × 18° = 90°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A, B, C lie on a line in that order. In triangle BCD, BD = CD and angle ABD = 115°. Find angle BDC.",
+      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line in that order. In}\\\\ \\text{triangle }BCD\\text{, }BD=CD\\text{ and }\\angle ABD=115^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
+      "options": [
+        "65^\\circ",
+        "130^\\circ",
+        "50^\\circ",
+        "115^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠DBC = 180° − 115° = 65° and ∠DCB = 65° too. So ∠BDC = 180° − 130° = 50°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tri7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle PQR, angle P = angle Q and angle R is twice angle P. Find angle R.",
+      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=\\angle Q\\text{ and }\\angle R\\\\ \\text{is twice }\\angle P\\text{. Find }\\angle R\\text{.}",
+      "options": [
+        "45^\\circ",
+        "90^\\circ",
+        "60^\\circ",
+        "120^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "∠P + ∠Q + ∠R = 4 × ∠P = 180°, so ∠P = 45° and ∠R = 90°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, angle A = angle B. The exterior angle at C is 150°. Find angle A. Type the number only.",
+      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=\\angle B\\text{. The exterior}\\\\ \\text{angle at }C\\text{ is }150^\\circ\\text{. Find }\\angle A\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "75",
+        "75°",
+        "75degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The exterior angle equals ∠A + ∠B = 2 × ∠A, so ∠A = 150° ÷ 2 = 75°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 40° and angle B = 75°. Which working gives angle ACD?",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=40^\\circ\\text{ and }\\angle B=75^\\circ\\text{. Which}\\\\ \\text{working gives }\\angle ACD\\text{?}",
+      "options": [
+        "180^\\circ-40^\\circ-75^\\circ",
+        "360^\\circ-40^\\circ-75^\\circ",
+        "180^\\circ-75^\\circ",
+        "40^\\circ+75^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The exterior angle ∠ACD equals the two opposite interior angles: 40° + 75° = 115°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tri7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An isosceles triangle has an angle of 50°. What could the other two be?",
+      "latex": "\\text{An isosceles triangle has an angle}\\\\ \\text{of }50^\\circ\\text{. What could the other two be?}",
+      "options": [
+        "65^\\circ,65^\\circ\\text{ only}",
+        "65^\\circ,65^\\circ\\text{ or }50^\\circ,80^\\circ",
+        "50^\\circ,80^\\circ\\text{ only}",
+        "50^\\circ,50^\\circ\\text{ only}"
+      ],
+      "correctIndex": 1,
+      "explanation": "50° could be the top angle (base angles 65° each) or a base angle (angles 50°, 50°, 80°).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A roof truss is an isosceles triangle with a top angle of 124°. Find the angle at each end of the base. Type the number only.",
+      "latex": "\\text{A roof truss is an isosceles triangle}\\\\ \\text{with a top angle of }124^\\circ\\text{. Find the}\\\\ \\text{angle at each end of the base.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "28",
+        "28°",
+        "28degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(180° − 124°) ÷ 2 = 56° ÷ 2 = 28°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tri7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A, B, C lie on a line. Angle ABD = 3 × angle DBC. In triangle BCD, angle C = 60°. Find angle BDC.",
+      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line. }\\angle ABD=3\\times\\angle DBC\\text{.}\\\\ \\text{In triangle }BCD\\text{, }\\angle C=60^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
+      "options": [
+        "45^\\circ",
+        "120^\\circ",
+        "105^\\circ",
+        "75^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "∠ABD + ∠DBC = 4 × ∠DBC = 180°, so ∠DBC = 45°. ∠BDC = 180° − 45° − 60° = 75°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five identical isosceles triangles meet at point O and fill the full turn. Their top angles are at O. Find a base angle.",
+      "latex": "\\text{Five identical isosceles triangles}\\\\ \\text{meet at point }O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at }O\\text{.}\\\\ \\text{Find a base angle.}",
+      "options": [
+        "54^\\circ",
+        "72^\\circ",
+        "108^\\circ",
+        "36^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each top angle is 360° ÷ 5 = 72°. Each base angle is (180° − 72°) ÷ 2 = 54°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The angles of a triangle are x°, 2x° and 6x°. Find the largest angle. Type the number only.",
+      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }2x^\\circ\\\\ \\text{and }6x^\\circ\\text{. Find the largest angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "120",
+        "120°",
+        "120degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x + 2x + 6x = 9x = 180, so x = 20. The largest is 6 × 20° = 120°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tri7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kim shows the exterior angle at C equals angle A + angle B. Which two facts does she need?",
+      "latex": "\\text{Kim shows the exterior angle at }C\\\\ \\text{equals }\\angle A+\\angle B\\text{. Which two facts}\\\\ \\text{does she need?}",
+      "options": [
+        "\\text{Angles at a point only}",
+        "\\text{Base angles of isosceles}",
+        "\\text{Angle sum and straight line}",
+        "\\text{Straight line only}"
+      ],
+      "correctIndex": 2,
+      "explanation": "∠A + ∠B + ∠C = 180° (angle sum) and ∠C + exterior = 180° (straight line). So exterior = ∠A + ∠B.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The exterior angle at the top of an isosceles triangle is 100°. Find each base angle.",
+      "latex": "\\text{The exterior angle at the top of an}\\\\ \\text{isosceles triangle is }100^\\circ\\text{.}\\\\ \\text{Find each base angle.}",
+      "options": [
+        "80^\\circ",
+        "100^\\circ",
+        "50^\\circ",
+        "40^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The exterior angle equals the two base angles added: 100° ÷ 2 = 50°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tri7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "B, C, D lie on a line. Triangle ABC has AB = AC and angle ACD = 116°. Find angle BAC. Type the number only.",
+      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Triangle }ABC\\\\ \\text{has }AB=AC\\text{ and }\\angle ACD=116^\\circ\\text{.}\\\\ \\text{Find }\\angle BAC\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "52",
+        "52°",
+        "52degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∠ACB = 180° − 116° = 64° = ∠ABC. So ∠BAC = 180° − 128° = 52°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which triangle could never exist?",
+      "latex": "\\text{Which triangle could never exist?}",
+      "options": [
+        "\\text{right-angled, exterior }80^\\circ",
+        "\\text{isosceles, exterior }100^\\circ",
+        "\\text{obtuse, exterior }150^\\circ",
+        "\\text{equilateral, exterior }120^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "An exterior angle of 80° means an interior angle of 100°. A triangle cannot have 100° and 90°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The angles of a triangle are x°, x° and 2x°. Name it by its sides and angles.",
+      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }x^\\circ\\\\ \\text{and }2x^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "options": [
+        "\\text{acute isosceles}",
+        "\\text{obtuse isosceles}",
+        "\\text{right scalene}",
+        "\\text{right isosceles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4x = 180, so x = 45. The angles are 45°, 45°, 90°: right-angled with two equal sides.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bunting flag is an isosceles triangle. Each base angle is 4 times the top angle. Find the top angle. Type the number only.",
+      "latex": "\\text{A bunting flag is an isosceles triangle.}\\\\ \\text{Each base angle is }4\\text{ times the top}\\\\ \\text{angle. Find the top angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "20",
+        "20°",
+        "20degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Top + 4 × top + 4 × top = 9 × top = 180°, so the top angle is 20°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At point O, angle AOB = 150°, angle BOC = 130° and angle COA fill the full turn. In triangle AOC, OA = OC. Find angle OAC.",
+      "latex": "\\text{At point }O\\text{, }\\angle AOB=150^\\circ\\text{, }\\angle BOC=130^\\circ\\\\ \\text{and }\\angle COA\\text{ fill the full turn. In}\\\\ \\text{triangle }AOC\\text{, }OA=OC\\text{. Find }\\angle OAC\\text{.}",
+      "options": [
+        "80^\\circ",
+        "50^\\circ",
+        "100^\\circ",
+        "40^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "∠COA = 360° − 150° − 130° = 80°. Then ∠OAC = (180° − 80°) ÷ 2 = 50°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about the exterior angles of a triangle is false?",
+      "latex": "\\text{Which statement about the exterior}\\\\ \\text{angles of a triangle is false?}",
+      "options": [
+        "\\text{Every one is obtuse}",
+        "\\text{At most one is acute}",
+        "\\text{One of them can be }90^\\circ",
+        "\\text{At least two are obtuse}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In an obtuse triangle, the exterior angle at the obtuse corner is acute, e.g. 180° − 120° = 60°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The exterior angle at C of triangle ABC is 132°, and angle A = 2 × angle B. Find angle B. Type the number only.",
+      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }132^\\circ\\text{, and }\\angle A=2\\times\\angle B\\text{.}\\\\ \\text{Find }\\angle B\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "44",
+        "44°",
+        "44degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The exterior angle equals ∠A + ∠B = 3 × ∠B = 132°, so ∠B = 44°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A footpath A-frame sign is an isosceles triangle. Its legs meet at 38° at the top. Find the angle each leg makes with the ground.",
+      "latex": "\\text{A footpath A-frame sign is an isosceles}\\\\ \\text{triangle. Its legs meet at }38^\\circ\\text{ at the}\\\\ \\text{top. Find the angle each leg makes}\\\\ \\text{with the ground.}",
+      "options": [
+        "142^\\circ",
+        "38^\\circ",
+        "71^\\circ",
+        "52^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The two ground angles are equal and share 180° − 38° = 142°, so each is 71°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tri7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jo says: AB = AC and angle B = 40°, so angle A = 40°. Which fact did Jo miss?",
+      "latex": "\\text{Jo says: }AB=AC\\text{ and }\\angle B=40^\\circ\\text{,}\\\\ \\text{so }\\angle A=40^\\circ\\text{. Which fact did Jo miss?}",
+      "options": [
+        "\\angle A\\text{ and }\\angle B\\text{ are equal}",
+        "\\angle B\\text{ and }\\angle C\\text{ are equal}",
+        "\\text{Angles add to }360^\\circ",
+        "\\text{Nothing, Jo is right}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The equal angles are opposite the equal sides, so ∠C = ∠B = 40°. Then ∠A = 180° − 80° = 100°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tri7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A, B, C lie on a line in that order. Angle ABD = 140°. In triangle BCD, angle BCD = angle BDC. Find angle BDC. Type the number only.",
+      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line in that order.}\\\\ \\angle ABD=140^\\circ\\text{. In triangle }BCD\\text{,}\\\\ \\angle BCD=\\angle BDC\\text{. Find }\\angle BDC\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "70",
+        "70°",
+        "70degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∠ABD is an exterior angle of triangle BCD, so ∠BCD + ∠BDC = 140°. Each is 70°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tri7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Can an isosceles triangle have an exterior angle of 60°?",
+      "latex": "\\text{Can an isosceles triangle have an}\\\\ \\text{exterior angle of }60^\\circ\\text{?}",
+      "options": [
+        "\\text{No: exteriors are obtuse}",
+        "\\text{Yes: }60^\\circ,60^\\circ,60^\\circ",
+        "\\text{No: }120^\\circ\\text{ is too big}",
+        "\\text{Yes: }120^\\circ,30^\\circ,30^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The interior angle is 180° − 60° = 120°. It must be the top angle, so the base angles are 30° each.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
