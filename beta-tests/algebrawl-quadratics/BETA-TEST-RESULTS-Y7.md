@@ -61,3 +61,17 @@ shared layout CSS so future long questions/options don't clip, not per-question 
 Batch 1 topics: maths and feedback are sound; **not ready** until clipping is fixed in
 the shared layout and re-verified at 1280px and 700px. Batches 2–4 (21 topics) not
 tested yet — Calvin stopped at batch 1 on 2026-12-13.
+
+## Shared layout and save fix — 13 Dec 2026 (AWST)
+
+The batch 1 scores above are the pre-fix results. Beta layout v17 removes the
+timed width and height shrinking. KaTeX prose wraps, while fractions and
+tables keep their mathematical structure. Exceptionally wide maths can scroll
+inside the question or option that contains it. The content area can scroll
+vertically with Lives and Submit visible below it, and the boss response is
+in a separate row above the panel. Resizing reflows the current question.
+
+Beta Continue reads a save scoped to the topic slug and normalised General or
+Extension level. Shared legacy saves lack the metadata needed to assign
+them to a custom topic. The no-topic game retains its existing save.
+The Year 7 question banks and answer keys were left untouched.

@@ -1,4 +1,6 @@
-/* Algebrawl live boss tracking v2 (prototype only).
+import { saveKey } from "./assets/topic-scope-v17.js?v=17";
+
+/* Algebrawl live boss tracking v3 (prototype only).
    Boss ticks are peaks: they only ever turn on, never off. Switching topic in
    the same session (or a stale tab) must not wipe ticks already earned, so
    local peaks, per-topic peak snapshots and the record already on Firebase
@@ -60,7 +62,7 @@
     if(fb&&hp&&Number(hp[1])<=0) defeated[fb]=true;
     // Game save, only if written after this session started (avoids crediting old defeats)
     try{
-      var save=JSON.parse(lsGet('algebrawl_save_data')||'null');
+      var save=JSON.parse(lsGet(saveKey)||'null');
       if(save&&save.timestamp>=started&&Array.isArray(save.enemies)){
         save.enemies.forEach(function(e){ if(e&&e.defeated&&defeated.hasOwnProperty(e.id)) defeated[e.id]=true; });
       }

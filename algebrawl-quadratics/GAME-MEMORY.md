@@ -1,6 +1,6 @@
 # Algebrawl — game memory
 
-Last updated: 2026-12-09. For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
+Last updated: 2026-12-13 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
 
 **Read this file first.** It merges the game summary with the full former
 `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` guide (that file is now just a
@@ -208,5 +208,18 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
   - Newton wrong: Another mistake. Your defeat is only a matter of time. / For every answer, an equal and opposite mistake! / Wrong! Gravity is pulling your score back down. / I invented calculus, and you got that wrong? / Even my prism can't make that answer shine.
   - Fibonacci correct: You've solved the puzzle with finesse / Correct! Your skill grows like my rabbits: 1, 1, 2, 3, 5... / A golden answer, almost as fine as the golden ratio. / Well done. You add up as neatly as my sequence. / Correct! You'd have made a fine merchant in Pisa.
   - Fibonacci wrong: Feel the force of my wrath! / Wrong! Even the Leaning Tower stands straighter than that! / Wrong! That answer is far from golden. / Your answer is spiralling out of control! / 1, 1, 2, 3, 5, 8... and you still missed it!
-- 13 Dec 2026: beta loader `perboss8` (v=16) fits the question to its panel. Under 1000px wide it shrinks by row count (all `\\` rows, tables included, plus 2 when the answers are grids): 5 rows 0.9em, 6 rows 0.84em, 7 rows 0.78em, 8+ rows 0.72em (also 0.9em for 4 text lines). At 1000px+ only 8+ rows shrink (0.9em). Then, while a KaTeX line (`.katex-html>.base`) is wider than the panel, it steps down 0.05em, never below 0.72em, and turns the panel's sideways scroll off when every line fits; at 80, 400 and 1200 ms after render it also shrinks (down to 0.6em) while the nearest scrolling panel still overflows, so tall tables and grid answers don't push Lives/Submit off at 700px (v=14: bank tables showed a scrollbar from invisible KaTeX struts although they fitted). Moves live with the loader.
+- 13 Dec 2026: beta prototype `index-ByfJ-02P-layout17.js?v=17` uses
+  `maths-layout-v17.js` and `battle-layout-v17.css`. The renderer allows
+  top-level KaTeX prose to wrap and preserves compound maths (fractions,
+  tables and grids). Oversized maths can scroll within its question or
+  option. The question and options scroll vertically as a group when needed,
+  with Lives and Submit outside that scroll area and boss feedback above it.
+  Layout recomputes via CSS on resize. The previous timed font shrinking and
+  hidden horizontal overflow were removed.
+- Beta `topic-scope-v17.js` shares normalised topic/difficulty selection and a
+  save key between the loader and `session-tracker-v3.js`.
+  Custom topics use `algebrawl_save_data:beta:<slug>:<difficulty>`. Old shared
+  saves have no provenance, so customised links start fresh. The default game
+  still reads its existing save. Class-session board peaks retain their
+  existing aggregation. See the Year 7 beta results for layout regression checks.
 - 13 Dec 2026: browser beta-test handover for Muse: `beta-tests/algebrawl-quadratics/HANDOVER-Y7-BETA-TEST.md` (all 28 Year 7 topics, boss lines, 9 test steps, scoring). Results go in `BETA-TEST-RESULTS-Y7.md` in the same folder.
