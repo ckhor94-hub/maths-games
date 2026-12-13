@@ -208,8 +208,8 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
   - Newton wrong: Another mistake. Your defeat is only a matter of time. / For every answer, an equal and opposite mistake! / Wrong! Gravity is pulling your score back down. / I invented calculus, and you got that wrong? / Even my prism can't make that answer shine.
   - Fibonacci correct: You've solved the puzzle with finesse / Correct! Your skill grows like my rabbits: 1, 1, 2, 3, 5... / A golden answer, almost as fine as the golden ratio. / Well done. You add up as neatly as my sequence. / Correct! You'd have made a fine merchant in Pisa.
   - Fibonacci wrong: Feel the force of my wrath! / Wrong! Even the Leaning Tower stands straighter than that! / Wrong! That answer is far from golden. / Your answer is spiralling out of control! / 1, 1, 2, 3, 5, 8... and you still missed it!
-- 13 Dec 2026: beta prototype `index-ByfJ-02P-layout17.js?v=17` uses
-  `maths-layout-v17.js` and `battle-layout-v17.css`. The renderer allows
+- 13 Dec 2026: beta prototype `index-ByfJ-02P-layout18.js?v=18` uses
+  `maths-layout-v18.js` and `battle-layout-v18.css`. The renderer allows
   top-level KaTeX prose to wrap and preserves compound maths (fractions,
   tables and grids). Oversized maths can scroll within its question or
   option. The question and options scroll vertically as a group when needed,

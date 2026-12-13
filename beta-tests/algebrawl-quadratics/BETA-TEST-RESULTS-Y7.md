@@ -64,8 +64,9 @@ tested yet — Calvin stopped at batch 1 on 2026-12-13.
 
 ## Shared layout and save fix — 13 Dec 2026 (AWST)
 
-The batch 1 scores above are the pre-fix results. Beta layout v17 removes the
-timed width and height shrinking. KaTeX prose wraps, while fractions and
+The batch 1 scores above are the pre-fix results. Beta layout v18 removes the
+timed width and height shrinking, and targets the bundled KaTeX version’s
+`katex-base` elements so prose wraps. Fractions and
 tables keep their mathematical structure. Exceptionally wide maths can scroll
 inside the question or option that contains it. The content area can scroll
 vertically with Lives and Submit visible below it, and the boss response is

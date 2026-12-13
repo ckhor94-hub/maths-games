@@ -53,6 +53,11 @@ main:has(.ab-battle) {
   overflow-x: auto;
 }
 
+/* Allow room for KaTeX's fraction and table struts at the bottom. */
+.ab-maths.question-formula {
+  padding-block: 0.25rem;
+}
+
 .ab-maths .katex-html {
   display: block;
   inline-size: fit-content;
@@ -62,11 +67,11 @@ main:has(.ab-battle) {
   white-space: normal;
 }
 
-.ab-maths .katex-html > .base {
+.ab-maths .katex-html > :is(.katex-base, .base) {
   white-space: nowrap;
 }
 
-.ab-maths .katex-html > .ab-prose-line {
+.ab-maths .katex-html > :is(.katex-base, .base).ab-prose-line {
   display: inline;
   white-space: normal;
 }

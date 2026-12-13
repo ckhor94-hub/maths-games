@@ -1,7 +1,7 @@
 // Only top-level prose can reflow. Keep the KaTeX boxes inside fractions,
 // matrices and other compound maths intact.
 function allowProseToWrap(root) {
-  for (const prose of root.querySelectorAll('.katex-html > .base > .text')) {
+  for (const prose of root.querySelectorAll('.katex-html > :is(.katex-base, .base) > .text')) {
     prose.classList.add('ab-prose');
     prose.parentElement.classList.add('ab-prose-line');
     const walker = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT);
