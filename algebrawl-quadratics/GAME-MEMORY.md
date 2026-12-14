@@ -197,12 +197,14 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - 13 Dec 2026: Calvin approved the 28 Year 7 topics. Production prototype
-  asset is `prototype/assets/index-ByfJ-02P-layout19.js?v=19`, mirrored in
+  asset is `prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20` (v20,
+  14 Dec 2026; v19 was `index-ByfJ-02P-layout19.js`), mirrored in
   `web/public/prototype/`. The teacher index and Preview link the approved
   files. Every Year 7 bank has 18 questions per boss and per difficulty.
 - Feedback in both the original and the prototype is the verdict plus one
   randomly chosen boss line, with no repeat on consecutive answers and no
-  solution. The original uses `assets/index-BHSIyAze-lines19.js?v=19`.
+  solution. The original uses `assets/index-BHSIyAze-nocontinue20.js?v=20`
+  (v19 was `index-BHSIyAze-lines19.js`).
   Source equivalents live in `web/src/game/enemies/` and `FightEnemy.tsx`.
   - Gauss correct: Not bad, but I'll still win! / Lucky guess? I summed 1 to 100 faster as a boy! / Correct... but one point is just noise on my bell curve. / Fine work, but I measured the Earth itself! / I found Ceres hiding in the sky. I'll find your mistakes too!
   - Gauss wrong: As expected! You're no match for my equations! / Wrong! Even my elimination method can't save you now. / That answer sits way out on the tail of my bell curve! / Wrong! I drew a perfect 17-sided shape. Can you not do this? / Wrong! I never publish work with a mistake in it.
@@ -225,4 +227,4 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
   default game still reads its existing save. Class-session board peaks retain their
   existing aggregation. See the Year 7 beta results for layout regression checks.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
-- 14 Dec 2026: beta-only no-Continue test at `beta-tests/algebrawl-quadratics/prototype/` (`assets/index-ByfJ-02P-nocontinue-beta1.js?v=beta1`, patched copy of production `index-ByfJ-02P-layout19.js` with the CONTINUE GAME button removed from rendering; asset/topic paths repointed to production). Production original + prototype unchanged. Pending Calvin's check: https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic=adding-subtracting-fractions-year7&difficulty=extension&v=beta1 — if approved, remove the button in source (`web/src` SELECT MODE component), rebuild original + prototype bundles cache-busted, and delete the beta copy in the same push.
+- 14 Dec 2026: CONTINUE GAME button removed from SELECT MODE in production (Calvin approved after checking the beta; beta copy in `beta-tests/` deleted in the promotion). Both games now show only START NEW GAME and BACK TO MAIN MENU. Prototype bundle `prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20` (mirrored in `web/public/prototype/`), original `assets/index-BHSIyAze-nocontinue20.js?v=20`; source `web/src/components/PlayMenu.tsx` and `web/src/App.tsx` no longer have a continue handler, so rebuilds keep it removed. Saves still written with the same scoped keys, but no Continue entry point.

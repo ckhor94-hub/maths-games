@@ -381,7 +381,7 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
-- **2026-12-14 beta (pending Calvin check):** Algebrawl no-Continue test in `beta-tests/algebrawl-quadratics/prototype/` (patched copy of production v19 bundle, CONTINUE GAME removed; production unchanged). Check: https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic=adding-subtracting-fractions-year7&difficulty=extension&v=beta1 — promote only on Calvin's approval, deleting the beta copy in the same push.
+- **2026-12-14:** Algebrawl CONTINUE GAME button removed in production (Calvin checked the beta, then approved promotion; beta copy deleted). SELECT MODE now shows only START NEW GAME and BACK TO MAIN MENU in both the original (`assets/index-BHSIyAze-nocontinue20.js?v=20`) and prototype (`prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20`, mirrored in `web/public/prototype/`); source `PlayMenu.tsx`/`App.tsx` updated to match. Saves are still written (scoped topic/difficulty keys unchanged) but there is no Continue entry point.
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe

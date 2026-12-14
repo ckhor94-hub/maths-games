@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import type { ScreenType, PlayerState } from './game/types';
 import { EnemyBase, Gauss, Newton, Fibonacci } from './game/enemies';
-import { saveGame, loadSavedGame } from './game/storage';
+import { saveGame } from './game/storage';
 import { RetroScreen } from './components/RetroScreen';
 import { MainMenu } from './components/MainMenu';
 import { PlayMenu } from './components/PlayMenu';
@@ -47,27 +47,6 @@ export const App: React.FC = () => {
       { id: 'fibonacci', defeated: false },
     ]);
     setCurrentScreen('GAME_INTRO');
-  };
-
-  // Continue game action
-  const handleContinueGame = (loadedName: string) => {
-    const saved = loadSavedGame();
-    if (saved) {
-      setPlayerName(saved.playerName);
-      setPlayer({ name: saved.playerName, hp: 3, maxHp: 3, atk: 20 });
-
-      const newEnemies = [
-        new Gauss(saved.enemies.find((e) => e.id === 'gauss')?.defeated ?? false),
-        new Newton(saved.enemies.find((e) => e.id === 'newton')?.defeated ?? false),
-        new Fibonacci(saved.enemies.find((e) => e.id === 'fibonacci')?.defeated ?? false),
-      ];
-      setEnemies(newEnemies);
-    } else {
-      setPlayerName(loadedName);
-      setPlayer({ name: loadedName, hp: 3, maxHp: 3, atk: 20 });
-      resetEnemies();
-    }
-    setCurrentScreen('ENEMY_SELECTION');
   };
 
   // Select enemy to fight
@@ -124,7 +103,6 @@ export const App: React.FC = () => {
       {currentScreen === 'PLAY_MENU' && (
         <PlayMenu
           onStartNewGame={() => handleStartNewGame('Hero')}
-          onContinueGame={handleContinueGame}
           onBackToMainMenu={() => setCurrentScreen('MAIN_MENU')}
         />
       )}
