@@ -25,3 +25,10 @@ overseer). Update your row there in the same push as any topic work.
 Live testing: always delegate live/browser testing to the `live-tester` subagent
 (`.codex/agents/live-tester.toml`, runs on GPT-6.1 Terra at medium reasoning
 effort). Never run browser tests in the main session.
+
+## Handover formatting
+
+When writing a handover for Calvin to copy into another chat or give to another AI,
+put the entire handover in a single plain-text code block. Write all links as full,
+plain-text URLs, not as Markdown hyperlinks, so they remain visible and can be
+copied with the handover.
