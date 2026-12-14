@@ -15,6 +15,7 @@
 >    SmartScreen cleared, etc.). Keep it short, factual and dated. **Keep the
 >    pointers to each game's MD file current, and update that game's per-game MD
 >    in the same push too.** Do not finish a change without updating this file.
+    Also update `CHANGELOG.md` in the same push (newest first: date, what changed, commit if known).
 > 4. If this file and a per-game MD disagree, trust the per-game MD for that game's
 >    mechanics and fix this file.
 > 5. **Per-game MD = `GAME-MEMORY.md` at that game's repo root** (Calvin
