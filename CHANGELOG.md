@@ -3,6 +3,14 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-14 — Year 8 plan, stage 1 (syllabus check)
+
+- `TOPIC-PLAN-Y8-CHECK.md` added: Year 8 algebra checked against SCSA
+  Year 7 and Year 9. No 2027 Year 8 course outline was available.
+- `TOPIC-PLAN-Y7-Y8.md`: Y8-05, Y8-07, Y8-08 and Y8-09 rows narrowed to
+  Year 8 content (numerical index bases only, numerical common factor only,
+  no brackets or unknowns on both sides, x² = k with k > 0 only).
+
 ## 2026-12-14 — Algebrawl v23
 
 - ABOUT THE GAME replaced with Calvin's approved funny story (escaped
