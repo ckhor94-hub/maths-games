@@ -381,6 +381,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
+- **2026-12-14 beta (pending Calvin check):** Algebrawl no-Continue test in `beta-tests/algebrawl-quadratics/prototype/` (patched copy of production v19 bundle, CONTINUE GAME removed; production unchanged). Check: https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic=adding-subtracting-fractions-year7&difficulty=extension&v=beta1 — promote only on Calvin's approval, deleting the beta copy in the same push.
+
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe
    Browsing "Dangerous site" warning still appears intermittently on
