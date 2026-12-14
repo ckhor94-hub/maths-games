@@ -241,7 +241,8 @@ Sample topics everywhere are awaiting Calvin's approval.
 ### Algebrawl Quadratics — DONE, topic-swappable + typed + boss board
 
 - Real Algebrawl look/boss fight/hearts/HP/sounds unchanged; student link
-  shows start menu (Play → enemy selection), topic/difficulty baked in.
+  shows start menu (Play starts a new game directly, skipping SELECT MODE;
+  PlayMenu code kept dormant), topic/difficulty baked in.
   Defeating a boss advances Gauss → Newton → Fibonacci via Next Boss;
   defeat retries same boss; all defeated = champion screen.
   (Fixed 2026-12-09: previously skipped menu and victory reload reset to Gauss;
@@ -379,8 +380,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
-Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v21
-(Leonardo Fibonacci, no Continue button).
+Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v22
+(Leonardo Fibonacci, no Continue button, PLAY skips SELECT MODE).
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe
@@ -425,7 +426,7 @@ Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v21
 - Saves are scoped to topic and normalised difficulty; scoped beta save
   keys retained for continuity. Boss feedback: verdict plus a random boss
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
-  solution. Current assets are v21 (see `CHANGELOG.md`).
+  solution. Current assets are v22 (see `CHANGELOG.md`).
 
 ## Teacher index redesign (10 Dec 2026)
 

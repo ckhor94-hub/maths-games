@@ -20,8 +20,10 @@ different repos). Keep pointers current. Also update repo-root `CHANGELOG.md` in
 
 Boss-fight algebra game. Students answer maths questions to damage bosses in
 order Gauss → Newton → Leonardo Fibonacci; hearts/HP, sounds and boss dialogue are part
-of the game. Start menu first: Play → enemy selection. Do not skip the start
-menu, and do not reload/reset students back to Gauss on victory — defeating a
+of the game. Start menu first: Play starts a new game directly (intro,
+then enemy selection), skipping SELECT MODE since v22; PlayMenu code is
+kept dormant in case menu options are wanted later. Do not skip the start
+menu itself, and do not reload/reset students back to Gauss on victory — defeating a
 boss shows Next Boss and advances; defeat retries the same boss.
 
 ## Original vs prototype
@@ -105,7 +107,8 @@ Full schema is in the merged topic guide below. Essentials:
 
 1. Wait for the GitHub Actions deploy; check the topic JSON and prototype page
    return HTTP 200.
-2. Browser-test the student link: start menu shows, Play → enemy selection,
+2. Browser-test the student link: start menu shows, Play → intro → enemy
+   selection (SELECT MODE skipped),
    intro names the topic, first question matches topic/difficulty, no
    solution or answer reveal in feedback. A wrong answer costs a life and
    retries the same question.
@@ -116,7 +119,8 @@ Full schema is in the merged topic guide below. Essentials:
 
 ## Status and known issues
 
-- Current production: v21 (Leonardo Fibonacci, no Continue button).
+- Current production: v22 (Leonardo Fibonacci, no Continue button,
+  PLAY skips SELECT MODE, PlayMenu code dormant).
   Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.
@@ -137,7 +141,8 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 ## What this is
 - Repo: `ckhor94-hub/maths-games/algebrawl-quadratics`. Live original: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/
 - Pages serves the committed production files. Keep `web/public/prototype/` in sync so a rebuild preserves the prototype served at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/
-- Prototype is a built copy of the real game (React/TypeScript/Vite/KaTeX) with a minimal patch: `?topic=<slug>&difficulty=general|extension` loads the topic but still shows the start menu (Play → enemy selection); defeating a boss shows Next Boss and advances Gauss → Newton → Leonardo Fibonacci (defeat retries same boss), all defeated shows champion screen. Do NOT skip the start menu or reload on victory — that reset students to Gauss (fixed 2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`), loads `topics/<slug>.json`, keeps look, hearts, boss HP, sounds and mechanics. Feedback shows the verdict and a boss line. Wrong answers retry the same question.
+- Prototype is a built copy of the real game (React/TypeScript/Vite/KaTeX) with a minimal patch: `?topic=<slug>&difficulty=general|extension` loads the topic but still shows the start menu (Play starts a new game
+  directly, skipping SELECT MODE); defeating a boss shows Next Boss and advances Gauss → Newton → Leonardo Fibonacci (defeat retries same boss), all defeated shows champion screen. Do NOT skip the start menu or reload on victory — that reset students to Gauss (fixed 2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`), loads `topics/<slug>.json`, keeps look, hearts, boss HP, sounds and mechanics. Feedback shows the verdict and a boss line. Wrong answers retry the same question.
 - NEVER edit working game files (`web/src/`, workflow, root files) for a topic change. Topic changes touch only `web/public/prototype/topics/<slug>.json` (and teacher manifest, below).
 
 ## Add a topic
@@ -207,13 +212,13 @@ and scrolls. Enemy-select boss names reserve two-line height
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - 13 Dec 2026: Calvin approved the 28 Year 7 topics. Production prototype
-  asset is `prototype/assets/index-ByfJ-02P-leonardo21.js?v=21` (v21,
+  asset is `prototype/assets/index-ByfJ-02P-skipmenu22.js?v=22` (v22,
   14 Dec 2026), mirrored in
   `web/public/prototype/`. The teacher index and Preview link the approved
   files. Every Year 7 bank has 18 questions per boss and per difficulty.
 - Feedback in both the original and the prototype is the verdict plus one
   randomly chosen boss line, with no repeat on consecutive answers and no
-  solution. The original uses `assets/index-BHSIyAze-leonardo21.js?v=21`.
+  solution. The original uses `assets/index-BHSIyAze-skipmenu22.js?v=22`.
   Source equivalents live in `web/src/game/enemies/` and `FightEnemy.tsx`.
   - Gauss correct: Not bad, but I'll still win! / Lucky guess? I summed 1 to 100 faster as a boy! / Correct... but one point is just noise on my bell curve. / Fine work, but I measured the Earth itself! / I found Ceres hiding in the sky. I'll find your mistakes too!
   - Gauss wrong: As expected! You're no match for my equations! / Wrong! Even my elimination method can't save you now. / That answer sits way out on the tail of my bell curve! / Wrong! I drew a perfect 17-sided shape. Can you not do this? / Wrong! I never publish work with a mistake in it.
@@ -236,4 +241,7 @@ and scrolls. Enemy-select boss names reserve two-line height
   default game still reads its existing save. Class-session board peaks retain their
   existing aggregation. See the Year 7 beta results for layout regression checks.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
-- Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); SELECT MODE shows only START NEW GAME and BACK TO MAIN MENU (no Continue). History in repo-root `CHANGELOG.md`.
+- Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
+  SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE
+  code kept dormant; enemy-select back reads BACK TO MAIN MENU and goes
+  home. No Continue button. History in repo-root `CHANGELOG.md`.

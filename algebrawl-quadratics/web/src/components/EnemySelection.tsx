@@ -136,7 +136,7 @@ export const EnemySelection: React.FC<EnemySelectionProps> = ({
           }}
           className="btn-algebrawl py-2 px-6 rounded text-sm sm:text-base font-bold shadow"
         >
-          BACK TO PLAY MENU
+          BACK TO MAIN MENU
         </button>
       </div>
 

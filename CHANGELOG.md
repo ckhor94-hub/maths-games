@@ -3,6 +3,17 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-14 — Algebrawl v22
+
+- PLAY on the home screen now skips the SELECT MODE menu and starts a new
+  game directly (intro, then enemy selection) in all Algebrawls:
+  production prototype, original, `web/public` mirror and source.
+- SELECT MODE / PlayMenu code kept in place dormant, in case menu options
+  are wanted later. Enemy-select back button now reads BACK TO MAIN MENU
+  and returns home instead of re-opening SELECT MODE.
+- Assets: prototype `index-ByfJ-02P-skipmenu22.js?v=22`, original
+  `index-BHSIyAze-skipmenu22.js?v=22`.
+
 ## 2026-12-14 — Changelog
 
 - This `CHANGELOG.md` created; dated change history moved here from

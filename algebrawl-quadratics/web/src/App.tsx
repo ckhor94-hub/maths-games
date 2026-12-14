@@ -94,12 +94,14 @@ export const App: React.FC = () => {
     <RetroScreen title="ALGEBRAWL - MATH BATTLE ARENA">
       {currentScreen === 'MAIN_MENU' && (
         <MainMenu
-          onPlay={() => setCurrentScreen('PLAY_MENU')}
+          onPlay={() => handleStartNewGame('Hero')}
           onTutorial={() => setCurrentScreen('TUTORIAL')}
           onAbout={() => setCurrentScreen('ABOUT_GAME')}
         />
       )}
 
+      {/* SELECT MODE (PlayMenu) is dormant since v22: PLAY starts a new game
+          directly. Code kept in case Calvin wants menu options later. */}
       {currentScreen === 'PLAY_MENU' && (
         <PlayMenu
           onStartNewGame={() => handleStartNewGame('Hero')}
@@ -123,7 +125,7 @@ export const App: React.FC = () => {
           enemies={enemies}
           onSelectEnemy={handleSelectEnemy}
           onAllDefeated={() => setCurrentScreen('VICTORY_SCREEN')}
-          onBackToPlayMenu={() => setCurrentScreen('PLAY_MENU')}
+          onBackToPlayMenu={() => setCurrentScreen('MAIN_MENU')}
         />
       )}
 
