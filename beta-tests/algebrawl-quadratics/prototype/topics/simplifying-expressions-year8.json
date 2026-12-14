@@ -29,12 +29,12 @@
       "prompt": "Simplify 3a + 5a.",
       "latex": "\\text{Simplify }3a+5a\\text{.}",
       "options": [
-        "8a",
-        "8a^{2}",
+        "8",
         "15a",
-        "8"
+        "8a^{2}",
+        "8a"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "3a and 5a are like terms, so add the coefficients: 3 + 5 = 8. The answer is 8a.",
       "estimatedSeconds": 45
     },
@@ -63,12 +63,12 @@
       "prompt": "Simplify 9m − 4m.",
       "latex": "\\text{Simplify }9m-4m\\text{.}",
       "options": [
-        "13m",
-        "5m",
+        "5m^{2}",
         "5",
-        "5m^{2}"
+        "13m",
+        "5m"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Like terms: subtract the coefficients 9 − 4 = 5. The answer is 5m.",
       "estimatedSeconds": 45
     },
@@ -81,12 +81,12 @@
       "prompt": "Which pair are like terms?",
       "latex": "\\text{Which pair are like terms?}",
       "options": [
-        "4b\\text{ and }7b",
         "4b\\text{ and }4c",
+        "4b\\text{ and }7b",
         "4b\\text{ and }4",
         "4b\\text{ and }b^{2}"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Like terms have exactly the same letters with the same powers. 4b and 7b both have just b.",
       "estimatedSeconds": 45
     },
@@ -115,12 +115,12 @@
       "prompt": "Simplify 4a + 3b + 2a.",
       "latex": "\\text{Simplify }4a+3b+2a\\text{.}",
       "options": [
-        "9ab",
         "6a+3b",
+        "7a+2b",
         "9a",
-        "7a+2b"
+        "9ab"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Collect the a terms: 4a + 2a = 6a. The 3b is not a like term, so it stays. The answer is 6a + 3b.",
       "estimatedSeconds": 45
     },
@@ -133,12 +133,12 @@
       "prompt": "Simplify 5x + 2y + 3x + 4y.",
       "latex": "\\text{Simplify }5x+2y+3x+4y\\text{.}",
       "options": [
-        "14xy",
-        "8x+6",
         "8x+6y",
-        "8x^{2}+6y^{2}"
+        "8x+6",
+        "8x^{2}+6y^{2}",
+        "14xy"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "x terms: 5x + 3x = 8x. y terms: 2y + 4y = 6y. The answer is 8x + 6y.",
       "estimatedSeconds": 45
     },
@@ -187,8 +187,8 @@
       "options": [
         "3a+7",
         "10a",
-        "2a+8",
-        "9a"
+        "9a",
+        "2a+8"
       ],
       "correctIndex": 0,
       "explanation": "2a + a = 3a. The 7 is a constant, so it stays. The answer is 3a + 7.",
@@ -217,14 +217,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is equivalent to 6c + 4d − 2c?",
-      "latex": "\\text{Which expression is equivalent to}\\\\ 6c+4d-2c\\text{?}",
+      "latex": "\\text{Which expression is}\\\\ \\text{equivalent to }6c+4d-2c\\text{?}",
       "options": [
-        "8c+4d",
-        "4c+4d",
         "8cd",
-        "4c-4d"
+        "4c-4d",
+        "4c+4d",
+        "8c+4d"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "c terms: 6c − 2c = 4c. The 4d stays. The answer is 4c + 4d.",
       "estimatedSeconds": 45
     },
@@ -272,12 +272,12 @@
       "prompt": "Simplify 3m + 4n − m + 2n.",
       "latex": "\\text{Simplify }3m+4n-m+2n\\text{.}",
       "options": [
+        "4m+6n",
         "3m+6n",
         "2m+6n",
-        "4m+6n",
         "8mn"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "m terms: 3m − m = 2m. n terms: 4n + 2n = 6n. The answer is 2m + 6n.",
       "estimatedSeconds": 45
     },
@@ -290,12 +290,12 @@
       "prompt": "Simplify 7t − 7t.",
       "latex": "\\text{Simplify }7t-7t\\text{.}",
       "options": [
-        "t",
-        "14t",
         "1",
-        "0"
+        "0",
+        "14t",
+        "t"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "Seven t take away seven t leaves nothing, so the answer is 0.",
       "estimatedSeconds": 45
     },
@@ -323,12 +323,12 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides 2x, 3x and 4x. Which expression is its perimeter?",
-      "latex": "\\text{A triangle has sides }2x\\text{, }3x\\text{ and }4x\\\\ \\text{. Which expression is its}\\\\ \\text{perimeter?}",
+      "latex": "\\text{A triangle has sides}\\\\ 2x\\text{, }3x\\text{ and }4x\\text{.}\\\\ \\text{Which expression is its perimeter?}",
       "options": [
-        "24x^{3}",
+        "24x",
         "9x",
-        "9x^{3}",
-        "24x"
+        "24x^{3}",
+        "9x^{3}"
       ],
       "correctIndex": 1,
       "explanation": "Perimeter means add the sides: 2x + 3x + 4x = 9x.",
@@ -343,12 +343,12 @@
       "prompt": "Simplify 3 × 4a.",
       "latex": "\\text{Simplify }3\\times4a\\text{.}",
       "options": [
+        "12a",
         "7a",
         "12+a",
-        "3+4a",
-        "12a"
+        "3+4a"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Multiply the numbers: 3 × 4 = 12. The answer is 12a.",
       "estimatedSeconds": 55
     },
@@ -377,12 +377,12 @@
       "prompt": "Simplify 2a × 3b.",
       "latex": "\\text{Simplify }2a\\times3b\\text{.}",
       "options": [
-        "6ab",
-        "5ab",
         "2a+3b",
-        "6a"
+        "5ab",
+        "6a",
+        "6ab"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Multiply the numbers (2 × 3 = 6) and write the letters together: 6ab.",
       "estimatedSeconds": 55
     },
@@ -395,12 +395,12 @@
       "prompt": "Simplify 4x × 5y.",
       "latex": "\\text{Simplify }4x\\times5y\\text{.}",
       "options": [
-        "9xy",
         "20xy",
         "4x+5y",
+        "9xy",
         "20x"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Multiply the numbers (4 × 5 = 20) and write the letters together: 20xy.",
       "estimatedSeconds": 55
     },
@@ -430,12 +430,12 @@
       "prompt": "Simplify 3p × 2q × 5.",
       "latex": "\\text{Simplify }3p\\times2q\\times5\\text{.}",
       "options": [
-        "10pq",
+        "6pq",
         "11pq",
-        "30pq",
-        "6pq"
+        "10pq",
+        "30pq"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Multiply the numbers: 3 × 2 × 5 = 30. The answer is 30pq.",
       "estimatedSeconds": 55
     },
@@ -448,12 +448,12 @@
       "prompt": "Simplify m × m.",
       "latex": "\\text{Simplify }m\\times m\\text{.}",
       "options": [
-        "2m",
-        "m^{2}",
         "2m^{2}",
-        "m"
+        "m",
+        "m^{2}",
+        "2m"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "m × m is m squared, written m². (2m would be m + m.)",
       "estimatedSeconds": 55
     },
@@ -482,12 +482,12 @@
       "prompt": "Simplify 2x × 3x.",
       "latex": "\\text{Simplify }2x\\times3x\\text{.}",
       "options": [
-        "5x^{2}",
-        "6x",
+        "5x",
         "6x^{2}",
-        "5x"
+        "5x^{2}",
+        "6x"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Multiply the numbers: 2 × 3 = 6. Multiply the letters: x × x = x². The answer is 6x².",
       "estimatedSeconds": 55
     },
@@ -500,12 +500,12 @@
       "prompt": "Which is equal to 7y × 2?",
       "latex": "\\text{Which is equal to }7y\\times2\\text{?}",
       "options": [
-        "14y",
-        "9y",
+        "14+y",
         "7y+2",
-        "14+y"
+        "14y",
+        "9y"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "7 × 2 = 14, so 7y × 2 = 14y.",
       "estimatedSeconds": 55
     },
@@ -535,12 +535,12 @@
       "prompt": "Simplify 5 × k × k.",
       "latex": "\\text{Simplify }5\\times k\\times k\\text{.}",
       "options": [
-        "10k",
-        "5k",
+        "25k^{2}",
         "5k^{2}",
-        "25k^{2}"
+        "10k",
+        "5k"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "k × k = k², so 5 × k × k = 5k².",
       "estimatedSeconds": 55
     },
@@ -553,12 +553,12 @@
       "prompt": "Simplify 8a × 1/2.",
       "latex": "\\text{Simplify }8a\\times\\dfrac{1}{2}\\text{.}",
       "options": [
+        "\\dfrac{1}{16}a",
         "16a",
-        "4a",
         "8.5a",
-        "\\dfrac{1}{16}a"
+        "4a"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Half of 8 is 4, so 8a × ½ = 4a.",
       "estimatedSeconds": 55
     },
@@ -569,7 +569,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 3x long and 2y wide. Simplify its area, 3x × 2y.",
-      "latex": "\\text{A rectangle is }3x\\text{ long and }2y\\\\ \\text{wide. Simplify its area, }3x\\times2y\\text{.}",
+      "latex": "\\text{A rectangle is }3x\\\\ \\text{long and }2y\\text{ wide.}\\\\ \\text{Simplify its area, }3x\\times2y\\text{.}",
       "acceptedAnswers": [
         "6xy",
         "6yx"
@@ -589,9 +589,9 @@
       "latex": "\\text{Simplify }2ab\\times3c\\text{.}",
       "options": [
         "5abc",
-        "2ab+3c",
+        "6ab",
         "6abc",
-        "6ab"
+        "2ab+3c"
       ],
       "correctIndex": 2,
       "explanation": "Multiply the numbers: 2 × 3 = 6. Write all the letters together: 6abc.",
@@ -607,11 +607,11 @@
       "latex": "\\text{Simplify }10\\times0.5m\\text{.}",
       "options": [
         "10.5m",
+        "5m",
         "50m",
-        "0.5m",
-        "5m"
+        "0.5m"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "10 × 0.5 = 5, so the answer is 5m.",
       "estimatedSeconds": 55
     },
@@ -640,12 +640,12 @@
       "prompt": "Which expression means 4 × n × p?",
       "latex": "\\text{Which expression means }4\\times n\\times p\\text{?}",
       "options": [
-        "4+n+p",
         "4np",
+        "n^{4}p",
         "4n+p",
-        "n^{4}p"
+        "4+n+p"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "In algebra we leave out the × signs and write the number first: 4np.",
       "estimatedSeconds": 55
     },
@@ -655,15 +655,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 12x ÷ 4.",
-      "latex": "\\text{Simplify }12x\\div4\\text{.}",
+      "prompt": "Simplify 12x/4.",
+      "latex": "\\text{Simplify }\\dfrac{12x}{4}\\text{.}",
       "options": [
-        "3x",
-        "48x",
         "8x",
-        "3"
+        "3",
+        "48x",
+        "3x"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "12 ÷ 4 = 3, so 12x ÷ 4 = 3x.",
       "estimatedSeconds": 70
     },
@@ -673,8 +673,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Simplify 20a ÷ 5.",
-      "latex": "\\text{Simplify }20a\\div5\\text{.}",
+      "prompt": "Simplify 20a/5.",
+      "latex": "\\text{Simplify }\\dfrac{20a}{5}\\text{.}",
       "acceptedAnswers": [
         "4a"
       ],
@@ -692,12 +692,12 @@
       "prompt": "Simplify 18m/6.",
       "latex": "\\text{Simplify }\\dfrac{18m}{6}\\text{.}",
       "options": [
+        "3",
         "12m",
-        "3m",
         "108m",
-        "3"
+        "3m"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "18 ÷ 6 = 3, so 18m ÷ 6 = 3m.",
       "estimatedSeconds": 70
     },
@@ -707,15 +707,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 15x ÷ 3x.",
-      "latex": "\\text{Simplify }15x\\div3x\\text{.}",
+      "prompt": "Simplify 15x/3x.",
+      "latex": "\\text{Simplify }\\dfrac{15x}{3x}\\text{.}",
       "options": [
-        "5x",
         "12x",
-        "5x^{2}",
-        "5"
+        "5",
+        "5x",
+        "5x^{2}"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "15 ÷ 3 = 5 and x ÷ x = 1. So 15x ÷ 3x = 5.",
       "estimatedSeconds": 70
     },
@@ -741,15 +741,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 12ab ÷ 4a.",
-      "latex": "\\text{Simplify }12ab\\div4a\\text{.}",
+      "prompt": "Simplify 12ab/4a.",
+      "latex": "\\text{Simplify }\\dfrac{12ab}{4a}\\text{.}",
       "options": [
+        "3a",
         "3ab",
-        "3b",
         "8b",
-        "3a"
+        "3b"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "12 ÷ 4 = 3, and the a cancels. The answer is 3b.",
       "estimatedSeconds": 70
     },
@@ -759,11 +759,11 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 3p ÷ 6.",
-      "latex": "\\text{Simplify }3p\\div6\\text{.}",
+      "prompt": "Simplify 3p/6.",
+      "latex": "\\text{Simplify }\\dfrac{3p}{6}\\text{.}",
       "options": [
-        "2p",
         "\\dfrac{2}{p}",
+        "2p",
         "\\dfrac{p}{2}",
         "18p"
       ],
@@ -777,8 +777,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Simplify 24k ÷ 8.",
-      "latex": "\\text{Simplify }24k\\div8\\text{.}",
+      "prompt": "Simplify 24k/8.",
+      "latex": "\\text{Simplify }\\dfrac{24k}{8}\\text{.}",
       "acceptedAnswers": [
         "3k"
       ],
@@ -796,12 +796,12 @@
       "prompt": "Simplify 10xy/5x.",
       "latex": "\\text{Simplify }\\dfrac{10xy}{5x}\\text{.}",
       "options": [
-        "2xy",
-        "5y",
+        "2y",
         "2x",
-        "2y"
+        "5y",
+        "2xy"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "10 ÷ 5 = 2, and the x cancels. The answer is 2y.",
       "estimatedSeconds": 70
     },
@@ -811,13 +811,13 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 8a + 2a ÷ 2.",
-      "latex": "\\text{Simplify }8a+2a\\div2\\text{.}",
+      "prompt": "Simplify 8a + 2a/2.",
+      "latex": "\\text{Simplify }8a+\\dfrac{2a}{2}\\text{.}",
       "options": [
         "5a",
         "9a",
-        "10a",
-        "9"
+        "9",
+        "10a"
       ],
       "correctIndex": 1,
       "explanation": "Divide first: 2a ÷ 2 = a. Then 8a + a = 9a.",
@@ -845,15 +845,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 4x × 3 ÷ 6.",
-      "latex": "\\text{Simplify }4x\\times3\\div6\\text{.}",
+      "prompt": "Simplify (4x × 3)/6.",
+      "latex": "\\text{Simplify }\\dfrac{4x\\times3}{6}\\text{.}",
       "options": [
-        "12x",
-        "2x",
         "2",
-        "\\dfrac{x}{2}"
+        "\\dfrac{x}{2}",
+        "2x",
+        "12x"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "4x × 3 = 12x. Then 12x ÷ 6 = 2x.",
       "estimatedSeconds": 70
     },
@@ -866,12 +866,12 @@
       "prompt": "Simplify (6a × 2b)/4.",
       "latex": "\\text{Simplify }\\dfrac{6a\\times2b}{4}\\text{.}",
       "options": [
-        "12ab",
-        "8ab",
         "3ab",
-        "3a+2b"
+        "3a+2b",
+        "12ab",
+        "8ab"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Top: 6a × 2b = 12ab. Then 12ab ÷ 4 = 3ab.",
       "estimatedSeconds": 70
     },
@@ -898,14 +898,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bag has 12x lollies. They are shared equally among 4 friends. How many does each friend get?",
-      "latex": "\\text{A bag has }12x\\text{ lollies. They are}\\\\ \\text{shared equally among 4 friends.}\\\\ \\text{How many does each friend get?}",
+      "latex": "\\text{A bag has }12x\\text{ lollies.}\\\\ \\text{They are shared equally}\\\\ \\text{among 4 friends.}\\\\ \\text{How many does each friend get?}",
       "options": [
-        "48x",
-        "8x",
         "3x",
-        "12x+4"
+        "8x",
+        "12x+4",
+        "48x"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Share means divide: 12x ÷ 4 = 3x.",
       "estimatedSeconds": 70
     },
@@ -918,12 +918,12 @@
       "prompt": "Simplify 9m/3 + m.",
       "latex": "\\text{Simplify }\\dfrac{9m}{3}+m\\text{.}",
       "options": [
+        "10m",
         "3m",
         "4m",
-        "10m",
         "4"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "9m ÷ 3 = 3m. Then 3m + m = 4m.",
       "estimatedSeconds": 70
     },
@@ -933,8 +933,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Simplify 2x × 5 ÷ 10.",
-      "latex": "\\text{Simplify }2x\\times5\\div10\\text{.}",
+      "prompt": "Simplify (2x × 5)/10.",
+      "latex": "\\text{Simplify }\\dfrac{2x\\times5}{10}\\text{.}",
       "acceptedAnswers": [
         "x",
         "1x"
@@ -954,11 +954,11 @@
       "latex": "\\text{Which of these simplifies to }6a\\text{?}",
       "options": [
         "3a+3",
-        "\\dfrac{12a}{2a}",
         "3a\\times2",
-        "2a\\times3a"
+        "2a\\times3a",
+        "\\dfrac{12a}{2a}"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "3a × 2 = 6a. The others give 3a + 3, 6 and 6a².",
       "estimatedSeconds": 70
     },
@@ -969,12 +969,12 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −m + 2 − 5m − 8 + 2m.",
-      "latex": "\\text{Simplify }-m+2-5m-8+2m\\text{.}",
+      "latex": "\\text{Simplify }{-}m+2-5m-8+2m\\text{.}",
       "options": [
         "-4m-6",
-        "-8m-6",
+        "4m-6",
         "-4m+10",
-        "4m-6"
+        "-8m-6"
       ],
       "correctIndex": 0,
       "explanation": "m terms: −m − 5m + 2m = −4m. Numbers: 2 − 8 = −6. The answer is −4m − 6.",
@@ -1003,14 +1003,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −2a − 5a.",
-      "latex": "\\text{Simplify }-2a-5a\\text{.}",
+      "latex": "\\text{Simplify }{-}2a-5a\\text{.}",
       "options": [
-        "-3a",
         "-7a",
         "7a",
+        "-3a",
         "10a"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "−2 − 5 = −7, so the answer is −7a.",
       "estimatedSeconds": 60
     },
@@ -1023,12 +1023,12 @@
       "prompt": "Simplify 4p − 9q − 6p + 2q.",
       "latex": "\\text{Simplify }4p-9q-6p+2q\\text{.}",
       "options": [
-        "-2p+7q",
         "2p-7q",
         "-2p-7q",
+        "-2p+7q",
         "-10p-7q"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "p terms: 4p − 6p = −2p. q terms: −9q + 2q = −7q. The answer is −2p − 7q.",
       "estimatedSeconds": 60
     },
@@ -1058,10 +1058,10 @@
       "prompt": "Simplify x² + 3x + 2x² − x.",
       "latex": "\\text{Simplify }x^{2}+3x+2x^{2}-x\\text{.}",
       "options": [
-        "5x^{3}",
-        "3x^{2}+2x",
         "3x^{2}+4x",
-        "2x^{2}+2x"
+        "3x^{2}+2x",
+        "2x^{2}+2x",
+        "5x^{3}"
       ],
       "correctIndex": 1,
       "explanation": "x² and x are not like terms. x² terms: x² + 2x² = 3x². x terms: 3x − x = 2x. The answer is 3x² + 2x.",
@@ -1076,12 +1076,12 @@
       "prompt": "Simplify 6ab − 2ba + ab.",
       "latex": "\\text{Simplify }6ab-2ba+ab\\text{.}",
       "options": [
-        "9ab",
-        "3ab",
         "5ab",
-        "7ab"
+        "3ab",
+        "7ab",
+        "9ab"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "ba is the same as ab, so they are like terms: 6 − 2 + 1 = 5. The answer is 5ab.",
       "estimatedSeconds": 60
     },
@@ -1092,7 +1092,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −3y + 10 − y.",
-      "latex": "\\text{Simplify }-3y+10-y\\text{.}",
+      "latex": "\\text{Simplify }{-}3y+10-y\\text{.}",
       "acceptedAnswers": [
         "10-4y",
         "-4y+10"
@@ -1112,11 +1112,11 @@
       "latex": "\\text{Simplify }7m-3n-(-2m)\\text{.}",
       "options": [
         "5m-3n",
-        "9m-3n",
+        "5m+3n",
         "9m+3n",
-        "5m+3n"
+        "9m-3n"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Subtracting −2m is the same as adding 2m: 7m + 2m = 9m. The answer is 9m − 3n.",
       "estimatedSeconds": 60
     },
@@ -1127,14 +1127,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −4x + 3y − x − 7y.",
-      "latex": "\\text{Simplify }-4x+3y-x-7y\\text{.}",
+      "latex": "\\text{Simplify }{-}4x+3y-x-7y\\text{.}",
       "options": [
-        "-5x-4y",
-        "-3x-4y",
         "-5x+4y",
+        "-3x-4y",
+        "-5x-4y",
         "5x-4y"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "x terms: −4x − x = −5x. y terms: 3y − 7y = −4y. The answer is −5x − 4y.",
       "estimatedSeconds": 60
     },
@@ -1164,11 +1164,11 @@
       "latex": "\\text{Simplify }8-3t+2t-10\\text{.}",
       "options": [
         "t-2",
+        "-t+2",
         "-t-2",
-        "-5t-2",
-        "-t+2"
+        "-5t-2"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "t terms: −3t + 2t = −t. Numbers: 8 − 10 = −2. The answer is −t − 2.",
       "estimatedSeconds": 60
     },
@@ -1179,14 +1179,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A student simplifies 5x − 2x + x and gets 2x. What is the mistake?",
-      "latex": "\\text{A student simplifies }5x-2x+x\\\\ \\text{and gets }2x\\text{. What is the mistake?}",
+      "latex": "\\text{A student simplifies}\\\\ 5x-2x+x\\text{ and gets }2x\\text{.}\\\\ \\text{What is the mistake?}",
       "options": [
-        "\\text{They subtracted the last }x",
-        "\\text{They should multiply}",
         "\\text{They added the }2x",
-        "\\text{There is no mistake}"
+        "\\text{They should multiply}",
+        "\\text{There is no mistake}",
+        "\\text{They subtracted the last }x"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "The last x is added, not subtracted: 5x − 2x + x = 4x.",
       "estimatedSeconds": 60
     },
@@ -1197,7 +1197,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −6pq + 2pq − pq.",
-      "latex": "\\text{Simplify }-6pq+2pq-pq\\text{.}",
+      "latex": "\\text{Simplify }{-}6pq+2pq-pq\\text{.}",
       "acceptedAnswers": [
         "-5pq",
         "-5qp"
@@ -1216,8 +1216,8 @@
       "prompt": "Simplify 3xy − 2x + 5yx + 4x.",
       "latex": "\\text{Simplify }3xy-2x+5yx+4x\\text{.}",
       "options": [
-        "8xy-6x",
         "-2xy+2x",
+        "8xy-6x",
         "10xy",
         "8xy+2x"
       ],
@@ -1232,14 +1232,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is NOT equivalent to 4a − 2b?",
-      "latex": "\\text{Which expression is NOT equivalent}\\\\ \\text{to }4a-2b\\text{?}",
+      "latex": "\\text{Which expression is NOT}\\\\ \\text{equivalent to }4a-2b\\text{?}",
       "options": [
-        "-2b+4a",
-        "4a+(-2b)",
         "a+3a-2b",
-        "2b-4a"
+        "-2b+4a",
+        "2b-4a",
+        "4a+(-2b)"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "2b − 4a has the signs swapped. For a = 1 and b = 0 it gives −4, but 4a − 2b gives 4.",
       "estimatedSeconds": 60
     },
@@ -1250,7 +1250,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −x − x − x.",
-      "latex": "\\text{Simplify }-x-x-x\\text{.}",
+      "latex": "\\text{Simplify }{-}x-x-x\\text{.}",
       "acceptedAnswers": [
         "-3x"
       ],
@@ -1268,9 +1268,9 @@
       "prompt": "Simplify 2m² − 5m + m² + 5m.",
       "latex": "\\text{Simplify }2m^{2}-5m+m^{2}+5m\\text{.}",
       "options": [
-        "3m^{2}-10m",
-        "3m^{2}",
         "3m^{4}",
+        "3m^{2}",
+        "3m^{2}-10m",
         "3m^{2}+10m"
       ],
       "correctIndex": 1,
@@ -1286,12 +1286,12 @@
       "prompt": "Simplify 3p × 2e × (−5).",
       "latex": "\\text{Simplify }3p\\times2e\\times(-5)\\text{.}",
       "options": [
-        "30ep",
-        "-30ep",
         "-10ep",
-        "6ep-5"
+        "30ep",
+        "6ep-5",
+        "-30ep"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "3 × 2 × (−5) = −30. Write the letters in order: −30ep.",
       "estimatedSeconds": 70
     },
@@ -1302,7 +1302,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −4a × 3b.",
-      "latex": "\\text{Simplify }-4a\\times3b\\text{.}",
+      "latex": "\\text{Simplify }{-}4a\\times3b\\text{.}",
       "acceptedAnswers": [
         "-12ab",
         "-12ba"
@@ -1319,14 +1319,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −6x × (−2y).",
-      "latex": "\\text{Simplify }-6x\\times(-2y)\\text{.}",
+      "latex": "\\text{Simplify }{-}6x\\times(-2y)\\text{.}",
       "options": [
+        "8xy",
         "-12xy",
         "-8xy",
-        "12xy",
-        "8xy"
+        "12xy"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "A negative times a negative is positive: −6 × (−2) = 12. The answer is 12xy.",
       "estimatedSeconds": 70
     },
@@ -1340,9 +1340,9 @@
       "latex": "\\text{Simplify }\\dfrac{-18m}{6}\\text{.}",
       "options": [
         "-3m",
-        "3m",
         "-12m",
-        "-3"
+        "-3",
+        "3m"
       ],
       "correctIndex": 0,
       "explanation": "−18 ÷ 6 = −3, so the answer is −3m.",
@@ -1354,8 +1354,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Simplify −20k ÷ (−4).",
-      "latex": "\\text{Simplify }-20k\\div(-4)\\text{.}",
+      "prompt": "Simplify (−20k)/(−4).",
+      "latex": "\\text{Simplify }\\dfrac{-20k}{-4}\\text{.}",
       "acceptedAnswers": [
         "5k"
       ],
@@ -1370,15 +1370,15 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 15x ÷ (−3x).",
-      "latex": "\\text{Simplify }15x\\div(-3x)\\text{.}",
+      "prompt": "Simplify 15x/(−3x).",
+      "latex": "\\text{Simplify }\\dfrac{15x}{-3x}\\text{.}",
       "options": [
-        "5",
         "-5x",
-        "5x",
-        "-5"
+        "5",
+        "-5",
+        "5x"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "15 ÷ (−3) = −5 and x ÷ x = 1. The answer is −5.",
       "estimatedSeconds": 70
     },
@@ -1389,7 +1389,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −2a × (−3a).",
-      "latex": "\\text{Simplify }-2a\\times(-3a)\\text{.}",
+      "latex": "\\text{Simplify }{-}2a\\times(-3a)\\text{.}",
       "options": [
         "-6a^{2}",
         "6a^{2}",
@@ -1422,15 +1422,15 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 3p ÷ 6p.",
-      "latex": "\\text{Simplify }3p\\div6p\\text{.}",
+      "prompt": "Simplify 3p/6p.",
+      "latex": "\\text{Simplify }\\dfrac{3p}{6p}\\text{.}",
       "options": [
-        "2",
-        "\\dfrac{p}{2}",
         "18p^{2}",
-        "\\dfrac{1}{2}"
+        "\\dfrac{p}{2}",
+        "\\dfrac{1}{2}",
+        "2"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "3 ÷ 6 = ½ and p ÷ p = 1. The answer is ½.",
       "estimatedSeconds": 70
     },
@@ -1443,12 +1443,12 @@
       "prompt": "Simplify (−12ab)/(−3b).",
       "latex": "\\text{Simplify }\\dfrac{-12ab}{-3b}\\text{.}",
       "options": [
-        "-4a",
-        "4ab",
+        "-4b",
         "4a",
-        "-4b"
+        "-4a",
+        "4ab"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "−12 ÷ (−3) = 4, and the b cancels. The answer is 4a.",
       "estimatedSeconds": 70
     },
@@ -1478,12 +1478,12 @@
       "prompt": "Simplify (4x × (−6y))/8.",
       "latex": "\\text{Simplify }\\dfrac{4x\\times(-6y)}{8}\\text{.}",
       "options": [
-        "3xy",
         "-3xy",
+        "-2xy",
         "-24xy",
-        "-2xy"
+        "3xy"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Top: 4x × (−6y) = −24xy. Then −24xy ÷ 8 = −3xy.",
       "estimatedSeconds": 70
     },
@@ -1493,15 +1493,15 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify −7a × 4b ÷ 14.",
-      "latex": "\\text{Simplify }-7a\\times4b\\div14\\text{.}",
+      "prompt": "Simplify (−7a × 4b)/14.",
+      "latex": "\\text{Simplify }\\dfrac{-7a\\times4b}{14}\\text{.}",
       "options": [
+        "-2a",
         "-2ab",
-        "2ab",
         "-28ab",
-        "-2a"
+        "2ab"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "−7a × 4b = −28ab. Then −28ab ÷ 14 = −2ab.",
       "estimatedSeconds": 70
     },
@@ -1512,7 +1512,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify (−9k)/(−9k). Type the number.",
-      "latex": "\\text{Simplify }\\dfrac{-9k}{-9k}\\text{. Type the}\\\\ \\text{number.}",
+      "latex": "\\text{Simplify }\\dfrac{-9k}{-9k}\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -1527,16 +1527,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify a ÷ 6b.",
-      "latex": "\\text{Simplify }a\\div6b\\text{.}",
+      "prompt": "Simplify 3a/18b.",
+      "latex": "\\text{Simplify }\\dfrac{3a}{18b}\\text{.}",
       "options": [
-        "6ab",
+        "\\dfrac{a}{15b}",
         "\\dfrac{6b}{a}",
-        "\\dfrac{a}{6b}",
-        "\\dfrac{a}{6}b"
+        "6ab",
+        "\\dfrac{a}{6b}"
       ],
-      "correctIndex": 2,
-      "explanation": "Write the division as a fraction: a ÷ 6b = a/(6b).",
+      "correctIndex": 3,
+      "explanation": "Divide the top and bottom by 3: 3a/(18b) = a/(6b).",
       "estimatedSeconds": 70
     },
     {
@@ -1545,8 +1545,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is equal to a ÷ 6b?",
-      "latex": "\\text{Which is equal to }a\\div6b\\text{?}",
+      "prompt": "Which is equal to a/6b?",
+      "latex": "\\text{Which is equal to }\\dfrac{a}{6b}\\text{?}",
       "options": [
         "a\\times\\dfrac{1}{6b}",
         "a\\times6b",
@@ -1554,7 +1554,7 @@
         "\\dfrac{a}{6}+b"
       ],
       "correctIndex": 0,
-      "explanation": "Dividing by 6b is the same as multiplying by 1/(6b), so a ÷ 6b = a × 1/(6b) = a/(6b).",
+      "explanation": "a/(6b) means a divided by 6b, which is the same as a multiplied by 1/(6b).",
       "estimatedSeconds": 70
     },
     {
@@ -1564,7 +1564,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −8x × 1/4.",
-      "latex": "\\text{Simplify }-8x\\times\\dfrac{1}{4}\\text{.}",
+      "latex": "\\text{Simplify }{-}8x\\times\\dfrac{1}{4}\\text{.}",
       "acceptedAnswers": [
         "-2x"
       ],
@@ -1580,14 +1580,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify −3a × 2b × (−c).",
-      "latex": "\\text{Simplify }-3a\\times2b\\times(-c)\\text{.}",
+      "latex": "\\text{Simplify }{-}3a\\times2b\\times(-c)\\text{.}",
       "options": [
         "-6abc",
+        "6ab-c",
         "6abc",
-        "-5abc",
-        "6ab-c"
+        "-5abc"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "−3 × 2 × (−1) = 6. The answer is 6abc.",
       "estimatedSeconds": 70
     },
@@ -1598,14 +1598,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has length 5x and width 3. Which expression is its perimeter?",
-      "latex": "\\text{A rectangle has length }5x\\text{ and}\\\\ \\text{width 3. Which expression is its}\\\\ \\text{perimeter?}",
+      "latex": "\\text{A rectangle has length}\\\\ 5x\\text{ and width 3.}\\\\ \\text{Which expression is its perimeter?}",
       "options": [
-        "15x",
         "10x+6",
-        "16x",
-        "5x+3"
+        "5x+3",
+        "15x",
+        "16x"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Perimeter = 5x + 3 + 5x + 3 = 10x + 6.",
       "estimatedSeconds": 85
     },
@@ -1616,7 +1616,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sam is a years old. Mia is 3 years younger than twice Sam\\'s age. Write Mia\\'s age.",
-      "latex": "\\text{Sam is }a\\text{ years old. Mia is 3 years}\\\\ \\text{younger than twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
+      "latex": "\\text{Sam is }a\\text{ years old.}\\\\ \\text{Mia is 3 years younger}\\\\ \\text{than twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
       "acceptedAnswers": [
         "2a-3",
         "-3+2a"
@@ -1633,14 +1633,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pack holds n pens. Lee buys 4 packs and gives away 6 pens. How many pens does Lee have left?",
-      "latex": "\\text{A pack holds }n\\text{ pens. Lee buys 4}\\\\ \\text{packs and gives away 6 pens. How}\\\\ \\text{many pens does Lee have left?}",
+      "latex": "\\text{A pack holds }n\\text{ pens.}\\\\ \\text{Lee buys 4 packs and}\\\\ \\text{gives away 6 pens.}\\\\ \\text{How many pens does Lee have left?}",
       "options": [
         "6-4n",
-        "4n-6",
         "4n-24",
+        "4n-6",
         "4+n-6"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "4 packs hold 4n pens. Giving away 6 leaves 4n − 6.",
       "estimatedSeconds": 85
     },
@@ -1650,15 +1650,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 2x × 3 − 4x ÷ 2.",
-      "latex": "\\text{Simplify }2x\\times3-4x\\div2\\text{.}",
+      "prompt": "Simplify 2x × 3 − 4x/2.",
+      "latex": "\\text{Simplify }2x\\times3-\\dfrac{4x}{2}\\text{.}",
       "options": [
-        "8x",
-        "2x",
         "6x-2",
-        "4x"
+        "4x",
+        "8x",
+        "2x"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "Multiply and divide first: 2x × 3 = 6x and 4x ÷ 2 = 2x. Then 6x − 2x = 4x.",
       "estimatedSeconds": 85
     },
@@ -1684,8 +1684,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Is 20 ÷ (a + b) = 20 ÷ a + 20 ÷ b true?",
-      "latex": "\\text{Is }20\\div(a+b)=20\\div a+20\\div b\\\\ \\text{true?}",
+      "prompt": "Is 20/(a + b) = 20/a + 20/b true?",
+      "latex": "\\text{Is }\\dfrac{20}{a+b}=\\dfrac{20}{a}+\\dfrac{20}{b}\\text{ true?}",
       "options": [
         "\\text{Yes, always}",
         "\\text{No}",
@@ -1703,14 +1703,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to −12h × 10a?",
-      "latex": "\\text{Which is equal to }-12h\\times10a\\text{?}",
+      "latex": "\\text{Which is equal to }{-}12h\\times10a\\text{?}",
       "options": [
         "-12h\\times(-10a)",
-        "3h\\times(-40a)",
         "-22ah",
-        "2h\\times(-50a)"
+        "2h\\times(-50a)",
+        "3h\\times(-40a)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "−12h × 10a = −120ah, and 3h × (−40a) = −120ah too. The others give 120ah, −22ah and −100ah.",
       "estimatedSeconds": 85
     },
@@ -1721,7 +1721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has sides 2x, 3x + 1 and x − 4. Simplify its perimeter.",
-      "latex": "\\text{A triangle has sides }2x\\text{, }3x+1\\\\ \\text{and }x-4\\text{. Simplify its perimeter.}",
+      "latex": "\\text{A triangle has sides}\\\\ 2x\\text{, }3x+1\\text{ and }x-4\\text{.}\\\\ \\text{Simplify its perimeter.}",
       "acceptedAnswers": [
         "6x-3",
         "-3+6x"
@@ -1740,8 +1740,8 @@
       "prompt": "Simplify 8ab/2a + 3b.",
       "latex": "\\text{Simplify }\\dfrac{8ab}{2a}+3b\\text{.}",
       "options": [
-        "7ab",
         "4ab+3b",
+        "7ab",
         "4b",
         "7b"
       ],
@@ -1756,14 +1756,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has side length 3m. Which shows its perimeter and its area?",
-      "latex": "\\text{A square has side length }3m\\text{. Which}\\\\ \\text{shows its perimeter and its area?}",
+      "latex": "\\text{A square has side length }3m\\text{.}\\\\ \\text{Which shows its}\\\\ \\text{perimeter and its area?}",
       "options": [
-        "12m\\text{ and }9m^{2}",
-        "12m\\text{ and }6m^{2}",
         "9m\\text{ and }12m^{2}",
-        "6m\\text{ and }9m^{2}"
+        "6m\\text{ and }9m^{2}",
+        "12m\\text{ and }9m^{2}",
+        "12m\\text{ and }6m^{2}"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Perimeter = 4 × 3m = 12m. Area = 3m × 3m = 9m².",
       "estimatedSeconds": 85
     },
@@ -1774,7 +1774,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Adult tickets cost x dollars and child tickets cost y dollars. Write a simplified expression for 3 adult tickets, 2 child tickets and 1 more adult ticket.",
-      "latex": "\\text{Adult tickets cost }x\\text{ dollars and}\\\\ \\text{child tickets cost }y\\text{ dollars.}\\\\ \\text{Write a simplified expression for}\\\\ \\text{3 adult tickets, 2 child tickets}\\\\ \\text{and 1 more adult ticket.}",
+      "latex": "\\text{Adult tickets cost }x\\text{ dollars and}\\\\ \\text{child tickets cost }y\\text{ dollars.}\\\\ \\text{Write a simplified expression}\\\\ \\text{for 3 adult tickets, 2 child}\\\\ \\text{tickets and 1 more adult ticket.}",
       "acceptedAnswers": [
         "4x+2y",
         "2y+4x"
@@ -1790,15 +1790,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is equal to m ÷ (−3)?",
-      "latex": "\\text{Which is equal to }m\\div(-3)\\text{?}",
+      "prompt": "Which is equal to m/(−3)?",
+      "latex": "\\text{Which is equal to }\\dfrac{m}{-3}\\text{?}",
       "options": [
+        "\\dfrac{5m}{-15}",
+        "\\dfrac{m}{3}",
         "-3m",
-        "5m\\div(-15)",
-        "m\\div3",
-        "3\\div(-m)"
+        "\\dfrac{3}{-m}"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "5m ÷ (−15) = −m/3, which is the same as m ÷ (−3).",
       "estimatedSeconds": 85
     },
@@ -1808,15 +1808,15 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 2a × 6b ÷ 4a.",
-      "latex": "\\text{Simplify }2a\\times6b\\div4a\\text{.}",
+      "prompt": "Simplify (2a × 6b)/4a.",
+      "latex": "\\text{Simplify }\\dfrac{2a\\times6b}{4a}\\text{.}",
       "options": [
-        "3ab",
-        "12ab",
         "3b",
-        "3a"
+        "3a",
+        "12ab",
+        "3ab"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "2a × 6b = 12ab. Then 12ab ÷ 4a = 3b.",
       "estimatedSeconds": 85
     },
@@ -1827,7 +1827,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify −3x × 4 + 5x.",
-      "latex": "\\text{Simplify }-3x\\times4+5x\\text{.}",
+      "latex": "\\text{Simplify }{-}3x\\times4+5x\\text{.}",
       "acceptedAnswers": [
         "-7x"
       ],
@@ -1843,14 +1843,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Leo has p dollars. He spends half, then earns 10 dollars. Which expression shows how much he has now?",
-      "latex": "\\text{Leo has }p\\text{ dollars. He spends half,}\\\\ \\text{then earns 10 dollars. Which}\\\\ \\text{expression shows how much he has}\\\\ \\text{now?}",
+      "latex": "\\text{Leo has }p\\text{ dollars.}\\\\ \\text{He spends half, then}\\\\ \\text{earns 10 dollars.}\\\\ \\text{Which expression shows}\\\\ \\text{how much he has now?}",
       "options": [
         "2p+10",
+        "p-2+10",
         "\\dfrac{p+10}{2}",
-        "\\dfrac{p}{2}+10",
-        "p-2+10"
+        "\\dfrac{p}{2}+10"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Half of p is p/2. Then add 10: p/2 + 10.",
       "estimatedSeconds": 85
     },
@@ -1863,12 +1863,12 @@
       "prompt": "Is 3a × (−5b) × 2g = 5a × (−2b) × 3g true?",
       "latex": "\\text{Is}\\\\ 3a\\times(-5b)\\times2g=5a\\times(-2b)\\times3g\\\\ \\text{true?}",
       "options": [
+        "\\text{Only when }a=b",
         "\\text{Yes}",
         "\\text{No, the signs differ}",
-        "\\text{No, the numbers differ}",
-        "\\text{Only when }a=b"
+        "\\text{No, the numbers differ}"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Both sides simplify to −30abg, so the statement is true.",
       "estimatedSeconds": 85
     },
@@ -1879,7 +1879,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify (−6x × (−2y))/3xy. Type the number.",
-      "latex": "\\text{Simplify }\\dfrac{-6x\\times(-2y)}{3xy}\\text{. Type}\\\\ \\text{the number.}",
+      "latex": "\\text{Simplify }\\dfrac{-6x\\times(-2y)}{3xy}\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1895,14 +1895,14 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 4a long and 2b wide. Which expression is its area minus its perimeter?",
-      "latex": "\\text{A rectangle is }4a\\text{ long and }2b\\\\ \\text{wide. Which expression is its area}\\\\ \\text{minus its perimeter?}",
+      "latex": "\\text{A rectangle is }4a\\\\ \\text{long and }2b\\text{ wide.}\\\\ \\text{Which expression is its}\\\\ \\text{area minus its perimeter?}",
       "options": [
-        "8ab-4a-2b",
         "2ab",
         "8ab+8a+4b",
-        "8ab-8a-4b"
+        "8ab-8a-4b",
+        "8ab-4a-2b"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "Area = 8ab. Perimeter = 4a + 2b + 4a + 2b = 8a + 4b. So area − perimeter = 8ab − 8a − 4b.",
       "estimatedSeconds": 85
     }

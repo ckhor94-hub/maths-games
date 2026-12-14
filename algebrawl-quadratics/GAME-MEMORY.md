@@ -75,6 +75,8 @@ Full schema is in the merged topic guide below. Essentials:
   independently and validate the JSON before pushing.
 - Explanations/prompts are plain text, not KaTeX: write `x²`, `−`, `×`, never
   `x^2` or raw LaTeX there. KaTeX fields (`latex`, `options`) keep LaTeX.
+- **Fractions (Calvin, 14 Dec 2026):** write division as a fraction, not with the ÷ sign or a slash.
+- **Line breaks (Calvin, 14 Dec 2026):** if a second sentence or instruction would start partway along a line and wrap, put it on a new line instead. For example, "Type the missing number" goes on its own line. Calvin's example: "I square a number and subtract 10. / The answer is 39. Type the / positive number." should show as "I square a number and subtract 10. / The answer is 39. / Type the positive number."
 - **Calvin approves questions before they go live.** Show him the set first;
   keep `status` as `sample-awaiting-teacher-approval` until he approves.
 
