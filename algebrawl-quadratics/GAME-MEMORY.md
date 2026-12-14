@@ -1,6 +1,6 @@
 # Algebrawl — game memory
 
-Last updated: 2026-12-13 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
+Last updated: 2026-12-14 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
 
 **Read this file first.** It merges the game summary with the full former
 `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` guide (that file is now just a
@@ -9,16 +9,17 @@ redirect stub pointing here). Also see this repo's `README.md` /
 
 Master memory (all Calvin's maths games): https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md
 Teacher page (links, session codes, boards): https://ckhor94-hub.github.io/maths-games/
+Change history: `CHANGELOG.md` in the repo root — read it for dated history, update it in the same push as any change.
 
 **Update rule:** whenever you change this game, a topic, a link, tracking or a
 board, update this file (including the merged topic guide below) and the master
 PROJECT-MEMORY.md in the same push (or same work session if they are in
-different repos). Keep pointers current.
+different repos). Keep pointers current. Also update repo-root `CHANGELOG.md` in the same push.
 
 ## What this game is
 
 Boss-fight algebra game. Students answer maths questions to damage bosses in
-order Gauss → Newton → Fibonacci; hearts/HP, sounds and boss dialogue are part
+order Gauss → Newton → Leonardo Fibonacci; hearts/HP, sounds and boss dialogue are part
 of the game. Start menu first: Play → enemy selection. Do not skip the start
 menu, and do not reload/reset students back to Gauss on victory — defeating a
 boss shows Next Boss and advances; defeat retries the same boss.
@@ -113,10 +114,10 @@ Full schema is in the merged topic guide below. Essentials:
 4. If tracking changed, test with a throwaway session code and confirm ticks
    appear on the teacher board.
 
-## Status and known issues (2026-12-09)
+## Status and known issues
 
-- Logo sizing, boss-dialogue clipping and `x²` explanation fixes landed
-  2026-12-09 in both prototype and original (English-only proofread too).
+- Current production: v21 (Leonardo Fibonacci, no Continue button).
+  Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.
 - Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401.
@@ -136,7 +137,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 ## What this is
 - Repo: `ckhor94-hub/maths-games/algebrawl-quadratics`. Live original: https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/
 - Pages serves the committed production files. Keep `web/public/prototype/` in sync so a rebuild preserves the prototype served at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/
-- Prototype is a built copy of the real game (React/TypeScript/Vite/KaTeX) with a minimal patch: `?topic=<slug>&difficulty=general|extension` loads the topic but still shows the start menu (Play → enemy selection); defeating a boss shows Next Boss and advances Gauss → Newton → Fibonacci (defeat retries same boss), all defeated shows champion screen. Do NOT skip the start menu or reload on victory — that reset students to Gauss (fixed 2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`), loads `topics/<slug>.json`, keeps look, hearts, boss HP, sounds and mechanics. Feedback shows the verdict and a boss line. Wrong answers retry the same question.
+- Prototype is a built copy of the real game (React/TypeScript/Vite/KaTeX) with a minimal patch: `?topic=<slug>&difficulty=general|extension` loads the topic but still shows the start menu (Play → enemy selection); defeating a boss shows Next Boss and advances Gauss → Newton → Leonardo Fibonacci (defeat retries same boss), all defeated shows champion screen. Do NOT skip the start menu or reload on victory — that reset students to Gauss (fixed 2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`), loads `topics/<slug>.json`, keeps look, hearts, boss HP, sounds and mechanics. Feedback shows the verdict and a boss line. Wrong answers retry the same question.
 - NEVER edit working game files (`web/src/`, workflow, root files) for a topic change. Topic changes touch only `web/public/prototype/topics/<slug>.json` (and teacher manifest, below).
 
 ## Add a topic
@@ -167,16 +168,25 @@ Questions play in file order within the chosen difficulty band (auto interleaves
 ## Live boss tracking (session code) + teacher board
 - Student link may add `&session=<code>` (letters/numbers/`-`/`_`, e.g. `7B2`): `.../prototype/?topic=percentages&difficulty=general&session=7B2`. No session = normal game, nothing sent.
 - With a session, `web/public/prototype/session-tracker-v3.js` (loaded by prototype `index.html`, separate from the built game bundle — do not patch the minified bundle for this) asks the student for a name once (stored in localStorage per session), then writes live state via Firebase Realtime Database REST to Calvin's existing maths-quiz-game project under `algebrawl-sessions/<code>/<studentId>`: `{name,currentBoss,bossesDefeated:{gauss,newton,fibonacci},bossesByTopic,defeatedCount,topic,updatedAt}`. Boss defeats are detected from the victory modal/champion screen, Enemy HP 0, and the game's scoped save key (only saves written after the session started, so old defeats are not credited). Heartbeat every 30s for last-active.
-- Teacher board: `web/public/prototype/board/index.html`, live at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code> — polls Firebase every 3s, big table ranked by bosses defeated: name, Boss 1 Gauss / Boss 2 Newton / Boss 3 Fibonacci ticks, fighting now, last active.
+- Teacher board: `web/public/prototype/board/index.html`, live at https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=<code> — polls Firebase every 3s, big table ranked by bosses defeated: name, Boss 1 Gauss / Boss 2 Newton / Boss 3 Leonardo Fibonacci ticks, fighting now, last active.
 - Teacher index (`ckhor94-hub/maths-games` root) has a session-code box: typed code is appended to every copied student link, Algebrawl rows gain a Teacher board button with the code, code persists in teacher-page localStorage.
 - Caveats: names go to Firebase (nicknames/first names safer, check school policy); state is sent from the student browser so it can be faked — fun only, not grades; Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. If tracker JS changes, rename the file (cache-bust) and update prototype `index.html`.
 
-## Boss dialogue must not clip (2026-12-09)
+## Boss dialogue must not clip
 The live original and prototype keep the boss response beside the portrait in the same row. The question panel is below that row. The bubble wraps and can scroll if the row is short. Tailwind CSS is prebuilt, so use inline styles or a linked stylesheet for new layout values. Browser-check a long boss line at laptop height.
 
-Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other container was checked at short laptop heights (stage is `overflow-hidden`, aspect 4/3). Inline-style caps/scroll added prototype-only: question panel wrapper `maxHeight:68%` with the panel scrolling internally so a long instruction/formula/options can never push Submit Answer off-stage; long KaTeX in the question formula and in option buttons scrolls horizontally (`overflowX:auto`, `minWidth:0` on grid items/input) instead of widening the stage; intro, victory/defeat and confirm modal cards `maxHeight:100%` + scroll; tutorial image/text may shrink and the text box caps at `30dvh`; About cap is `min(380px,58dvh)`; champion card caps at `58dvh` and its stats row wraps; main-menu logo is width-driven (`min(620px,94vw)`, height auto, capped at `42dvh`, `flexShrink:0` — do not give its container `minHeight:0`/flex-shrink or it collapses to a thumbnail, fixed 2026-12-09 in fix5); game-intro story box caps at `78%` and scrolls. Menu, play menu, name entry and enemy selection fit as-is (short fixed content, wrapping text).
+Current layout guards (keep when patching bundles): question panel wrapper
+`maxHeight:68%` with internal scroll so Submit Answer stays on-stage; long
+KaTeX in formula/options scrolls horizontally (`overflowX:auto`,
+`minWidth:0`); intro/victory/defeat/confirm modal cards `maxHeight:100%` +
+scroll; tutorial text caps at `30dvh`; About cap `min(380px,58dvh)`;
+champion card caps at `58dvh`; main-menu logo width-driven
+(`min(620px,94vw)`, capped `42dvh`, `flexShrink:0` — never let its
+container shrink it to a thumbnail); game-intro story box caps at `78%`
+and scrolls. Enemy-select boss names reserve two-line height
+(`minHeight:3em`) so cards align at any width.
 
-## Audit fixes (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`, tracker `session-tracker-v2.js?v=2`)
+## Layout and tracker rules (from the 2026-12-09 audit; history in `CHANGELOG.md`)
 
 - Start-menu logo: sized by width as above; the clip4 container could flex-shrink to a tiny thumbnail.
 - Explanations are plain text in the boss bubble (not KaTeX): write powers with Unicode superscripts
@@ -197,14 +207,13 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - 13 Dec 2026: Calvin approved the 28 Year 7 topics. Production prototype
-  asset is `prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20` (v20,
-  14 Dec 2026; v19 was `index-ByfJ-02P-layout19.js`), mirrored in
+  asset is `prototype/assets/index-ByfJ-02P-leonardo21.js?v=21` (v21,
+  14 Dec 2026), mirrored in
   `web/public/prototype/`. The teacher index and Preview link the approved
   files. Every Year 7 bank has 18 questions per boss and per difficulty.
 - Feedback in both the original and the prototype is the verdict plus one
   randomly chosen boss line, with no repeat on consecutive answers and no
-  solution. The original uses `assets/index-BHSIyAze-nocontinue20.js?v=20`
-  (v19 was `index-BHSIyAze-lines19.js`).
+  solution. The original uses `assets/index-BHSIyAze-leonardo21.js?v=21`.
   Source equivalents live in `web/src/game/enemies/` and `FightEnemy.tsx`.
   - Gauss correct: Not bad, but I'll still win! / Lucky guess? I summed 1 to 100 faster as a boy! / Correct... but one point is just noise on my bell curve. / Fine work, but I measured the Earth itself! / I found Ceres hiding in the sky. I'll find your mistakes too!
   - Gauss wrong: As expected! You're no match for my equations! / Wrong! Even my elimination method can't save you now. / That answer sits way out on the tail of my bell curve! / Wrong! I drew a perfect 17-sided shape. Can you not do this? / Wrong! I never publish work with a mistake in it.
@@ -227,5 +236,4 @@ Clipping audit (2026-12-09, asset `index-ByfJ-02P-fix5.js?v=5`): every other con
   default game still reads its existing save. Class-session board peaks retain their
   existing aggregation. See the Year 7 beta results for layout regression checks.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
-- 14 Dec 2026: boss 3 display name Fibonacci → Leonardo Fibonacci in production v21 (Calvin: straight to main, all Algebrawls). Prototype bundle `prototype/assets/index-ByfJ-02P-leonardo21.js?v=21` (mirrored in `web/public/prototype/`), original `assets/index-BHSIyAze-leonardo21.js?v=21`; source `web/src/game/enemies/Fibonacci.ts` (id stays `fibonacci`), About/champion text, teacher Preview `Boss 3 Leonardo Fibonacci`, teacher board label/name and session-tracker display name (tracker short label stays `Fibonacci`; keys/topic JSON unchanged). Enemy-select boss-name `h3` reserves two-line height (`minHeight:3em`, flex bottom-aligned) in `EnemySelection.tsx` + both bundles so cards align at any width. Session tracker cache-bust bumped to `?v=21`.
-- 14 Dec 2026: CONTINUE GAME button removed from SELECT MODE in production (Calvin approved after checking the beta; beta copy in `beta-tests/` deleted in the promotion). Both games now show only START NEW GAME and BACK TO MAIN MENU. Prototype bundle `prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20` (mirrored in `web/public/prototype/`), original `assets/index-BHSIyAze-nocontinue20.js?v=20`; source `web/src/components/PlayMenu.tsx` and `web/src/App.tsx` no longer have a continue handler, so rebuilds keep it removed. Saves still written with the same scoped keys, but no Continue entry point.
+- Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); SELECT MODE shows only START NEW GAME and BACK TO MAIN MENU (no Continue). History in repo-root `CHANGELOG.md`.

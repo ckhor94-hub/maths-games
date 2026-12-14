@@ -3,6 +3,12 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-14 — Changelog
+
+- This `CHANGELOG.md` created; dated change history moved here from
+  `PROJECT-MEMORY.md` and `algebrawl-quadratics/GAME-MEMORY.md`, which now
+  keep current rules/status and point here. Commit: `d72298d`
+
 ## 2026-12-14 — Algebrawl v21
 
 - Boss 3 renamed Fibonacci → Leonardo Fibonacci in all Algebrawls:
@@ -35,12 +41,39 @@ status change: date, what changed, and the commit SHA if known.
   the verdict plus one boss line, with no worked solution.
 - Commit: `5def6c6`
 
-## Earlier (summary)
+## 2026-12-11 — Teacher index and testing rules
 
-Summary only, from `PROJECT-MEMORY.md`:
+- Teacher index redesign merged to `main` and live (topic-first page,
+  General/Extension switch, Preview with answers, session-code bar);
+  `redesign` branch deleted. Test redesigns in `beta-tests/` instead:
+  copy current `main` there first.
+- Live/browser testing delegated to a `live-tester` subagent
+  (Claude Code and Codex configs in repo).
 
-- 2026-12-09: all games consolidated into this one repo, one folder per
-  game, teacher page at the root; SineRider removed.
-- 2026-12-10: Firebase rules tightened (no test-mode expiry).
-- Beta rule: copy current `main` into `beta-tests/` before beta testing;
-  screenshot changed pages at about 1280px and 700px before pushing.
+## 2026-12-10 — Firebase and levels
+
+- Firebase rules tightened, no test-mode expiry; per-path rules, tracker
+  records need `name` and `updatedAt`. Copy in `firebase-rules.json`.
+- Two difficulty levels everywhere: General and Extension. Legacy
+  `auto`/`easy`/`medium` map to General, `hard` to Extension.
+
+## 2026-12-09 — Consolidation and audit fixes
+
+- All games consolidated into this one repo, one folder per game, teacher
+  page and master memory at the root; old per-game repos and SineRider
+  deleted/removed. English-only originals, no language selectors.
+- Audit fix-all across games (clipping, KaTeX fractions, trackers, board
+  wording), then live browser re-test passed all games. Key commits:
+  Math Rush `e808bf6`, `050dc43`, `8ea7a1c`; Playgrounds `45912d5`,
+  `452b846`, `e5f4e93`, `1ba97d8`; Algebrawl `7782075`, `7e7fb41`;
+  Álgebra 3D `7498789`, `0e68de8`, `9e997a8`; Maths Quiz `d9ae90e`;
+  Broken Calculators `1a4b251`; LLL Algebra `c73f167`.
+- Clipping audit: dialogue/question/options overflow guards in all
+  prototypes; teacher page and boards wrap long names/session codes.
+- Board empty-state wording fixed on all five boards (no `&session=` in
+  facing text). Math Rush prototype cover path fixed.
+- Algebrawl: start menu restored, Next Boss progression
+  Gauss → Newton → Leonardo Fibonacci, dialogue bubble widened/capped,
+  logo sizing and `x²` explanation fixes, tracker boss-peak merge.
+- Broken Calculators original pinned to working p5 0.6 build in
+  `broken-calculators/original/` (prototype keeps p5 2.4 + shim; do not mix).

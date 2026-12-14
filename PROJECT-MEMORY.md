@@ -5,7 +5,7 @@
 > GitHub so context survives chat compaction, new chats, side chats and voice calls.
 >
 > **How to use this file**
-> 1. Read this file first for the whole project.
+> 1. Read this file first for the whole project. Dated change history lives in `CHANGELOG.md` (repo root) — read it for history, update it in the same push as any change.
 > 2. Before working on any single game, follow its **pointer** in
 >    [Pointers — per-game memory files](#pointers--per-game-memory-files-read-before-working-on-that-game)
 >    and read that game's MD file. Do not work on a game from this master file alone.
@@ -38,12 +38,8 @@
 >    the folder root). Algebra 3D: served from `algebra-3d/prototype/` (prebuilt,
 >    base `/maths-games/algebra-3d/prototype/`).
 >
-> Last updated: 2026-12-09 (AWST). All games consolidated into this repo 2026-12-09. Earlier: relocation done 2026-12-09: master +
-> teacher page moved to `ckhor94-hub/maths-games`; audit fix-all, English-only
-> originals and last minors (Playgrounds 25/100, Math Rush labels/pages)
-> completed and live re-tested 2026-12-09; SineRider removed from teacher
-> page + master (repo deletion still Calvin's GitHub-settings click). Teacher page:
-> https://ckhor94-hub.github.io/maths-games/
+> Current rules/status only; dated change history is in `CHANGELOG.md`.
+> Teacher page: https://ckhor94-hub.github.io/maths-games/
 > This file live: https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md
 > Repo path: `ckhor94-hub/maths-games` → `PROJECT-MEMORY.md` (root)
 
@@ -368,6 +364,7 @@ pointer here. When status changes, update both files.
 | Game / area | Repo path | Live URL |
 |---|---|---|
 | **This master file** | `ckhor94-hub/maths-games` → `PROJECT-MEMORY.md` (root) | https://ckhor94-hub.github.io/maths-games/PROJECT-MEMORY.md |
+| **Change history** | `ckhor94-hub/maths-games` → `CHANGELOG.md` (root) | https://ckhor94-hub.github.io/maths-games/CHANGELOG.md |
 | Teacher index (manifest, session box, board buttons) | `ckhor94-hub/maths-games` → `HOW-TO-UPDATE-TEACHER-INDEX.md` (root) | https://ckhor94-hub.github.io/maths-games/HOW-TO-UPDATE-TEACHER-INDEX.md |
 | Math Rush | `ckhor94-hub/maths-games/math-rush` → `GAME-MEMORY.md` (root; old `prototype/real/HOW-TO-CHANGE-TOPIC.md` is a redirect stub) | https://ckhor94-hub.github.io/maths-games/math-rush/GAME-MEMORY.md |
 | Algebrawl | `ckhor94-hub/maths-games/algebrawl-quadratics` → `GAME-MEMORY.md` (root; old `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` is a redirect stub; root file may not be served by Pages — read in repo) | https://github.com/ckhor94-hub/maths-games/blob/main/algebrawl-quadratics/GAME-MEMORY.md |
@@ -382,8 +379,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
-- **2026-12-14:** Algebrawl boss 3 renamed Fibonacci → Leonardo Fibonacci in production (v21, straight to main at Calvin's instruction, all surfaces: original `assets/index-BHSIyAze-leonardo21.js?v=21`, prototype `prototype/assets/index-ByfJ-02P-leonardo21.js?v=21` mirrored in `web/public/prototype/`, source `Fibonacci.ts`, teacher Preview heading, teacher board and session-tracker display name; boss id/key `fibonacci`, topic JSON and tracker keys unchanged). Enemy-select name area now reserves two-line height (`minHeight:3em`, bottom-aligned) in source `EnemySelection.tsx` and both bundles so all three boss cards align at phone and desktop widths regardless of name wrapping.
-- **2026-12-14:** Algebrawl CONTINUE GAME button removed in production (Calvin checked the beta, then approved promotion; beta copy deleted). SELECT MODE now shows only START NEW GAME and BACK TO MAIN MENU in both the original (`assets/index-BHSIyAze-nocontinue20.js?v=20`) and prototype (`prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20`, mirrored in `web/public/prototype/`); source `PlayMenu.tsx`/`App.tsx` updated to match. Saves are still written (scoped topic/difficulty keys unchanged) but there is no Continue entry point.
+Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v21
+(Leonardo Fibonacci, no Continue button).
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe
@@ -412,125 +409,23 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
    fresh batches per load; cross-game gold/XP persistence (localStorage shared
    profile on same `github.io` origin, name of student's choice, per-laptop only)
    — session boards above are the current live-tracking implementation.
-7. Justin Wiryadinata was sent a Messenger handover on 2026-12-08 to paste into
-   his Muse for the same GitHub setup (reference example = teacher page).
-   A Gmail handover to Calvin himself (without the Justin line) was sent
-   2026-12-08, subject "Handover — maths games setup (9 December 2026)" —
-   this PROJECT-MEMORY.md supersedes it; keep this file current instead.
-8. **Board empty-state wording (2026-12-09):** teacher boards say "No students
-   yet. Share the student link for session <code> and they will appear here."
-   — plain wording, never "&session=" in student/teacher-facing text (Calvin
-   request, screenshot of Algebrawl Boss Board session 10apps). Applied to all
-   five boards: Algebrawl, Math Rush, Playgrounds, LLL Algebra, Broken
-   Calculators.
-9. **All-apps check (2026-12-09):** Math Rush prototype `runner-cover.jpg`
-   returned 404 because the copied prototype kept the original relative path;
-   fixed prototype-only by pointing cover (and runner link) to
-   `../../outputs/runner-cover.jpg` / `../../outputs/runner.html` (original
-   asset in `outputs/`, verified 200).
-10. **Clipping audit (2026-12-09, Calvin: "make sure nothing clips"):** all
-    prototypes audited for dialogue/feedback/question/options overflow, fixed
-    heights, narrow bubbles, z-index covering; fixes prototype-only,
-    cache-busted, per-game MDs updated. Math Rush: long prompts use word-problem
-    sizing, explanation display time scales with length, wrap guards, companion
-    no longer covers options (commit 3a07c6a). Playgrounds: custom panel/KaTeX
-    wrap+scroll guards, explanation scrolls into view, `app-proto5.js?v=5`
-    (4a6df14). Algebrawl: question panel/modal/tutorial/about/champion caps +
-    internal scroll, KaTeX/options overflow-x auto, `clip4.js?v=4` (a506c85);
-    boss bubble fix from earlier that day verified intact. LLL: nowrap math
-    wraps in choices/hints/Chalky bubble, bubble capped/scrollable,
-    `app-proto-v2.js?v=2` (cda5e0f). Broken Calculators: topbar target no longer
-    ellipsis-clipped, keypad rows cap on short screens, display auto-shrinks,
-    banner/tutorial/hub scroll guards, `app-proto3.js?v=3` (b5fc146); residual
-    p5 canvas title may clip under ~430px height (original drawing). Álgebra 3D:
-    CSS override caps help/legend, wraps examples/choices (253ea66); residual
-    3D scene labels at canvas edges need source rebuild. Teacher page + all five
-    boards: long names/session codes wrap, responsive table sizing, horizontal
-    scroll safety net. Verification was live 200s + fix-present + syntax checks;
-    visual browser pass with long text still worthwhile.
+7. Residual clipping risks: Broken Calculators p5 canvas title may clip under
+   ~430px height; Álgebra 3D explainer card overlaps the 3D scene on small
+   screens and 3D scene labels can clip at canvas edges (both need a source
+   rebuild). A visual browser pass with long text is still worthwhile.
+   Dated fix history for 2026-12-09 is in `CHANGELOG.md`.
 
-11. **Audit fix-all + English-only (2026-12-09, Calvin: "Fix all that" then
-    "the originals need their languages changed to english"):** Fixed/pushed:
-    Math Rush stacked fractions (CSS .frac), streak HUD/tracker-v2, plain board
-    topic names, intro metadata, topic-switch banking, teacher plain wording,
-    original+prototype English-only/no selector (e808bf6, 050dc43; surrounding
-    outputs/ pages translated later same day, see item 12). Playgrounds board
-    per-topic accumulation + breakdown, footer lag, pill bottom-right,
-    Quick-fire wording, app-proto6/tracker-v2 (45912d5, 452b846); original
-    already English. Algebrawl logo size, x² explanations, tracker-v2 boss
-    peak merge, proofreading original+prototype (7782075, 7e7fb41); original
-    already English. Álgebra 3D English-only prototype bundle + original
-    source, selector removed, plain link English, GA absent, credit kept
-    (7498789, 0e68de8, 9e997a8). Maths Quiz settings dropdowns two-column,
-    already English (d9ae90e).
-    **Broken Calculators + LLL Algebra then fixed** after Calvin approved
-    2026-12-09 14:54 AWST ('proceed ... anyway' despite execution-risk flag):
-    Broken Calculators 1a4b251 (see its section; original already
-    English-only/no selector). LLL Algebra c73f167 (see its section;
-    original Japanese removed, English-only/no selector in original +
-    prototype, custom formula sheets, tracker-v4 aggregation).
-    Verification was HTTP 200/grep/syntax/harness, then **live browser
-    re-test PASSED all games 2026-12-09** (Broken Calculators, LLL, Math
-    Rush, Playgrounds, Algebrawl, teacher page, Álgebra 3D English-only,
-    Maths Quiz; TestAudit/AUDIT9).
+## Year 7 Algebrawl (current status)
 
-12. **Last minors (2026-12-09, Calvin approved 16:04 AWST):** Playgrounds
-    fraction clipping fixed (root cause KaTeX overflow scroll box; now
-    overflow visible + `fitKatex` shrink, app-proto7.js?v=7, e5f4e93;
-    first push approval denied 16:07, Calvin said 'Try again', retry
-    approved) and header XP syncs immediately. Math Rush aria labels +
-    all surrounding outputs/ pages English-only, dictionaries pruned,
-    0 Cyrillic live grep, tests 45/45 (8ea7a1c). Parent browser re-test
-    of these two minors still worthwhile; Pages cache ~10 min.
-
-13. **Playgrounds pct-03 correction (2026-12-09):** live re-test still
-    showed Percentages mission 3 first option as 25/10 with app-proto7
-    live — root cause was neither device cache nor clipping: topic JSON
-    literally contained `\frac{25}{10}`. Corrected to `\frac{25}{100}`
-    (unsimplified-form trap; correct answer 1/4), MC-option KaTeX
-    hardened (option padding, fitKatex rect measurement, fit after
-    mount), loader app-proto8.js?v=8, commit 1ba97d8, live verified
-    (index serves proto8, topic JSON serves 25/100). Lesson: check the
-    topic JSON literal before blaming rendering/cache for a missing digit.
-
-14. **Post-move test and fixes (2026-12-09, Calvin: "fix all"):**
-    - Broken Calculators original was broken (Play did nothing, layout shifted): upstream
-      `andrew-snape/broken-calculators` upgraded p5 0.6 to 2.4 "not runtime-tested". The
-      original now runs the last working p5 0.6 build from `broken-calculators/original/`
-      (root `index.html` points there); the prototype still uses p5 2.4 in `libraries/` plus
-      its touchStarted shim. Do not mix the two.
-    - Math Rush prototype: fraction questions render inline, bigger answer fractions; home.js
-      no longer calls /api/me on github.io; outside links in `outputs/` pages removed
-      (MIT credit text kept; see LICENSE and THIRD_PARTY_NOTICES.md).
-    - Playgrounds: removed the upstream "Open a feature request" / GitHub links; prototype is
-      now `app-proto9.js?v=9` (answer-option fractions display-size, fitKatex measures the
-      option box, scene wording says it is a general explorer, not the question).
-    - Algebrawl percentages: the `latex` field is what the game shows, so it now carries the
-      full wording (e.g. the jacket question) in both topic JSON copies.
-    - Manifest: Algebra 3D link no longer has `?lang=en`.
-    - NOT fixed: Firebase rules at that time (tightened later, 2026-12-10, see item 3);
-      Algebra 3D explainer card overlaps the 3D scene on small screens (needs a source rebuild).
-    - Checked, not a bug: Algebrawl boss order is Gauss, Newton, Fibonacci; choosing an enemy
-      on the select screen can start with another boss.
-
-## Year 7 Algebrawl release (13 Dec 2026)
-
-- Calvin approved all 28 Year 7 beta topics for release. The teacher index
-  and Preview now use the production topic files and student links. Each
-  topic has 108 questions (18 per boss per level, 12 multiple-choice and 6 typed
-  per boss per level). Files live in `algebrawl-quadratics/prototype/topics/`
-  and are mirrored in `algebrawl-quadratics/web/public/prototype/topics/`.
-  `TOPIC-STATUS.md` records the promotion.
-- Prototype v19 promotes the layout and progress fixes tested in beta v18.
-  Prose wraps on resize, wide compound maths can scroll locally, and tall
-  question/option content scrolls above Lives and Submit. Saves are scoped
-  to topic and normalised difficulty. The existing scoped beta save keys are
-  retained for continuity. Historical results are in
-  `algebrawl-quadratics/testing/BETA-TEST-RESULTS-Y7.md`.
-- The original game and topic prototype both use five correct and five wrong
-  lines per boss. Show the verdict plus a random boss line, excluding the
-  previous line, with no worked solution or answer reveal. The original ships
-  `index-BHSIyAze-lines19.js?v=19`; its source follows the same rules.
+- 28 approved Year 7 topics live in production (General and Extension,
+  18 questions per boss per difficulty, 12 multiple-choice + 6 typed per
+  boss per level). Topic files: `algebrawl-quadratics/prototype/topics/`,
+  mirrored in `algebrawl-quadratics/web/public/prototype/topics/`.
+  `TOPIC-STATUS.md` tracks promotion; release history in `CHANGELOG.md`.
+- Saves are scoped to topic and normalised difficulty; scoped beta save
+  keys retained for continuity. Boss feedback: verdict plus a random boss
+  line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
+  solution. Current assets are v21 (see `CHANGELOG.md`).
 
 ## Teacher index redesign (10 Dec 2026)
 
