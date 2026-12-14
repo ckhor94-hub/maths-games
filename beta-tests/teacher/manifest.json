@@ -1003,6 +1003,111 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/quadratic-equations-year8.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "rational-irrational-numbers-year8",
+   "topicGroup": "rational-irrational-y8",
+   "title": "Rational and Irrational Numbers",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/rational-irrational-numbers-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "multiplying-dividing-integers-year8",
+   "topicGroup": "integers-y8",
+   "title": "Multiplying and Dividing Integers",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/multiplying-dividing-integers-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "ratios-rates-year8",
+   "topicGroup": "ratios-rates-y8",
+   "title": "Ratios, Rates and Proportion",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/ratios-rates-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "percentage-change-year8",
+   "topicGroup": "percentage-change-y8",
+   "title": "Percentage Increase and Decrease",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/percentage-change-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "linear-relationships-year8",
+   "topicGroup": "linear-relationships-y8",
+   "title": "Linear Relationships and Graphs",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/linear-relationships-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }

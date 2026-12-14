@@ -13,7 +13,8 @@ Rules (also in PROJECT-MEMORY.md):
 
 ## Currently in beta (2026-12-14)
 
-- `algebrawl-quadratics/prototype/`: Algebrawl beta copy of live v23 code, loading 5 Year 8 algebra
-  topics (Y8-05 to Y8-09) from its own `topics/` folder. Images and CSS load from the live game.
+- `algebrawl-quadratics/prototype/`: Algebrawl beta copy of live v23 code, loading 10 Year 8 topics
+  from its own `topics/` folder: algebra Y8-05 to Y8-09 (stage 2) and number Y8-01 to Y8-04 and
+  Y8-10 (stage 3). Images and CSS load from the live game.
 - `teacher/`: copy of the teacher page and preview listing the beta topics (beta links).
   Teacher page: https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/
