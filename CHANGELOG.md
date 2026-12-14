@@ -3,6 +3,20 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl v24 (shuffled answer options)
+
+- Multiple-choice answer options are now shuffled on every load in all
+  Algebrawls, with the correct answer remapped to its new position.
+  Topic questions (production prototype, `web/public` mirror and the
+  Year 8 beta copy) previously showed options in topic-file order.
+  The original game's generated quadratics already shuffled their
+  options (`web/src/game/quadratics.ts`); its asset was renamed only
+  to keep the version in step, with no behaviour change.
+- Typed questions are untouched. Topic files and `correctIndex`
+  values are unchanged; shuffling happens in the game code at load.
+- Assets: prototype and beta `index-ByfJ-02P-shuffle24.js?v=24`,
+  original `index-BHSIyAze-shuffle24.js?v=24`.
+
 ## 2026-12-15 — Algebrawl beta: Year 8 stages 2 and 3
 
 - Beta only, nothing live. 10 Year 8 topics, 108 questions each (54

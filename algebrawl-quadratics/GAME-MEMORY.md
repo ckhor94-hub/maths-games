@@ -1,6 +1,6 @@
 # Algebrawl — game memory
 
-Last updated: 2026-12-14 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
+Last updated: 2026-12-15 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
 
 **Read this file first.** It merges the game summary with the full former
 `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` guide (that file is now just a
@@ -121,9 +121,10 @@ Full schema is in the merged topic guide below. Essentials:
 
 ## Status and known issues
 
-- Current production: v23 (Leonardo Fibonacci, no Continue button,
+- Current production: v24 (Leonardo Fibonacci, no Continue button,
   PLAY skips SELECT MODE, PlayMenu code dormant, funny About story
-  with original credits kept below it).
+  with original credits kept below it, multiple-choice answer options
+  shuffled on every load).
   Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.
@@ -171,7 +172,7 @@ Mixed topics are supported: `multiple-choice` and `typed` questions can be in th
 Copy `web/src` etc. to a scratch build, patch App/FightEnemy for topic loading, rewrite `./assets/` to `../assets/`, `npm ci --ignore-scripts && npm run build`, copy built `index.html` + `assets/index-*.js/css` into `web/public/prototype/`, rewrite KaTeX font urls in CSS to `../../assets/` (fonts/images are reused from the live game, not duplicated). Keep upstream MIT attribution (see repo README/UPSTREAM-README.md); artwork provenance is not independently verified.
 
 ## Queue order and caching
-Questions play in file order within the chosen difficulty band (auto interleaves easy/medium/hard round-robin, preserving order within each band), so place typed questions early if students must reach them before the boss falls (5 correct wins). If the prototype JS changes, rename the asset file and update index.html — reusing the same asset filename lets browsers serve a cached old build that may not support newer topic features.
+Questions are shuffled within the chosen difficulty band on every load, and each multiple-choice question's answer options are shuffled too (v24, 15 Dec 2026; the correct answer is remapped in code, topic files keep their `correctIndex`). The original game's generated quadratics already shuffled options in `web/src/game/quadratics.ts`. If the prototype JS changes, rename the asset file and update index.html — reusing the same asset filename lets browsers serve a cached old build that may not support newer topic features.
 
 ## Live boss tracking (session code) + teacher board
 - Student link may add `&session=<code>` (letters/numbers/`-`/`_`, e.g. `7B2`): `.../prototype/?topic=percentages&difficulty=general&session=7B2`. No session = normal game, nothing sent.
@@ -215,13 +216,13 @@ and scrolls. Enemy-select boss names reserve two-line height
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - 13 Dec 2026: Calvin approved the 28 Year 7 topics. Production prototype
-  asset is `prototype/assets/index-ByfJ-02P-about23.js?v=23` (v23,
-  14 Dec 2026), mirrored in
+  asset is `prototype/assets/index-ByfJ-02P-shuffle24.js?v=24` (v24,
+  15 Dec 2026), mirrored in
   `web/public/prototype/`. The teacher index and Preview link the approved
   files. Every Year 7 bank has 18 questions per boss and per difficulty.
 - Feedback in both the original and the prototype is the verdict plus one
   randomly chosen boss line, with no repeat on consecutive answers and no
-  solution. The original uses `assets/index-BHSIyAze-about23.js?v=23`.
+  solution. The original uses `assets/index-BHSIyAze-shuffle24.js?v=24`.
   Source equivalents live in `web/src/game/enemies/` and `FightEnemy.tsx`.
   - Gauss correct: Not bad, but I'll still win! / Lucky guess? I summed 1 to 100 faster as a boy! / Correct... but one point is just noise on my bell curve. / Fine work, but I measured the Earth itself! / I found Ceres hiding in the sky. I'll find your mistakes too!
   - Gauss wrong: As expected! You're no match for my equations! / Wrong! Even my elimination method can't save you now. / That answer sits way out on the tail of my bell curve! / Wrong! I drew a perfect 17-sided shape. Can you not do this? / Wrong! I never publish work with a mistake in it.
@@ -254,5 +255,7 @@ and scrolls. Enemy-select boss names reserve two-line height
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE
   code kept dormant; enemy-select back reads BACK TO MAIN MENU and goes
   home. No Continue button. About screen is Calvin's approved funny
-  story with original credits below (v23). History in repo-root
-  `CHANGELOG.md`.
+  story with original credits below (v23). Multiple-choice answer
+  options shuffle on every load in all Algebrawls (v24; beta copy is
+  `beta-tests/algebrawl-quadratics/prototype/assets/index-ByfJ-02P-shuffle24.js?v=24`).
+  History in repo-root `CHANGELOG.md`.
