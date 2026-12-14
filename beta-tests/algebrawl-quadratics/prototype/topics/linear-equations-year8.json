@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which value of x solves −6x + 2 = −16?",
-      "latex": "\\text{Which value of }x\\\\ \\text{solves }{-}6x+2=-16\\text{?}",
+      "latex": "\\text{Which value of }x\\text{ solves }{-}6x+2=-16\\text{?}",
       "options": [
         "x=-\\dfrac{7}{3}",
         "x=\\dfrac{7}{3}",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Solve 9 − 2x = 1. Type the value of x.",
-      "latex": "\\text{Solve }9-2x=1\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
+      "latex": "\\text{Solve }9-2x=1\\text{. Type the value of }x\\text{.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -477,7 +477,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "To solve (x + 5)/3 = 4, what should you do first?",
-      "latex": "\\text{To solve }\\dfrac{x+5}{3}=4\\text{,}\\\\ \\text{what should you do first?}",
+      "latex": "\\text{To solve }\\dfrac{x+5}{3}=4\\text{, what}\\\\ \\text{should you do first?}",
       "options": [
         "\\text{Subtract 5}",
         "\\text{Multiply both sides by 3}",
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ben solved (x + 2)/3 = 6 and got x = 0. What went wrong?",
-      "latex": "\\text{Ben solved }\\dfrac{x+2}{3}=6\\\\ \\text{and got }x=0\\text{. What went wrong?}",
+      "latex": "\\text{Ben solved }\\dfrac{x+2}{3}=6\\text{ and got }x=0\\text{.}\\\\ \\text{What went wrong?}",
       "options": [
         "\\text{He should get }x=18",
         "\\text{He divided 6 by 3 instead of multiplying}",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A plumber charges 60 dollars to visit plus 45 dollars per hour. A bill is 240 dollars. How many hours did the job take? Type the number.",
-      "latex": "\\text{A plumber charges 60 dollars to}\\\\ \\text{visit plus 45 dollars per hour.}\\\\ \\text{A bill is 240 dollars.}\\\\ \\text{How many hours did the job take?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{A plumber charges 60 dollars}\\\\ \\text{to visit plus 45 dollars per hour.}\\\\ \\text{A bill is 240 dollars.}\\\\ \\text{How many hours did the job take?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is x = −2 a solution of 5x + 13 = 3?",
-      "latex": "\\text{Is }x=-2\\text{ a solution}\\\\ \\text{of }5x+13=3\\text{?}",
+      "latex": "\\text{Is }x=-2\\text{ a solution of }5x+13=3\\text{?}",
       "options": [
         "\\text{No, because }5(-2)+13=-3",
         "\\text{Yes, because }5(-2)+13=3",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Three friends share a pizza bill equally. Each also pays 4 dollars for a drink. Each person pays 15 dollars. Solve b/3 + 4 = 15 to find the bill b. Type the number.",
-      "latex": "\\text{Three friends share a}\\\\ \\text{pizza bill equally.}\\\\ \\text{Each also pays}\\\\ \\text{4 dollars for a drink.}\\\\ \\text{Each person pays 15 dollars.}\\\\ \\text{Solve }\\dfrac{b}{3}+4=15\\\\ \\text{to find the bill }b\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{Three friends share}\\\\ \\text{a pizza bill equally.}\\\\ \\text{Each also pays 4 dollars}\\\\ \\text{for a drink.}\\\\ \\text{Each person pays 15 dollars.}\\\\ \\text{Solve }\\dfrac{b}{3}+4=15\\text{ to find the bill }b\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "33"
       ],
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school bus holds 50 students. Four buses are full and 13 students travel by car. How many students s go on the trip?",
-      "latex": "\\text{A school bus holds 50 students.}\\\\ \\text{Four buses are full and 13}\\\\ \\text{students travel by car.}\\\\ \\text{How many students}\\\\ s\\text{ go on the trip?}",
+      "latex": "\\text{A school bus holds 50 students.}\\\\ \\text{Four buses are full and 13}\\\\ \\text{students travel by car.}\\\\ \\text{How many students }s\\\\ \\text{go on the trip?}",
       "options": [
         "s=200",
         "s=187",
@@ -773,7 +773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I think of a number, divide it by 4 and add 9. The answer is 6. What is my number? Type the number.",
-      "latex": "\\text{I think of a number,}\\\\ \\text{divide it by 4 and add 9.}\\\\ \\text{The answer is 6.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{I think of a number, divide}\\\\ \\text{it by 4 and add 9.}\\\\ \\text{The answer is 6.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "-12"
       ],
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has the solution x = −3?",
-      "latex": "\\text{Which equation has}\\\\ \\text{the solution }x=-3\\text{?}",
+      "latex": "\\text{Which equation has the}\\\\ \\text{solution }x=-3\\text{?}",
       "options": [
         "-2x+9=3",
         "2x+9=15",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Mia is 3 times as old as her brother. Their ages add to 48. Solve 3a + a = 48 to find her brother’s age a. Type the number.",
-      "latex": "\\text{Mia is 3 times as}\\\\ \\text{old as her brother.}\\\\ \\text{Their ages add to 48.}\\\\ \\text{Solve }3a+a=48\\text{ to find}\\\\ \\text{her brother’s age }a\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{Mia is 3 times as old}\\\\ \\text{as her brother.}\\\\ \\text{Their ages add to 48.}\\\\ \\text{Solve }3a+a=48\\text{ to find her}\\\\ \\text{brother’s age }a\\text{. Type the number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -859,7 +859,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Solve the equation from the taxi ride: 5 + 2k = 31.",
-      "latex": "\\text{Solve the equation}\\\\ \\text{from the taxi ride: }5+2k=31\\text{.}",
+      "latex": "\\text{Solve the equation from the}\\\\ \\text{taxi ride: }5+2k=31\\text{.}",
       "options": [
         "k=26",
         "k=13",
@@ -877,7 +877,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The sum of three consecutive whole numbers is 72. Solve n + n + 1 + n + 2 = 72 for the smallest number n. Type the number.",
-      "latex": "\\text{The sum of three consecutive}\\\\ \\text{whole numbers is 72.}\\\\ \\text{Solve }n+n+1+n+2=72\\\\ \\text{for the smallest number }n\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{The sum of three consecutive}\\\\ \\text{whole numbers is 72.}\\\\ \\text{Solve }n+n+1+n+2=72\\text{ for the}\\\\ \\text{smallest number }n\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "23"
       ],
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cinema tickets cost 14 dollars each and a popcorn costs 8 dollars. A family buys t tickets and one popcorn for 78 dollars. Find t. Type the number.",
-      "latex": "\\text{Cinema tickets cost}\\\\ \\text{14 dollars each and a}\\\\ \\text{popcorn costs 8 dollars.}\\\\ \\text{A family buys }t\\text{ tickets and}\\\\ \\text{one popcorn for 78 dollars.}\\\\ \\text{Find }t\\text{. Type the number.}",
+      "latex": "\\text{Cinema tickets cost}\\\\ \\text{14 dollars each and}\\\\ \\text{a popcorn costs 8 dollars.}\\\\ \\text{A family buys }t\\text{ tickets and one}\\\\ \\text{popcorn for 78 dollars. Find }t\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam says the solution of 4 − 3x = 19 is x = 5. Is he right?",
-      "latex": "\\text{Sam says the solution of}\\\\ 4-3x=19\\text{ is }x=5\\text{. Is he right?}",
+      "latex": "\\text{Sam says the solution}\\\\ \\text{of }4-3x=19\\text{ is }x=5\\text{. Is he right?}",
       "options": [
         "\\text{No, it is }x=-5",
         "\\text{No, it is }x=\\dfrac{23}{3}",
@@ -1155,7 +1155,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which step is wrong? −5x + 3 = 18, so −5x = 15, so x = 3.",
-      "latex": "\\text{Which step is wrong?}\\\\ {-}5x+3=18\\text{, so}\\\\ {-}5x=15\\text{, so }x=3\\text{.}",
+      "latex": "\\text{Which step is wrong?}\\\\ {-}5x+3=18\\text{, so }{-}5x=15\\text{, so }x=3\\text{.}",
       "options": [
         "\\text{The first step: }{-}5x=21",
         "\\text{Both steps}",
@@ -1607,7 +1607,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are x°, 2x° and 3x°. Solve x + 2x + 3x = 180. Type the value of x.",
-      "latex": "\\text{The angles of a triangle}\\\\ \\text{are }x°\\text{, }2x°\\text{ and }3x°\\text{.}\\\\ \\text{Solve }x+2x+3x=180\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
+      "latex": "\\text{The angles of a triangle are}\\\\ x°\\text{, }2x°\\text{ and }3x°\\text{.}\\\\ \\text{Solve }x+2x+3x=180\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -1675,7 +1675,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The perimeter of an isosceles triangle is 41 cm. The two equal sides are x cm and the base is 13 cm. Find x.",
-      "latex": "\\text{The perimeter of an}\\\\ \\text{isosceles triangle is 41 cm.}\\\\ \\text{The two equal sides are}\\\\ x\\text{ cm and the base is 13 cm.}\\\\ \\text{Find }x\\text{.}",
+      "latex": "\\text{The perimeter of an isosceles}\\\\ \\text{triangle is 41 cm.}\\\\ \\text{The two equal sides are }x\\text{ cm}\\\\ \\text{and the base is 13 cm. Find }x\\text{.}",
       "options": [
         "x=28",
         "x=\\dfrac{41}{3}",
@@ -1711,7 +1711,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Solve the age equation L + L + 4 = 30. Type Lily’s age.",
-      "latex": "\\text{Solve the age equation}\\\\ L+L+4=30\\text{. Type Lily’s age.}",
+      "latex": "\\text{Solve the age equation }L+L+4=30\\text{.}\\\\ \\text{Type Lily’s age.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1763,7 +1763,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I think of a number. I multiply it by −3, add 8, then halve the result. The answer is 10. What is my number? Type the number.",
-      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by }{-}3\\text{, add}\\\\ \\text{8, then halve the result.}\\\\ \\text{The answer is 10.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by }{-}3\\text{, add 8,}\\\\ \\text{then halve the result.}\\\\ \\text{The answer is 10.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -1779,7 +1779,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Zara solved x/3 − 4 = 2 like this: x − 4 = 6, so x = 10. What is her mistake?",
-      "latex": "\\text{Zara solved }\\dfrac{x}{3}-4=2\\text{ like this:}\\\\ x-4=6\\text{, so }x=10\\text{.}\\\\ \\text{What is her mistake?}",
+      "latex": "\\text{Zara solved }\\dfrac{x}{3}-4=2\\text{ like}\\\\ \\text{this: }x-4=6\\text{, so }x=10\\text{.}\\\\ \\text{What is her mistake?}",
       "options": [
         "\\text{She should subtract 4}",
         "\\text{No mistake}",
@@ -1797,7 +1797,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A gym charges a 50 dollar joining fee plus 15 dollars a week. Kai has paid 245 dollars in total. For how many weeks has he been a member?",
-      "latex": "\\text{A gym charges a 50 dollar joining}\\\\ \\text{fee plus 15 dollars a week.}\\\\ \\text{Kai has paid 245 dollars in total.}\\\\ \\text{For how many weeks}\\\\ \\text{has he been a member?}",
+      "latex": "\\text{A gym charges a 50 dollar joining}\\\\ \\text{fee plus 15 dollars a week.}\\\\ \\text{Kai has paid 245 dollars in total.}\\\\ \\text{For how many weeks has}\\\\ \\text{he been a member?}",
       "options": [
         "16",
         "13",
@@ -1849,7 +1849,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Check: which value of x solves (2x − 1)/3 = −5?",
-      "latex": "\\text{Check:}\\\\ \\text{which value of }x\\\\ \\text{solves }\\dfrac{2x-1}{3}=-5\\text{?}",
+      "latex": "\\text{Check: which value of }x\\\\ \\text{solves }\\dfrac{2x-1}{3}=-5\\text{?}",
       "options": [
         "x=-\\dfrac{14}{3}",
         "x=7",
@@ -1867,7 +1867,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sea level is 0 m. A submarine at −240 m rises 15 m each minute. After how many minutes is it at −75 m? Type the number.",
-      "latex": "\\text{Sea level is 0 m.}\\\\ \\text{A submarine at }{-}240\\text{ m}\\\\ \\text{rises 15 m each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at }{-}75\\text{ m? Type the number.}",
+      "latex": "\\text{Sea level is 0 m.}\\\\ \\text{A submarine at }{-}240\\text{ m rises}\\\\ \\text{15 m each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at }{-}75\\text{ m? Type the number.}",
       "acceptedAnswers": [
         "11"
       ],
@@ -1883,7 +1883,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For which value of k does kx + 6 = −2 have the solution x = −4?",
-      "latex": "\\text{For which value of }k\\\\ \\text{does }kx+6=-2\\text{ have}\\\\ \\text{the solution }x=-4\\text{?}",
+      "latex": "\\text{For which value of }k\\text{ does }kx+6=-2\\\\ \\text{have the solution }x=-4\\text{?}",
       "options": [
         "k=2",
         "k=\\dfrac{1}{2}",

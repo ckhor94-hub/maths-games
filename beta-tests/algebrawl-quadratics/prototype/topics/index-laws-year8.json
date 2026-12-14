@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "5² × 5⁶ = 5ⁿ. What is the value of n? Type the number.",
-      "latex": "5^{2}\\times5^{6}=5^{n}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "5^{2}\\times5^{6}=5^{n}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "4³ × 4ⁿ = 4¹⁰. What is the value of n? Type the number.",
-      "latex": "4^{3}\\times4^{n}=4^{10}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "4^{3}\\times4^{n}=4^{10}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which index law is used in 6² × 6³ = 6⁵?",
-      "latex": "\\text{Which index law is}\\\\ \\text{used in }6^{2}\\times6^{3}=6^{5}\\text{?}",
+      "latex": "\\text{Which index law is used}\\\\ \\text{in }6^{2}\\times6^{3}=6^{5}\\text{?}",
       "options": [
         "\\text{Subtract the indices}",
         "\\text{Add the indices}",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify 2⁵ × 2² and then evaluate it. Type the number.",
-      "latex": "\\text{Simplify }2^{5}\\times2^{2}\\text{ and}\\\\ \\text{then evaluate it. Type the number.}",
+      "latex": "\\text{Simplify }2^{5}\\times2^{2}\\text{ and then}\\\\ \\text{evaluate it. Type the number.}",
       "acceptedAnswers": [
         "128"
       ],
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 8³ × 8⁷ as a single power of 8.",
-      "latex": "\\text{Write }8^{3}\\times8^{7}\\text{ as a}\\\\ \\text{single power of 8.}",
+      "latex": "\\text{Write }8^{3}\\times8^{7}\\text{ as a single}\\\\ \\text{power of 8.}",
       "options": [
         "64^{10}",
         "8^{21}",
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "3² × 3ⁿ = 3⁸. What is the value of n? Type the number.",
-      "latex": "3^{2}\\times3^{n}=3^{8}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "3^{2}\\times3^{n}=3^{8}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "5⁴ × 5ⁿ = 5⁹. What is the value of n? Type the number.",
-      "latex": "5^{4}\\times5^{n}=5^{9}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "5^{4}\\times5^{n}=5^{9}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7² × 7² = 7ⁿ. What is the value of n? Type the number.",
-      "latex": "7^{2}\\times7^{2}=7^{n}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "7^{2}\\times7^{2}=7^{n}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "3⁹/3⁴ = 3ⁿ. What is the value of n? Type the number.",
-      "latex": "\\dfrac{3^{9}}{3^{4}}=3^{n}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\dfrac{3^{9}}{3^{4}}=3^{n}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -409,7 +409,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "(5²)³ = 5ⁿ. What is the value of n? Type the number.",
-      "latex": "(5^{2})^{3}=5^{n}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "(5^{2})^{3}=5^{n}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -461,7 +461,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "6¹⁰/6ⁿ = 6³. What is the value of n? Type the number.",
-      "latex": "\\dfrac{6^{10}}{6^{n}}=6^{3}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\dfrac{6^{10}}{6^{n}}=6^{3}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -477,7 +477,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which index law is used in (4²)⁵ = 4¹⁰?",
-      "latex": "\\text{Which index law is}\\\\ \\text{used in }(4^{2})^{5}=4^{10}\\text{?}",
+      "latex": "\\text{Which index law is used}\\\\ \\text{in }(4^{2})^{5}=4^{10}\\text{?}",
       "options": [
         "\\text{Subtract the indices}",
         "\\text{Multiply the indices}",
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "(2ⁿ)³ = 2¹². What is the value of n? Type the number.",
-      "latex": "(2^{n})^{3}=2^{12}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "(2^{n})^{3}=2^{12}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify 5⁸/5⁶ and then evaluate it. Type the number.",
-      "latex": "\\text{Simplify }\\dfrac{5^{8}}{5^{6}}\\text{ and}\\\\ \\text{then evaluate it. Type the number.}",
+      "latex": "\\text{Simplify }\\dfrac{5^{8}}{5^{6}}\\text{ and then}\\\\ \\text{evaluate it. Type the number.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these has the largest value?",
-      "latex": "\\text{Which of these has}\\\\ \\text{the largest value?}",
+      "latex": "\\text{Which of these has the}\\\\ \\text{largest value?}",
       "options": [
         "2^{3}\\times2^{2}",
         "\\dfrac{2^{9}}{2^{2}}",
@@ -1275,7 +1275,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "2ⁿ × 2⁵ = 2¹¹. What is the value of n? Type the number.",
-      "latex": "2^{n}\\times2^{5}=2^{11}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "2^{n}\\times2^{5}=2^{11}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1291,7 +1291,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "3ⁿ/3⁴ = 3⁵. What is the value of n?",
-      "latex": "\\dfrac{3^{n}}{3^{4}}=3^{5}\\text{.}\\\\ \\text{What is the value of }n\\text{?}",
+      "latex": "\\dfrac{3^{n}}{3^{4}}=3^{5}\\text{. What is the value of }n\\text{?}",
       "options": [
         "20",
         "9",
@@ -1309,7 +1309,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "(5ⁿ)⁴ = 5²⁰. What is the value of n?",
-      "latex": "(5^{n})^{4}=5^{20}\\text{.}\\\\ \\text{What is the value of }n\\text{?}",
+      "latex": "(5^{n})^{4}=5^{20}\\text{. What is the value of }n\\text{?}",
       "options": [
         "16",
         "80",
@@ -1327,7 +1327,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7¹²/7ⁿ = 7⁴. What is the value of n? Type the number.",
-      "latex": "\\dfrac{7^{12}}{7^{n}}=7^{4}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\dfrac{7^{12}}{7^{n}}=7^{4}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1379,7 +1379,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "(3²)ⁿ = 3¹⁰. What is the value of n? Type the number.",
-      "latex": "(3^{2})^{n}=3^{10}\\text{.}\\\\ \\text{What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "(3^{2})^{n}=3^{10}\\text{. What is the value of }n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1551,7 +1551,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 2³ × 4² as a single power of 2.",
-      "latex": "\\text{Write }2^{3}\\times4^{2}\\text{ as a}\\\\ \\text{single power of 2.}",
+      "latex": "\\text{Write }2^{3}\\times4^{2}\\text{ as a single}\\\\ \\text{power of 2.}",
       "options": [
         "2^{7}",
         "2^{6}",
@@ -1657,7 +1657,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Bacteria double every hour. Over 3 hours and then 5 more hours they grow 2³ × 2⁵ times. Write this as one power of 2 and type the index.",
-      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more}\\\\ \\text{hours they grow }2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power}\\\\ \\text{of 2 and type the index.}",
+      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more hours}\\\\ \\text{they grow }2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power of 2}\\\\ \\text{and type the index.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify (4³ × 2⁴)/2⁵ to a single power of 2.",
-      "latex": "\\text{Simplify }\\dfrac{4^{3}\\times2^{4}}{2^{5}}\\\\ \\text{to a single power of 2.}",
+      "latex": "\\text{Simplify }\\dfrac{4^{3}\\times2^{4}}{2^{5}}\\text{ to a}\\\\ \\text{single power of 2.}",
       "options": [
         "2^{5}",
         "2^{2}",
@@ -1725,7 +1725,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these is NOT equal to 3¹²?",
-      "latex": "\\text{Which of these is}\\\\ \\text{NOT equal to }3^{12}\\text{?}",
+      "latex": "\\text{Which of these is NOT}\\\\ \\text{equal to }3^{12}\\text{?}",
       "options": [
         "(3^{6})^{2}",
         "3^{3}\\times3^{4}",
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the correct order from smallest to largest?",
-      "latex": "\\text{Which is the correct order}\\\\ \\text{from smallest to largest?}",
+      "latex": "\\text{Which is the correct order from}\\\\ \\text{smallest to largest?}",
       "options": [
         "2^{2}\\times2^{3},\\ (2^{3})^{2},\\ \\dfrac{2^{7}}{2^{3}}",
         "\\dfrac{2^{7}}{2^{3}},\\ 2^{2}\\times2^{3},\\ (2^{3})^{2}",
@@ -1795,7 +1795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella says 2³ + 2⁴ = 2⁷. Is she right?",
-      "latex": "\\text{Ella says }2^{3}+2^{4}=2^{7}\\text{.}\\\\ \\text{Is she right?}",
+      "latex": "\\text{Ella says }2^{3}+2^{4}=2^{7}\\text{. Is she right?}",
       "options": [
         "\\text{No, it equals 24}",
         "\\text{No, it equals }2^{12}",
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square tile has side length 3² cm. Its area is (3²)² cm². Evaluate the area in cm². Type the number.",
-      "latex": "\\text{A square tile has}\\\\ \\text{side length }3^{2}\\text{ cm.}\\\\ \\text{Its area is }(3^{2})^{2}\\text{ cm².}\\\\ \\text{Evaluate the area in cm².}\\\\ \\text{Type the number.}",
+      "latex": "\\text{A square tile has side}\\\\ \\text{length }3^{2}\\text{ cm.}\\\\ \\text{Its area is }(3^{2})^{2}\\text{ cm².}\\\\ \\text{Evaluate the area in cm².}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "81"
       ],

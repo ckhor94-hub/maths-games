@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is equivalent to 6c + 4d − 2c?",
-      "latex": "\\text{Which expression is}\\\\ \\text{equivalent to }6c+4d-2c\\text{?}",
+      "latex": "\\text{Which expression}\\\\ \\text{is equivalent to }6c+4d-2c\\text{?}",
       "options": [
         "8cd",
         "4c-4d",
@@ -569,7 +569,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 3x long and 2y wide. Simplify its area, 3x × 2y.",
-      "latex": "\\text{A rectangle is }3x\\\\ \\text{long and }2y\\text{ wide.}\\\\ \\text{Simplify its area, }3x\\times2y\\text{.}",
+      "latex": "\\text{A rectangle is }3x\\text{ long}\\\\ \\text{and }2y\\text{ wide.}\\\\ \\text{Simplify its area, }3x\\times2y\\text{.}",
       "acceptedAnswers": [
         "6xy",
         "6yx"
@@ -1616,7 +1616,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sam is a years old. Mia is 3 years younger than twice Sam\\'s age. Write Mia\\'s age.",
-      "latex": "\\text{Sam is }a\\text{ years old.}\\\\ \\text{Mia is 3 years younger}\\\\ \\text{than twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
+      "latex": "\\text{Sam is }a\\text{ years old.}\\\\ \\text{Mia is 3 years younger than}\\\\ \\text{twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
       "acceptedAnswers": [
         "2a-3",
         "-3+2a"
@@ -1721,7 +1721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has sides 2x, 3x + 1 and x − 4. Simplify its perimeter.",
-      "latex": "\\text{A triangle has sides}\\\\ 2x\\text{, }3x+1\\text{ and }x-4\\text{.}\\\\ \\text{Simplify its perimeter.}",
+      "latex": "\\text{A triangle has sides }2x\\text{,}\\\\ 3x+1\\text{ and }x-4\\text{.}\\\\ \\text{Simplify its perimeter.}",
       "acceptedAnswers": [
         "6x-3",
         "-3+6x"
@@ -1756,7 +1756,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has side length 3m. Which shows its perimeter and its area?",
-      "latex": "\\text{A square has side length }3m\\text{.}\\\\ \\text{Which shows its}\\\\ \\text{perimeter and its area?}",
+      "latex": "\\text{A square has side length }3m\\text{.}\\\\ \\text{Which shows its perimeter}\\\\ \\text{and its area?}",
       "options": [
         "9m\\text{ and }12m^{2}",
         "6m\\text{ and }9m^{2}",
@@ -1843,7 +1843,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Leo has p dollars. He spends half, then earns 10 dollars. Which expression shows how much he has now?",
-      "latex": "\\text{Leo has }p\\text{ dollars.}\\\\ \\text{He spends half, then}\\\\ \\text{earns 10 dollars.}\\\\ \\text{Which expression shows}\\\\ \\text{how much he has now?}",
+      "latex": "\\text{Leo has }p\\text{ dollars.}\\\\ \\text{He spends half, then}\\\\ \\text{earns 10 dollars.}\\\\ \\text{Which expression shows how}\\\\ \\text{much he has now?}",
       "options": [
         "2p+10",
         "p-2+10",
@@ -1861,7 +1861,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is 3a × (−5b) × 2g = 5a × (−2b) × 3g true?",
-      "latex": "\\text{Is}\\\\ 3a\\times(-5b)\\times2g=5a\\times(-2b)\\times3g\\\\ \\text{true?}",
+      "latex": "\\text{Is }3a\\times(-5b)\\times2g=5a\\times(-2b)\\times3g\\text{ true?}",
       "options": [
         "\\text{Only when }a=b",
         "\\text{Yes}",
@@ -1895,7 +1895,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 4a long and 2b wide. Which expression is its area minus its perimeter?",
-      "latex": "\\text{A rectangle is }4a\\\\ \\text{long and }2b\\text{ wide.}\\\\ \\text{Which expression is its}\\\\ \\text{area minus its perimeter?}",
+      "latex": "\\text{A rectangle is }4a\\text{ long}\\\\ \\text{and }2b\\text{ wide.}\\\\ \\text{Which expression is its area}\\\\ \\text{minus its perimeter?}",
       "options": [
         "2ab",
         "8ab+8a+4b",
