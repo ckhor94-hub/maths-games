@@ -10,3 +10,10 @@ Rules (also in PROJECT-MEMORY.md):
 3. After approval, move the files to their real place, update PROJECT-MEMORY.md and the
    game's GAME-MEMORY.md, and delete the beta files from this folder in the same push.
 4. Only this README stays in the folder.
+
+## Currently in beta (2026-12-14)
+
+- `algebrawl-quadratics/prototype/`: Algebrawl beta copy of live v23 code, loading 5 Year 8 algebra
+  topics (Y8-05 to Y8-09) from its own `topics/` folder. Images and CSS load from the live game.
+- `teacher/`: copy of the teacher page and preview listing the beta topics (beta links).
+  Teacher page: https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/
