@@ -9,7 +9,7 @@ const fullLore = `Algebrawl is an educational battle game where players test the
 
 Players take on the role of a challenger with limited HP (health points). As they answer mathematical questions, their correct answers will deal damage to opponents, while incorrect answers will result in loss of HP. The difficulty of questions increases as players progress through the game.
 
-Gauss challenges you to expand quadratics, Newton to factorise quadratics, and Fibonacci to factorise fully using common factors.
+Gauss challenges you to expand quadratics, Newton to factorise quadratics, and Leonardo Fibonacci to factorise fully using common factors.
 
 The goal of Algebrawl is to make practising mathematics an interactive, competitive, and unforgettable gaming experience.
 

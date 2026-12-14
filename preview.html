@@ -119,7 +119,7 @@ async function load(){
     +'<a href="'+esc(levelUrl('general'))+'"'+(selected==='general'?' aria-current="true"':'')+'>General</a>'
     +'<a href="'+esc(levelUrl('extension'))+'"'+(selected==='extension'?' aria-current="true"':'')+'>Extension</a>'
     +'<a href="'+esc(levelUrl(null))+'"'+(!selected?' aria-current="true"':'')+'>All questions</a></nav>';
-  const BOSSES=[['gauss','Boss 1 Gauss'],['newton','Boss 2 Newton'],['fibonacci','Boss 3 Fibonacci']];
+  const BOSSES=[['gauss','Boss 1 Gauss'],['newton','Boss 2 Newton'],['fibonacci','Boss 3 Leonardo Fibonacci']];
   bands.forEach(band=>{
     const list=items.filter(it=>bandOf(it.difficulty)===band);
     h+='<h2>'+(band==='general'?'General':'Extension')+' ('+list.length+')</h2>';

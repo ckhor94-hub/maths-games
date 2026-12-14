@@ -24,8 +24,8 @@ td.boss,th.boss{text-align:center}
 <script>
 var DB='https://maths-quiz-game-2fc9f-default-rtdb.asia-southeast1.firebasedatabase.app';
 var session=(new URLSearchParams(location.search).get('session')||'').trim();
-var BOSSES=[{id:'gauss',label:'Boss 1<br>Gauss'},{id:'newton',label:'Boss 2<br>Newton'},{id:'fibonacci',label:'Boss 3<br>Fibonacci'}];
-var NAMES={gauss:'Carl Gauss',newton:'Isaac Newton',fibonacci:'Fibonacci'};
+var BOSSES=[{id:'gauss',label:'Boss 1<br>Gauss'},{id:'newton',label:'Boss 2<br>Newton'},{id:'fibonacci',label:'Boss 3<br>Leonardo Fibonacci'}];
+var NAMES={gauss:'Carl Gauss',newton:'Isaac Newton',fibonacci:'Leonardo Fibonacci'};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function ago(ts){
   if(!ts) return '—';

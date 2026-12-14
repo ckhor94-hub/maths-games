@@ -72,7 +72,16 @@ export const EnemySelection: React.FC<EnemySelectionProps> = ({
               className="flex flex-col items-center justify-center space-y-2"
             >
               {/* Boss Name */}
-              <h3 className="font-qaaxee text-base sm:text-xl text-[#F2D2BD] tracking-wide text-center drop-shadow-md">
+              <h3
+                className="font-qaaxee text-base sm:text-xl text-[#F2D2BD] tracking-wide text-center drop-shadow-md"
+                style={{
+                  minHeight: '3em',
+                  display: 'flex',
+                  alignItems: 'flex-end',
+                  justifyContent: 'center',
+                  width: '100%',
+                }}
+              >
                 {enemy.name}
               </h3>
 

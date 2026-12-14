@@ -6,7 +6,7 @@ export class Fibonacci extends EnemyBase {
   constructor(defeated: boolean = false) {
     super(
       'fibonacci',
-      'Fibonacci',
+      'Leonardo Fibonacci',
       'Father of Western Mathematics',
       './assets/GIFS/ENEMY PICS/FIBONACCI.png',
       './assets/GIFS/FIBONACCI_BG.png',
@@ -19,7 +19,7 @@ export class Fibonacci extends EnemyBase {
   }
 
   public getDescription(): string {
-    return 'I am Fibonacci, the "Father of Western Mathematics"!\n\nFamous for my Fibonacci sequence, which revolutionized number theory and influenced art, geometry, and nature.\nAuthor of Liber Abaci (Book of the Abacus), introducing Hindu-Arabic numerals to Europe!\n\nI see patterns in your failure. Prepare to be defeated!';
+    return 'I am Leonardo Fibonacci, the "Father of Western Mathematics"!\n\nFamous for my Fibonacci sequence, which revolutionized number theory and influenced art, geometry, and nature.\nAuthor of Liber Abaci (Book of the Abacus), introducing Hindu-Arabic numerals to Europe!\n\nI see patterns in your failure. Prepare to be defeated!';
   }
 
   private generateFib(n: number): number[] {

@@ -381,6 +381,7 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
+- **2026-12-14:** Algebrawl boss 3 renamed Fibonacci → Leonardo Fibonacci in production (v21, straight to main at Calvin's instruction, all surfaces: original `assets/index-BHSIyAze-leonardo21.js?v=21`, prototype `prototype/assets/index-ByfJ-02P-leonardo21.js?v=21` mirrored in `web/public/prototype/`, source `Fibonacci.ts`, teacher Preview heading, teacher board and session-tracker display name; boss id/key `fibonacci`, topic JSON and tracker keys unchanged). Enemy-select name area now reserves two-line height (`minHeight:3em`, bottom-aligned) in source `EnemySelection.tsx` and both bundles so all three boss cards align at phone and desktop widths regardless of name wrapping.
 - **2026-12-14:** Algebrawl CONTINUE GAME button removed in production (Calvin checked the beta, then approved promotion; beta copy deleted). SELECT MODE now shows only START NEW GAME and BACK TO MAIN MENU in both the original (`assets/index-BHSIyAze-nocontinue20.js?v=20`) and prototype (`prototype/assets/index-ByfJ-02P-nocontinue20.js?v=20`, mirrored in `web/public/prototype/`); source `PlayMenu.tsx`/`App.tsx` updated to match. Saves are still written (scoped topic/difficulty keys unchanged) but there is no Continue entry point.
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.

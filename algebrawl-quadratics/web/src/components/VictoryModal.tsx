@@ -73,7 +73,7 @@ export const VictoryScreen: React.FC<VictoryScreenProps> = ({
         <div className="w-full border-t border-[#562B00]/30 pt-3 flex justify-around text-sm font-intro text-[#562B00] font-bold">
           <span>👑 Carl Gauss: DEFEATED</span>
           <span>🍎 Isaac Newton: DEFEATED</span>
-          <span>🌀 Fibonacci: DEFEATED</span>
+          <span>🌀 Leonardo Fibonacci: DEFEATED</span>
         </div>
       </div>
 

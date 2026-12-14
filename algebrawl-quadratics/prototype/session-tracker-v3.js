@@ -13,7 +13,7 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
   var session=(params.get('session')||'').trim();
   if(!/^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(session)) return;
   var DB='https://maths-quiz-game-2fc9f-default-rtdb.asia-southeast1.firebasedatabase.app';
-  var BOSSES=[{id:'gauss',name:'Carl Gauss',short:'Gauss'},{id:'newton',name:'Isaac Newton',short:'Newton'},{id:'fibonacci',name:'Fibonacci',short:'Fibonacci'}];
+  var BOSSES=[{id:'gauss',name:'Carl Gauss',short:'Gauss'},{id:'newton',name:'Isaac Newton',short:'Newton'},{id:'fibonacci',name:'Leonardo Fibonacci',short:'Fibonacci'}];
   function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   var nameKey='algebrawl_session_name_'+session, idKey='algebrawl_session_id_'+session,
