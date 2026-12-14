@@ -1595,7 +1595,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
-      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse }c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{. Find }c\\text{.}",
+      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse }c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
       "options": [
         "100\\text{ cm}",
         "14\\text{ cm}",
@@ -1647,7 +1647,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
-      "latex": "\\text{A right triangle has hypotenuse}\\\\ \\text{10 cm and one side 6 cm.}\\\\ \\text{The other side }b\\\\ \\text{satisfies }b^{2}+36=100\\text{. Find }b\\text{.}",
+      "latex": "\\text{A right triangle has hypotenuse}\\\\ \\text{10 cm and one side 6 cm.}\\\\ \\text{The other side }b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
       "options": [
         "8\\text{ cm}",
         "\\sqrt{136}\\text{ cm}",
@@ -1838,7 +1838,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ladder 5 m long leans on a wall. Its foot is 3 m from the wall. How high up the wall does it reach? Use h² + 3² = 5².",
-      "latex": "\\text{A ladder 5 m long leans on a wall.}\\\\ \\text{Its foot is 3 m from the wall.}\\\\ \\text{How high up the wall}\\\\ \\text{does it reach? Use }h^{2}+3^{2}=5^{2}\\text{.}",
+      "latex": "\\text{A ladder 5 m long leans on a wall.}\\\\ \\text{Its foot is 3 m from the wall.}\\\\ \\text{How high up the wall}\\\\ \\text{does it reach?}\\\\ \\text{Use }h^{2}+3^{2}=5^{2}\\text{.}",
       "options": [
         "\\sqrt{34}\\text{ m}",
         "2\\text{ m}",

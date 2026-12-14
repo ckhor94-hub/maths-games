@@ -63,17 +63,30 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y7-25 | Data displays and Venn diagrams | 7 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`data-displays-venn-year7`) | Claude | 9/10 | 2026-12-13 | Batch 9. Stem-and-leaf (with key), dot plots and column graphs as small tables, shape and outliers, Venn diagrams with relative frequency. Mean from stem-and-leaf left out (Y8-23). Cloud browser test 13 Dec: all steps pass. Approved and promoted 13 Dec. |
 | Y7-26 | Averages in the media | 7 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`averages-in-media-year7`) | Claude | 9/10 | 2026-12-13 | Batch 9. Claims with small datasets: which average, fair or misleading, outliers, small samples. Cloud browser test 13 Dec: all steps pass. Approved and promoted 13 Dec. |
 | Y7-21 | Time zones in Australia | 7 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`time-zones-year7`) | Claude | 9/10 | 2026-12-13 | Batch 9. 12/24-hour time, AWST/ACST/AEST, daylight saving stated, flights within Australia, call windows. Cloud browser test 13 Dec: all steps pass. Approved and promoted 13 Dec. |
+| Y8-05 | Index laws | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`index-laws-year8`) | Claude | 9/10 | 2026-12-15 | Stage 2. Integer indices only (no negative or fractional indices, Y9). Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-06 | Simplifying algebraic expressions | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`simplifying-expressions-year8`) | Claude | 7/10 | 2026-12-15 | Stage 2. Browser findings fixed and line breaks tidied after the test. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-07 | Expanding and factorising | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`expanding-factorising-year8`) | Claude | 8/10 | 2026-12-15 | Stage 2. Single brackets and common factors only (binomial products are Y9). Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-08 | Linear equations | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`linear-equations-year8`) | Claude | 9/10 | 2026-12-15 | Stage 2. Unknown on one side only; both-sides equations left for Y9. Replaces the old placeholder file when approved. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-09 | Simple quadratic equations | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`quadratic-equations-year8`) | Claude | 8.5/10 | 2026-12-15 | Stage 2. x² = k type only; ax² and negative-k cases removed as Y9. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-01 | Rational and irrational numbers | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`rational-irrational-numbers-year8`) | Claude | 9/10 | 2026-12-15 | Stage 3. Recurring decimals with dot notation, surds as irrational, estimating square roots. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-10 | Multiplying and dividing integers | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`multiplying-dividing-integers-year8`) | Claude | 9/10 | 2026-12-15 | Stage 3. One wrong key found in the blind solve and fixed. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-03 | Ratios, rates and proportion | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`ratios-rates-year8`) | Claude | 8.5/10 | 2026-12-15 | Stage 3. Distance–time graphs given as points. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-04 | Percentage increase and decrease | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`percentage-change-year8`) | Claude | 8.5/10 | 2026-12-15 | Stage 3. Multipliers, reverse percentages, successive changes. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
+| Y8-02 | Linear relationships and graphs | 8 | Algebrawl | 54 / 54 | 54 / 54 | tested | `beta-tests/algebrawl-quadratics/prototype/` (`linear-relationships-year8`) | Claude | 8/10 | 2026-12-15 | Stage 3. Extension has some "where do two lines meet" questions that need unknowns on both sides; ask Calvin to keep or swap. Every key blind-solved; cloud browser test at 1280 and 700 wide. Waiting for Calvin. |
 
 ## Coverage summary
 
 Update this section whenever a row reaches `live`.
 
-- Year 7: 0 of 28 topics live in the SCSA format.
-- Year 8: 0 of 26 topics live in the SCSA format.
+- Year 7: 28 of 28 topics live in the SCSA format (Algebrawl, 13 Dec).
+- Year 8: 0 of 26 topics live in the SCSA format. 10 Algebrawl topics in beta (stages 2 and 3), waiting for Calvin.
 
 ## Audit log
 
 Newest first. One line per Claude audit: date, topic and game, score, result.
+
+- 2026-12-15: Y8 stage 3 Algebrawl (beta): Rational 9, Integers 9, Ratios 8.5, Percentage 8.5, Linear relationships 8. Blind solve 539/540 (1 key fixed). Line-break fixes applied to all 10 Y8 topics; every question renders in KaTeX.
+- 2026-12-14: Y8 stage 2 Algebrawl (beta): Index laws 9, Linear equations 9, Quadratics 8.5, Expanding 8, Simplifying 7. Fixes applied.
 
 - 2026-12-11: Y7-10 Algebrawl (beta) re-test, 9/10. Muse fixed all items in FIXES-Y7-10.md; play-through passes at both levels; 5 long questions overflow on a phone.
 - 2026-12-11: Y7-10 Algebrawl (beta), 7/10. Game and teacher page pass in play-through (both levels, 3 bosses, own sets, shuffled, no 404s). Question wording and 4 Year 8 questions need fixing.

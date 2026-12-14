@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify 2⁵ × 2² and then evaluate it. Type the number.",
-      "latex": "\\text{Simplify }2^{5}\\times2^{2}\\text{ and then}\\\\ \\text{evaluate it. Type the number.}",
+      "latex": "\\text{Simplify }2^{5}\\times2^{2}\\text{ and then}\\\\ \\text{evaluate it.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "128"
       ],
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write (10³)² as an ordinary number. Type the number.",
-      "latex": "\\text{Write }(10^{3})^{2}\\text{ as an}\\\\ \\text{ordinary number. Type the number.}",
+      "latex": "\\text{Write }(10^{3})^{2}\\text{ as an}\\\\ \\text{ordinary number.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "1000000"
       ],
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify 5⁸/5⁶ and then evaluate it. Type the number.",
-      "latex": "\\text{Simplify }\\dfrac{5^{8}}{5^{6}}\\text{ and then}\\\\ \\text{evaluate it. Type the number.}",
+      "latex": "\\text{Simplify }\\dfrac{5^{8}}{5^{6}}\\text{ and then}\\\\ \\text{evaluate it.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -1657,7 +1657,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Bacteria double every hour. Over 3 hours and then 5 more hours they grow 2³ × 2⁵ times. Write this as one power of 2 and type the index.",
-      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more hours}\\\\ \\text{they grow }2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power of 2}\\\\ \\text{and type the index.}",
+      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more hours}\\\\ \\text{they grow }2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power}\\\\ \\text{of 2 and type the index.}",
       "acceptedAnswers": [
         "8"
       ],

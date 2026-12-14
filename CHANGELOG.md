@@ -3,6 +3,27 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl beta: Year 8 stages 2 and 3
+
+- Beta only, nothing live. 10 Year 8 topics, 108 questions each (54
+  General + 54 Extension, 18 per boss), in
+  `beta-tests/algebrawl-quadratics/prototype/topics/`, listed on the beta
+  teacher page `beta-tests/teacher/` (55 entries).
+- Stage 2 (algebra): `index-laws-year8`, `simplifying-expressions-year8`,
+  `expanding-factorising-year8`, `linear-equations-year8`,
+  `quadratic-equations-year8`.
+- Stage 3 (number): `rational-irrational-numbers-year8`,
+  `multiplying-dividing-integers-year8`, `ratios-rates-year8`,
+  `percentage-change-year8`, `linear-relationships-year8`.
+- Checks: every key blind-solved (stage 3: 539/540, one key fixed); cloud
+  browser test at 1280 and 700 wide; every question and option renders in
+  KaTeX. Scores in `TOPIC-STATUS.md`.
+- Layout: Calvin's two formatting rules applied (division as a fraction;
+  a sentence that would start partway along a line and wrap goes on a new
+  line). Numbers kept with their words; degree sign rendered properly;
+  thousands written with a thin space (10 000).
+- Game code unchanged; only topic files and the beta teacher list.
+
 ## 2026-12-14 — Year 8 plan, stage 1 (syllabus check)
 
 - `TOPIC-PLAN-Y8-CHECK.md` added: Year 8 algebra checked against SCSA

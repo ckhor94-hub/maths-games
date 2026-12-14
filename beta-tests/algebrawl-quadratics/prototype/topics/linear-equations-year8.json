@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The temperature in Perth at midnight was 12 °C. It fell 2 °C each hour for h hours to reach 4 °C. Which equation and answer are correct?",
-      "latex": "\\text{The temperature in Perth}\\\\ \\text{at midnight was 12 °C.}\\\\ \\text{It fell 2 °C each hour for}\\\\ h\\text{ hours to reach 4 °C.}\\\\ \\text{Which equation and}\\\\ \\text{answer are correct?}",
+      "latex": "\\text{The temperature in Perth}\\\\ \\text{at midnight was 12 \\text{\\textdegree}C.}\\\\ \\text{It fell 2 \\text{\\textdegree}C each hour for}\\\\ h\\text{ hours to reach 4 \\text{\\textdegree}C.}\\\\ \\text{Which equation and}\\\\ \\text{answer are correct?}",
       "options": [
         "12-2h=4,\\; h=8",
         "2h-12=4,\\; h=8",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school bus holds 50 students. Four buses are full and 13 students travel by car. How many students s go on the trip?",
-      "latex": "\\text{A school bus holds 50 students.}\\\\ \\text{Four buses are full and 13}\\\\ \\text{students travel by car.}\\\\ \\text{How many students }s\\\\ \\text{go on the trip?}",
+      "latex": "\\text{A school bus holds 50 students.}\\\\ \\text{Four buses are full and}\\\\ \\text{13 students travel by car.}\\\\ \\text{How many students }s\\\\ \\text{go on the trip?}",
       "options": [
         "s=200",
         "s=187",
@@ -789,7 +789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A phone costs 35 dollars a month plus a 90 dollar start fee. After m months the total paid is 405 dollars. Find m.",
-      "latex": "\\text{A phone costs 35 dollars a month}\\\\ \\text{plus a 90 dollar start fee.}\\\\ \\text{After }m\\text{ months the total}\\\\ \\text{paid is 405 dollars. Find }m\\text{.}",
+      "latex": "\\text{A phone costs 35 dollars a month}\\\\ \\text{plus a 90 dollar start fee.}\\\\ \\text{After }m\\text{ months the total}\\\\ \\text{paid is 405 dollars.}\\\\ \\text{Find }m\\text{.}",
       "options": [
         "m=14",
         "m=12",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Mia is 3 times as old as her brother. Their ages add to 48. Solve 3a + a = 48 to find her brother’s age a. Type the number.",
-      "latex": "\\text{Mia is 3 times as old}\\\\ \\text{as her brother.}\\\\ \\text{Their ages add to 48.}\\\\ \\text{Solve }3a+a=48\\text{ to find her}\\\\ \\text{brother’s age }a\\text{. Type the number.}",
+      "latex": "\\text{Mia is 3 times as old}\\\\ \\text{as her brother.}\\\\ \\text{Their ages add to 48.}\\\\ \\text{Solve }3a+a=48\\text{ to find her}\\\\ \\text{brother’s age }a\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cinema tickets cost 14 dollars each and a popcorn costs 8 dollars. A family buys t tickets and one popcorn for 78 dollars. Find t. Type the number.",
-      "latex": "\\text{Cinema tickets cost}\\\\ \\text{14 dollars each and}\\\\ \\text{a popcorn costs 8 dollars.}\\\\ \\text{A family buys }t\\text{ tickets and one}\\\\ \\text{popcorn for 78 dollars. Find }t\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{Cinema tickets cost}\\\\ \\text{14 dollars each and}\\\\ \\text{a popcorn costs 8 dollars.}\\\\ \\text{A family buys }t\\text{ tickets and one}\\\\ \\text{popcorn for 78 dollars.}\\\\ \\text{Find }t\\text{. Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam says the solution of 4 − 3x = 19 is x = 5. Is he right?",
-      "latex": "\\text{Sam says the solution}\\\\ \\text{of }4-3x=19\\text{ is }x=5\\text{. Is he right?}",
+      "latex": "\\text{Sam says the solution}\\\\ \\text{of }4-3x=19\\text{ is }x=5\\text{.}\\\\ \\text{Is he right?}",
       "options": [
         "\\text{No, it is }x=-5",
         "\\text{No, it is }x=\\dfrac{23}{3}",
@@ -1607,7 +1607,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are x°, 2x° and 3x°. Solve x + 2x + 3x = 180. Type the value of x.",
-      "latex": "\\text{The angles of a triangle are}\\\\ x°\\text{, }2x°\\text{ and }3x°\\text{.}\\\\ \\text{Solve }x+2x+3x=180\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
+      "latex": "\\text{The angles of a triangle are}\\\\ x\\text{\\textdegree}\\text{, }2x\\text{\\textdegree}\\text{ and }3x\\text{\\textdegree}\\text{.}\\\\ \\text{Solve }x+2x+3x=180\\text{.}\\\\ \\text{Type the value of }x\\text{.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -1675,7 +1675,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The perimeter of an isosceles triangle is 41 cm. The two equal sides are x cm and the base is 13 cm. Find x.",
-      "latex": "\\text{The perimeter of an isosceles}\\\\ \\text{triangle is 41 cm.}\\\\ \\text{The two equal sides are }x\\text{ cm}\\\\ \\text{and the base is 13 cm. Find }x\\text{.}",
+      "latex": "\\text{The perimeter of an isosceles}\\\\ \\text{triangle is 41 cm.}\\\\ \\text{The two equal sides are }x\\text{ cm}\\\\ \\text{and the base is 13 cm.}\\\\ \\text{Find }x\\text{.}",
       "options": [
         "x=28",
         "x=\\dfrac{41}{3}",
@@ -1727,7 +1727,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At 6 am the temperature in Kalgoorlie was −3 °C. It rose 2.5 °C each hour. After how many hours was it 12 °C?",
-      "latex": "\\text{At 6 am the temperature}\\\\ \\text{in Kalgoorlie was }{-}3\\text{ °C.}\\\\ \\text{It rose 2.5 °C each hour.}\\\\ \\text{After how many hours was it 12 °C?}",
+      "latex": "\\text{At 6 am the temperature}\\\\ \\text{in Kalgoorlie was }{-}3\\text{ \\text{\\textdegree}C.}\\\\ \\text{It rose 2.5 \\text{\\textdegree}C each hour.}\\\\ \\text{After how many hours was it 12 \\text{\\textdegree}C?}",
       "options": [
         "4",
         "3.6",
@@ -1763,7 +1763,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I think of a number. I multiply it by −3, add 8, then halve the result. The answer is 10. What is my number? Type the number.",
-      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by }{-}3\\text{, add 8,}\\\\ \\text{then halve the result.}\\\\ \\text{The answer is 10.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by }{-}3\\text{, add 8, then}\\\\ \\text{halve the result.}\\\\ \\text{The answer is 10.}\\\\ \\text{What is my number?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -1867,7 +1867,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sea level is 0 m. A submarine at −240 m rises 15 m each minute. After how many minutes is it at −75 m? Type the number.",
-      "latex": "\\text{Sea level is 0 m.}\\\\ \\text{A submarine at }{-}240\\text{ m rises}\\\\ \\text{15 m each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at }{-}75\\text{ m? Type the number.}",
+      "latex": "\\text{Sea level is 0 m.}\\\\ \\text{A submarine at }{-}240\\text{ m rises}\\\\ \\text{15 m each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at }{-}75\\text{ m?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "11"
       ],

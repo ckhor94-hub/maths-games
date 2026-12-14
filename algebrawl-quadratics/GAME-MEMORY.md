@@ -243,6 +243,12 @@ and scrolls. Enemy-select boss names reserve two-line height
   keys used during beta. Old shared saves have no topic or level metadata. The
   default game still reads its existing save. Class-session board peaks retain their
   existing aggregation. See the Year 7 beta results for layout regression checks.
+- 15 Dec 2026 beta: 10 Year 8 topics (Y8-01 to Y8-10) in
+  `beta-tests/algebrawl-quadratics/prototype/topics/` with the same game
+  code as production. KaTeX notes for topic files: escape `%` as `\%`,
+  money as `\$` inside `\text{}`, degree sign as `\text{\textdegree}`
+  (works in text and maths), recurring decimals with `\dot{}`, thousands
+  as `10\,000`. Avoid `\div`; write division as `\dfrac`.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE

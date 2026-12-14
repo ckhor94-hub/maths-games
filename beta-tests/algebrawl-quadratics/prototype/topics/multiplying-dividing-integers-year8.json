@@ -442,8 +442,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Work out (−24 − 3)/(−2).",
-      "latex": "\\text{Work out }\\dfrac\\dfrac{{-24}{-3}}{-2}\\text{.}",
+      "prompt": "Work out (−24)/((−3) × (−2)).",
+      "latex": "\\text{Work out }\\dfrac{-24}{(-3)\\times(-2)}\\text{.}",
       "options": [
         "16",
         "-4",
@@ -451,7 +451,7 @@
         "-16"
       ],
       "correctIndex": 1,
-      "explanation": "−24 ÷ (−3) = 8, then 8 ÷ (−2) = −4.",
+      "explanation": "(−3) × (−2) = 6. Then −24 ÷ 6 = −4.",
       "estimatedSeconds": 55
     },
     {
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The temperature falls 3 °C every hour for 5 hours. What is the total change?",
-      "latex": "\\text{The temperature falls 3 °C}\\\\ \\text{every hour for 5 hours.}\\\\ \\text{What is the total change?}",
+      "latex": "\\text{The temperature falls 3 \\text{\\textdegree}C}\\\\ \\text{every hour for 5 hours.}\\\\ \\text{What is the total change?}",
       "options": [
         "-8\\text{ °C}",
         "-2\\text{ °C}",
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A freezer cools from 0 °C by 4 °C every 10 minutes. What is the temperature after 30 minutes?",
-      "latex": "\\text{A freezer cools from 0 °C}\\\\ \\text{by 4 °C every 10 minutes.}\\\\ \\text{What is the temperature}\\\\ \\text{after 30 minutes?}",
+      "latex": "\\text{A freezer cools from 0 \\text{\\textdegree}C}\\\\ \\text{by 4 \\text{\\textdegree}C every 10 minutes.}\\\\ \\text{What is the temperature}\\\\ \\text{after 30 minutes?}",
       "options": [
         "12\\text{ °C}",
         "-4\\text{ °C}",
@@ -893,7 +893,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is the score for Sam?",
-      "latex": "\\text{In a quiz, a right answer scores 3}\\\\ \\text{and a wrong answer scores }{-}2\\text{.}\\\\ \\text{Sam gets 4 right and 5 wrong.}\\\\ \\text{What is the score for Sam?}",
+      "latex": "\\text{In a quiz, a right answer scores}\\\\ \\text{3 and a wrong answer scores }{-}2\\text{.}\\\\ \\text{Sam gets 4 right and 5 wrong.}\\\\ \\text{What is the score for Sam?}",
       "options": [
         "-2",
         "2",
@@ -1259,8 +1259,8 @@
       "prompt": "Work out (−10)⁴.",
       "latex": "\\text{Work out }(-10)^{4}\\text{.}",
       "options": [
-        "-10000",
-        "10000",
+        "-10\\,000",
+        "10\\,000",
         "-40",
         "40"
       ],
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Right answers score 4 and wrong answers score −1. Mia answers 20 questions and scores 30. How many are right?",
-      "latex": "\\text{Right answers score 4 and}\\\\ \\text{wrong answers score }{-}1\\text{.}\\\\ \\text{Mia answers 20 questions}\\\\ \\text{and scores 30. How many are right?}",
+      "latex": "\\text{Right answers score 4 and}\\\\ \\text{wrong answers score }{-}1\\text{.}\\\\ \\text{Mia answers 20 questions}\\\\ \\text{and scores 30.}\\\\ \\text{How many are right?}",
       "options": [
         "8",
         "10",
@@ -1708,14 +1708,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Overnight the temperature in Perth fell from 9 °C to −3 °C over 6 hours at a steady rate. Type the change per hour in °C.",
-      "latex": "\\text{Overnight the temperature in Perth}\\\\ \\text{fell from 9 °C to }{-}3\\text{ °C over}\\\\ \\text{6 hours at a steady rate.}\\\\ \\text{Type the change per hour in °C.}",
+      "prompt": "Overnight the temperature in Perth fell from 9 °C to −3 °C over 6 hours at a steady rate. Type how many °C it fell each hour.",
+      "latex": "\\text{Overnight the temperature in Perth}\\\\ \\text{fell from 9 \\text{\\textdegree}C to }{-}3\\text{ \\text{\\textdegree}C over}\\\\ \\text{6 hours at a steady rate.}\\\\ \\text{Type how many \\text{\\textdegree}C it}\\\\ \\text{fell each hour.}",
       "acceptedAnswers": [
-        "-2"
+        "2"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total change: −3 − 9 = −12. Then −12 ÷ 6 = −2 °C per hour.",
+      "explanation": "Total change: −3 − 9 = −12. Then −12 ÷ 6 = −2, so it fell 2 °C each hour.",
       "estimatedSeconds": 85
     },
     {
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of five temperatures is −4 °C. Four of them are −2, −6, −1 and −5. Type the fifth temperature.",
-      "latex": "\\text{The mean of five}\\\\ \\text{temperatures is }{-}4\\text{ °C.}\\\\ \\text{Four of them are }{-}2\\text{,}\\\\ {-}6\\text{, }{-}1\\text{ and }{-}5\\text{.}\\\\ \\text{Type the fifth temperature.}",
+      "latex": "\\text{The mean of five}\\\\ \\text{temperatures is }{-}4\\text{ \\text{\\textdegree}C.}\\\\ \\text{Four of them are}\\\\ {-}2\\text{, }{-}6\\text{, }{-}1\\text{ and }{-}5\\text{.}\\\\ \\text{Type the fifth temperature.}",
       "acceptedAnswers": [
         "-6"
       ],

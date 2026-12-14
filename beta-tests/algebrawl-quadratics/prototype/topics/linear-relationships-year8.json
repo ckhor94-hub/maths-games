@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 0, 1, 2, 3 and y is 4, 7, 10, □. Type the missing y value.",
-      "latex": "\\text{In a table, }x\\text{ is 0, 1, 2, 3}\\\\ \\text{and }y\\text{ is 4, 7, 10, }\\square\\text{.}\\\\ \\text{Type the missing }y\\text{ value.}",
+      "latex": "\\text{In a table, }x\\text{ is 0, 1, 2, 3 and}\\\\ y\\text{ is 4, 7, 10, }\\square\\text{.}\\\\ \\text{Type the missing }y\\text{ value.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rule fits x: 0, 1, 2 and y: 1, 3, 5?",
-      "latex": "\\text{Which rule fits }x\\text{: 0, 1, 2}\\\\ \\text{and }y\\text{: 1, 3, 5?}",
+      "latex": "\\text{Which rule fits}\\\\ x\\text{: 0, 1, 2 and }y\\text{: 1, 3, 5?}",
       "options": [
         "y=2x-1",
         "y=3x",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 1, 2, 3, 4 and y is 5, 9, 13, 17. Type y when x = 6.",
-      "latex": "\\text{In a table, }x\\text{ is 1, 2, 3, 4}\\\\ \\text{and }y\\text{ is 5, 9, 13, 17.}\\\\ \\text{Type }y\\text{ when }x=6\\text{.}",
+      "latex": "\\text{In a table, }x\\text{ is 1, 2, 3, 4 and}\\\\ y\\text{ is 5, 9, 13, 17.}\\\\ \\text{Type }y\\text{ when }x=6\\text{.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -477,7 +477,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A line goes through (0,1), (1,4) and (2,7). What is its rule?",
-      "latex": "\\text{A line goes through }(0,1)\\text{,}\\\\ (1,4)\\text{ and }(2,7)\\text{. What is its rule?}",
+      "latex": "\\text{A line goes through}\\\\ (0,1)\\text{, }(1,4)\\text{ and }(2,7)\\text{.}\\\\ \\text{What is its rule?}",
       "options": [
         "y=4x",
         "y=3x+1",
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line goes through (0,−2) and (1,1). Type y when x = 3.",
-      "latex": "\\text{A line goes through}\\\\ (0,-2)\\text{ and }(1,1)\\text{. Type }y\\text{ when }x=3\\text{.}",
+      "latex": "\\text{A line goes through}\\\\ (0,-2)\\text{ and }(1,1)\\text{.}\\\\ \\text{Type }y\\text{ when }x=3\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -668,8 +668,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A plumber charges $60 to come out, plus $45 per hour. Type the cost in dollars for 3 hours.",
-      "latex": "\\text{A plumber charges \\$60 to come}\\\\ \\text{out, plus \\$45 per hour.}\\\\ \\text{Type the cost in dollars}\\\\ \\text{for 3 hours.}",
+      "prompt": "A plumber charges a $60 call-out fee plus $45 per hour. Type the cost in dollars for 3 hours.",
+      "latex": "\\text{A plumber charges a \\$60 call-out}\\\\ \\text{fee plus \\$45 per hour.}\\\\ \\text{Type the cost in dollars}\\\\ \\text{for 3 hours.}",
       "acceptedAnswers": [
         "195"
       ],
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "F = 1.8C + 32 changes °C to °F. Type the °F value for 25 °C.",
-      "latex": "F=1.8C+32\\text{ changes °C to °F.}\\\\ \\text{Type the °F value for 25 °C.}",
+      "latex": "F=1.8C+32\\text{ changes \\text{\\textdegree}C to \\text{\\textdegree}F.}\\\\ \\text{Type the \\text{\\textdegree}F value for 25 \\text{\\textdegree}C.}",
       "acceptedAnswers": [
         "77"
       ],
@@ -928,8 +928,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A pool holds 1200 L and fills at 150 L per minute. Type the minutes until it holds 3000 L.",
-      "latex": "\\text{A pool holds 1200 L and fills}\\\\ \\text{at 150 L per minute.}\\\\ \\text{Type the minutes until}\\\\ \\text{it holds 3000 L.}",
+      "prompt": "A pool has 1200 L of water in it and fills at 150 L per minute. Type the minutes until it has 3000 L.",
+      "latex": "\\text{A pool has 1200 L of water in it}\\\\ \\text{and fills at 150 L per minute.}\\\\ \\text{Type the minutes until}\\\\ \\text{it has 3000 L.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pay is $18 per hour plus a $50 bonus. Sam earns $230. How many hours did Sam work?",
-      "latex": "\\text{Pay is \\$18 per hour plus}\\\\ \\text{a \\$50 bonus. Sam earns \\$230.}\\\\ \\text{How many hours did Sam work?}",
+      "latex": "\\text{Pay is \\$18 per hour plus}\\\\ \\text{a \\$50 bonus.}\\\\ \\text{Sam earns \\$230.}\\\\ \\text{How many hours did Sam work?}",
       "options": [
         "10",
         "9",
@@ -1067,7 +1067,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rule fits x: 2, 4, 6 and y: 1, 2, 3?",
-      "latex": "\\text{Which rule fits }x\\text{: 2, 4, 6}\\\\ \\text{and }y\\text{: 1, 2, 3?}",
+      "latex": "\\text{Which rule fits}\\\\ x\\text{: 2, 4, 6 and }y\\text{: 1, 2, 3?}",
       "options": [
         "y=x+1",
         "y=x-1",
@@ -1189,7 +1189,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 0, 2, 4, 6 and y is 10, 7, 4, 1. Type y when x = 8.",
-      "latex": "\\text{In a table, }x\\text{ is 0, 2, 4, 6}\\\\ \\text{and }y\\text{ is 10, 7, 4, 1.}\\\\ \\text{Type }y\\text{ when }x=8\\text{.}",
+      "latex": "\\text{In a table, }x\\text{ is 0, 2, 4, 6 and}\\\\ y\\text{ is 10, 7, 4, 1.}\\\\ \\text{Type }y\\text{ when }x=8\\text{.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -1205,7 +1205,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rule fits x: 0, 1, 2 and y: 4, 1, −2?",
-      "latex": "\\text{Which rule fits }x\\text{: 0, 1, 2}\\\\ \\text{and }y\\text{: 4, 1, }{-}2\\text{?}",
+      "latex": "\\text{Which rule fits}\\\\ x\\text{: 0, 1, 2 and }y\\text{: 4, 1, }{-}2\\text{?}",
       "options": [
         "y=3x+4",
         "y=4-3x",
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line through (0,3) has gradient 2/3. Type y when x = 9.",
-      "latex": "\\text{A line through }(0,3)\\text{ has}\\\\ \\text{gradient }\\dfrac{2}{3}\\text{. Type }y\\text{ when }x=9\\text{.}",
+      "latex": "\\text{A line through }(0,3)\\text{ has}\\\\ \\text{gradient }\\dfrac{2}{3}\\text{.}\\\\ \\text{Type }y\\text{ when }x=9\\text{.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1313,7 +1313,7 @@
       "options": [
         "\\text{They are equally steep}",
         "y=-4x+2",
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "y=3x+1"
       ],
       "correctIndex": 1,
@@ -1327,7 +1327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The line y = 2x + c passes through (1,5). What is c?",
-      "latex": "\\text{The line }y=2x+c\\text{ passes}\\\\ \\text{through }(1,5)\\text{. What is }c\\text{?}",
+      "latex": "\\text{The line }y=2x+c\\text{ passes}\\\\ \\text{through }(1,5)\\text{.}\\\\ \\text{What is }c\\text{?}",
       "options": [
         "7",
         "2",
@@ -1465,7 +1465,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Line A goes through (0,0) and (2,6). Line B goes through (0,1) and (2,5). Which is true?",
-      "latex": "\\text{Line A goes through}\\\\ (0,0)\\text{ and }(2,6)\\text{.}\\\\ \\text{Line B goes through}\\\\ (0,1)\\text{ and }(2,5)\\text{. Which is true?}",
+      "latex": "\\text{Line A goes through}\\\\ (0,0)\\text{ and }(2,6)\\text{.}\\\\ \\text{Line B goes through}\\\\ (0,1)\\text{ and }(2,5)\\text{.}\\\\ \\text{Which is true?}",
       "options": [
         "\\text{They are parallel}",
         "\\text{B is steeper}",
@@ -1522,7 +1522,7 @@
         "y=2x+1",
         "\\text{They are always equal}",
         "y=x+4",
-        "\\text{It cannot be told}"
+        "\\text{You can’t tell}"
       ],
       "correctIndex": 0,
       "explanation": "They are equal at x = 3. After that, y = 2x + 1 rises faster.",
@@ -1587,7 +1587,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $30 000 car loses $2500 of value each year. When is it worth $10 000?",
-      "latex": "\\text{A \\$30 000 car loses \\$2500}\\\\ \\text{of value each year.}\\\\ \\text{When is it worth \\$10 000?}",
+      "latex": "\\text{A \\$30 000 car loses \\$2500 of}\\\\ \\text{value each year.}\\\\ \\text{When is it worth \\$10 000?}",
       "options": [
         "\\text{After 10 years}",
         "\\text{After 12 years}",
@@ -1673,7 +1673,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A plan costs $25 for the first 1 GB, then $5 per extra GB. Which rule gives the cost C for g GB?",
-      "latex": "\\text{A plan costs \\$25 for the first 1}\\\\ \\text{GB, then \\$5 per extra GB.}\\\\ \\text{Which rule gives the}\\\\ \\text{cost }C\\text{ for }g\\text{ GB?}",
+      "latex": "\\text{A plan costs \\$25 for the first}\\\\ \\text{1 GB, then \\$5 per extra GB.}\\\\ \\text{Which rule gives the}\\\\ \\text{cost }C\\text{ for }g\\text{ GB?}",
       "options": [
         "C=5g+25",
         "C=5g+20",
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Hire costs $50 for 0 hours, $80 for 2 hours and $110 for 4 hours. What is the hourly rate?",
-      "latex": "\\text{Hire costs \\$50 for 0 hours, \\$80}\\\\ \\text{for 2 hours and \\$110 for 4 hours.}\\\\ \\text{What is the hourly rate?}",
+      "latex": "\\text{Hire costs \\$50 for 0 hours,}\\\\ \\text{\\$80 for 2 hours and}\\\\ \\text{\\$110 for 4 hours.}\\\\ \\text{What is the hourly rate?}",
       "options": [
         "\\text{\\$25}",
         "\\text{\\$50}",
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ice at −12 °C warms by 3 °C each minute. After how many minutes is it at 0 °C?",
-      "latex": "\\text{Ice at }{-}12\\text{ °C warms}\\\\ \\text{by 3 °C each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at 0 °C?}",
+      "latex": "\\text{Ice at }{-}12\\text{ \\text{\\textdegree}C warms}\\\\ \\text{by 3 \\text{\\textdegree}C each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at 0 \\text{\\textdegree}C?}",
       "options": [
         "3",
         "9",
@@ -1829,7 +1829,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After 0 hours there are 120 km to go. After 2 hours there are 40 km to go. Which rule fits?",
-      "latex": "\\text{After 0 hours there are}\\\\ \\text{120 km to go.}\\\\ \\text{After 2 hours there are}\\\\ \\text{40 km to go. Which rule fits?}",
+      "latex": "\\text{After 0 hours there are}\\\\ \\text{120 km to go.}\\\\ \\text{After 2 hours there are}\\\\ \\text{40 km to go.}\\\\ \\text{Which rule fits?}",
       "options": [
         "D=120-80t",
         "D=120-40t",

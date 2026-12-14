@@ -429,6 +429,19 @@ funny About story with credits kept).
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
   solution. Current assets are v23 (see `CHANGELOG.md`).
 
+## Year 8 Algebrawl (beta, 15 Dec 2026)
+
+- Stages 1 to 3 of the Year 8 plan done: 10 topics (Y8-01 to Y8-10) in
+  `beta-tests/algebrawl-quadratics/prototype/topics/`, 108 questions each,
+  on the beta teacher page. All `tested`, waiting for Calvin; none live.
+  Scores and notes in `TOPIC-STATUS.md`; syllabus check in
+  `TOPIC-PLAN-Y8-CHECK.md`. Remaining stages (measurement, statistics,
+  medium-fit topics) not started.
+- Muse handover: browser-check the 28 live Year 7 topics for clipping and
+  awkward line breaks, results to
+  `algebrawl-quadratics/testing/Y7-CLIPPING-RESULTS.md`; Claude then fixes
+  only the flagged questions in beta.
+
 ## Teacher index redesign (10 Dec 2026)
 
 - Merged into `main` and live 10 Dec 2026 (checked: teacher page, Preview, student links for all three Fractions games, General and Extension). The `redesign` branch was merged and deleted 11 Dec 2026; test redesigns in `beta-tests/` instead (copy current `main` there first — see Beta tests rule above).

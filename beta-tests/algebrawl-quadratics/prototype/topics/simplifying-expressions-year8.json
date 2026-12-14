@@ -1721,7 +1721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has sides 2x, 3x + 1 and x − 4. Simplify its perimeter.",
-      "latex": "\\text{A triangle has sides }2x\\text{,}\\\\ 3x+1\\text{ and }x-4\\text{.}\\\\ \\text{Simplify its perimeter.}",
+      "latex": "\\text{A triangle has sides}\\\\ 2x\\text{, }3x+1\\text{ and }x-4\\text{.}\\\\ \\text{Simplify its perimeter.}",
       "acceptedAnswers": [
         "6x-3",
         "-3+6x"
@@ -1774,7 +1774,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Adult tickets cost x dollars and child tickets cost y dollars. Write a simplified expression for 3 adult tickets, 2 child tickets and 1 more adult ticket.",
-      "latex": "\\text{Adult tickets cost }x\\text{ dollars and}\\\\ \\text{child tickets cost }y\\text{ dollars.}\\\\ \\text{Write a simplified expression}\\\\ \\text{for 3 adult tickets, 2 child}\\\\ \\text{tickets and 1 more adult ticket.}",
+      "latex": "\\text{Adult tickets cost }x\\text{ dollars and}\\\\ \\text{child tickets cost }y\\text{ dollars.}\\\\ \\text{Write a simplified expression for}\\\\ \\text{3 adult tickets, 2 child tickets}\\\\ \\text{and 1 more adult ticket.}",
       "acceptedAnswers": [
         "4x+2y",
         "2y+4x"

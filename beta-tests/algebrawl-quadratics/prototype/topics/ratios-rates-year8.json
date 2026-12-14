@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A printer prints 120 pages in 4 minutes. How many pages does it print in 10 minutes?",
-      "latex": "\\text{A printer prints 120}\\\\ \\text{pages in 4 minutes.}\\\\ \\text{How many pages does}\\\\ \\text{it print in 10 minutes?}",
+      "latex": "\\text{A printer prints}\\\\ \\text{120 pages in 4 minutes.}\\\\ \\text{How many pages does}\\\\ \\text{it print in 10 minutes?}",
       "options": [
         "30",
         "1200",
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A runner covers 400 m in 80 seconds. What is the speed?",
-      "latex": "\\text{A runner covers 400 m}\\\\ \\text{in 80 seconds. What is the speed?}",
+      "latex": "\\text{A runner covers 400 m}\\\\ \\text{in 80 seconds.}\\\\ \\text{What is the speed?}",
       "options": [
         "\\text{320 m/s}",
         "\\text{480 m/s}",
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A phone plan charges 25 cents per minute. What does a 12 minute call cost?",
-      "latex": "\\text{A phone plan charges 25}\\\\ \\text{cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
+      "latex": "\\text{A phone plan charges}\\\\ \\text{25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
       "options": [
         "\\text{\\$30.00}",
         "\\text{\\$3.00}",
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A factory makes 150 bottles in 6 minutes. Type how many bottles it makes per minute.",
-      "latex": "\\text{A factory makes 150}\\\\ \\text{bottles in 6 minutes.}\\\\ \\text{Type how many bottles}\\\\ \\text{it makes per minute.}",
+      "latex": "\\text{A factory makes}\\\\ \\text{150 bottles in 6 minutes.}\\\\ \\text{Type how many bottles}\\\\ \\text{it makes per minute.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -691,7 +691,7 @@
         "\\text{The 2 kg bag}",
         "\\text{The 5 kg bag}",
         "\\text{They cost the same}",
-        "\\text{It cannot be told}"
+        "\\text{You can’t tell}"
       ],
       "correctIndex": 1,
       "explanation": "5 kg: 12.50 ÷ 5 = $2.50 per kg. 2 kg: 5.40 ÷ 2 = $2.70 per kg.",
@@ -792,7 +792,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A walker’s distance–time graph goes from (0,0) to (2,10), in hours and km. How far does the walker go in 1.5 hours?",
-      "latex": "\\text{A walker’s distance–time graph}\\\\ \\text{goes from }(0,0)\\text{ to }(2,10)\\text{,}\\\\ \\text{in hours and km.}\\\\ \\text{How far does the walker}\\\\ \\text{go in 1.5 hours?}",
+      "latex": "\\text{A walker’s distance–time graph}\\\\ \\text{goes from }(0,0)\\text{ to }(2,10)\\text{, in}\\\\ \\text{hours and km.}\\\\ \\text{How far does the walker}\\\\ \\text{go in 1.5 hours?}",
       "options": [
         "\\text{5 km}",
         "\\text{3 km}",
@@ -813,7 +813,7 @@
       "latex": "\\text{Brand A is 750 mL for \\$4.50.}\\\\ \\text{Brand B is 1 L for \\$5.80.}\\\\ \\text{Which is the better buy?}",
       "options": [
         "\\text{Brand B}",
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "\\text{Brand A}",
         "\\text{They are the same}"
       ],
@@ -1349,7 +1349,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A printer prints 18 pages per minute. Type how many seconds it takes to print 45 pages.",
-      "latex": "\\text{A printer prints 18}\\\\ \\text{pages per minute.}\\\\ \\text{Type how many seconds it takes}\\\\ \\text{to print 45 pages.}",
+      "latex": "\\text{A printer prints}\\\\ \\text{18 pages per minute.}\\\\ \\text{Type how many seconds it takes}\\\\ \\text{to print 45 pages.}",
       "acceptedAnswers": [
         "150"
       ],
@@ -1487,7 +1487,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One Australian dollar buys 0.65 US dollars. How many US dollars do 200 Australian dollars buy?",
-      "latex": "\\text{One Australian dollar}\\\\ \\text{buys 0.65 US dollars.}\\\\ \\text{How many US dollars do 200}\\\\ \\text{Australian dollars buy?}",
+      "latex": "\\text{One Australian dollar buys}\\\\ \\text{0.65 US dollars.}\\\\ \\text{How many US dollars}\\\\ \\text{do 200 Australian dollars buy?}",
       "options": [
         "200.65",
         "307.69",
@@ -1505,7 +1505,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "One Australian dollar buys 0.65 US dollars. Type how many Australian dollars buy 52 US dollars.",
-      "latex": "\\text{One Australian dollar}\\\\ \\text{buys 0.65 US dollars.}\\\\ \\text{Type how many Australian}\\\\ \\text{dollars buy 52 US dollars.}",
+      "latex": "\\text{One Australian dollar buys}\\\\ \\text{0.65 US dollars.}\\\\ \\text{Type how many Australian}\\\\ \\text{dollars buy 52 US dollars.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -1539,7 +1539,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two cars leave together in the same direction at 80 km/h and 100 km/h. How far apart are they after 2.5 hours?",
-      "latex": "\\text{Two cars leave together}\\\\ \\text{in the same direction at 80}\\\\ \\text{km/h and 100 km/h.}\\\\ \\text{How far apart are they}\\\\ \\text{after 2.5 hours?}",
+      "latex": "\\text{Two cars leave together}\\\\ \\text{in the same direction}\\\\ \\text{at 80 km/h and 100 km/h.}\\\\ \\text{How far apart are they}\\\\ \\text{after 2.5 hours?}",
       "options": [
         "\\text{250 km}",
         "\\text{50 km}",
@@ -1573,7 +1573,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A machine fills 450 bottles per hour. How many minutes does it take to fill 60 bottles?",
-      "latex": "\\text{A machine fills 450}\\\\ \\text{bottles per hour.}\\\\ \\text{How many minutes does it take}\\\\ \\text{to fill 60 bottles?}",
+      "latex": "\\text{A machine fills}\\\\ \\text{450 bottles per hour.}\\\\ \\text{How many minutes does it take}\\\\ \\text{to fill 60 bottles?}",
       "options": [
         "8",
         "7.5",
@@ -1677,8 +1677,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "On one distance–time graph, line A goes from (0,0) to (4,100) and line B goes from (0,0) to (5,150). Which is faster, and by how much?",
-      "latex": "\\text{On one distance–time graph, line}\\\\ \\text{A goes from }(0,0)\\text{ to }(4,100)\\text{ and}\\\\ \\text{line B goes from }(0,0)\\text{ to }(5,150)\\text{.}\\\\ \\text{Which is faster, and by how much?}",
+      "prompt": "On one distance–time graph, line A goes from (0,0) to (4,100) and line B from (0,0) to (5,150). Time is in hours and distance in km. Which is faster, and by how much?",
+      "latex": "\\text{On one distance–time graph, line}\\\\ \\text{A goes from }(0,0)\\text{ to }(4,100)\\text{ and}\\\\ \\text{line B from }(0,0)\\text{ to }(5,150)\\text{.}\\\\ \\text{Time is in hours and}\\\\ \\text{distance in km.}\\\\ \\text{Which is faster, and by how much?}",
       "options": [
         "\\text{They are the same}",
         "\\text{B, by 5 km/h}",
@@ -1696,7 +1696,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph goes from (1,20) to (4,110), in hours and km. What is the speed?",
-      "latex": "\\text{A distance–time graph goes}\\\\ \\text{from }(1,20)\\text{ to }(4,110)\\text{,}\\\\ \\text{in hours and km.}\\\\ \\text{What is the speed?}",
+      "latex": "\\text{A distance–time graph goes}\\\\ \\text{from }(1,20)\\text{ to }(4,110)\\text{, in}\\\\ \\text{hours and km.}\\\\ \\text{What is the speed?}",
       "options": [
         "\\text{30 km/h}",
         "\\text{90 km/h}",
@@ -1714,7 +1714,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Train A leaves at 9 am at 80 km/h. Train B follows it at 10 am at 120 km/h. Type how many hours after 9 am B catches A.",
-      "latex": "\\text{Train A leaves at 9 am at 80 km/h.}\\\\ \\text{Train B follows it at 10}\\\\ \\text{am at 120 km/h.}\\\\ \\text{Type how many hours after 9}\\\\ \\text{am B catches A.}",
+      "latex": "\\text{Train A leaves at 9 am at 80 km/h.}\\\\ \\text{Train B follows it at}\\\\ \\text{10 am at 120 km/h.}\\\\ \\text{Type how many hours after}\\\\ \\text{9 am B catches A.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1730,9 +1730,9 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the better buy, 4 for $5 or 10 for $12?",
-      "latex": "\\text{Which is the better buy, 4}\\\\ \\text{for \\$5 or 10 for \\$12?}",
+      "latex": "\\text{Which is the better buy,}\\\\ \\text{4 for \\$5 or 10 for \\$12?}",
       "options": [
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "\\text{They are the same}",
         "\\text{4 for \\$5}",
         "\\text{10 for \\$12}"
@@ -1834,7 +1834,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph in hours and km goes from (0,0) to (1,5), is flat to (2,5), then reaches (2.5,0). Which trip matches it?",
-      "latex": "\\text{A distance–time graph in hours}\\\\ \\text{and km goes from }(0,0)\\\\ \\text{to }(1,5)\\text{, is flat to }(2,5)\\text{,}\\\\ \\text{then reaches }(2.5,0)\\text{.}\\\\ \\text{Which trip matches it?}",
+      "latex": "\\text{A distance–time graph in hours}\\\\ \\text{and km goes from }(0,0)\\\\ \\text{to }(1,5)\\text{, is flat}\\\\ \\text{to }(2,5)\\text{, then reaches }(2.5,0)\\text{.}\\\\ \\text{Which trip matches it?}",
       "options": [
         "\\text{Out, a stop, then back faster}",
         "\\text{Out, then keeps going}",
@@ -1891,7 +1891,7 @@
         "\\text{They are equally fast}",
         "\\text{Kim}",
         "\\text{Lou}",
-        "\\text{It cannot be told}"
+        "\\text{You can’t tell}"
       ],
       "correctIndex": 2,
       "explanation": "Kim: 12 km/h. Lou: 8 ÷ 0.6 = 13.3 km/h.",

@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 1.75 as an improper fraction. Type the fraction in simplest form.",
-      "latex": "\\text{Write 1.75 as an}\\\\ \\text{improper fraction.}\\\\ \\text{Type the fraction}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Write 1.75 as}\\\\ \\text{an improper fraction.}\\\\ \\text{Type the fraction}\\\\ \\text{in simplest form.}",
       "acceptedAnswers": [
         "7/4"
       ],
@@ -704,7 +704,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number lies between 2 and 3 on a number line?",
-      "latex": "\\text{Which number lies between 2}\\\\ \\text{and 3 on a number line?}",
+      "latex": "\\text{Which number lies between 2 and}\\\\ \\text{3 on a number line?}",
       "options": [
         "\\sqrt{10}",
         "\\sqrt{3}",
@@ -791,7 +791,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a number line from 0 to 1, where is 0.6̇?",
-      "latex": "\\text{On a number line from 0}\\\\ \\text{to 1, where is }0.\\dot{6}\\text{?}",
+      "latex": "\\text{On a number line from}\\\\ \\text{0 to 1, where is }0.\\dot{6}\\text{?}",
       "options": [
         "\\text{Between 0.5 and 0.6}",
         "\\text{Between 0.6 and 0.7}",
@@ -879,7 +879,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 2 m rope is cut into 3 equal pieces. Type the length of one piece in metres, rounded to 2 decimal places.",
-      "latex": "\\text{A 2 m rope is cut into 3}\\\\ \\text{equal pieces.}\\\\ \\text{Type the length of one piece}\\\\ \\text{in metres, rounded to 2}\\\\ \\text{decimal places.}",
+      "latex": "\\text{A 2 m rope is cut into}\\\\ \\text{3 equal pieces.}\\\\ \\text{Type the length of one piece}\\\\ \\text{in metres, rounded}\\\\ \\text{to 2 decimal places.}",
       "acceptedAnswers": [
         "0.67"
       ],
@@ -1191,7 +1191,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "1/7 = 0.142857142857… Type how many digits are in the repeating block.",
-      "latex": "\\dfrac{1}{7}=0.142857142857\\ldots\\text{ Type how many}\\\\ \\text{digits are in the repeating block.}",
+      "latex": "\\dfrac{1}{7}=0.142857142857\\ldots\\\\ \\text{Type how many digits are}\\\\ \\text{in the repeating block.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1294,8 +1294,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "√n lies between 7 and 8, and n is a whole number. Type the largest value n could be.",
-      "latex": "\\sqrt{n}\\text{ lies between 7 and 8, and }n\\\\ \\text{is a whole number.}\\\\ \\text{Type the largest value }n\\text{ could be.}",
+      "prompt": "√n is more than 7 and less than 8, and n is a whole number. Type the largest value n could be.",
+      "latex": "\\sqrt{n}\\text{ is more than 7 and less}\\\\ \\text{than 8, and }n\\text{ is a whole number.}\\\\ \\text{Type the largest value }n\\text{ could be.}",
       "acceptedAnswers": [
         "63"
       ],
@@ -1607,7 +1607,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Type the largest of 2³, 3² and √64.",
-      "latex": "\\text{Type the largest of }2^{3}\\text{,}\\\\ 3^{2}\\text{ and }\\sqrt{64}\\text{.}",
+      "latex": "\\text{Type the largest}\\\\ \\text{of }2^{3}\\text{, }3^{2}\\text{ and }\\sqrt{64}\\text{.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1815,7 +1815,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out π + √9, rounded to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Work out }\\pi+\\sqrt{9}\\text{, rounded to 2}\\\\ \\text{decimal places. Type the decimal.}",
+      "latex": "\\text{Work out }\\pi+\\sqrt{9}\\text{, rounded}\\\\ \\text{to 2 decimal places.}\\\\ \\text{Type the decimal.}",
       "acceptedAnswers": [
         "6.14"
       ],
@@ -1849,7 +1849,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai says √2 lies between 1.4 and 1.5. Is Kai right?",
-      "latex": "\\text{Kai says }\\sqrt{2}\\text{ lies}\\\\ \\text{between 1.4 and 1.5. Is Kai right?}",
+      "latex": "\\text{Kai says }\\sqrt{2}\\text{ lies between}\\\\ \\text{1.4 and 1.5.}\\\\ \\text{Is Kai right?}",
       "options": [
         "\\text{Yes: }1.4^{2}<2<1.5^{2}",
         "\\text{No: it is between 1.5 and 1.6}",
