@@ -380,8 +380,9 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 
 ## Known issues / next steps
 
-Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v22
-(Leonardo Fibonacci, no Continue button, PLAY skips SELECT MODE).
+Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v23
+(Leonardo Fibonacci, no Continue button, PLAY skips SELECT MODE,
+funny About story with credits kept).
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe
@@ -426,7 +427,7 @@ Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v22
 - Saves are scoped to topic and normalised difficulty; scoped beta save
   keys retained for continuity. Boss feedback: verdict plus a random boss
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
-  solution. Current assets are v22 (see `CHANGELOG.md`).
+  solution. Current assets are v23 (see `CHANGELOG.md`).
 
 ## Teacher index redesign (10 Dec 2026)
 

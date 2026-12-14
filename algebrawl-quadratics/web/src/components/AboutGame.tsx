@@ -5,13 +5,15 @@ interface AboutGameProps {
   onBackToMainMenu: () => void;
 }
 
-const fullLore = `Algebrawl is an educational battle game where players test their mathematical skills by battling against legendary figures in mathematics, each representing a specific topic in the field.
+const fullLore = `Three legendary mathematicians have escaped from history and taken over the arena. Nobody knows why. Possibly because someone divided by zero.
 
-Players take on the role of a challenger with limited HP (health points). As they answer mathematical questions, their correct answers will deal damage to opponents, while incorrect answers will result in loss of HP. The difficulty of questions increases as players progress through the game.
+Carl Gauss is calculating your defeat. Isaac Newton is dropping apples and equations. Leonardo Fibonacci is multiplying rabbits at an alarming rate.
 
-Gauss challenges you to expand quadratics, Newton to factorise quadratics, and Leonardo Fibonacci to factorise fully using common factors.
+There is only one way to stop them: maths.
 
-The goal of Algebrawl is to make practising mathematics an interactive, competitive, and unforgettable gaming experience.
+Every correct answer hits a boss. Every wrong answer costs you a heart and gives them a chance to look smug about it.
+
+Defeat all three, save the arena, and prove that homework was secretly training you for battle all along.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 CREDITS:

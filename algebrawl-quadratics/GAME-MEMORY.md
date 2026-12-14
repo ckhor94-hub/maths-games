@@ -119,8 +119,9 @@ Full schema is in the merged topic guide below. Essentials:
 
 ## Status and known issues
 
-- Current production: v22 (Leonardo Fibonacci, no Continue button,
-  PLAY skips SELECT MODE, PlayMenu code dormant).
+- Current production: v23 (Leonardo Fibonacci, no Continue button,
+  PLAY skips SELECT MODE, PlayMenu code dormant, funny About story
+  with original credits kept below it).
   Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.
@@ -212,13 +213,13 @@ and scrolls. Enemy-select boss names reserve two-line height
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - 13 Dec 2026: Calvin approved the 28 Year 7 topics. Production prototype
-  asset is `prototype/assets/index-ByfJ-02P-skipmenu22.js?v=22` (v22,
+  asset is `prototype/assets/index-ByfJ-02P-about23.js?v=23` (v23,
   14 Dec 2026), mirrored in
   `web/public/prototype/`. The teacher index and Preview link the approved
   files. Every Year 7 bank has 18 questions per boss and per difficulty.
 - Feedback in both the original and the prototype is the verdict plus one
   randomly chosen boss line, with no repeat on consecutive answers and no
-  solution. The original uses `assets/index-BHSIyAze-skipmenu22.js?v=22`.
+  solution. The original uses `assets/index-BHSIyAze-about23.js?v=23`.
   Source equivalents live in `web/src/game/enemies/` and `FightEnemy.tsx`.
   - Gauss correct: Not bad, but I'll still win! / Lucky guess? I summed 1 to 100 faster as a boy! / Correct... but one point is just noise on my bell curve. / Fine work, but I measured the Earth itself! / I found Ceres hiding in the sky. I'll find your mistakes too!
   - Gauss wrong: As expected! You're no match for my equations! / Wrong! Even my elimination method can't save you now. / That answer sits way out on the tail of my bell curve! / Wrong! I drew a perfect 17-sided shape. Can you not do this? / Wrong! I never publish work with a mistake in it.
@@ -244,4 +245,6 @@ and scrolls. Enemy-select boss names reserve two-line height
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE
   code kept dormant; enemy-select back reads BACK TO MAIN MENU and goes
-  home. No Continue button. History in repo-root `CHANGELOG.md`.
+  home. No Continue button. About screen is Calvin's approved funny
+  story with original credits below (v23). History in repo-root
+  `CHANGELOG.md`.

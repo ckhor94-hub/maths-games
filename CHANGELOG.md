@@ -3,6 +3,18 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-14 — Algebrawl v23
+
+- ABOUT THE GAME replaced with Calvin's approved funny story (escaped
+  mathematicians, divided by zero, multiplying rabbits) in all
+  Algebrawls: production prototype, original, `web/public` mirror and
+  source. Original credits kept below the story.
+- Prototype home screen: button column regained its bottom margin
+  (`mb-6`, matching source/original), so ABOUT THE GAME no longer
+  overlaps the `v1.0.0 (Web Edition)` footer in portrait.
+- Assets: prototype `index-ByfJ-02P-about23.js?v=23`, original
+  `index-BHSIyAze-about23.js?v=23`.
+
 ## 2026-12-14 — Algebrawl v22
 
 - PLAY on the home screen now skips the SELECT MODE menu and starts a new
