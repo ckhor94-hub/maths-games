@@ -3,6 +3,15 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Teacher bosses beta — Muse
+
+- Beta only: Algebrawl bosses replaced with pixel-art teacher portraits
+  at Calvin's direction: Mr Khor (left), Mr Ameron (middle) and
+  Principal Morgan (right), with new intro text and five correct and
+  five incorrect feedback lines per boss, drafted with Calvin. On a
+  wrong answer the boss portrait swaps to a laughing version while the
+  feedback shows. Live game unchanged.
+
 ## 2026-12-15 — Linear Equations merged under one topic — Muse
 
 - The Algebrawl Year 8 Linear Equations entry now shares the
