@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The temperature falls 3 °C every hour for 5 hours. What is the total change?",
-      "latex": "\\text{The temperature falls 3 \\text{\\textdegree}C every}\\\\ \\text{hour for 5 hours. What is the total change?}",
+      "latex": "\\text{The temperature falls 3 \\text{\\textdegree}C every hour for}\\\\ \\text{5 hours. What is the total change?}",
       "options": [
         "-8\\text{ °C}",
         "-2\\text{ °C}",
@@ -1709,7 +1709,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Overnight the temperature in Perth fell from 9 °C to −3 °C over 6 hours at a steady rate. Type how many °C it fell each hour.",
-      "latex": "\\text{Overnight the temperature in Perth fell from}\\\\ \\text{9 \\text{\\textdegree}C to } {-}3\\text{ \\text{\\textdegree}C}\\\\ \\text{over 6 hours at a steady rate.}\\\\ \\text{Type how many \\text{\\textdegree}C it}\\\\ \\text{fell each hour.}",
+      "latex": "\\text{Overnight the temperature in Perth fell from}\\\\ \\text{9 \\text{\\textdegree}C to } {-}3\\text{ \\text{\\textdegree}C over 6 hours at a steady rate.}\\\\ \\text{Type how many \\text{\\textdegree}C it fell each hour.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of five temperatures is −4 °C. Four of them are −2, −6, −1 and −5. Type the fifth temperature.",
-      "latex": "\\text{The mean of five temperatures is}\\\\ {-}4\\text{ \\text{\\textdegree}C. Four of them are}\\\\ {-}2\\text{, }{-}6\\text{, }{-}1\\text{ and }{-}5\\text{.}\\\\ \\text{Type the fifth temperature.}",
+      "latex": "\\text{The mean of five temperatures is } {-}4\\text{ \\text{\\textdegree}C.}\\\\ \\text{Four of them are}\\\\ {-}2\\text{, }{-}6\\text{, }{-}1\\text{ and }{-}5\\text{.}\\\\ \\text{Type the fifth temperature.}",
       "acceptedAnswers": [
         "-6"
       ],

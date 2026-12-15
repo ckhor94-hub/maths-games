@@ -3,6 +3,13 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Re-wrap degree-symbol width fix — Muse
+
+- `rewrap-questions.py` counted degree symbols as long words, so lines
+  with temperatures wrapped early. Fixed the width estimate and re-ran
+  it: 83 Year 7 questions (live, mirror and beta copies) and 10 Year 8
+  beta questions changed. Wording, options and answers unchanged.
+
 ## 2026-12-15 — Re-wrap script saved; Year 8 beta line breaks — Muse
 
 - The question line-break re-wrap is now saved at

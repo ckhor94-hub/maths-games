@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam has n stickers. Mia has 3 more than Sam, and together they have n + (n + 3). How many stickers do they have together when n = 8?",
-      "latex": "\\text{Sam has } n\\text{ stickers.}\\\\ \\text{Mia has 3 more than Sam, and together they have } n+(n+3)\\text{.}\\\\ \\text{How many together when }n=8\\text{?}",
+      "latex": "\\text{Sam has } n\\text{ stickers.}\\\\ \\text{Mia has 3 more than Sam, and together they have}\\\\ n+(n+3)\\text{. How many together when } n=8\\text{?}",
       "options": [
         "11",
         "16",

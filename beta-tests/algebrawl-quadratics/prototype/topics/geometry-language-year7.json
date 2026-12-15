@@ -759,7 +759,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a map, Hay St is parallel to Murray St and Barrack St is perpendicular to Hay St. Which symbol goes in the gap: Barrack St _ Murray St?",
-      "latex": "\\text{On a map, Hay St } \\parallel\\text{ Murray}\\\\ \\text{St and Barrack St } \\perp\\text{ Hay St.}\\\\ \\text{Which symbol goes in: Barrack St } \\;\\square\\;\\text{ Murray St?}",
+      "latex": "\\text{On a map, Hay St } \\parallel\\text{ Murray St and Barrack St } \\perp\\text{ Hay}\\\\ \\text{St. Which symbol goes in: Barrack St } \\;\\square\\;\\text{ Murray St?}",
       "options": [
         "\\parallel",
         "=",
@@ -813,7 +813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Angle AOB and angle BOC make the right angle AOC. If angle AOB = 37°, find angle BOC.",
-      "latex": "\\angle AOB\\text{ and } \\angle BOC\\text{ make the right angle } \\angle AOC\\text{.}\\\\ \\text{If } \\angle AOB=37^\\circ\\text{, find }\\angle BOC\\text{.}",
+      "latex": "\\angle AOB\\text{ and } \\angle BOC\\text{ make the right angle } \\angle AOC\\text{.}\\\\ \\text{If } \\angle AOB=37^\\circ\\text{, find } \\angle BOC\\text{.}",
       "options": [
         "53^\\circ",
         "143^\\circ",
@@ -939,7 +939,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Points R, S, T are collinear, with S between R and T. If angle RSU = 125°, find angle UST.",
-      "latex": "\\text{Points } R\\text{, } S\\text{, } T\\text{ are collinear, with } S\\text{ between } R\\text{ and } T\\text{.}\\\\ \\text{If } \\angle RSU=125^\\circ\\text{, find }\\angle UST\\text{.}",
+      "latex": "\\text{Points } R\\text{, } S\\text{, } T\\text{ are collinear, with } S\\text{ between } R\\\\ \\text{and } T\\text{. If } \\angle RSU=125^\\circ\\text{, find } \\angle UST\\text{.}",
       "options": [
         "235^\\circ",
         "55^\\circ",
@@ -1205,7 +1205,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Angle ABC = 40° and angle CBD = 50° are next to each other. What type of angle is angle ABD?",
-      "latex": "\\angle ABC=40^\\circ\\text{ and } \\angle CBD=50^\\circ\\text{ are next to each}\\\\ \\text{other. What type of angle is } \\angle ABD\\text{?}",
+      "latex": "\\angle ABC=40^\\circ\\text{ and } \\angle CBD=50^\\circ\\text{ are next to each other.}\\\\ \\text{What type of angle is } \\angle ABD\\text{?}",
       "options": [
         "\\text{right}",
         "\\text{acute}",
@@ -1438,7 +1438,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Ray OB lies inside the right angle AOC. Angle AOB is twice angle BOC. Find angle BOC. Type the number only.",
-      "latex": "\\text{Ray } OB\\text{ lies inside the right angle } \\angle AOC\\text{.}\\\\ \\angle AOB\\text{ is twice } \\angle BOC\\text{. Find } \\angle BOC\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Ray } OB\\text{ lies inside the right angle } \\angle\\\\ AOC\\text{. } \\angle AOB\\text{ is twice } \\angle BOC\\text{. Find } \\angle BOC\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "30",
         "30°",
@@ -1923,7 +1923,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A, O, B are collinear. Ray OP splits angle AOB. Angle AOP is 30° less than angle POB. Find angle POB. Type the number only.",
-      "latex": "A\\text{, } O\\text{, } B\\text{ are collinear.}\\\\ \\text{Ray } OP\\text{ splits } \\angle AOB\\text{. } \\angle AOP\\\\ \\text{is } 30^\\circ\\text{ less than}\\\\ \\angle POB\\text{. Find }\\angle POB\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "A\\text{, } O\\text{, } B\\text{ are collinear.}\\\\ \\text{Ray } OP\\text{ splits } \\angle AOB\\text{. } \\angle AOP\\text{ is } 30^\\circ\\text{ less than}\\\\ \\angle POB\\text{. Find }\\angle POB\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "105",
         "105°",

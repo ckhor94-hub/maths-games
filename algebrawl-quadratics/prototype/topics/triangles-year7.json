@@ -783,7 +783,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle B = 40° and angle A is 30° bigger than angle B. Find angle C.",
-      "latex": "\\text{In triangle } ABC\\text{, } \\angle B=40^\\circ\\text{ and } \\angle A\\text{ is } 30^\\circ\\\\ \\text{bigger than } \\angle B\\text{. Find } \\angle C\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle B=40^\\circ\\text{ and } \\angle A\\text{ is } 30^\\circ\\text{ bigger}\\\\ \\text{than } \\angle B\\text{. Find } \\angle C\\text{.}",
       "options": [
         "110^\\circ",
         "140^\\circ",
@@ -1377,7 +1377,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle C = 90° and angle A is twice angle B. Find angle B.",
-      "latex": "\\text{In triangle } ABC\\text{, } \\angle C=90^\\circ\\text{ and } \\angle A\\text{ is}\\\\ \\text{twice } \\angle B\\text{. Find } \\angle B\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle C=90^\\circ\\text{ and } \\angle A\\text{ is twice } \\angle\\\\ B\\text{. Find } \\angle B\\text{.}",
       "options": [
         "30^\\circ",
         "60^\\circ",
@@ -1539,7 +1539,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = 70° and the exterior angle at C is 130°. Name the triangle by its sides.",
-      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=70^\\circ\\text{ and}\\\\ \\text{the exterior angle at } C\\text{ is } 130^\\circ\\text{.}\\\\ \\text{Name the triangle by its sides.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=70^\\circ\\text{ and the exterior angle}\\\\ \\text{at } C\\text{ is } 130^\\circ\\text{. Name the triangle by its sides.}",
       "options": [
         "\\text{scalene}",
         "\\text{isosceles}",
@@ -1593,7 +1593,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle PQR, angle P = angle Q and angle R is twice angle P. Find angle R.",
-      "latex": "\\text{In triangle } PQR\\text{, } \\angle P=\\angle Q\\text{ and } \\angle R\\text{ is}\\\\ \\text{twice } \\angle P\\text{. Find } \\angle R\\text{.}",
+      "latex": "\\text{In triangle } PQR\\text{, } \\angle P=\\angle Q\\text{ and } \\angle R\\text{ is twice } \\angle\\\\ P\\text{. Find } \\angle R\\text{.}",
       "options": [
         "45^\\circ",
         "90^\\circ",
@@ -1737,7 +1737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kim shows the exterior angle at C equals angle A + angle B. Which two facts does she need?",
-      "latex": "\\text{Kim shows the exterior angle at } C\\text{ equals } \\angle A+\\angle\\\\ B\\text{. Which two facts does she need?}",
+      "latex": "\\text{Kim shows the exterior angle at } C\\text{ equals } \\angle A+\\angle B\\text{.}\\\\ \\text{Which two facts does she need?}",
       "options": [
         "\\text{Angles at a point only}",
         "\\text{Base angles of isosceles}",
@@ -1845,7 +1845,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At point O, angle AOB = 150°, angle BOC = 130° and angle COA fill the full turn. In triangle AOC, OA = OC. Find angle OAC.",
-      "latex": "\\text{At point } O\\text{, } \\angle AOB=150^\\circ\\text{, } \\angle\\\\ BOC=130^\\circ\\text{ and } \\angle COA\\text{ fill the full turn.}\\\\ \\text{In triangle } AOC\\text{, } OA=OC\\text{. Find } \\angle OAC\\text{.}",
+      "latex": "\\text{At point } O\\text{, } \\angle AOB=150^\\circ\\text{, } \\angle BOC=130^\\circ\\\\ \\text{and } \\angle COA\\text{ fill the full turn.}\\\\ \\text{In triangle } AOC\\text{, } OA=OC\\text{. Find } \\angle OAC\\text{.}",
       "options": [
         "80^\\circ",
         "50^\\circ",
@@ -1917,7 +1917,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo says: AB = AC and angle B = 40°, so angle A = 40°. Which fact did Jo miss?",
-      "latex": "\\text{Jo says: } AB=AC\\text{ and } \\angle B=40^\\circ\\text{, so } \\angle\\\\ A=40^\\circ\\text{. Which fact did Jo miss?}",
+      "latex": "\\text{Jo says: } AB=AC\\text{ and } \\angle B=40^\\circ\\text{, so } \\angle A=40^\\circ\\text{.}\\\\ \\text{Which fact did Jo miss?}",
       "options": [
         "\\angle A\\text{ and }\\angle B\\text{ are equal}",
         "\\angle B\\text{ and }\\angle C\\text{ are equal}",
@@ -1935,7 +1935,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A, B, C lie on a line in that order. Angle ABD = 140°. In triangle BCD, angle BCD = angle BDC. Find angle BDC. Type the number only.",
-      "latex": "A\\text{, } B\\text{, } C\\text{ lie on a line in that order. } \\angle ABD=140^\\circ\\text{.}\\\\ \\text{In triangle } BCD\\text{, } \\angle BCD=\\angle BDC\\text{. Find }\\angle BDC\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "A\\text{, } B\\text{, } C\\text{ lie on a line in that order. } \\angle\\\\ ABD=140^\\circ\\text{. In triangle } BCD\\text{, } \\angle BCD=\\angle BDC\\text{.}\\\\ \\text{Find } \\angle BDC\\text{. Type the number only.}",
       "acceptedAnswers": [
         "70",
         "70°",

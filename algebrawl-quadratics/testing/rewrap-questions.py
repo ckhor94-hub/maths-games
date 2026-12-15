@@ -98,7 +98,7 @@ def wrap_para(tokens):
     for i in range(n-1, -1, -1):
         w = 0
         for j in range(i, n):
-            w += max(1, len(tokens[j][2])) + (1 if j > i else 0)
+            w += max(1, len(re.sub(r'\\[a-zA-Z]+', '°', tokens[j][2]).replace('{','').replace('}',''))) + (1 if j > i else 0)
             if w > MAXW and j > i: break
             last = (j == n-1)
             cost = 0 if last else (MAXW - w) ** 2

@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 3(4x + 2). The answer is □ x + 6. Type the missing number.",
-      "latex": "\\text{Expand }3(4x+2)\\text{.}\\\\ \\text{The answer is } \\square x+6\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }3(4x+2)\\text{.}\\\\ \\text{The answer is } \\square x+6\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 5(2n − 1). The answer is □ n − 5. Type the missing number.",
-      "latex": "\\text{Expand }5(2n-1)\\text{.}\\\\ \\text{The answer is } \\square n-5\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }5(2n-1)\\text{.}\\\\ \\text{The answer is } \\square n-5\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 2(3x + 1) + x. The answer is □ x + 2. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 2(3x+1)+x\\text{.}\\\\ \\text{The answer is } \\square x+2\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 2(3x+1)+x\\text{.}\\\\ \\text{The answer is } \\square x+2\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],

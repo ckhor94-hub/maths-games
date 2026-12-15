@@ -15,7 +15,8 @@ repeating the rule.
 Question line breaks: run `algebrawl-quadratics/testing/rewrap-questions.py`
 on the topics folder whenever Algebrawl topics or questions are added or
 edited, so sentences start on a new line when they would wrap and no lone
-word is left on the last line.
+word is left on the last line. Each sentence should sit on one full line
+where it fits; do not wrap a sentence early or balance it over short lines.
 
 Beta tests: before trying a beta test, first copy the current `main` version
 of the files being tested into `beta-tests/` (update `beta-tests/` from `main`

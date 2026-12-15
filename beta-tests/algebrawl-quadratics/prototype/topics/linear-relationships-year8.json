@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "F = 1.8C + 32 changes °C to °F. Type the °F value for 25 °C.",
-      "latex": "F=1.8C+32\\text{ changes \\text{\\textdegree}C}\\\\ \\text{to \\text{\\textdegree}F.}\\\\ \\text{Type the \\text{\\textdegree}F value for}\\\\ \\text{25 \\text{\\textdegree}C.}",
+      "latex": "F=1.8C+32\\text{ changes \\text{\\textdegree}C to \\text{\\textdegree}F.}\\\\ \\text{Type the \\text{\\textdegree}F value for}\\\\ \\text{25 \\text{\\textdegree}C.}",
       "acceptedAnswers": [
         "77"
       ],
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ice at −12 °C warms by 3 °C each minute. After how many minutes is it at 0 °C?",
-      "latex": "\\text{Ice at } {-}12\\text{ \\text{\\textdegree}C warms}\\\\ \\text{by 3 \\text{\\textdegree}C each minute.}\\\\ \\text{After how many minutes is it at}\\\\ \\text{0 \\text{\\textdegree}C?}",
+      "latex": "\\text{Ice at } {-}12\\text{ \\text{\\textdegree}C warms by 3 \\text{\\textdegree}C each minute.}\\\\ \\text{After how many minutes is it at}\\\\ \\text{0 \\text{\\textdegree}C?}",
       "options": [
         "3",
         "9",

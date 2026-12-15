@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The temperature in Perth at midnight was 12 °C. It fell 2 °C each hour for h hours to reach 4 °C. Which equation and answer are correct?",
-      "latex": "\\text{The temperature in Perth at}\\\\ \\text{midnight was 12 \\text{\\textdegree}C.}\\\\ \\text{It fell 2 \\text{\\textdegree}C each hour}\\\\ \\text{for } h\\text{ hours to reach 4 \\text{\\textdegree}C.}\\\\ \\text{Which equation and answer are correct?}",
+      "latex": "\\text{The temperature in Perth at midnight was 12 \\text{\\textdegree}C.}\\\\ \\text{It fell 2 \\text{\\textdegree}C each hour for } h\\text{ hours to reach}\\\\ \\text{4 \\text{\\textdegree}C. Which equation and answer are correct?}",
       "options": [
         "12-2h=4,\\; h=8",
         "2h-12=4,\\; h=8",
@@ -1727,7 +1727,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At 6 am the temperature in Kalgoorlie was −3 °C. It rose 2.5 °C each hour. After how many hours was it 12 °C?",
-      "latex": "\\text{At 6 am the temperature in Kalgoorlie}\\\\ \\text{was } {-}3\\text{ \\text{\\textdegree}C.}\\\\ \\text{It rose 2.5 \\text{\\textdegree}C each hour.}\\\\ \\text{After how many hours was it}\\\\ \\text{12 \\text{\\textdegree}C?}",
+      "latex": "\\text{At 6 am the temperature in Kalgoorlie}\\\\ \\text{was } {-}3\\text{ \\text{\\textdegree}C. It rose 2.5 \\text{\\textdegree}C each hour.}\\\\ \\text{After how many hours was it}\\\\ \\text{12 \\text{\\textdegree}C?}",
       "options": [
         "4",
         "3.6",

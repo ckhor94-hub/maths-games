@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For 6, 10, 14, 18, …, a student says the 10th term is 60, since 6 × 10 = 60. What is the correct 10th term?",
-      "latex": "\\text{For } 6, 10, 14, 18, \\dots\\text{, a student}\\\\ \\text{says the 10th term is 60, since } 6\\times10=60\\text{.}\\\\ \\text{What is the correct 10th term?}",
+      "latex": "\\text{For } 6, 10, 14, 18, \\dots\\text{, a student says}\\\\ \\text{the 10th term is 60, since } 6\\times10=60\\text{.}\\\\ \\text{What is the correct 10th term?}",
       "options": [
         "42",
         "60",
@@ -1033,7 +1033,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The square numbers are 1, 4, 9, 16, … Type the 8th square number.",
-      "latex": "\\text{The square numbers are } 1, 4, 9, 16, \\dots\\text{ Type the}\\\\ \\text{8th square number.}",
+      "latex": "\\text{The square numbers are } 1, 4, 9, 16, \\dots\\text{ Type the 8th}\\\\ \\text{square number.}",
       "acceptedAnswers": [
         "64"
       ],
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Type the 7th term.",
-      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3,}\\\\ \\text{then 4, and so on. Type the 7th term.}",
+      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3, then 4,}\\\\ \\text{and so on. Type the 7th term.}",
       "acceptedAnswers": [
         "28"
       ],
@@ -1761,7 +1761,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Which term number is 55?",
-      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3,}\\\\ \\text{then 4, and so on. Which term number is 55?}",
+      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3, then 4,}\\\\ \\text{and so on. Which term number is 55?}",
       "acceptedAnswers": [
         "10"
       ],
