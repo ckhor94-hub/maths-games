@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has sides of 6 cm. What is its perimeter?",
-      "latex": "\\text{A square has sides of }6\\text{ cm.}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{A square has sides of } 6\\text{ cm. What is its perimeter?}",
       "options": [
         "36\\text{ cm}",
         "24\\text{ cm}",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 5 cm long and 3 cm wide. Find its area in cm². Type the number only.",
-      "latex": "\\text{A rectangle is }5\\text{ cm long and}\\\\ 3\\text{ cm wide. Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangle is } 5\\text{ cm long and } 3\\text{ cm wide.}\\\\ \\text{Find its area in cm } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "15",
         "15cm²",
@@ -63,7 +63,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 7 m long and 4 m wide. What is its perimeter?",
-      "latex": "\\text{A rectangle is }7\\text{ m long and }4\\text{ m wide.}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{A rectangle is } 7\\text{ m long and } 4\\text{ m wide.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "28\\text{ m}",
         "11\\text{ m}",
@@ -99,7 +99,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has sides of 9 m. Find its area in m². Type the number only.",
-      "latex": "\\text{A square has sides of }9\\text{ m.}\\\\ \\text{Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square has sides of } 9\\text{ m. Find its area in m } ^{2}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "81",
         "81m²",
@@ -117,7 +117,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides of 5 cm, 7 cm and 9 cm. What is its perimeter?",
-      "latex": "\\text{A triangle has sides of }5\\text{ cm, }7\\text{ cm}\\\\ \\text{and }9\\text{ cm. What is its perimeter?}",
+      "latex": "\\text{A triangle has sides of } 5\\text{ cm, } 7\\text{ cm and } 9\\text{ cm.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "42\\text{ cm}",
         "16\\text{ cm}",
@@ -135,7 +135,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 8 cm long and 3 cm wide. What is its area?",
-      "latex": "\\text{A rectangle is }8\\text{ cm long and }3\\text{ cm wide.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A rectangle is } 8\\text{ cm long and } 3\\text{ cm wide.}\\\\ \\text{What is its area?}",
       "options": [
         "22\\text{ cm}^{2}",
         "11\\text{ cm}^{2}",
@@ -153,7 +153,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has a base of 10 cm and a perpendicular height of 6 cm. Find its area in cm². Type the number only.",
-      "latex": "\\text{A triangle has a base of }10\\text{ cm and a}\\\\ \\text{perpendicular height of }6\\text{ cm. Find}\\\\ \\text{its area in cm}^{2}\\text{. Type the number only.}",
+      "latex": "\\text{A triangle has a base of } 10\\text{ cm and a perpendicular}\\\\ \\text{height of } 6\\text{ cm. Find its area in cm } ^{2}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "30",
         "30cm²",
@@ -171,7 +171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has length l and width w. Which formula gives its area?",
-      "latex": "\\text{A rectangle has length }l\\text{ and width }w\\text{.}\\\\ \\text{Which formula gives its area?}",
+      "latex": "\\text{A rectangle has length } l\\text{ and width } w\\text{.}\\\\ \\text{Which formula gives its area?}",
       "options": [
         "A=l\\times w",
         "A=2l+2w",
@@ -189,7 +189,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has sides of 5 cm. What is its area?",
-      "latex": "\\text{A square has sides of }5\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A square has sides of } 5\\text{ cm. What is its area?}",
       "options": [
         "20\\text{ cm}^{2}",
         "10\\text{ cm}^{2}",
@@ -207,7 +207,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 6 m long and 2 m wide. Find its perimeter in metres. Type the number only.",
-      "latex": "\\text{A rectangle is }6\\text{ m long and }2\\text{ m wide.}\\\\ \\text{Find its perimeter in metres.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangle is } 6\\text{ m long and } 2\\text{ m}\\\\ \\text{wide. Find its perimeter in metres.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "16",
         "16m"
@@ -224,7 +224,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has a base of 4 cm and a perpendicular height of 7 cm. What is its area?",
-      "latex": "\\text{A triangle has a base of }4\\text{ cm and a}\\\\ \\text{perpendicular height of }7\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A triangle has a base of } 4\\text{ cm and a perpendicular}\\\\ \\text{height of } 7\\text{ cm. What is its area?}",
       "options": [
         "28\\text{ cm}^{2}",
         "14\\text{ cm}^{2}",
@@ -242,7 +242,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "All three sides of a triangle are 8 cm. What is its perimeter?",
-      "latex": "\\text{All three sides of a triangle are }8\\text{ cm.}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{All three sides of a triangle are } 8\\text{ cm.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "24\\text{ cm}",
         "16\\text{ cm}",
@@ -260,7 +260,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has sides of 12 cm. Find its perimeter in cm. Type the number only.",
-      "latex": "\\text{A square has sides of }12\\text{ cm.}\\\\ \\text{Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square has sides of } 12\\text{ cm.}\\\\ \\text{Find its perimeter in cm. Type the number only.}",
       "acceptedAnswers": [
         "48",
         "48cm"
@@ -277,7 +277,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 9 cm long and 6 cm wide. What is its area?",
-      "latex": "\\text{A rectangle is }9\\text{ cm long and }6\\text{ cm wide.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A rectangle is } 9\\text{ cm long and } 6\\text{ cm wide.}\\\\ \\text{What is its area?}",
       "options": [
         "30\\text{ cm}^{2}",
         "15\\text{ cm}^{2}",
@@ -295,7 +295,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has base b and perpendicular height h. Which formula gives its area?",
-      "latex": "\\text{A triangle has base }b\\text{ and perpendicular}\\\\ \\text{height }h\\text{. Which formula gives its area?}",
+      "latex": "\\text{A triangle has base } b\\text{ and perpendicular height } h\\text{.}\\\\ \\text{Which formula gives its area?}",
       "options": [
         "A=b\\times h",
         "A=\\dfrac{1}{2}\\times b\\times h",
@@ -313,7 +313,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 11 cm long and 4 cm wide. Find its area in cm². Type the number only.",
-      "latex": "\\text{A rectangle is }11\\text{ cm long and }4\\text{ cm}\\\\ \\text{wide. Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangle is } 11\\text{ cm long and } 4\\text{ cm wide.}\\\\ \\text{Find its area in cm } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "44",
         "44cm²",
@@ -331,7 +331,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has sides of 7 m. What is its perimeter?",
-      "latex": "\\text{A square has sides of }7\\text{ m.}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{A square has sides of } 7\\text{ m. What is its perimeter?}",
       "options": [
         "49\\text{ m}",
         "14\\text{ m}",
@@ -349,7 +349,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular bedroom floor is 6 m long and 5 m wide. What is its area?",
-      "latex": "\\text{A rectangular bedroom floor is }6\\text{ m}\\\\ \\text{long and }5\\text{ m wide. What is its area?}",
+      "latex": "\\text{A rectangular bedroom floor is } 6\\text{ m long and } 5\\text{ m}\\\\ \\text{wide. What is its area?}",
       "options": [
         "22\\text{ m}^{2}",
         "30\\text{ m}^{2}",
@@ -367,7 +367,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has sides of 12 cm, 15 cm and 9 cm. Find its perimeter in cm. Type the number only.",
-      "latex": "\\text{A triangle has sides of }12\\text{ cm, }15\\text{ cm}\\\\ \\text{and }9\\text{ cm. Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangle has sides of } 12\\text{ cm, } 15\\text{ cm and } 9\\text{ cm.}\\\\ \\text{Find its perimeter in cm. Type the number only.}",
       "acceptedAnswers": [
         "36",
         "36cm"
@@ -384,7 +384,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square training area has sides of 15 m. What is its area?",
-      "latex": "\\text{A square training area has sides}\\\\ \\text{of }15\\text{ m. What is its area?}",
+      "latex": "\\text{A square training area has sides of } 15\\text{ m.}\\\\ \\text{What is its area?}",
       "options": [
         "60\\text{ m}^{2}",
         "30\\text{ m}^{2}",
@@ -402,7 +402,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 12 cm long and 5 cm wide. What is its perimeter?",
-      "latex": "\\text{A rectangle is }12\\text{ cm long and }5\\text{ cm}\\\\ \\text{wide. What is its perimeter?}",
+      "latex": "\\text{A rectangle is } 12\\text{ cm long and } 5\\text{ cm wide.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "34\\text{ cm}",
         "60\\text{ cm}",
@@ -420,7 +420,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has a base of 12 m and a perpendicular height of 5 m. Find its area in m². Type the number only.",
-      "latex": "\\text{A triangle has a base of }12\\text{ m and a}\\\\ \\text{perpendicular height of }5\\text{ m. Find}\\\\ \\text{its area in m}^{2}\\text{. Type the number only.}",
+      "latex": "\\text{A triangle has a base of } 12\\text{ m and a perpendicular}\\\\ \\text{height of } 5\\text{ m. Find its area in m } ^{2}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "30",
         "30m²",
@@ -438,7 +438,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has a base of 9 cm and a perpendicular height of 8 cm. What is its area?",
-      "latex": "\\text{A triangle has a base of }9\\text{ cm and a}\\\\ \\text{perpendicular height of }8\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A triangle has a base of } 9\\text{ cm and a perpendicular}\\\\ \\text{height of } 8\\text{ cm. What is its area?}",
       "options": [
         "72\\text{ cm}^{2}",
         "17\\text{ cm}^{2}",
@@ -456,7 +456,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular footy banner is 8 m long and 3 m high. What is its area?",
-      "latex": "\\text{A rectangular footy banner is }8\\text{ m}\\\\ \\text{long and }3\\text{ m high. What is its area?}",
+      "latex": "\\text{A rectangular footy banner is } 8\\text{ m long and } 3\\text{ m}\\\\ \\text{high. What is its area?}",
       "options": [
         "22\\text{ m}^{2}",
         "11\\text{ m}^{2}",
@@ -474,7 +474,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square tile has sides of 20 cm. Find its area in cm². Type the number only.",
-      "latex": "\\text{A square tile has sides of }20\\text{ cm.}\\\\ \\text{Find its area in cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square tile has sides of } 20\\text{ cm.}\\\\ \\text{Find its area in cm } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "400",
         "400cm²",
@@ -492,7 +492,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 14 cm long and 6 cm wide. What is its perimeter?",
-      "latex": "\\text{A rectangle is }14\\text{ cm long and }6\\text{ cm}\\\\ \\text{wide. What is its perimeter?}",
+      "latex": "\\text{A rectangle is } 14\\text{ cm long and } 6\\text{ cm wide.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "40\\text{ cm}",
         "84\\text{ cm}",
@@ -510,7 +510,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangular garden bed has a base of 6 m and a perpendicular height of 11 m. What is its area?",
-      "latex": "\\text{A triangular garden bed has a base of}\\\\ 6\\text{ m and a perpendicular height of}\\\\ 11\\text{ m. What is its area?}",
+      "latex": "\\text{A triangular garden bed has a base of } 6\\text{ m and a}\\\\ \\text{perpendicular height of } 11\\text{ m. What is its area?}",
       "options": [
         "66\\text{ m}^{2}",
         "17\\text{ m}^{2}",
@@ -528,7 +528,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular garden bed is 9 m long and 4 m wide. Edging goes all the way around it. How many metres of edging? Type the number only.",
-      "latex": "\\text{A rectangular garden bed is }9\\text{ m long}\\\\ \\text{and }4\\text{ m wide. Edging goes all the way}\\\\ \\text{around it. How many metres of edging?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular garden bed is } 9\\text{ m long and}\\\\ 4\\text{ m wide. Edging goes all the way around it.}\\\\ \\text{How many metres of edging? Type the number only.}",
       "acceptedAnswers": [
         "26",
         "26m"
@@ -545,7 +545,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has side length s. Which formula gives its perimeter?",
-      "latex": "\\text{A square has side length }s\\text{.}\\\\ \\text{Which formula gives its perimeter?}",
+      "latex": "\\text{A square has side length } s\\text{.}\\\\ \\text{Which formula gives its perimeter?}",
       "options": [
         "P=s\\times s",
         "P=4\\times s",
@@ -563,7 +563,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has two sides of 10 cm and one side of 6 cm. What is its perimeter?",
-      "latex": "\\text{A triangle has two sides of }10\\text{ cm}\\\\ \\text{and one side of }6\\text{ cm. What is its}\\\\ \\text{perimeter?}",
+      "latex": "\\text{A triangle has two sides of } 10\\text{ cm and one side of}\\\\ 6\\text{ cm. What is its perimeter?}",
       "options": [
         "26\\text{ cm}",
         "16\\text{ cm}",
@@ -581,7 +581,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular car park is 25 m long and 4 m wide. Find its area in m². Type the number only.",
-      "latex": "\\text{A rectangular car park is }25\\text{ m long}\\\\ \\text{and }4\\text{ m wide. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular car park is } 25\\text{ m long and } 4\\text{ m wide.}\\\\ \\text{Find its area in m } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "100",
         "100m²",
@@ -599,7 +599,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular shade sail is 15 m long and 4 m wide. What is its area?",
-      "latex": "\\text{A rectangular shade sail is }15\\text{ m}\\\\ \\text{long and }4\\text{ m wide. What is its area?}",
+      "latex": "\\text{A rectangular shade sail is } 15\\text{ m long and } 4\\text{ m}\\\\ \\text{wide. What is its area?}",
       "options": [
         "38\\text{ m}^{2}",
         "19\\text{ m}^{2}",
@@ -617,7 +617,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has a base of 14 cm and a perpendicular height of 10 cm. What is its area?",
-      "latex": "\\text{A triangle has a base of }14\\text{ cm and a}\\\\ \\text{perpendicular height of }10\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A triangle has a base of } 14\\text{ cm and a perpendicular}\\\\ \\text{height of } 10\\text{ cm. What is its area?}",
       "options": [
         "140\\text{ cm}^{2}",
         "70\\text{ cm}^{2}",
@@ -635,7 +635,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square photo frame has sides of 18 cm. Find its perimeter in cm. Type the number only.",
-      "latex": "\\text{A square photo frame has sides of}\\\\ 18\\text{ cm. Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square photo frame has sides of } 18\\text{ cm.}\\\\ \\text{Find its perimeter in cm. Type the number only.}",
       "acceptedAnswers": [
         "72",
         "72cm"
@@ -652,7 +652,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular pool is 16 m long and 5 m wide. What is its perimeter?",
-      "latex": "\\text{A rectangular pool is }16\\text{ m long and}\\\\ 5\\text{ m wide. What is its perimeter?}",
+      "latex": "\\text{A rectangular pool is } 16\\text{ m long and } 5\\text{ m wide.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "80\\text{ m}",
         "21\\text{ m}",
@@ -670,7 +670,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular paddock is 30 m by 20 m. Fencing costs 5 dollars per metre. What does it cost to fence all the way around?",
-      "latex": "\\text{A rectangular paddock is }30\\text{ m by }20\\text{ m.}\\\\ \\text{Fencing costs }\\$5\\text{ per metre. What does}\\\\ \\text{it cost to fence all the way around?}",
+      "latex": "\\text{A rectangular paddock is } 30\\text{ m by}\\\\ 20\\text{ m. Fencing costs } \\$5\\text{ per metre.}\\\\ \\text{What does it cost to fence all the way around?}",
       "options": [
         "\\$3000",
         "\\$500",
@@ -688,7 +688,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A room is 5 m by 4 m. Carpet costs 30 dollars per square metre. Find the cost to carpet the whole floor in dollars. Type the number only.",
-      "latex": "\\text{A room is }5\\text{ m by }4\\text{ m. Carpet costs}\\\\ \\$30\\text{ per m}^{2}\\text{. Find the cost to carpet the}\\\\ \\text{whole floor in dollars.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A room is } 5\\text{ m by } 4\\text{ m. Carpet costs } \\$30\\text{ per m } ^{2}\\text{.}\\\\ \\text{Find the cost to carpet the whole floor in}\\\\ \\text{dollars. Type the number only.}",
       "acceptedAnswers": [
         "600",
         "600dollars"
@@ -705,7 +705,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides 10, 17 and 21 cm. Its perpendicular height to the 21 cm side is 8 cm. What is its area?",
-      "latex": "\\text{A triangle has sides }10\\text{, }17\\text{ and }21\\text{ cm.}\\\\ \\text{Its perpendicular height to the }21\\text{ cm}\\\\ \\text{side is }8\\text{ cm. What is its area?}",
+      "latex": "\\text{A triangle has sides } 10\\text{, } 17\\text{ and } 21\\text{ cm.}\\\\ \\text{Its perpendicular height to the } 21\\text{ cm side is}\\\\ 8\\text{ cm. What is its area?}",
       "options": [
         "168\\text{ cm}^{2}",
         "85\\text{ cm}^{2}",
@@ -723,7 +723,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Skirting board goes around a 6 m by 4 m room, except for a 1 m doorway. How much skirting board is needed?",
-      "latex": "\\text{Skirting board goes around a }6\\text{ m by}\\\\ 4\\text{ m room, except for a }1\\text{ m doorway.}\\\\ \\text{How much skirting board is needed?}",
+      "latex": "\\text{Skirting board goes around a } 6\\text{ m by}\\\\ 4\\text{ m room, except for a } 1\\text{ m doorway.}\\\\ \\text{How much skirting board is needed?}",
       "options": [
         "19\\text{ m}",
         "20\\text{ m}",
@@ -741,7 +741,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A wall is 5 m wide and 4 m high. One tin of paint covers 5 square metres. How many tins are needed for one coat? Type a whole number.",
-      "latex": "\\text{A wall is }5\\text{ m wide and }4\\text{ m high. One}\\\\ \\text{tin of paint covers }5\\text{ m}^{2}\\text{. How many}\\\\ \\text{tins are needed for one coat?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A wall is } 5\\text{ m wide and } 4\\text{ m high.}\\\\ \\text{One tin of paint covers } 5\\text{ m } ^{2}\\text{.}\\\\ \\text{How many tins are needed for one coat?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "4",
         "4tins"
@@ -758,7 +758,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A netball court is 30 m by 15 m. Ava jogs around the edge twice. How far does she jog?",
-      "latex": "\\text{A netball court is }30\\text{ m by }15\\text{ m. Ava}\\\\ \\text{jogs around the edge twice. How far}\\\\ \\text{does she jog?}",
+      "latex": "\\text{A netball court is } 30\\text{ m by } 15\\text{ m.}\\\\ \\text{Ava jogs around the edge twice.}\\\\ \\text{How far does she jog?}",
       "options": [
         "90\\text{ m}",
         "150\\text{ m}",
@@ -776,7 +776,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A floor is 8 m by 6 m. One box of tiles covers 4 square metres. How many boxes are needed to tile the floor?",
-      "latex": "\\text{A floor is }8\\text{ m by }6\\text{ m. One box of tiles}\\\\ \\text{covers }4\\text{ m}^{2}\\text{. How many boxes are}\\\\ \\text{needed to tile the floor?}",
+      "latex": "\\text{A floor is } 8\\text{ m by } 6\\text{ m.}\\\\ \\text{One box of tiles covers } 4\\text{ m } ^{2}\\text{.}\\\\ \\text{How many boxes are needed to tile the floor?}",
       "options": [
         "48",
         "7",
@@ -794,7 +794,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A ribbon goes once around a square cake with sides of 25 cm, plus 10 cm for a bow. Find its length in cm. Type the number only.",
-      "latex": "\\text{A ribbon goes once around a square}\\\\ \\text{cake with sides of }25\\text{ cm, plus }10\\text{ cm}\\\\ \\text{for a bow. Find its length in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A ribbon goes once around a square cake}\\\\ \\text{with sides of } 25\\text{ cm, plus } 10\\text{ cm for a bow.}\\\\ \\text{Find its length in cm. Type the number only.}",
       "acceptedAnswers": [
         "110",
         "110cm"
@@ -811,7 +811,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangular sail has a base of 4 m and a perpendicular height of 5 m. Fabric costs 12 dollars per square metre. Find the cost.",
-      "latex": "\\text{A triangular sail has a base of }4\\text{ m and}\\\\ \\text{a perpendicular height of }5\\text{ m. Fabric}\\\\ \\text{costs }\\$12\\text{ per m}^{2}\\text{. Find the cost.}",
+      "latex": "\\text{A triangular sail has a base of } 4\\text{ m}\\\\ \\text{and a perpendicular height of } 5\\text{ m.}\\\\ \\text{Fabric costs } \\$12\\text{ per m } ^{2}\\text{. Find the cost.}",
       "options": [
         "\\$120",
         "\\$240",
@@ -829,7 +829,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 10 cm long and 2 cm wide. Which statement is true?",
-      "latex": "\\text{A rectangle is }10\\text{ cm long and }2\\text{ cm wide.}\\\\ \\text{Which statement is true?}",
+      "latex": "\\text{A rectangle is } 10\\text{ cm long and } 2\\text{ cm wide.}\\\\ \\text{Which statement is true?}",
       "options": [
         "\\text{Perimeter}=20\\text{ cm}",
         "\\text{Area}=24\\text{ cm}^{2}",
@@ -847,7 +847,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangular garden has sides of 7 m, 9 m and 12 m. Edging is 4 dollars a metre. Find the cost to edge it in dollars. Type the number only.",
-      "latex": "\\text{A triangular garden has sides of }7\\text{ m,}\\\\ 9\\text{ m and }12\\text{ m. Edging is }\\$4\\text{ a metre.}\\\\ \\text{Find the cost to edge it in dollars.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangular garden has sides of } 7\\text{ m,}\\\\ 9\\text{ m and } 12\\text{ m. Edging is } \\$4\\text{ a metre.}\\\\ \\text{Find the cost to edge it in dollars.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "112",
         "112dollars"
@@ -864,7 +864,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has sides of 3 cm. Each side is doubled. What is the new area?",
-      "latex": "\\text{A square has sides of }3\\text{ cm. Each side}\\\\ \\text{is doubled. What is the new area?}",
+      "latex": "\\text{A square has sides of } 3\\text{ cm. Each side is doubled.}\\\\ \\text{What is the new area?}",
       "options": [
         "18\\text{ cm}^{2}",
         "36\\text{ cm}^{2}",
@@ -882,7 +882,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular sports oval is 100 m long and 60 m wide. What is its area?",
-      "latex": "\\text{A rectangular sports oval is }100\\text{ m long}\\\\ \\text{and }60\\text{ m wide. What is its area?}",
+      "latex": "\\text{A rectangular sports oval is } 100\\text{ m long and } 60\\text{ m}\\\\ \\text{wide. What is its area?}",
       "options": [
         "6000\\text{ m}^{2}",
         "320\\text{ m}^{2}",
@@ -900,7 +900,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangular block of land has a base of 40 m and a perpendicular height of 30 m. Find its area in m². Type the number only.",
-      "latex": "\\text{A triangular block of land has a base}\\\\ \\text{of }40\\text{ m and a perpendicular height}\\\\ \\text{of }30\\text{ m. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangular block of land has a base of}\\\\ 40\\text{ m and a perpendicular height of } 30\\text{ m.}\\\\ \\text{Find its area in m } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "600",
         "600m²",
@@ -918,7 +918,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A sheet holds 30 square stickers. Each sticker is 5 cm by 5 cm. What is the total area of the stickers?",
-      "latex": "\\text{A sheet holds }30\\text{ square stickers. Each}\\\\ \\text{sticker is }5\\text{ cm by }5\\text{ cm. What is the}\\\\ \\text{total area of the stickers?}",
+      "latex": "\\text{A sheet holds } 30\\text{ square stickers.}\\\\ \\text{Each sticker is } 5\\text{ cm by } 5\\text{ cm.}\\\\ \\text{What is the total area of the stickers?}",
       "options": [
         "150\\text{ cm}^{2}",
         "600\\text{ cm}^{2}",
@@ -936,7 +936,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangular corner shelf has a base of 60 cm and a perpendicular height of 40 cm. What is its area?",
-      "latex": "\\text{A triangular corner shelf has a base of}\\\\ 60\\text{ cm and a perpendicular height of}\\\\ 40\\text{ cm. What is its area?}",
+      "latex": "\\text{A triangular corner shelf has a base of } 60\\text{ cm and}\\\\ \\text{a perpendicular height of } 40\\text{ cm. What is its area?}",
       "options": [
         "2400\\text{ cm}^{2}",
         "1200\\text{ cm}^{2}",
@@ -954,7 +954,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A school hall floor is 25 m long and 16 m wide. Find its area in m². Type the number only.",
-      "latex": "\\text{A school hall floor is }25\\text{ m long and}\\\\ 16\\text{ m wide. Find its area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A school hall floor is } 25\\text{ m long and } 16\\text{ m wide.}\\\\ \\text{Find its area in m } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "400",
         "400m²",
@@ -972,7 +972,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square courtyard has sides of 9 m. Pavers cost 20 dollars per square metre. What does it cost to pave the courtyard?",
-      "latex": "\\text{A square courtyard has sides of }9\\text{ m.}\\\\ \\text{Pavers cost }\\$20\\text{ per m}^{2}\\text{. What does it}\\\\ \\text{cost to pave the courtyard?}",
+      "latex": "\\text{A square courtyard has sides of}\\\\ 9\\text{ m. Pavers cost } \\$20\\text{ per m } ^{2}\\text{.}\\\\ \\text{What does it cost to pave the courtyard?}",
       "options": [
         "\\$720",
         "\\$360",
@@ -990,7 +990,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has a perimeter of 28 cm. How long is each side?",
-      "latex": "\\text{A square has a perimeter of }28\\text{ cm.}\\\\ \\text{How long is each side?}",
+      "latex": "\\text{A square has a perimeter of } 28\\text{ cm.}\\\\ \\text{How long is each side?}",
       "options": [
         "14\\text{ cm}",
         "7\\text{ cm}",
@@ -1008,7 +1008,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle has an area of 40 cm² and a length of 8 cm. Find its width in cm. Type the number only.",
-      "latex": "\\text{A rectangle has an area of }40\\text{ cm}^{2}\\\\ \\text{and a length of }8\\text{ cm. Find its width}\\\\ \\text{in cm. Type the number only.}",
+      "latex": "\\text{A rectangle has an area of } 40\\text{ cm } ^{2}\\text{ and}\\\\ \\text{a length of } 8\\text{ cm. Find its width in cm.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "5",
         "5cm"
@@ -1025,7 +1025,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "1 cm = 10 mm. How many mm² are in 1 cm²?",
-      "latex": "1\\text{ cm}=10\\text{ mm. How many mm}^{2}\\\\ \\text{are in }1\\text{ cm}^{2}\\text{?}",
+      "latex": "1\\text{ cm } =10\\text{ mm. How many mm } ^{2}\\text{ are in } 1\\text{ cm } ^{2}\\text{?}",
       "options": [
         "10\\text{ mm}^{2}",
         "1000\\text{ mm}^{2}",
@@ -1043,7 +1043,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Convert 3 m² to cm².",
-      "latex": "\\text{Convert }3\\text{ m}^{2}\\text{ to cm}^{2}\\text{.}",
+      "latex": "\\text{Convert } 3\\text{ m } ^{2}\\text{ to cm } ^{2}\\text{.}",
       "options": [
         "30\\,000\\text{ cm}^{2}",
         "300\\text{ cm}^{2}",
@@ -1061,7 +1061,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has an area of 36 m². How long is each side in metres? Type the number only.",
-      "latex": "\\text{A square has an area of }36\\text{ m}^{2}\\text{.}\\\\ \\text{How long is each side in metres?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square has an area of } 36\\text{ m } ^{2}\\text{.}\\\\ \\text{How long is each side in metres?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "6",
         "6m"
@@ -1078,7 +1078,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 2 cm by 2 cm square is cut from one corner of a 6 cm by 4 cm rectangle. What area is left?",
-      "latex": "\\text{A }2\\text{ cm by }2\\text{ cm square is cut from one}\\\\ \\text{corner of a }6\\text{ cm by }4\\text{ cm rectangle.}\\\\ \\text{What area is left?}",
+      "latex": "\\text{A } 2\\text{ cm by } 2\\text{ cm square is cut from one corner of a}\\\\ 6\\text{ cm by } 4\\text{ cm rectangle. What area is left?}",
       "options": [
         "24\\text{ cm}^{2}",
         "28\\text{ cm}^{2}",
@@ -1096,7 +1096,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A hectare is a square 100 m by 100 m. How many m² are in 1 hectare?",
-      "latex": "\\text{A hectare is a square }100\\text{ m by }100\\text{ m.}\\\\ \\text{How many m}^{2}\\text{ are in }1\\text{ hectare?}",
+      "latex": "\\text{A hectare is a square } 100\\text{ m by } 100\\text{ m.}\\\\ \\text{How many m } ^{2}\\text{ are in } 1\\text{ hectare?}",
       "options": [
         "100\\text{ m}^{2}",
         "1000\\text{ m}^{2}",
@@ -1114,7 +1114,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Convert 500 mm² to cm². Type the number only.",
-      "latex": "\\text{Convert }500\\text{ mm}^{2}\\text{ to cm}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Convert } 500\\text{ mm } ^{2}\\text{ to cm } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "5",
         "5cm²",
@@ -1132,7 +1132,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has an area of 24 cm² and a base of 8 cm. What is its perpendicular height?",
-      "latex": "\\text{A triangle has an area of }24\\text{ cm}^{2}\\text{ and}\\\\ \\text{a base of }8\\text{ cm. What is its}\\\\ \\text{perpendicular height?}",
+      "latex": "\\text{A triangle has an area of } 24\\text{ cm } ^{2}\\text{ and a base of}\\\\ 8\\text{ cm. What is its perpendicular height?}",
       "options": [
         "6\\text{ cm}",
         "3\\text{ cm}",
@@ -1150,7 +1150,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has a perimeter of 30 m and a length of 10 m. What is its width?",
-      "latex": "\\text{A rectangle has a perimeter of }30\\text{ m}\\\\ \\text{and a length of }10\\text{ m.}\\\\ \\text{What is its width?}",
+      "latex": "\\text{A rectangle has a perimeter of } 30\\text{ m and a length}\\\\ \\text{of } 10\\text{ m. What is its width?}",
       "options": [
         "20\\text{ m}",
         "10\\text{ m}",
@@ -1168,7 +1168,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has a perimeter of 44 cm. How long is each side in cm? Type the number only.",
-      "latex": "\\text{A square has a perimeter of }44\\text{ cm.}\\\\ \\text{How long is each side in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square has a perimeter of } 44\\text{ cm.}\\\\ \\text{How long is each side in cm? Type the number only.}",
       "acceptedAnswers": [
         "11",
         "11cm"
@@ -1185,7 +1185,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Square: sides of 5 cm. Rectangle: 8 cm by 3 cm. Which has the larger area, and by how much?",
-      "latex": "\\text{Square: sides of }5\\text{ cm. Rectangle: }8\\text{ cm}\\\\ \\text{by }3\\text{ cm. Which has the larger area,}\\\\ \\text{and by how much?}",
+      "latex": "\\text{Square: sides of } 5\\text{ cm. Rectangle: } 8\\text{ cm by } 3\\text{ cm.}\\\\ \\text{Which has the larger area, and by how much?}",
       "options": [
         "\\text{Rectangle, by }1\\text{ cm}^{2}",
         "\\text{Square, by }1\\text{ cm}^{2}",
@@ -1203,7 +1203,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Convert 20 000 cm² to m².",
-      "latex": "\\text{Convert }20\\,000\\text{ cm}^{2}\\text{ to m}^{2}\\text{.}",
+      "latex": "\\text{Convert } 20\\,000\\text{ cm } ^{2}\\text{ to m } ^{2}\\text{.}",
       "options": [
         "2\\text{ m}^{2}",
         "200\\text{ m}^{2}",
@@ -1221,7 +1221,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A farm paddock is 4 hectares. How many m² is that? Type the number only.",
-      "latex": "\\text{A farm paddock is }4\\text{ hectares.}\\\\ \\text{How many m}^{2}\\text{ is that?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A farm paddock is } 4\\text{ hectares.}\\\\ \\text{How many m } ^{2}\\text{ is that? Type the number only.}",
       "acceptedAnswers": [
         "40000",
         "40000m²",
@@ -1239,7 +1239,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An L-shape is a 5 m by 2 m rectangle joined to a 3 m by 2 m rectangle, with no overlap. What is its area?",
-      "latex": "\\text{An L-shape is a }5\\text{ m by }2\\text{ m rectangle}\\\\ \\text{joined to a }3\\text{ m by }2\\text{ m rectangle, with}\\\\ \\text{no overlap. What is its area?}",
+      "latex": "\\text{An L-shape is a } 5\\text{ m by } 2\\text{ m rectangle joined}\\\\ \\text{to a } 3\\text{ m by } 2\\text{ m rectangle, with no overlap.}\\\\ \\text{What is its area?}",
       "options": [
         "60\\text{ m}^{2}",
         "12\\text{ m}^{2}",
@@ -1257,7 +1257,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has an area of 64 cm². What is its perimeter?",
-      "latex": "\\text{A square has an area of }64\\text{ cm}^{2}\\text{.}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{A square has an area of } 64\\text{ cm } ^{2}\\text{.}\\\\ \\text{What is its perimeter?}",
       "options": [
         "16\\text{ cm}",
         "32\\text{ cm}",
@@ -1275,7 +1275,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle has an area of 72 m² and a width of 6 m. Find its length in metres. Type the number only.",
-      "latex": "\\text{A rectangle has an area of }72\\text{ m}^{2}\\\\ \\text{and a width of }6\\text{ m. Find its length}\\\\ \\text{in metres. Type the number only.}",
+      "latex": "\\text{A rectangle has an area of } 72\\text{ m } ^{2}\\text{ and a}\\\\ \\text{width of } 6\\text{ m. Find its length in metres.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "12",
         "12m"
@@ -1292,7 +1292,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which area is the same as 3 cm²?",
-      "latex": "\\text{Which area is the same as }3\\text{ cm}^{2}\\text{?}",
+      "latex": "\\text{Which area is the same as } 3\\text{ cm } ^{2}\\text{?}",
       "options": [
         "30\\text{ mm}^{2}",
         "3000\\text{ mm}^{2}",
@@ -1310,7 +1310,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 4 m by 3 m rectangle is cut from one corner of a 10 m by 8 m rectangle. What is the area of the L-shape left?",
-      "latex": "\\text{A }4\\text{ m by }3\\text{ m rectangle is cut from one}\\\\ \\text{corner of a }10\\text{ m by }8\\text{ m rectangle.}\\\\ \\text{What is the area of the L-shape left?}",
+      "latex": "\\text{A } 4\\text{ m by } 3\\text{ m rectangle is cut from}\\\\ \\text{one corner of a } 10\\text{ m by } 8\\text{ m rectangle.}\\\\ \\text{What is the area of the L-shape left?}",
       "options": [
         "80\\text{ m}^{2}",
         "68\\text{ m}^{2}",
@@ -1328,7 +1328,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 5 cm by 4 cm rectangle is cut from a corner of a 12 cm by 9 cm rectangle. Find the L-shape's perimeter in cm. Type the number only.",
-      "latex": "\\text{A }5\\text{ cm by }4\\text{ cm rectangle is cut from a}\\\\ \\text{corner of a }12\\text{ cm by }9\\text{ cm rectangle.}\\\\ \\text{Find the L-shape's perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A } 5\\text{ cm by } 4\\text{ cm rectangle is cut from}\\\\ \\text{a corner of a } 12\\text{ cm by } 9\\text{ cm rectangle.}\\\\ \\text{Find the L-shape's perimeter in cm.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "42",
         "42cm"
@@ -1345,7 +1345,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Convert 2.5 m² to cm².",
-      "latex": "\\text{Convert }2.5\\text{ m}^{2}\\text{ to cm}^{2}\\text{.}",
+      "latex": "\\text{Convert } 2.5\\text{ m } ^{2}\\text{ to cm } ^{2}\\text{.}",
       "options": [
         "250\\text{ cm}^{2}",
         "2500\\text{ cm}^{2}",
@@ -1363,7 +1363,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has an area of 96 cm² and a width of 8 cm. What is its perimeter?",
-      "latex": "\\text{A rectangle has an area of }96\\text{ cm}^{2}\\text{ and}\\\\ \\text{a width of }8\\text{ cm. What is its perimeter?}",
+      "latex": "\\text{A rectangle has an area of } 96\\text{ cm } ^{2}\\text{ and a width of}\\\\ 8\\text{ cm. What is its perimeter?}",
       "options": [
         "40\\text{ cm}",
         "20\\text{ cm}",
@@ -1381,7 +1381,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A vineyard has an area of 75 000 m². How many hectares is that? Type your answer as a decimal.",
-      "latex": "\\text{A vineyard has an area of }75\\,000\\text{ m}^{2}\\text{.}\\\\ \\text{How many hectares is that?}\\\\ \\text{Type your answer as a decimal.}",
+      "latex": "\\text{A vineyard has an area of } 75\\,000\\text{ m}\\\\ ^{2}\\text{. How many hectares is that?}\\\\ \\text{Type your answer as a decimal.}",
       "acceptedAnswers": [
         "7.5",
         "7.5ha"
@@ -1398,7 +1398,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has a perimeter of 36 m. What is its area?",
-      "latex": "\\text{A square has a perimeter of }36\\text{ m.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A square has a perimeter of } 36\\text{ m.}\\\\ \\text{What is its area?}",
       "options": [
         "1296\\text{ m}^{2}",
         "18\\text{ m}^{2}",
@@ -1416,7 +1416,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has an area of 30 m² and a perpendicular height of 5 m. How long is its base?",
-      "latex": "\\text{A triangle has an area of }30\\text{ m}^{2}\\text{ and a}\\\\ \\text{perpendicular height of }5\\text{ m.}\\\\ \\text{How long is its base?}",
+      "latex": "\\text{A triangle has an area of } 30\\text{ m } ^{2}\\text{ and a}\\\\ \\text{perpendicular height of } 5\\text{ m. How long is its base?}",
       "options": [
         "6\\text{ m}",
         "25\\text{ m}",
@@ -1434,7 +1434,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An L-shaped deck is a 6 m by 3 m rectangle joined to a 4 m by 2 m rectangle, with no overlap. Find its area in m². Type the number only.",
-      "latex": "\\text{An L-shaped deck is a }6\\text{ m by }3\\text{ m}\\\\ \\text{rectangle joined to a }4\\text{ m by }2\\text{ m}\\\\ \\text{rectangle, with no overlap. Find its}\\\\ \\text{area in m}^{2}\\text{. Type the number only.}",
+      "latex": "\\text{An L-shaped deck is a } 6\\text{ m by } 3\\text{ m rectangle joined}\\\\ \\text{to a } 4\\text{ m by } 2\\text{ m rectangle, with no overlap.}\\\\ \\text{Find its area in m } ^{2}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "26",
         "26m²",
@@ -1452,7 +1452,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 12 cm by 3 cm. A square has sides of 6 cm. Which is true?",
-      "latex": "\\text{A rectangle is }12\\text{ cm by }3\\text{ cm. A square}\\\\ \\text{has sides of }6\\text{ cm. Which is true?}",
+      "latex": "\\text{A rectangle is } 12\\text{ cm by } 3\\text{ cm.}\\\\ \\text{A square has sides of } 6\\text{ cm. Which is true?}",
       "options": [
         "\\text{Same area only}",
         "\\text{Same perimeter only}",
@@ -1470,7 +1470,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Convert 0.6 cm² to mm².",
-      "latex": "\\text{Convert }0.6\\text{ cm}^{2}\\text{ to mm}^{2}\\text{.}",
+      "latex": "\\text{Convert } 0.6\\text{ cm } ^{2}\\text{ to mm } ^{2}\\text{.}",
       "options": [
         "6\\text{ mm}^{2}",
         "600\\text{ mm}^{2}",
@@ -1488,7 +1488,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular garden has a perimeter of 26 m and a width of 5 m. Find its area in m². Type the number only.",
-      "latex": "\\text{A rectangular garden has a perimeter}\\\\ \\text{of }26\\text{ m and a width of }5\\text{ m. Find its}\\\\ \\text{area in m}^{2}\\text{. Type the number only.}",
+      "latex": "\\text{A rectangular garden has a perimeter of } 26\\text{ m}\\\\ \\text{and a width of } 5\\text{ m. Find its area in m } ^{2}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "40",
         "40m²",
@@ -1506,7 +1506,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular lawn is 40 m by 25 m. What is its area in hectares?",
-      "latex": "\\text{A rectangular lawn is }40\\text{ m by }25\\text{ m.}\\\\ \\text{What is its area in hectares?}",
+      "latex": "\\text{A rectangular lawn is } 40\\text{ m by } 25\\text{ m.}\\\\ \\text{What is its area in hectares?}",
       "options": [
         "1\\text{ ha}",
         "0.1\\text{ ha}",
@@ -1524,7 +1524,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An isosceles triangle has a perimeter of 32 cm and a base of 10 cm. How long is each equal side?",
-      "latex": "\\text{An isosceles triangle has a perimeter}\\\\ \\text{of }32\\text{ cm and a base of }10\\text{ cm. How}\\\\ \\text{long is each equal side?}",
+      "latex": "\\text{An isosceles triangle has a perimeter of } 32\\text{ cm and}\\\\ \\text{a base of } 10\\text{ cm. How long is each equal side?}",
       "options": [
         "11\\text{ cm}",
         "22\\text{ cm}",
@@ -1542,7 +1542,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Square tiles are 20 cm by 20 cm. How many tiles cover 1 m²? Type a whole number.",
-      "latex": "\\text{Square tiles are }20\\text{ cm by }20\\text{ cm.}\\\\ \\text{How many tiles cover }1\\text{ m}^{2}\\text{?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Square tiles are } 20\\text{ cm by } 20\\text{ cm.}\\\\ \\text{How many tiles cover } 1\\text{ m } ^{2}\\text{? Type a whole number.}",
       "acceptedAnswers": [
         "25",
         "25tiles"
@@ -1559,7 +1559,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 m by 2 m rectangle is cut from one corner of a 9 m by 7 m rectangle. What is the perimeter of the L-shape left?",
-      "latex": "\\text{A }3\\text{ m by }2\\text{ m rectangle is cut from one}\\\\ \\text{corner of a }9\\text{ m by }7\\text{ m rectangle. What}\\\\ \\text{is the perimeter of the L-shape left?}",
+      "latex": "\\text{A } 3\\text{ m by } 2\\text{ m rectangle is cut from}\\\\ \\text{one corner of a } 9\\text{ m by } 7\\text{ m rectangle.}\\\\ \\text{What is the perimeter of the L-shape left?}",
       "options": [
         "27\\text{ m}",
         "37\\text{ m}",
@@ -1577,7 +1577,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle's length is 3 times its width. The width is 4 cm. What is its area?",
-      "latex": "\\text{A rectangle's length is }3\\text{ times its}\\\\ \\text{width. The width is }4\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A rectangle's length is } 3\\text{ times its width.}\\\\ \\text{The width is } 4\\text{ cm. What is its area?}",
       "options": [
         "12\\text{ cm}^{2}",
         "48\\text{ cm}^{2}",
@@ -1595,7 +1595,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has an area of 144 cm². Find its perimeter in cm. Type the number only.",
-      "latex": "\\text{A square has an area of }144\\text{ cm}^{2}\\text{.}\\\\ \\text{Find its perimeter in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A square has an area of } 144\\text{ cm } ^{2}\\text{.}\\\\ \\text{Find its perimeter in cm. Type the number only.}",
       "acceptedAnswers": [
         "48",
         "48cm"
@@ -1630,7 +1630,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular paddock has an area of 2 hectares. It is 100 m wide. How long is it?",
-      "latex": "\\text{A rectangular paddock has an area of}\\\\ 2\\text{ hectares. It is }100\\text{ m wide. How}\\\\ \\text{long is it?}",
+      "latex": "\\text{A rectangular paddock has an area of } 2\\text{ hectares.}\\\\ \\text{It is } 100\\text{ m wide. How long is it?}",
       "options": [
         "20\\text{ m}",
         "200\\text{ m}",
@@ -1648,7 +1648,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 3 m by 2 m corner is cut from a 7 m by 5 m room, making an L-shape. Carpet costs 40 dollars per square metre. Find the carpet cost in dollars. Type the number only.",
-      "latex": "\\text{A }3\\text{ m by }2\\text{ m corner is cut from a}\\\\ 7\\text{ m by }5\\text{ m room, making an L-shape.}\\\\ \\text{Carpet costs }\\$40\\text{ per m}^{2}\\text{. Find the}\\\\ \\text{carpet cost in dollars (number only).}",
+      "latex": "\\text{A } 3\\text{ m by } 2\\text{ m corner is cut from a } 7\\text{ m by } 5\\text{ m room,}\\\\ \\text{making an L-shape. Carpet costs } \\$40\\text{ per m } ^{2}\\text{.}\\\\ \\text{Find the carpet cost in dollars (number only).}",
       "acceptedAnswers": [
         "1160",
         "1160dollars"
@@ -1665,7 +1665,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 10 cm by 4 cm. A square has the same perimeter. What is the area of the square?",
-      "latex": "\\text{A rectangle is }10\\text{ cm by }4\\text{ cm. A square}\\\\ \\text{has the same perimeter. What is the}\\\\ \\text{area of the square?}",
+      "latex": "\\text{A rectangle is } 10\\text{ cm by } 4\\text{ cm.}\\\\ \\text{A square has the same perimeter.}\\\\ \\text{What is the area of the square?}",
       "options": [
         "40\\text{ cm}^{2}",
         "784\\text{ cm}^{2}",
@@ -1683,7 +1683,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle with a base of 12 cm has the same area as a 6 cm by 4 cm rectangle. What is its perpendicular height?",
-      "latex": "\\text{A triangle with a base of }12\\text{ cm has the}\\\\ \\text{same area as a }6\\text{ cm by }4\\text{ cm rectangle.}\\\\ \\text{What is its perpendicular height?}",
+      "latex": "\\text{A triangle with a base of } 12\\text{ cm has the}\\\\ \\text{same area as a } 6\\text{ cm by } 4\\text{ cm rectangle.}\\\\ \\text{What is its perpendicular height?}",
       "options": [
         "4\\text{ cm}",
         "2\\text{ cm}",
@@ -1701,7 +1701,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular field is 150 m by 80 m. What is its area in hectares? Type your answer as a decimal.",
-      "latex": "\\text{A rectangular field is }150\\text{ m by }80\\text{ m.}\\\\ \\text{What is its area in hectares?}\\\\ \\text{Type your answer as a decimal.}",
+      "latex": "\\text{A rectangular field is } 150\\text{ m by}\\\\ 80\\text{ m. What is its area in hectares?}\\\\ \\text{Type your answer as a decimal.}",
       "acceptedAnswers": [
         "1.2",
         "1.2ha"
@@ -1718,7 +1718,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An 8 m by 5 m pool has a path 1 m wide all the way around it. What is the area of the path?",
-      "latex": "\\text{An }8\\text{ m by }5\\text{ m pool has a path }1\\text{ m wide}\\\\ \\text{all the way around it. What is the}\\\\ \\text{area of the path?}",
+      "latex": "\\text{An } 8\\text{ m by } 5\\text{ m pool has a path } 1\\text{ m wide all the way}\\\\ \\text{around it. What is the area of the path?}",
       "options": [
         "26\\text{ m}^{2}",
         "70\\text{ m}^{2}",
@@ -1736,7 +1736,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square is cut from one corner of a 9 m by 6 m rectangle, leaving 50 m². How long is each side of the square?",
-      "latex": "\\text{A square is cut from one corner of a}\\\\ 9\\text{ m by }6\\text{ m rectangle, leaving }50\\text{ m}^{2}\\text{.}\\\\ \\text{How long is each side of the square?}",
+      "latex": "\\text{A square is cut from one corner of a}\\\\ 9\\text{ m by } 6\\text{ m rectangle, leaving } 50\\text{ m } ^{2}\\text{.}\\\\ \\text{How long is each side of the square?}",
       "options": [
         "4\\text{ m}",
         "1\\text{ m}",
@@ -1754,7 +1754,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A floor is 3 m by 2 m. Square tiles are 50 cm by 50 cm. How many tiles cover the floor exactly? Type a whole number.",
-      "latex": "\\text{A floor is }3\\text{ m by }2\\text{ m. Square tiles are}\\\\ 50\\text{ cm by }50\\text{ cm. How many tiles cover}\\\\ \\text{the floor exactly?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A floor is } 3\\text{ m by } 2\\text{ m.}\\\\ \\text{Square tiles are } 50\\text{ cm by } 50\\text{ cm.}\\\\ \\text{How many tiles cover the floor exactly?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "24",
         "24tiles"
@@ -1771,7 +1771,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 8 cm by 5 cm. Its length and width are both doubled. What is the new area?",
-      "latex": "\\text{A rectangle is }8\\text{ cm by }5\\text{ cm. Its length}\\\\ \\text{and width are both doubled. What is}\\\\ \\text{the new area?}",
+      "latex": "\\text{A rectangle is } 8\\text{ cm by } 5\\text{ cm.}\\\\ \\text{Its length and width are both doubled.}\\\\ \\text{What is the new area?}",
       "options": [
         "160\\text{ cm}^{2}",
         "80\\text{ cm}^{2}",
@@ -1789,7 +1789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular yard is 20 m long with an area of 300 m². Fencing costs 8 dollars per metre. What does it cost to fence around it?",
-      "latex": "\\text{A rectangular yard is }20\\text{ m long with an}\\\\ \\text{area of }300\\text{ m}^{2}\\text{. Fencing costs }\\$8\\text{ per m.}\\\\ \\text{What does it cost to fence around it?}",
+      "latex": "\\text{A rectangular yard is } 20\\text{ m long with an}\\\\ \\text{area of } 300\\text{ m } ^{2}\\text{. Fencing costs } \\$8\\text{ per m.}\\\\ \\text{What does it cost to fence around it?}",
       "options": [
         "\\$2400",
         "\\$280",
@@ -1807,7 +1807,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 9 m by 4 m. A square has the same area. Find the perimeter of the square in metres. Type the number only.",
-      "latex": "\\text{A rectangle is }9\\text{ m by }4\\text{ m. A square has}\\\\ \\text{the same area. Find the perimeter of}\\\\ \\text{the square in metres.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangle is } 9\\text{ m by } 4\\text{ m.}\\\\ \\text{A square has the same area.}\\\\ \\text{Find the perimeter of the square in metres.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "24",
         "24m"
@@ -1824,7 +1824,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A poster sheet is 30 cm by 20 cm. How many sheets are needed to cover 3 m² of wall with no overlap?",
-      "latex": "\\text{A poster sheet is }30\\text{ cm by }20\\text{ cm. How}\\\\ \\text{many sheets are needed to cover}\\\\ 3\\text{ m}^{2}\\text{ of wall with no overlap?}",
+      "latex": "\\text{A poster sheet is } 30\\text{ cm by } 20\\text{ cm.}\\\\ \\text{How many sheets are needed to cover } 3\\text{ m } ^{2}\\text{ of wall}\\\\ \\text{with no overlap?}",
       "options": [
         "5",
         "50",
@@ -1842,7 +1842,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has a base of 16 m and a perpendicular height of 8 m. A square has the same area. What is its side?",
-      "latex": "\\text{A triangle has a base of }16\\text{ m and a}\\\\ \\text{perpendicular height of }8\\text{ m. A square}\\\\ \\text{has the same area. What is its side?}",
+      "latex": "\\text{A triangle has a base of } 16\\text{ m and a perpendicular}\\\\ \\text{height of } 8\\text{ m. A square has the same area.}\\\\ \\text{What is its side?}",
       "options": [
         "8\\text{ m}",
         "64\\text{ m}",
@@ -1860,7 +1860,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A block of land is 50 m by 40 m. The house covers 300 m² and the rest is garden. Find the garden area in m². Type the number only.",
-      "latex": "\\text{A block of land is }50\\text{ m by }40\\text{ m. The}\\\\ \\text{house covers }300\\text{ m}^{2}\\text{ and the rest is}\\\\ \\text{garden. Find the garden area in m}^{2}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A block of land is } 50\\text{ m by } 40\\text{ m.}\\\\ \\text{The house covers } 300\\text{ m } ^{2}\\text{ and the rest}\\\\ \\text{is garden. Find the garden area in m } ^{2}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1700",
         "1700m²",
@@ -1878,7 +1878,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rectangle A is 9 cm by 4 cm. Triangle B has base 10 cm and perpendicular height 8 cm. Which has the larger area, and by how much?",
-      "latex": "\\text{Rectangle A is }9\\text{ cm by }4\\text{ cm. Triangle B}\\\\ \\text{has base }10\\text{ cm and perpendicular}\\\\ \\text{height }8\\text{ cm. Which has the larger}\\\\ \\text{area, and by how much?}",
+      "latex": "\\text{Rectangle A is } 9\\text{ cm by } 4\\text{ cm.}\\\\ \\text{Triangle B has base } 10\\text{ cm and perpendicular height}\\\\ 8\\text{ cm. Which has the larger area, and by how much?}",
       "options": [
         "\\text{A, by }4\\text{ cm}^{2}",
         "\\text{B, by }44\\text{ cm}^{2}",
@@ -1896,7 +1896,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 3 times as long as it is wide. Its perimeter is 48 cm. What is its area?",
-      "latex": "\\text{A rectangle is }3\\text{ times as long as it is}\\\\ \\text{wide. Its perimeter is }48\\text{ cm. What is}\\\\ \\text{its area?}",
+      "latex": "\\text{A rectangle is } 3\\text{ times as long as it is wide.}\\\\ \\text{Its perimeter is } 48\\text{ cm. What is its area?}",
       "options": [
         "432\\text{ cm}^{2}",
         "108\\text{ cm}^{2}",
@@ -1914,7 +1914,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle has an area of 6 cm². Its width is 20 mm. How long is it in mm? Type the number only.",
-      "latex": "\\text{A rectangle has an area of }6\\text{ cm}^{2}\\text{. Its}\\\\ \\text{width is }20\\text{ mm. How long is it in mm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangle has an area of } 6\\text{ cm } ^{2}\\text{.}\\\\ \\text{Its width is } 20\\text{ mm. How long is it in mm?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "30",
         "30mm"
@@ -1931,7 +1931,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has a perimeter of 1 m. What is its area in cm²?",
-      "latex": "\\text{A square has a perimeter of }1\\text{ m.}\\\\ \\text{What is its area in cm}^{2}\\text{?}",
+      "latex": "\\text{A square has a perimeter of } 1\\text{ m.}\\\\ \\text{What is its area in cm } ^{2}\\text{?}",
       "options": [
         "2500\\text{ cm}^{2}",
         "10\\,000\\text{ cm}^{2}",

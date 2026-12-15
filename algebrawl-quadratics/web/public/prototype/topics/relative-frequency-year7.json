@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin is tossed 20 times. It lands on heads 9 times. What is the relative frequency of heads?",
-      "latex": "\\text{A coin is tossed }20\\text{ times. It lands on}\\\\ \\text{heads }9\\text{ times. What is the relative}\\\\ \\text{frequency of heads?}",
+      "latex": "\\text{A coin is tossed } 20\\text{ times.}\\\\ \\text{It lands on heads } 9\\text{ times.}\\\\ \\text{What is the relative frequency of heads?}",
       "options": [
         "\\dfrac{9}{11}",
         "\\dfrac{9}{20}",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spinner is spun 10 times. It lands on red 3 times. What is the relative frequency of red? Type it as a decimal.",
-      "latex": "\\text{A spinner is spun }10\\text{ times. It lands on}\\\\ \\text{red }3\\text{ times. What is the relative}\\\\ \\text{frequency of red? Type it as a decimal.}",
+      "latex": "\\text{A spinner is spun } 10\\text{ times.}\\\\ \\text{It lands on red } 3\\text{ times.}\\\\ \\text{What is the relative frequency of red?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.3",
         "3/10"
@@ -80,7 +80,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair die is rolled once. What is the theoretical probability of rolling a 5?",
-      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{theoretical probability of rolling a }5\\text{?}",
+      "latex": "\\text{A fair die is rolled once.}\\\\ \\text{What is the theoretical probability}\\\\ \\text{of rolling a } 5\\text{?}",
       "options": [
         "\\dfrac{1}{6}",
         "\\dfrac{1}{5}",
@@ -98,7 +98,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A die is rolled 50 times. A 4 comes up 8 times. Find the relative frequency of a 4. Type it as a decimal.",
-      "latex": "\\text{A die is rolled }50\\text{ times. A }4\\text{ comes up}\\\\ 8\\text{ times. Find the relative frequency of}\\\\ \\text{a }4\\text{. Type it as a decimal.}",
+      "latex": "\\text{A die is rolled } 50\\text{ times. A } 4\\text{ comes up } 8\\text{ times.}\\\\ \\text{Find the relative frequency of a } 4\\text{.}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.16",
         "4/25",
@@ -116,7 +116,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An outcome happens 10 times in 40 trials. What is its relative frequency as a percentage?",
-      "latex": "\\text{An outcome happens }10\\text{ times in }40\\\\ \\text{trials. What is its relative frequency}\\\\ \\text{as a percentage?}",
+      "latex": "\\text{An outcome happens } 10\\text{ times in } 40\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}",
       "options": [
         "10\\%",
         "40\\%",
@@ -134,7 +134,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Results of 20 spins: Table: Red 8, Blue 5, Green 7. What is the relative frequency of blue?",
-      "latex": "\\text{Results of }20\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 8 & 5 & 7 \\end{array}\\\\ \\text{What is the relative frequency of blue?}",
+      "latex": "\\text{Results of } 20\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 8 & 5 & 7 \\end{array}\\\\ \\text{What is the relative frequency of blue?}",
       "options": [
         "\\dfrac{1}{3}",
         "\\dfrac{7}{20}",
@@ -152,7 +152,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A basketballer takes 20 free throws and scores 15. What is the relative frequency of scoring? Type it as a decimal.",
-      "latex": "\\text{A basketballer takes }20\\text{ free throws and}\\\\ \\text{scores }15\\text{. What is the relative}\\\\ \\text{frequency of scoring? Type it as a}\\\\ \\text{decimal.}",
+      "latex": "\\text{A basketballer takes } 20\\text{ free throws and scores}\\\\ 15\\text{. What is the relative frequency of scoring?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.75",
         "3/4",
@@ -170,7 +170,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin is tossed 30 times and lands on heads 14 times. What is the relative frequency of tails?",
-      "latex": "\\text{A coin is tossed }30\\text{ times and lands on}\\\\ \\text{heads }14\\text{ times. What is the relative}\\\\ \\text{frequency of tails?}",
+      "latex": "\\text{A coin is tossed } 30\\text{ times and lands on heads } 14\\\\ \\text{times. What is the relative frequency of tails?}",
       "options": [
         "\\dfrac{8}{15}",
         "\\dfrac{7}{15}",
@@ -188,7 +188,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 25 ferry trips to Rottnest, 5 were late. What is the relative frequency of a late trip?",
-      "latex": "\\text{Of }25\\text{ ferry trips to Rottnest, }5\\text{ were}\\\\ \\text{late. What is the relative frequency of}\\\\ \\text{a late trip?}",
+      "latex": "\\text{Of } 25\\text{ ferry trips to Rottnest, } 5\\text{ were late.}\\\\ \\text{What is the relative frequency of a late trip?}",
       "options": [
         "0.5",
         "0.05",
@@ -206,7 +206,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An outcome happens 18 times in 50 trials. What is its relative frequency as a percentage? Type the percentage, number only.",
-      "latex": "\\text{An outcome happens }18\\text{ times in }50\\\\ \\text{trials. What is its relative frequency}\\\\ \\text{as a percentage? Type the percentage,}\\\\ \\text{number only.}",
+      "latex": "\\text{An outcome happens } 18\\text{ times in } 50\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "36",
         "36%"
@@ -223,7 +223,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The relative frequencies of all the outcomes, written as decimals, add up to:",
-      "latex": "\\text{The relative frequencies of all the}\\\\ \\text{outcomes, written as decimals, add up}\\\\ \\text{to:}",
+      "latex": "\\text{The relative frequencies of all the outcomes,}\\\\ \\text{written as decimals, add up to:}",
       "options": [
         "0",
         "1",
@@ -241,7 +241,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner has 4 equal sections: red, blue, green and yellow. What is the theoretical probability of green?",
-      "latex": "\\text{A spinner has }4\\text{ equal sections: red,}\\\\ \\text{blue, green and yellow. What is the}\\\\ \\text{theoretical probability of green?}",
+      "latex": "\\text{A spinner has } 4\\text{ equal sections:}\\\\ \\text{red, blue, green and yellow.}\\\\ \\text{What is the theoretical probability of green?}",
       "options": [
         "\\dfrac{1}{4}",
         "\\dfrac{1}{3}",
@@ -275,7 +275,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin is tossed 100 times. About how many heads would you expect?",
-      "latex": "\\text{A fair coin is tossed }100\\text{ times. About}\\\\ \\text{how many heads would you expect?}",
+      "latex": "\\text{A fair coin is tossed } 100\\text{ times.}\\\\ \\text{About how many heads would you expect?}",
       "options": [
         "100",
         "25",
@@ -293,7 +293,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Experimental probability is another name for:",
-      "latex": "\\text{Experimental probability is another}\\\\ \\text{name for:}",
+      "latex": "\\text{Experimental probability is another name for:}",
       "options": [
         "\\text{theoretical probability}",
         "\\text{relative frequency}",
@@ -311,7 +311,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spinner lands on blue 6 times in 24 spins. What is the relative frequency of blue? Type it as a decimal.",
-      "latex": "\\text{A spinner lands on blue }6\\text{ times in }24\\\\ \\text{spins. What is the relative frequency}\\\\ \\text{of blue? Type it as a decimal.}",
+      "latex": "\\text{A spinner lands on blue } 6\\text{ times in } 24\\text{ spins.}\\\\ \\text{What is the relative frequency of blue?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.25",
         "1/4",
@@ -329,7 +329,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die is rolled 30 times. A six comes up 5 times. What is the relative frequency of a six?",
-      "latex": "\\text{A die is rolled }30\\text{ times. A six comes}\\\\ \\text{up }5\\text{ times. What is the relative}\\\\ \\text{frequency of a six?}",
+      "latex": "\\text{A die is rolled } 30\\text{ times. A six comes up } 5\\text{ times.}\\\\ \\text{What is the relative frequency of a six?}",
       "options": [
         "\\dfrac{1}{5}",
         "\\dfrac{5}{6}",
@@ -347,7 +347,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Results of 50 spins: Table: Red 20, Blue 18, Yellow 12. Find the relative frequency of yellow.",
-      "latex": "\\text{Results of }50\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Yellow}\\\\ \\hline 20 & 18 & 12 \\end{array}\\\\ \\text{Find the relative frequency of yellow.}",
+      "latex": "\\text{Results of } 50\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Yellow}\\\\ \\hline 20 & 18 & 12 \\end{array}\\\\ \\text{Find the relative frequency of yellow.}",
       "options": [
         "0.12",
         "0.24",
@@ -365,7 +365,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Results of 50 coin tosses: Table: Heads 27, Tails 23. Find the relative frequency of tails. Type the percentage, number only.",
-      "latex": "\\text{Results of }50\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 27 & 23 \\end{array}\\\\ \\text{Find the relative frequency of tails.}\\\\ \\text{Type the percentage, number only.}",
+      "latex": "\\text{Results of } 50\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 27 & 23 \\end{array}\\\\ \\text{Find the relative frequency of tails.}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "46",
         "46%"
@@ -382,7 +382,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 came up 12 times in 60 rolls of a die. Use this to estimate the number of 3s in 300 rolls.",
-      "latex": "\\text{A }3\\text{ came up }12\\text{ times in }60\\text{ rolls of a}\\\\ \\text{die. Use this to estimate the number of}\\\\ \\text{3s in }300\\text{ rolls.}",
+      "latex": "\\text{A } 3\\text{ came up } 12\\text{ times in } 60\\text{ rolls of a die.}\\\\ \\text{Use this to estimate the number of}\\\\ \\text{3s in } 300\\text{ rolls.}",
       "options": [
         "50",
         "240",
@@ -400,7 +400,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Results of 20 spins: Table: Red 9, Blue 6, Green 3, Yellow 2. Relative frequency 0.3: which colour?",
-      "latex": "\\text{Results of }20\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 9 & 6 & 3 & 2 \\end{array}\\\\ \\text{Relative frequency }0.3\\text{: which colour?}",
+      "latex": "\\text{Results of } 20\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 9 & 6 & 3 & 2 \\end{array}\\\\ \\text{Relative frequency } 0.3\\text{ : which colour?}",
       "options": [
         "\\text{Red}",
         "\\text{Blue}",
@@ -418,7 +418,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "At the canteen, 14 of 40 students chose a sausage roll. Find the relative frequency of a sausage roll. Type it as a decimal.",
-      "latex": "\\text{At the canteen, }14\\text{ of }40\\text{ students chose}\\\\ \\text{a sausage roll. Find the relative}\\\\ \\text{frequency of a sausage roll. Type it as}\\\\ \\text{a decimal.}",
+      "latex": "\\text{At the canteen, } 14\\text{ of}\\\\ 40\\text{ students chose a sausage roll.}\\\\ \\text{Find the relative frequency of a sausage}\\\\ \\text{roll. Type it as}\\\\ \\text{a decimal.}",
       "acceptedAnswers": [
         "0.35",
         "7/20",
@@ -436,7 +436,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin is tossed 50 times. It lands on heads 31 times. How many heads were expected?",
-      "latex": "\\text{A fair coin is tossed }50\\text{ times. It}\\\\ \\text{lands on heads }31\\text{ times. How many heads}\\\\ \\text{were expected?}",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times.}\\\\ \\text{It lands on heads } 31\\text{ times.}\\\\ \\text{How many heads were expected?}",
       "options": [
         "31",
         "50",
@@ -454,7 +454,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 80 trials, an outcome has relative frequency 0.25. How many times did it happen?",
-      "latex": "\\text{In }80\\text{ trials, an outcome has relative}\\\\ \\text{frequency }0.25\\text{. How many times did it}\\\\ \\text{happen?}",
+      "latex": "\\text{In } 80\\text{ trials, an outcome has relative frequency}\\\\ 0.25\\text{. How many times did it happen?}",
       "options": [
         "25",
         "320",
@@ -472,7 +472,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fair coin is tossed 50 times and lands on heads 31 times. How many more heads than expected is this? Type the number only.",
-      "latex": "\\text{A fair coin is tossed }50\\text{ times and}\\\\ \\text{lands on heads }31\\text{ times. How many more}\\\\ \\text{heads than expected is this? Type the}\\\\ \\text{number only.}",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times}\\\\ \\text{and lands on heads } 31\\text{ times.}\\\\ \\text{How many more heads than expected is this?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -488,7 +488,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A netball team's last 20 games: Table: Win 12, Draw 2, Loss 6. What percentage of games were wins?",
-      "latex": "\\text{A netball team's last }20\\text{ games:}\\\\ \\begin{array}{c|c|c} \\text{Win} & \\text{Draw} & \\text{Loss}\\\\ \\hline 12 & 2 & 6 \\end{array}\\\\ \\text{What percentage of games were wins?}",
+      "latex": "\\text{A netball team's last } 20\\text{ games:}\\\\ \\begin{array}{c|c|c} \\text{Win} & \\text{Draw} & \\text{Loss}\\\\ \\hline 12 & 2 & 6 \\end{array}\\\\ \\text{What percentage of games were wins?}",
       "options": [
         "60\\%",
         "12\\%",
@@ -506,7 +506,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Four students toss a coin. Whose relative frequency of heads is closest to 1/2?",
-      "latex": "\\text{Four students toss a coin. Whose}\\\\ \\text{relative frequency of heads is closest}\\\\ \\text{to }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Four students toss a coin.}\\\\ \\text{Whose relative frequency of heads is closest}\\\\ \\text{to }\\frac{1}{2}\\text{?}",
       "options": [
         "\\dfrac{12}{20}",
         "\\dfrac{7}{10}",
@@ -524,7 +524,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A die is rolled 120 times. An even number comes up 66 times. Find the relative frequency of even. Type it as a decimal.",
-      "latex": "\\text{A die is rolled }120\\text{ times. An even}\\\\ \\text{number comes up }66\\text{ times. Find the}\\\\ \\text{relative frequency of even. Type it as}\\\\ \\text{a decimal.}",
+      "latex": "\\text{A die is rolled } 120\\text{ times.}\\\\ \\text{An even number comes up } 66\\text{ times.}\\\\ \\text{Find the relative frequency of even. Type it as}\\\\ \\text{a decimal.}",
       "acceptedAnswers": [
         "0.55",
         "11/20",
@@ -560,7 +560,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 40 seeds planted, 34 sprouted. Estimate how many of 200 seeds will sprout.",
-      "latex": "\\text{Of }40\\text{ seeds planted, }34\\text{ sprouted.}\\\\ \\text{Estimate how many of }200\\text{ seeds will}\\\\ \\text{sprout.}",
+      "latex": "\\text{Of } 40\\text{ seeds planted, } 34\\text{ sprouted.}\\\\ \\text{Estimate how many of } 200\\text{ seeds will sprout.}",
       "options": [
         "170",
         "234",
@@ -578,7 +578,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A drawing pin is dropped 200 times and lands point up 70 times. Find the relative frequency of point up. Type the percentage, number only.",
-      "latex": "\\text{A drawing pin is dropped }200\\text{ times and}\\\\ \\text{lands point up }70\\text{ times. Find the}\\\\ \\text{relative frequency of point up. Type}\\\\ \\text{the percentage, number only.}",
+      "latex": "\\text{A drawing pin is dropped } 200\\\\ \\text{times and lands point up } 70\\text{ times.}\\\\ \\text{Find the relative frequency of point up.}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "35",
         "35%"
@@ -595,7 +595,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair die is rolled once. What is the theoretical probability of a number greater than 4?",
-      "latex": "\\text{A fair die is rolled once. What is the}\\\\ \\text{theoretical probability of a number}\\\\ \\text{greater than }4\\text{?}",
+      "latex": "\\text{A fair die is rolled once.}\\\\ \\text{What is the theoretical probability of a number}\\\\ \\text{greater than } 4\\text{?}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{1}{6}",
@@ -613,7 +613,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner has 3 equal sections: red, blue and green. It is spun 60 times. How many greens would you expect?",
-      "latex": "\\text{A spinner has }3\\text{ equal sections: red,}\\\\ \\text{blue and green. It is spun }60\\text{ times.}\\\\ \\text{How many greens would you expect?}",
+      "latex": "\\text{A spinner has } 3\\text{ equal sections: red,}\\\\ \\text{blue and green. It is spun } 60\\text{ times.}\\\\ \\text{How many greens would you expect?}",
       "options": [
         "30",
         "20",
@@ -631,7 +631,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A coin is tossed 60 times. The relative frequency of heads is 0.45. How many heads were there? Type the number only.",
-      "latex": "\\text{A coin is tossed }60\\text{ times. The relative}\\\\ \\text{frequency of heads is }0.45\\text{. How many}\\\\ \\text{heads were there? Type the number only.}",
+      "latex": "\\text{A coin is tossed } 60\\text{ times.}\\\\ \\text{The relative frequency of heads is } 0.45\\text{.}\\\\ \\text{How many heads were there? Type the number only.}",
       "acceptedAnswers": [
         "27"
       ],
@@ -647,7 +647,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo throws 25 darts and hits the bullseye 9 times. What is the relative frequency of a bullseye?",
-      "latex": "\\text{Jo throws }25\\text{ darts and hits the}\\\\ \\text{bullseye }9\\text{ times. What is the relative}\\\\ \\text{frequency of a bullseye?}",
+      "latex": "\\text{Jo throws } 25\\text{ darts and hits the bullseye } 9\\text{ times.}\\\\ \\text{What is the relative frequency of a bullseye?}",
       "options": [
         "0.09",
         "0.925",
@@ -665,7 +665,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is more likely to give a relative frequency of heads close to 0.5?",
-      "latex": "\\text{Which is more likely to give a relative}\\\\ \\text{frequency of heads close to }0.5\\text{?}",
+      "latex": "\\text{Which is more likely to give a relative frequency}\\\\ \\text{of heads close to } 0.5\\text{?}",
       "options": [
         "10\\text{ coin tosses}",
         "1000\\text{ coin tosses}",
@@ -683,7 +683,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fair die is rolled 300 times. In theory, how many times would you expect a 4? Type the number only.",
-      "latex": "\\text{A fair die is rolled }300\\text{ times. In}\\\\ \\text{theory, how many times would you expect}\\\\ \\text{a }4\\text{? Type the number only.}",
+      "latex": "\\text{A fair die is rolled } 300\\text{ times.}\\\\ \\text{In theory, how many times would you expect a } 4\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "50"
       ],
@@ -699,7 +699,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin is tossed 1000 times. Which result is most likely?",
-      "latex": "\\text{A fair coin is tossed }1000\\text{ times. Which}\\\\ \\text{result is most likely?}",
+      "latex": "\\text{A fair coin is tossed } 1000\\text{ times.}\\\\ \\text{Which result is most likely?}",
       "options": [
         "\\text{Exactly }1000\\text{ heads}",
         "\\text{About }250\\text{ heads}",
@@ -717,7 +717,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die is rolled 600 times. A six comes up 310 times. What can you say about the die?",
-      "latex": "\\text{A die is rolled }600\\text{ times. A six comes}\\\\ \\text{up }310\\text{ times. What can you say about}\\\\ \\text{the die?}",
+      "latex": "\\text{A die is rolled } 600\\text{ times.}\\\\ \\text{A six comes up } 310\\text{ times.}\\\\ \\text{What can you say about the die?}",
       "options": [
         "\\text{It is probably biased}",
         "\\text{It is probably fair}",
@@ -735,7 +735,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Last season a netball shooter scored with 0.8 of shots. Estimate the goals from 45 shots. Type the number only.",
-      "latex": "\\text{Last season a netball shooter scored}\\\\ \\text{with }0.8\\text{ of shots. Estimate the goals}\\\\ \\text{from }45\\text{ shots. Type the number only.}",
+      "latex": "\\text{Last season a netball shooter scored with } 0.8\\\\ \\text{of shots. Estimate the goals from } 45\\text{ shots.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "36"
       ],
@@ -751,7 +751,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A baby is equally likely to be a boy or a girl. Which is the best way to simulate this?",
-      "latex": "\\text{A baby is equally likely to be a boy or}\\\\ \\text{a girl. Which is the best way to}\\\\ \\text{simulate this?}",
+      "latex": "\\text{A baby is equally likely to be a boy or a girl.}\\\\ \\text{Which is the best way to simulate this?}",
       "options": [
         "\\text{Roll a die: }1\\text{ is a girl}",
         "\\text{Spin a }3\\text{-part spinner}",
@@ -769,7 +769,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair die is rolled 60 times: Table: 1 or 2 18, 3 or 4 22, 5 or 6 20. How many 1s or 2s would theory predict?",
-      "latex": "\\text{A fair die is rolled }60\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{1 or 2} & \\text{3 or 4} & \\text{5 or 6}\\\\ \\hline 18 & 22 & 20 \\end{array}\\\\ \\text{How many 1s or 2s would theory predict?}",
+      "latex": "\\text{A fair die is rolled } 60\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{1 or 2} & \\text{3 or 4} & \\text{5 or 6}\\\\ \\hline 18 & 22 & 20 \\end{array}\\\\ \\text{How many 1s or 2s would theory predict?}",
       "options": [
         "18",
         "30",
@@ -787,7 +787,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A Dockers forward kicked 26 goals from 40 shots. What percentage of shots were goals? Type the percentage, number only.",
-      "latex": "\\text{A Dockers forward kicked }26\\text{ goals from}\\\\ 40\\text{ shots. What percentage of shots were}\\\\ \\text{goals? Type the percentage, number}\\\\ \\text{only.}",
+      "latex": "\\text{A Dockers forward kicked } 26\\text{ goals from } 40\\\\ \\text{shots. What percentage of shots were goals?}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "65",
         "65%"
@@ -804,7 +804,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Class A: 13 heads in 20 tosses. Class B: 104 heads in 200 tosses. Whose result is closer to 0.5?",
-      "latex": "\\text{Class A: }13\\text{ heads in }20\\text{ tosses.}\\\\ \\text{Class B: }104\\text{ heads in }200\\text{ tosses.}\\\\ \\text{Whose result is closer to }0.5\\text{?}",
+      "latex": "\\text{Class A: } 13\\text{ heads in } 20\\text{ tosses.}\\\\ \\text{Class B: } 104\\text{ heads in } 200\\text{ tosses.}\\\\ \\text{Whose result is closer to } 0.5\\text{?}",
       "options": [
         "\\text{Class B}",
         "\\text{Class A}",
@@ -822,7 +822,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai tosses a coin 4 times and gets 3 heads. Kai says the chance of heads is 3/4. The best reply is:",
-      "latex": "\\text{Kai tosses a coin }4\\text{ times and gets }3\\\\ \\text{heads. Kai says the chance of heads is}\\\\ \\frac{3}{4}\\text{. The best reply is:}",
+      "latex": "\\text{Kai tosses a coin } 4\\text{ times and gets } 3\\\\ \\text{heads. Kai says the chance of heads is } \\frac{3}{4}\\text{.}\\\\ \\text{The best reply is:}",
       "options": [
         "\\text{Kai is right}",
         "\\text{The coin must be biased}",
@@ -840,7 +840,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spinner lands on red 15 times in 50 spins. Estimate the number of reds in 200 spins. Type the number only.",
-      "latex": "\\text{A spinner lands on red }15\\text{ times in }50\\\\ \\text{spins. Estimate the number of reds in}\\\\ 200\\text{ spins. Type the number only.}",
+      "latex": "\\text{A spinner lands on red } 15\\text{ times in } 50\\text{ spins.}\\\\ \\text{Estimate the number of reds in } 200\\text{ spins.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60"
       ],
@@ -856,7 +856,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "100 spins, 4 equal sections: Table: Red 52, Blue 25, Green 23. Which spinner colouring is most likely?",
-      "latex": "100\\text{ spins, }4\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 52 & 25 & 23 \\end{array}\\\\ \\text{Which spinner colouring is most likely?}",
+      "latex": "100\\text{ spins, } 4\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 52 & 25 & 23 \\end{array}\\\\ \\text{Which spinner colouring is most likely?}",
       "options": [
         "1\\text{ red, }2\\text{ blue, }1\\text{ green}",
         "2\\text{ red, }1\\text{ blue, }1\\text{ green}",
@@ -874,7 +874,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two groups each toss a coin 30 times. One gets 14 heads and the other gets 18. Why?",
-      "latex": "\\text{Two groups each toss a coin }30\\text{ times.}\\\\ \\text{One gets }14\\text{ heads and the other gets}\\\\ 18\\text{. Why?}",
+      "latex": "\\text{Two groups each toss a coin } 30\\text{ times.}\\\\ \\text{One gets } 14\\text{ heads and the other gets}\\\\ 18\\text{. Why?}",
       "options": [
         "\\text{Chance variation}",
         "\\text{One coin is biased}",
@@ -892,7 +892,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fair die is rolled 90 times. A 5 comes up 11 times. How many fewer 5s than expected is this? Type the number only.",
-      "latex": "\\text{A fair die is rolled }90\\text{ times. A }5\\\\ \\text{comes up }11\\text{ times. How many fewer 5s}\\\\ \\text{than expected is this? Type the number}\\\\ \\text{only.}",
+      "latex": "\\text{A fair die is rolled } 90\\\\ \\text{times. A } 5\\text{ comes up } 11\\text{ times.}\\\\ \\text{How many fewer 5s than expected is this?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -908,7 +908,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "There is a 1 in 6 chance of rain each day. Which is the best way to simulate one day?",
-      "latex": "\\text{There is a }1\\text{ in }6\\text{ chance of rain each}\\\\ \\text{day. Which is the best way to simulate}\\\\ \\text{one day?}",
+      "latex": "\\text{There is a } 1\\text{ in } 6\\text{ chance of rain each day.}\\\\ \\text{Which is the best way to simulate one day?}",
       "options": [
         "\\text{Toss a coin}",
         "\\text{Spin a }4\\text{-part spinner}",
@@ -926,7 +926,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "60 spins, 3 equal sections: Table: Red 26, Blue 18, Green 16. Which colour is furthest from theory?",
-      "latex": "60\\text{ spins, }3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 26 & 18 & 16 \\end{array}\\\\ \\text{Which colour is furthest from theory?}",
+      "latex": "60\\text{ spins, } 3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 26 & 18 & 16 \\end{array}\\\\ \\text{Which colour is furthest from theory?}",
       "options": [
         "\\text{Red}",
         "\\text{Blue}",
@@ -944,7 +944,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spinner has 5 equal sections and 1 is gold. It is spun 400 times. How many golds would you expect? Type the number only.",
-      "latex": "\\text{A spinner has }5\\text{ equal sections and }1\\text{ is}\\\\ \\text{gold. It is spun }400\\text{ times. How many}\\\\ \\text{golds would you expect? Type the number}\\\\ \\text{only.}",
+      "latex": "\\text{A spinner has } 5\\text{ equal sections and}\\\\ 1\\text{ is gold. It is spun } 400\\text{ times.}\\\\ \\text{How many golds would you expect?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -960,7 +960,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The bus was late on 6 of the last 40 school days. Estimate the late days in a 200-day school year.",
-      "latex": "\\text{The bus was late on }6\\text{ of the last }40\\\\ \\text{school days. Estimate the late days in}\\\\ \\text{a }200\\text{-day school year.}",
+      "latex": "\\text{The bus was late on } 6\\text{ of the last } 40\\text{ school days.}\\\\ \\text{Estimate the late days in a } 200\\text{ -day school year.}",
       "options": [
         "170",
         "240",
@@ -978,7 +978,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An outcome happens 28 times in 80 trials. What is its relative frequency as a decimal?",
-      "latex": "\\text{An outcome happens }28\\text{ times in }80\\\\ \\text{trials. What is its relative frequency}\\\\ \\text{as a decimal?}",
+      "latex": "\\text{An outcome happens } 28\\text{ times in } 80\\text{ trials.}\\\\ \\text{What is its relative frequency as a decimal?}",
       "options": [
         "0.28",
         "0.35",
@@ -996,7 +996,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "After 120 trials, an outcome has a relative frequency of 0.15. How many times did it happen? Type the number only.",
-      "latex": "\\text{After }120\\text{ trials, an outcome has a}\\\\ \\text{relative frequency of }0.15\\text{. How many}\\\\ \\text{times did it happen? Type the number}\\\\ \\text{only.}",
+      "latex": "\\text{After } 120\\text{ trials, an outcome has a relative}\\\\ \\text{frequency of } 0.15\\text{. How many times did it happen?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -1012,7 +1012,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Experiment A: 18 heads in 30 tosses. Experiment B: 33 heads in 60 tosses. Which relative frequency is higher?",
-      "latex": "\\text{Experiment A: }18\\text{ heads in }30\\text{ tosses.}\\\\ \\text{Experiment B: }33\\text{ heads in }60\\text{ tosses.}\\\\ \\text{Which relative frequency is higher?}",
+      "latex": "\\text{Experiment A: } 18\\text{ heads in } 30\\text{ tosses.}\\\\ \\text{Experiment B: } 33\\text{ heads in } 60\\text{ tosses.}\\\\ \\text{Which relative frequency is higher?}",
       "options": [
         "\\text{Experiment B}",
         "\\text{They are equal}",
@@ -1030,7 +1030,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An outcome happens 7 times in 35 trials. What is its relative frequency as a percentage?",
-      "latex": "\\text{An outcome happens }7\\text{ times in }35\\\\ \\text{trials. What is its relative frequency}\\\\ \\text{as a percentage?}",
+      "latex": "\\text{An outcome happens } 7\\text{ times in } 35\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}",
       "options": [
         "20\\%",
         "7\\%",
@@ -1048,7 +1048,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fair die is rolled 240 times. In theory, how many times would you expect a 1 or a 2? Type the number only.",
-      "latex": "\\text{A fair die is rolled }240\\text{ times. In}\\\\ \\text{theory, how many times would you expect}\\\\ \\text{a }1\\text{ or a }2\\text{? Type the number only.}",
+      "latex": "\\text{A fair die is rolled } 240\\text{ times.}\\\\ \\text{In theory, how many times would you expect a } 1\\text{ or}\\\\ \\text{a } 2\\text{? Type the number only.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -1064,7 +1064,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In theory, P(blue)=0.25. Blue came up 36 times in 120 spins. How much higher is the relative frequency?",
-      "latex": "\\text{In theory, }P(\\text{blue})=0.25\\text{. Blue came up}\\\\ 36\\text{ times in }120\\text{ spins. How much higher}\\\\ \\text{is the relative frequency?}",
+      "latex": "\\text{In theory, } P(\\text{blue})=0.25\\text{.}\\\\ \\text{Blue came up } 36\\text{ times in } 120\\text{ spins.}\\\\ \\text{How much higher is the relative frequency?}",
       "options": [
         "6",
         "0.11",
@@ -1082,7 +1082,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these can NOT be a relative frequency?",
-      "latex": "\\text{Which of these can NOT be a relative}\\\\ \\text{frequency?}",
+      "latex": "\\text{Which of these can NOT be a relative frequency?}",
       "options": [
         "0",
         "1",
@@ -1100,7 +1100,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Results of 100 coin tosses: Table: Heads 46, Tails 54. Use them to estimate the tails in 250 tosses. Type the number only.",
-      "latex": "\\text{Results of }100\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 46 & 54 \\end{array}\\\\ \\text{Use them to estimate the tails in }250\\\\ \\text{tosses. Type the number only.}",
+      "latex": "\\text{Results of } 100\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 46 & 54 \\end{array}\\\\ \\text{Use them to estimate the tails in } 250\\text{ tosses.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "135"
       ],
@@ -1116,7 +1116,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin lands on heads 36 times in 60 tosses. What is the experimental probability of heads?",
-      "latex": "\\text{A coin lands on heads }36\\text{ times in }60\\\\ \\text{tosses. What is the experimental}\\\\ \\text{probability of heads?}",
+      "latex": "\\text{A coin lands on heads } 36\\text{ times in } 60\\text{ tosses.}\\\\ \\text{What is the experimental probability of heads?}",
       "options": [
         "0.6",
         "0.36",
@@ -1134,7 +1134,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 25 penalty shots the relative frequency of a goal was 0.64. How many shots missed?",
-      "latex": "\\text{In }25\\text{ penalty shots the relative}\\\\ \\text{frequency of a goal was }0.64\\text{. How many}\\\\ \\text{shots missed?}",
+      "latex": "\\text{In } 25\\text{ penalty shots the relative frequency of a}\\\\ \\text{goal was } 0.64\\text{. How many shots missed?}",
       "options": [
         "16",
         "36",
@@ -1152,7 +1152,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Results of 40 spins: Table: Red 14, Blue 11, Green 9, Yellow 6. Find the relative frequency of red or blue. Type it as a decimal.",
-      "latex": "\\text{Results of }40\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 14 & 11 & 9 & 6 \\end{array}\\\\ \\text{Find the relative frequency of red or}\\\\ \\text{blue. Type it as a decimal.}",
+      "latex": "\\text{Results of } 40\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 14 & 11 & 9 & 6 \\end{array}\\\\ \\text{Find the relative frequency of red or blue.}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.625",
         "5/8",
@@ -1170,7 +1170,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Four students toss coins to estimate the chance of heads. Whose estimate is most reliable?",
-      "latex": "\\text{Four students toss coins to estimate}\\\\ \\text{the chance of heads. Whose estimate is}\\\\ \\text{most reliable?}",
+      "latex": "\\text{Four students toss coins to estimate the chance of}\\\\ \\text{heads. Whose estimate is most reliable?}",
       "options": [
         "\\text{Ava: }7\\text{ heads in }10",
         "\\text{Dee: }510\\text{ heads in }1000",
@@ -1188,7 +1188,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner has 5 equal sections and 2 are red. It is spun 200 times. How many reds are expected?",
-      "latex": "\\text{A spinner has }5\\text{ equal sections and }2\\\\ \\text{are red. It is spun }200\\text{ times. How many}\\\\ \\text{reds are expected?}",
+      "latex": "\\text{A spinner has } 5\\text{ equal sections and } 2\\text{ are red.}\\\\ \\text{It is spun } 200\\text{ times. How many reds are expected?}",
       "options": [
         "80",
         "40",
@@ -1206,7 +1206,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fair die is rolled 30 times. A 2 comes up 7 times. How many more 2s than expected is this? Type the number only.",
-      "latex": "\\text{A fair die is rolled }30\\text{ times. A }2\\\\ \\text{comes up }7\\text{ times. How many more 2s than}\\\\ \\text{expected is this? Type the number only.}",
+      "latex": "\\text{A fair die is rolled } 30\\\\ \\text{times. A } 2\\text{ comes up } 7\\text{ times.}\\\\ \\text{How many more 2s than expected is this?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1222,7 +1222,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement about relative frequency is true?",
-      "latex": "\\text{Which statement about relative}\\\\ \\text{frequency is true?}",
+      "latex": "\\text{Which statement about relative frequency is true?}",
       "options": [
         "\\text{It can be more than }1",
         "\\text{It never changes}",
@@ -1240,7 +1240,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After 50 tosses, the relative frequency of heads is 0.52. How many tails were there?",
-      "latex": "\\text{After }50\\text{ tosses, the relative frequency}\\\\ \\text{of heads is }0.52\\text{. How many tails were}\\\\ \\text{there?}",
+      "latex": "\\text{After } 50\\text{ tosses, the relative frequency of heads}\\\\ \\text{is } 0.52\\text{. How many tails were there?}",
       "options": [
         "26",
         "24",
@@ -1258,7 +1258,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An outcome happens 45 times in 300 trials. Find its relative frequency. Type the percentage, number only.",
-      "latex": "\\text{An outcome happens }45\\text{ times in }300\\\\ \\text{trials. Find its relative frequency.}\\\\ \\text{Type the percentage, number only.}",
+      "latex": "\\text{An outcome happens } 45\\text{ times in } 300\\\\ \\text{trials. Find its relative frequency.}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "15",
         "15%"
@@ -1275,7 +1275,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die shows an even number 26 times in 40 rolls. How does this compare with the theoretical probability?",
-      "latex": "\\text{A die shows an even number }26\\text{ times in}\\\\ 40\\text{ rolls. How does this compare with}\\\\ \\text{the theoretical probability?}",
+      "latex": "\\text{A die shows an even number } 26\\text{ times in } 40\\text{ rolls.}\\\\ \\text{How does this compare with the}\\\\ \\text{theoretical probability?}",
       "options": [
         "\\text{Lower by }0.15",
         "\\text{Higher by }0.26",
@@ -1293,7 +1293,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Group A: 12 heads in 20 tosses. Group B: 21 heads in 40 tosses. Combined relative frequency of heads?",
-      "latex": "\\text{Group A: }12\\text{ heads in }20\\text{ tosses.}\\\\ \\text{Group B: }21\\text{ heads in }40\\text{ tosses.}\\\\ \\text{Combined relative frequency of heads?}",
+      "latex": "\\text{Group A: } 12\\text{ heads in } 20\\text{ tosses.}\\\\ \\text{Group B: } 21\\text{ heads in } 40\\text{ tosses.}\\\\ \\text{Combined relative frequency of heads?}",
       "options": [
         "\\dfrac{33}{40}",
         "\\dfrac{11}{20}",
@@ -1311,7 +1311,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Blue came up 14 times in 40 spins, then 16 times in the next 60. Find the overall relative frequency of blue. Type it as a decimal.",
-      "latex": "\\text{Blue came up }14\\text{ times in }40\\text{ spins, then}\\\\ 16\\text{ times in the next }60\\text{. Find the}\\\\ \\text{overall relative frequency of blue.}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{Blue came up } 14\\text{ times in } 40\\text{ spins,}\\\\ \\text{then } 16\\text{ times in the next } 60\\text{.}\\\\ \\text{Find the overall relative frequency of blue.}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.3",
         "3/10",
@@ -1329,7 +1329,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin gave heads 0.7 of the time in 20 tosses. After 2000 tosses, this will most likely be near:",
-      "latex": "\\text{A fair coin gave heads }0.7\\text{ of the time}\\\\ \\text{in }20\\text{ tosses. After }2000\\text{ tosses, this}\\\\ \\text{will most likely be near:}",
+      "latex": "\\text{A fair coin gave heads } 0.7\\\\ \\text{of the time in } 20\\text{ tosses.}\\\\ \\text{After } 2000\\text{ tosses, this will most likely be near:}",
       "options": [
         "0.7",
         "1",
@@ -1347,7 +1347,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner has 4 equal sections. In 400 spins, red came up 180 times. What can you say?",
-      "latex": "\\text{A spinner has }4\\text{ equal sections. In }400\\\\ \\text{spins, red came up }180\\text{ times. What can}\\\\ \\text{you say?}",
+      "latex": "\\text{A spinner has } 4\\text{ equal sections.}\\\\ \\text{In } 400\\text{ spins, red came up } 180\\text{ times.}\\\\ \\text{What can you say?}",
       "options": [
         "\\text{Probably biased to red}",
         "\\text{Probably fair}",
@@ -1365,7 +1365,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The relative frequency of a drawing pin landing point up is 0.36. Estimate the point-up landings in 250 drops. Type the number only.",
-      "latex": "\\text{The relative frequency of a drawing pin}\\\\ \\text{landing point up is }0.36\\text{. Estimate the}\\\\ \\text{point-up landings in }250\\text{ drops. Type}\\\\ \\text{the number only.}",
+      "latex": "\\text{The relative frequency of a drawing}\\\\ \\text{pin landing point up is } 0.36\\text{.}\\\\ \\text{Estimate the point-up landings in } 250\\text{ drops.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "90"
       ],
@@ -1381,7 +1381,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die is used to simulate an event with probability 1/3. Which rule works?",
-      "latex": "\\text{A die is used to simulate an event with}\\\\ \\text{probability }\\frac{1}{3}\\text{. Which rule works?}",
+      "latex": "\\text{A die is used to simulate an event with}\\\\ \\text{probability } \\frac{1}{3}\\text{. Which rule works?}",
       "options": [
         "\\text{Roll 1 means yes}",
         "\\text{Roll 1, 2 or 3 means yes}",
@@ -1417,7 +1417,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A die is rolled 50 times and shows an odd number 28 times. What is the relative frequency of even? Type the percentage, number only.",
-      "latex": "\\text{A die is rolled }50\\text{ times and shows an}\\\\ \\text{odd number }28\\text{ times. What is the}\\\\ \\text{relative frequency of even? Type the}\\\\ \\text{percentage, number only.}",
+      "latex": "\\text{A die is rolled } 50\\text{ times and shows an odd number}\\\\ 28\\text{ times. What is the relative frequency of even?}\\\\ \\text{Type the percentage, number only.}",
       "acceptedAnswers": [
         "44",
         "44%"
@@ -1434,7 +1434,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella: 7 heads in 10 tosses. Ollie: 54 heads in 100 tosses. Who better estimates P(heads)?",
-      "latex": "\\text{Ella: }7\\text{ heads in }10\\text{ tosses.}\\\\ \\text{Ollie: }54\\text{ heads in }100\\text{ tosses.}\\\\ \\text{Who better estimates }P(\\text{heads})\\text{?}",
+      "latex": "\\text{Ella: } 7\\text{ heads in } 10\\text{ tosses.}\\\\ \\text{Ollie: } 54\\text{ heads in } 100\\text{ tosses.}\\\\ \\text{Who better estimates } P(\\text{heads})\\text{?}",
       "options": [
         "\\text{Ollie: more tosses}",
         "\\text{Ella: more heads}",
@@ -1452,7 +1452,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin is tossed 50 times. Which number of heads would be most surprising?",
-      "latex": "\\text{A fair coin is tossed }50\\text{ times. Which}\\\\ \\text{number of heads would be most}\\\\ \\text{surprising?}",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times.}\\\\ \\text{Which number of heads would be most surprising?}",
       "options": [
         "24",
         "27",
@@ -1470,7 +1470,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spinner lands on green 18 times in 60 spins. Estimate the greens in 450 spins. Type the number only.",
-      "latex": "\\text{A spinner lands on green }18\\text{ times in }60\\\\ \\text{spins. Estimate the greens in }450\\\\ \\text{spins. Type the number only.}",
+      "latex": "\\text{A spinner lands on green } 18\\text{ times in } 60\\\\ \\text{spins. Estimate the greens in } 450\\text{ spins.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "135"
       ],
@@ -1486,7 +1486,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin gave a relative frequency of heads of 0.42 in 50 tosses. How can the estimate get closer to 0.5?",
-      "latex": "\\text{A coin gave a relative frequency of}\\\\ \\text{heads of }0.42\\text{ in }50\\text{ tosses. How can the}\\\\ \\text{estimate get closer to }0.5\\text{?}",
+      "latex": "\\text{A coin gave a relative frequency}\\\\ \\text{of heads of } 0.42\\text{ in } 50\\text{ tosses.}\\\\ \\text{How can the estimate get closer to } 0.5\\text{?}",
       "options": [
         "\\text{Do fewer tosses}",
         "\\text{Do many more tosses}",
@@ -1504,7 +1504,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin was tossed 50 times. The relative frequency of heads was 0.46. How many fewer heads than expected?",
-      "latex": "\\text{A fair coin was tossed }50\\text{ times. The}\\\\ \\text{relative frequency of heads was }0.46\\text{.}\\\\ \\text{How many fewer heads than expected?}",
+      "latex": "\\text{A fair coin was tossed } 50\\text{ times.}\\\\ \\text{The relative frequency of heads was } 0.46\\text{.}\\\\ \\text{How many fewer heads than expected?}",
       "options": [
         "2",
         "4",
@@ -1522,7 +1522,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Three classes each toss a coin 40 times. They get 18, 23 and 19 heads. Find the combined relative frequency of heads. Type it as a decimal.",
-      "latex": "\\text{Three classes each toss a coin }40\\\\ \\text{times. They get }18\\text{, }23\\text{ and }19\\text{ heads.}\\\\ \\text{Find the combined relative frequency of}\\\\ \\text{heads. Type it as a decimal.}",
+      "latex": "\\text{Three classes each toss a coin } 40\\\\ \\text{times. They get } 18\\text{, } 23\\text{ and } 19\\text{ heads.}\\\\ \\text{Find the combined relative frequency of heads.}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.5",
         "1/2",
@@ -1540,7 +1540,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A student guesses a multiple-choice answer with 4 options. Which device simulates one guess?",
-      "latex": "\\text{A student guesses a multiple-choice}\\\\ \\text{answer with }4\\text{ options. Which device}\\\\ \\text{simulates one guess?}",
+      "latex": "\\text{A student guesses a multiple-choice answer with } 4\\\\ \\text{options. Which device simulates one guess?}",
       "options": [
         "\\text{A coin}",
         "\\text{A die}",
@@ -1558,7 +1558,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "300 spins, 3 equal sections: Table: Red 95, Blue 110, Green 95. What is the best conclusion?",
-      "latex": "300\\text{ spins, }3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 95 & 110 & 95 \\end{array}\\\\ \\text{What is the best conclusion?}",
+      "latex": "300\\text{ spins, } 3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 95 & 110 & 95 \\end{array}\\\\ \\text{What is the best conclusion?}",
       "options": [
         "\\text{It is biased to blue}",
         "\\text{The spinner is probably fair}",
@@ -1576,7 +1576,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Records show the canteen sold out of pies on 0.15 of days. Estimate the sell-out days in a 40-day term. Type the number only.",
-      "latex": "\\text{Records show the canteen sold out of}\\\\ \\text{pies on }0.15\\text{ of days. Estimate the}\\\\ \\text{sell-out days in a }40\\text{-day term. Type}\\\\ \\text{the number only.}",
+      "latex": "\\text{Records show the canteen sold}\\\\ \\text{out of pies on } 0.15\\text{ of days.}\\\\ \\text{Estimate the sell-out days in a } 40\\text{ -day term.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1592,7 +1592,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "As the number of tosses of a fair coin grows, the relative frequency of heads usually gets:",
-      "latex": "\\text{As the number of tosses of a fair coin}\\\\ \\text{grows, the relative frequency of heads}\\\\ \\text{usually gets:}",
+      "latex": "\\text{As the number of tosses of a fair coin grows, the}\\\\ \\text{relative frequency of heads usually gets:}",
       "options": [
         "\\text{further from }0.5",
         "\\text{closer to }1",
@@ -1610,7 +1610,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After 40 tosses, the relative frequency of heads is 0.45. How many heads in a row would bring it to 0.5?",
-      "latex": "\\text{After }40\\text{ tosses, the relative frequency}\\\\ \\text{of heads is }0.45\\text{. How many heads in a}\\\\ \\text{row would bring it to }0.5\\text{?}",
+      "latex": "\\text{After } 40\\text{ tosses, the relative}\\\\ \\text{frequency of heads is } 0.45\\text{.}\\\\ \\text{How many heads in a row would bring it to } 0.5\\text{?}",
       "options": [
         "2",
         "4",
@@ -1628,7 +1628,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A bag holds 20 marbles. A marble is drawn and put back 40 times: Table: Red 10, Blue 22, Green 8. Estimate the blue marbles in the bag. Type the number only.",
-      "latex": "\\text{A bag holds }20\\text{ marbles. A marble is}\\\\ \\text{drawn and put back }40\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 10 & 22 & 8 \\end{array}\\\\ \\text{Estimate the blue marbles in the bag.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A bag holds } 20\\text{ marbles.}\\\\ \\text{A marble is drawn and put back } 40\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 10 & 22 & 8 \\end{array}\\\\ \\text{Estimate the blue marbles in the bag.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "11"
       ],
@@ -1644,7 +1644,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner has 10 equal sections. Some are red. In 500 spins, red came up 148 times. How many sections are red?",
-      "latex": "\\text{A spinner has }10\\text{ equal sections. Some}\\\\ \\text{are red. In }500\\text{ spins, red came up }148\\\\ \\text{times. How many sections are red?}",
+      "latex": "\\text{A spinner has } 10\\text{ equal sections. Some are red.}\\\\ \\text{In } 500\\text{ spins, red came up } 148\\text{ times.}\\\\ \\text{How many sections are red?}",
       "options": [
         "1",
         "5",
@@ -1662,7 +1662,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die gave 10 sixes in 60 rolls, then 38 sixes in the next 180 rolls. Relative frequency of a six overall?",
-      "latex": "\\text{A die gave }10\\text{ sixes in }60\\text{ rolls,}\\\\ \\text{then }38\\text{ sixes in the next }180\\text{ rolls.}\\\\ \\text{Relative frequency of a six overall?}",
+      "latex": "\\text{A die gave } 10\\text{ sixes in } 60\\text{ rolls,}\\\\ \\text{then } 38\\text{ sixes in the next } 180\\text{ rolls.}\\\\ \\text{Relative frequency of a six overall?}",
       "options": [
         "\\dfrac{1}{5}",
         "\\dfrac{17}{90}",
@@ -1680,7 +1680,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A coin is tossed 80 times. The relative frequency of heads is 0.4. How many more tails than heads were there? Type the number only.",
-      "latex": "\\text{A coin is tossed }80\\text{ times. The relative}\\\\ \\text{frequency of heads is }0.4\\text{. How many}\\\\ \\text{more tails than heads were there? Type}\\\\ \\text{the number only.}",
+      "latex": "\\text{A coin is tossed } 80\\text{ times.}\\\\ \\text{The relative frequency of heads is } 0.4\\text{.}\\\\ \\text{How many more tails than heads were there?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "16"
       ],
@@ -1696,7 +1696,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which result gives the strongest evidence that a coin is biased?",
-      "latex": "\\text{Which result gives the strongest}\\\\ \\text{evidence that a coin is biased?}",
+      "latex": "\\text{Which result gives the strongest evidence that a}\\\\ \\text{coin is biased?}",
       "options": [
         "6\\text{ heads in }10\\text{ tosses}",
         "55\\text{ heads in }100\\text{ tosses}",
@@ -1714,7 +1714,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In theory, P(red)=0.4. In 50 spins red came up 19 times. About how many reds in 5000 spins?",
-      "latex": "\\text{In theory, }P(\\text{red})=0.4\\text{. In }50\\text{ spins red}\\\\ \\text{came up }19\\text{ times. About how many reds}\\\\ \\text{in }5000\\text{ spins?}",
+      "latex": "\\text{In theory, } P(\\text{red})=0.4\\text{.}\\\\ \\text{In } 50\\text{ spins red came up } 19\\text{ times.}\\\\ \\text{About how many reds in } 5000\\text{ spins?}",
       "options": [
         "1900",
         "2500",
@@ -1732,7 +1732,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The red count is missing. The relative frequency of red is 0.3. Table: Red ?, Blue 12, Green 9. How many reds were there? Type the number only.",
-      "latex": "\\text{The red count is missing. The relative}\\\\ \\text{frequency of red is }0.3\\text{.}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline ? & 12 & 9 \\end{array}\\\\ \\text{How many reds were there? Type the}\\\\ \\text{number only.}",
+      "latex": "\\text{The red count is missing.}\\\\ \\text{The relative frequency of red is } 0.3\\text{.}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline ? & 12 & 9 \\end{array}\\\\ \\text{How many reds were there? Type the number only.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1748,7 +1748,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin lands tails 5 times in a row. What is the chance of heads on the next toss?",
-      "latex": "\\text{A fair coin lands tails }5\\text{ times in a}\\\\ \\text{row. What is the chance of heads on the}\\\\ \\text{next toss?}",
+      "latex": "\\text{A fair coin lands tails } 5\\text{ times in a row.}\\\\ \\text{What is the chance of heads on the next toss?}",
       "options": [
         "\\text{Still }\\dfrac{1}{2}",
         "\\text{More than }\\dfrac{1}{2}",
@@ -1766,7 +1766,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin is tossed 30 times. Which can NOT be the relative frequency of heads?",
-      "latex": "\\text{A coin is tossed }30\\text{ times. Which can}\\\\ \\text{NOT be the relative frequency of heads?}",
+      "latex": "\\text{A coin is tossed } 30\\text{ times.}\\\\ \\text{Which can NOT be the relative frequency of heads?}",
       "options": [
         "0.2",
         "0.5",
@@ -1784,7 +1784,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simulating kicks, 1 to 4 is a goal. Rolls: 3, 6, 1, 5, 4, 2, 6, 4, 1. Find the relative frequency of goals. Type a fraction in simplest form.",
-      "latex": "\\text{Simulating kicks, }1\\text{ to }4\\text{ is a goal.}\\\\ \\text{Rolls: }3, 6, 1, 5, 4, 2, 6, 4, 1\\text{.}\\\\ \\text{Find the relative frequency of goals.}\\\\ \\text{Type a fraction in simplest form.}",
+      "latex": "\\text{Simulating kicks, } 1\\text{ to } 4\\text{ is a goal.}\\\\ \\text{Rolls: }3, 6, 1, 5, 4, 2, 6, 4, 1\\text{.}\\\\ \\text{Find the relative frequency of goals.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "2/3",
         "6/9"
@@ -1801,7 +1801,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fair coin was tossed 200 times and landed heads 46% of the time. How many fewer heads than expected?",
-      "latex": "\\text{A fair coin was tossed }200\\text{ times and}\\\\ \\text{landed heads }46\\%\\text{ of the time. How many}\\\\ \\text{fewer heads than expected?}",
+      "latex": "\\text{A fair coin was tossed } 200\\text{ times}\\\\ \\text{and landed heads } 46\\%\\text{ of the time.}\\\\ \\text{How many fewer heads than expected?}",
       "options": [
         "4",
         "8",
@@ -1819,7 +1819,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A die is rolled 600 times. A six has relative frequency 0.25. How many more sixes than a fair die would expect?",
-      "latex": "\\text{A die is rolled }600\\text{ times. A six has}\\\\ \\text{relative frequency }0.25\\text{. How many more}\\\\ \\text{sixes than a fair die would expect?}",
+      "latex": "\\text{A die is rolled } 600\\text{ times.}\\\\ \\text{A six has relative frequency } 0.25\\text{.}\\\\ \\text{How many more sixes than a fair die would expect?}",
       "options": [
         "50",
         "100",
@@ -1837,7 +1837,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In theory, P(blue)=1/4. In 80 spins, the relative frequency of blue was 0.05 higher than this. How many blues? Type the number only.",
-      "latex": "\\text{In theory, }P(\\text{blue})=\\frac{1}{4}\\text{. In }80\\text{ spins, the}\\\\ \\text{relative frequency of blue was }0.05\\\\ \\text{higher than this. How many blues? Type}\\\\ \\text{the number only.}",
+      "latex": "\\text{In theory, } P(\\text{blue})=\\frac{1}{4}\\text{.}\\\\ \\text{In } 80\\text{ spins, the relative frequency of blue}\\\\ \\text{was } 0.05\\text{ higher than this. How many blues?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "24"
       ],
@@ -1853,7 +1853,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin simulates 40 births: heads is a girl. There were 23 heads. Compare the boys' relative frequency with 0.5.",
-      "latex": "\\text{A coin simulates }40\\text{ births: heads is a}\\\\ \\text{girl. There were }23\\text{ heads. Compare the}\\\\ \\text{boys' relative frequency with }0.5\\text{.}",
+      "latex": "\\text{A coin simulates } 40\\text{ births: heads}\\\\ \\text{is a girl. There were } 23\\text{ heads.}\\\\ \\text{Compare the boys' relative frequency with } 0.5\\text{.}",
       "options": [
         "0.075\\text{ higher}",
         "0.425\\text{ lower}",
@@ -1871,7 +1871,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Red's relative frequency was 0.3 after 100 spins and 0.35 after 200. How many reds in the last 100?",
-      "latex": "\\text{Red's relative frequency was }0.3\\text{ after}\\\\ 100\\text{ spins and }0.35\\text{ after }200\\text{. How many}\\\\ \\text{reds in the last }100\\text{?}",
+      "latex": "\\text{Red's relative frequency was } 0.3\\\\ \\text{after } 100\\text{ spins and } 0.35\\text{ after } 200\\text{.}\\\\ \\text{How many reds in the last } 100\\text{?}",
       "options": [
         "35",
         "40",
@@ -1889,7 +1889,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pin is dropped: 12 point up in 30 drops, then 25 in 70 drops. Use all the results to estimate point up in 500 drops. Type the number only.",
-      "latex": "\\text{A pin is dropped: }12\\text{ point up in }30\\\\ \\text{drops, then }25\\text{ in }70\\text{ drops. Use all the}\\\\ \\text{results to estimate point up in }500\\\\ \\text{drops. Type the number only.}",
+      "latex": "\\text{A pin is dropped: } 12\\text{ point up in}\\\\ 30\\text{ drops, then } 25\\text{ in } 70\\text{ drops.}\\\\ \\text{Use all the results to estimate point up in } 500\\\\ \\text{drops. Type the number only.}",
       "acceptedAnswers": [
         "185"
       ],
@@ -1905,7 +1905,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kim: blue in 0.3 of 50 spins. Lee: blue in 0.4 of 150 spins. Best combined estimate of P(blue)?",
-      "latex": "\\text{Kim: blue in }0.3\\text{ of }50\\text{ spins. Lee: blue}\\\\ \\text{in }0.4\\text{ of }150\\text{ spins. Best combined}\\\\ \\text{estimate of }P(\\text{blue})\\text{?}",
+      "latex": "\\text{Kim: blue in } 0.3\\text{ of } 50\\text{ spins.}\\\\ \\text{Lee: blue in } 0.4\\text{ of } 150\\text{ spins.}\\\\ \\text{Best combined estimate of } P(\\text{blue})\\text{?}",
       "options": [
         "0.35",
         "0.7",

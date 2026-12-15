@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The three angles inside any triangle add up to how many degrees?",
-      "latex": "\\text{The three angles inside any}\\\\ \\text{triangle add up to how many degrees?}",
+      "latex": "\\text{The three angles inside any triangle add up to}\\\\ \\text{how many degrees?}",
       "options": [
         "360^\\circ",
         "180^\\circ",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle ABC, angle A = 50° and angle B = 70°. Find angle C. Type the number only.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=50^\\circ\\text{ and}\\\\ \\angle B=70^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=50^\\circ\\text{ and}\\\\ \\angle B=70^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60°",
@@ -63,7 +63,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides 5 cm, 5 cm and 5 cm. Name it by its sides.",
-      "latex": "\\text{A triangle has sides }5\\text{ cm, }5\\text{ cm}\\\\ \\text{and }5\\text{ cm. Name it by its sides.}",
+      "latex": "\\text{A triangle has sides } 5\\text{ cm, } 5\\text{ cm and } 5\\text{ cm.}\\\\ \\text{Name it by its sides.}",
       "options": [
         "\\text{scalene}",
         "\\text{right-angled}",
@@ -81,7 +81,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 90°, 35° and 55°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles }90^\\circ\\text{, }35^\\circ\\text{ and}\\\\ 55^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{A triangle has angles } 90^\\circ\\text{, } 35^\\circ\\text{ and } 55^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{right-angled}",
         "\\text{acute}",
@@ -99,7 +99,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle PQR, angle P = 90° and angle Q = 40°. Find angle R. Type the number only.",
-      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=90^\\circ\\text{ and}\\\\ \\angle Q=40^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } PQR\\text{, } \\angle P=90^\\circ\\text{ and}\\\\ \\angle Q=40^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "50",
         "50°",
@@ -117,7 +117,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides 6 cm, 6 cm and 4 cm. Name it by its sides.",
-      "latex": "\\text{A triangle has sides }6\\text{ cm, }6\\text{ cm}\\\\ \\text{and }4\\text{ cm. Name it by its sides.}",
+      "latex": "\\text{A triangle has sides } 6\\text{ cm, } 6\\text{ cm and } 4\\text{ cm.}\\\\ \\text{Name it by its sides.}",
       "options": [
         "\\text{equilateral}",
         "\\text{scalene}",
@@ -135,7 +135,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 60°, 60° and 60°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles }60^\\circ\\text{, }60^\\circ\\text{ and}\\\\ 60^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{A triangle has angles } 60^\\circ\\text{, } 60^\\circ\\text{ and } 60^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{right-angled}",
         "\\text{obtuse}",
@@ -153,7 +153,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle XYZ, angle X = 45° and angle Y = 45°. Find angle Z. Type the number only.",
-      "latex": "\\text{In triangle }XYZ\\text{, }\\angle X=45^\\circ\\text{ and}\\\\ \\angle Y=45^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } XYZ\\text{, } \\angle X=45^\\circ\\text{ and}\\\\ \\angle Y=45^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "90",
         "90°",
@@ -171,7 +171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 110°, 40° and 30°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles }110^\\circ\\text{, }40^\\circ\\\\ \\text{and }30^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{A triangle has angles } 110^\\circ\\text{, } 40^\\circ\\text{ and } 30^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{obtuse}",
         "\\text{acute}",
@@ -189,7 +189,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has sides 7 cm, 9 cm and 12 cm. Name it by its sides.",
-      "latex": "\\text{A triangle has sides }7\\text{ cm, }9\\text{ cm}\\\\ \\text{and }12\\text{ cm. Name it by its sides.}",
+      "latex": "\\text{A triangle has sides } 7\\text{ cm, } 9\\text{ cm and } 12\\text{ cm.}\\\\ \\text{Name it by its sides.}",
       "options": [
         "\\text{isosceles}",
         "\\text{equilateral}",
@@ -207,7 +207,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle DEF, angle D = 100° and angle E = 30°. Find angle F. Type the number only.",
-      "latex": "\\text{In triangle }DEF\\text{, }\\angle D=100^\\circ\\text{ and}\\\\ \\angle E=30^\\circ\\text{. Find }\\angle F\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } DEF\\text{, } \\angle D=100^\\circ\\text{ and}\\\\ \\angle E=30^\\circ\\text{. Find }\\angle F\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "50",
         "50°",
@@ -225,7 +225,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = 65° and angle B = 25°. Find angle C.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=65^\\circ\\text{ and}\\\\ \\angle B=25^\\circ\\text{. Find }\\angle C\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=65^\\circ\\text{ and}\\\\ \\angle B=25^\\circ\\text{. Find }\\angle C\\text{.}",
       "options": [
         "270^\\circ",
         "90^\\circ",
@@ -243,7 +243,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many equal sides does a scalene triangle have?",
-      "latex": "\\text{How many equal sides does a}\\\\ \\text{scalene triangle have?}",
+      "latex": "\\text{How many equal sides does a scalene triangle have?}",
       "options": [
         "0",
         "1",
@@ -261,7 +261,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle KLM, angle K = 35° and angle L = 85°. Find angle M. Type the number only.",
-      "latex": "\\text{In triangle }KLM\\text{, }\\angle K=35^\\circ\\text{ and}\\\\ \\angle L=85^\\circ\\text{. Find }\\angle M\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } KLM\\text{, } \\angle K=35^\\circ\\text{ and}\\\\ \\angle L=85^\\circ\\text{. Find }\\angle M\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60°",
@@ -279,7 +279,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "All three angles in an equilateral triangle are equal. How big is each?",
-      "latex": "\\text{All three angles in an equilateral}\\\\ \\text{triangle are equal. How big is each?}",
+      "latex": "\\text{All three angles in an equilateral triangle are}\\\\ \\text{equal. How big is each?}",
       "options": [
         "180^\\circ",
         "90^\\circ",
@@ -297,7 +297,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 80°, 50° and 50°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles }80^\\circ\\text{, }50^\\circ\\text{ and}\\\\ 50^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{A triangle has angles } 80^\\circ\\text{, } 50^\\circ\\text{ and } 50^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{right-angled}",
         "\\text{acute}",
@@ -315,7 +315,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle MNP, angle M = 120° and angle N = 25°. Find angle P. Type the number only.",
-      "latex": "\\text{In triangle }MNP\\text{, }\\angle M=120^\\circ\\text{ and}\\\\ \\angle N=25^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } MNP\\text{, } \\angle M=120^\\circ\\text{ and}\\\\ \\angle N=25^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "35",
         "35°",
@@ -333,7 +333,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a right-angled triangle, what do the other two angles add up to?",
-      "latex": "\\text{In a right-angled triangle, what do}\\\\ \\text{the other two angles add up to?}",
+      "latex": "\\text{In a right-angled triangle, what do the other two}\\\\ \\text{angles add up to?}",
       "options": [
         "180^\\circ",
         "270^\\circ",
@@ -351,7 +351,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = 48° and angle B = 67°. Find angle C.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=48^\\circ\\text{ and}\\\\ \\angle B=67^\\circ\\text{. Find }\\angle C\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=48^\\circ\\text{ and}\\\\ \\angle B=67^\\circ\\text{. Find }\\angle C\\text{.}",
       "options": [
         "245^\\circ",
         "65^\\circ",
@@ -369,7 +369,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle PQR, angle P = 73° and angle Q = 58°. Find angle R. Type the number only.",
-      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=73^\\circ\\text{ and}\\\\ \\angle Q=58^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } PQR\\text{, } \\angle P=73^\\circ\\text{ and}\\\\ \\angle Q=58^\\circ\\text{. Find }\\angle R\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "49",
         "49°",
@@ -387,7 +387,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, AB = AC and angle A = 90°. Name it by its sides and angles.",
-      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle A=90^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "latex": "\\text{In triangle } ABC\\text{, } AB=AC\\text{ and } \\angle A=90^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
       "options": [
         "\\text{right scalene}",
         "\\text{acute isosceles}",
@@ -405,7 +405,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which three angles could be the angles of a triangle?",
-      "latex": "\\text{Which three angles could be the}\\\\ \\text{angles of a triangle?}",
+      "latex": "\\text{Which three angles could be the angles}\\\\ \\text{of a triangle?}",
       "options": [
         "35^\\circ,\\ 65^\\circ,\\ 80^\\circ",
         "45^\\circ,\\ 55^\\circ,\\ 70^\\circ",
@@ -423,7 +423,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle XYZ, angle X = 26° and angle Y = 94°. Find angle Z. Type the number only.",
-      "latex": "\\text{In triangle }XYZ\\text{, }\\angle X=26^\\circ\\text{ and}\\\\ \\angle Y=94^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } XYZ\\text{, } \\angle X=26^\\circ\\text{ and}\\\\ \\angle Y=94^\\circ\\text{. Find }\\angle Z\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60°",
@@ -441,7 +441,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles of 25° and 35°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles of }25^\\circ\\text{ and }35^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
+      "latex": "\\text{A triangle has angles of } 25^\\circ\\text{ and } 35^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{acute}",
         "\\text{right-angled}",
@@ -459,7 +459,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle B = 90° and angle C = 18°. Find angle A.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle B=90^\\circ\\text{ and}\\\\ \\angle C=18^\\circ\\text{. Find }\\angle A\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle B=90^\\circ\\text{ and}\\\\ \\angle C=18^\\circ\\text{. Find }\\angle A\\text{.}",
       "options": [
         "252^\\circ",
         "108^\\circ",
@@ -477,7 +477,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has angles of 37° and 53°. Find the third angle. Type the number only.",
-      "latex": "\\text{A triangle has angles of }37^\\circ\\text{ and }53^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangle has angles of } 37^\\circ\\text{ and } 53^\\circ\\text{.}\\\\ \\text{Find the third angle. Type the number only.}",
       "acceptedAnswers": [
         "90",
         "90°",
@@ -495,7 +495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which triangle cannot exist? A triangle with ...",
-      "latex": "\\text{Which triangle cannot exist?}\\\\ \\text{A triangle with ...}",
+      "latex": "\\text{Which triangle cannot exist? A triangle with ...}",
       "options": [
         "\\text{two right angles}",
         "\\text{one right angle}",
@@ -513,7 +513,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle DEF, angle D = 62° and angle E = 59°. Name it by its sides and angles.",
-      "latex": "\\text{In triangle }DEF\\text{, }\\angle D=62^\\circ\\text{ and}\\\\ \\angle E=59^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "latex": "\\text{In triangle } DEF\\text{, } \\angle D=62^\\circ\\text{ and } \\angle E=59^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
       "options": [
         "\\text{acute scalene}",
         "\\text{obtuse isosceles}",
@@ -531,7 +531,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle GHI, angle G = 105° and angle H = 48°. Find angle I. Type the number only.",
-      "latex": "\\text{In triangle }GHI\\text{, }\\angle G=105^\\circ\\text{ and}\\\\ \\angle H=48^\\circ\\text{. Find }\\angle I\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } GHI\\text{, } \\angle G=105^\\circ\\text{ and}\\\\ \\angle H=48^\\circ\\text{. Find }\\angle I\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "27",
         "27°",
@@ -549,7 +549,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 30°, 60° and 90°. Name it by its sides.",
-      "latex": "\\text{A triangle has angles }30^\\circ\\text{, }60^\\circ\\text{ and}\\\\ 90^\\circ\\text{. Name it by its sides.}",
+      "latex": "\\text{A triangle has angles } 30^\\circ\\text{, } 60^\\circ\\text{ and } 90^\\circ\\text{.}\\\\ \\text{Name it by its sides.}",
       "options": [
         "\\text{isosceles}",
         "\\text{scalene}",
@@ -567,7 +567,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Tear the three corners off a paper triangle and place them side by side. What do they make?",
-      "latex": "\\text{Tear the three corners off a paper}\\\\ \\text{triangle and place them side by side.}\\\\ \\text{What do they make?}",
+      "latex": "\\text{Tear the three corners off a paper triangle and}\\\\ \\text{place them side by side. What do they make?}",
       "options": [
         "\\text{a straight angle}",
         "\\text{a right angle}",
@@ -585,7 +585,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle ABC, angle A = 44° and angle B = 44°. Find angle C. Type the number only.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=44^\\circ\\text{ and}\\\\ \\angle B=44^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=44^\\circ\\text{ and}\\\\ \\angle B=44^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "92",
         "92°",
@@ -603,7 +603,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle RST, angle R = 128° and angle S = 19°. Find angle T.",
-      "latex": "\\text{In triangle }RST\\text{, }\\angle R=128^\\circ\\text{ and}\\\\ \\angle S=19^\\circ\\text{. Find }\\angle T\\text{.}",
+      "latex": "\\text{In triangle } RST\\text{, } \\angle R=128^\\circ\\text{ and}\\\\ \\angle S=19^\\circ\\text{. Find }\\angle T\\text{.}",
       "options": [
         "213^\\circ",
         "147^\\circ",
@@ -639,7 +639,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Triangle ABC has a right angle at B. Angle A = 27°. Find angle C. Type the number only.",
-      "latex": "\\text{Triangle }ABC\\text{ has a right angle at }B\\text{.}\\\\ \\angle A=27^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Triangle } ABC\\text{ has a right angle at } B\\text{.}\\\\ \\angle A=27^\\circ\\text{. Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "63",
         "63°",
@@ -675,7 +675,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A roof frame is a triangle. The two angles at the gutters are each 35°. Find the angle at the top.",
-      "latex": "\\text{A roof frame is a triangle. The two}\\\\ \\text{angles at the gutters are each }35^\\circ\\text{.}\\\\ \\text{Find the angle at the top.}",
+      "latex": "\\text{A roof frame is a triangle.}\\\\ \\text{The two angles at the gutters are each } 35^\\circ\\text{.}\\\\ \\text{Find the angle at the top.}",
       "options": [
         "290^\\circ",
         "110^\\circ",
@@ -693,7 +693,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A sail is a right-angled triangle. One of its other angles is 38°. Find the third angle. Type the number only.",
-      "latex": "\\text{A sail is a right-angled triangle.}\\\\ \\text{One of its other angles is }38^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A sail is a right-angled triangle.}\\\\ \\text{One of its other angles is } 38^\\circ\\text{.}\\\\ \\text{Find the third angle. Type the number only.}",
       "acceptedAnswers": [
         "52",
         "52°",
@@ -711,7 +711,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ferry route is a triangle. It has 48° at Fremantle and 71° at Rottnest. Find the angle at Hillarys.",
-      "latex": "\\text{A ferry route is a triangle. It has}\\\\ 48^\\circ\\text{ at Fremantle and }71^\\circ\\text{ at Rottnest.}\\\\ \\text{Find the angle at Hillarys.}",
+      "latex": "\\text{A ferry route is a triangle.}\\\\ \\text{It has } 48^\\circ\\text{ at Fremantle and } 71^\\circ\\text{ at Rottnest.}\\\\ \\text{Find the angle at Hillarys.}",
       "options": [
         "241^\\circ",
         "119^\\circ",
@@ -729,7 +729,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles of 40° and 50°. Name it by its angles.",
-      "latex": "\\text{A triangle has angles of }40^\\circ\\text{ and }50^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
+      "latex": "\\text{A triangle has angles of } 40^\\circ\\text{ and } 50^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{right-angled}",
         "\\text{acute}",
@@ -747,7 +747,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two angles of a triangle add up to 132°. Find the third angle. Type the number only.",
-      "latex": "\\text{Two angles of a triangle add up}\\\\ \\text{to }132^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Two angles of a triangle add up to } 132^\\circ\\text{.}\\\\ \\text{Find the third angle. Type the number only.}",
       "acceptedAnswers": [
         "48",
         "48°",
@@ -765,7 +765,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement is true for every triangle?",
-      "latex": "\\text{Which statement is true for}\\\\ \\text{every triangle?}",
+      "latex": "\\text{Which statement is true for every triangle?}",
       "options": [
         "\\text{It always has a right angle}",
         "\\text{It can have two obtuse angles}",
@@ -783,7 +783,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle B = 40° and angle A is 30° bigger than angle B. Find angle C.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle B=40^\\circ\\text{ and }\\angle A\\\\ \\text{is }30^\\circ\\text{ bigger than }\\angle B\\text{. Find }\\angle C\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle B=40^\\circ\\text{ and } \\angle A\\text{ is } 30^\\circ\\\\ \\text{bigger than } \\angle B\\text{. Find } \\angle C\\text{.}",
       "options": [
         "110^\\circ",
         "140^\\circ",
@@ -801,7 +801,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A corner shelf is a right-angled triangle. One other angle is 45°. Find the third angle. Type the number only.",
-      "latex": "\\text{A corner shelf is a right-angled}\\\\ \\text{triangle. One other angle is }45^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A corner shelf is a right-angled triangle.}\\\\ \\text{One other angle is } 45^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "45",
         "45°",
@@ -819,7 +819,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The largest angle in a triangle is 89°. Name it by its angles.",
-      "latex": "\\text{The largest angle in a triangle is}\\\\ 89^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{The largest angle in a triangle is } 89^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{acute}",
         "\\text{right-angled}",
@@ -837,7 +837,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = 90°. Which could be the size of angle B?",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=90^\\circ\\text{.}\\\\ \\text{Which could be the size of }\\angle B\\text{?}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=90^\\circ\\text{.}\\\\ \\text{Which could be the size of } \\angle B\\text{?}",
       "options": [
         "90^\\circ",
         "95^\\circ",
@@ -855,7 +855,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has angles 58°, 64° and x°. Find x. Type the number only.",
-      "latex": "\\text{A triangle has angles }58^\\circ\\text{, }64^\\circ\\text{ and }x^\\circ\\text{.}\\\\ \\text{Find }x\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangle has angles } 58^\\circ\\text{, } 64^\\circ\\text{ and } x^\\circ\\text{.}\\\\ \\text{Find }x\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "58",
         "58°",
@@ -873,7 +873,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Angle A = 50° and angle B = 60°, so angle C = 70°. Which reason explains this?",
-      "latex": "\\angle A=50^\\circ\\text{ and }\\angle B=60^\\circ\\text{, so }\\angle C=70^\\circ\\text{.}\\\\ \\text{Which reason explains this?}",
+      "latex": "\\angle A=50^\\circ\\text{ and } \\angle B=60^\\circ\\text{, so } \\angle C=70^\\circ\\text{.}\\\\ \\text{Which reason explains this?}",
       "options": [
         "\\text{Angles at a point}",
         "\\text{Angle sum of a triangle}",
@@ -891,7 +891,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ramp, the ground and an upright wall make a right-angled triangle. The ramp meets the ground at 12°. Find the angle between the ramp and the wall.",
-      "latex": "\\text{A ramp, the ground and an upright}\\\\ \\text{wall make a right-angled triangle. The}\\\\ \\text{ramp meets the ground at }12^\\circ\\text{. Find the}\\\\ \\text{angle between the ramp and the wall.}",
+      "latex": "\\text{A ramp, the ground and an upright}\\\\ \\text{wall make a right-angled triangle.}\\\\ \\text{The ramp meets the ground at } 12^\\circ\\text{.}\\\\ \\text{Find the angle between the ramp and the wall.}",
       "options": [
         "78^\\circ",
         "168^\\circ",
@@ -909,7 +909,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two angles of a triangle are 47° and 89°. Find the third angle. Type the number only.",
-      "latex": "\\text{Two angles of a triangle are }47^\\circ\\\\ \\text{and }89^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Two angles of a triangle are } 47^\\circ\\text{ and } 89^\\circ\\text{.}\\\\ \\text{Find the third angle. Type the number only.}",
       "acceptedAnswers": [
         "44",
         "44°",
@@ -927,7 +927,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which angles make an obtuse triangle?",
-      "latex": "\\text{Which angles make an obtuse}\\\\ \\text{triangle?}",
+      "latex": "\\text{Which angles make an obtuse triangle?}",
       "options": [
         "80^\\circ,\\ 60^\\circ,\\ 40^\\circ",
         "90^\\circ,\\ 50^\\circ,\\ 40^\\circ",
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ava says a triangle has angles 70°, 60° and 60°. Why is she wrong?",
-      "latex": "\\text{Ava says a triangle has angles }70^\\circ\\text{,}\\\\ 60^\\circ\\text{ and }60^\\circ\\text{. Why is she wrong?}",
+      "latex": "\\text{Ava says a triangle has angles } 70^\\circ\\text{, } 60^\\circ\\text{ and } 60^\\circ\\text{.}\\\\ \\text{Why is she wrong?}",
       "options": [
         "\\text{Two angles can't be equal}",
         "\\text{They add to }190^\\circ",
@@ -963,7 +963,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle-shaped garden bed in Kings Park has angles of 72° and 39°. Find the third angle. Type the number only.",
-      "latex": "\\text{A triangle-shaped garden bed in}\\\\ \\text{Kings Park has angles of }72^\\circ\\text{ and }39^\\circ\\text{.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A triangle-shaped garden bed in Kings Park has}\\\\ \\text{angles of } 72^\\circ\\text{ and } 39^\\circ\\text{. Find the third angle.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "69",
         "69°",
@@ -981,7 +981,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles of 20° and 70°. Name it by its sides and angles.",
-      "latex": "\\text{A triangle has angles of }20^\\circ\\text{ and }70^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
+      "latex": "\\text{A triangle has angles of } 20^\\circ\\text{ and } 70^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
       "options": [
         "\\text{right isosceles}",
         "\\text{acute scalene}",
@@ -999,7 +999,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, AB = AC and angle A = 40°. Find angle B.",
-      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle A=40^\\circ\\text{. Find }\\angle B\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } AB=AC\\text{ and}\\\\ \\angle A=40^\\circ\\text{. Find }\\angle B\\text{.}",
       "options": [
         "140^\\circ",
         "70^\\circ",
@@ -1017,7 +1017,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An isosceles triangle has two base angles of 65° each. Find the third angle. Type the number only.",
-      "latex": "\\text{An isosceles triangle has two}\\\\ \\text{base angles of }65^\\circ\\text{ each.}\\\\ \\text{Find the third angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{An isosceles triangle has two base angles of } 65^\\circ\\\\ \\text{each. Find the third angle. Type the number only.}",
       "acceptedAnswers": [
         "50",
         "50°",
@@ -1035,7 +1035,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 50° and angle B = 60°. Find the exterior angle ACD.",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=50^\\circ\\text{ and }\\angle B=60^\\circ\\text{.}\\\\ \\text{Find the exterior angle }\\angle ACD\\text{.}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line. In triangle } ABC\\text{,}\\\\ \\angle A=50^\\circ\\text{ and }\\angle B=60^\\circ\\text{.}\\\\ \\text{Find the exterior angle } \\angle ACD\\text{.}",
       "options": [
         "70^\\circ",
         "250^\\circ",
@@ -1053,7 +1053,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find the size of an exterior angle of an equilateral triangle.",
-      "latex": "\\text{Find the size of an exterior angle}\\\\ \\text{of an equilateral triangle.}",
+      "latex": "\\text{Find the size of an exterior angle of an}\\\\ \\text{equilateral triangle.}",
       "options": [
         "120^\\circ",
         "60^\\circ",
@@ -1071,7 +1071,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle PQR, PQ = PR and angle Q = 52°. Find angle P. Type the number only.",
-      "latex": "\\text{In triangle }PQR\\text{, }PQ=PR\\text{ and}\\\\ \\angle Q=52^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } PQR\\text{, } PQ=PR\\text{ and}\\\\ \\angle Q=52^\\circ\\text{. Find }\\angle P\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "76",
         "76°",
@@ -1089,7 +1089,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An exterior angle of a triangle is 130°. One opposite interior angle is 50°. Find the other one.",
-      "latex": "\\text{An exterior angle of a triangle is}\\\\ 130^\\circ\\text{. One opposite interior angle}\\\\ \\text{is }50^\\circ\\text{. Find the other one.}",
+      "latex": "\\text{An exterior angle of a triangle is } 130^\\circ\\text{.}\\\\ \\text{One opposite interior angle is } 50^\\circ\\text{.}\\\\ \\text{Find the other one.}",
       "options": [
         "180^\\circ",
         "50^\\circ",
@@ -1107,7 +1107,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B, C, D lie on a line. Which reason gives angle ACD = angle A + angle B?",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=\\angle A+\\angle B\\text{?}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=\\angle A+\\angle B\\text{?}",
       "options": [
         "\\text{Angles at a point}",
         "\\text{Equal sides, equal angles}",
@@ -1125,7 +1125,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle ABC, angle A = 38° and angle B = 67°. Side BC is extended to D. Find angle ACD. Type the number only.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=38^\\circ\\text{ and}\\\\ \\angle B=67^\\circ\\text{. Side }BC\\text{ is extended to }D\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=38^\\circ\\text{ and } \\angle B=67^\\circ\\text{.}\\\\ \\text{Side } BC\\text{ is extended to } D\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "105",
         "105°",
@@ -1143,7 +1143,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle C = 90° and AC = BC. Find angle A.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle C=90^\\circ\\text{ and}\\\\ AC=BC\\text{. Find }\\angle A\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle C=90^\\circ\\text{ and}\\\\ AC=BC\\text{. Find }\\angle A\\text{.}",
       "options": [
         "45^\\circ",
         "90^\\circ",
@@ -1161,7 +1161,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The exterior angle at C of triangle ABC is 70°. Name it by its angles.",
-      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }70^\\circ\\text{. Name it by its angles.}",
+      "latex": "\\text{The exterior angle at } C\\text{ of triangle } ABC\\text{ is } 70^\\circ\\text{.}\\\\ \\text{Name it by its angles.}",
       "options": [
         "\\text{acute}",
         "\\text{right-angled}",
@@ -1179,7 +1179,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The exterior angle at C of triangle ABC is 125°. Find the interior angle C. Type the number only.",
-      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }125^\\circ\\text{. Find the interior }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The exterior angle at } C\\text{ of triangle } ABC\\text{ is } 125^\\circ\\text{.}\\\\ \\text{Find the interior } \\angle C\\text{. Type the number only.}",
       "acceptedAnswers": [
         "55",
         "55°",
@@ -1197,7 +1197,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An isosceles triangle has an angle of 100°. What size is each other angle?",
-      "latex": "\\text{An isosceles triangle has an angle of}\\\\ 100^\\circ\\text{. What size is each other angle?}",
+      "latex": "\\text{An isosceles triangle has an angle of } 100^\\circ\\text{.}\\\\ \\text{What size is each other angle?}",
       "options": [
         "100^\\circ",
         "40^\\circ",
@@ -1215,7 +1215,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, AB = AC, so angle B = angle C. Which reason explains this?",
-      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{, so }\\angle B=\\angle C\\text{.}\\\\ \\text{Which reason explains this?}",
+      "latex": "\\text{In triangle } ABC\\text{, } AB=AC\\text{, so } \\angle B=\\angle C\\text{.}\\\\ \\text{Which reason explains this?}",
       "options": [
         "\\text{Base angles of isosceles}",
         "\\text{Angle sum of a triangle}",
@@ -1233,7 +1233,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle XYZ, XY = XZ and angle X = 36°. Find angle Y. Type the number only.",
-      "latex": "\\text{In triangle }XYZ\\text{, }XY=XZ\\text{ and}\\\\ \\angle X=36^\\circ\\text{. Find }\\angle Y\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } XYZ\\text{, } XY=XZ\\text{ and}\\\\ \\angle X=36^\\circ\\text{. Find }\\angle Y\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "72",
         "72°",
@@ -1251,7 +1251,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = angle B. The exterior angle at C is 140°. Find angle A.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=\\angle B\\text{. The exterior}\\\\ \\text{angle at }C\\text{ is }140^\\circ\\text{. Find }\\angle A\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=\\angle B\\text{.}\\\\ \\text{The exterior angle at } C\\text{ is } 140^\\circ\\text{. Find } \\angle A\\text{.}",
       "options": [
         "40^\\circ",
         "140^\\circ",
@@ -1269,7 +1269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has angles 40°, 70° and 70°. Name it by its sides.",
-      "latex": "\\text{A triangle has angles }40^\\circ\\text{, }70^\\circ\\text{ and}\\\\ 70^\\circ\\text{. Name it by its sides.}",
+      "latex": "\\text{A triangle has angles } 40^\\circ\\text{, } 70^\\circ\\text{ and } 70^\\circ\\text{.}\\\\ \\text{Name it by its sides.}",
       "options": [
         "\\text{equilateral}",
         "\\text{isosceles}",
@@ -1287,7 +1287,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle ABC, the exterior angle at B is 115° and angle A = 60°. Find angle C. Type the number only.",
-      "latex": "\\text{In triangle }ABC\\text{, the exterior angle}\\\\ \\text{at }B\\text{ is }115^\\circ\\text{ and }\\angle A=60^\\circ\\text{.}\\\\ \\text{Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } ABC\\text{, the exterior angle at } B\\text{ is } 115^\\circ\\\\ \\text{and } \\angle A=60^\\circ\\text{.}\\\\ \\text{Find }\\angle C\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "55",
         "55°",
@@ -1323,7 +1323,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The angles of a triangle are x°, 2x° and 3x°. Find the largest angle.",
-      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }2x^\\circ\\\\ \\text{and }3x^\\circ\\text{. Find the largest angle.}",
+      "latex": "\\text{The angles of a triangle are } x^\\circ\\text{, } 2x^\\circ\\text{ and } 3x^\\circ\\text{.}\\\\ \\text{Find the largest angle.}",
       "options": [
         "30^\\circ",
         "90^\\circ",
@@ -1341,7 +1341,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle PQR, PQ = PR and angle P = 48°. Find angle Q. Type the number only.",
-      "latex": "\\text{In triangle }PQR\\text{, }PQ=PR\\text{ and}\\\\ \\angle P=48^\\circ\\text{. Find }\\angle Q\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } PQR\\text{, } PQ=PR\\text{ and}\\\\ \\angle P=48^\\circ\\text{. Find }\\angle Q\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "66",
         "66°",
@@ -1359,7 +1359,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 45° and angle ACD = 120°. Find angle B.",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=45^\\circ\\text{ and }\\angle ACD=120^\\circ\\text{.}\\\\ \\text{Find }\\angle B\\text{.}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line. In triangle } ABC\\text{,}\\\\ \\angle A=45^\\circ\\text{ and }\\angle ACD=120^\\circ\\text{.}\\\\ \\text{Find }\\angle B\\text{.}",
       "options": [
         "165^\\circ",
         "60^\\circ",
@@ -1377,7 +1377,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle C = 90° and angle A is twice angle B. Find angle B.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle C=90^\\circ\\text{ and}\\\\ \\angle A\\text{ is twice }\\angle B\\text{. Find }\\angle B\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle C=90^\\circ\\text{ and } \\angle A\\text{ is}\\\\ \\text{twice } \\angle B\\text{. Find } \\angle B\\text{.}",
       "options": [
         "30^\\circ",
         "60^\\circ",
@@ -1395,7 +1395,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are 2x°, 3x° and 4x°. Find x. Type the number only.",
-      "latex": "\\text{The angles of a triangle are }2x^\\circ\\text{,}\\\\ 3x^\\circ\\text{ and }4x^\\circ\\text{. Find }x\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The angles of a triangle are } 2x^\\circ\\text{, } 3x^\\circ\\text{ and } 4x^\\circ\\text{.}\\\\ \\text{Find } x\\text{. Type the number only.}",
       "acceptedAnswers": [
         "20",
         "20°",
@@ -1413,7 +1413,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, AB = AC and angle A = 50°. BC is extended to D. Find angle ACD.",
-      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and }\\angle A=50^\\circ\\text{.}\\\\ BC\\text{ is extended to }D\\text{. Find }\\angle ACD\\text{.}",
+      "latex": "\\text{In triangle } ABC\\text{, } AB=AC\\text{ and } \\angle A=50^\\circ\\text{.}\\\\ BC\\text{ is extended to } D\\text{. Find } \\angle ACD\\text{.}",
       "options": [
         "65^\\circ",
         "130^\\circ",
@@ -1431,7 +1431,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B, C, D lie on a line. Which reason gives angle ACD = 180° − angle ACB?",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=180^\\circ-\\angle ACB\\text{?}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line. Which reason}\\\\ \\text{gives }\\angle ACD=180^\\circ-\\angle ACB\\text{?}",
       "options": [
         "\\text{Angle sum of a triangle}",
         "\\text{Exterior angle of a triangle}",
@@ -1449,7 +1449,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An isosceles triangle has a top angle of 30°. A base side is extended. Find the exterior angle at that base. Type the number only.",
-      "latex": "\\text{An isosceles triangle has a top angle}\\\\ \\text{of }30^\\circ\\text{. A base side is extended.}\\\\ \\text{Find the exterior angle at that base.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{An isosceles triangle has a top angle}\\\\ \\text{of } 30^\\circ\\text{. A base side is extended.}\\\\ \\text{Find the exterior angle at that base.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "105",
         "105°",
@@ -1467,7 +1467,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "C is on line BD and angle ACB = 70°. In triangle ACD, angle D = 35°. Find angle CAD.",
-      "latex": "C\\text{ is on line }BD\\text{ and }\\angle ACB=70^\\circ\\text{.}\\\\ \\text{In triangle }ACD\\text{, }\\angle D=35^\\circ\\text{.}\\\\ \\text{Find }\\angle CAD\\text{.}",
+      "latex": "C\\text{ is on line } BD\\text{ and } \\angle ACB=70^\\circ\\text{.}\\\\ \\text{In triangle } ACD\\text{, } \\angle D=35^\\circ\\text{.}\\\\ \\text{Find }\\angle CAD\\text{.}",
       "options": [
         "35^\\circ",
         "75^\\circ",
@@ -1485,7 +1485,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, AB = AC and angle B = 30°. Name it by its sides and angles.",
-      "latex": "\\text{In triangle }ABC\\text{, }AB=AC\\text{ and}\\\\ \\angle B=30^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "latex": "\\text{In triangle } ABC\\text{, } AB=AC\\text{ and } \\angle B=30^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
       "options": [
         "\\text{acute isosceles}",
         "\\text{right isosceles}",
@@ -1503,7 +1503,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 64° and angle B = 57°. Find angle ACD. Type the number only.",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=64^\\circ\\text{ and }\\angle B=57^\\circ\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line. In triangle } ABC\\text{,}\\\\ \\angle A=64^\\circ\\text{ and }\\angle B=57^\\circ\\text{.}\\\\ \\text{Find }\\angle ACD\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "121",
         "121°",
@@ -1521,7 +1521,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three identical isosceles triangles meet at point O and fill the full turn. Their top angles are at O. Find a base angle.",
-      "latex": "\\text{Three identical isosceles triangles}\\\\ \\text{meet at point }O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at }O\\text{.}\\\\ \\text{Find a base angle.}",
+      "latex": "\\text{Three identical isosceles triangles}\\\\ \\text{meet at point } O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at } O\\text{. Find a base angle.}",
       "options": [
         "60^\\circ",
         "30^\\circ",
@@ -1539,7 +1539,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle ABC, angle A = 70° and the exterior angle at C is 130°. Name the triangle by its sides.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=70^\\circ\\text{ and the}\\\\ \\text{exterior angle at }C\\text{ is }130^\\circ\\text{.}\\\\ \\text{Name the triangle by its sides.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=70^\\circ\\text{ and}\\\\ \\text{the exterior angle at } C\\text{ is } 130^\\circ\\text{.}\\\\ \\text{Name the triangle by its sides.}",
       "options": [
         "\\text{scalene}",
         "\\text{isosceles}",
@@ -1557,7 +1557,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are x°, 4x° and 5x°. Find the largest angle. Type the number only.",
-      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }4x^\\circ\\\\ \\text{and }5x^\\circ\\text{. Find the largest angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The angles of a triangle are } x^\\circ\\text{, } 4x^\\circ\\text{ and } 5x^\\circ\\text{.}\\\\ \\text{Find the largest angle. Type the number only.}",
       "acceptedAnswers": [
         "90",
         "90°",
@@ -1575,7 +1575,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A, B, C lie on a line in that order. In triangle BCD, BD = CD and angle ABD = 115°. Find angle BDC.",
-      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line in that order. In}\\\\ \\text{triangle }BCD\\text{, }BD=CD\\text{ and }\\angle ABD=115^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
+      "latex": "A\\text{, } B\\text{, } C\\text{ lie on a line in that order.}\\\\ \\text{In triangle } BCD\\text{, } BD=CD\\text{ and } \\angle ABD=115^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
       "options": [
         "65^\\circ",
         "130^\\circ",
@@ -1593,7 +1593,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In triangle PQR, angle P = angle Q and angle R is twice angle P. Find angle R.",
-      "latex": "\\text{In triangle }PQR\\text{, }\\angle P=\\angle Q\\text{ and }\\angle R\\\\ \\text{is twice }\\angle P\\text{. Find }\\angle R\\text{.}",
+      "latex": "\\text{In triangle } PQR\\text{, } \\angle P=\\angle Q\\text{ and } \\angle R\\text{ is}\\\\ \\text{twice } \\angle P\\text{. Find } \\angle R\\text{.}",
       "options": [
         "45^\\circ",
         "90^\\circ",
@@ -1611,7 +1611,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In triangle ABC, angle A = angle B. The exterior angle at C is 150°. Find angle A. Type the number only.",
-      "latex": "\\text{In triangle }ABC\\text{, }\\angle A=\\angle B\\text{. The exterior}\\\\ \\text{angle at }C\\text{ is }150^\\circ\\text{. Find }\\angle A\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{In triangle } ABC\\text{, } \\angle A=\\angle B\\text{.}\\\\ \\text{The exterior angle at } C\\text{ is } 150^\\circ\\text{. Find } \\angle A\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "75",
         "75°",
@@ -1629,7 +1629,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B, C, D lie on a line. In triangle ABC, angle A = 40° and angle B = 75°. Which working gives angle ACD?",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. In triangle }ABC\\text{,}\\\\ \\angle A=40^\\circ\\text{ and }\\angle B=75^\\circ\\text{. Which}\\\\ \\text{working gives }\\angle ACD\\text{?}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line.}\\\\ \\text{In triangle } ABC\\text{, } \\angle A=40^\\circ\\text{ and } \\angle B=75^\\circ\\text{.}\\\\ \\text{Which working gives } \\angle ACD\\text{?}",
       "options": [
         "180^\\circ-40^\\circ-75^\\circ",
         "360^\\circ-40^\\circ-75^\\circ",
@@ -1647,7 +1647,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An isosceles triangle has an angle of 50°. What could the other two be?",
-      "latex": "\\text{An isosceles triangle has an angle}\\\\ \\text{of }50^\\circ\\text{. What could the other two be?}",
+      "latex": "\\text{An isosceles triangle has an angle of } 50^\\circ\\text{.}\\\\ \\text{What could the other two be?}",
       "options": [
         "65^\\circ,65^\\circ\\text{ only}",
         "65^\\circ,65^\\circ\\text{ or }50^\\circ,80^\\circ",
@@ -1665,7 +1665,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A roof truss is an isosceles triangle with a top angle of 124°. Find the angle at each end of the base. Type the number only.",
-      "latex": "\\text{A roof truss is an isosceles triangle}\\\\ \\text{with a top angle of }124^\\circ\\text{. Find the}\\\\ \\text{angle at each end of the base.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A roof truss is an isosceles}\\\\ \\text{triangle with a top angle of } 124^\\circ\\text{.}\\\\ \\text{Find the angle at each end of the base.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "28",
         "28°",
@@ -1683,7 +1683,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A, B, C lie on a line. Angle ABD = 3 × angle DBC. In triangle BCD, angle C = 60°. Find angle BDC.",
-      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line. }\\angle ABD=3\\times\\angle DBC\\text{.}\\\\ \\text{In triangle }BCD\\text{, }\\angle C=60^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
+      "latex": "A\\text{, } B\\text{, } C\\text{ lie on a line. } \\angle ABD=3\\times\\angle DBC\\text{.}\\\\ \\text{In triangle } BCD\\text{, } \\angle C=60^\\circ\\text{.}\\\\ \\text{Find }\\angle BDC\\text{.}",
       "options": [
         "45^\\circ",
         "120^\\circ",
@@ -1701,7 +1701,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five identical isosceles triangles meet at point O and fill the full turn. Their top angles are at O. Find a base angle.",
-      "latex": "\\text{Five identical isosceles triangles}\\\\ \\text{meet at point }O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at }O\\text{.}\\\\ \\text{Find a base angle.}",
+      "latex": "\\text{Five identical isosceles triangles}\\\\ \\text{meet at point } O\\text{ and fill the full turn.}\\\\ \\text{Their top angles are at } O\\text{. Find a base angle.}",
       "options": [
         "54^\\circ",
         "72^\\circ",
@@ -1719,7 +1719,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are x°, 2x° and 6x°. Find the largest angle. Type the number only.",
-      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }2x^\\circ\\\\ \\text{and }6x^\\circ\\text{. Find the largest angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The angles of a triangle are } x^\\circ\\text{, } 2x^\\circ\\text{ and } 6x^\\circ\\text{.}\\\\ \\text{Find the largest angle. Type the number only.}",
       "acceptedAnswers": [
         "120",
         "120°",
@@ -1737,7 +1737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kim shows the exterior angle at C equals angle A + angle B. Which two facts does she need?",
-      "latex": "\\text{Kim shows the exterior angle at }C\\\\ \\text{equals }\\angle A+\\angle B\\text{. Which two facts}\\\\ \\text{does she need?}",
+      "latex": "\\text{Kim shows the exterior angle at } C\\text{ equals } \\angle A+\\angle\\\\ B\\text{. Which two facts does she need?}",
       "options": [
         "\\text{Angles at a point only}",
         "\\text{Base angles of isosceles}",
@@ -1755,7 +1755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The exterior angle at the top of an isosceles triangle is 100°. Find each base angle.",
-      "latex": "\\text{The exterior angle at the top of an}\\\\ \\text{isosceles triangle is }100^\\circ\\text{.}\\\\ \\text{Find each base angle.}",
+      "latex": "\\text{The exterior angle at the top of an isosceles}\\\\ \\text{triangle is } 100^\\circ\\text{. Find each base angle.}",
       "options": [
         "80^\\circ",
         "100^\\circ",
@@ -1773,7 +1773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "B, C, D lie on a line. Triangle ABC has AB = AC and angle ACD = 116°. Find angle BAC. Type the number only.",
-      "latex": "B\\text{, }C\\text{, }D\\text{ lie on a line. Triangle }ABC\\\\ \\text{has }AB=AC\\text{ and }\\angle ACD=116^\\circ\\text{.}\\\\ \\text{Find }\\angle BAC\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "B\\text{, } C\\text{, } D\\text{ lie on a line.}\\\\ \\text{Triangle } ABC\\text{ has } AB=AC\\text{ and } \\angle ACD=116^\\circ\\text{.}\\\\ \\text{Find }\\angle BAC\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "52",
         "52°",
@@ -1809,7 +1809,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The angles of a triangle are x°, x° and 2x°. Name it by its sides and angles.",
-      "latex": "\\text{The angles of a triangle are }x^\\circ\\text{, }x^\\circ\\\\ \\text{and }2x^\\circ\\text{. Name it by its sides}\\\\ \\text{and angles.}",
+      "latex": "\\text{The angles of a triangle are } x^\\circ\\text{, } x^\\circ\\text{ and } 2x^\\circ\\text{.}\\\\ \\text{Name it by its sides and angles.}",
       "options": [
         "\\text{acute isosceles}",
         "\\text{obtuse isosceles}",
@@ -1827,7 +1827,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A bunting flag is an isosceles triangle. Each base angle is 4 times the top angle. Find the top angle. Type the number only.",
-      "latex": "\\text{A bunting flag is an isosceles triangle.}\\\\ \\text{Each base angle is }4\\text{ times the top}\\\\ \\text{angle. Find the top angle.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A bunting flag is an isosceles triangle.}\\\\ \\text{Each base angle is } 4\\text{ times the top angle.}\\\\ \\text{Find the top angle. Type the number only.}",
       "acceptedAnswers": [
         "20",
         "20°",
@@ -1845,7 +1845,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At point O, angle AOB = 150°, angle BOC = 130° and angle COA fill the full turn. In triangle AOC, OA = OC. Find angle OAC.",
-      "latex": "\\text{At point }O\\text{, }\\angle AOB=150^\\circ\\text{, }\\angle BOC=130^\\circ\\\\ \\text{and }\\angle COA\\text{ fill the full turn. In}\\\\ \\text{triangle }AOC\\text{, }OA=OC\\text{. Find }\\angle OAC\\text{.}",
+      "latex": "\\text{At point } O\\text{, } \\angle AOB=150^\\circ\\text{, } \\angle\\\\ BOC=130^\\circ\\text{ and } \\angle COA\\text{ fill the full turn.}\\\\ \\text{In triangle } AOC\\text{, } OA=OC\\text{. Find } \\angle OAC\\text{.}",
       "options": [
         "80^\\circ",
         "50^\\circ",
@@ -1863,7 +1863,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement about the exterior angles of a triangle is false?",
-      "latex": "\\text{Which statement about the exterior}\\\\ \\text{angles of a triangle is false?}",
+      "latex": "\\text{Which statement about the exterior angles of a}\\\\ \\text{triangle is false?}",
       "options": [
         "\\text{Every one is obtuse}",
         "\\text{At most one is acute}",
@@ -1881,7 +1881,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The exterior angle at C of triangle ABC is 132°, and angle A = 2 × angle B. Find angle B. Type the number only.",
-      "latex": "\\text{The exterior angle at }C\\text{ of triangle}\\\\ ABC\\text{ is }132^\\circ\\text{, and }\\angle A=2\\times\\angle B\\text{.}\\\\ \\text{Find }\\angle B\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The exterior angle at } C\\text{ of triangle } ABC\\text{ is } 132^\\circ\\text{,}\\\\ \\text{and } \\angle A=2\\times\\angle B\\text{.}\\\\ \\text{Find }\\angle B\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "44",
         "44°",
@@ -1899,7 +1899,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A footpath A-frame sign is an isosceles triangle. Its legs meet at 38° at the top. Find the angle each leg makes with the ground.",
-      "latex": "\\text{A footpath A-frame sign is an isosceles}\\\\ \\text{triangle. Its legs meet at }38^\\circ\\text{ at the}\\\\ \\text{top. Find the angle each leg makes}\\\\ \\text{with the ground.}",
+      "latex": "\\text{A footpath A-frame sign is an isosceles}\\\\ \\text{triangle. Its legs meet at } 38^\\circ\\text{ at the top.}\\\\ \\text{Find the angle each leg makes with the ground.}",
       "options": [
         "142^\\circ",
         "38^\\circ",
@@ -1917,7 +1917,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo says: AB = AC and angle B = 40°, so angle A = 40°. Which fact did Jo miss?",
-      "latex": "\\text{Jo says: }AB=AC\\text{ and }\\angle B=40^\\circ\\text{,}\\\\ \\text{so }\\angle A=40^\\circ\\text{. Which fact did Jo miss?}",
+      "latex": "\\text{Jo says: } AB=AC\\text{ and } \\angle B=40^\\circ\\text{, so } \\angle\\\\ A=40^\\circ\\text{. Which fact did Jo miss?}",
       "options": [
         "\\angle A\\text{ and }\\angle B\\text{ are equal}",
         "\\angle B\\text{ and }\\angle C\\text{ are equal}",
@@ -1935,7 +1935,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A, B, C lie on a line in that order. Angle ABD = 140°. In triangle BCD, angle BCD = angle BDC. Find angle BDC. Type the number only.",
-      "latex": "A\\text{, }B\\text{, }C\\text{ lie on a line in that order.}\\\\ \\angle ABD=140^\\circ\\text{. In triangle }BCD\\text{,}\\\\ \\angle BCD=\\angle BDC\\text{. Find }\\angle BDC\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "A\\text{, } B\\text{, } C\\text{ lie on a line in that order. } \\angle ABD=140^\\circ\\text{.}\\\\ \\text{In triangle } BCD\\text{, } \\angle BCD=\\angle BDC\\text{. Find }\\angle BDC\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "70",
         "70°",
@@ -1953,7 +1953,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Can an isosceles triangle have an exterior angle of 60°?",
-      "latex": "\\text{Can an isosceles triangle have an}\\\\ \\text{exterior angle of }60^\\circ\\text{?}",
+      "latex": "\\text{Can an isosceles triangle have an exterior}\\\\ \\text{angle of } 60^\\circ\\text{?}",
       "options": [
         "\\text{No: exteriors are obtuse}",
         "\\text{Yes: }60^\\circ,60^\\circ,60^\\circ",

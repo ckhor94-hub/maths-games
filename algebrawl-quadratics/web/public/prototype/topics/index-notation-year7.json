@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 5³, which number is the base?",
-      "latex": "\\text{In }5^{3}\\text{, which number is the base?}",
+      "latex": "\\text{In } 5^{3}\\text{, which number is the base?}",
       "options": [
         "3",
         "125",
@@ -45,7 +45,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 7⁴, which number is the index?",
-      "latex": "\\text{In }7^{4}\\text{, which number is the index?}",
+      "latex": "\\text{In } 7^{4}\\text{, which number is the index?}",
       "options": [
         "4",
         "7",
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 6 × 6 × 6 × 6 in index form.",
-      "latex": "\\text{Write }6\\times 6\\times 6\\times 6\\text{ in index form.}",
+      "latex": "\\text{Write } 6\\times 6\\times 6\\times 6\\text{ in index form.}",
       "options": [
         "4^{6}",
         "6\\times 4",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is 4³ written as repeated multiplication?",
-      "latex": "\\text{Which is }4^{3}\\text{ written as}\\\\ \\text{repeated multiplication?}",
+      "latex": "\\text{Which is } 4^{3}\\text{ written as repeated multiplication?}",
       "options": [
         "4\\times 3",
         "4\\times 4\\times 4",
@@ -167,7 +167,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "2 × 2 × 2 × 2 × 2 = 2 to the power n. What is n? Type the index.",
-      "latex": "2\\times 2\\times 2\\times 2\\times 2=2^{n}\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "2\\times 2\\times 2\\times 2\\times 2=2^{n}\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -201,7 +201,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 10⁶ as an ordinary number.",
-      "latex": "\\text{Write }10^{6}\\text{ as an ordinary number.}",
+      "latex": "\\text{Write } 10^{6}\\text{ as an ordinary number.}",
       "options": [
         "100\\,000",
         "60",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is three to the power of four?",
-      "latex": "\\text{Which is }\\textit{three to the power of four}\\text{?}",
+      "latex": "\\text{Which is } \\textit{three to the power of four}\\text{?}",
       "options": [
         "4^{3}",
         "3\\times 4",
@@ -305,7 +305,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How do you say 10⁴ as a number?",
-      "latex": "\\text{How do you say }10^{4}\\text{ as a number?}",
+      "latex": "\\text{How do you say } 10^{4}\\text{ as a number?}",
       "options": [
         "\\text{ten thousand}",
         "\\text{one thousand}",
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 10⁵ as an ordinary number.",
-      "latex": "\\text{Write }10^{5}\\text{ as an ordinary number.}",
+      "latex": "\\text{Write } 10^{5}\\text{ as an ordinary number.}",
       "options": [
         "100\\,000",
         "10\\,000",
@@ -409,7 +409,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which power of 10 is equal to 10 000?",
-      "latex": "\\text{Which power of 10 is equal to }10\\,000\\text{?}",
+      "latex": "\\text{Which power of 10 is equal to } 10\\,000\\text{?}",
       "options": [
         "10^{5}",
         "4^{10}",
@@ -479,7 +479,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "10 to the power n = 1 000 000. What is n? Type the index.",
-      "latex": "10^{n}=1\\,000\\,000\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "10^{n}=1\\,000\\,000\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -617,7 +617,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5 × 5 × 5 × 5.",
-      "latex": "\\text{Work out }5\\times 5\\times 5\\times 5\\text{.}",
+      "latex": "\\text{Work out } 5\\times 5\\times 5\\times 5\\text{.}",
       "options": [
         "20",
         "125",
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In round 1, a student tells 2 friends. Each round, every new listener tells 2 more. How many hear in round 5?",
-      "latex": "\\text{In round 1, a student tells 2 friends.}\\\\ \\text{Each round, every new listener tells}\\\\ \\text{2 more. How many hear in round 5?}",
+      "latex": "\\text{In round 1, a student tells 2 friends.}\\\\ \\text{Each round, every new listener tells 2 more.}\\\\ \\text{How many hear in round 5?}",
       "options": [
         "10",
         "25",
@@ -669,7 +669,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A big cube is 4 small cubes long, 4 wide and 4 high. Which gives the number of small cubes?",
-      "latex": "\\text{A big cube is 4 small cubes long, 4 wide}\\\\ \\text{and 4 high. Which gives the number}\\\\ \\text{of small cubes?}",
+      "latex": "\\text{A big cube is 4 small cubes long, 4 wide and 4}\\\\ \\text{high. Which gives the number of small cubes?}",
       "options": [
         "3^{4}",
         "4^{3}",
@@ -687,7 +687,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A box holds 10 packets. Each packet holds 10 bags, and each bag holds 10 lollies. How many lollies are in the box?",
-      "latex": "\\text{A box holds 10 packets. Each packet}\\\\ \\text{holds 10 bags, and each bag holds}\\\\ \\text{10 lollies. How many lollies are there?}",
+      "latex": "\\text{A box holds 10 packets.}\\\\ \\text{Each packet holds 10 bags, and each bag holds 10}\\\\ \\text{lollies. How many lollies are there?}",
       "acceptedAnswers": [
         "1000",
         "1000lollies"
@@ -704,7 +704,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A stadium screen has 10² rows of 10² lights. How many lights is that?",
-      "latex": "\\text{A stadium screen has }10^{2}\\text{ rows}\\\\ \\text{of }10^{2}\\text{ lights. How many lights?}",
+      "latex": "\\text{A stadium screen has } 10^{2}\\text{ rows of } 10^{2}\\text{ lights.}\\\\ \\text{How many lights?}",
       "options": [
         "200",
         "1000",
@@ -756,7 +756,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sienna saves 2 dollars in week 1. Each week she saves double the week before. How much does she save in week 6?",
-      "latex": "\\text{Sienna saves }\\$2\\text{ in week 1. Each week}\\\\ \\text{she saves double the week before.}\\\\ \\text{How much does she save in week 6?}",
+      "latex": "\\text{Sienna saves } \\$2\\text{ in week 1.}\\\\ \\text{Each week she saves double the week before.}\\\\ \\text{How much does she save in week 6?}",
       "options": [
         "\\$12",
         "\\$32",
@@ -792,7 +792,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 3⁵ as an ordinary number.",
-      "latex": "\\text{Write }3^{5}\\text{ as an ordinary number.}",
+      "latex": "\\text{Write } 3^{5}\\text{ as an ordinary number.}",
       "acceptedAnswers": [
         "243"
       ],
@@ -826,7 +826,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "1 km is 10³ m and 1 m is 10² cm. How many centimetres are in 1 km?",
-      "latex": "\\text{1 km is }10^{3}\\text{ m and 1 m is }10^{2}\\text{ cm.}\\\\ \\text{How many centimetres are in 1 km?}",
+      "latex": "\\text{1 km is } 10^{3}\\text{ m and 1 m is } 10^{2}\\text{ cm.}\\\\ \\text{How many centimetres are in 1 km?}",
       "options": [
         "1\\,000\\,000",
         "1100",
@@ -844,7 +844,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 4⁴ as an ordinary number.",
-      "latex": "\\text{Write }4^{4}\\text{ as an ordinary number.}",
+      "latex": "\\text{Write } 4^{4}\\text{ as an ordinary number.}",
       "acceptedAnswers": [
         "256"
       ],
@@ -860,7 +860,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these is equal to 1000?",
-      "latex": "\\text{Which of these is equal to }1000\\text{?}",
+      "latex": "\\text{Which of these is equal to } 1000\\text{?}",
       "options": [
         "10^{3}",
         "2^{10}",
@@ -878,7 +878,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "You have 2 parents, 4 grandparents and 8 great-grandparents. How many great-great-grandparents do you have?",
-      "latex": "\\text{You have 2 parents, 4 grandparents and}\\\\ \\text{8 great-grandparents. How many}\\\\ \\text{great-great-grandparents do you have?}",
+      "latex": "\\text{You have 2 parents, 4 grandparents}\\\\ \\text{and 8 great-grandparents.}\\\\ \\text{How many great-great-grandparents do you have?}",
       "options": [
         "8",
         "32",
@@ -896,7 +896,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "2 to the power n = 128. What is n? Type the index.",
-      "latex": "2^{n}=128\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "2^{n}=128\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -912,7 +912,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella writes 2³ = 6. What mistake did she make?",
-      "latex": "\\text{Ella writes }2^{3}=6\\text{.}\\\\ \\text{What mistake did she make?}",
+      "latex": "\\text{Ella writes } 2^{3}=6\\text{. What mistake did she make?}",
       "options": [
         "\\text{Added }2+3",
         "\\text{Multiplied }2\\times 3",
@@ -930,7 +930,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 6 × 6 × 6 × 2 × 2 in index form.",
-      "latex": "\\text{Write }6\\times 6\\times 6\\times 2\\times 2\\text{ in index form.}",
+      "latex": "\\text{Write } 6\\times 6\\times 6\\times 2\\times 2\\text{ in index form.}",
       "options": [
         "6^{2}\\times 2^{3}",
         "18\\times 4",
@@ -948,7 +948,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A big cube is 6 small cubes long, 6 wide and 6 high. How many small cubes are there?",
-      "latex": "\\text{A big cube is 6 small cubes long,}\\\\ \\text{6 wide and 6 high.}\\\\ \\text{How many small cubes are there?}",
+      "latex": "\\text{A big cube is 6 small cubes long, 6 wide and 6}\\\\ \\text{high. How many small cubes are there?}",
       "acceptedAnswers": [
         "216",
         "216cubes"
@@ -965,7 +965,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is larger, 2⁵ or 5²?",
-      "latex": "\\text{Which is larger, }2^{5}\\text{ or }5^{2}\\text{?}",
+      "latex": "\\text{Which is larger, } 2^{5}\\text{ or } 5^{2}\\text{?}",
       "options": [
         "2^{5}",
         "5^{2}",
@@ -1001,7 +1001,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many times larger is 10⁵ than 10³?",
-      "latex": "\\text{How many times larger is }10^{5}\\\\ \\text{than }10^{3}\\text{?}",
+      "latex": "\\text{How many times larger is } 10^{5}\\\\ \\text{than }10^{3}\\text{?}",
       "acceptedAnswers": [
         "100"
       ],
@@ -1035,7 +1035,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the expanded form of 5208?",
-      "latex": "\\text{Which is the expanded form of }5208\\text{?}",
+      "latex": "\\text{Which is the expanded form of } 5208\\text{?}",
       "options": [
         "5\\times 10^{3}+2\\times 10^{2}+8\\times 10",
         "5\\times 10^{4}+2\\times 10^{3}+8",
@@ -1087,7 +1087,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many times larger is 10⁶ than 10²?",
-      "latex": "\\text{How many times larger is }10^{6}\\\\ \\text{than }10^{2}\\text{?}",
+      "latex": "\\text{How many times larger is } 10^{6}\\\\ \\text{than }10^{2}\\text{?}",
       "options": [
         "4",
         "10\\,000",
@@ -1105,7 +1105,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7 × 10 to the power n = 70 000. What is n? Type the index.",
-      "latex": "7\\times 10^{n}=70\\,000\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "7\\times 10^{n}=70\\,000\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1173,7 +1173,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these is NOT equal to 64?",
-      "latex": "\\text{Which of these is NOT equal to }64\\text{?}",
+      "latex": "\\text{Which of these is NOT equal to } 64\\text{?}",
       "options": [
         "2^{6}",
         "6^{2}",
@@ -1191,7 +1191,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 30 000 using a power of 10.",
-      "latex": "\\text{Write }30\\,000\\text{ using a power of 10.}",
+      "latex": "\\text{Write } 30\\,000\\text{ using a power of 10.}",
       "options": [
         "3\\times 10^{5}",
         "30^{4}",
@@ -1209,7 +1209,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many times larger is 10⁴ than 10?",
-      "latex": "\\text{How many times larger is }10^{4}\\\\ \\text{than }10\\text{?}",
+      "latex": "\\text{How many times larger is } 10^{4}\\\\ \\text{than }10\\text{?}",
       "acceptedAnswers": [
         "1000"
       ],
@@ -1225,7 +1225,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which list is in order from smallest to largest: 3², 2³, 2⁴?",
-      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest: }3^{2},\\ 2^{3},\\ 2^{4}\\text{?}",
+      "latex": "\\text{Which list is in order from smallest to largest:}\\\\ 3^{2},\\ 2^{3},\\ 2^{4}\\text{?}",
       "options": [
         "2^{3},\\ 3^{2},\\ 2^{4}",
         "3^{2},\\ 2^{3},\\ 2^{4}",
@@ -1261,7 +1261,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "4 × 10² + n × 10 + 3 = 453. What is n?",
-      "latex": "4\\times 10^{2}+n\\times 10+3=453\\\\ \\text{What is }n\\text{?}",
+      "latex": "4\\times 10^{2}+n\\times 10+3=453\\\\ \\text{What is } n\\text{?}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1277,7 +1277,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Perth Stadium seats about 6 × 10⁴ people. Write this as an ordinary number.",
-      "latex": "\\text{Perth Stadium seats about }6\\times 10^{4}\\\\ \\text{people. Write this as a number.}",
+      "latex": "\\text{Perth Stadium seats about } 6\\times 10^{4}\\text{ people.}\\\\ \\text{Write this as a number.}",
       "options": [
         "600\\,000",
         "240",
@@ -1295,7 +1295,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is larger, 2¹⁰ or 10³?",
-      "latex": "\\text{Which is larger, }2^{10}\\text{ or }10^{3}\\text{?}",
+      "latex": "\\text{Which is larger, } 2^{10}\\text{ or } 10^{3}\\text{?}",
       "options": [
         "10^{3}",
         "\\text{They are equal}",
@@ -1313,7 +1313,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many times larger is 5 × 10⁴ than 5 × 10²?",
-      "latex": "\\text{How many times larger is }5\\times 10^{4}\\\\ \\text{than }5\\times 10^{2}\\text{?}",
+      "latex": "\\text{How many times larger is } 5\\times 10^{4}\\\\ \\text{than }5\\times 10^{2}\\text{?}",
       "acceptedAnswers": [
         "100"
       ],
@@ -1329,7 +1329,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "3 to the power n = 81. What is n?",
-      "latex": "3^{n}=81\\text{. What is }n\\text{?}",
+      "latex": "3^{n}=81\\text{. What is } n\\text{?}",
       "options": [
         "27",
         "4",
@@ -1365,7 +1365,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "5 to the power n = 625. What is n? Type the index.",
-      "latex": "5^{n}=625\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "5^{n}=625\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1381,7 +1381,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Put 2⁶, 6², 3⁴ in order from smallest to largest.",
-      "latex": "\\text{Which list is in order from}\\\\ \\text{smallest to largest?}\\\\ 2^{6},\\ 6^{2},\\ 3^{4}",
+      "latex": "\\text{Which list is in order from smallest to largest?}\\\\ 2^{6},\\ 6^{2},\\ 3^{4}",
       "options": [
         "6^{2},\\ 2^{6},\\ 3^{4}",
         "2^{6},\\ 6^{2},\\ 3^{4}",
@@ -1399,7 +1399,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the smallest whole number n so that 2 to the power n is more than 100?",
-      "latex": "\\text{What is the smallest whole number }n\\\\ \\text{so that }2^{n}\\text{ is more than }100\\text{?}",
+      "latex": "\\text{What is the smallest whole number } n\\text{ so that } 2^{n}\\text{ is}\\\\ \\text{more than } 100\\text{?}",
       "options": [
         "6",
         "7",
@@ -1433,7 +1433,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the expanded form of 40 605?",
-      "latex": "\\text{Which is the expanded form of }40\\,605\\text{?}",
+      "latex": "\\text{Which is the expanded form of } 40\\,605\\text{?}",
       "options": [
         "4\\times 10^{4}+6\\times 10^{3}+5",
         "4\\times 10^{3}+6\\times 10^{2}+5",
@@ -1451,7 +1451,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A blue whale has a mass of about 10⁵ kg. A sheep is about 10² kg. How many times heavier is the whale?",
-      "latex": "\\text{A blue whale has a mass of about }10^{5}\\text{ kg.}\\\\ \\text{A sheep is about }10^{2}\\text{ kg. How many}\\\\ \\text{times heavier is the whale?}",
+      "latex": "\\text{A blue whale has a mass of about}\\\\ 10^{5}\\text{ kg. A sheep is about } 10^{2}\\text{ kg.}\\\\ \\text{How many times heavier is the whale?}",
       "options": [
         "3",
         "7",
@@ -1521,7 +1521,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many times larger is 6 × 10⁵ than 3 × 10²?",
-      "latex": "\\text{How many times larger is }6\\times 10^{5}\\\\ \\text{than }3\\times 10^{2}\\text{?}",
+      "latex": "\\text{How many times larger is } 6\\times 10^{5}\\\\ \\text{than }3\\times 10^{2}\\text{?}",
       "acceptedAnswers": [
         "2000"
       ],
@@ -1555,7 +1555,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is 10³ times larger than 52?",
-      "latex": "\\text{Which number is }10^{3}\\text{ times larger}\\\\ \\text{than }52\\text{?}",
+      "latex": "\\text{Which number is } 10^{3}\\text{ times larger}\\\\ \\text{than }52\\text{?}",
       "options": [
         "5200",
         "52\\,000",
@@ -1589,7 +1589,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On day 1, 3 people hear some news. Each day, every new listener tells 3 new people. How many hear it on day 4?",
-      "latex": "\\text{On day 1, 3 people hear some news. Each}\\\\ \\text{day, every new listener tells 3 new}\\\\ \\text{people. How many hear it on day 4?}",
+      "latex": "\\text{On day 1, 3 people hear some news.}\\\\ \\text{Each day, every new listener tells 3 new people.}\\\\ \\text{How many hear it on day 4?}",
       "options": [
         "12",
         "81",
@@ -1607,7 +1607,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many times larger is 2⁶ than 2³?",
-      "latex": "\\text{How many times larger is }2^{6}\\\\ \\text{than }2^{3}\\text{?}",
+      "latex": "\\text{How many times larger is } 2^{6}\\\\ \\text{than }2^{3}\\text{?}",
       "options": [
         "8",
         "3",
@@ -1625,7 +1625,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "4 to the power n = 256. What is n? Type the index.",
-      "latex": "4^{n}=256\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "4^{n}=256\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1659,7 +1659,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Josh writes 10⁴ = 1000. What is wrong?",
-      "latex": "\\text{Josh writes }10^{4}=1000\\text{.}\\\\ \\text{What is wrong?}",
+      "latex": "\\text{Josh writes } 10^{4}=1000\\text{. What is wrong?}",
       "options": [
         "\\text{One zero too many}",
         "\\text{It should be }40",
@@ -1677,7 +1677,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "3 × 10 to the power n + 4 × 10² + 5 = 30 405. What is n?",
-      "latex": "3\\times 10^{n}+4\\times 10^{2}+5=30\\,405\\\\ \\text{What is }n\\text{?}",
+      "latex": "3\\times 10^{n}+4\\times 10^{2}+5=30\\,405\\\\ \\text{What is } n\\text{?}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1693,7 +1693,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to 2³ + 1?",
-      "latex": "\\text{Which is equal to }2^{3}+1\\text{?}",
+      "latex": "\\text{Which is equal to } 2^{3}+1\\text{?}",
       "options": [
         "2^{4}",
         "9^{2}",
@@ -1729,7 +1729,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many times larger is 4 × 10⁵ than 8 × 10³?",
-      "latex": "\\text{How many times larger is }4\\times 10^{5}\\\\ \\text{than }8\\times 10^{3}\\text{?}",
+      "latex": "\\text{How many times larger is } 4\\times 10^{5}\\\\ \\text{than }8\\times 10^{3}\\text{?}",
       "acceptedAnswers": [
         "50"
       ],
@@ -1745,7 +1745,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A number is between 2⁹ and 3⁶. Which could it be?",
-      "latex": "\\text{A number is between }2^{9}\\text{ and }3^{6}\\text{.}\\\\ \\text{Which could it be?}",
+      "latex": "\\text{A number is between } 2^{9}\\text{ and } 3^{6}\\text{.}\\\\ \\text{Which could it be?}",
       "options": [
         "600",
         "500",
@@ -1763,7 +1763,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Flying from Perth to Sydney is about 3 × 10³ km, and 1 km = 10³ m. About how many metres is that?",
-      "latex": "\\text{Flying from Perth to Sydney is about}\\\\ 3\\times 10^{3}\\text{ km, and 1 km}=10^{3}\\text{ m.}\\\\ \\text{About how many metres is that?}",
+      "latex": "\\text{Flying from Perth to Sydney is about } 3\\times 10^{3}\\text{ km,}\\\\ \\text{and 1 km } =10^{3}\\text{ m. About how many metres is that?}",
       "options": [
         "300\\,000",
         "3\\,000\\,000",
@@ -1797,7 +1797,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the smallest whole number n so that 3 to the power n is more than 500?",
-      "latex": "\\text{What is the smallest whole number }n\\\\ \\text{so that }3^{n}\\text{ is more than }500\\text{?}",
+      "latex": "\\text{What is the smallest whole number } n\\text{ so that } 3^{n}\\text{ is}\\\\ \\text{more than } 500\\text{?}",
       "options": [
         "6",
         "5",
@@ -1815,7 +1815,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Written as an ordinary number, how many digits does 5 × 10⁷ have?",
-      "latex": "\\text{Written as an ordinary number, how}\\\\ \\text{many digits does }5\\times 10^{7}\\text{ have?}",
+      "latex": "\\text{Written as an ordinary number, how many digits}\\\\ \\text{does } 5\\times 10^{7}\\text{ have?}",
       "options": [
         "7",
         "8",
@@ -1833,7 +1833,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "a × 10³ + b × 10 = 6080, where a and b are digits. What is a + b?",
-      "latex": "a\\times 10^{3}+b\\times 10=6080\\text{, where}\\\\ a\\text{ and }b\\text{ are digits. What is }a+b\\text{?}",
+      "latex": "a\\times 10^{3}+b\\times 10=6080\\text{, where}\\\\ a\\text{ and } b\\text{ are digits. What is } a+b\\text{?}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1867,7 +1867,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school has 10³ students. Each brings 2³ cans to a food drive. How many cans is that?",
-      "latex": "\\text{A school has }10^{3}\\text{ students. Each brings}\\\\ 2^{3}\\text{ cans to a food drive.}\\\\ \\text{How many cans is that?}",
+      "latex": "\\text{A school has } 10^{3}\\text{ students.}\\\\ \\text{Each brings } 2^{3}\\text{ cans to a food drive.}\\\\ \\text{How many cans is that?}",
       "options": [
         "6000",
         "1008",
@@ -1885,7 +1885,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "2 to the power n + 3 = 131. What is n? Type the index.",
-      "latex": "2^{n}+3=131\\\\ \\text{What is }n\\text{? Type the index.}",
+      "latex": "2^{n}+3=131\\\\ \\text{What is } n\\text{? Type the index.}",
       "acceptedAnswers": [
         "7"
       ],

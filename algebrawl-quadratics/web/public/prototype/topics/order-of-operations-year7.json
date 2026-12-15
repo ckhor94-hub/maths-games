@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5 + 3 × 4.",
-      "latex": "\\text{Work out }5+3\\times 4\\text{.}",
+      "latex": "\\text{Work out } 5+3\\times 4\\text{.}",
       "options": [
         "32",
         "12",
@@ -63,7 +63,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 12 − 8 ÷ 4.",
-      "latex": "\\text{Work out }12-8\\div 4\\text{.}",
+      "latex": "\\text{Work out } 12-8\\div 4\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (7 + 3) × 2.",
-      "latex": "\\text{Work out }(7+3)\\times 2\\text{.}",
+      "latex": "\\text{Work out } (7+3)\\times 2\\text{.}",
       "options": [
         "13",
         "12",
@@ -115,7 +115,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 4 × 5 + 6.",
-      "latex": "\\text{Work out }4\\times 5+6\\text{.}",
+      "latex": "\\text{Work out } 4\\times 5+6\\text{.}",
       "acceptedAnswers": [
         "26"
       ],
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as 98 + 47?",
-      "latex": "\\text{Which calculation gives the}\\\\ \\text{same answer as }98+47\\text{?}",
+      "latex": "\\text{Which calculation gives the same answer as } 98+47\\text{?}",
       "options": [
         "100+47+2",
         "100+47-2",
@@ -149,7 +149,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 30 − 4 × 5.",
-      "latex": "\\text{Work out }30-4\\times 5\\text{.}",
+      "latex": "\\text{Work out } 30-4\\times 5\\text{.}",
       "options": [
         "130",
         "21",
@@ -167,7 +167,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (15 − 9) × 3.",
-      "latex": "\\text{Work out }(15-9)\\times 3\\text{.}",
+      "latex": "\\text{Work out } (15-9)\\times 3\\text{.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as 25 × 16?",
-      "latex": "\\text{Which calculation gives the}\\\\ \\text{same answer as }25\\times 16\\text{?}",
+      "latex": "\\text{Which calculation gives the same answer as } 25\\times 16\\text{?}",
       "options": [
         "25\\times 4\\times 4",
         "25\\times 4+4",
@@ -201,7 +201,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 6 + 36 ÷ 4.",
-      "latex": "\\text{Work out }6+36\\div 4\\text{.}",
+      "latex": "\\text{Work out } 6+36\\div 4\\text{.}",
       "options": [
         "10.5",
         "9",
@@ -219,7 +219,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 50 − 20 − 10.",
-      "latex": "\\text{Work out }50-20-10\\text{.}",
+      "latex": "\\text{Work out } 50-20-10\\text{.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -253,7 +253,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 8 + 12 ÷ 4 − 2.",
-      "latex": "\\text{Work out }8+12\\div 4-2\\text{.}",
+      "latex": "\\text{Work out } 8+12\\div 4-2\\text{.}",
       "options": [
         "3",
         "9",
@@ -271,7 +271,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 7 × 6 − 2 × 5.",
-      "latex": "\\text{Work out }7\\times 6-2\\times 5\\text{.}",
+      "latex": "\\text{Work out } 7\\times 6-2\\times 5\\text{.}",
       "acceptedAnswers": [
         "32"
       ],
@@ -305,7 +305,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 40 ÷ (2 + 6).",
-      "latex": "\\text{Work out }40\\div (2+6)\\text{.}",
+      "latex": "\\text{Work out } 40\\div (2+6)\\text{.}",
       "options": [
         "5",
         "26",
@@ -323,7 +323,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 9 + 3 × (8 − 5).",
-      "latex": "\\text{Work out }9+3\\times (8-5)\\text{.}",
+      "latex": "\\text{Work out } 9+3\\times (8-5)\\text{.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -339,7 +339,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3 × (4 + 2) − 5.",
-      "latex": "\\text{Work out }3\\times (4+2)-5\\text{.}",
+      "latex": "\\text{Work out } 3\\times (4+2)-5\\text{.}",
       "options": [
         "9",
         "13",
@@ -375,7 +375,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 6 × 7 − 4 × 8.",
-      "latex": "\\text{Work out }6\\times 7-4\\times 8\\text{.}",
+      "latex": "\\text{Work out } 6\\times 7-4\\times 8\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Use 7 × 40 + 7 × 6 to work out 7 × 46.",
-      "latex": "\\text{Use }7\\times 40+7\\times 6\\text{ to work}\\\\ \\text{out }7\\times 46\\text{.}",
+      "latex": "\\text{Use } 7\\times 40+7\\times 6\\text{ to work}\\\\ \\text{out }7\\times 46\\text{.}",
       "options": [
         "322",
         "286",
@@ -427,7 +427,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 100 − (36 + 14).",
-      "latex": "\\text{Work out }100-(36+14)\\text{.}",
+      "latex": "\\text{Work out } 100-(36+14)\\text{.}",
       "acceptedAnswers": [
         "50"
       ],
@@ -443,7 +443,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At the canteen, Ari buys 4 sausage rolls at 3 dollars each and 2 juices at 2 dollars each. Which calculation gives the total cost in dollars?",
-      "latex": "\\text{At the canteen, Ari buys 4 sausage}\\\\ \\text{rolls at }\\$3\\text{ each and 2 juices at }\\$2\\\\ \\text{each. Which calculation gives}\\\\ \\text{the total cost in dollars?}",
+      "latex": "\\text{At the canteen, Ari buys 4 sausage rolls}\\\\ \\text{at } \\$3\\text{ each and 2 juices at } \\$2\\text{ each.}\\\\ \\text{Which calculation gives the total cost in dollars?}",
       "options": [
         "4\\times 3+2\\times 2",
         "(4+2)\\times (3+2)",
@@ -461,7 +461,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 48 ÷ 6 × 2.",
-      "latex": "\\text{Work out }48\\div 6\\times 2\\text{.}",
+      "latex": "\\text{Work out } 48\\div 6\\times 2\\text{.}",
       "options": [
         "4",
         "96",
@@ -479,7 +479,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 25 × 7 × 4 in your head.",
-      "latex": "\\text{Work out }25\\times 7\\times 4\\text{ in your head.}",
+      "latex": "\\text{Work out } 25\\times 7\\times 4\\text{ in your head.}",
       "acceptedAnswers": [
         "700"
       ],
@@ -495,7 +495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 15 + 5 × 4 − 10 ÷ 2.",
-      "latex": "\\text{Work out }15+5\\times 4-10\\div 2\\text{.}",
+      "latex": "\\text{Work out } 15+5\\times 4-10\\div 2\\text{.}",
       "options": [
         "35",
         "12.5",
@@ -531,7 +531,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Use 98 = 100 − 2 to work out 98 + 37.",
-      "latex": "\\text{Use }98=100-2\\text{ to work out }98+37\\text{.}",
+      "latex": "\\text{Use } 98=100-2\\text{ to work out } 98+37\\text{.}",
       "acceptedAnswers": [
         "135"
       ],
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as 99 × 6?",
-      "latex": "\\text{Which calculation gives the}\\\\ \\text{same answer as }99\\times 6\\text{?}",
+      "latex": "\\text{Which calculation gives the same answer as } 99\\times 6\\text{?}",
       "options": [
         "100\\times 6-1",
         "100\\times 6+6",
@@ -583,7 +583,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (12 + 18) ÷ (9 − 4).",
-      "latex": "\\text{Work out }(12+18)\\div (9-4)\\text{.}",
+      "latex": "\\text{Work out } (12+18)\\div (9-4)\\text{.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -617,7 +617,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A surf school has 3 groups of 8 students. Then 5 students leave. How many students are left?",
-      "latex": "\\text{A surf school has 3 groups of 8}\\\\ \\text{students. Then 5 students leave.}\\\\ \\text{How many students are left?}",
+      "latex": "\\text{A surf school has 3 groups of 8 students.}\\\\ \\text{Then 5 students leave. How many students are left?}",
       "options": [
         "9",
         "6",
@@ -635,7 +635,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2 × (15 + 5) ÷ 4.",
-      "latex": "\\text{Work out }2\\times (15+5)\\div 4\\text{.}",
+      "latex": "\\text{Work out } 2\\times (15+5)\\div 4\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 64 − 4 × (3 + 5) ÷ 2.",
-      "latex": "\\text{Work out }64-4\\times (3+5)\\div 2\\text{.}",
+      "latex": "\\text{Work out } 64-4\\times (3+5)\\div 2\\text{.}",
       "options": [
         "240",
         "32",
@@ -669,7 +669,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A Rottnest ferry costs 35 dollars per adult and 18 dollars per child. Find the cost for 2 adults and 3 children.",
-      "latex": "\\text{A Rottnest ferry costs }\\$35\\text{ per adult}\\\\ \\text{and }\\$18\\text{ per child. Find the cost for}\\\\ \\text{2 adults and 3 children.}",
+      "latex": "\\text{A Rottnest ferry costs } \\$35\\text{ per adult and } \\$18\\text{ per}\\\\ \\text{child. Find the cost for 2 adults and 3 children.}",
       "options": [
         "\\$265",
         "\\$124",
@@ -687,7 +687,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 4 × 17 × 25 in your head.",
-      "latex": "\\text{Work out }4\\times 17\\times 25\\text{ in your head.}",
+      "latex": "\\text{Work out } 4\\times 17\\times 25\\text{ in your head.}",
       "acceptedAnswers": [
         "1700"
       ],
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as 35 × 12?",
-      "latex": "\\text{Which calculation gives the}\\\\ \\text{same answer as }35\\times 12\\text{?}",
+      "latex": "\\text{Which calculation gives the same answer as } 35\\times 12\\text{?}",
       "options": [
         "35\\times 10+2",
         "30\\times 12+5",
@@ -721,7 +721,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Mia works out 47 + 38 + 53 as 47 + 53 + 38. Which law is used?",
-      "latex": "\\text{Mia works out }47+38+53\\text{ as}\\\\ 47+53+38\\text{. Which law is used?}",
+      "latex": "\\text{Mia works out } 47+38+53\\text{ as } 47+53+38\\text{.}\\\\ \\text{Which law is used?}",
       "options": [
         "\\text{Commutative law}",
         "\\text{Associative law}",
@@ -739,7 +739,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A netball carnival has 6 teams of 7 players and 4 umpires. How many people is that altogether?",
-      "latex": "\\text{A netball carnival has 6 teams of}\\\\ \\text{7 players and 4 umpires. How many}\\\\ \\text{people is that altogether?}",
+      "latex": "\\text{A netball carnival has 6 teams of 7 players and 4}\\\\ \\text{umpires. How many people is that altogether?}",
       "acceptedAnswers": [
         "46"
       ],
@@ -773,7 +773,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A number is multiplied by 6, then 9 is added. The answer is 51. What was the number?",
-      "latex": "\\text{A number is multiplied by 6, then}\\\\ \\text{9 is added. The answer is 51.}\\\\ \\text{What was the number?}",
+      "latex": "\\text{A number is multiplied by 6, then 9 is added.}\\\\ \\text{The answer is 51. What was the number?}",
       "options": [
         "7",
         "10",
@@ -791,7 +791,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (45 + 27) ÷ (11 − 3).",
-      "latex": "\\text{Work out }(45+27)\\div (11-3)\\text{.}",
+      "latex": "\\text{Work out } (45+27)\\div (11-3)\\text{.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 17 × 6 + 17 × 4 in your head.",
-      "latex": "\\text{Work out }17\\times 6+17\\times 4\\text{ in your head.}",
+      "latex": "\\text{Work out } 17\\times 6+17\\times 4\\text{ in your head.}",
       "options": [
         "408",
         "170",
@@ -825,7 +825,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo buys 3 muffins at 4 dollars each and 2 coffees at 5 dollars each, paying with 50 dollars. How much change does Jo get?",
-      "latex": "\\text{Jo buys 3 muffins at }\\$4\\text{ each and}\\\\ \\text{2 coffees at }\\$5\\text{ each, paying with}\\\\ \\$50\\text{. How much change does Jo get?}",
+      "latex": "\\text{Jo buys 3 muffins at } \\$4\\text{ each and 2}\\\\ \\text{coffees at } \\$5\\text{ each, paying with } \\$50\\text{.}\\\\ \\text{How much change does Jo get?}",
       "options": [
         "\\$48",
         "\\$22",
@@ -843,7 +843,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 4 × (20 − 3 × 4) + 6.",
-      "latex": "\\text{Work out }4\\times (20-3\\times 4)+6\\text{.}",
+      "latex": "\\text{Work out } 4\\times (20-3\\times 4)+6\\text{.}",
       "acceptedAnswers": [
         "38"
       ],
@@ -877,7 +877,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as 199 + 245?",
-      "latex": "\\text{Which calculation gives the}\\\\ \\text{same answer as }199+245\\text{?}",
+      "latex": "\\text{Which calculation gives the same}\\\\ \\text{answer as } 199+245\\text{?}",
       "options": [
         "200+245+1",
         "200+250-1",
@@ -895,7 +895,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pallet holds 12 boxes of 25 water bottles. 40 bottles are used. How many bottles are left?",
-      "latex": "\\text{A pallet holds 12 boxes of 25 water}\\\\ \\text{bottles. 40 bottles are used. How}\\\\ \\text{many bottles are left?}",
+      "latex": "\\text{A pallet holds 12 boxes of 25 water bottles. 40}\\\\ \\text{bottles are used. How many bottles are left?}",
       "acceptedAnswers": [
         "260"
       ],
@@ -929,7 +929,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 72 ÷ 8 + 4 × (10 − 7).",
-      "latex": "\\text{Work out }72\\div 8+4\\times (10-7)\\text{.}",
+      "latex": "\\text{Work out } 72\\div 8+4\\times (10-7)\\text{.}",
       "options": [
         "39",
         "18",
@@ -947,7 +947,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In AFL, a goal is 6 points and a behind is 1 point. Fremantle kicks 12 goals and 9 behinds. What is the score in points?",
-      "latex": "\\text{In AFL, a goal is 6 points and a}\\\\ \\text{behind is 1 point. Fremantle kicks}\\\\ \\text{12 goals and 9 behinds. What is}\\\\ \\text{the score in points?}",
+      "latex": "\\text{In AFL, a goal is 6 points and a behind is 1}\\\\ \\text{point. Fremantle kicks 12 goals and 9 behinds.}\\\\ \\text{What is the score in points?}",
       "acceptedAnswers": [
         "81"
       ],
@@ -963,7 +963,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (1/2 + 1/4) × 8.",
-      "latex": "\\text{Work out }(\\frac{1}{2}+\\frac{1}{4})\\times 8\\text{.}",
+      "latex": "\\text{Work out } (\\frac{1}{2}+\\frac{1}{4})\\times 8\\text{.}",
       "options": [
         "6",
         "\\dfrac{5}{2}",
@@ -999,7 +999,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 0.5 × (6 + 4).",
-      "latex": "\\text{Work out }0.5\\times (6+4)\\text{.}",
+      "latex": "\\text{Work out } 0.5\\times (6+4)\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1015,7 +1015,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2.5 + 1.5 × 4.",
-      "latex": "\\text{Work out }2.5+1.5\\times 4\\text{.}",
+      "latex": "\\text{Work out } 2.5+1.5\\times 4\\text{.}",
       "options": [
         "16",
         "8.5",
@@ -1051,7 +1051,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 12 × (1/3 + 1/4).",
-      "latex": "\\text{Work out }12\\times (\\frac{1}{3}+\\frac{1}{4})\\text{.}",
+      "latex": "\\text{Work out } 12\\times (\\frac{1}{3}+\\frac{1}{4})\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1067,7 +1067,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out −5 + (8 − 12).",
-      "latex": "\\text{Work out }{-}5+(8-12)\\text{.}",
+      "latex": "\\text{Work out } {-}5+(8-12)\\text{.}",
       "options": [
         "-1",
         "-25",
@@ -1085,7 +1085,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which decimal number sentence is true?",
-      "latex": "\\text{Which decimal number sentence}\\\\ \\text{is true?}",
+      "latex": "\\text{Which decimal number sentence is true?}",
       "options": [
         "0.3\\times 3=0.6+0.6",
         "4.5\\times 2=3\\times 3",
@@ -1103,7 +1103,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 3.2 + 4 × 0.2.",
-      "latex": "\\text{Work out }3.2+4\\times 0.2\\text{.}",
+      "latex": "\\text{Work out } 3.2+4\\times 0.2\\text{.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1119,7 +1119,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (6 − 1.5) × 2.",
-      "latex": "\\text{Work out }(6-1.5)\\times 2\\text{.}",
+      "latex": "\\text{Work out } (6-1.5)\\times 2\\text{.}",
       "options": [
         "3",
         "6.5",
@@ -1137,7 +1137,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which shows the distributive law used correctly?",
-      "latex": "\\text{Which shows the distributive law}\\\\ \\text{used correctly?}",
+      "latex": "\\text{Which shows the distributive law used correctly?}",
       "options": [
         "3\\times(10+2)=30+6",
         "3\\times(10+2)=30+2",
@@ -1155,7 +1155,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 20 − (3 + 4) × 2.",
-      "latex": "\\text{Work out }20-(3+4)\\times 2\\text{.}",
+      "latex": "\\text{Work out } 20-(3+4)\\times 2\\text{.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1171,7 +1171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7 − (−3 + 5).",
-      "latex": "\\text{Work out }7-(-3+5)\\text{.}",
+      "latex": "\\text{Work out } 7-(-3+5)\\text{.}",
       "options": [
         "15",
         "5",
@@ -1207,7 +1207,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1.5 × 4 + 0.5 × 4.",
-      "latex": "\\text{Work out }1.5\\times 4+0.5\\times 4\\text{.}",
+      "latex": "\\text{Work out } 1.5\\times 4+0.5\\times 4\\text{.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1241,7 +1241,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/2 × (10 − 4) + 3.",
-      "latex": "\\text{Work out }\\frac{1}{2}\\times (10-4)+3\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}\\times (10-4)+3\\text{.}",
       "options": [
         "4",
         "4.5",
@@ -1259,7 +1259,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out −6 + 10 − (2 + 5).",
-      "latex": "\\text{Work out }{-}6+10-(2+5)\\text{.}",
+      "latex": "\\text{Work out } {-}6+10-(2+5)\\text{.}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1311,7 +1311,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2.4 ÷ (0.5 + 0.3).",
-      "latex": "\\text{Work out }2.4\\div (0.5+0.3)\\text{.}",
+      "latex": "\\text{Work out } 2.4\\div (0.5+0.3)\\text{.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1379,7 +1379,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ava says 50 ÷ 5 ÷ 2 = 50 ÷ (5 ÷ 2). Is Ava right?",
-      "latex": "\\text{Ava says }50\\div 5\\div 2=50\\div(5\\div 2)\\text{.}\\\\ \\text{Is Ava right?}",
+      "latex": "\\text{Ava says } 50\\div 5\\div 2=50\\div(5\\div 2)\\text{. Is Ava right?}",
       "options": [
         "\\text{No: }5\\neq 20",
         "\\text{Yes: associative law}",
@@ -1397,7 +1397,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A sausage sizzle sells 40 sausages at 2.50 dollars and 25 drinks at 1.20 dollars. What are the total takings?",
-      "latex": "\\text{A sausage sizzle sells 40 sausages}\\\\ \\text{at }\\$2.50\\text{ and 25 drinks at }\\$1.20\\text{.}\\\\ \\text{What are the total takings?}",
+      "latex": "\\text{A sausage sizzle sells 40 sausages at } \\$2.50\\text{ and 25}\\\\ \\text{drinks at } \\$1.20\\text{. What are the total takings?}",
       "options": [
         "\\$240.50",
         "\\$130",
@@ -1415,7 +1415,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 4.8 − 1.2 × 3. Give your answer as a decimal.",
-      "latex": "\\text{Work out }4.8-1.2\\times 3\\text{.}\\\\ \\text{Give your answer as a decimal.}",
+      "latex": "\\text{Work out } 4.8-1.2\\times 3\\text{.}\\\\ \\text{Give your answer as a decimal.}",
       "acceptedAnswers": [
         "1.2"
       ],
@@ -1467,7 +1467,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (3/4 − 1/2) × 20.",
-      "latex": "\\text{Work out }(\\frac{3}{4}-\\frac{1}{2})\\times 20\\text{.}",
+      "latex": "\\text{Work out } (\\frac{3}{4}-\\frac{1}{2})\\times 20\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1483,7 +1483,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Leo works out 48 × 5 as 48 × 10 ÷ 2. Is this method correct?",
-      "latex": "\\text{Leo works out }48\\times 5\\text{ as }48\\times 10\\div 2\\text{.}\\\\ \\text{Is this method correct?}",
+      "latex": "\\text{Leo works out } 48\\times 5\\text{ as } 48\\times 10\\div 2\\text{.}\\\\ \\text{Is this method correct?}",
       "options": [
         "\\text{No, it gives }480",
         "\\text{No, it gives }24",
@@ -1519,7 +1519,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out −4 − (6 − 9).",
-      "latex": "\\text{Work out }{-}4-(6-9)\\text{.}",
+      "latex": "\\text{Work out } {-}4-(6-9)\\text{.}",
       "acceptedAnswers": [
         "-1"
       ],
@@ -1553,7 +1553,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai thinks of a number, divides it by 4, then subtracts 3. The answer is 5. What was the number?",
-      "latex": "\\text{Kai thinks of a number, divides it}\\\\ \\text{by 4, then subtracts 3. The answer}\\\\ \\text{is 5. What was the number?}",
+      "latex": "\\text{Kai thinks of a number, divides it by 4, then}\\\\ \\text{subtracts 3. The answer is 5. What was the number?}",
       "options": [
         "8",
         "32",
@@ -1571,7 +1571,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 0.2 × (15 − 5) + 1.5. Give your answer as a decimal.",
-      "latex": "\\text{Work out }0.2\\times (15-5)+1.5\\text{.}\\\\ \\text{Give your answer as a decimal.}",
+      "latex": "\\text{Work out } 0.2\\times (15-5)+1.5\\text{.}\\\\ \\text{Give your answer as a decimal.}",
       "acceptedAnswers": [
         "3.5"
       ],
@@ -1605,7 +1605,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At Fremantle Markets, Sol buys 3 pies at 4.50 dollars and 2 drinks at 2.75 dollars, paying with 20 dollars. Find the change.",
-      "latex": "\\text{At Fremantle Markets, Sol buys 3 pies}\\\\ \\text{at }\\$4.50\\text{ and 2 drinks at }\\$2.75\\text{,}\\\\ \\text{paying with }\\$20\\text{. Find the change.}",
+      "latex": "\\text{At Fremantle Markets, Sol buys 3 pies at } \\$4.50\\\\ \\text{and 2 drinks at } \\$2.75\\text{, paying with } \\$20\\text{.}\\\\ \\text{Find the change.}",
       "options": [
         "\\$1.00",
         "\\$12.00",
@@ -1657,7 +1657,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is always true for any whole numbers a, b and c?",
-      "latex": "\\text{Which is always true for any}\\\\ \\text{whole numbers }a,\\ b\\text{ and }c\\text{?}",
+      "latex": "\\text{Which is always true for any whole}\\\\ \\text{numbers } a,\\ b\\text{ and } c\\text{?}",
       "options": [
         "a-b=b-a",
         "a\\div b=b\\div a",
@@ -1675,7 +1675,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Adventure World tickets cost 49 dollars. Work out the cost of 21 tickets in your head. Type the number of dollars.",
-      "latex": "\\text{Adventure World tickets cost }\\$49\\text{.}\\\\ \\text{Work out the cost of 21 tickets in}\\\\ \\text{your head. Type the number of dollars.}",
+      "latex": "\\text{Adventure World tickets cost } \\$49\\text{.}\\\\ \\text{Work out the cost of 21 tickets in your head.}\\\\ \\text{Type the number of dollars.}",
       "acceptedAnswers": [
         "1029"
       ],
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At 5 am in the Perth Hills it is −2 °C. It rises 9 °C, then falls 4 °C. What is the temperature now?",
-      "latex": "\\text{At 5 am in the Perth Hills it is }{-}2^\\circ\\text{C.}\\\\ \\text{It rises }9^\\circ\\text{C, then falls }4^\\circ\\text{C.}\\\\ \\text{What is the temperature now?}",
+      "latex": "\\text{At 5 am in the Perth Hills it is } {-}2^\\circ\\\\ \\text{C. It rises } 9^\\circ\\text{ C, then falls } 4^\\circ\\text{ C.}\\\\ \\text{What is the temperature now?}",
       "options": [
         "-7^\\circ\\text{C}",
         "11^\\circ\\text{C}",
@@ -1727,7 +1727,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1.2 × (5 − 2.5) + 0.6 × 5.",
-      "latex": "\\text{Work out }1.2\\times (5-2.5)+0.6\\times 5\\text{.}",
+      "latex": "\\text{Work out } 1.2\\times (5-2.5)+0.6\\times 5\\text{.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is NOT a correct way to work out 16 × 25?",
-      "latex": "\\text{Which is NOT a correct way to}\\\\ \\text{work out }16\\times 25\\text{?}",
+      "latex": "\\text{Which is NOT a correct way to work out } 16\\times 25\\text{?}",
       "options": [
         "16\\times 20+5",
         "4\\times 4\\times 25",
@@ -1795,7 +1795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the smallest whole number that makes 6 × box − 5 > 30 true?",
-      "latex": "\\text{What is the smallest whole number}\\\\ \\text{that makes this true?}\\\\ 6\\times{\\square}-5>30",
+      "latex": "\\text{What is the smallest whole number that}\\\\ \\text{makes this true?}\\\\ 6\\times{\\square}-5>30",
       "options": [
         "6",
         "5",
@@ -1813,7 +1813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam works out 63 + 29 as 63 + 30 + 1. What is wrong?",
-      "latex": "\\text{Sam works out }63+29\\text{ as }63+30+1\\text{.}\\\\ \\text{What is wrong?}",
+      "latex": "\\text{Sam works out } 63+29\\text{ as } 63+30+1\\text{. What is wrong?}",
       "options": [
         "\\text{Nothing: it gives }92",
         "\\text{Should subtract 1, not add 1}",
@@ -1831,7 +1831,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Rottnest bike hire is 30 dollars per bike per day. A family hires 4 bikes for 3 days and gets 25 dollars off. What is the total? Type the number of dollars.",
-      "latex": "\\text{Rottnest bike hire is }\\$30\\text{ per bike per}\\\\ \\text{day. A family hires 4 bikes for 3 days}\\\\ \\text{and gets }\\$25\\text{ off. What is the total?}\\\\ \\text{Type the number of dollars.}",
+      "latex": "\\text{Rottnest bike hire is } \\$30\\text{ per bike per day.}\\\\ \\text{A family hires 4 bikes for 3 days}\\\\ \\text{and gets } \\$25\\text{ off. What is the total?}\\\\ \\text{Type the number of dollars.}",
       "acceptedAnswers": [
         "335"
       ],
@@ -1847,7 +1847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 12 − (−4) + (−9).",
-      "latex": "\\text{Work out }12-(-4)+(-9)\\text{.}",
+      "latex": "\\text{Work out } 12-(-4)+(-9)\\text{.}",
       "options": [
         "-1",
         "25",
@@ -1865,7 +1865,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/3 × (7.5 − 1.5) + 9 ÷ 3.",
-      "latex": "\\text{Work out }\\frac{2}{3}\\times (7.5-1.5)+9\\div 3\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{3}\\times (7.5-1.5)+9\\div 3\\text{.}",
       "options": [
         "6.5",
         "\\dfrac{13}{3}",

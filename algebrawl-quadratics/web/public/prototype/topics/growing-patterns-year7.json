@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 4n + 1. Type the term when n = 6.",
-      "latex": "\\text{A pattern has the rule }4n+1\\text{.}\\\\ \\text{Type the term when }n=6\\text{.}",
+      "latex": "\\text{A pattern has the rule } 4n+1\\text{.}\\\\ \\text{Type the term when } n=6\\text{.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -113,7 +113,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern has the rule 2n + 3. What is the term when n = 4?",
-      "latex": "\\text{A pattern has the rule }2n+3\\text{.}\\\\ \\text{What is the term when }n=4\\text{?}",
+      "latex": "\\text{A pattern has the rule } 2n+3\\text{.}\\\\ \\text{What is the term when } n=4\\text{?}",
       "options": [
         "8",
         "14",
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The pattern 2, 5, 8, … keeps going. What is the 6th term?",
-      "latex": "\\text{The pattern }2, 5, 8, \\dots\\text{ keeps going.}\\\\ \\text{What is the 6th term?}",
+      "latex": "\\text{The pattern } 2, 5, 8, \\dots\\text{ keeps going.}\\\\ \\text{What is the 6th term?}",
       "options": [
         "14",
         "17",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern has the rule 5n + 2. What is the 1st term?",
-      "latex": "\\text{A pattern has the rule }5n+2\\text{.}\\\\ \\text{What is the 1st term?}",
+      "latex": "\\text{A pattern has the rule } 5n+2\\text{.}\\\\ \\text{What is the 1st term?}",
       "options": [
         "2",
         "5",
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 3n + 2. Type the 10th term.",
-      "latex": "\\text{A pattern has the rule }3n+2\\text{.}\\\\ \\text{Type the 10th term.}",
+      "latex": "\\text{A pattern has the rule } 3n+2\\text{. Type the 10th term.}",
       "acceptedAnswers": [
         "32"
       ],
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Matchstick squares in a row: 1, 2 and 3 squares use 4, 7 and 10 sticks. How many sticks for 4 squares?",
-      "latex": "\\text{Matchstick squares in a row: 1, 2 and 3}\\\\ \\text{squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 4 squares?}",
+      "latex": "\\text{Matchstick squares in a row: 1, 2}\\\\ \\text{and 3 squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 4 squares?}",
       "options": [
         "13",
         "16",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Chairs needed: 2n + 4 for n tables. How many chairs for 3 tables?",
-      "latex": "\\text{Chairs needed: }2n+4\\text{ for }n\\text{ tables.}\\\\ \\text{How many chairs for 3 tables?}",
+      "latex": "\\text{Chairs needed: } 2n+4\\text{ for } n\\text{ tables.}\\\\ \\text{How many chairs for 3 tables?}",
       "options": [
         "14",
         "10",
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern starts at 10 and adds 5 each time. What is the 4th term?",
-      "latex": "\\text{A pattern starts at 10 and adds 5}\\\\ \\text{each time. What is the 4th term?}",
+      "latex": "\\text{A pattern starts at 10 and adds 5 each time.}\\\\ \\text{What is the 4th term?}",
       "options": [
         "25",
         "30",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Table: n = 1, 2, 3, 6; term = 6, 9, 12, ?. The table follows one pattern. What is the term when n = 6?",
-      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 6\\\\ \\hline \\text{Term} & 6 & 9 & 12 & ? \\end{array}\\\\ \\text{What is the term when }n=6\\text{?}",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 6\\\\ \\hline \\text{Term} & 6 & 9 & 12 & ? \\end{array}\\\\ \\text{What is the term when } n=6\\text{?}",
       "options": [
         "15",
         "18",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Table: n = 1, 2, 3, 5; term = 9, 14, 19, ?. The table follows one pattern. Type the term when n = 5.",
-      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 5\\\\ \\hline \\text{Term} & 9 & 14 & 19 & ? \\end{array}\\\\ \\text{Type the term when }n=5\\text{.}",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 5\\\\ \\hline \\text{Term} & 9 & 14 & 19 & ? \\end{array}\\\\ \\text{Type the term when } n=5\\text{.}",
       "acceptedAnswers": [
         "29"
       ],
@@ -321,7 +321,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shape 1 has 3 tiles. Each new shape has 2 more tiles than the one before. How many tiles in shape 5?",
-      "latex": "\\text{Shape 1 has 3 tiles. Each new shape}\\\\ \\text{has 2 more tiles than the one before.}\\\\ \\text{How many tiles in shape 5?}",
+      "latex": "\\text{Shape 1 has 3 tiles.}\\\\ \\text{Each new shape has 2 more tiles than the one}\\\\ \\text{before. How many tiles in shape 5?}",
       "options": [
         "13",
         "10",
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 5n − 2. Type the 8th term.",
-      "latex": "\\text{A pattern has the rule }5n-2\\text{.}\\\\ \\text{Type the 8th term.}",
+      "latex": "\\text{A pattern has the rule } 5n-2\\text{. Type the 8th term.}",
       "acceptedAnswers": [
         "38"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Points (term number, term) for the rule 2n + 1 are graphed. Which point is on the graph?",
-      "latex": "\\text{Points (term number, term) for the}\\\\ \\text{rule }2n+1\\text{ are graphed.}\\\\ \\text{Which point is on the graph?}",
+      "latex": "\\text{Points (term number, term) for the rule } 2n+1\\text{ are}\\\\ \\text{graphed. Which point is on the graph?}",
       "options": [
         "(3, 7)",
         "(7, 3)",
@@ -409,7 +409,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "1 café table seats 4, 2 joined tables seat 6 and 3 seat 8. Seats = 2n + 2. How many seats for 9 tables?",
-      "latex": "\\text{1 café table seats 4, 2 joined tables}\\\\ \\text{seat 6 and 3 seat 8. Seats = }2n+2\\text{.}\\\\ \\text{How many seats for 9 tables?}",
+      "latex": "\\text{1 café table seats 4, 2 joined tables}\\\\ \\text{seat 6 and 3 seat 8. Seats = } 2n+2\\text{.}\\\\ \\text{How many seats for 9 tables?}",
       "acceptedAnswers": [
         "20"
       ],
@@ -425,7 +425,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Stick triangles in a row: 1, 2 and 3 triangles use 3, 5 and 7 sticks. How many sticks for 6 triangles?",
-      "latex": "\\text{Stick triangles in a row: 1, 2 and 3}\\\\ \\text{triangles use 3, 5 and 7 sticks.}\\\\ \\text{How many sticks for 6 triangles?}",
+      "latex": "\\text{Stick triangles in a row: 1, 2 and}\\\\ \\text{3 triangles use 3, 5 and 7 sticks.}\\\\ \\text{How many sticks for 6 triangles?}",
       "options": [
         "13",
         "18",
@@ -443,7 +443,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which list gives the first four terms of the rule 4n + 2?",
-      "latex": "\\text{Which list gives the first four}\\\\ \\text{terms of the rule }4n+2\\text{?}",
+      "latex": "\\text{Which list gives the first four terms of}\\\\ \\text{the rule } 4n+2\\text{?}",
       "options": [
         "6, 8, 10, 12",
         "2, 6, 10, 14",
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (6, ?) is on the graph of the rule 3n + 2. Type the missing number.",
-      "latex": "\\text{The point }(6, ?)\\text{ is on the graph of}\\\\ \\text{the rule }3n+2\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{The point } (6, ?)\\text{ is on the graph of the rule}\\\\ 3n+2\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A netball club has 12 balls and buys 5 more each term. Which rule gives the balls after n terms?",
-      "latex": "\\text{A netball club has 12 balls and buys}\\\\ \\text{5 more each term. Which rule gives}\\\\ \\text{the balls after }n\\text{ terms?}",
+      "latex": "\\text{A netball club has 12 balls and buys 5 more each}\\\\ \\text{term. Which rule gives the balls after } n\\text{ terms?}",
       "options": [
         "12n+5",
         "5n+12",
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Points are (term number, term). Which set of points lies on the graph of the rule 3n?",
-      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set lies on the graph of }3n\\text{?}",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set lies on the graph of } 3n\\text{?}",
       "options": [
         "(3, 1), (6, 2), (9, 3)",
         "(1, 3), (2, 4), (3, 5)",
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 7n + 3. Type the 12th term.",
-      "latex": "\\text{A pattern has the rule }7n+3\\text{.}\\\\ \\text{Type the 12th term.}",
+      "latex": "\\text{A pattern has the rule } 7n+3\\text{. Type the 12th term.}",
       "acceptedAnswers": [
         "87"
       ],
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Table: n = 1, 2, 3, 10; term = 10, 13, 16, ?. The table follows one pattern. Type the term when n = 10.",
-      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 10\\\\ \\hline \\text{Term} & 10 & 13 & 16 & ? \\end{array}\\\\ \\text{Type the term when }n=10\\text{.}",
+      "latex": "\\text{The table follows one pattern.}\\\\ \\begin{array}{c|cccc} n & 1 & 2 & 3 & 10\\\\ \\hline \\text{Term} & 10 & 13 & 16 & ? \\end{array}\\\\ \\text{Type the term when } n=10\\text{.}",
       "acceptedAnswers": [
         "37"
       ],
@@ -633,7 +633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Hexagons of sticks in a row use 6, 11, 16 and 21 sticks. Which rule gives the sticks for n hexagons?",
-      "latex": "\\text{Hexagons of sticks in a row use}\\\\ \\text{6, 11, 16 and 21 sticks. Which rule}\\\\ \\text{gives the sticks for }n\\text{ hexagons?}",
+      "latex": "\\text{Hexagons of sticks in a row}\\\\ \\text{use 6, 11, 16 and 21 sticks.}\\\\ \\text{Which rule gives the sticks for } n\\text{ hexagons?}",
       "options": [
         "5n+1",
         "6n",
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A gym charges a 20 dollar joining fee plus 15 dollars per week. Which rule gives the cost in dollars for n weeks?",
-      "latex": "\\text{A gym charges a }\\$20\\text{ joining fee plus}\\\\ \\$15\\text{ per week. Which rule gives}\\\\ \\text{the cost in dollars for }n\\text{ weeks?}",
+      "latex": "\\text{A gym charges a } \\$20\\text{ joining fee plus } \\$15\\text{ per week.}\\\\ \\text{Which rule gives the cost in dollars for } n\\text{ weeks?}",
       "options": [
         "20n+15",
         "35n",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Bike hire on Rottnest costs 10 dollars plus 6 dollars per hour. Find the cost for 7 hours. Type the number only.",
-      "latex": "\\text{Bike hire on Rottnest costs }\\$10\\\\ \\text{plus }\\$6\\text{ per hour. Find the cost}\\\\ \\text{for 7 hours. Type the number only.}",
+      "latex": "\\text{Bike hire on Rottnest costs } \\$10\\text{ plus } \\$6\\text{ per hour.}\\\\ \\text{Find the cost for 7 hours. Type the number only.}",
       "acceptedAnswers": [
         "52"
       ],
@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sticks needed: 3n + 1 for shape n. Which shape number uses 46 sticks?",
-      "latex": "\\text{Sticks needed: }3n+1\\text{ for shape }n\\text{.}\\\\ \\text{Which shape number uses 46 sticks?}",
+      "latex": "\\text{Sticks needed: } 3n+1\\text{ for shape } n\\text{.}\\\\ \\text{Which shape number uses 46 sticks?}",
       "options": [
         "45",
         "139",
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which pattern has the rule 6n − 1?",
-      "latex": "\\text{Which pattern has the rule }6n-1\\text{?}",
+      "latex": "\\text{Which pattern has the rule } 6n-1\\text{?}",
       "options": [
         "6, 12, 18, 24",
         "7, 13, 19, 25",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Joined café tables seat 2n + 2 people for n tables. How many tables are needed to seat 30 people?",
-      "latex": "\\text{Joined café tables seat }2n+2\\text{ people}\\\\ \\text{for }n\\text{ tables. How many tables}\\\\ \\text{are needed to seat 30 people?}",
+      "latex": "\\text{Joined café tables seat } 2n+2\\text{ people for } n\\text{ tables.}\\\\ \\text{How many tables are needed to seat 30 people?}",
       "acceptedAnswers": [
         "14"
       ],
@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tree is 120 cm tall and grows 15 cm each year. How tall will it be after 6 years?",
-      "latex": "\\text{A tree is 120 cm tall and grows}\\\\ \\text{15 cm each year. How tall will it be}\\\\ \\text{after 6 years?}",
+      "latex": "\\text{A tree is 120 cm tall and grows 15 cm each year.}\\\\ \\text{How tall will it be after 6 years?}",
       "options": [
         "90\\text{ cm}",
         "225\\text{ cm}",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In the pattern 7, 12, 17, 22, …, which term number is 97?",
-      "latex": "\\text{In the pattern }7, 12, 17, 22, \\dots\\text{,}\\\\ \\text{which term number is 97?}",
+      "latex": "\\text{In the pattern } 7, 12, 17, 22, \\dots\\text{, which}\\\\ \\text{term number is 97?}",
       "options": [
         "18",
         "19",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (n, 31) is on the graph of the rule 4n + 3. Type the value of n.",
-      "latex": "\\text{The point }(n, 31)\\text{ is on the graph}\\\\ \\text{of the rule }4n+3\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "latex": "\\text{The point } (n, 31)\\text{ is on the graph of the rule}\\\\ 4n+3\\text{. Type the value of } n\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ari saves the same amount each week. The totals after weeks 1, 2 and 3 are 14, 20 and 26 dollars. In which week will the total be 80 dollars?",
-      "latex": "\\text{Ari saves the same amount each week.}\\\\ \\text{Weeks 1, 2, 3 totals: }\\$14, \\$20, \\$26\\text{.}\\\\ \\text{In which week will the total be }\\$80\\text{?}",
+      "latex": "\\text{Ari saves the same amount each week.}\\\\ \\text{Weeks 1, 2, 3 totals: } \\$14, \\$20, \\$26\\text{.}\\\\ \\text{In which week will the total be } \\$80\\text{?}",
       "options": [
         "11",
         "13",
@@ -859,7 +859,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A row of stick houses: 1 house uses 6 sticks and each extra house adds 5. Which rule gives the sticks for n houses?",
-      "latex": "\\text{A row of stick houses: 1 house uses 6}\\\\ \\text{sticks and each extra house adds 5.}\\\\ \\text{Which rule gives sticks for }n\\text{ houses?}",
+      "latex": "\\text{A row of stick houses: 1 house uses}\\\\ \\text{6 sticks and each extra house adds 5.}\\\\ \\text{Which rule gives sticks for } n\\text{ houses?}",
       "options": [
         "6n",
         "5n+1",
@@ -877,7 +877,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 9n + 4. Type the 11th term.",
-      "latex": "\\text{A pattern has the rule }9n+4\\text{.}\\\\ \\text{Type the 11th term.}",
+      "latex": "\\text{A pattern has the rule } 9n+4\\text{. Type the 11th term.}",
       "acceptedAnswers": [
         "103"
       ],
@@ -893,7 +893,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The pattern 3, 7, 11, 15, … keeps going. Which number is NOT in the pattern?",
-      "latex": "\\text{The pattern }3, 7, 11, 15, \\dots\\text{ keeps going.}\\\\ \\text{Which number is NOT in the pattern?}",
+      "latex": "\\text{The pattern } 3, 7, 11, 15, \\dots\\text{ keeps going.}\\\\ \\text{Which number is NOT in the pattern?}",
       "options": [
         "41",
         "23",
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A taxi costs 8, 11 and 14 dollars for 1, 2 and 3 km. The pattern continues. What is the cost for 12 km?",
-      "latex": "\\text{A taxi costs }\\$8, \\$11\\text{ and }\\$14\\text{ for}\\\\ \\text{1, 2 and 3 km. The pattern continues.}\\\\ \\text{What is the cost for 12 km?}",
+      "latex": "\\text{A taxi costs } \\$8, \\$11\\text{ and } \\$14\\text{ for 1, 2 and 3 km.}\\\\ \\text{The pattern continues. What is the cost for 12 km?}",
       "options": [
         "\\$41",
         "\\$36",
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 5n + 3. Which term number has the value 73?",
-      "latex": "\\text{A pattern has the rule }5n+3\\text{.}\\\\ \\text{Which term number has the value 73?}",
+      "latex": "\\text{A pattern has the rule } 5n+3\\text{.}\\\\ \\text{Which term number has the value 73?}",
       "acceptedAnswers": [
         "14"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For 6, 10, 14, 18, …, a student says the 10th term is 60, since 6 × 10 = 60. What is the correct 10th term?",
-      "latex": "\\text{For }6, 10, 14, 18, \\dots\\text{, a student says}\\\\ \\text{the 10th term is 60, since }6\\times10=60\\text{.}\\\\ \\text{What is the correct 10th term?}",
+      "latex": "\\text{For } 6, 10, 14, 18, \\dots\\text{, a student}\\\\ \\text{says the 10th term is 60, since } 6\\times10=60\\text{.}\\\\ \\text{What is the correct 10th term?}",
       "options": [
         "42",
         "60",
@@ -1033,7 +1033,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The square numbers are 1, 4, 9, 16, … Type the 8th square number.",
-      "latex": "\\text{The square numbers are }1, 4, 9, 16, \\dots\\\\ \\text{Type the 8th square number.}",
+      "latex": "\\text{The square numbers are } 1, 4, 9, 16, \\dots\\text{ Type the}\\\\ \\text{8th square number.}",
       "acceptedAnswers": [
         "64"
       ],
@@ -1049,7 +1049,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern starts 5, 10, 20, 40 and keeps doubling. What is the 6th term?",
-      "latex": "\\text{A pattern starts 5, 10, 20, 40 and}\\\\ \\text{keeps doubling. What is the 6th term?}",
+      "latex": "\\text{A pattern starts 5, 10, 20, 40 and keeps doubling.}\\\\ \\text{What is the 6th term?}",
       "options": [
         "80",
         "60",
@@ -1119,7 +1119,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern has the rule n² + 1. What is the 5th term?",
-      "latex": "\\text{A pattern has the rule }n^2+1\\text{.}\\\\ \\text{What is the 5th term?}",
+      "latex": "\\text{A pattern has the rule } n^2+1\\text{.}\\\\ \\text{What is the 5th term?}",
       "options": [
         "11",
         "36",
@@ -1137,7 +1137,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A post has 3 likes on day 1, 6 on day 2 and 12 on day 3. The likes keep doubling. Type the likes on day 6.",
-      "latex": "\\text{A post has 3 likes on day 1, 6 on day 2}\\\\ \\text{and 12 on day 3. The likes keep}\\\\ \\text{doubling. Type the likes on day 6.}",
+      "latex": "\\text{A post has 3 likes on day 1, 6 on day 2}\\\\ \\text{and 12 on day 3. The likes keep doubling.}\\\\ \\text{Type the likes on day 6.}",
       "acceptedAnswers": [
         "96"
       ],
@@ -1153,7 +1153,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shape n is a square of tiles, n tiles long and n tiles wide. How many tiles in shape 9?",
-      "latex": "\\text{Shape }n\\text{ is a square of tiles,}\\\\ n\\text{ tiles long and }n\\text{ tiles wide.}\\\\ \\text{How many tiles in shape 9?}",
+      "latex": "\\text{Shape } n\\text{ is a square of tiles, } n\\text{ tiles long and } n\\\\ \\text{tiles wide. How many tiles in shape 9?}",
       "options": [
         "18",
         "36",
@@ -1189,7 +1189,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In the pattern 1, 4, 9, 16, 25, …, which term number is 100?",
-      "latex": "\\text{In the pattern }1, 4, 9, 16, 25, \\dots\\text{,}\\\\ \\text{which term number is 100?}",
+      "latex": "\\text{In the pattern } 1, 4, 9, 16, 25, \\dots\\text{, which term}\\\\ \\text{number is 100?}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Type the 7th term.",
-      "latex": "\\text{The pattern }1, 3, 6, 10, \\dots\\text{ adds}\\\\ \\text{2, then 3, then 4, and so on.}\\\\ \\text{Type the 7th term.}",
+      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3,}\\\\ \\text{then 4, and so on. Type the 7th term.}",
       "acceptedAnswers": [
         "28"
       ],
@@ -1327,7 +1327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Points are (term number, term). Which set of points could come from a linear pattern?",
-      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear}\\\\ \\text{pattern?}",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear pattern?}",
       "options": [
         "(1, 2), (2, 4), (3, 8)",
         "(1, 1), (2, 4), (3, 9)",
@@ -1345,7 +1345,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Matchstick squares in a row: 1, 2 and 3 squares use 4, 7 and 10 sticks. How many sticks for 50 squares?",
-      "latex": "\\text{Matchstick squares in a row: 1, 2 and 3}\\\\ \\text{squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 50 squares?}",
+      "latex": "\\text{Matchstick squares in a row: 1, 2}\\\\ \\text{and 3 squares use 4, 7 and 10 sticks.}\\\\ \\text{How many sticks for 50 squares?}",
       "acceptedAnswers": [
         "151"
       ],
@@ -1361,7 +1361,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which list gives the first four terms of the rule n² + 2?",
-      "latex": "\\text{Which list gives the first four}\\\\ \\text{terms of the rule }n^2+2\\text{?}",
+      "latex": "\\text{Which list gives the first four terms of}\\\\ \\text{the rule } n^2+2\\text{?}",
       "options": [
         "3, 6, 11, 18",
         "3, 4, 5, 6",
@@ -1397,7 +1397,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The pattern 1, 2, 4, 8, … keeps doubling. Type the 10th term.",
-      "latex": "\\text{The pattern }1, 2, 4, 8, \\dots\\text{ keeps}\\\\ \\text{doubling. Type the 10th term.}",
+      "latex": "\\text{The pattern } 1, 2, 4, 8, \\dots\\text{ keeps doubling.}\\\\ \\text{Type the 10th term.}",
       "acceptedAnswers": [
         "512"
       ],
@@ -1413,7 +1413,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern has the rule 5n + 4. Which number is a term of the pattern?",
-      "latex": "\\text{A pattern has the rule }5n+4\\text{.}\\\\ \\text{Which number is a term of the pattern?}",
+      "latex": "\\text{A pattern has the rule } 5n+4\\text{.}\\\\ \\text{Which number is a term of the pattern?}",
       "options": [
         "100",
         "104",
@@ -1431,7 +1431,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The points (1, 7), (2, 10), (3, 13), (4, 16) are graphed. Which rule do they follow?",
-      "latex": "\\text{The points }(1, 7), (2, 10)\\text{,}\\\\ (3, 13), (4, 16)\\text{ are graphed.}\\\\ \\text{Which rule do they follow?}",
+      "latex": "\\text{The points } (1, 7), (2, 10)\\text{, } (3, 13), (4, 16)\\text{ are}\\\\ \\text{graphed. Which rule do they follow?}",
       "options": [
         "3n+7",
         "7n+3",
@@ -1465,7 +1465,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pattern starts at 4 and doubles each time. What is the 6th term?",
-      "latex": "\\text{A pattern starts at 4 and doubles}\\\\ \\text{each time. What is the 6th term?}",
+      "latex": "\\text{A pattern starts at 4 and doubles each time.}\\\\ \\text{What is the 6th term?}",
       "options": [
         "64",
         "48",
@@ -1501,7 +1501,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule 4n + 1. Which term number has the value 201?",
-      "latex": "\\text{A pattern has the rule }4n+1\\text{.}\\\\ \\text{Which term number has the value 201?}",
+      "latex": "\\text{A pattern has the rule } 4n+1\\text{.}\\\\ \\text{Which term number has the value 201?}",
       "acceptedAnswers": [
         "50"
       ],
@@ -1517,7 +1517,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is the pattern 2, 6, 12, 20, … linear?",
-      "latex": "\\text{Is the pattern }2, 6, 12, 20, \\dots\\text{ linear?}",
+      "latex": "\\text{Is the pattern } 2, 6, 12, 20, \\dots\\text{ linear?}",
       "options": [
         "\\text{Yes, it adds 4 each time}",
         "\\text{Yes, the steps are equal}",
@@ -1553,7 +1553,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (n, 45) is on the graph of the rule 2n + 5. Type the value of n.",
-      "latex": "\\text{The point }(n, 45)\\text{ is on the graph}\\\\ \\text{of the rule }2n+5\\text{.}\\\\ \\text{Type the value of }n\\text{.}",
+      "latex": "\\text{The point } (n, 45)\\text{ is on the graph of the rule}\\\\ 2n+5\\text{. Type the value of } n\\text{.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -1587,7 +1587,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "1 table seats 6: 2 per side, 1 per end. Each joined table adds 4 seats. Which rule gives the seats for n tables?",
-      "latex": "\\text{1 table seats 6: 2 per side, 1 per end.}\\\\ \\text{Each joined table adds 4 seats. Which}\\\\ \\text{rule gives the seats for }n\\text{ tables?}",
+      "latex": "\\text{1 table seats 6: 2 per side, 1 per}\\\\ \\text{end. Each joined table adds 4 seats.}\\\\ \\text{Which rule gives the seats for } n\\text{ tables?}",
       "options": [
         "4n+2",
         "6n",
@@ -1605,7 +1605,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A row of n joined tables seats 4n + 2 people. How many tables are needed to seat 82 people?",
-      "latex": "\\text{A row of }n\\text{ joined tables seats }4n+2\\\\ \\text{people. How many tables are needed}\\\\ \\text{to seat 82 people?}",
+      "latex": "\\text{A row of } n\\text{ joined tables seats } 4n+2\\text{ people.}\\\\ \\text{How many tables are needed to seat 82 people?}",
       "acceptedAnswers": [
         "20"
       ],
@@ -1621,7 +1621,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pattern A has the rule n² and pattern B has the rule 4n + 5. For which n is A first bigger than B?",
-      "latex": "\\text{Pattern A has the rule }n^2\\text{ and}\\\\ \\text{pattern B has the rule }4n+5\\text{.}\\\\ \\text{For which }n\\text{ is A first bigger than B?}",
+      "latex": "\\text{Pattern A has the rule } n^2\\text{ and pattern B has the}\\\\ \\text{rule } 4n+5\\text{. For which } n\\text{ is A first bigger than B?}",
       "options": [
         "5",
         "4",
@@ -1639,7 +1639,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A linear pattern adds 5 each time. Its 10th term is 57. What is its 1st term?",
-      "latex": "\\text{A linear pattern adds 5 each time.}\\\\ \\text{Its 10th term is 57.}\\\\ \\text{What is its 1st term?}",
+      "latex": "\\text{A linear pattern adds 5 each time.}\\\\ \\text{Its 10th term is 57. What is its 1st term?}",
       "options": [
         "7",
         "52",
@@ -1657,7 +1657,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a linear pattern the 3rd term is 17 and the 4th term is 22. Type the 20th term.",
-      "latex": "\\text{In a linear pattern the 3rd term is 17}\\\\ \\text{and the 4th term is 22.}\\\\ \\text{Type the 20th term.}",
+      "latex": "\\text{In a linear pattern the 3rd term is 17 and the 4th}\\\\ \\text{term is 22. Type the 20th term.}",
       "acceptedAnswers": [
         "102"
       ],
@@ -1673,7 +1673,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shape n is a square of tiles, n by n. How many tiles are added to go from shape 9 to shape 10?",
-      "latex": "\\text{Shape }n\\text{ is a square of tiles, }n\\text{ by }n\\text{.}\\\\ \\text{How many tiles are added to go}\\\\ \\text{from shape 9 to shape 10?}",
+      "latex": "\\text{Shape } n\\text{ is a square of tiles, } n\\text{ by } n\\text{.}\\\\ \\text{How many tiles are added to go from shape}\\\\ \\text{9 to shape 10?}",
       "options": [
         "1",
         "19",
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shape n uses 3n + 1 sticks. With 95 sticks, what is the biggest shape number that can be made?",
-      "latex": "\\text{Shape }n\\text{ uses }3n+1\\text{ sticks.}\\\\ \\text{With 95 sticks, what is the biggest}\\\\ \\text{shape number that can be made?}",
+      "latex": "\\text{Shape } n\\text{ uses } 3n+1\\text{ sticks.}\\\\ \\text{With 95 sticks, what is the biggest shape number}\\\\ \\text{that can be made?}",
       "options": [
         "31",
         "32",
@@ -1709,7 +1709,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "1 person sends a message on day 1. Then 2, 4, 8, … send it, doubling each day. On which day do 256 people send it?",
-      "latex": "\\text{1 person sends a message on day 1.}\\\\ \\text{Then 2, 4, 8, … send it, doubling}\\\\ \\text{each day. On which day do 256 send it?}",
+      "latex": "\\text{1 person sends a message on day 1.}\\\\ \\text{Then 2, 4, 8, … send it, doubling each day.}\\\\ \\text{On which day do 256 send it?}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1725,7 +1725,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The pattern 4, 12, 36, 108, … keeps going. What is the 6th term?",
-      "latex": "\\text{The pattern }4, 12, 36, 108, \\dots\\text{ keeps}\\\\ \\text{going. What is the 6th term?}",
+      "latex": "\\text{The pattern } 4, 12, 36, 108, \\dots\\text{ keeps going.}\\\\ \\text{What is the 6th term?}",
       "options": [
         "324",
         "432",
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Points are (term number, term). Which set could come from a linear pattern? Watch the term numbers.",
-      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear}\\\\ \\text{pattern? Watch the term numbers.}",
+      "latex": "\\text{Points are (term number, term).}\\\\ \\text{Which set could come from a linear pattern?}\\\\ \\text{Watch the term numbers.}",
       "options": [
         "(1, 3), (2, 7), (4, 11)",
         "(1, 3), (2, 7), (4, 15)",
@@ -1761,7 +1761,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The pattern 1, 3, 6, 10, … adds 2, then 3, then 4, and so on. Which term number is 55?",
-      "latex": "\\text{The pattern }1, 3, 6, 10, \\dots\\text{ adds}\\\\ \\text{2, then 3, then 4, and so on.}\\\\ \\text{Which term number is 55?}",
+      "latex": "\\text{The pattern } 1, 3, 6, 10, \\dots\\text{ adds 2, then 3,}\\\\ \\text{then 4, and so on. Which term number is 55?}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1777,7 +1777,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shape n uses 3n + 4 sticks. Which is the first shape that needs more than 100 sticks?",
-      "latex": "\\text{Shape }n\\text{ uses }3n+4\\text{ sticks. Which is the}\\\\ \\text{first shape that needs more than}\\\\ \\text{100 sticks?}",
+      "latex": "\\text{Shape } n\\text{ uses } 3n+4\\text{ sticks.}\\\\ \\text{Which is the first shape that needs more than}\\\\ \\text{100 sticks?}",
       "options": [
         "32",
         "35",
@@ -1795,7 +1795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point is on the graph of the rule 2n + 6 and also on the graph of the rule 4n?",
-      "latex": "\\text{Which point is on the graph of the}\\\\ \\text{rule }2n+6\\text{ and also on the graph}\\\\ \\text{of the rule }4n\\text{?}",
+      "latex": "\\text{Which point is on the graph of the rule } 2n+6\\text{ and}\\\\ \\text{also on the graph of the rule } 4n\\text{?}",
       "options": [
         "(12, 3)",
         "(2, 8)",
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pattern has the rule n² + 5. Which term number has the value 149?",
-      "latex": "\\text{A pattern has the rule }n^2+5\\text{.}\\\\ \\text{Which term number has the value 149?}",
+      "latex": "\\text{A pattern has the rule } n^2+5\\text{.}\\\\ \\text{Which term number has the value 149?}",
       "acceptedAnswers": [
         "12"
       ],
@@ -1847,7 +1847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Dots form rectangles: 2, 6, 12, 20, 30. Shape n is n rows of n + 1 dots. How many dots in shape 10?",
-      "latex": "\\text{Dots form rectangles: 2, 6, 12, 20, 30.}\\\\ \\text{Shape }n\\text{ is }n\\text{ rows of }n+1\\text{ dots.}\\\\ \\text{How many dots in shape 10?}",
+      "latex": "\\text{Dots form rectangles: 2, 6, 12, 20,}\\\\ \\text{30. Shape } n\\text{ is } n\\text{ rows of } n+1\\text{ dots.}\\\\ \\text{How many dots in shape 10?}",
       "options": [
         "100",
         "90",
@@ -1881,7 +1881,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After weeks 1, 2, 3, … the totals are: plan A 10, 20, 30, … dollars; plan B 2, 4, 8, … dollars (doubling). After how many weeks is B first ahead?",
-      "latex": "\\text{After weeks 1, 2, 3, … the totals are:}\\\\ \\text{plan A }\\$10, \\$20, \\$30, \\dots\\\\ \\text{plan B }\\$2, \\$4, \\$8, \\dots\\text{ (doubling).}\\\\ \\text{After how many weeks is B first ahead?}",
+      "latex": "\\text{After weeks 1, 2, 3, … the totals are:}\\\\ \\text{plan A }\\$10, \\$20, \\$30, \\dots\\\\ \\text{plan B } \\$2, \\$4, \\$8, \\dots\\text{ (doubling).}\\\\ \\text{After how many weeks is B first ahead?}",
       "options": [
         "6",
         "5",

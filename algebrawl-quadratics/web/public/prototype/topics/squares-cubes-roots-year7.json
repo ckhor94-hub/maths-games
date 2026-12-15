@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 6².",
-      "latex": "\\text{Work out }6^2\\text{.}",
+      "latex": "\\text{Work out } 6^2\\text{.}",
       "options": [
         "12",
         "8",
@@ -45,7 +45,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as 5 × 5?",
-      "latex": "\\text{Which is the same as }5\\times 5\\text{?}",
+      "latex": "\\text{Which is the same as } 5\\times 5\\text{?}",
       "options": [
         "5^2",
         "2^5",
@@ -63,7 +63,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 9².",
-      "latex": "\\text{Work out }9^2\\text{.}",
+      "latex": "\\text{Work out } 9^2\\text{.}",
       "acceptedAnswers": [
         "81"
       ],
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √49.",
-      "latex": "\\text{Work out }\\sqrt{49}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{49}\\text{.}",
       "options": [
         "24.5",
         "8",
@@ -97,7 +97,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2³.",
-      "latex": "\\text{Work out }2^3\\text{.}",
+      "latex": "\\text{Work out } 2^3\\text{.}",
       "options": [
         "6",
         "8",
@@ -115,7 +115,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √100.",
-      "latex": "\\text{Work out }\\sqrt{100}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{100}\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3³.",
-      "latex": "\\text{Work out }3^3\\text{.}",
+      "latex": "\\text{Work out } 3^3\\text{.}",
       "options": [
         "9",
         "27",
@@ -149,7 +149,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out the cube root of 27.",
-      "latex": "\\text{Work out }\\sqrt[3]{27}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt[3]{27}\\text{.}",
       "options": [
         "9",
         "13.5",
@@ -167,7 +167,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 7².",
-      "latex": "\\text{Work out }7^2\\text{.}",
+      "latex": "\\text{Work out } 7^2\\text{.}",
       "acceptedAnswers": [
         "49"
       ],
@@ -201,7 +201,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as 4 × 4 × 4?",
-      "latex": "\\text{Which is the same as }4\\times 4\\times 4\\text{?}",
+      "latex": "\\text{Which is the same as } 4\\times 4\\times 4\\text{?}",
       "options": [
         "4^2",
         "3^4",
@@ -219,7 +219,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 10².",
-      "latex": "\\text{Work out }10^2\\text{.}",
+      "latex": "\\text{Work out } 10^2\\text{.}",
       "acceptedAnswers": [
         "100"
       ],
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √81.",
-      "latex": "\\text{Work out }\\sqrt{81}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{81}\\text{.}",
       "options": [
         "40.5",
         "27",
@@ -271,7 +271,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out the cube root of 8.",
-      "latex": "\\text{Work out }\\sqrt[3]{8}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt[3]{8}\\text{.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as 8²?",
-      "latex": "\\text{Which is the same as }8^2\\text{?}",
+      "latex": "\\text{Which is the same as } 8^2\\text{?}",
       "options": [
         "8\\times 2",
         "2\\times 2\\times 2",
@@ -305,7 +305,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 11².",
-      "latex": "\\text{Work out }11^2\\text{.}",
+      "latex": "\\text{Work out } 11^2\\text{.}",
       "options": [
         "121",
         "22",
@@ -323,7 +323,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √64.",
-      "latex": "\\text{Work out }\\sqrt{64}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{64}\\text{.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -339,7 +339,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 13².",
-      "latex": "\\text{Work out }13^2\\text{.}",
+      "latex": "\\text{Work out } 13^2\\text{.}",
       "options": [
         "26",
         "169",
@@ -357,7 +357,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √144.",
-      "latex": "\\text{Work out }\\sqrt{144}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{144}\\text{.}",
       "options": [
         "72",
         "14",
@@ -375,7 +375,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 5³.",
-      "latex": "\\text{Work out }5^3\\text{.}",
+      "latex": "\\text{Work out } 5^3\\text{.}",
       "acceptedAnswers": [
         "125"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out the cube root of 1000.",
-      "latex": "\\text{Work out }\\sqrt[3]{1000}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt[3]{1000}\\text{.}",
       "options": [
         "10",
         "100",
@@ -427,7 +427,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 15².",
-      "latex": "\\text{Work out }15^2\\text{.}",
+      "latex": "\\text{Work out } 15^2\\text{.}",
       "acceptedAnswers": [
         "225"
       ],
@@ -443,7 +443,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √196.",
-      "latex": "\\text{Work out }\\sqrt{196}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{196}\\text{.}",
       "options": [
         "14",
         "98",
@@ -461,7 +461,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 10³.",
-      "latex": "\\text{Work out }10^3\\text{.}",
+      "latex": "\\text{Work out } 10^3\\text{.}",
       "options": [
         "30",
         "100",
@@ -479,7 +479,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √169.",
-      "latex": "\\text{Work out }\\sqrt{169}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{169}\\text{.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -513,7 +513,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 12².",
-      "latex": "\\text{Work out }12^2\\text{.}",
+      "latex": "\\text{Work out } 12^2\\text{.}",
       "options": [
         "24",
         "144",
@@ -531,7 +531,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out the cube root of 125.",
-      "latex": "\\text{Work out }\\sqrt[3]{125}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt[3]{125}\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement about 121 is true?",
-      "latex": "\\text{Which statement about }121\\text{ is true?}",
+      "latex": "\\text{Which statement about } 121\\text{ is true?}",
       "options": [
         "11^2=22",
         "\\sqrt{121}=60.5",
@@ -565,7 +565,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 14².",
-      "latex": "\\text{Work out }14^2\\text{.}",
+      "latex": "\\text{Work out } 14^2\\text{.}",
       "options": [
         "196",
         "28",
@@ -583,7 +583,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 3² + 4².",
-      "latex": "\\text{Work out }3^2+4^2\\text{.}",
+      "latex": "\\text{Work out } 3^2+4^2\\text{.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -617,7 +617,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √225.",
-      "latex": "\\text{Work out }\\sqrt{225}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{225}\\text{.}",
       "options": [
         "112.5",
         "25",
@@ -635,7 +635,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √36 + √25.",
-      "latex": "\\text{Work out }\\sqrt{36}+\\sqrt{25}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{36}+\\sqrt{25}\\text{.}",
       "acceptedAnswers": [
         "11"
       ],
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square tile has sides of 9 cm. What is its area?",
-      "latex": "\\text{A square tile has sides of }9\\text{ cm.}\\\\ \\text{What is its area?}",
+      "latex": "\\text{A square tile has sides of } 9\\text{ cm. What is its area?}",
       "options": [
         "36\\text{ cm}^{2}",
         "18\\text{ cm}^{2}",
@@ -669,7 +669,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube-shaped box has edges of 3 cm. What is its volume?",
-      "latex": "\\text{A cube-shaped box has edges of }3\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A cube-shaped box has edges of } 3\\text{ cm.}\\\\ \\text{What is its volume?}",
       "options": [
         "9\\text{ cm}^{3}",
         "27\\text{ cm}^{3}",
@@ -687,7 +687,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A school hall has chairs set out in 13 rows of 13. How many chairs are there?",
-      "latex": "\\text{A school hall has chairs set out in}\\\\ 13\\text{ rows of }13\\text{.}\\\\ \\text{How many chairs are there?}",
+      "latex": "\\text{A school hall has chairs set out in } 13\\text{ rows of}\\\\ 13\\text{. How many chairs are there?}",
       "acceptedAnswers": [
         "169"
       ],
@@ -721,7 +721,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2³ + 3².",
-      "latex": "\\text{Work out }2^3+3^2\\text{.}",
+      "latex": "\\text{Work out } 2^3+3^2\\text{.}",
       "options": [
         "17",
         "12",
@@ -739,7 +739,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 10² − 8².",
-      "latex": "\\text{Work out }10^2-8^2\\text{.}",
+      "latex": "\\text{Work out } 10^2-8^2\\text{.}",
       "acceptedAnswers": [
         "36"
       ],
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √144 − √49.",
-      "latex": "\\text{Work out }\\sqrt{144}-\\sqrt{49}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{144}-\\sqrt{49}\\text{.}",
       "options": [
         "95",
         "47.5",
@@ -773,7 +773,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is both a square number and a cube number?",
-      "latex": "\\text{Which number is both a square}\\\\ \\text{number and a cube number?}",
+      "latex": "\\text{Which number is both a square number and}\\\\ \\text{a cube number?}",
       "options": [
         "64",
         "16",
@@ -791,7 +791,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A big cube is made from small cubes, with 4 small cubes along each edge. How many small cubes are used?",
-      "latex": "\\text{A big cube is made from small cubes,}\\\\ \\text{with }4\\text{ small cubes along each edge.}\\\\ \\text{How many small cubes are used?}",
+      "latex": "\\text{A big cube is made from small cubes,}\\\\ \\text{with } 4\\text{ small cubes along each edge.}\\\\ \\text{How many small cubes are used?}",
       "acceptedAnswers": [
         "64"
       ],
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as 6 × 6 × 6?",
-      "latex": "\\text{Which is the same as }6\\times 6\\times 6\\text{?}",
+      "latex": "\\text{Which is the same as } 6\\times 6\\times 6\\text{?}",
       "options": [
         "6^2",
         "6^3",
@@ -825,7 +825,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square training grid at netball has sides of 15 m. What is its area?",
-      "latex": "\\text{A square training grid at netball has}\\\\ \\text{sides of }15\\text{ m. What is its area?}",
+      "latex": "\\text{A square training grid at netball has sides of}\\\\ 15\\text{ m. What is its area?}",
       "options": [
         "60\\text{ m}^{2}",
         "30\\text{ m}^{2}",
@@ -843,7 +843,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √121 × √4.",
-      "latex": "\\text{Work out }\\sqrt{121}\\times\\sqrt{4}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{121}\\times\\sqrt{4}\\text{.}",
       "acceptedAnswers": [
         "22"
       ],
@@ -877,7 +877,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam writes 4³ = 12. What did Sam do wrong?",
-      "latex": "\\text{Sam writes }4^3=12\\text{.}\\\\ \\text{What did Sam do wrong?}",
+      "latex": "\\text{Sam writes } 4^3=12\\text{. What did Sam do wrong?}",
       "options": [
         "\\text{Nothing: }4^3=12",
         "\\text{Did }3\\times 3\\times 3\\times 3",
@@ -895,7 +895,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 5³ − 10².",
-      "latex": "\\text{Work out }5^3-10^2\\text{.}",
+      "latex": "\\text{Work out } 5^3-10^2\\text{.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A box holds 5 layers of cubes. Each layer is 5 rows of 5 cubes. How many cubes are in the box?",
-      "latex": "\\text{A box holds }5\\text{ layers of cubes. Each}\\\\ \\text{layer is }5\\text{ rows of }5\\text{ cubes.}\\\\ \\text{How many cubes are in the box?}",
+      "latex": "\\text{A box holds } 5\\text{ layers of cubes.}\\\\ \\text{Each layer is } 5\\text{ rows of } 5\\text{ cubes.}\\\\ \\text{How many cubes are in the box?}",
       "options": [
         "15",
         "125",
@@ -929,7 +929,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which has the same value as √64?",
-      "latex": "\\text{Which has the same value as }\\sqrt{64}\\text{?}",
+      "latex": "\\text{Which has the same value as } \\sqrt{64}\\text{?}",
       "options": [
         "8^2",
         "32",
@@ -947,7 +947,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A chessboard has 8 rows of 8 squares. How many small squares are on 3 boards?",
-      "latex": "\\text{A chessboard has }8\\text{ rows of }8\\text{ squares.}\\\\ \\text{How many small squares are on }3\\text{ boards?}",
+      "latex": "\\text{A chessboard has } 8\\text{ rows of } 8\\text{ squares.}\\\\ \\text{How many small squares are on } 3\\text{ boards?}",
       "acceptedAnswers": [
         "192"
       ],
@@ -963,7 +963,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "√50 lies between which two whole numbers?",
-      "latex": "\\sqrt{50}\\text{ lies between which two}\\\\ \\text{whole numbers?}",
+      "latex": "\\sqrt{50}\\text{ lies between which two whole numbers?}",
       "options": [
         "7\\text{ and }8",
         "25\\text{ and }26",
@@ -981,7 +981,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has an area of 81 cm². How long is each side?",
-      "latex": "\\text{A square has an area of }81\\text{ cm}^{2}\\text{.}\\\\ \\text{How long is each side?}",
+      "latex": "\\text{A square has an area of } 81\\text{ cm } ^{2}\\text{.}\\\\ \\text{How long is each side?}",
       "options": [
         "40.5\\text{ cm}",
         "20.25\\text{ cm}",
@@ -999,7 +999,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube has a volume of 64 cm³. How long is each edge in cm? Type the number only.",
-      "latex": "\\text{A cube has a volume of }64\\text{ cm}^{3}\\text{.}\\\\ \\text{How long is each edge in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A cube has a volume of } 64\\text{ cm } ^{3}\\text{.}\\\\ \\text{How long is each edge in cm? Type the number only.}",
       "acceptedAnswers": [
         "4",
         "4cm"
@@ -1034,7 +1034,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Compare √64 and 2³.",
-      "latex": "\\text{Compare }\\sqrt{64}\\text{ and }2^3\\text{.}",
+      "latex": "\\text{Compare } \\sqrt{64}\\text{ and } 2^3\\text{.}",
       "options": [
         "\\sqrt{64}\\text{ is greater}",
         "2^3\\text{ is greater}",
@@ -1052,7 +1052,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out the square root of (9 + 16).",
-      "latex": "\\text{Work out }\\sqrt{9+16}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{9+16}\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1068,7 +1068,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out √9 + √16.",
-      "latex": "\\text{Work out }\\sqrt{9}+\\sqrt{16}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{9}+\\sqrt{16}\\text{.}",
       "options": [
         "5",
         "25",
@@ -1086,7 +1086,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "√20 lies between which two whole numbers?",
-      "latex": "\\sqrt{20}\\text{ lies between which two}\\\\ \\text{whole numbers?}",
+      "latex": "\\sqrt{20}\\text{ lies between which two whole numbers?}",
       "options": [
         "10\\text{ and }11",
         "4\\text{ and }5",
@@ -1104,7 +1104,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square garden bed has an area of 36 m². How long is each side? Type the number of metres.",
-      "latex": "\\text{A square garden bed has an area}\\\\ \\text{of }36\\text{ m}^{2}\\text{. How long is each side?}\\\\ \\text{Type the number of metres.}",
+      "latex": "\\text{A square garden bed has an area of } 36\\text{ m } ^{2}\\text{.}\\\\ \\text{How long is each side? Type the number of metres.}",
       "acceptedAnswers": [
         "6",
         "6m"
@@ -1139,7 +1139,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube has edges of 10 cm. What is its volume?",
-      "latex": "\\text{A cube has edges of }10\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A cube has edges of } 10\\text{ cm. What is its volume?}",
       "options": [
         "1000\\text{ cm}^{3}",
         "30\\text{ cm}^{3}",
@@ -1157,7 +1157,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which whole number multiplied by itself gives 225?",
-      "latex": "\\text{Which whole number multiplied}\\\\ \\text{by itself gives }225\\text{?}",
+      "latex": "\\text{Which whole number multiplied by}\\\\ \\text{itself gives } 225\\text{?}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1191,7 +1191,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out the square root of (100 − 36).",
-      "latex": "\\text{Work out }\\sqrt{100-36}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{100-36}\\text{.}",
       "options": [
         "4",
         "64",
@@ -1209,7 +1209,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2³ × 5².",
-      "latex": "\\text{Work out }2^3\\times 5^2\\text{.}",
+      "latex": "\\text{Work out } 2^3\\times 5^2\\text{.}",
       "acceptedAnswers": [
         "200"
       ],
@@ -1225,7 +1225,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "√70 lies between 8 and 9. Which is true?",
-      "latex": "\\sqrt{70}\\text{ lies between }8\\text{ and }9\\text{.}\\\\ \\text{Which is true?}",
+      "latex": "\\sqrt{70}\\text{ lies between } 8\\text{ and } 9\\text{. Which is true?}",
       "options": [
         "\\text{It is closer to }8",
         "\\text{It is closer to }9",
@@ -1261,7 +1261,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "√75 lies between two consecutive whole numbers. Type the smaller one.",
-      "latex": "\\sqrt{75}\\text{ lies between two consecutive}\\\\ \\text{whole numbers. Type the smaller one.}",
+      "latex": "\\sqrt{75}\\text{ lies between two consecutive whole numbers.}\\\\ \\text{Type the smaller one.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1277,7 +1277,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square courtyard in Fremantle has an area of 121 m². What is its perimeter?",
-      "latex": "\\text{A square courtyard in Fremantle has an}\\\\ \\text{area of }121\\text{ m}^{2}\\text{. What is its perimeter?}",
+      "latex": "\\text{A square courtyard in Fremantle has an area of}\\\\ 121\\text{ m } ^{2}\\text{. What is its perimeter?}",
       "options": [
         "11\\text{ m}",
         "30.25\\text{ m}",
@@ -1295,7 +1295,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out the square root of (36 + 64).",
-      "latex": "\\text{Work out }\\sqrt{36+64}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{36+64}\\text{.}",
       "options": [
         "14",
         "100",
@@ -1313,7 +1313,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube-shaped box has a volume of 1000 cm³. How long is each edge? Type the number of cm.",
-      "latex": "\\text{A cube-shaped box has a volume of}\\\\ 1000\\text{ cm}^{3}\\text{. How long is each edge?}\\\\ \\text{Type the number of cm.}",
+      "latex": "\\text{A cube-shaped box has a volume of } 1000\\text{ cm } ^{3}\\text{.}\\\\ \\text{How long is each edge? Type the number of cm.}",
       "acceptedAnswers": [
         "10",
         "10cm"
@@ -1366,7 +1366,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square sandpit has a perimeter of 24 m. What is its area? Type the number of square metres.",
-      "latex": "\\text{A square sandpit has a perimeter}\\\\ \\text{of }24\\text{ m. What is its area?}\\\\ \\text{Type the number of square metres.}",
+      "latex": "\\text{A square sandpit has a perimeter}\\\\ \\text{of } 24\\text{ m. What is its area?}\\\\ \\text{Type the number of square metres.}",
       "acceptedAnswers": [
         "36",
         "36m2",
@@ -1384,7 +1384,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square tile has an area of 400 cm². How long is each side?",
-      "latex": "\\text{A square tile has an area of}\\\\ 400\\text{ cm}^{2}\\text{. How long is each side?}",
+      "latex": "\\text{A square tile has an area of } 400\\text{ cm } ^{2}\\text{.}\\\\ \\text{How long is each side?}",
       "options": [
         "20\\text{ cm}",
         "200\\text{ cm}",
@@ -1420,7 +1420,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "√200 lies between two consecutive whole numbers. Type the smaller one.",
-      "latex": "\\sqrt{200}\\text{ lies between two consecutive}\\\\ \\text{whole numbers. Type the smaller one.}",
+      "latex": "\\sqrt{200}\\text{ lies between two consecutive whole numbers.}\\\\ \\text{Type the smaller one.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1436,7 +1436,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two cubes have edges of 2 cm and 3 cm. What is their total volume?",
-      "latex": "\\text{Two cubes have edges of }2\\text{ cm and }3\\text{ cm.}\\\\ \\text{What is their total volume?}",
+      "latex": "\\text{Two cubes have edges of } 2\\text{ cm and } 3\\text{ cm.}\\\\ \\text{What is their total volume?}",
       "options": [
         "125\\text{ cm}^{3}",
         "13\\text{ cm}^{3}",
@@ -1472,7 +1472,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square vegetable patch has an area of 169 m². How long is one side? Type the number of metres.",
-      "latex": "\\text{A square vegetable patch has an}\\\\ \\text{area of }169\\text{ m}^{2}\\text{. How long is one}\\\\ \\text{side? Type the number of metres.}",
+      "latex": "\\text{A square vegetable patch has an area of } 169\\text{ m } ^{2}\\text{.}\\\\ \\text{How long is one side? Type the number of metres.}",
       "acceptedAnswers": [
         "13",
         "13m"
@@ -1489,7 +1489,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has an area of 16 cm². A cube has edges of that same length. What is the volume of the cube?",
-      "latex": "\\text{A square has an area of }16\\text{ cm}^{2}\\text{.}\\\\ \\text{A cube has edges of that same length.}\\\\ \\text{What is the volume of the cube?}",
+      "latex": "\\text{A square has an area of } 16\\text{ cm } ^{2}\\text{.}\\\\ \\text{A cube has edges of that same length.}\\\\ \\text{What is the volume of the cube?}",
       "options": [
         "16\\text{ cm}^{3}",
         "256\\text{ cm}^{3}",
@@ -1507,7 +1507,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which square number is greater than 50, less than 100 and even?",
-      "latex": "\\text{Which square number is greater than}\\\\ 50\\text{, less than }100\\text{ and even?}",
+      "latex": "\\text{Which square number is greater than } 50\\text{, less}\\\\ \\text{than } 100\\text{ and even?}",
       "options": [
         "36",
         "81",
@@ -1525,7 +1525,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out √144 − ∛64.",
-      "latex": "\\text{Work out }\\sqrt{144}-\\sqrt[3]{64}\\text{.}",
+      "latex": "\\text{Work out } \\sqrt{144}-\\sqrt[3]{64}\\text{.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1541,7 +1541,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square photo has an area of 225 cm². It is cut into 9 equal squares, 3 by 3. How long is each small square's side?",
-      "latex": "\\text{A square photo has an area of }225\\text{ cm}^{2}\\text{.}\\\\ \\text{It is cut into }9\\text{ equal squares, }3\\text{ by }3\\text{.}\\\\ \\text{How long is each small square's side?}",
+      "latex": "\\text{A square photo has an area of } 225\\text{ cm } ^{2}\\text{.}\\\\ \\text{It is cut into } 9\\text{ equal squares, } 3\\text{ by } 3\\text{.}\\\\ \\text{How long is each small square's side?}",
       "options": [
         "5\\text{ cm}",
         "25\\text{ cm}",
@@ -1577,7 +1577,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A large cube is made from 125 small cubes. How many small cubes are along each edge?",
-      "latex": "\\text{A large cube is made from }125\\text{ small}\\\\ \\text{cubes. How many small cubes are}\\\\ \\text{along each edge?}",
+      "latex": "\\text{A large cube is made from } 125\\text{ small cubes.}\\\\ \\text{How many small cubes are along each edge?}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1611,7 +1611,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square lawn has an area of 196 m². Fencing costs 5 dollars per metre. What does it cost to fence all 4 sides?",
-      "latex": "\\text{A square lawn has an area of }196\\text{ m}^{2}\\text{.}\\\\ \\text{Fencing costs }\\$5\\text{ per metre. What does}\\\\ \\text{it cost to fence all 4 sides?}",
+      "latex": "\\text{A square lawn has an area of } 196\\text{ m}\\\\ ^{2}\\text{. Fencing costs } \\$5\\text{ per metre.}\\\\ \\text{What does it cost to fence all 4 sides?}",
       "options": [
         "\\$280",
         "\\$980",
@@ -1629,7 +1629,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many whole numbers lie between √50 and √150?",
-      "latex": "\\text{How many whole numbers lie}\\\\ \\text{between }\\sqrt{50}\\text{ and }\\sqrt{150}\\text{?}",
+      "latex": "\\text{How many whole numbers lie between } \\sqrt{50}\\text{ and } \\sqrt{150}\\text{?}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1645,7 +1645,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out both sides. Which statement is true?",
-      "latex": "\\text{Work out both sides. Which}\\\\ \\text{statement is true?}",
+      "latex": "\\text{Work out both sides. Which statement is true?}",
       "options": [
         "\\sqrt{16+9}=\\sqrt{16}+\\sqrt{9}",
         "\\sqrt{16}-\\sqrt{9}=\\sqrt{7}",
@@ -1663,7 +1663,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A stack of 4 identical cube boxes is 20 cm tall. What is the volume of one box?",
-      "latex": "\\text{A stack of }4\\text{ identical cube boxes is}\\\\ 20\\text{ cm tall. What is the volume of}\\\\ \\text{one box?}",
+      "latex": "\\text{A stack of } 4\\text{ identical cube boxes is } 20\\text{ cm tall.}\\\\ \\text{What is the volume of one box?}",
       "options": [
         "25\\text{ cm}^{3}",
         "8000\\text{ cm}^{3}",
@@ -1681,7 +1681,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Four squares, each with area 81 cm², are put in a row to make a rectangle. What is its perimeter in cm? Type the number only.",
-      "latex": "\\text{Four squares, each with area }81\\text{ cm}^{2}\\text{,}\\\\ \\text{are put in a row to make a rectangle.}\\\\ \\text{What is its perimeter in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Four squares, each with area } 81\\text{ cm } ^{2}\\text{,}\\\\ \\text{are put in a row to make a rectangle.}\\\\ \\text{What is its perimeter in cm? Type the number only.}",
       "acceptedAnswers": [
         "90",
         "90cm"
@@ -1698,7 +1698,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many whole numbers have a square root between 5 and 6?",
-      "latex": "\\text{How many whole numbers have a square}\\\\ \\text{root between }5\\text{ and }6\\text{?}",
+      "latex": "\\text{How many whole numbers have a square root}\\\\ \\text{between } 5\\text{ and } 6\\text{?}",
       "options": [
         "11",
         "12",
@@ -1734,7 +1734,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube has a volume of 1000 cm³. It is cut into small cubes with 2 cm edges. How many small cubes are there?",
-      "latex": "\\text{A cube has a volume of }1000\\text{ cm}^{3}\\text{. It is}\\\\ \\text{cut into small cubes with }2\\text{ cm edges.}\\\\ \\text{How many small cubes are there?}",
+      "latex": "\\text{A cube has a volume of } 1000\\text{ cm } ^{3}\\text{.}\\\\ \\text{It is cut into small cubes with } 2\\text{ cm edges.}\\\\ \\text{How many small cubes are there?}",
       "acceptedAnswers": [
         "125"
       ],
@@ -1750,7 +1750,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "√200 + √9 lies between which two whole numbers?",
-      "latex": "\\sqrt{200}+\\sqrt{9}\\text{ lies between which}\\\\ \\text{two whole numbers?}",
+      "latex": "\\sqrt{200}+\\sqrt{9}\\text{ lies between which two whole numbers?}",
       "options": [
         "17\\text{ and }18",
         "14\\text{ and }15",
@@ -1768,7 +1768,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The sides of a square are doubled from 6 cm to 12 cm. How many times bigger is the area?",
-      "latex": "\\text{The sides of a square are doubled}\\\\ \\text{from }6\\text{ cm to }12\\text{ cm. How many times}\\\\ \\text{bigger is the area?}",
+      "latex": "\\text{The sides of a square are doubled from } 6\\text{ cm to}\\\\ 12\\text{ cm. How many times bigger is the area?}",
       "options": [
         "2",
         "4",
@@ -1786,7 +1786,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two cubes have volumes of 8 cm³ and 125 cm³. How much longer is the bigger cube's edge? Type the number of cm.",
-      "latex": "\\text{Two cubes have volumes of }8\\text{ cm}^{3}\\text{ and}\\\\ 125\\text{ cm}^{3}\\text{. How much longer is the}\\\\ \\text{bigger cube's edge?}\\\\ \\text{Type the number of cm.}",
+      "latex": "\\text{Two cubes have volumes of } 8\\text{ cm } ^{3}\\text{ and } 125\\text{ cm}\\\\ ^{3}\\text{. How much longer is the bigger cube's edge?}\\\\ \\text{Type the number of cm.}",
       "acceptedAnswers": [
         "3",
         "3cm"
@@ -1803,7 +1803,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has the same perimeter as a 10 m by 6 m rectangle. What is the area of the square?",
-      "latex": "\\text{A square has the same perimeter as a}\\\\ 10\\text{ m by }6\\text{ m rectangle.}\\\\ \\text{What is the area of the square?}",
+      "latex": "\\text{A square has the same perimeter as a } 10\\text{ m by } 6\\text{ m}\\\\ \\text{rectangle. What is the area of the square?}",
       "options": [
         "64\\text{ m}^{2}",
         "60\\text{ m}^{2}",
@@ -1839,7 +1839,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square vegetable patch has area 64 m². Posts go every 2 m around the edge, including the corners. How many posts?",
-      "latex": "\\text{A square vegetable patch has area }64\\text{ m}^{2}\\text{.}\\\\ \\text{Posts go every }2\\text{ m around the edge,}\\\\ \\text{including the corners. How many posts?}",
+      "latex": "\\text{A square vegetable patch has area } 64\\text{ m } ^{2}\\text{.}\\\\ \\text{Posts go every } 2\\text{ m around the edge, including the}\\\\ \\text{corners. How many posts?}",
       "acceptedAnswers": [
         "16"
       ],
@@ -1855,7 +1855,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai estimates that √90 is about 45. What is wrong?",
-      "latex": "\\text{Kai estimates that }\\sqrt{90}\\text{ is about }45\\text{.}\\\\ \\text{What is wrong?}",
+      "latex": "\\text{Kai estimates that } \\sqrt{90}\\text{ is about } 45\\text{. What is wrong?}",
       "options": [
         "\\text{Halved it; nearest is }10",
         "\\text{Nothing: }45\\text{ is right}",
@@ -1873,7 +1873,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has an area of 49 cm². Another square has sides 3 cm longer. What is the area of the new square?",
-      "latex": "\\text{A square has an area of }49\\text{ cm}^{2}\\text{. Another}\\\\ \\text{square has sides }3\\text{ cm longer.}\\\\ \\text{What is the area of the new square?}",
+      "latex": "\\text{A square has an area of } 49\\text{ cm } ^{2}\\text{.}\\\\ \\text{Another square has sides } 3\\text{ cm longer.}\\\\ \\text{What is the area of the new square?}",
       "options": [
         "52\\text{ cm}^{2}",
         "58\\text{ cm}^{2}",
@@ -1891,7 +1891,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many square numbers are greater than 1 and less than 200?",
-      "latex": "\\text{How many square numbers are greater}\\\\ \\text{than }1\\text{ and less than }200\\text{?}",
+      "latex": "\\text{How many square numbers are greater than } 1\\text{ and}\\\\ \\text{less than } 200\\text{?}",
       "acceptedAnswers": [
         "13"
       ],

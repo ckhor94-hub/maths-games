@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write one half as a decimal.",
-      "latex": "\\text{Write }\\frac{1}{2}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{1}{2}\\text{ as a decimal.}",
       "options": [
         "0.12",
         "0.5",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 0.3 as a fraction. Type it like 1/5.",
-      "latex": "\\text{Write }0.3\\text{ as a fraction.}\\\\ \\text{Type it like 1/5.}",
+      "latex": "\\text{Write } 0.3\\text{ as a fraction. Type it like 1/5.}",
       "acceptedAnswers": [
         "3/10"
       ],
@@ -61,7 +61,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write one quarter as a percentage.",
-      "latex": "\\text{Write }\\frac{1}{4}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{1}{4}\\text{ as a percentage.}",
       "options": [
         "4\\%",
         "14\\%",
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 75% as a fraction in simplest form.",
-      "latex": "\\text{Write }75\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Write } 75\\%\\text{ as a fraction in simplest form.}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{7}{5}",
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 40% as a decimal.",
-      "latex": "\\text{Write }40\\%\\text{ as a decimal.}",
+      "latex": "\\text{Write } 40\\%\\text{ as a decimal.}",
       "acceptedAnswers": [
         "0.4"
       ],
@@ -113,7 +113,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.25 as a percentage.",
-      "latex": "\\text{Write }0.25\\text{ as a percentage.}",
+      "latex": "\\text{Write } 0.25\\text{ as a percentage.}",
       "options": [
         "2.5\\%",
         "0.25\\%",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write three tenths as a percentage.",
-      "latex": "\\text{Write }\\frac{3}{10}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{3}{10}\\text{ as a percentage.}",
       "options": [
         "3\\%",
         "310\\%",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write three quarters as a decimal.",
-      "latex": "\\text{Write }\\frac{3}{4}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{3}{4}\\text{ as a decimal.}",
       "acceptedAnswers": [
         "0.75"
       ],
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equal to 0.7?",
-      "latex": "\\text{Which fraction is equal to }0.7\\text{?}",
+      "latex": "\\text{Which fraction is equal to } 0.7\\text{?}",
       "options": [
         "\\dfrac{7}{10}",
         "\\dfrac{7}{100}",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write two fifths as a decimal.",
-      "latex": "\\text{Write }\\frac{2}{5}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{2}{5}\\text{ as a decimal.}",
       "options": [
         "2.5",
         "0.25",
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 50% as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }50\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 50\\%\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "1/2"
       ],
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write one fifth as a percentage.",
-      "latex": "\\text{Write }\\frac{1}{5}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{1}{5}\\text{ as a percentage.}",
       "options": [
         "5\\%",
         "20\\%",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 60% as a decimal.",
-      "latex": "\\text{Write }60\\%\\text{ as a decimal.}",
+      "latex": "\\text{Write } 60\\%\\text{ as a decimal.}",
       "options": [
         "0.6",
         "0.06",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 0.25 as a fraction in simplest form. Type it like 3/5.",
-      "latex": "\\text{Write }0.25\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/5.}",
+      "latex": "\\text{Write } 0.25\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/5.}",
       "acceptedAnswers": [
         "1/4"
       ],
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write six eighths in simplest form.",
-      "latex": "\\text{Write }\\frac{6}{8}\\text{ in simplest form.}",
+      "latex": "\\text{Write } \\frac{6}{8}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{3}{8}",
         "\\dfrac{4}{3}",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which percentage is equal to 0.1?",
-      "latex": "\\text{Which percentage is equal to }0.1\\text{?}",
+      "latex": "\\text{Which percentage is equal to } 0.1\\text{?}",
       "options": [
         "1\\%",
         "10\\%",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 20% as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }20\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 20\\%\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "1/5"
       ],
@@ -321,7 +321,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write four hundredths as a percentage.",
-      "latex": "\\text{Write }\\frac{4}{100}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{4}{100}\\text{ as a percentage.}",
       "options": [
         "40\\%",
         "0.04\\%",
@@ -339,7 +339,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 10% of 80 dollars.",
-      "latex": "\\text{Find }10\\%\\text{ of }\\$80\\text{.}",
+      "latex": "\\text{Find } 10\\%\\text{ of } \\$80\\text{.}",
       "options": [
         "\\$10",
         "\\$8",
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find 50% of 64 kg. Type the number only.",
-      "latex": "\\text{Find }50\\%\\text{ of }64\\text{ kg.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Find } 50\\%\\text{ of } 64\\text{ kg. Type the number only.}",
       "acceptedAnswers": [
         "32",
         "32kg"
@@ -374,7 +374,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 25% of 120.",
-      "latex": "\\text{Find }25\\%\\text{ of }120\\text{.}",
+      "latex": "\\text{Find } 25\\%\\text{ of } 120\\text{.}",
       "options": [
         "25",
         "40",
@@ -392,7 +392,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 20% of 45.",
-      "latex": "\\text{Find }20\\%\\text{ of }45\\text{.}",
+      "latex": "\\text{Find } 20\\%\\text{ of } 45\\text{.}",
       "options": [
         "9",
         "4.5",
@@ -410,7 +410,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 7 out of 10 as a percentage. Type the number only.",
-      "latex": "\\text{Write }7\\text{ out of }10\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } 7\\text{ out of } 10\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "70",
         "70%"
@@ -427,7 +427,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 15 out of 20 as a percentage.",
-      "latex": "\\text{Write }15\\text{ out of }20\\text{ as a percentage.}",
+      "latex": "\\text{Write } 15\\text{ out of } 20\\text{ as a percentage.}",
       "options": [
         "15\\%",
         "30\\%",
@@ -445,7 +445,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 18 out of 25 as a percentage.",
-      "latex": "\\text{Write }18\\text{ out of }25\\text{ as a percentage.}",
+      "latex": "\\text{Write } 18\\text{ out of } 25\\text{ as a percentage.}",
       "options": [
         "18\\%",
         "36\\%",
@@ -463,7 +463,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 0.35 as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }0.35\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 0.35\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "7/20"
       ],
@@ -479,7 +479,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A science test is out of 50. Mia scores 43. What is her score as a percentage?",
-      "latex": "\\text{A science test is out of }50\\text{.}\\\\ \\text{Mia scores }43\\text{. What is her}\\\\ \\text{score as a percentage?}",
+      "latex": "\\text{A science test is out of } 50\\text{. Mia scores } 43\\text{.}\\\\ \\text{What is her score as a percentage?}",
       "options": [
         "86\\%",
         "43\\%",
@@ -497,7 +497,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 25% of 2 kg, in grams.",
-      "latex": "\\text{Find }25\\%\\text{ of }2\\text{ kg, in grams.}",
+      "latex": "\\text{Find } 25\\%\\text{ of } 2\\text{ kg, in grams.}",
       "options": [
         "0.5\\text{ g}",
         "50\\text{ g}",
@@ -515,7 +515,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find 10% of 35 dollars. Type the amount in dollars.",
-      "latex": "\\text{Find }10\\%\\text{ of }\\$35\\text{.}\\\\ \\text{Type the amount in dollars.}",
+      "latex": "\\text{Find } 10\\%\\text{ of } \\$35\\text{. Type the amount in dollars.}",
       "acceptedAnswers": [
         "3.5",
         "3.50"
@@ -532,7 +532,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 45% as a fraction in simplest form.",
-      "latex": "\\text{Write }45\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Write } 45\\%\\text{ as a fraction in simplest form.}",
       "options": [
         "\\dfrac{4}{5}",
         "\\dfrac{9}{20}",
@@ -550,7 +550,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.08 as a percentage.",
-      "latex": "\\text{Write }0.08\\text{ as a percentage.}",
+      "latex": "\\text{Write } 0.08\\text{ as a percentage.}",
       "options": [
         "8\\%",
         "80\\%",
@@ -568,7 +568,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 13 out of 20 as a percentage. Type the number only.",
-      "latex": "\\text{Write }13\\text{ out of }20\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } 13\\text{ out of } 20\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "65",
         "65%"
@@ -585,7 +585,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 5% of 60.",
-      "latex": "\\text{Find }5\\%\\text{ of }60\\text{.}",
+      "latex": "\\text{Find } 5\\%\\text{ of } 60\\text{.}",
       "options": [
         "6",
         "12",
@@ -603,7 +603,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write nine twentieths as a decimal.",
-      "latex": "\\text{Write }\\frac{9}{20}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{9}{20}\\text{ as a decimal.}",
       "options": [
         "0.9",
         "0.45",
@@ -621,7 +621,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write three fifths as a percentage. Type the number only.",
-      "latex": "\\text{Write }\\frac{3}{5}\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } \\frac{3}{5}\\text{ as a percentage. Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60%"
@@ -638,7 +638,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The canteen sold 40 pies. 25% were vegetarian. How many were vegetarian?",
-      "latex": "\\text{The canteen sold }40\\text{ pies.}\\\\ 25\\%\\text{ were vegetarian.}\\\\ \\text{How many were vegetarian?}",
+      "latex": "\\text{The canteen sold } 40\\text{ pies. } 25\\%\\text{ were vegetarian.}\\\\ \\text{How many were vegetarian?}",
       "options": [
         "25",
         "15",
@@ -656,7 +656,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A Rottnest ferry has 50 seats. 35 seats are taken. What percentage of the seats are taken?",
-      "latex": "\\text{A Rottnest ferry has }50\\text{ seats.}\\\\ 35\\text{ seats are taken. What percentage}\\\\ \\text{of the seats are taken?}",
+      "latex": "\\text{A Rottnest ferry has } 50\\text{ seats. } 35\\text{ seats are taken.}\\\\ \\text{What percentage of the seats are taken?}",
       "options": [
         "35\\%",
         "70\\%",
@@ -674,7 +674,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A sausage sizzle has 60 sausages. 20% are vegetarian. How many are vegetarian?",
-      "latex": "\\text{A sausage sizzle has }60\\text{ sausages.}\\\\ 20\\%\\text{ are vegetarian. How many}\\\\ \\text{are vegetarian?}",
+      "latex": "\\text{A sausage sizzle has } 60\\text{ sausages. } 20\\%\\text{ are}\\\\ \\text{vegetarian. How many are vegetarian?}",
       "acceptedAnswers": [
         "12"
       ],
@@ -708,7 +708,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A footy team won 15 of its 20 games. What fraction did it win? Give the simplest form, typed like 2/5.",
-      "latex": "\\text{A footy team won }15\\text{ of its }20\\text{ games.}\\\\ \\text{What fraction did it win? Give the}\\\\ \\text{simplest form, typed like 2/5.}",
+      "latex": "\\text{A footy team won } 15\\text{ of its } 20\\\\ \\text{games. What fraction did it win?}\\\\ \\text{Give the simplest form, typed like 2/5.}",
       "acceptedAnswers": [
         "3/4"
       ],
@@ -724,7 +724,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A surf club has 80 members. 25% are juniors. How many juniors are there?",
-      "latex": "\\text{A surf club has }80\\text{ members.}\\\\ 25\\%\\text{ are juniors.}\\\\ \\text{How many juniors are there?}",
+      "latex": "\\text{A surf club has } 80\\text{ members. } 25\\%\\text{ are juniors.}\\\\ \\text{How many juniors are there?}",
       "options": [
         "20",
         "25",
@@ -760,7 +760,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A netball goal shooter scores 18 goals from 20 shots. What percentage of shots went in? Type the number only.",
-      "latex": "\\text{A netball goal shooter scores}\\\\ 18\\text{ goals from }20\\text{ shots. What}\\\\ \\text{percentage of shots went in?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A netball goal shooter scores } 18\\text{ goals from}\\\\ 20\\text{ shots. What percentage of shots went in?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "90",
         "90%"
@@ -777,7 +777,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cap costs 40 dollars. In a sale, the discount is 25% of the price. How many dollars is the discount?",
-      "latex": "\\text{A cap costs }\\$40\\text{. In a sale, the}\\\\ \\text{discount is }25\\%\\text{ of the price.}\\\\ \\text{How many dollars is the discount?}",
+      "latex": "\\text{A cap costs } \\$40\\text{.}\\\\ \\text{In a sale, the discount is } 25\\%\\text{ of the price.}\\\\ \\text{How many dollars is the discount?}",
       "options": [
         "\\$25",
         "\\$4",
@@ -795,7 +795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which pair is NOT equal: 0.6 and three fifths, 0.05 and 5%, one eighth and 0.18, 1.5 and 150%?",
-      "latex": "\\text{Which pair is NOT equal:}\\\\ 0.6\\text{ and }\\dfrac{3}{5},\\ 0.05\\text{ and }5\\%,\\\\ \\dfrac{1}{8}\\text{ and }0.18,\\ 1.5\\text{ and }150\\%\\text{?}",
+      "latex": "\\text{Which pair is NOT equal: } 0.6\\text{ and } \\dfrac{3}{5},\\ 0.05\\text{ and } 5\\%,\\\\ \\dfrac{1}{8}\\text{ and } 0.18,\\ 1.5\\text{ and } 150\\%\\text{?}",
       "options": [
         "\\dfrac{1}{8}\\text{ and }0.18",
         "0.6\\text{ and }\\dfrac{3}{5}",
@@ -813,7 +813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A class has 25 students. 40% walk to school. How many walk to school?",
-      "latex": "\\text{A class has }25\\text{ students.}\\\\ 40\\%\\text{ walk to school.}\\\\ \\text{How many walk to school?}",
+      "latex": "\\text{A class has } 25\\text{ students. } 40\\%\\text{ walk to school.}\\\\ \\text{How many walk to school?}",
       "acceptedAnswers": [
         "10"
       ],
@@ -829,7 +829,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai scores 21 out of 25 in spelling and 17 out of 20 in maths. Which result is better?",
-      "latex": "\\text{Kai scores }21\\text{ out of }25\\text{ in spelling}\\\\ \\text{and }17\\text{ out of }20\\text{ in maths.}\\\\ \\text{Which result is better?}",
+      "latex": "\\text{Kai scores } 21\\text{ out of } 25\\text{ in spelling and } 17\\text{ out of}\\\\ 20\\text{ in maths. Which result is better?}",
       "options": [
         "\\text{Spelling, }84\\%",
         "\\text{Spelling, as }21>17",
@@ -847,7 +847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 2 L water bottle is 30% full. How many mL of water are in it?",
-      "latex": "\\text{A }2\\text{ L water bottle is }30\\%\\text{ full.}\\\\ \\text{How many mL of water are in it?}",
+      "latex": "\\text{A } 2\\text{ L water bottle is } 30\\%\\text{ full.}\\\\ \\text{How many mL of water are in it?}",
       "options": [
         "60\\text{ mL}",
         "600\\text{ mL}",
@@ -865,7 +865,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "There are 50 people at Cottesloe Beach. 12 are swimming. What percentage are swimming?",
-      "latex": "\\text{There are }50\\text{ people at Cottesloe}\\\\ \\text{Beach. }12\\text{ are swimming. What}\\\\ \\text{percentage are swimming?}",
+      "latex": "\\text{There are } 50\\text{ people at Cottesloe Beach. } 12\\text{ are}\\\\ \\text{swimming. What percentage are swimming?}",
       "options": [
         "24\\%",
         "12\\%",
@@ -883,7 +883,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as 25% of 60?",
-      "latex": "\\text{Which is the same as }25\\%\\text{ of }60\\text{?}",
+      "latex": "\\text{Which is the same as } 25\\%\\text{ of } 60\\text{?}",
       "options": [
         "\\dfrac{1}{25}\\text{ of }60",
         "60-25",
@@ -901,7 +901,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pizza is cut into 8 equal slices. Ari eats 2 slices. What percentage of the pizza did Ari eat?",
-      "latex": "\\text{A pizza is cut into }8\\text{ equal slices.}\\\\ \\text{Ari eats }2\\text{ slices. What percentage}\\\\ \\text{of the pizza did Ari eat?}",
+      "latex": "\\text{A pizza is cut into } 8\\text{ equal}\\\\ \\text{slices. Ari eats } 2\\text{ slices.}\\\\ \\text{What percentage of the pizza did Ari eat?}",
       "options": [
         "20\\%",
         "25\\%",
@@ -919,7 +919,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7 out of 20 students play cricket. What percentage play cricket? Type the number only.",
-      "latex": "7\\text{ out of }20\\text{ students play cricket.}\\\\ \\text{What percentage play cricket?}\\\\ \\text{Type the number only.}",
+      "latex": "7\\text{ out of } 20\\text{ students play cricket.}\\\\ \\text{What percentage play cricket?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "35",
         "35%"
@@ -936,7 +936,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school fundraiser aims for 200 dollars. So far it has raised 50 dollars. What percentage of the goal is that?",
-      "latex": "\\text{A school fundraiser aims for }\\$200\\text{.}\\\\ \\text{So far it has raised }\\$50\\text{. What}\\\\ \\text{percentage of the goal is that?}",
+      "latex": "\\text{A school fundraiser aims for}\\\\ \\$200\\text{. So far it has raised } \\$50\\text{.}\\\\ \\text{What percentage of the goal is that?}",
       "options": [
         "50\\%",
         "4\\%",
@@ -954,7 +954,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A jar has 20 lollies. 5 are red and the rest are green. What percentage are green? Type the number only.",
-      "latex": "\\text{A jar has }20\\text{ lollies. }5\\text{ are red}\\\\ \\text{and the rest are green. What}\\\\ \\text{percentage are green?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A jar has } 20\\text{ lollies. } 5\\text{ are red and the}\\\\ \\text{rest are green. What percentage are green?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "75",
         "75%"
@@ -971,7 +971,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write three eighths as a decimal.",
-      "latex": "\\text{Write }\\frac{3}{8}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{3}{8}\\text{ as a decimal.}",
       "options": [
         "0.38",
         "0.375",
@@ -989,7 +989,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 0.125 as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }0.125\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 0.125\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "1/8"
       ],
@@ -1005,7 +1005,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 12.5% as a decimal.",
-      "latex": "\\text{Write }12.5\\%\\text{ as a decimal.}",
+      "latex": "\\text{Write } 12.5\\%\\text{ as a decimal.}",
       "options": [
         "1.25",
         "0.0125",
@@ -1023,7 +1023,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write seven fortieths as a percentage.",
-      "latex": "\\text{Write }\\frac{7}{40}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{7}{40}\\text{ as a percentage.}",
       "options": [
         "17.5\\%",
         "1.75\\%",
@@ -1041,7 +1041,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 0.06 as a percentage. Type the number only.",
-      "latex": "\\text{Write }0.06\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } 0.06\\text{ as a percentage. Type the number only.}",
       "acceptedAnswers": [
         "6",
         "6%"
@@ -1058,7 +1058,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 160% as a decimal.",
-      "latex": "\\text{Write }160\\%\\text{ as a decimal.}",
+      "latex": "\\text{Write } 160\\%\\text{ as a decimal.}",
       "options": [
         "0.16",
         "16",
@@ -1076,7 +1076,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 1.2 as a percentage.",
-      "latex": "\\text{Write }1.2\\text{ as a percentage.}",
+      "latex": "\\text{Write } 1.2\\text{ as a percentage.}",
       "options": [
         "12\\%",
         "1.2\\%",
@@ -1094,7 +1094,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write seven eighths as a decimal.",
-      "latex": "\\text{Write }\\frac{7}{8}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{7}{8}\\text{ as a decimal.}",
       "acceptedAnswers": [
         "0.875"
       ],
@@ -1110,7 +1110,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.04 as a fraction in simplest form.",
-      "latex": "\\text{Write }0.04\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Write } 0.04\\text{ as a fraction in simplest form.}",
       "options": [
         "\\dfrac{1}{25}",
         "\\dfrac{2}{5}",
@@ -1128,7 +1128,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 135% as a fraction in simplest form.",
-      "latex": "\\text{Write }135\\%\\text{ as a fraction}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Write } 135\\%\\text{ as a fraction in simplest form.}",
       "options": [
         "\\dfrac{7}{20}",
         "\\dfrac{135}{10}",
@@ -1146,7 +1146,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write three fortieths as a decimal.",
-      "latex": "\\text{Write }\\frac{3}{40}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{3}{40}\\text{ as a decimal.}",
       "acceptedAnswers": [
         "0.075"
       ],
@@ -1162,7 +1162,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.625 as a percentage.",
-      "latex": "\\text{Write }0.625\\text{ as a percentage.}",
+      "latex": "\\text{Write } 0.625\\text{ as a percentage.}",
       "options": [
         "6.25\\%",
         "62.5\\%",
@@ -1180,7 +1180,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write three twentieths as a percentage.",
-      "latex": "\\text{Write }\\frac{3}{20}\\text{ as a percentage.}",
+      "latex": "\\text{Write } \\frac{3}{20}\\text{ as a percentage.}",
       "options": [
         "15\\%",
         "1.5\\%",
@@ -1198,7 +1198,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 2.5% as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }2.5\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 2.5\\%\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "1/40"
       ],
@@ -1214,7 +1214,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write eleven twenty-fifths as a decimal.",
-      "latex": "\\text{Write }\\frac{11}{25}\\text{ as a decimal.}",
+      "latex": "\\text{Write } \\frac{11}{25}\\text{ as a decimal.}",
       "options": [
         "0.1125",
         "0.36",
@@ -1250,7 +1250,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 6% as a fraction in simplest form. Type it like 3/4.",
-      "latex": "\\text{Write }6\\%\\text{ as a fraction in}\\\\ \\text{simplest form. Type it like 3/4.}",
+      "latex": "\\text{Write } 6\\%\\text{ as a fraction in simplest form.}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "3/50"
       ],
@@ -1266,7 +1266,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 0.005 as a percentage.",
-      "latex": "\\text{Write }0.005\\text{ as a percentage.}",
+      "latex": "\\text{Write } 0.005\\text{ as a percentage.}",
       "options": [
         "5\\%",
         "50\\%",
@@ -1284,7 +1284,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 15% of 80.",
-      "latex": "\\text{Find }15\\%\\text{ of }80\\text{.}",
+      "latex": "\\text{Find } 15\\%\\text{ of } 80\\text{.}",
       "options": [
         "8",
         "12",
@@ -1302,7 +1302,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find 35% of 60.",
-      "latex": "\\text{Find }35\\%\\text{ of }60\\text{.}",
+      "latex": "\\text{Find } 35\\%\\text{ of } 60\\text{.}",
       "acceptedAnswers": [
         "21"
       ],
@@ -1318,7 +1318,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 12.5% of 64.",
-      "latex": "\\text{Find }12.5\\%\\text{ of }64\\text{.}",
+      "latex": "\\text{Find } 12.5\\%\\text{ of } 64\\text{.}",
       "options": [
         "6.4",
         "16",
@@ -1336,7 +1336,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 2.5% of 400.",
-      "latex": "\\text{Find }2.5\\%\\text{ of }400\\text{.}",
+      "latex": "\\text{Find } 2.5\\%\\text{ of } 400\\text{.}",
       "options": [
         "10",
         "100",
@@ -1354,7 +1354,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 14 out of 40 as a percentage. Type the number only.",
-      "latex": "\\text{Write }14\\text{ out of }40\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } 14\\text{ out of } 40\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "35",
         "35%"
@@ -1371,7 +1371,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 52 out of 80 as a percentage.",
-      "latex": "\\text{Write }52\\text{ out of }80\\text{ as a percentage.}",
+      "latex": "\\text{Write } 52\\text{ out of } 80\\text{ as a percentage.}",
       "options": [
         "52\\%",
         "28\\%",
@@ -1389,7 +1389,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 90 out of 120 as a percentage.",
-      "latex": "\\text{Write }90\\text{ out of }120\\text{ as a percentage.}",
+      "latex": "\\text{Write } 90\\text{ out of } 120\\text{ as a percentage.}",
       "options": [
         "90\\%",
         "30\\%",
@@ -1407,7 +1407,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find 15% of 240 dollars. Type the amount in dollars.",
-      "latex": "\\text{Find }15\\%\\text{ of }\\$240\\text{.}\\\\ \\text{Type the amount in dollars.}",
+      "latex": "\\text{Find } 15\\%\\text{ of } \\$240\\text{. Type the amount in dollars.}",
       "acceptedAnswers": [
         "36"
       ],
@@ -1423,7 +1423,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 185 out of 250 as a percentage.",
-      "latex": "\\text{Write }185\\text{ out of }250\\text{ as a percentage.}",
+      "latex": "\\text{Write } 185\\text{ out of } 250\\text{ as a percentage.}",
       "options": [
         "74\\%",
         "18.5\\%",
@@ -1441,7 +1441,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the quickest correct way to find 25% of 36?",
-      "latex": "\\text{Which is the quickest correct way}\\\\ \\text{to find }25\\%\\text{ of }36\\text{?}",
+      "latex": "\\text{Which is the quickest correct way to}\\\\ \\text{find } 25\\%\\text{ of } 36\\text{?}",
       "options": [
         "36\\times 25",
         "36\\div 25",
@@ -1459,7 +1459,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find 12.5% of 48.",
-      "latex": "\\text{Find }12.5\\%\\text{ of }48\\text{.}",
+      "latex": "\\text{Find } 12.5\\%\\text{ of } 48\\text{.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1493,7 +1493,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A surfboard leash costs 80 dollars. The shop gives 2.5% of the price back as store credit. How many dollars of credit is that?",
-      "latex": "\\text{A surfboard leash costs }\\$80\\text{.}\\\\ \\text{The shop gives }2.5\\%\\text{ of the price}\\\\ \\text{back as store credit. How many}\\\\ \\text{dollars of credit is that?}",
+      "latex": "\\text{A surfboard leash costs } \\$80\\text{.}\\\\ \\text{The shop gives } 2.5\\%\\text{ of the price back as store}\\\\ \\text{credit. How many dollars of credit is that?}",
       "options": [
         "\\$2",
         "\\$20",
@@ -1511,7 +1511,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 200 g as a percentage of 1 kg. Type the number only.",
-      "latex": "\\text{Write }200\\text{ g as a percentage}\\\\ \\text{of }1\\text{ kg. Type the number only.}",
+      "latex": "\\text{Write } 200\\text{ g as a percentage of } 1\\text{ kg.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "20",
         "20%"
@@ -1528,7 +1528,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 45 minutes as a percentage of 1 hour.",
-      "latex": "\\text{Write }45\\text{ minutes as a percentage}\\\\ \\text{of }1\\text{ hour.}",
+      "latex": "\\text{Write } 45\\text{ minutes as a percentage of } 1\\text{ hour.}",
       "options": [
         "45\\%",
         "15\\%",
@@ -1546,7 +1546,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find 35% of 120.",
-      "latex": "\\text{Find }35\\%\\text{ of }120\\text{.}",
+      "latex": "\\text{Find } 35\\%\\text{ of } 120\\text{.}",
       "options": [
         "36",
         "42",
@@ -1564,7 +1564,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write three eighths as a percentage. Type the number only.",
-      "latex": "\\text{Write }\\frac{3}{8}\\text{ as a percentage.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } \\frac{3}{8}\\text{ as a percentage. Type the number only.}",
       "acceptedAnswers": [
         "37.5",
         "37.5%"
@@ -1581,7 +1581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which gives 15% of 60?",
-      "latex": "\\text{Which gives }15\\%\\text{ of }60\\text{?}",
+      "latex": "\\text{Which gives } 15\\%\\text{ of } 60\\text{?}",
       "options": [
         "10\\%\\text{ of }60+5",
         "15\\times 60",
@@ -1599,7 +1599,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "30% of a number is 12. What is the number?",
-      "latex": "30\\%\\text{ of a number is }12\\text{.}\\\\ \\text{What is the number?}",
+      "latex": "30\\%\\text{ of a number is } 12\\text{. What is the number?}",
       "options": [
         "3.6",
         "40",
@@ -1617,7 +1617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A Fremantle cafe sold 240 coffees. 35% were flat whites. How many flat whites were sold?",
-      "latex": "\\text{A Fremantle cafe sold }240\\text{ coffees.}\\\\ 35\\%\\text{ were flat whites. How many}\\\\ \\text{flat whites were sold?}",
+      "latex": "\\text{A Fremantle cafe sold } 240\\text{ coffees. } 35\\%\\text{ were flat}\\\\ \\text{whites. How many flat whites were sold?}",
       "acceptedAnswers": [
         "84"
       ],
@@ -1633,7 +1633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella scores 34 out of 40 on Test A and 42 out of 50 on Test B. Which result is better?",
-      "latex": "\\text{Ella scores }34\\text{ out of }40\\text{ on Test A}\\\\ \\text{and }42\\text{ out of }50\\text{ on Test B.}\\\\ \\text{Which result is better?}",
+      "latex": "\\text{Ella scores } 34\\text{ out of } 40\\text{ on Test A and } 42\\text{ out of}\\\\ 50\\text{ on Test B. Which result is better?}",
       "options": [
         "\\text{Test B, }84\\%",
         "\\text{Test B, as }42>34",
@@ -1651,7 +1651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "80 students were surveyed. 12.5% ride a bike to school. How many ride a bike?",
-      "latex": "80\\text{ students were surveyed.}\\\\ 12.5\\%\\text{ ride a bike to school.}\\\\ \\text{How many ride a bike?}",
+      "latex": "80\\text{ students were surveyed. } 12.5\\%\\text{ ride a bike to}\\\\ \\text{school. How many ride a bike?}",
       "options": [
         "10",
         "8",
@@ -1669,7 +1669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "25% of a number is 18. What is the number?",
-      "latex": "25\\%\\text{ of a number is }18\\text{.}\\\\ \\text{What is the number?}",
+      "latex": "25\\%\\text{ of a number is } 18\\text{. What is the number?}",
       "acceptedAnswers": [
         "72"
       ],
@@ -1685,7 +1685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school has 1200 students. 2.5% are away today. How many students are away?",
-      "latex": "\\text{A school has }1200\\text{ students.}\\\\ 2.5\\%\\text{ are away today.}\\\\ \\text{How many students are away?}",
+      "latex": "\\text{A school has } 1200\\text{ students. } 2.5\\%\\text{ are away today.}\\\\ \\text{How many students are away?}",
       "options": [
         "300",
         "3",
@@ -1703,7 +1703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is larger: three eighths of 64, or 40% of 60?",
-      "latex": "\\text{Which is larger: }\\frac{3}{8}\\text{ of }64\\\\ \\text{or }40\\%\\text{ of }60\\text{?}",
+      "latex": "\\text{Which is larger: } \\frac{3}{8}\\text{ of } 64\\text{ or } 40\\%\\text{ of } 60\\text{?}",
       "options": [
         "\\dfrac{3}{8}\\text{ of }64",
         "40\\%\\text{ of }60",
@@ -1721,7 +1721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 18 as a percentage of 120. Type the number only.",
-      "latex": "\\text{Write }18\\text{ as a percentage of }120\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Write } 18\\text{ as a percentage of } 120\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "15",
         "15%"
@@ -1738,7 +1738,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A footy club has 250 members. 60 are juniors. What percentage are NOT juniors?",
-      "latex": "\\text{A footy club has }250\\text{ members.}\\\\ 60\\text{ are juniors. What percentage}\\\\ \\text{are NOT juniors?}",
+      "latex": "\\text{A footy club has } 250\\text{ members. } 60\\text{ are juniors.}\\\\ \\text{What percentage are NOT juniors?}",
       "options": [
         "76\\%",
         "24\\%",
@@ -1756,7 +1756,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "15% of the price of a towel is 6 dollars. What is the full price?",
-      "latex": "15\\%\\text{ of the price of a towel is }\\$6\\text{.}\\\\ \\text{What is the full price?}",
+      "latex": "15\\%\\text{ of the price of a towel is } \\$6\\text{.}\\\\ \\text{What is the full price?}",
       "options": [
         "\\$0.90",
         "\\$90",
@@ -1774,7 +1774,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A bag holds 2.5 kg of flour. 12.5% of it is used. How many grams are used? Type the number only.",
-      "latex": "\\text{A bag holds }2.5\\text{ kg of flour.}\\\\ 12.5\\%\\text{ of it is used. How many}\\\\ \\text{grams are used? Type the number only.}",
+      "latex": "\\text{A bag holds } 2.5\\text{ kg of flour. } 12.5\\%\\text{ of it is used.}\\\\ \\text{How many grams are used? Type the number only.}",
       "acceptedAnswers": [
         "312.5",
         "312.5g"
@@ -1809,7 +1809,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank holds 160 L when full. It now has 64 L in it. What percentage full is it?",
-      "latex": "\\text{A tank holds }160\\text{ L when full.}\\\\ \\text{It now has }64\\text{ L in it.}\\\\ \\text{What percentage full is it?}",
+      "latex": "\\text{A tank holds } 160\\text{ L when full.}\\\\ \\text{It now has } 64\\text{ L in it. What percentage full is it?}",
       "options": [
         "40\\%",
         "64\\%",
@@ -1827,7 +1827,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "40% of a class is 10 students. How many students are in the class?",
-      "latex": "40\\%\\text{ of a class is }10\\text{ students.}\\\\ \\text{How many students are in the class?}",
+      "latex": "40\\%\\text{ of a class is } 10\\text{ students.}\\\\ \\text{How many students are in the class?}",
       "acceptedAnswers": [
         "25"
       ],
@@ -1843,7 +1843,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A jacket costs 80 dollars with 15% off. Shoes cost 60 dollars with 25% off. Which has the bigger discount in dollars?",
-      "latex": "\\text{A jacket costs }\\$80\\text{ with }15\\%\\text{ off.}\\\\ \\text{Shoes cost }\\$60\\text{ with }25\\%\\text{ off.}\\\\ \\text{Which has the bigger discount}\\\\ \\text{in dollars?}",
+      "latex": "\\text{A jacket costs } \\$80\\text{ with } 15\\%\\text{ off.}\\\\ \\text{Shoes cost } \\$60\\text{ with } 25\\%\\text{ off.}\\\\ \\text{Which has the bigger discount in dollars?}",
       "options": [
         "\\text{Jacket, by }\\$3",
         "\\text{Shoes, by }\\$10",
@@ -1861,7 +1861,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fun run is 4 km long. Sam has run 2.6 km. What percentage of the run is done?",
-      "latex": "\\text{A fun run is }4\\text{ km long. Sam has}\\\\ \\text{run }2.6\\text{ km. What percentage}\\\\ \\text{of the run is done?}",
+      "latex": "\\text{A fun run is } 4\\text{ km long. Sam has run } 2.6\\text{ km.}\\\\ \\text{What percentage of the run is done?}",
       "options": [
         "26\\%",
         "65\\%",
@@ -1879,7 +1879,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7 out of 40 people chose Rottnest for a holiday. Write this as a decimal.",
-      "latex": "7\\text{ out of }40\\text{ people chose Rottnest}\\\\ \\text{for a holiday. Write this as a}\\\\ \\text{decimal.}",
+      "latex": "7\\text{ out of } 40\\text{ people chose Rottnest for a holiday.}\\\\ \\text{Write this as a decimal.}",
       "acceptedAnswers": [
         "0.175"
       ],
