@@ -1,0 +1,1896 @@
+{
+  "slug": "multiplying-dividing-integers-year8",
+  "title": "Multiplying and Dividing Integers",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "int8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −6 × 4.",
+      "latex": "\\text{Work out } {-}6\\times4\\text{.}",
+      "options": [
+        "24",
+        "-2",
+        "-24",
+        "-10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Negative × positive = negative. 6 × 4 = 24, so −6 × 4 = −24.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −7 × (−3). Type the number.",
+      "latex": "\\text{Work out } {-}7\\times(-3)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative × negative = positive. 7 × 3 = 21.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 8 × (−5).",
+      "latex": "\\text{Work out } 8\\times(-5)\\text{.}",
+      "options": [
+        "-40",
+        "-13",
+        "3",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Positive × negative = negative: 8 × (−5) = −40.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−36)/9.",
+      "latex": "\\text{Work out } \\dfrac{-36}{9}\\text{.}",
+      "options": [
+        "-45",
+        "-4",
+        "4",
+        "-27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negative ÷ positive = negative: −36 ÷ 9 = −4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−48)/(−6). Type the number.",
+      "latex": "\\text{Work out } \\dfrac{-48}{-6}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative ÷ negative = positive: 48 ÷ 6 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 56/(−8).",
+      "latex": "\\text{Work out } \\dfrac{56}{-8}\\text{.}",
+      "options": [
+        "-64",
+        "7",
+        "-7",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "Positive ÷ negative = negative: 56 ÷ (−8) = −7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −9 × (−9).",
+      "latex": "\\text{Work out } {-}9\\times(-9)\\text{.}",
+      "options": [
+        "0",
+        "-18",
+        "81",
+        "-81"
+      ],
+      "correctIndex": 2,
+      "explanation": "Negative × negative = positive: 81.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −5 × 12. Type the number.",
+      "latex": "\\text{Work out } {-}5\\times12\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative × positive = negative: −60.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−100)/(−4).",
+      "latex": "\\text{Work out } \\dfrac{-100}{-4}\\text{.}",
+      "options": [
+        "-96",
+        "400",
+        "-25",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Negative ÷ negative = positive: 100 ÷ 4 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "\\text{negative}\\times\\text{negative}=\\text{negative}",
+        "\\text{negative}\\times\\text{negative}=\\text{positive}",
+        "\\text{negative}\\times\\text{positive}=\\text{positive}",
+        "\\dfrac{\\text{positive}}{\\text{negative}}=\\text{positive}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two negatives multiply to give a positive.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −11 × (−4). Type the number.",
+      "latex": "\\text{Work out } {-}11\\times(-4)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative × negative = positive: 44.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 63/(−9).",
+      "latex": "\\text{Work out } \\dfrac{63}{-9}\\text{.}",
+      "options": [
+        "-7",
+        "-54",
+        "-72",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Positive ÷ negative = negative: −7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −3 × 7.",
+      "latex": "\\text{Work out } {-}3\\times7\\text{.}",
+      "options": [
+        "4",
+        "21",
+        "-10",
+        "-21"
+      ],
+      "correctIndex": 3,
+      "explanation": "Negative × positive = negative: −21.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−72)/8. Type the number.",
+      "latex": "\\text{Work out } \\dfrac{-72}{8}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative ÷ positive = negative: −9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −15 × (−2).",
+      "latex": "\\text{Work out } {-}15\\times(-2)\\text{.}",
+      "options": [
+        "-17",
+        "30",
+        "13",
+        "-30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negative × negative = positive: 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −1 × (−1).",
+      "latex": "\\text{Work out } {-}1\\times(-1)\\text{.}",
+      "options": [
+        "-1",
+        "-2",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Negative × negative = positive: 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−120)/(−10). Type the number.",
+      "latex": "\\text{Work out } \\dfrac{-120}{-10}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative ÷ negative = positive: 12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 0 × (−8).",
+      "latex": "\\text{Work out } 0\\times(-8)\\text{.}",
+      "options": [
+        "0",
+        "-8",
+        "-1",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zero times any number is 0.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "int8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2 × (−3) × (−4).",
+      "latex": "\\text{Work out } {-}2\\times(-3)\\times(-4)\\text{.}",
+      "options": [
+        "-24",
+        "24",
+        "-9",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "−2 × (−3) = 6, then 6 × (−4) = −24. Three negatives give a negative.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −3 × 4 + 10. Type the number.",
+      "latex": "\\text{Work out } {-}3\\times4+10\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply first: −3 × 4 = −12. Then −12 + 10 = −2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 20/(−5) − 3.",
+      "latex": "\\text{Work out } \\dfrac{20}{-5}-3\\text{.}",
+      "options": [
+        "-10",
+        "-1",
+        "7",
+        "-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide first: 20 ÷ (−5) = −4. Then −4 − 3 = −7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −6 × (−2) − 15.",
+      "latex": "\\text{Work out } {-}6\\times(-2)-15\\text{.}",
+      "options": [
+        "-27",
+        "3",
+        "-3",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "−6 × (−2) = 12. Then 12 − 15 = −3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 5 × (−2) × (−3). Type the number.",
+      "latex": "\\text{Work out } 5\\times(-2)\\times(-3)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × (−2) = −10, then −10 × (−3) = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is the product of four negative numbers positive or negative?",
+      "latex": "\\text{Is the product of four negative numbers}\\\\ \\text{positive or negative?}",
+      "options": [
+        "\\text{It depends on the numbers}",
+        "\\text{Positive}",
+        "\\text{Zero}",
+        "\\text{Negative}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negatives pair up: two pairs give positive × positive, so the product is positive.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−24)/((−3) × (−2)).",
+      "latex": "\\text{Work out } \\dfrac{-24}{(-3)\\times(-2)}\\text{.}",
+      "options": [
+        "16",
+        "-4",
+        "4",
+        "-16"
+      ],
+      "correctIndex": 1,
+      "explanation": "(−3) × (−2) = 6. Then −24 ÷ 6 = −4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −8 + 4 × (−3). Type the number.",
+      "latex": "\\text{Work out } {-}8+4\\times(-3)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply first: 4 × (−3) = −12. Then −8 + (−12) = −20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−12)/(−3) + 5.",
+      "latex": "\\text{Work out } \\dfrac{-12}{-3}+5\\text{.}",
+      "options": [
+        "-9",
+        "-1",
+        "9",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "−12 ÷ (−3) = 4. Then 4 + 5 = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −7 × (−2) + (−4) × 3.",
+      "latex": "\\text{Work out } {-}7\\times(-2)+(-4)\\times3\\text{.}",
+      "options": [
+        "-2",
+        "26",
+        "2",
+        "-26"
+      ],
+      "correctIndex": 2,
+      "explanation": "−7 × (−2) = 14 and (−4) × 3 = −12. Then 14 − 12 = 2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−5) × (−5) × (−1). Type the number.",
+      "latex": "\\text{Work out } (-5)\\times(-5)\\times(-1)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−5) × (−5) = 25. Then 25 × (−1) = −25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−30)/6 × (−2).",
+      "latex": "\\text{Work out } \\dfrac{-30}{6}\\times(-2)\\text{.}",
+      "options": [
+        "-10",
+        "2.5",
+        "-2.5",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Work left to right: −30 ÷ 6 = −5, then −5 × (−2) = 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which product is positive?",
+      "latex": "\\text{Which product is positive?}",
+      "options": [
+        "-3\\times(-2)\\times(-5)\\times(-1)",
+        "-4\\times(-6)\\times(-1)",
+        "-2\\times5\\times(-3)\\times(-1)",
+        "7\\times(-1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "It has four negative factors, which pair up to make a positive. The others have an odd number of negatives.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 18 − 3 × (−4). Type the number.",
+      "latex": "\\text{Work out } 18-3\\times(-4)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × (−4) = −12. Then 18 − (−12) = 18 + 12 = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−40)/8 − (−6).",
+      "latex": "\\text{Work out } \\dfrac{-40}{8}-(-6)\\text{.}",
+      "options": [
+        "1",
+        "-1",
+        "-11",
+        "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "−40 ÷ 8 = −5. Then −5 − (−6) = −5 + 6 = 1.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−2) × (−2) × (−2) × (−2).",
+      "latex": "\\text{Work out } (-2)\\times(-2)\\times(-2)\\times(-2)\\text{.}",
+      "options": [
+        "8",
+        "-8",
+        "-16",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Four negatives give a positive: 2 × 2 × 2 × 2 = 16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−6 × 4)/(−8). Type the number.",
+      "latex": "\\text{Work out } \\dfrac{-6\\times4}{-8}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−6 × 4 = −24. Then −24 ÷ (−8) = 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −9 − 2 × (−5).",
+      "latex": "\\text{Work out } {-}9-2\\times(-5)\\text{.}",
+      "options": [
+        "-1",
+        "1",
+        "55",
+        "-19"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × (−5) = −10. Then −9 − (−10) = 1.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "int8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The temperature falls 3 °C every hour for 5 hours. What is the total change?",
+      "latex": "\\text{The temperature falls 3 \\text{\\textdegree}C every hour for}\\\\ \\text{5 hours. What is the total change?}",
+      "options": [
+        "-8\\text{ °C}",
+        "-2\\text{ °C}",
+        "15\\text{ °C}",
+        "-15\\text{ °C}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A fall of 3 °C is −3. Five hours: 5 × (−3) = −15 °C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−5)². Type the number.",
+      "latex": "\\text{Work out } (-5)^{2}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−5)² = (−5) × (−5) = 25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −5².",
+      "latex": "\\text{Work out } {-}5^{2}\\text{.}",
+      "options": [
+        "10",
+        "-25",
+        "25",
+        "-10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only the 5 is squared: −(5 × 5) = −25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is true?",
+      "latex": "\\text{Which is true?}",
+      "options": [
+        "-4^{2}=16",
+        "(-4)^{2}=-16",
+        "(-4)^{2}=16",
+        "(-4)^{2}=-8"
+      ],
+      "correctIndex": 2,
+      "explanation": "(−4)² = (−4) × (−4) = 16. But −4² = −16.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "−4 × □ = 28. Type the missing number.",
+      "latex": "-4\\times\\square=28\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−4 × (−7) = 28.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A diver goes down 6 m each minute. Where is the diver after 7 minutes, starting at the surface?",
+      "latex": "\\text{A diver goes down 6 m each minute.}\\\\ \\text{Where is the diver after 7 minutes, starting}\\\\ \\text{at the surface?}",
+      "options": [
+        "-13\\text{ m}",
+        "-42\\text{ m}",
+        "-1\\text{ m}",
+        "42\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Going down 6 m is −6. 7 × (−6) = −42 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bank account changes by −15 dollars each week. How many weeks until the change is −120 dollars?",
+      "latex": "\\text{A bank account changes by } {-}15\\text{ dollars each week.}\\\\ \\text{How many weeks until the change is } {-}120\\text{ dollars?}",
+      "options": [
+        "8",
+        "135",
+        "105",
+        "-8"
+      ],
+      "correctIndex": 0,
+      "explanation": "−120 ÷ (−15) = 8 weeks.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of −8, −4 and −6 is their total divided by 3. Work out the mean. Type the number.",
+      "latex": "\\text{The mean of } {-}8\\text{, } {-}4\\text{ and } {-}6\\text{ is their total divided}\\\\ \\text{by 3. Work out the mean. Type the number.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total: −8 + (−4) + (−6) = −18. Then −18 ÷ 3 = −6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "□/(−5) = −9. What is the missing number?",
+      "latex": "\\dfrac{\\square}{-5}=-9\\text{.}\\\\ \\text{What is the missing number?}",
+      "options": [
+        "-45",
+        "-14",
+        "4",
+        "45"
+      ],
+      "correctIndex": 3,
+      "explanation": "45 ÷ (−5) = −9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ari says −3 × (−3) = −9. What is the mistake?",
+      "latex": "\\text{Ari says } {-}3\\times(-3)=-9\\text{. What is the mistake?}",
+      "options": [
+        "\\text{Negative × negative is positive, so it is 9}",
+        "\\text{It should be }{-}6",
+        "\\text{It should be }0",
+        "\\text{There is no mistake}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two negatives multiply to a positive: −3 × (−3) = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−3)² + (−2)². Type the number.",
+      "latex": "\\text{Work out } (-3)^{2}+(-2)^{2}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−3)² = 9 and (−2)² = 4. 9 + 4 = 13.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A freezer cools from 0 °C by 4 °C every 10 minutes. What is the temperature after 30 minutes?",
+      "latex": "\\text{A freezer cools from 0 \\text{\\textdegree}C}\\\\ \\text{by 4 \\text{\\textdegree}C every 10 minutes.}\\\\ \\text{What is the temperature after 30 minutes?}",
+      "options": [
+        "12\\text{ °C}",
+        "-4\\text{ °C}",
+        "-12\\text{ °C}",
+        "-120\\text{ °C}"
+      ],
+      "correctIndex": 2,
+      "explanation": "30 minutes is 3 lots of 10 minutes: 3 × (−4) = −12 °C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the greatest value?",
+      "latex": "\\text{Which has the greatest value?}",
+      "options": [
+        "(-3)^{2}",
+        "-2\\times5",
+        "\\dfrac{-20}{2}",
+        "(-2)^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−2)³ = −8, −2 × 5 = −10, (−3)² = 9, −20 ÷ 2 = −10. The greatest is 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "□ × (−6) = −54. Type the missing number.",
+      "latex": "\\square\\times(-6)=-54\\text{.}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 × (−6) = −54.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is the score for Sam?",
+      "latex": "\\text{In a quiz, a right answer scores 3 and a wrong}\\\\ \\text{answer scores } {-}2\\text{. Sam gets 4 right and 5 wrong.}\\\\ \\text{What is the score for Sam?}",
+      "options": [
+        "-2",
+        "2",
+        "22",
+        "-10"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × 3 = 12 and 5 × (−2) = −10. Total: 12 − 10 = 2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−1)² × (−6).",
+      "latex": "\\text{Work out } (-1)^{2}\\times(-6)\\text{.}",
+      "options": [
+        "12",
+        "-12",
+        "6",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "(−1)² = 1. Then 1 × (−6) = −6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A share price changes by −3 dollars a day for 6 days. Type the total change in dollars.",
+      "latex": "\\text{A share price changes by } {-}3\\text{ dollars a day for 6}\\\\ \\text{days. Type the total change in dollars.}",
+      "acceptedAnswers": [
+        "-18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × (−3) = −18 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers multiply to −12 and add to 1. What are they?",
+      "latex": "\\text{Two numbers multiply to } {-}12\\text{ and add to 1.}\\\\ \\text{What are they?}",
+      "options": [
+        "-4\\text{ and }3",
+        "6\\text{ and }{-}2",
+        "4\\text{ and }{-}3",
+        "-6\\text{ and }2"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × (−3) = −12 and 4 + (−3) = 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−2)³.",
+      "latex": "\\text{Work out } (-2)^{3}\\text{.}",
+      "options": [
+        "-8",
+        "-6",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−2)³ = (−2) × (−2) × (−2) = −8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−3)³. Type the number.",
+      "latex": "\\text{Work out } (-3)^{3}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−3) × (−3) × (−3) = 9 × (−3) = −27.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−1)¹⁰⁰.",
+      "latex": "\\text{Work out } (-1)^{100}\\text{.}",
+      "options": [
+        "1",
+        "-100",
+        "100",
+        "-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "An even number of (−1) factors gives 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −3⁴.",
+      "latex": "\\text{Work out } {-}3^{4}\\text{.}",
+      "options": [
+        "-12",
+        "12",
+        "-81",
+        "81"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only the 3 is raised to the power: −(3⁴) = −81.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−10)³. Type the number.",
+      "latex": "\\text{Work out } (-10)^{3}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-1000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−10)³ = −1000.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−1)⁷ × (−5).",
+      "latex": "\\text{Work out } (-1)^{7}\\times(-5)\\text{.}",
+      "options": [
+        "35",
+        "-35",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 2,
+      "explanation": "(−1)⁷ = −1. Then −1 × (−5) = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is negative?",
+      "latex": "\\text{Which is negative?}",
+      "options": [
+        "(-3)^{2}",
+        "(-1)^{9}",
+        "(-5)^{2}",
+        "(-2)^{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "An odd power of a negative number is negative: (−1)⁹ = −1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−2)⁵. Type the number.",
+      "latex": "\\text{Work out } (-2)^{5}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-32"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Five negative factors give a negative: −32.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2² + (−2)².",
+      "latex": "\\text{Work out } {-}2^{2}+(-2)^{2}\\text{.}",
+      "options": [
+        "8",
+        "-8",
+        "4",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "−2² = −4 and (−2)² = 4. −4 + 4 = 0.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out ((−6)²)/(−4).",
+      "latex": "\\text{Work out } \\dfrac{(-6)^{2}}{-4}\\text{.}",
+      "options": [
+        "-9",
+        "3",
+        "9",
+        "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−6)² = 36. Then 36 ÷ (−4) = −9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−4)³. Type the number.",
+      "latex": "\\text{Work out } (-4)^{3}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−4) × (−4) × (−4) = 16 × (−4) = −64.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−1)³ + (−1)⁴.",
+      "latex": "\\text{Work out } (-1)^{3}+(-1)^{4}\\text{.}",
+      "options": [
+        "2",
+        "0",
+        "-2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "(−1)³ = −1 and (−1)⁴ = 1. −1 + 1 = 0.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x = −3. Work out x².",
+      "latex": "x=-3\\text{. Work out } x^{2}\\text{.}",
+      "options": [
+        "6",
+        "-6",
+        "9",
+        "-9"
+      ],
+      "correctIndex": 2,
+      "explanation": "(−3)² = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x = −2. Work out x³. Type the number.",
+      "latex": "x=-2\\text{. Work out } x^{3}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−2)³ = −8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x = −4. Work out −x².",
+      "latex": "x=-4\\text{. Work out } {-}x^{2}\\text{.}",
+      "options": [
+        "16",
+        "-8",
+        "8",
+        "-16"
+      ],
+      "correctIndex": 3,
+      "explanation": "x² = 16, so −x² = −16.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair are equal?",
+      "latex": "\\text{Which pair are equal?}",
+      "options": [
+        "(-3)^{2}\\text{ and }{-}9",
+        "(-1)^{2}\\text{ and }{-}1",
+        "(-2)^{2}\\text{ and }{-}2^{2}",
+        "(-2)^{3}\\text{ and }{-}2^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(−2)³ = −8 and −2³ = −8. In the others, one is positive and one is negative.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−5)² × (−2). Type the number.",
+      "latex": "\\text{Work out } (-5)^{2}\\times(-2)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−5)² = 25. Then 25 × (−2) = −50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−10)⁴.",
+      "latex": "\\text{Work out } (-10)^{4}\\text{.}",
+      "options": [
+        "-10\\,000",
+        "10\\,000",
+        "-40",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "An even power of a negative number is positive: 10 000.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "int8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3 × (−4)² − 50.",
+      "latex": "\\text{Work out } 3\\times(-4)^{2}-50\\text{.}",
+      "options": [
+        "-2",
+        "94",
+        "-98",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−4)² = 16. 3 × 16 = 48. 48 − 50 = −2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−60)/(−3 − 2). Type the number.",
+      "latex": "\\text{Work out } \\dfrac{-60}{-3-2}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−3 − 2 = −5. Then −60 ÷ (−5) = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−2 − 4) × (3 − 5).",
+      "latex": "\\text{Work out } (-2-4)\\times(3-5)\\text{.}",
+      "options": [
+        "12",
+        "-12",
+        "-4",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−6) × (−2) = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2 × (−3)².",
+      "latex": "\\text{Work out } {-}2\\times(-3)^{2}\\text{.}",
+      "options": [
+        "18",
+        "36",
+        "-18",
+        "-36"
+      ],
+      "correctIndex": 2,
+      "explanation": "(−3)² = 9. Then −2 × 9 = −18.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out ((−7 + 3)²)/(−8). Type the number.",
+      "latex": "\\text{Work out } \\dfrac{(-7+3)^{2}}{-8}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−4)² = 16. Then 16 ÷ (−8) = −2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out ((−3) × (−8))/(−6) − 1.",
+      "latex": "\\text{Work out } \\dfrac{(-3)\\times(-8)}{-6}-1\\text{.}",
+      "options": [
+        "3",
+        "-5",
+        "5",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "(−3) × (−8) = 24. 24 ÷ (−6) = −4. −4 − 1 = −5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −5 − (−2)³.",
+      "latex": "\\text{Work out } {-}5-(-2)^{3}\\text{.}",
+      "options": [
+        "-13",
+        "-3",
+        "3",
+        "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "(−2)³ = −8. Then −5 − (−8) = 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 4 − 3 × (2 − 6). Type the number.",
+      "latex": "\\text{Work out } 4-3\\times(2-6)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 − 6 = −4. 3 × (−4) = −12. 4 − (−12) = 16.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−48)/((−2)³).",
+      "latex": "\\text{Work out } \\dfrac{-48}{(-2)^{3}}\\text{.}",
+      "options": [
+        "-24",
+        "6",
+        "-6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "(−2)³ = −8. Then −48 ÷ (−8) = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a = −2 and b = 3. Work out ab − b².",
+      "latex": "a=-2\\text{ and } b=3\\text{. Work out } ab-b^{2}\\text{.}",
+      "options": [
+        "-3",
+        "15",
+        "3",
+        "-15"
+      ],
+      "correctIndex": 3,
+      "explanation": "ab = −6 and b² = 9. −6 − 9 = −15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x = −3. Work out 2x² + x. Type the number.",
+      "latex": "x=-3\\text{. Work out } 2x^{2}+x\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x² = 9, so 2x² = 18. 18 + (−3) = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−1)⁵ × (−2)³ × 3.",
+      "latex": "\\text{Work out } (-1)^{5}\\times(-2)^{3}\\times3\\text{.}",
+      "options": [
+        "18",
+        "-24",
+        "-18",
+        "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "(−1)⁵ = −1 and (−2)³ = −8. (−1) × (−8) × 3 = 24.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "m = −4. Work out m²/m.",
+      "latex": "m=-4\\text{. Work out } \\dfrac{m^{2}}{m}\\text{.}",
+      "options": [
+        "-4",
+        "4",
+        "16",
+        "-16"
+      ],
+      "correctIndex": 0,
+      "explanation": "m² = 16. Then 16 ÷ (−4) = −4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−6) × (−5) − (−4) × 7. Type the number.",
+      "latex": "\\text{Work out } (-6)\\times(-5)-(-4)\\times7\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "58"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "30 − (−28) = 30 + 28 = 58.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (10 − (−2))/(−3) × (−1).",
+      "latex": "\\text{Work out } \\dfrac{10-(-2)}{-3}\\times(-1)\\text{.}",
+      "options": [
+        "-4",
+        "12",
+        "-12",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "10 − (−2) = 12. 12 ÷ (−3) = −4. −4 × (−1) = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "p = −1 and q = −5. Work out p² − pq.",
+      "latex": "p=-1\\text{ and } q=-5\\text{. Work out } p^{2}-pq\\text{.}",
+      "options": [
+        "-6",
+        "-4",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "p² = 1 and pq = 5. 1 − 5 = −4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −2 × (−3) × (−4) × (−5). Type the number.",
+      "latex": "\\text{Work out } {-}2\\times(-3)\\times(-4)\\times(-5)\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Four negatives give a positive: 2 × 3 × 4 × 5 = 120.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out (−3)² − 2 × (−3) − 15.",
+      "latex": "\\text{Work out } (-3)^{2}-2\\times(-3)-15\\text{.}",
+      "options": [
+        "-12",
+        "30",
+        "0",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 − (−6) − 15 = 9 + 6 − 15 = 0.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "int8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a × b is positive and a + b is negative. What can you say about a and b?",
+      "latex": "a\\times b\\text{ is positive and } a+b\\text{ is negative.}\\\\ \\text{What can you say about } a\\text{ and } b\\text{?}",
+      "options": [
+        "\\text{One is zero}",
+        "\\text{Both are negative}",
+        "\\text{Both are positive}",
+        "\\text{One is negative, one is positive}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A positive product means the same signs. A negative sum means both are negative.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "−3 × □ × (−2) = −42. Type the missing number.",
+      "latex": "-3\\times\\square\\times(-2)=-42\\text{.}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−3 × (−2) = 6, so 6 × □ = −42 and □ = −7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which numbers n make n² = 49 true?",
+      "latex": "\\text{Which numbers } n\\text{ make } n^{2}=49\\text{ true?}",
+      "options": [
+        "-7\\text{ only}",
+        "7\\text{ only}",
+        "7\\text{ and }{-}7",
+        "24.5\\text{ and }{-}24.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "7² = 49 and (−7)² = 49.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A submarine dives at 40 m per minute from −120 m. Where is it after 5 minutes?",
+      "latex": "\\text{A submarine dives at 40 m per minute from } {-}120\\text{ m.}\\\\ \\text{Where is it after 5 minutes?}",
+      "options": [
+        "80\\text{ m}",
+        "-80\\text{ m}",
+        "-200\\text{ m}",
+        "-320\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 × (−40) = −200. Then −120 + (−200) = −320 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "□/(−4) = −2 × 6. Type the missing number.",
+      "latex": "\\dfrac{\\square}{-4}=-2\\times6\\text{.}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−2 × 6 = −12. □ ÷ (−4) = −12, so □ = 48.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The product of five numbers is negative. How many of them could be negative?",
+      "latex": "\\text{The product of five numbers is negative.}\\\\ \\text{How many of them could be negative?}",
+      "options": [
+        "2\\text{ or }4",
+        "\\text{Only }1",
+        "\\text{Only }5",
+        "1, 3\\text{ or }5"
+      ],
+      "correctIndex": 3,
+      "explanation": "An odd number of negative factors gives a negative product: 1, 3 or 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Right answers score 4 and wrong answers score −1. Mia answers 20 questions and scores 30. How many are right?",
+      "latex": "\\text{Right answers score 4 and wrong answers score}\\\\ {-}1\\text{. Mia answers 20 questions and scores 30.}\\\\ \\text{How many are right?}",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "10 right gives 40 and 10 wrong gives −10. Total 30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Overnight the temperature in Perth fell from 9 °C to −3 °C over 6 hours at a steady rate. Type how many °C it fell each hour.",
+      "latex": "\\text{Overnight the temperature in Perth fell from}\\\\ \\text{9 \\text{\\textdegree}C to } {-}3\\text{ \\text{\\textdegree}C over 6 hours at a steady rate.}\\\\ \\text{Type how many \\text{\\textdegree}C it fell each hour.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total change: −3 − 9 = −12. Then −12 ÷ 6 = −2, so it fell 2 °C each hour.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of x makes −2x² = −50 true?",
+      "latex": "\\text{Which value of } x\\text{ makes}\\\\ {-}2x^{2}=-50\\text{ true?}",
+      "options": [
+        "x=25",
+        "x=-25",
+        "x=5\\text{ or }x=-5",
+        "x=5\\text{ only}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divide both sides by −2: x² = 25. So x = 5 or x = −5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella says: \"A negative number cubed is always negative.\" Is she right?",
+      "latex": "\\text{Ella says: \"A negative number cubed is always}\\\\ \\text{negative.\" Is she right?}",
+      "options": [
+        "\\text{Yes}",
+        "\\text{No, it is positive}",
+        "\\text{No, it is zero}",
+        "\\text{Only for }{-}1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three negative factors give a negative product, so yes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "□³ = −125. Type the missing number.",
+      "latex": "\\square^{3}=-125\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−5)³ = −125.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lift goes down 3 floors 4 times and up 5 floors twice. What is the overall change in floors?",
+      "latex": "\\text{A lift goes down 3 floors 4 times and up 5 floors}\\\\ \\text{twice. What is the overall change in floors?}",
+      "options": [
+        "22",
+        "-2",
+        "2",
+        "-22"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × (−3) = −12 and 2 × 5 = 10. −12 + 10 = −2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a = −3. Which expression has the greatest value?",
+      "latex": "a=-3\\text{.}\\\\ \\text{Which expression has the greatest value?}",
+      "options": [
+        "a^{2}",
+        "-a^{2}",
+        "3a",
+        "a^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "a² = 9, a³ = −27, −a² = −9, 3a = −9. The greatest is 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of five temperatures is −4 °C. Four of them are −2, −6, −1 and −5. Type the fifth temperature.",
+      "latex": "\\text{The mean of five temperatures is } {-}4\\text{ \\text{\\textdegree}C.}\\\\ \\text{Four of them are}\\\\ {-}2\\text{, }{-}6\\text{, }{-}1\\text{ and }{-}5\\text{.}\\\\ \\text{Type the fifth temperature.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 5 × (−4) = −20. The four add to −14, so the fifth is −20 − (−14) = −6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as (−a)/(−b) when a and b are positive?",
+      "latex": "\\text{Which is the same as } \\dfrac{-a}{-b}\\text{ when } a\\text{ and}\\\\ b\\text{ are positive?}",
+      "options": [
+        "-\\dfrac{a}{b}",
+        "\\dfrac{-a}{b}",
+        "-ab",
+        "\\dfrac{a}{b}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A negative divided by a negative is positive, so it equals a/b.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers multiply to −24 and add to −5. What are they?",
+      "latex": "\\text{Two numbers multiply to } {-}24\\text{ and add to } {-}5\\text{.}\\\\ \\text{What are they?}",
+      "options": [
+        "8\\text{ and }{-}3",
+        "-12\\text{ and }2",
+        "-8\\text{ and }3",
+        "-6\\text{ and }4"
+      ],
+      "correctIndex": 2,
+      "explanation": "−8 × 3 = −24 and −8 + 3 = −5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A stock price drops 4 dollars a day for 3 days, then rises 2 dollars a day for 5 days. Type the total change in dollars.",
+      "latex": "\\text{A stock price drops 4 dollars a day for 3}\\\\ \\text{days, then rises 2 dollars a day for 5 days.}\\\\ \\text{Type the total change in dollars.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × (−4) = −12 and 5 × 2 = 10. −12 + 10 = −2 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "int8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is (−2)³ × (−3)² positive or negative?",
+      "latex": "\\text{Is } (-2)^{3}\\times(-3)^{2}\\text{ positive or negative?}",
+      "options": [
+        "\\text{Negative}",
+        "\\text{It cannot be worked out}",
+        "\\text{Zero}",
+        "\\text{Positive}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(−2)³ = −8 is negative and (−3)² = 9 is positive. Negative × positive = negative (−72).",
+      "estimatedSeconds": 85
+    }
+  ]
+}

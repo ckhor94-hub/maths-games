@@ -1,0 +1,1901 @@
+{
+  "slug": "ratios-rates-year8",
+  "title": "Ratios, Rates and Proportion",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "rr8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "3:5 = 12:□. What is the missing number?",
+      "latex": "3:5=12:\\square\\text{.}\\\\ \\text{What is the missing number?}",
+      "options": [
+        "15",
+        "20",
+        "14",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 × 4 = 12, so multiply 5 by 4 too: 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2:7 = □:35. Type the missing number.",
+      "latex": "2:7=\\square:35\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × 5 = 35, so multiply 2 by 5 too: 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x:8 = 9:24. Find x.",
+      "latex": "x:8=9:24\\text{. Find }x\\text{.}",
+      "options": [
+        "3",
+        "72",
+        "1",
+        "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "24 ÷ 3 = 8, so divide 9 by 3 too: x = 3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which ratio is equivalent to 4:6?",
+      "latex": "\\text{Which ratio is equivalent to } 4:6\\text{?}",
+      "options": [
+        "10:15",
+        "6:4",
+        "4:9",
+        "8:10"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 : 6 simplifies to 2 : 3, and so does 10 : 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "5:4 = 30:□. Type the missing number.",
+      "latex": "5:4=30:\\square\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 6 = 30, so 4 × 6 = 24.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1.5:2 = 6:□. What is the missing number?",
+      "latex": "1.5:2=6:\\square\\text{.}\\\\ \\text{What is the missing number?}",
+      "options": [
+        "4",
+        "9",
+        "7.5",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "1.5 × 4 = 6, so 2 × 4 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Paint is mixed blue to white in the ratio 2:5. Ana uses 6 L of blue. How much white does she need?",
+      "latex": "\\text{Paint is mixed blue to white in the}\\\\ \\text{ratio } 2:5\\text{. Ana uses 6 L of blue.}\\\\ \\text{How much white does she need?}",
+      "options": [
+        "\\text{2.4 L}",
+        "\\text{9 L}",
+        "\\text{15 L}",
+        "\\text{12 L}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 3 = 6, so the white is 5 × 3 = 15 L.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x:12 = 5:3. Type the value of x.",
+      "latex": "x:12=5:3\\text{. Type the value of } x\\text{.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 4 = 12, so x = 5 × 4 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of k makes 6:k = 9:15 true?",
+      "latex": "\\text{Which value of } k\\text{ makes}\\\\ 6:k=9:15\\text{ true?}",
+      "options": [
+        "22.5",
+        "10",
+        "18",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "9 : 15 = 3 : 5 = 6 : 10, so k = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which ratio is not equivalent to 2:5?",
+      "latex": "\\text{Which ratio is not equivalent to } 2:5\\text{?}",
+      "options": [
+        "6:15",
+        "8:20",
+        "10:20",
+        "1:2.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 : 20 = 1 : 2, not 2 : 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "3:8 = □:56. Type the missing number.",
+      "latex": "3:8=\\square:56\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 × 7 = 56, so 3 × 7 = 21.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers are in the ratio 4:9. The larger number is 54. What is the smaller number?",
+      "latex": "\\text{Two numbers are in the ratio}\\\\ 4:9\\text{. The larger number is 54.}\\\\ \\text{What is the smaller number?}",
+      "options": [
+        "24",
+        "12",
+        "121.5",
+        "49"
+      ],
+      "correctIndex": 0,
+      "explanation": "9 × 6 = 54, so the smaller is 4 × 6 = 24.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "7:□ = 21:12. What is the missing number?",
+      "latex": "7:\\square=21:12\\text{.}\\\\ \\text{What is the missing number?}",
+      "options": [
+        "6",
+        "3",
+        "36",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "21 ÷ 3 = 7, so 12 ÷ 3 = 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flag has width to length in the ratio 2:3. The length is 120 cm. Type the width in cm.",
+      "latex": "\\text{A flag has width to length in the ratio } 2:3\\text{.}\\\\ \\text{The length is 120 cm. Type the width in cm.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 40 = 120, so the width is 2 × 40 = 80 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a:b = 3:4 and b = 20. What is a?",
+      "latex": "a:b=3:4\\text{ and } b=20\\text{. What is } a\\text{?}",
+      "options": [
+        "19",
+        "15",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × 5 = 20, so a = 3 × 5 = 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of numbers is in the ratio 5:3?",
+      "latex": "\\text{Which pair of numbers is in the ratio } 5:3\\text{?}",
+      "options": [
+        "15\\text{ and }25",
+        "8\\text{ and }5",
+        "10\\text{ and }3",
+        "25\\text{ and }15"
+      ],
+      "correctIndex": 3,
+      "explanation": "25 : 15 = 5 : 3 when you divide both by 5. The order matters.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x:6 = 7:2. Type the value of x.",
+      "latex": "x:6=7:2\\text{. Type the value of } x\\text{.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 3 = 6, so x = 7 × 3 = 21.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "0.5:3 = 2:□. What is the missing number?",
+      "latex": "0.5:3=2:\\square\\text{.}\\\\ \\text{What is the missing number?}",
+      "options": [
+        "4.5",
+        "1.5",
+        "12",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.5 × 4 = 2, so 3 × 4 = 12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rr8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A car travels 240 km in 3 hours. What is its average speed?",
+      "latex": "\\text{A car travels 240 km in 3 hours.}\\\\ \\text{What is its average speed?}",
+      "options": [
+        "\\text{80 km/h}",
+        "\\text{720 km/h}",
+        "\\text{243 km/h}",
+        "\\text{60 km/h}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Speed = distance ÷ time = 240 ÷ 3 = 80 km/h.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tap fills 45 L in 5 minutes. Type the rate in litres per minute.",
+      "latex": "\\text{A tap fills 45 L in 5 minutes.}\\\\ \\text{Type the rate in litres per minute.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45 ÷ 5 = 9 L per minute.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a rate?",
+      "latex": "\\text{Which of these is a rate?}",
+      "options": [
+        "3:4",
+        "\\text{60 km/h}",
+        "\\dfrac{2}{3}",
+        "25\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "A rate compares two different kinds of quantity, like kilometres and hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A printer prints 120 pages in 4 minutes. How many pages does it print in 10 minutes?",
+      "latex": "\\text{A printer prints 120 pages in 4 minutes.}\\\\ \\text{How many pages does it print in 10 minutes?}",
+      "options": [
+        "30",
+        "1200",
+        "300",
+        "480"
+      ],
+      "correctIndex": 2,
+      "explanation": "120 ÷ 4 = 30 pages per minute. 30 × 10 = 300.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sam earns $84 for 6 hours of work. Type the pay per hour in dollars.",
+      "latex": "\\text{Sam earns \\$84 for 6 hours of work.}\\\\ \\text{Type the pay per hour in dollars.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "84 ÷ 6 = 14 dollars per hour.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A heart beats 72 times a minute. How many beats is that in 5 minutes?",
+      "latex": "\\text{A heart beats 72 times a minute.}\\\\ \\text{How many beats is that in 5 minutes?}",
+      "options": [
+        "432",
+        "14.4",
+        "77",
+        "360"
+      ],
+      "correctIndex": 3,
+      "explanation": "72 × 5 = 360.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which speed is the fastest?",
+      "latex": "\\text{Which speed is the fastest?}",
+      "options": [
+        "\\text{90 km/h}",
+        "\\text{50 km in 40 minutes}",
+        "\\text{20 m/s}",
+        "\\text{1.2 km per minute}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1.2 km per minute = 72 km/h, 20 m/s = 72 km/h and 50 km in 40 minutes = 75 km/h. 90 km/h is fastest.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Petrol costs $1.90 per litre. Type the cost of 40 L in dollars.",
+      "latex": "\\text{Petrol costs \\$1.90 per litre.}\\\\ \\text{Type the cost of 40 L in dollars.}",
+      "acceptedAnswers": [
+        "76"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1.90 × 40 = 76 dollars.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cyclist rides at 18 km/h. How long does it take to ride 45 km?",
+      "latex": "\\text{A cyclist rides at 18 km/h.}\\\\ \\text{How long does it take to ride 45 km?}",
+      "options": [
+        "\\text{2.5 hours}",
+        "\\text{3 hours}",
+        "\\text{810 hours}",
+        "\\text{2 hours}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Time = distance ÷ speed = 45 ÷ 18 = 2.5 hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Water leaks at 3 L per hour. How long does it take to lose 36 L?",
+      "latex": "\\text{Water leaks at 3 L per hour.}\\\\ \\text{How long does it take to lose 36 L?}",
+      "options": [
+        "\\text{39 hours}",
+        "\\text{108 hours}",
+        "\\text{12 hours}",
+        "\\text{33 hours}"
+      ],
+      "correctIndex": 2,
+      "explanation": "36 ÷ 3 = 12 hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A plane flies at 800 km/h. Type how far it flies in 2.5 hours, in km.",
+      "latex": "\\text{A plane flies at 800 km/h.}\\\\ \\text{Type how far it flies in 2.5 hours, in km.}",
+      "acceptedAnswers": [
+        "2000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "800 × 2.5 = 2000 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A runner covers 400 m in 80 seconds. What is the speed?",
+      "latex": "\\text{A runner covers 400 m in 80 seconds.}\\\\ \\text{What is the speed?}",
+      "options": [
+        "\\text{320 m/s}",
+        "\\text{480 m/s}",
+        "\\text{5 m/s}",
+        "\\text{0.2 m/s}"
+      ],
+      "correctIndex": 2,
+      "explanation": "400 ÷ 80 = 5 m/s.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A phone plan charges 25 cents per minute. What does a 12 minute call cost?",
+      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
+      "options": [
+        "\\text{\\$30.00}",
+        "\\text{\\$3.00}",
+        "\\text{\\$0.30}",
+        "\\text{\\$2.50}"
+      ],
+      "correctIndex": 1,
+      "explanation": "25 × 12 = 300 cents = $3.00.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A factory makes 150 bottles in 6 minutes. Type how many bottles it makes per minute.",
+      "latex": "\\text{A factory makes 150 bottles in 6 minutes.}\\\\ \\text{Type how many bottles it makes per minute.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "150 ÷ 6 = 25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A car uses 6 L of fuel per 100 km. How much fuel does it use for 350 km?",
+      "latex": "\\text{A car uses 6 L of fuel per 100 km.}\\\\ \\text{How much fuel does it use for 350 km?}",
+      "options": [
+        "\\text{6 L}",
+        "\\text{21 L}",
+        "\\text{35 L}",
+        "\\text{58.3 L}"
+      ],
+      "correctIndex": 1,
+      "explanation": "350 km is 3.5 lots of 100 km. 3.5 × 6 = 21 L.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rate is the same as 30 km in 20 minutes?",
+      "latex": "\\text{Which rate is the same as 30 km in 20 minutes?}",
+      "options": [
+        "\\text{600 km/h}",
+        "\\text{60 km/h}",
+        "\\text{1.5 km/h}",
+        "\\text{90 km/h}"
+      ],
+      "correctIndex": 3,
+      "explanation": "20 minutes is a third of an hour, so in 1 hour it goes 3 × 30 = 90 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A typist types 55 words per minute. Type how many words they type in 8 minutes.",
+      "latex": "\\text{A typist types 55 words per minute.}\\\\ \\text{Type how many words they type in 8 minutes.}",
+      "acceptedAnswers": [
+        "440"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "55 × 8 = 440.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 72 km/h to metres per second.",
+      "latex": "\\text{Convert 72 km/h to metres per second.}",
+      "options": [
+        "\\text{72 000 m/s}",
+        "\\text{259.2 m/s}",
+        "\\text{1.2 m/s}",
+        "\\text{20 m/s}"
+      ],
+      "correctIndex": 3,
+      "explanation": "72 km = 72 000 m and 1 hour = 3600 s. 72 000 ÷ 3600 = 20 m/s.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rr8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best buy?",
+      "latex": "\\text{Which is the best buy?}",
+      "options": [
+        "\\text{1 kg for \\$13}",
+        "\\text{500 g for \\$7}",
+        "\\text{250 g for \\$3.50}",
+        "\\text{200 g for \\$3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cost per 100 g: $1.50, $1.40, $1.30 and $1.40. 1 kg for $13 is cheapest.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 2 L bottle of milk costs $3.60. Type the cost per litre in dollars.",
+      "latex": "\\text{A 2 L bottle of milk costs \\$3.60.}\\\\ \\text{Type the cost per litre in dollars.}",
+      "acceptedAnswers": [
+        "1.80",
+        "1.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3.60 ÷ 2 = 1.80 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rice costs $12.50 for 5 kg or $5.40 for 2 kg. Which is cheaper per kg?",
+      "latex": "\\text{Rice costs \\$12.50 for 5 kg or \\$5.40 for 2 kg.}\\\\ \\text{Which is cheaper per kg?}",
+      "options": [
+        "\\text{The 2 kg bag}",
+        "\\text{The 5 kg bag}",
+        "\\text{They cost the same}",
+        "\\text{You can’t tell}"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 kg: 12.50 ÷ 5 = $2.50 per kg. 2 kg: 5.40 ÷ 2 = $2.70 per kg.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A distance–time graph goes from (0,0) to (4,200), in hours and km. What is the speed?",
+      "latex": "\\text{A distance–time graph goes from } (0,0)\\text{ to } (4,200)\\text{,}\\\\ \\text{in hours and km. What is the speed?}",
+      "options": [
+        "\\text{800 km/h}",
+        "\\text{4 km/h}",
+        "\\text{200 km/h}",
+        "\\text{50 km/h}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Speed = 200 ÷ 4 = 50 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pack of 6 muffins costs $9. Type the cost of one muffin in dollars.",
+      "latex": "\\text{A pack of 6 muffins costs \\$9.}\\\\ \\text{Type the cost of one muffin in dollars.}",
+      "acceptedAnswers": [
+        "1.50",
+        "1.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 ÷ 6 = 1.50 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a distance–time graph, what does a flat section show?",
+      "latex": "\\text{On a distance–time graph, what does a}\\\\ \\text{flat section show?}",
+      "options": [
+        "\\text{Coming back}",
+        "\\text{Speeding up}",
+        "\\text{The object has stopped}",
+        "\\text{A constant speed}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The distance does not change while time passes, so the object is not moving.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a distance–time graph, which line shows the fastest speed?",
+      "latex": "\\text{On a distance–time graph, which line shows the}\\\\ \\text{fastest speed?}",
+      "options": [
+        "\\text{The steepest line}",
+        "\\text{The flattest line}",
+        "\\text{The longest line}",
+        "\\text{The lowest line}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A steeper line means more distance in each hour, so a faster speed.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tins cost $6 for 4 or $8.40 for 6. Type the lower price for one tin in dollars.",
+      "latex": "\\text{Tins cost \\$6 for 4 or \\$8.40 for 6.}\\\\ \\text{Type the lower price for one tin in dollars.}",
+      "acceptedAnswers": [
+        "1.40",
+        "1.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 ÷ 4 = 1.50 and 8.40 ÷ 6 = 1.40. The lower price is 1.40 dollars.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A walker’s distance–time graph goes from (0,0) to (2,10), in hours and km. How far does the walker go in 1.5 hours?",
+      "latex": "\\text{A walker’s distance–time graph goes}\\\\ \\text{from } (0,0)\\text{ to } (2,10)\\text{, in hours and km.}\\\\ \\text{How far does the walker go in 1.5 hours?}",
+      "options": [
+        "\\text{5 km}",
+        "\\text{3 km}",
+        "\\text{7.5 km}",
+        "\\text{15 km}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Speed = 10 ÷ 2 = 5 km/h. In 1.5 hours: 5 × 1.5 = 7.5 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Brand A is 750 mL for $4.50. Brand B is 1 L for $5.80. Which is the better buy?",
+      "latex": "\\text{Brand A is 750 mL for \\$4.50.}\\\\ \\text{Brand B is 1 L for \\$5.80.}\\\\ \\text{Which is the better buy?}",
+      "options": [
+        "\\text{Brand B}",
+        "\\text{You can’t tell}",
+        "\\text{Brand A}",
+        "\\text{They are the same}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brand A costs 4.50 ÷ 0.75 = $6.00 per litre. Brand B costs $5.80 per litre.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car’s distance–time graph passes through (0,0) and (3,270), in hours and km. Type its speed in km/h.",
+      "latex": "\\text{A car’s distance–time graph passes through}\\\\ (0,0)\\text{ and } (3,270)\\text{, in hours and km.}\\\\ \\text{Type its speed in km/h.}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "270 ÷ 3 = 90 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which distance–time graph shows a constant speed?",
+      "latex": "\\text{Which distance–time graph shows a constant speed?}",
+      "options": [
+        "\\text{A curve getting flatter}",
+        "\\text{A straight sloping line}",
+        "\\text{A curve getting steeper}",
+        "\\text{A horizontal line}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A straight sloping line covers the same distance every hour.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pens cost $2.40 for 3. How much do 10 pens cost?",
+      "latex": "\\text{Pens cost \\$2.40 for 3. How much do 10 pens cost?}",
+      "options": [
+        "\\text{\\$0.80}",
+        "\\text{\\$7.20}",
+        "\\text{\\$8.00}",
+        "\\text{\\$24.00}"
+      ],
+      "correctIndex": 2,
+      "explanation": "One pen costs 2.40 ÷ 3 = $0.80. Ten pens cost $8.00.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cyclist rides 12 km in 40 minutes. Type the speed in km/h.",
+      "latex": "\\text{A cyclist rides 12 km in 40 minutes.}\\\\ \\text{Type the speed in km/h.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40 minutes is two thirds of an hour. 12 ÷ (2/3) = 18 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ali walks 3 km in one hour, rests for 30 minutes, then walks 3 km in the next hour. How long does the whole walk take?",
+      "latex": "\\text{Ali walks 3 km in one hour, rests for}\\\\ \\text{30 minutes, then walks 3 km in the next hour.}\\\\ \\text{How long does the whole walk take?}",
+      "options": [
+        "\\text{2 hours}",
+        "\\text{3 hours}",
+        "\\text{6 hours}",
+        "\\text{2.5 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 hour + 0.5 hours + 1 hour = 2.5 hours. The flat part of the graph lasts 30 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cereal costs $5.20 for 400 g. What is the cost per 100 g?",
+      "latex": "\\text{Cereal costs \\$5.20 for 400 g.}\\\\ \\text{What is the cost per 100 g?}",
+      "options": [
+        "\\text{\\$1.04}",
+        "\\text{\\$0.77}",
+        "\\text{\\$2.08}",
+        "\\text{\\$1.30}"
+      ],
+      "correctIndex": 3,
+      "explanation": "400 g is 4 lots of 100 g. 5.20 ÷ 4 = $1.30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A train’s distance–time graph passes through (0,0) and (2,150), in hours and km. Type how far it travels in 4 hours at this speed, in km.",
+      "latex": "\\text{A train’s distance–time graph passes}\\\\ \\text{through } (0,0)\\text{ and } (2,150)\\text{, in hours and km.}\\\\ \\text{Type how far it travels in 4 hours at}\\\\ \\text{this speed, in km.}",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Speed = 150 ÷ 2 = 75 km/h. 75 × 4 = 300 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which washing powder is the best buy?",
+      "latex": "\\text{Which washing powder is the best buy?}",
+      "options": [
+        "\\text{5 kg for \\$21}",
+        "\\text{3 kg for \\$12}",
+        "\\text{2 kg for \\$9}",
+        "\\text{1 kg for \\$4.80}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cost per kg: $4.00, $4.50, $4.20 and $4.80. 3 kg for $12 is cheapest.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "y is directly proportional to x. When x = 4, y = 10. Find y when x = 6.",
+      "latex": "y\\text{ is directly proportional to } x\\text{.}\\\\ \\text{When } x=4\\text{, } y=10\\text{. Find } y\\text{ when } x=6\\text{.}",
+      "options": [
+        "12",
+        "24",
+        "15",
+        "2.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "y = 2.5x, since 10 ÷ 4 = 2.5. When x = 6, y = 15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(x + 1):4 = 3:2. Type the value of x.",
+      "latex": "(x+1):4=3:2\\text{. Type the value of } x\\text{.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 : 2 = 6 : 4, so x + 1 = 6 and x = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a:b:c = 2:3:5 and c = 40. What is a + b?",
+      "latex": "a:b:c=2:3:5\\text{ and } c=40\\text{. What is } a+b\\text{?}",
+      "options": [
+        "40",
+        "16",
+        "24",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "One part is 40 ÷ 5 = 8. a = 16 and b = 24, so a + b = 40.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "3:4 = 2x:20. Find x.",
+      "latex": "3:4=2x:20\\text{. Find }x\\text{.}",
+      "options": [
+        "5",
+        "10",
+        "7.5",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 : 4 = 15 : 20, so 2x = 15 and x = 7.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "y is directly proportional to x, and y = 21 when x = 3. Type y when x = 8.",
+      "latex": "y\\text{ is directly proportional to } x\\text{, and } y=21\\text{ when}\\\\ x=3\\text{. Type } y\\text{ when } x=8\\text{.}",
+      "acceptedAnswers": [
+        "56"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "y = 7x. When x = 8, y = 56.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which table shows y directly proportional to x?",
+      "latex": "\\text{Which table shows } y\\text{ directly proportional to } x\\text{?}",
+      "options": [
+        "x:\\ 2,\\ 3,\\ 4;\\ \\ y:\\ 4,\\ 9,\\ 16",
+        "x:\\ 1,\\ 2,\\ 3;\\ \\ y:\\ 3,\\ 5,\\ 7",
+        "x:\\ 1,\\ 2,\\ 4;\\ \\ y:\\ 8,\\ 4,\\ 2",
+        "x:\\ 2,\\ 4,\\ 6;\\ \\ y:\\ 5,\\ 10,\\ 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "In the first table y ÷ x is always 2.5, so y = 2.5x.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a:b = 5:3. What is a/b?",
+      "latex": "a:b=5:3\\text{. What is } \\dfrac{a}{b}\\text{?}",
+      "options": [
+        "\\dfrac{3}{8}",
+        "\\dfrac{5}{8}",
+        "\\dfrac{5}{3}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "a : b = 5 : 3 means a/b = 5/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "a:b = 7:2 and a − b = 35. Type the value of a.",
+      "latex": "a:b=7:2\\text{ and }a-b=35\\text{.}\\\\ \\text{Type the value of } a\\text{.}",
+      "acceptedAnswers": [
+        "49"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The difference is 5 parts = 35, so 1 part = 7. a = 7 × 7 = 49.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Red to blue counters are in the ratio 3:7. Then 12 red counters are added, and the ratio becomes 1:1. How many blue counters are there?",
+      "latex": "\\text{Red to blue counters are in the ratio } 3:7\\text{.}\\\\ \\text{Then 12 red counters are added, and the ratio}\\\\ \\text{becomes } 1:1\\text{. How many blue counters are there?}",
+      "options": [
+        "21",
+        "9",
+        "12",
+        "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Red = 3k and blue = 7k. 3k + 12 = 7k gives k = 3, so there are 21 blue counters.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x:5 = 20:x and x is positive. Find x.",
+      "latex": "x:5=20:x\\text{ and } x\\text{ is positive.}\\\\ \\text{Find }x\\text{.}",
+      "options": [
+        "4",
+        "10",
+        "100",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "x × x = 5 × 20 = 100, so x = 10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The angles of a triangle are in the ratio 2:3:4. Type the largest angle in degrees.",
+      "latex": "\\text{The angles of a triangle are in the ratio } 2:3:4\\text{.}\\\\ \\text{Type the largest angle in degrees.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 + 3 + 4 = 9 parts = 180°. One part is 20°, so the largest is 80°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation shows y directly proportional to x?",
+      "latex": "\\text{Which equation shows } y\\text{ directly}\\\\ \\text{proportional to } x\\text{?}",
+      "options": [
+        "y=x+4",
+        "y=\\dfrac{4}{x}",
+        "y=x^{2}",
+        "y=4x"
+      ],
+      "correctIndex": 3,
+      "explanation": "Direct proportion has the form y = kx.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "8 identical pumps empty a tank in 6 hours. How long would 12 pumps take?",
+      "latex": "\\text{8 identical pumps empty a tank in 6 hours.}\\\\ \\text{How long would 12 pumps take?}",
+      "options": [
+        "\\text{2 hours}",
+        "\\text{9 hours}",
+        "\\text{3 hours}",
+        "\\text{4 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The job takes 8 × 6 = 48 pump-hours. 48 ÷ 12 = 4 hours.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "y is directly proportional to x, and y = 2 when x = 5. Type y when x = 12.5.",
+      "latex": "y\\text{ is directly proportional to } x\\text{, and } y=2\\text{ when}\\\\ x=5\\text{. Type } y\\text{ when } x=12.5\\text{.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "y = 0.4x. When x = 12.5, y = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "a:b = 2:3 and b:c = 4:5. What is a:c?",
+      "latex": "a:b=2:3\\text{ and } b:c=4:5\\text{. What is } a:c\\text{?}",
+      "options": [
+        "6:20",
+        "8:15",
+        "2:5",
+        "10:12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Make b the same: a : b = 8 : 12 and b : c = 12 : 15. So a : c = 8 : 15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers are in the ratio 4:7 and their sum is 77. What is their difference?",
+      "latex": "\\text{Two numbers are in the ratio } 4:7\\text{ and their sum is}\\\\ \\text{77. What is their difference?}",
+      "options": [
+        "21",
+        "3",
+        "28",
+        "49"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 parts = 77, so 1 part = 7. The difference is 3 parts = 21.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2.4:0.6 = □:1. Type the missing number.",
+      "latex": "2.4:0.6=\\square:1\\text{.}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Divide both by 0.6: 4 : 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which ratio is equivalent to 1/2:1/3?",
+      "latex": "\\text{Which ratio is equivalent}\\\\ \\text{to }\\dfrac{1}{2}:\\dfrac{1}{3}\\text{?}",
+      "options": [
+        "1:1",
+        "3:2",
+        "2:3",
+        "6:1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply both by 6: 3 : 2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rr8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 15 m/s to km/h.",
+      "latex": "\\text{Convert 15 m/s to km/h.}",
+      "options": [
+        "\\text{4.17 km/h}",
+        "\\text{900 km/h}",
+        "\\text{54 km/h}",
+        "\\text{15 000 km/h}"
+      ],
+      "correctIndex": 2,
+      "explanation": "15 m/s = 15 × 3600 = 54 000 m per hour = 54 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car travels 150 km at 60 km/h, then 100 km at 50 km/h. Type the total time in hours.",
+      "latex": "\\text{A car travels 150 km at 60 km/h, then 100 km at 50}\\\\ \\text{km/h. Type the total time in hours.}",
+      "acceptedAnswers": [
+        "4.5",
+        "9/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "150 ÷ 60 = 2.5 hours and 100 ÷ 50 = 2 hours. Total 4.5 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jo drives 120 km in 2 hours, then 180 km in 3 hours. What is the average speed for the whole trip?",
+      "latex": "\\text{Jo drives 120 km in 2 hours,}\\\\ \\text{then 180 km in 3 hours.}\\\\ \\text{What is the average speed for the whole trip?}",
+      "options": [
+        "\\text{60 km/h}",
+        "\\text{120 km/h}",
+        "\\text{75 km/h}",
+        "\\text{30 km/h}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total distance 300 km in 5 hours. 300 ÷ 5 = 60 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tap drips 15 mL per minute. How much water is that in a day?",
+      "latex": "\\text{A tap drips 15 mL per minute.}\\\\ \\text{How much water is that in a day?}",
+      "options": [
+        "\\text{2.16 L}",
+        "\\text{21.6 L}",
+        "\\text{0.36 L}",
+        "\\text{216 L}"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 × 60 × 24 = 21 600 mL = 21.6 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A printer prints 18 pages per minute. Type how many seconds it takes to print 45 pages.",
+      "latex": "\\text{A printer prints 18 pages per minute.}\\\\ \\text{Type how many seconds it takes to print 45 pages.}",
+      "acceptedAnswers": [
+        "150"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45 ÷ 18 = 2.5 minutes = 150 seconds.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Water flows at 2.5 L per second. How long does it take to fill a 1500 L tank?",
+      "latex": "\\text{Water flows at 2.5 L per second.}\\\\ \\text{How long does it take to fill a 1500 L tank?}",
+      "options": [
+        "\\text{10 minutes}",
+        "\\text{60 minutes}",
+        "\\text{37.5 minutes}",
+        "\\text{600 minutes}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1500 ÷ 2.5 = 600 seconds = 10 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the fastest?",
+      "latex": "\\text{Which is the fastest?}",
+      "options": [
+        "\\text{400 m in 1 minute}",
+        "\\text{25 km/h}",
+        "\\text{6 m/s}",
+        "\\text{1 km in 3 minutes}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 km in 3 minutes = 20 km/h, 6 m/s = 21.6 km/h and 400 m per minute = 24 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type 90 km/h in metres per second.",
+      "latex": "\\text{Type 90 km/h in metres per second.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "90 000 m ÷ 3600 s = 25 m/s.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A train travels at 120 km/h for 45 minutes. How far does it go?",
+      "latex": "\\text{A train travels at 120 km/h for 45 minutes.}\\\\ \\text{How far does it go?}",
+      "options": [
+        "\\text{54 km}",
+        "\\text{160 km}",
+        "\\text{90 km}",
+        "\\text{5400 km}"
+      ],
+      "correctIndex": 2,
+      "explanation": "45 minutes = 0.75 hours. 120 × 0.75 = 90 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A car uses 7.5 L per 100 km. Its tank holds 60 L. How far can it go on a full tank?",
+      "latex": "\\text{A car uses 7.5 L per 100 km. Its tank holds 60 L.}\\\\ \\text{How far can it go on a full tank?}",
+      "options": [
+        "\\text{1250 km}",
+        "\\text{8 km}",
+        "\\text{450 km}",
+        "\\text{800 km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "60 ÷ 7.5 = 8 lots of 100 km = 800 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cheetah runs 100 m in 4 seconds. Type its speed in km/h.",
+      "latex": "\\text{A cheetah runs 100 m in 4 seconds.}\\\\ \\text{Type its speed in km/h.}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "100 ÷ 4 = 25 m/s. 25 × 3.6 = 90 km/h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A painter paints 12 m² in 1.5 hours. How long will 40 m² take at the same rate?",
+      "latex": "\\text{A painter paints 12 m² in 1.5 hours.}\\\\ \\text{How long will 40 m² take at the same rate?}",
+      "options": [
+        "\\text{4 hours}",
+        "\\text{7.5 hours}",
+        "\\text{5 hours}",
+        "\\text{3.6 hours}"
+      ],
+      "correctIndex": 2,
+      "explanation": "12 ÷ 1.5 = 8 m² per hour. 40 ÷ 8 = 5 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One Australian dollar buys 0.65 US dollars. How many US dollars do 200 Australian dollars buy?",
+      "latex": "\\text{One Australian dollar buys 0.65 US dollars.}\\\\ \\text{How many US dollars do 200 Australian dollars buy?}",
+      "options": [
+        "200.65",
+        "307.69",
+        "65",
+        "130"
+      ],
+      "correctIndex": 3,
+      "explanation": "200 × 0.65 = 130.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "One Australian dollar buys 0.65 US dollars. Type how many Australian dollars buy 52 US dollars.",
+      "latex": "\\text{One Australian dollar buys 0.65 US dollars.}\\\\ \\text{Type how many Australian dollars buy}\\\\ \\text{52 US dollars.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "52 ÷ 0.65 = 80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A heart beats 75 times per minute. How many beats is that in an hour?",
+      "latex": "\\text{A heart beats 75 times per minute.}\\\\ \\text{How many beats is that in an hour?}",
+      "options": [
+        "1250",
+        "7500",
+        "450",
+        "4500"
+      ],
+      "correctIndex": 3,
+      "explanation": "75 × 60 = 4500.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two cars leave together in the same direction at 80 km/h and 100 km/h. How far apart are they after 2.5 hours?",
+      "latex": "\\text{Two cars leave together in the same}\\\\ \\text{direction at 80 km/h and 100 km/h.}\\\\ \\text{How far apart are they after 2.5 hours?}",
+      "options": [
+        "\\text{250 km}",
+        "\\text{50 km}",
+        "\\text{450 km}",
+        "\\text{20 km}"
+      ],
+      "correctIndex": 1,
+      "explanation": "They separate at 100 − 80 = 20 km/h. 20 × 2.5 = 50 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Hose A fills a 240 L pool in 8 minutes. Hose B takes 24 minutes. Type how many minutes both hoses take together.",
+      "latex": "\\text{Hose A fills a 240 L pool in}\\\\ \\text{8 minutes. Hose B takes 24 minutes.}\\\\ \\text{Type how many minutes both hoses take together.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The hoses give 30 L and 10 L per minute. Together 40 L per minute: 240 ÷ 40 = 6 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A machine fills 450 bottles per hour. How many minutes does it take to fill 60 bottles?",
+      "latex": "\\text{A machine fills 450 bottles per hour.}\\\\ \\text{How many minutes does it take to fill 60 bottles?}",
+      "options": [
+        "8",
+        "7.5",
+        "0.13",
+        "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "450 per hour = 7.5 per minute. 60 ÷ 7.5 = 8 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rr8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A car’s distance from home goes from (0,0) to (2,120), stays flat until 3 hours, then reaches 0 km at 5 hours. What is its speed on the way home?",
+      "latex": "\\text{A car’s distance from home goes from}\\\\ (0,0)\\text{ to } (2,120)\\text{, stays flat until}\\\\ \\text{3 hours, then reaches 0 km at 5 hours.}\\\\ \\text{What is its speed on the way home?}",
+      "options": [
+        "\\text{120 km/h}",
+        "\\text{24 km/h}",
+        "\\text{60 km/h}",
+        "\\text{40 km/h}"
+      ],
+      "correctIndex": 2,
+      "explanation": "It returns 120 km in 5 − 3 = 2 hours: 60 km/h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car’s distance from home goes from (0,0) to (2,120), stays flat, then returns home. Type the total distance travelled in km.",
+      "latex": "\\text{A car’s distance from home goes from } (0,0)\\\\ \\text{to } (2,120)\\text{, stays flat, then returns home.}\\\\ \\text{Type the total distance travelled in km.}",
+      "acceptedAnswers": [
+        "240"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "120 km out and 120 km back: 240 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which drink is the best value?",
+      "latex": "\\text{Which drink is the best value?}",
+      "options": [
+        "\\text{1.25 L for \\$2.50}",
+        "\\text{3 L for \\$6.30}",
+        "\\text{2 L for \\$3.80}",
+        "\\text{600 mL for \\$1.32}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cost per litre: $1.90, $2.00, $2.20 and $2.10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 kg bag costs $7.20 and a 5 kg bag costs $11.50. How much per kg does the better buy save?",
+      "latex": "\\text{A 3 kg bag costs \\$7.20 and a 5 kg bag costs}\\\\ \\text{\\$11.50. How much per kg does the better buy save?}",
+      "options": [
+        "\\text{\\$4.30}",
+        "\\text{\\$1.00}",
+        "\\text{\\$0.70}",
+        "\\text{\\$0.10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 kg: $2.40 per kg. 5 kg: $2.30 per kg. The saving is $0.10 per kg.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Drinks cost $4.80 each, and you get 1 free when you buy 3. Type the cost per drink in dollars when you get 4.",
+      "latex": "\\text{Drinks cost \\$4.80 each, and}\\\\ \\text{you get 1 free when you buy 3.}\\\\ \\text{Type the cost per drink in dollars when you get 4.}",
+      "acceptedAnswers": [
+        "3.60",
+        "3.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 4.80 = 14.40 for 4 drinks. 14.40 ÷ 4 = 3.60 dollars.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On one distance–time graph, line A goes from (0,0) to (4,100) and line B from (0,0) to (5,150). Time is in hours and distance in km. Which is faster, and by how much?",
+      "latex": "\\text{On one distance–time graph, line A goes from}\\\\ (0,0)\\text{ to } (4,100)\\text{ and line B from } (0,0)\\text{ to}\\\\ (5,150)\\text{. Time is in hours and distance in km.}\\\\ \\text{Which is faster, and by how much?}",
+      "options": [
+        "\\text{They are the same}",
+        "\\text{B, by 5 km/h}",
+        "\\text{A, by 5 km/h}",
+        "\\text{B, by 50 km/h}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A: 100 ÷ 4 = 25 km/h. B: 150 ÷ 5 = 30 km/h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A distance–time graph goes from (1,20) to (4,110), in hours and km. What is the speed?",
+      "latex": "\\text{A distance–time graph goes from } (1,20)\\text{ to}\\\\ (4,110)\\text{, in hours and km. What is the speed?}",
+      "options": [
+        "\\text{30 km/h}",
+        "\\text{90 km/h}",
+        "\\text{27.5 km/h}",
+        "\\text{22.5 km/h}"
+      ],
+      "correctIndex": 0,
+      "explanation": "It goes 110 − 20 = 90 km in 4 − 1 = 3 hours: 30 km/h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Train A leaves at 9 am at 80 km/h. Train B follows it at 10 am at 120 km/h. Type how many hours after 9 am B catches A.",
+      "latex": "\\text{Train A leaves at 9 am at 80 km/h.}\\\\ \\text{Train B follows it at 10 am at 120 km/h.}\\\\ \\text{Type how many hours after 9 am B catches A.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "80t = 120(t − 1) gives 40t = 120, so t = 3 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the better buy, 4 for $5 or 10 for $12?",
+      "latex": "\\text{Which is the better buy, 4 for \\$5 or 10 for \\$12?}",
+      "options": [
+        "\\text{You can’t tell}",
+        "\\text{They are the same}",
+        "\\text{4 for \\$5}",
+        "\\text{10 for \\$12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$1.25 each compared with $1.20 each.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A distance–time graph is steeper in the first part than in the second. What does this show?",
+      "latex": "\\text{A distance–time graph is steeper in the first part}\\\\ \\text{than in the second. What does this show?}",
+      "options": [
+        "\\text{It travels slower at first}",
+        "\\text{It goes backwards later}",
+        "\\text{It is stopped at first}",
+        "\\text{It travels faster at first}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Steeper means more distance per hour, so the speed is higher in the first part.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Coffee beans cost $9 for 250 g or $32 for 1 kg. Type how many dollars per kg the better buy saves.",
+      "latex": "\\text{Coffee beans cost \\$9 for 250 g or \\$32 for 1 kg.}\\\\ \\text{Type how many dollars per kg the better buy saves.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "250 g for $9 is $36 per kg. 36 − 32 = 4 dollars per kg.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 500 g jar costs $6.40 and a 750 g jar costs $9.15. Which is better value?",
+      "latex": "\\text{A 500 g jar costs \\$6.40 and a 750 g jar costs}\\\\ \\text{\\$9.15. Which is better value?}",
+      "options": [
+        "\\text{750 g, at \\$1.22 per 100 g}",
+        "\\text{500 g, at \\$1.28 per 100 g}",
+        "\\text{500 g, as it costs less}",
+        "\\text{They are the same}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6.40 ÷ 5 = $1.28 and 9.15 ÷ 7.5 = $1.22 per 100 g.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella walks to school at 5 km/h and takes 18 minutes. How far is it to school?",
+      "latex": "\\text{Ella walks to school at 5 km/h and takes}\\\\ \\text{18 minutes. How far is it to school?}",
+      "options": [
+        "\\text{0.28 km}",
+        "\\text{1.5 km}",
+        "\\text{90 km}",
+        "\\text{3.6 km}"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 minutes = 0.3 hours. 5 × 0.3 = 1.5 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car averages 72 km/h for 2 hours 20 minutes. Type the distance in km.",
+      "latex": "\\text{A car averages 72 km/h for 2 hours 20 minutes.}\\\\ \\text{Type the distance in km.}",
+      "acceptedAnswers": [
+        "168"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 hours 20 minutes = 7/3 hours. 72 × 7/3 = 168 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A distance–time graph in hours and km goes from (0,0) to (1,5), is flat to (2,5), then reaches (2.5,0). Which trip matches it?",
+      "latex": "\\text{A distance–time graph in hours and km goes from}\\\\ (0,0)\\text{ to } (1,5)\\text{, is flat to } (2,5)\\text{, then reaches}\\\\ (2.5,0)\\text{. Which trip matches it?}",
+      "options": [
+        "\\text{Out, a stop, then back faster}",
+        "\\text{Out, then keeps going}",
+        "\\text{Out, a stop, then back slower}",
+        "\\text{Out and back at one speed}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Out at 5 km/h. Back 5 km in 0.5 hours = 10 km/h, which is faster.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shop A sells 300 g for $3.60. Shop B sells 1 kg for $11. Which is cheaper per kg, and by how much?",
+      "latex": "\\text{Shop A sells 300 g for \\$3.60.}\\\\ \\text{Shop B sells 1 kg for \\$11.}\\\\ \\text{Which is cheaper per kg, and by how much?}",
+      "options": [
+        "\\text{They cost the same}",
+        "\\text{B, by \\$1 per kg}",
+        "\\text{A, by \\$1 per kg}",
+        "\\text{B, by \\$7.40 per kg}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A: 3.60 ÷ 0.3 = $12 per kg. B: $11 per kg.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A swimmer swims 1.8 km in 30 minutes. Type the speed in metres per second.",
+      "latex": "\\text{A swimmer swims 1.8 km in 30 minutes.}\\\\ \\text{Type the speed in metres per second.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1800 m ÷ 1800 s = 1 m/s.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rr8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kim runs 5 km in 25 minutes. Lou runs 8 km in 36 minutes. Who is faster?",
+      "latex": "\\text{Kim runs 5 km in 25 minutes.}\\\\ \\text{Lou runs 8 km in 36 minutes. Who is faster?}",
+      "options": [
+        "\\text{They are equally fast}",
+        "\\text{Kim}",
+        "\\text{Lou}",
+        "\\text{You can’t tell}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kim: 12 km/h. Lou: 8 ÷ 0.6 = 13.3 km/h.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

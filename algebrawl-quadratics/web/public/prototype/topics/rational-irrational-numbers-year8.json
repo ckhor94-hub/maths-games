@@ -1,0 +1,1898 @@
+{
+  "slug": "rational-irrational-numbers-year8",
+  "title": "Rational and Irrational Numbers",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "rat8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 3/8 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{3}{8}\\text{ as a decimal.}",
+      "options": [
+        "0.375",
+        "3.8",
+        "0.83",
+        "0.38"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 divided by 8 is 0.375.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 7/20 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{7}{20}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7/20 = 35/100 = 0.35.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these fractions gives a recurring decimal?",
+      "latex": "\\text{Which of these fractions gives a}\\\\ \\text{recurring decimal?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1/3 = 0.333… The 3 repeats forever. The others are 0.25, 0.4 and 0.7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 2/3 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{2}{3}\\text{ as a decimal.}",
+      "options": [
+        "0.\\dot{2}\\dot{3}",
+        "0.\\dot{6}",
+        "0.\\dot{3}",
+        "0.66"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/3 = 0.666…, written 0.6 with a dot over the 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.45 as a fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write 0.45 as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "9/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.45 = 45/100. Divide top and bottom by 5: 9/20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does 0.4̇ mean?",
+      "latex": "\\text{What does } 0.\\dot{4}\\text{ mean?}",
+      "options": [
+        "0.4",
+        "4.444\\ldots",
+        "0.44",
+        "0.4444\\ldots"
+      ],
+      "correctIndex": 3,
+      "explanation": "The dot means the 4 repeats forever: 0.4444…",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is 5/8 a terminating or a recurring decimal?",
+      "latex": "\\text{Is } \\dfrac{5}{8}\\text{ a terminating or a recurring decimal?}",
+      "options": [
+        "\\text{Terminating}",
+        "\\text{Neither}",
+        "\\text{Recurring}",
+        "\\text{Irrational}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5/8 = 0.625. It stops, so it is terminating.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 1/8 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{1}{8}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.125"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 divided by 8 is 0.125.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 5/6 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{5}{6}\\text{ as a decimal.}",
+      "options": [
+        "0.\\dot{8}\\dot{3}",
+        "0.56",
+        "0.8\\dot{3}",
+        "0.\\dot{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 ÷ 6 = 0.8333… Only the 3 repeats, so it is 0.83 with a dot over the 3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.7̇ as a fraction.",
+      "latex": "\\text{Write } 0.\\dot{7}\\text{ as a fraction.}",
+      "options": [
+        "\\dfrac{7}{9}",
+        "\\dfrac{77}{100}",
+        "\\dfrac{1}{7}",
+        "\\dfrac{7}{10}"
+      ],
+      "correctIndex": 0,
+      "explanation": "One repeating digit goes over 9: 0.777… = 7/9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 3/5 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{3}{5}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/5 = 6/10 = 0.6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which decimal is terminating?",
+      "latex": "\\text{Which decimal is terminating?}",
+      "options": [
+        "0.1\\dot{6}",
+        "0.125",
+        "0.\\dot{3}",
+        "0.\\dot{1}\\dot{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.125 stops after three decimal places. The others have dots, so they repeat forever.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 4/11 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{4}{11}\\text{ as a decimal.}",
+      "options": [
+        "0.\\dot{4}",
+        "0.\\dot{3}\\dot{6}",
+        "0.4\\dot{1}",
+        "0.36"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 ÷ 11 = 0.363636… The pair 36 repeats.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.1̇ as a fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write } 0.\\dot{1}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.111… = 1/9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 1/6 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{1}{6}\\text{ as a decimal.}",
+      "options": [
+        "0.\\dot{6}",
+        "0.\\dot{1}\\dot{6}",
+        "0.1\\dot{6}",
+        "0.16"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 ÷ 6 = 0.1666… Only the 6 repeats.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which fraction is equal to 0.25?",
+      "latex": "\\text{Which fraction is equal to 0.25?}",
+      "options": [
+        "\\dfrac{1}{25}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{5}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.25 = 25/100 = 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 9/25 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{9}{25}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "0.36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9/25 = 36/100 = 0.36.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which shows 0.2̇7̇ written to 6 decimal places?",
+      "latex": "\\text{Which shows } 0.\\dot{2}\\dot{7}\\text{ written to 6 decimal places?}",
+      "options": [
+        "0.277777",
+        "0.272772",
+        "0.270000",
+        "0.272727"
+      ],
+      "correctIndex": 3,
+      "explanation": "The dots over 2 and 7 mean the pair 27 repeats: 0.272727…",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rat8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is irrational?",
+      "latex": "\\text{Which number is irrational?}",
+      "options": [
+        "0.75",
+        "\\sqrt{2}",
+        "\\sqrt{9}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "√2 = 1.41421… never ends or repeats. √9 = 3 is rational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 0.6̇ to 2 decimal places. Type the decimal.",
+      "latex": "\\text{Round } 0.\\dot{6}\\text{ to 2 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "0.67"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.666… The third decimal place is 6, so round up: 0.67.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is rational?",
+      "latex": "\\text{Which number is rational?}",
+      "options": [
+        "\\sqrt{16}",
+        "\\pi",
+        "\\sqrt{5}",
+        "\\sqrt{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "√16 = 4, which is a whole number, so it is rational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which best describes π?",
+      "latex": "\\text{Which best describes } \\pi\\text{?}",
+      "options": [
+        "\\text{Irrational: it never ends or repeats}",
+        "\\text{Rational: it equals }\\dfrac{22}{7}",
+        "\\text{Rational: it equals 3.14}",
+        "\\text{A recurring decimal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "π = 3.14159… never ends or repeats. 22/7 and 3.14 are only close to it.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 3/7 to 3 decimal places. Type the decimal.",
+      "latex": "\\text{Round } \\dfrac{3}{7}\\text{ to 3 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "0.429"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/7 = 0.428571… The fourth decimal place is 5, so round up: 0.429.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which can always be written as a fraction of two integers?",
+      "latex": "\\text{Which can always be written as a fraction}\\\\ \\text{of two integers?}",
+      "options": [
+        "\\text{A recurring decimal}",
+        "\\pi",
+        "\\text{Any decimal that never ends}",
+        "\\text{Any square root}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Every recurring decimal is rational, so it can be written as a fraction.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is an irrational number?",
+      "latex": "\\text{Which of these is an irrational number?}",
+      "options": [
+        "\\sqrt{25}",
+        "0.\\dot{3}",
+        "-4",
+        "\\sqrt{10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10 is not a square number, so √10 is irrational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 0.1̇8̇ to 3 decimal places. Type the decimal.",
+      "latex": "\\text{Round } 0.\\dot{1}\\dot{8}\\text{ to 3 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "0.182"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.181818… The fourth decimal place is 8, so round up: 0.182.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "√30 lies between which two whole numbers?",
+      "latex": "\\sqrt{30}\\text{ lies between which two whole numbers?}",
+      "options": [
+        "15\\text{ and }16",
+        "4\\text{ and }5",
+        "5\\text{ and }6",
+        "6\\text{ and }7"
+      ],
+      "correctIndex": 2,
+      "explanation": "5² = 25 and 6² = 36. 30 is between them, so √30 is between 5 and 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "\\pi\\text{ is rational}",
+        "\\text{Every decimal is rational}",
+        "\\text{Every integer is rational}",
+        "\\text{Every square root is irrational}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Any integer n can be written as n/1, so it is rational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 5/9 to 2 decimal places. Type the decimal.",
+      "latex": "\\text{Round } \\dfrac{5}{9}\\text{ to 2 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "0.56"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5/9 = 0.555… Round up: 0.56.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Round 0.3̇6̇ to 2 decimal places.",
+      "latex": "\\text{Round } 0.\\dot{3}\\dot{6}\\text{ to 2 decimal places.}",
+      "options": [
+        "0.37",
+        "0.3",
+        "0.4",
+        "0.36"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.363636… The third decimal place is 3, so round down: 0.36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is a rational number?",
+      "latex": "\\text{Which of these is a rational number?}",
+      "options": [
+        "\\sqrt{50}",
+        "\\pi+1",
+        "\\sqrt{3}",
+        "\\sqrt{0.25}"
+      ],
+      "correctIndex": 3,
+      "explanation": "√0.25 = 0.5, which is rational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 1.75 as an improper fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write 1.75 as an improper fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "7/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1.75 = 175/100 = 7/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list has only rational numbers?",
+      "latex": "\\text{Which list has only rational numbers?}",
+      "options": [
+        "\\sqrt{2},\\ 1,\\ 4",
+        "-3,\\ 0.5,\\ \\dfrac{2}{3}",
+        "\\pi,\\ 3,\\ 0.1",
+        "\\sqrt{3},\\ \\sqrt{4},\\ 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "−3, 0.5 and 2/3 can all be written as fractions. The other lists each have an irrational number.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is √64?",
+      "latex": "\\text{What is } \\sqrt{64}\\text{?}",
+      "options": [
+        "16",
+        "8",
+        "4",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 × 8 = 64.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out √144.",
+      "latex": "\\text{Work out } \\sqrt{144}\\text{.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 × 12 = 144.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In which decimal does the pattern of zeros keep growing, so it never repeats?",
+      "latex": "\\text{In which decimal does the pattern of zeros keep}\\\\ \\text{growing, so it never repeats?}",
+      "options": [
+        "0.1010",
+        "0.\\dot{1}\\dot{0}",
+        "0.101001000100001\\ldots",
+        "0.101"
+      ],
+      "correctIndex": 2,
+      "explanation": "One more zero is added each time, so no block repeats. It is irrational.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rat8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the largest?",
+      "latex": "\\text{Which is the largest?}",
+      "options": [
+        "0.66",
+        "0.\\dot{6}",
+        "0.6",
+        "0.606"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.666… is larger than 0.66, 0.606 and 0.6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Which is larger, 3/8 or 0.4? Type the larger number.",
+      "latex": "\\text{Which is larger, } \\dfrac{3}{8}\\text{ or 0.4?}\\\\ \\text{Type the larger number.}",
+      "acceptedAnswers": [
+        "0.4",
+        "2/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/8 = 0.375, which is less than 0.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in order from smallest to largest?",
+      "latex": "\\text{Which list is in order from smallest to largest?}",
+      "options": [
+        "0.3,\\ 0.33,\\ \\dfrac{1}{3}",
+        "0.33,\\ 0.3,\\ \\dfrac{1}{3}",
+        "\\dfrac{1}{3},\\ 0.33,\\ 0.3",
+        "0.3,\\ \\dfrac{1}{3},\\ 0.33"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/3 = 0.333…, which is a little more than 0.33.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number lies between 2 and 3 on a number line?",
+      "latex": "\\text{Which number lies between 2 and 3 on}\\\\ \\text{a number line?}",
+      "options": [
+        "\\sqrt{10}",
+        "\\sqrt{3}",
+        "\\sqrt{5}",
+        "\\sqrt{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2² = 4 and 3² = 9. 5 is between 4 and 9, so √5 is between 2 and 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Which is smaller, 5/9 or 0.55? Type the smaller number.",
+      "latex": "\\text{Which is smaller, } \\dfrac{5}{9}\\text{ or 0.55?}\\\\ \\text{Type the smaller number.}",
+      "acceptedAnswers": [
+        "0.55",
+        "11/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5/9 = 0.555…, which is more than 0.55.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is closest to 0?",
+      "latex": "\\text{Which number is closest to 0?}",
+      "options": [
+        "-0.35",
+        "0.33",
+        "-0.\\dot{3}",
+        "0.3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Distances from 0: 0.333…, 0.3, 0.35 and 0.33. The smallest is 0.3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the smallest?",
+      "latex": "\\text{Which is the smallest?}",
+      "options": [
+        "-\\dfrac{4}{5}",
+        "-0.7",
+        "-0.\\dot{7}",
+        "-0.75"
+      ],
+      "correctIndex": 0,
+      "explanation": "−4/5 = −0.8. It is furthest to the left on a number line.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "√20 lies between two whole numbers. Type the smaller one.",
+      "latex": "\\sqrt{20}\\text{ lies between two whole numbers.}\\\\ \\text{Type the smaller one.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4² = 16 and 5² = 25, so √20 is between 4 and 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a number line from 0 to 1, where is 0.6̇?",
+      "latex": "\\text{On a number line from 0 to 1, where is } 0.\\dot{6}\\text{?}",
+      "options": [
+        "\\text{Between 0.5 and 0.6}",
+        "\\text{Between 0.6 and 0.7}",
+        "\\text{At 0.7}",
+        "\\text{At 0.6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.666… is more than 0.6 and less than 0.7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in order, smallest first?",
+      "latex": "\\text{Which list is in order, smallest first?}",
+      "options": [
+        "0.2,\\ 0.25,\\ 0.\\dot{2}",
+        "0.25,\\ 0.\\dot{2},\\ 0.2",
+        "0.2,\\ 0.\\dot{2},\\ 0.25",
+        "0.\\dot{2},\\ 0.2,\\ 0.25"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.2 < 0.222… < 0.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round π to 2 decimal places. Type the decimal.",
+      "latex": "\\text{Round } \\pi\\text{ to 2 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "3.14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "π = 3.14159… The third decimal place is 1, so round down: 3.14.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which whole number is closest to √50?",
+      "latex": "\\text{Which whole number is closest to } \\sqrt{50}\\text{?}",
+      "options": [
+        "7",
+        "25",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "7² = 49, which is very close to 50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is larger, 0.4̇ or 4/9?",
+      "latex": "\\text{Which is larger, } 0.\\dot{4}\\text{ or } \\dfrac{4}{9}\\text{?}",
+      "options": [
+        "\\text{It cannot be told}",
+        "\\dfrac{4}{9}",
+        "\\text{They are equal}",
+        "0.\\dot{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4/9 = 0.444…, so they are the same number.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 2 m rope is cut into 3 equal pieces. Type the length of one piece in metres, rounded to 2 decimal places.",
+      "latex": "\\text{A 2 m rope is cut into 3 equal pieces.}\\\\ \\text{Type the length of one piece in metres, rounded to}\\\\ \\text{2 decimal places.}",
+      "acceptedAnswers": [
+        "0.67"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/3 = 0.666…, which rounds to 0.67 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lee says 22/7 is exactly π. Is Lee right?",
+      "latex": "\\text{Lee says } \\dfrac{22}{7}\\text{ is exactly } \\pi\\text{. Is Lee right?}",
+      "options": [
+        "\\text{Yes}",
+        "\\text{No: }\\dfrac{22}{7}\\text{ is irrational}",
+        "\\text{Yes: both are 3.14}",
+        "\\text{No: }\\dfrac{22}{7}\\text{ is rational and }\\pi\\text{ is not}"
+      ],
+      "correctIndex": 3,
+      "explanation": "22/7 = 3.142857… and π = 3.14159… 22/7 is only an estimate of π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is between 1/3 and 1/2?",
+      "latex": "\\text{Which number is between}\\\\ \\dfrac{1}{3}\\text{ and }\\dfrac{1}{2}\\text{?}",
+      "options": [
+        "0.55",
+        "0.\\dot{3}",
+        "0.3",
+        "0.4"
+      ],
+      "correctIndex": 3,
+      "explanation": "1/3 = 0.333… and 1/2 = 0.5. 0.4 is between them.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 11/4 as a decimal.",
+      "latex": "\\text{Write } \\dfrac{11}{4}\\text{ as a decimal.}",
+      "acceptedAnswers": [
+        "2.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11/4 = 2 3/4 = 2.75.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of √40?",
+      "latex": "\\text{Which is the best estimate of } \\sqrt{40}\\text{?}",
+      "options": [
+        "20",
+        "6.3",
+        "6.8",
+        "7.3"
+      ],
+      "correctIndex": 1,
+      "explanation": "6.3² = 39.69, which is close to 40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.2̇7̇ as a fraction in simplest form.",
+      "latex": "\\text{Write } 0.\\dot{2}\\dot{7}\\text{ as a fraction in simplest form.}",
+      "options": [
+        "\\dfrac{3}{10}",
+        "\\dfrac{27}{100}",
+        "\\dfrac{2}{7}",
+        "\\dfrac{3}{11}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.2727… = 27/99. Divide by 9: 3/11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.3̇6̇ as a fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write } 0.\\dot{3}\\dot{6}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "4/11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.3636… = 36/99. Divide by 9: 4/11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.16̇ as a fraction in simplest form.",
+      "latex": "\\text{Write } 0.1\\dot{6}\\text{ as a fraction in simplest form.}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{4}{25}",
+        "\\dfrac{16}{99}",
+        "\\dfrac{1}{16}"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.1666… = 1/6, since 1 ÷ 6 = 0.1666…",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which fraction gives a terminating decimal?",
+      "latex": "\\text{Which fraction gives a terminating decimal?}",
+      "options": [
+        "\\dfrac{4}{21}",
+        "\\dfrac{2}{15}",
+        "\\dfrac{7}{40}",
+        "\\dfrac{5}{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "40 = 2 × 2 × 2 × 5. A denominator with only 2s and 5s as prime factors gives a terminating decimal: 0.175.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.4̇5̇ as a fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write } 0.\\dot{4}\\dot{5}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.4545… = 45/99. Divide by 9: 5/11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why is 3/16 a terminating decimal?",
+      "latex": "\\text{Why is } \\dfrac{3}{16}\\text{ a terminating decimal?}",
+      "options": [
+        "\\text{16 is a square number}",
+        "\\text{16 has only 2 as a prime factor}",
+        "\\text{16 is even}",
+        "\\text{3 is odd}"
+      ],
+      "correctIndex": 1,
+      "explanation": "16 = 2⁴. Only 2s and 5s in the denominator give a terminating decimal: 3/16 = 0.1875.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 0.1̇23̇ as a fraction in simplest form.",
+      "latex": "\\text{Write } 0.\\dot{1}2\\dot{3}\\text{ as a fraction in simplest form.}",
+      "options": [
+        "\\dfrac{123}{1000}",
+        "\\dfrac{41}{330}",
+        "\\dfrac{4}{33}",
+        "\\dfrac{41}{333}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Three repeating digits go over 999: 123/999. Divide by 3: 41/333.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 1.6̇ as an improper fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write } 1.\\dot{6}\\text{ as an improper fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.666… = 2/3, so 1.666… = 1 2/3 = 5/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which fraction gives a recurring decimal?",
+      "latex": "\\text{Which fraction gives a recurring decimal?}",
+      "options": [
+        "\\dfrac{9}{20}",
+        "\\dfrac{7}{30}",
+        "\\dfrac{11}{25}",
+        "\\dfrac{3}{8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "30 = 2 × 3 × 5. The factor 3 makes it recur: 7/30 = 0.2333…",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x = 0.5̇. What is 10x − x?",
+      "latex": "x=0.\\dot{5}\\text{. What is } 10x-x\\text{?}",
+      "options": [
+        "5",
+        "5.5",
+        "4.5",
+        "0.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "10x = 5.555… and x = 0.555… Subtracting gives exactly 5, so 9x = 5 and x = 5/9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 0.03̇ as a fraction. Type the fraction in simplest form.",
+      "latex": "\\text{Write } 0.0\\dot{3}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.0333… is 0.333… divided by 10: (1/3)/10 = 1/30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is equal to 0.9̇?",
+      "latex": "\\text{Which number is equal to } 0.\\dot{9}\\text{?}",
+      "options": [
+        "0.\\dot{8}",
+        "0.9",
+        "1",
+        "0.99"
+      ],
+      "correctIndex": 2,
+      "explanation": "x = 0.999…, 10x = 9.999… Subtract: 9x = 9, so x = 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 2/7 as a recurring decimal.",
+      "latex": "\\text{Write } \\dfrac{2}{7}\\text{ as a recurring decimal.}",
+      "options": [
+        "0.\\dot{2}\\dot{7}",
+        "0.\\dot{2}\\dot{8}",
+        "0.2\\dot{8}",
+        "0.\\dot{2}8571\\dot{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 ÷ 7 = 0.285714285714… The six digits 285714 repeat.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "1/7 = 0.142857142857… Type how many digits are in the repeating block.",
+      "latex": "\\dfrac{1}{7}=0.142857142857\\ldots\\\\ \\text{Type how many digits are in the repeating block.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The block 142857 repeats, and it has 6 digits.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which decimal is equal to 5/12?",
+      "latex": "\\text{Which decimal is equal to } \\dfrac{5}{12}\\text{?}",
+      "options": [
+        "0.41\\dot{6}",
+        "0.\\dot{4}\\dot{1}",
+        "0.\\dot{4}1\\dot{6}",
+        "0.4\\dot{1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 ÷ 12 = 0.41666… Only the 6 repeats.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which one of these is rational?",
+      "latex": "\\text{Which one of these is rational?}",
+      "options": [
+        "\\pi^{2}",
+        "\\sqrt{0.09}",
+        "\\sqrt{2}+1",
+        "\\sqrt{0.9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "√0.09 = 0.3, because 0.3² = 0.09.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.6̇ + 0.3̇.",
+      "latex": "\\text{Work out } 0.\\dot{6}+0.\\dot{3}\\text{.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/3 + 1/3 = 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "1/9 = 0.1̇. Use this to write 0.5̇ as a fraction.",
+      "latex": "\\dfrac{1}{9}=0.\\dot{1}\\text{.}\\\\ \\text{Use this to write } 0.\\dot{5}\\text{ as a fraction.}",
+      "options": [
+        "\\dfrac{1}{45}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{5}{9}",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.555… is 5 lots of 0.111…, so it is 5 × 1/9 = 5/9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which one of these is irrational?",
+      "latex": "\\text{Which one of these is irrational?}",
+      "options": [
+        "\\sqrt{144}",
+        "0.\\dot{4}",
+        "\\sqrt{\\dfrac{4}{9}}",
+        "\\sqrt{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "12 is not a square number, so √12 = 3.4641… is irrational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "√n is more than 7 and less than 8, and n is a whole number. Type the largest value n could be.",
+      "latex": "\\sqrt{n}\\text{ is more than 7 and less than 8, and } n\\text{ is a whole}\\\\ \\text{number. Type the largest value } n\\text{ could be.}",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7² = 49 and 8² = 64. n must be less than 64, so the largest is 63.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is closest to π?",
+      "latex": "\\text{Which is closest to } \\pi\\text{?}",
+      "options": [
+        "3.2",
+        "\\dfrac{22}{7}",
+        "3.1",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "22/7 = 3.1428…, which differs from π = 3.1415… by about 0.001.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out √2 × √2.",
+      "latex": "\\text{Work out } \\sqrt{2}\\times\\sqrt{2}\\text{.}",
+      "options": [
+        "1.41",
+        "4",
+        "2",
+        "2\\sqrt{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "√2 × √2 = (√2)² = 2. Two irrational numbers can multiply to a rational one.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round √55 to 1 decimal place. Type the decimal.",
+      "latex": "\\text{Round } \\sqrt{55}\\text{ to 1 decimal place. Type the decimal.}",
+      "acceptedAnswers": [
+        "7.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√55 = 7.416… Round down: 7.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which product is rational?",
+      "latex": "\\text{Which product is rational?}",
+      "options": [
+        "\\pi\\times2",
+        "\\sqrt{2}\\times\\sqrt{3}",
+        "\\sqrt{3}\\times\\sqrt{12}",
+        "\\sqrt{5}\\times\\sqrt{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "√3 × √12 = √36 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pick the irrational number.",
+      "latex": "\\text{Pick the irrational number.}",
+      "options": [
+        "\\sqrt{1.44}",
+        "\\sqrt{14}",
+        "0.\\dot{1}\\dot{4}",
+        "\\dfrac{14}{99}"
+      ],
+      "correctIndex": 1,
+      "explanation": "14 is not a square number, so √14 is irrational. √1.44 = 1.2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has an area of 20 cm². Type its side length in cm, rounded to 1 decimal place.",
+      "latex": "\\text{A square has an area of 20 cm².}\\\\ \\text{Type its side length in cm, rounded to 1}\\\\ \\text{decimal place.}",
+      "acceptedAnswers": [
+        "4.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Side = √20 = 4.472… cm. Round up: 4.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is true?",
+      "latex": "\\text{Which of these is true?}",
+      "options": [
+        "\\sqrt{9}+\\sqrt{16}=5",
+        "\\sqrt{9}+\\sqrt{16}=7",
+        "\\sqrt{9+16}=7",
+        "\\sqrt{25}=7"
+      ],
+      "correctIndex": 1,
+      "explanation": "√9 + √16 = 3 + 4 = 7. But √(9 + 16) = √25 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has diameter 1 m. Its circumference is π m. Is the circumference rational?",
+      "latex": "\\text{A circle has diameter 1 m.}\\\\ \\text{Its circumference is } \\pi\\text{ m.}\\\\ \\text{Is the circumference rational?}",
+      "options": [
+        "\\text{No, because }\\pi\\text{ is irrational}",
+        "\\text{Yes, it is 3.14 m}",
+        "\\text{Yes, because 1 is rational}",
+        "\\text{Yes, it is }\\dfrac{22}{7}\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The circumference is exactly π m, and π is irrational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the whole number closest to √90.",
+      "latex": "\\text{Type the whole number closest to } \\sqrt{90}\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9² = 81 and 10² = 100. √90 = 9.49…, which is closer to 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is a rational number between √2 and √3?",
+      "latex": "\\text{Which is a rational number between } \\sqrt{2}\\text{ and } \\sqrt{3}\\text{?}",
+      "options": [
+        "\\sqrt{2.5}",
+        "1.8",
+        "1.4",
+        "1.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "√2 = 1.414… and √3 = 1.732… 1.5 is between them and is rational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which square root is irrational?",
+      "latex": "\\text{Which square root is irrational?}",
+      "options": [
+        "\\sqrt{0.04}",
+        "\\sqrt{\\dfrac{9}{16}}",
+        "\\dfrac{\\sqrt{8}}{\\sqrt{2}}",
+        "\\sqrt{\\dfrac{1}{2}}"
+      ],
+      "correctIndex": 3,
+      "explanation": "√(9/16) = 3/4, √0.04 = 0.2 and √8/√2 = √4 = 2. √(1/2) = 0.7071… is irrational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round 7/9 to 3 decimal places. Type the decimal.",
+      "latex": "\\text{Round } \\dfrac{7}{9}\\text{ to 3 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "0.778"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7/9 = 0.777… Round up: 0.778.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about decimals is true?",
+      "latex": "\\text{Which statement about decimals is true?}",
+      "options": [
+        "\\text{Every recurring decimal is rational}",
+        "\\text{Every recurring decimal is irrational}",
+        "\\text{Every decimal that never ends is rational}",
+        "\\pi\\text{ is a recurring decimal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A recurring decimal can always be written as a fraction, so it is rational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of √0.5?",
+      "latex": "\\text{Which is the best estimate of } \\sqrt{0.5}\\text{?}",
+      "options": [
+        "0.7",
+        "0.5",
+        "0.05",
+        "0.25"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.7² = 0.49, which is close to 0.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many of these are irrational? √4, √5, π, 0.3̇, √49",
+      "latex": "\\text{How many of these are irrational?}\\\\ \\sqrt{4}\\text{, }\\sqrt{5}\\text{, }\\pi\\text{, }0.\\dot{3}\\text{, }\\sqrt{49}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√5 and π are irrational. √4 = 2, √49 = 7 and 0.333… = 1/3 are rational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A number squared equals 2. Which describes the number?",
+      "latex": "\\text{A number squared equals 2.}\\\\ \\text{Which describes the number?}",
+      "options": [
+        "\\text{Rational, exactly }\\dfrac{1}{2}",
+        "\\text{Rational, exactly 1.4}",
+        "\\text{Irrational, about 1.41}",
+        "\\text{Irrational, about 4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The number is √2 = 1.414…, which is irrational.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the largest?",
+      "latex": "\\text{Which of these is the largest?}",
+      "options": [
+        "\\dfrac{22}{7}",
+        "\\sqrt{10}",
+        "3.1",
+        "\\pi"
+      ],
+      "correctIndex": 1,
+      "explanation": "√10 = 3.162…, π = 3.1415…, 22/7 = 3.1428… and 3.1. √10 is largest.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the largest of 2³, 3² and √64.",
+      "latex": "\\text{Type the largest of } 2^{3}\\text{, } 3^{2}\\text{ and } \\sqrt{64}\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ = 8, 3² = 9 and √64 = 8. The largest is 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list goes from smallest to largest?",
+      "latex": "\\text{Which list goes from smallest to largest?}",
+      "options": [
+        "2^{2},\\ 4.5,\\ \\sqrt{20}",
+        "\\sqrt{20},\\ 2^{2},\\ 4.5",
+        "2^{2},\\ \\sqrt{20},\\ 4.5",
+        "4.5,\\ \\sqrt{20},\\ 2^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2² = 4, √20 = 4.47… and 4.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is the smallest?",
+      "latex": "\\text{Which of these is the smallest?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "0.\\dot{4}",
+        "\\sqrt{0.16}",
+        "0.45"
+      ],
+      "correctIndex": 2,
+      "explanation": "√0.16 = 0.4. The others are 0.444…, 0.45 and 0.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the whole number between √30 and √40.",
+      "latex": "\\text{Type the whole number between } \\sqrt{30}\\text{ and } \\sqrt{40}\\text{.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√30 = 5.48… and √40 = 6.32… The only whole number between them is 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in increasing order?",
+      "latex": "\\text{Which list is in increasing order?}",
+      "options": [
+        "\\pi,\\ \\sqrt{10},\\ 3.2",
+        "\\pi,\\ 3.2,\\ \\sqrt{10}",
+        "3.2,\\ \\pi,\\ \\sqrt{10}",
+        "\\sqrt{10},\\ \\pi,\\ 3.2"
+      ],
+      "correctIndex": 0,
+      "explanation": "π = 3.1415…, √10 = 3.162… and 3.2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is between 3² and 2⁴?",
+      "latex": "\\text{Which number is between } 3^{2}\\text{ and } 2^{4}\\text{?}",
+      "options": [
+        "\\sqrt{144}",
+        "\\sqrt{49}",
+        "2^{3}",
+        "\\sqrt{300}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3² = 9 and 2⁴ = 16. √144 = 12 is between them.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Round √2 + √3 to 2 decimal places. Type the decimal.",
+      "latex": "\\text{Round } \\sqrt{2}+\\sqrt{3}\\text{ to 2 decimal places. Type the decimal.}",
+      "acceptedAnswers": [
+        "3.15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√2 = 1.4142… and √3 = 1.7320… The sum is 3.1462…, which rounds to 3.15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is closest to 5?",
+      "latex": "\\text{Which number is closest to 5?}",
+      "options": [
+        "4.8",
+        "2^{2}",
+        "\\dfrac{21}{4}",
+        "\\sqrt{24}"
+      ],
+      "correctIndex": 3,
+      "explanation": "√24 = 4.899…, which is about 0.1 from 5. The others are further away.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is greater, 2⁵ or 5²?",
+      "latex": "\\text{Which is greater, } 2^{5}\\text{ or } 5^{2}\\text{?}",
+      "options": [
+        "5^{2}",
+        "2^{5}",
+        "\\text{It cannot be told}",
+        "\\text{They are equal}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2⁵ = 32 and 5² = 25.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many whole numbers lie between √10 and √50?",
+      "latex": "\\text{How many whole numbers lie between } \\sqrt{10}\\text{ and } \\sqrt{50}\\text{?}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "√10 = 3.16… and √50 = 7.07… The whole numbers 4, 5, 6 and 7 lie between them.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is irrational and lies between 4 and 5?",
+      "latex": "\\text{Which number is irrational and lies}\\\\ \\text{between 4 and 5?}",
+      "options": [
+        "\\sqrt{26}",
+        "\\sqrt{16}",
+        "\\sqrt{18}",
+        "4.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "√18 = 4.24… is irrational. √16 = 4, 4.5 is rational and √26 = 5.09…",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in order from largest to smallest?",
+      "latex": "\\text{Which list is in order from largest to smallest?}",
+      "options": [
+        "0.34,\\ 0.\\dot{3}\\dot{4},\\ 0.3\\dot{4}",
+        "0.3\\dot{4},\\ 0.\\dot{3}\\dot{4},\\ 0.34",
+        "0.3\\dot{4},\\ 0.34,\\ 0.\\dot{3}\\dot{4}",
+        "0.\\dot{3}\\dot{4},\\ 0.3\\dot{4},\\ 0.34"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.3444… > 0.3434… > 0.34.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out π + √9, rounded to 2 decimal places. Type the decimal.",
+      "latex": "\\text{Work out } \\pi+\\sqrt{9}\\text{, rounded to 2 decimal places.}\\\\ \\text{Type the decimal.}",
+      "acceptedAnswers": [
+        "6.14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "π + 3 = 6.14159…, which rounds to 6.14.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of 10π?",
+      "latex": "\\text{Which is the best estimate of } 10\\pi\\text{?}",
+      "options": [
+        "3.14",
+        "314",
+        "30",
+        "31.4"
+      ],
+      "correctIndex": 3,
+      "explanation": "10 × 3.14159… = 31.4159…",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai says √2 lies between 1.4 and 1.5. Is Kai right?",
+      "latex": "\\text{Kai says } \\sqrt{2}\\text{ lies between}\\\\ \\text{1.4 and 1.5.}\\\\ \\text{Is Kai right?}",
+      "options": [
+        "\\text{Yes: }1.4^{2}<2<1.5^{2}",
+        "\\text{No: it is between 1.5 and 1.6}",
+        "\\text{Yes: }\\sqrt{2}=1.45\\text{ exactly}",
+        "\\text{No: }\\sqrt{2}=1.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "1.4² = 1.96 and 1.5² = 2.25. 2 is between them, so √2 is between 1.4 and 1.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the largest whole number less than 2π.",
+      "latex": "\\text{Type the largest whole number less than } 2\\pi\\text{.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2π = 6.283…, so the largest whole number below it is 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rat8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which one has the smallest value?",
+      "latex": "\\text{Which one has the smallest value?}",
+      "options": [
+        "\\sqrt{0.5}",
+        "\\dfrac{5}{9}",
+        "0.5",
+        "0.5^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.5² = 0.25, √0.5 = 0.707… and 5/9 = 0.555…",
+      "estimatedSeconds": 85
+    }
+  ]
+}

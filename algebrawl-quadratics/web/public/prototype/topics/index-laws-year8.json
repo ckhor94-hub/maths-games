@@ -1,0 +1,1896 @@
+{
+  "slug": "index-laws-year8",
+  "title": "Index Laws",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "ilaw8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 2³ × 2⁴.",
+      "latex": "\\text{Simplify }2^{3}\\times2^{4}\\text{.}",
+      "options": [
+        "2^{12}",
+        "2^{7}",
+        "4^{7}",
+        "2^{1}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Same base, so add the indices: 3 + 4 = 7. So 2³ × 2⁴ = 2⁷.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "5² × 5⁶ = 5ⁿ. What is the value of n? Type the number.",
+      "latex": "5^{2}\\times5^{6}=5^{n}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Same base, so add the indices: 2 + 6 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 7⁴ × 7⁵.",
+      "latex": "\\text{Simplify }7^{4}\\times7^{5}\\text{.}",
+      "options": [
+        "7^{9}",
+        "7^{20}",
+        "14^{9}",
+        "49^{9}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Keep the base 7 and add the indices: 4 + 5 = 9. So the answer is 7⁹.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to 3 × 3⁵?",
+      "latex": "\\text{Which is equal to } 3\\times3^{5}\\text{?}",
+      "options": [
+        "3^{6}",
+        "3^{5}",
+        "9^{5}",
+        "9^{6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 is the same as 3¹, so add the indices: 1 + 5 = 6. So 3 × 3⁵ = 3⁶.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4³ × 4ⁿ = 4¹⁰. What is the value of n? Type the number.",
+      "latex": "4^{3}\\times4^{n}=4^{10}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices add to 10, so 3 + n = 10 and n = 7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 10² × 10³.",
+      "latex": "\\text{Simplify }10^{2}\\times10^{3}\\text{.}",
+      "options": [
+        "10^{6}",
+        "20^{5}",
+        "100^{5}",
+        "10^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add the indices: 2 + 3 = 5. So 10² × 10³ = 10⁵, which is 100 000.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which index law is used in 6² × 6³ = 6⁵?",
+      "latex": "\\text{Which index law is used}\\\\ \\text{in }6^{2}\\times6^{3}=6^{5}\\text{?}",
+      "options": [
+        "\\text{Subtract the indices}",
+        "\\text{Add the indices}",
+        "\\text{Multiply the bases}",
+        "\\text{Multiply the indices}"
+      ],
+      "correctIndex": 1,
+      "explanation": "When you multiply powers with the same base, keep the base and add the indices: 2 + 3 = 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simplify 2⁵ × 2² and then evaluate it. Type the number.",
+      "latex": "\\text{Simplify } 2^{5}\\times2^{2}\\text{ and then evaluate it.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "128"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2⁵ × 2² = 2⁷, and 2⁷ = 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 9² × 9² × 9².",
+      "latex": "\\text{Simplify }9^{2}\\times9^{2}\\times9^{2}\\text{.}",
+      "options": [
+        "9^{4}",
+        "27^{6}",
+        "9^{6}",
+        "9^{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add all three indices: 2 + 2 + 2 = 6. So the answer is 9⁶.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 8³ × 8⁷ as a single power of 8.",
+      "latex": "\\text{Write } 8^{3}\\times8^{7}\\text{ as a single power of 8.}",
+      "options": [
+        "64^{10}",
+        "8^{21}",
+        "8^{4}",
+        "8^{10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add the indices: 3 + 7 = 10. So 8³ × 8⁷ = 8¹⁰.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "3² × 3ⁿ = 3⁸. What is the value of n? Type the number.",
+      "latex": "3^{2}\\times3^{n}=3^{8}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices add to 8, so 2 + n = 8 and n = 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is NOT equal to 2⁸?",
+      "latex": "\\text{Which of these is NOT equal to } 2^{8}\\text{?}",
+      "options": [
+        "2^{6}\\times2^{2}",
+        "2^{4}\\times2^{4}",
+        "2^{3}\\times2^{5}",
+        "2^{4}\\times2^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add the indices in each one. 2⁴ × 2² = 2⁶, not 2⁸. All the others give 2⁸.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 11³ × 11.",
+      "latex": "\\text{Simplify }11^{3}\\times11\\text{.}",
+      "options": [
+        "121^{3}",
+        "11^{4}",
+        "121^{4}",
+        "11^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "11 is the same as 11¹, so add the indices: 3 + 1 = 4. The answer is 11⁴.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "5⁴ × 5ⁿ = 5⁹. What is the value of n? Type the number.",
+      "latex": "5^{4}\\times5^{n}=5^{9}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices add to 9, so 4 + n = 9 and n = 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 4² × 4³ × 4.",
+      "latex": "\\text{Simplify }4^{2}\\times4^{3}\\times4\\text{.}",
+      "options": [
+        "4^{5}",
+        "64^{6}",
+        "4^{6}",
+        "16^{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 is 4¹, so add all the indices: 2 + 3 + 1 = 6. The answer is 4⁶.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 6⁵ × 6³.",
+      "latex": "\\text{Simplify }6^{5}\\times6^{3}\\text{.}",
+      "options": [
+        "6^{8}",
+        "6^{2}",
+        "36^{8}",
+        "6^{15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the indices: 5 + 3 = 8. So 6⁵ × 6³ = 6⁸.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "7² × 7² = 7ⁿ. What is the value of n? Type the number.",
+      "latex": "7^{2}\\times7^{2}=7^{n}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the indices: 2 + 2 = 4. So 7² × 7² = 7⁴.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 2³ × 2³.",
+      "latex": "\\text{Simplify }2^{3}\\times2^{3}\\text{.}",
+      "options": [
+        "2^{9}",
+        "4^{6}",
+        "2^{6}",
+        "4^{9}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add the indices: 3 + 3 = 6. So 2³ × 2³ = 2⁶, which is 64.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "ilaw8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 5⁷/5³.",
+      "latex": "\\text{Simplify }\\dfrac{5^{7}}{5^{3}}\\text{.}",
+      "options": [
+        "5^{4}",
+        "5^{21}",
+        "1^{4}",
+        "5^{10}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Same base, so subtract the indices: 7 − 3 = 4. So 5⁷ ÷ 5³ = 5⁴.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "3⁹/3⁴ = 3ⁿ. What is the value of n? Type the number.",
+      "latex": "\\dfrac{3^{9}}{3^{4}}=3^{n}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract the indices: 9 − 4 = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (2³)⁴.",
+      "latex": "\\text{Simplify }(2^{3})^{4}\\text{.}",
+      "options": [
+        "2^{7}",
+        "2^{81}",
+        "2^{12}",
+        "6^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a power of a power, multiply the indices: 3 × 4 = 12. The answer is 2¹².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 7⁸/7².",
+      "latex": "\\text{Simplify }\\dfrac{7^{8}}{7^{2}}\\text{.}",
+      "options": [
+        "7^{6}",
+        "1^{6}",
+        "7^{10}",
+        "7^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The fraction bar means divide. Subtract the indices: 8 − 2 = 6. The answer is 7⁶.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(5²)³ = 5ⁿ. What is the value of n? Type the number.",
+      "latex": "(5^{2})^{3}=5^{n}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the indices: 2 × 3 = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 10⁶/10².",
+      "latex": "\\text{Simplify }\\dfrac{10^{6}}{10^{2}}\\text{.}",
+      "options": [
+        "10^{3}",
+        "10^{8}",
+        "1^{4}",
+        "10^{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract the indices: 6 − 2 = 4. So 10⁶ ÷ 10² = 10⁴, which is 10 000.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (3⁴)².",
+      "latex": "\\text{Simplify }(3^{4})^{2}\\text{.}",
+      "options": [
+        "3^{16}",
+        "3^{6}",
+        "3^{8}",
+        "6^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply the indices: 4 × 2 = 8. So (3⁴)² = 3⁸.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "6¹⁰/6ⁿ = 6³. What is the value of n? Type the number.",
+      "latex": "\\dfrac{6^{10}}{6^{n}}=6^{3}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices subtract to 3, so 10 − n = 3 and n = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which index law is used in (4²)⁵ = 4¹⁰?",
+      "latex": "\\text{Which index law is used}\\\\ \\text{in }(4^{2})^{5}=4^{10}\\text{?}",
+      "options": [
+        "\\text{Subtract the indices}",
+        "\\text{Multiply the indices}",
+        "\\text{Add the indices}",
+        "\\text{Square the base}"
+      ],
+      "correctIndex": 1,
+      "explanation": "For a power of a power, keep the base and multiply the indices: 2 × 5 = 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 2⁹/2.",
+      "latex": "\\text{Simplify }\\dfrac{2^{9}}{2}\\text{.}",
+      "options": [
+        "2^{7}",
+        "2^{8}",
+        "2^{9}",
+        "1^{9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 is the same as 2¹. Subtract the indices: 9 − 1 = 8. The answer is 2⁸.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write (10³)² as an ordinary number. Type the number.",
+      "latex": "\\text{Write } (10^{3})^{2}\\text{ as an ordinary number.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "1000000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the indices: (10³)² = 10⁶, which is 1 000 000.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (7⁵)³.",
+      "latex": "\\text{Simplify }(7^{5})^{3}\\text{.}",
+      "options": [
+        "7^{15}",
+        "7^{125}",
+        "21^{5}",
+        "7^{8}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply the indices: 5 × 3 = 15. The answer is 7¹⁵.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 4⁹/4³.",
+      "latex": "\\text{Simplify }\\dfrac{4^{9}}{4^{3}}\\text{.}",
+      "options": [
+        "4^{3}",
+        "4^{12}",
+        "1^{6}",
+        "4^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract the indices: 9 − 3 = 6. The answer is 4⁶. Do not divide the indices.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(2ⁿ)³ = 2¹². What is the value of n? Type the number.",
+      "latex": "(2^{n})^{3}=2^{12}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the indices: n × 3 = 12, so n = 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 8⁶/8⁵.",
+      "latex": "\\text{Simplify }\\dfrac{8^{6}}{8^{5}}\\text{.}",
+      "options": [
+        "8^{11}",
+        "8^{1}",
+        "1^{1}",
+        "8^{30}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract the indices: 6 − 5 = 1. So 8⁶ ÷ 8⁵ = 8¹, which is just 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (6³)³.",
+      "latex": "\\text{Simplify }(6^{3})^{3}\\text{.}",
+      "options": [
+        "6^{6}",
+        "18^{3}",
+        "6^{9}",
+        "6^{27}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply the indices: 3 × 3 = 9. The answer is 6⁹.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simplify 5⁸/5⁶ and then evaluate it. Type the number.",
+      "latex": "\\text{Simplify } \\dfrac{5^{8}}{5^{6}}\\text{ and then evaluate it.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5⁸ ÷ 5⁶ = 5², and 5² = 25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to 3¹⁰?",
+      "latex": "\\text{Which is equal to } 3^{10}\\text{?}",
+      "options": [
+        "(3^{5})^{5}",
+        "(3^{8})^{2}",
+        "\\dfrac{3^{12}}{3^{3}}",
+        "(3^{5})^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply the indices: (3⁵)² = 3¹⁰. The others give 3²⁵, 3⁹ and 3¹⁶.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "ilaw8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 7⁰.",
+      "latex": "\\text{Evaluate }7^{0}\\text{.}",
+      "options": [
+        "0",
+        "7",
+        "1",
+        "70"
+      ],
+      "correctIndex": 2,
+      "explanation": "Any non-zero number to the power 0 is 1. So 7⁰ = 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 15⁰. Type the number.",
+      "latex": "\\text{Evaluate } 15^{0}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Any non-zero number to the power 0 equals 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 4⁵/4⁵.",
+      "latex": "\\text{Evaluate }\\dfrac{4^{5}}{4^{5}}\\text{.}",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "4^{10}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtract the indices: 5 − 5 = 0, so the answer is 4⁰ = 1. Any number divided by itself is 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 5⁰ + 3⁰.",
+      "latex": "\\text{Evaluate }5^{0}+3^{0}\\text{.}",
+      "options": [
+        "0",
+        "8",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "5⁰ = 1 and 3⁰ = 1, so 5⁰ + 3⁰ = 1 + 1 = 2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (2⁴ × 2³)/2⁵. Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{2^{4}\\times2^{3}}{2^{5}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add then subtract the indices: 4 + 3 − 5 = 2. So the answer is 2² = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "9^{0}=1",
+        "9^{0}=9",
+        "9^{0}=90",
+        "9^{0}=0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Any non-zero number to the power 0 equals 1, so 9⁰ = 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (3⁶ × 3²)/3⁴.",
+      "latex": "\\text{Simplify }\\dfrac{3^{6}\\times3^{2}}{3^{4}}\\text{.}",
+      "options": [
+        "3^{3}",
+        "3^{12}",
+        "3^{4}",
+        "3^{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add then subtract the indices: 6 + 2 − 4 = 4. The answer is 3⁴.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 10⁷/10⁴. Type the number.",
+      "latex": "\\text{Evaluate } \\dfrac{10^{7}}{10^{4}}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "1000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract the indices: 7 − 4 = 3. So the answer is 10³ = 1000.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A student writes 5³ × 5⁴ = 25⁷. What is the mistake?",
+      "latex": "\\text{A student writes } 5^{3}\\times5^{4}=25^{7}\\text{.}\\\\ \\text{What is the mistake?}",
+      "options": [
+        "\\text{The bases were multiplied}",
+        "\\text{There is no mistake}",
+        "\\text{The indices should be multiplied}",
+        "\\text{The answer should be }5^{1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The base stays the same. Only the indices are added, so 5³ × 5⁴ = 5⁷, not 25⁷.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (2²)³.",
+      "latex": "\\text{Evaluate }(2^{2})^{3}\\text{.}",
+      "options": [
+        "32",
+        "256",
+        "12",
+        "64"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply the indices: (2²)³ = 2⁶ = 64.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 6² × 6⁰. Type the number.",
+      "latex": "\\text{Evaluate } 6^{2}\\times6^{0}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6⁰ = 1, so 6² × 6⁰ = 36 × 1 = 36. Adding the indices also gives 6² = 36.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (2⁵ × 2⁴)/2⁶.",
+      "latex": "\\text{Simplify }\\dfrac{2^{5}\\times2^{4}}{2^{6}}\\text{.}",
+      "options": [
+        "2^{15}",
+        "2^{3}",
+        "2^{14}",
+        "2^{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top: 2⁵ × 2⁴ = 2⁹. Then divide: 2⁹ ÷ 2⁶ = 2³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is equal to 1?",
+      "latex": "\\text{Which of these is equal to 1?}",
+      "options": [
+        "8^{0}",
+        "2^{8}",
+        "8\\times0",
+        "8^{1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Any non-zero number to the power 0 is 1, so 8⁰ = 1. The others equal 8, 0 and 256.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (10²)³/10⁴. Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{(10^{2})^{3}}{10^{4}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(10²)³ = 10⁶. Then 10⁶ ÷ 10⁴ = 10² = 100.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the same as 4³ × 4³ × 4³?",
+      "latex": "\\text{Which is the same as } 4^{3}\\times4^{3}\\times4^{3}\\text{?}",
+      "options": [
+        "4^{6}",
+        "4^{27}",
+        "12^{3}",
+        "(4^{3})^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Three lots of 4³ multiplied together is (4³)³. Both equal 4⁹.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 7⁴ × 7⁰.",
+      "latex": "\\text{Simplify }7^{4}\\times7^{0}\\text{.}",
+      "options": [
+        "7^{5}",
+        "0",
+        "1",
+        "7^{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "7⁰ = 1, so 7⁴ × 7⁰ = 7⁴ × 1 = 7⁴. Adding the indices also gives 4 + 0 = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 3⁸/3⁶. Type the number.",
+      "latex": "\\text{Evaluate } \\dfrac{3^{8}}{3^{6}}\\text{. Type the number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract the indices: 8 − 6 = 2. So the answer is 3² = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these has the largest value?",
+      "latex": "\\text{Which of these has the largest value?}",
+      "options": [
+        "2^{3}\\times2^{2}",
+        "\\dfrac{2^{9}}{2^{2}}",
+        "2^{4}\\times2^{0}",
+        "(2^{2})^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Write each as a power of 2: 2⁵, 2⁶, 2⁷ and 2⁴. The largest is 2⁹ ÷ 2² = 2⁷.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify ((2³)⁴ × 2⁵)/2¹⁰.",
+      "latex": "\\text{Simplify }\\dfrac{(2^{3})^{4}\\times2^{5}}{2^{10}}\\text{.}",
+      "options": [
+        "2^{17}",
+        "2^{6}",
+        "2^{7}",
+        "2^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(2³)⁴ = 2¹². Then 2¹² × 2⁵ = 2¹⁷. Then 2¹⁷ ÷ 2¹⁰ = 2⁷.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simplify (3²)⁴/3⁵ and evaluate it. Type the number.",
+      "latex": "\\text{Simplify } \\dfrac{(3^{2})^{4}}{3^{5}}\\text{ and evaluate it.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(3²)⁴ = 3⁸. Then 3⁸ ÷ 3⁵ = 3³ = 27.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 5⁴ × (5²)³.",
+      "latex": "\\text{Simplify }5^{4}\\times(5^{2})^{3}\\text{.}",
+      "options": [
+        "25^{10}",
+        "5^{24}",
+        "5^{10}",
+        "5^{9}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(5²)³ = 5⁶. Then 5⁴ × 5⁶ = 5¹⁰.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (7⁶ × 7³)/(7² × 7⁴).",
+      "latex": "\\text{Simplify }\\dfrac{7^{6}\\times7^{3}}{7^{2}\\times7^{4}}\\text{.}",
+      "options": [
+        "7^{15}",
+        "7^{1}",
+        "7^{6}",
+        "7^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Top: 7⁶ × 7³ = 7⁹. Bottom: 7² × 7⁴ = 7⁶. Then 7⁹ ÷ 7⁶ = 7³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (10⁵ × 10³)/10⁶. Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{10^{5}\\times10^{3}}{10^{6}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Top: 10⁸. Then 10⁸ ÷ 10⁶ = 10² = 100.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (2⁵)²/(2³)².",
+      "latex": "\\text{Simplify }\\dfrac{(2^{5})^{2}}{(2^{3})^{2}}\\text{.}",
+      "options": [
+        "1^{4}",
+        "2^{4}",
+        "2^{6}",
+        "2^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(2⁵)² = 2¹⁰ and (2³)² = 2⁶. Then 2¹⁰ ÷ 2⁶ = 2⁴.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (6⁴)³/(6⁵ × 6²).",
+      "latex": "\\text{Simplify }\\dfrac{(6^{4})^{3}}{6^{5}\\times6^{2}}\\text{.}",
+      "options": [
+        "6^{5}",
+        "6^{19}",
+        "6^{2}",
+        "6^{0}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Top: (6⁴)³ = 6¹². Bottom: 6⁵ × 6² = 6⁷. Then 6¹² ÷ 6⁷ = 6⁵.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (4³)⁰ × 4². Type the number.",
+      "latex": "\\text{Evaluate }(4^{3})^{0}\\times4^{2}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(4³)⁰ = 4⁰ = 1. Then 1 × 4² = 16.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (3⁴ × 3⁵)/(3²)³.",
+      "latex": "\\text{Simplify }\\dfrac{3^{4}\\times3^{5}}{(3^{2})^{3}}\\text{.}",
+      "options": [
+        "3^{3}",
+        "3^{8}",
+        "3^{4}",
+        "3^{15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3⁴ × 3⁵ = 3⁹ and (3²)³ = 3⁶. Then 3⁹ ÷ 3⁶ = 3³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 9⁸/(9² × 9⁶).",
+      "latex": "\\text{Simplify }\\dfrac{9^{8}}{9^{2}\\times9^{6}}\\text{.}",
+      "options": [
+        "0",
+        "1",
+        "9^{4}",
+        "9^{12}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bottom: 9² × 9⁶ = 9⁸. Then 9⁸ ÷ 9⁸ = 9⁰ = 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (2³ × 2⁴)/2². Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{2^{3}\\times2^{4}}{2^{2}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "32"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add then subtract the indices: 3 + 4 − 2 = 5. So 2⁵ = 32.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (5³)² × (5²)².",
+      "latex": "\\text{Simplify }(5^{3})^{2}\\times(5^{2})^{2}\\text{.}",
+      "options": [
+        "5^{10}",
+        "5^{9}",
+        "5^{24}",
+        "5^{12}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(5³)² = 5⁶ and (5²)² = 5⁴. Then 5⁶ × 5⁴ = 5¹⁰.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (8⁷ × 8)/(8²)³.",
+      "latex": "\\text{Simplify }\\dfrac{8^{7}\\times8}{(8^{2})^{3}}\\text{.}",
+      "options": [
+        "8^{0}",
+        "8^{1}",
+        "8^{3}",
+        "8^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Top: 8⁷ × 8¹ = 8⁸. Bottom: (8²)³ = 8⁶. Then 8⁸ ÷ 8⁶ = 8².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (3³)²/3⁴. Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{(3^{3})^{2}}{3^{4}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(3³)² = 3⁶. Then 3⁶ ÷ 3⁴ = 3² = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to 2¹⁰/(2⁴ × 2³)?",
+      "latex": "\\text{Which is equal to } \\dfrac{2^{10}}{2^{4}\\times2^{3}}\\text{?}",
+      "options": [
+        "2^{13}",
+        "\\dfrac{2^{10}}{2^{12}}",
+        "(2^{3})^{2}",
+        "2^{1}\\times2^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bottom: 2⁴ × 2³ = 2⁷, so the fraction is 2¹⁰ ÷ 2⁷ = 2³. And 2¹ × 2² = 2³ too.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 10⁴ × 10⁰ × (10²)².",
+      "latex": "\\text{Simplify }10^{4}\\times10^{0}\\times(10^{2})^{2}\\text{.}",
+      "options": [
+        "10^{0}",
+        "10^{6}",
+        "10^{8}",
+        "10^{16}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10⁰ = 1 and (10²)² = 10⁴. Then 10⁴ × 1 × 10⁴ = 10⁸.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (5⁶ × 5²)/(5³)². Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{5^{6}\\times5^{2}}{(5^{3})^{2}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Top: 5⁸. Bottom: 5⁶. Then 5⁸ ÷ 5⁶ = 5² = 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (7²)⁵/(7³ × 7³).",
+      "latex": "\\text{Simplify }\\dfrac{(7^{2})^{5}}{7^{3}\\times7^{3}}\\text{.}",
+      "options": [
+        "7^{16}",
+        "7^{4}",
+        "7^{1}",
+        "7^{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top: (7²)⁵ = 7¹⁰. Bottom: 7³ × 7³ = 7⁶. Then 7¹⁰ ÷ 7⁶ = 7⁴.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "ilaw8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "2ⁿ × 2⁵ = 2¹¹. What is the value of n? Type the number.",
+      "latex": "2^{n}\\times2^{5}=2^{11}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices add to 11, so n + 5 = 11 and n = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "3ⁿ/3⁴ = 3⁵. What is the value of n?",
+      "latex": "\\dfrac{3^{n}}{3^{4}}=3^{5}\\text{. What is the value of } n\\text{?}",
+      "options": [
+        "20",
+        "9",
+        "\\dfrac{5}{4}",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "The indices subtract to 5, so n − 4 = 5 and n = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(5ⁿ)⁴ = 5²⁰. What is the value of n?",
+      "latex": "(5^{n})^{4}=5^{20}\\text{. What is the value of } n\\text{?}",
+      "options": [
+        "16",
+        "80",
+        "5",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply the indices: n × 4 = 20, so n = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "7¹²/7ⁿ = 7⁴. What is the value of n? Type the number.",
+      "latex": "\\dfrac{7^{12}}{7^{n}}=7^{4}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices subtract to 4, so 12 − n = 4 and n = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "2³ × 2ⁿ × 2⁴ = 2¹⁵. What is the value of n?",
+      "latex": "2^{3}\\times2^{n}\\times2^{4}=2^{15}\\text{.}\\\\ \\text{What is the value of } n\\text{?}",
+      "options": [
+        "\\dfrac{15}{12}",
+        "8",
+        "5",
+        "22"
+      ],
+      "correctIndex": 1,
+      "explanation": "Add the indices: 3 + n + 4 = 15, so 7 + n = 15 and n = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 8 as a power of 2.",
+      "latex": "\\text{Write 8 as a power of 2.}",
+      "options": [
+        "2^{4}",
+        "2^{2}",
+        "2^{3}",
+        "2^{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 2 × 2 = 8, so 8 = 2³. (2⁴ = 16, not 8.)",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(3²)ⁿ = 3¹⁰. What is the value of n? Type the number.",
+      "latex": "(3^{2})^{n}=3^{10}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the indices: 2 × n = 10, so n = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify 6⁹/(6⁴ × 6³).",
+      "latex": "\\text{Simplify }\\dfrac{6^{9}}{6^{4}\\times6^{3}}\\text{.}",
+      "options": [
+        "6^{16}",
+        "6^{2}",
+        "6^{8}",
+        "6^{12}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bottom: 6⁴ × 6³ = 6⁷. Then 6⁹ ÷ 6⁷ = 6².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(10ⁿ × 10²)/10³ = 10⁶. What is the value of n?",
+      "latex": "\\dfrac{10^{n}\\times10^{2}}{10^{3}}=10^{6}\\text{.}\\\\ \\text{What is the value of } n\\text{?}",
+      "options": [
+        "9",
+        "1",
+        "5",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "The left side is 10ⁿ⁺²⁻³, so n + 2 − 3 = 6. That gives n − 1 = 6, so n = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "4⁵/4ⁿ = 1. What is the value of n? Type the number.",
+      "latex": "\\dfrac{4^{5}}{4^{n}}=1\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 = 4⁰, so 5 − n = 0 and n = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of n makes 9ⁿ × 9ⁿ = 9⁸ true?",
+      "latex": "\\text{Which value of } n\\text{ makes}\\\\ 9^{n}\\times9^{n}=9^{8}\\text{ true?}",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the indices: n + n = 8, so 2n = 8 and n = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 4³ as a power of 2.",
+      "latex": "\\text{Write } 4^{3}\\text{ as a power of 2.}",
+      "options": [
+        "2^{5}",
+        "2^{12}",
+        "2^{9}",
+        "2^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 = 2², so 4³ = (2²)³ = 2⁶. Both equal 64.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(2⁴)³/2ⁿ = 2⁵. What is the value of n? Type the number.",
+      "latex": "\\dfrac{(2^{4})^{3}}{2^{n}}=2^{5}\\text{.}\\\\ \\text{What is the value of } n\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The top is 2¹². The indices subtract to 5, so 12 − n = 5 and n = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (3⁷ × 3⁵)/(3⁶ × 3⁴).",
+      "latex": "\\text{Simplify }\\dfrac{3^{7}\\times3^{5}}{3^{6}\\times3^{4}}\\text{.}",
+      "options": [
+        "3^{12}",
+        "3^{0}",
+        "3^{22}",
+        "3^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Top: 3¹². Bottom: 3¹⁰. Then 3¹² ÷ 3¹⁰ = 3².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(10²)ⁿ = 1 000 000. What is the value of n?",
+      "latex": "(10^{2})^{n}=1\\,000\\,000\\text{.}\\\\ \\text{What is the value of } n\\text{?}",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 000 000 = 10⁶. Multiply the indices: 2 × n = 6, so n = 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "5ⁿ × 5ⁿ × 5ⁿ = 5¹². What is the value of n? Type the number.",
+      "latex": "5^{n}\\times5^{n}\\times5^{n}=5^{12}\\text{.}\\\\ \\text{What is the value of } n\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the indices: 3n = 12, so n = 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 2³ × 4² as a single power of 2.",
+      "latex": "\\text{Write } 2^{3}\\times4^{2}\\text{ as a single power of 2.}",
+      "options": [
+        "2^{7}",
+        "2^{6}",
+        "2^{5}",
+        "8^{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "4² = (2²)² = 2⁴. Then 2³ × 2⁴ = 2⁷. Check: 8 × 16 = 128 = 2⁷.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "7⁹/(7ⁿ)² = 7³. What is the value of n?",
+      "latex": "\\dfrac{7^{9}}{(7^{n})^{2}}=7^{3}\\text{.}\\\\ \\text{What is the value of } n\\text{?}",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "\\dfrac{3}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The indices give 9 − 2n = 3. So 2n = 6 and n = 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "ilaw8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to (2 × 5)³?",
+      "latex": "\\text{Which is equal to } (2\\times5)^{3}\\text{?}",
+      "options": [
+        "2\\times5^{3}",
+        "10^{9}",
+        "2^{3}\\times5",
+        "2^{3}\\times5^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The power applies to both numbers in the bracket: (2 × 5)³ = 2³ × 5³. Both equal 1000.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2⁴ × 5⁴ by writing it as one power of 10. Type the number.",
+      "latex": "\\text{Evaluate } 2^{4}\\times5^{4}\\text{ by writing it as one power of 10.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "10000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2⁴ × 5⁴ = (2 × 5)⁴ = 10⁴ = 10 000.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A student writes 6⁸/6² = 6⁴. What is the mistake?",
+      "latex": "\\text{A student writes } \\dfrac{6^{8}}{6^{2}}=6^{4}\\text{. What is the mistake?}",
+      "options": [
+        "\\text{There is no mistake}",
+        "\\text{The bases were divided}",
+        "\\text{The indices were divided}",
+        "\\text{The indices were added}"
+      ],
+      "correctIndex": 2,
+      "explanation": "When dividing powers with the same base, subtract the indices: 6⁸ ÷ 6² = 6⁶, not 6⁴.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A computer kilobyte is 2¹⁰ bytes. A megabyte is 2¹⁰ kilobytes. How many bytes are in a megabyte?",
+      "latex": "\\text{A computer kilobyte is } 2^{10}\\text{ bytes.}\\\\ \\text{A megabyte is } 2^{10}\\text{ kilobytes.}\\\\ \\text{How many bytes are in a megabyte?}",
+      "options": [
+        "4^{20}",
+        "2^{11}",
+        "2^{100}",
+        "2^{20}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply: 2¹⁰ × 2¹⁰ = 2²⁰ bytes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bacteria double every hour. Over 3 hours and then 5 more hours they grow 2³ × 2⁵ times. Write this as one power of 2 and type the index.",
+      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more}\\\\ \\text{hours they grow } 2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power of 2 and type the index.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2³ × 2⁵ = 2⁸, so the index is 8. The colony is 256 times as big.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol makes this true? (3²)³ □ 3² × 3³",
+      "latex": "\\text{Which symbol makes this true?}\\\\ (3^{2})^{3}\\;\\square\\;3^{2}\\times3^{3}",
+      "options": [
+        "<",
+        "\\text{Cannot tell}",
+        ">",
+        "="
+      ],
+      "correctIndex": 2,
+      "explanation": "(3²)³ = 3⁶ and 3² × 3³ = 3⁵. 3⁶ is larger, so the symbol is >.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (4³ × 2⁴)/2⁵ to a single power of 2.",
+      "latex": "\\text{Simplify } \\dfrac{4^{3}\\times2^{4}}{2^{5}}\\text{ to a single power of 2.}",
+      "options": [
+        "2^{5}",
+        "2^{2}",
+        "2^{7}",
+        "4^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "4³ = (2²)³ = 2⁶. Top: 2⁶ × 2⁴ = 2¹⁰. Then 2¹⁰ ÷ 2⁵ = 2⁵.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate ((2 × 3)⁴)/6². Type the number.",
+      "latex": "\\text{Evaluate }\\dfrac{(2\\times3)^{4}}{6^{2}}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(2 × 3)⁴ = 6⁴. Then 6⁴ ÷ 6² = 6² = 36.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these is NOT equal to 3¹²?",
+      "latex": "\\text{Which of these is NOT equal to } 3^{12}\\text{?}",
+      "options": [
+        "(3^{6})^{2}",
+        "3^{3}\\times3^{4}",
+        "(3^{4})^{3}",
+        "3^{5}\\times3^{7}"
+      ],
+      "correctIndex": 1,
+      "explanation": "3³ × 3⁴ = 3⁷, not 3¹². The others all give 3¹².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the correct order from smallest to largest?",
+      "latex": "\\text{Which is the correct order from}\\\\ \\text{smallest to largest?}",
+      "options": [
+        "2^{2}\\times2^{3},\\ (2^{3})^{2},\\ \\dfrac{2^{7}}{2^{3}}",
+        "\\dfrac{2^{7}}{2^{3}},\\ 2^{2}\\times2^{3},\\ (2^{3})^{2}",
+        "(2^{3})^{2},\\ \\dfrac{2^{7}}{2^{3}},\\ 2^{2}\\times2^{3}",
+        "2^{2}\\times2^{3},\\ \\dfrac{2^{7}}{2^{3}},\\ (2^{3})^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "As powers of 2 they are 2⁴, 2⁵ and 2⁶. So the order is 2⁷ ÷ 2³, then 2² × 2³, then (2³)².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(5³ × 5ⁿ)/5⁴ = 5⁶. What is the value of n? Type the number.",
+      "latex": "\\dfrac{5^{3}\\times5^{n}}{5^{4}}=5^{6}\\text{.}\\\\ \\text{What is the value of } n\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The indices give 3 + n − 4 = 6. So n − 1 = 6 and n = 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (10³ × 10⁴)/10⁵ + 10⁰.",
+      "latex": "\\text{Evaluate }\\dfrac{10^{3}\\times10^{4}}{10^{5}}+10^{0}\\text{.}",
+      "options": [
+        "101",
+        "110",
+        "100",
+        "1000"
+      ],
+      "correctIndex": 0,
+      "explanation": "10³ × 10⁴ ÷ 10⁵ = 10² = 100. Then 100 + 10⁰ = 100 + 1 = 101.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella says 2³ + 2⁴ = 2⁷. Is she right?",
+      "latex": "\\text{Ella says } 2^{3}+2^{4}=2^{7}\\text{. Is she right?}",
+      "options": [
+        "\\text{No, it equals 24}",
+        "\\text{No, it equals }2^{12}",
+        "\\text{Yes, add the indices}",
+        "\\text{Yes, because both bases are 2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The index laws are for multiplying and dividing, not adding. 2³ + 2⁴ = 8 + 16 = 24, but 2⁷ = 128.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square tile has side length 3² cm. Its area is (3²)² cm². Evaluate the area in cm². Type the number.",
+      "latex": "\\text{A square tile has side length } 3^{2}\\text{ cm.}\\\\ \\text{Its area is } (3^{2})^{2}\\text{ cm². Evaluate the area in cm².}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "81"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(3²)² = 3⁴ = 81 cm². Check: 9 × 9 = 81.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is equal to 9⁴/3²?",
+      "latex": "\\text{Which is equal to } \\dfrac{9^{4}}{3^{2}}\\text{?}",
+      "options": [
+        "3^{2}",
+        "3^{8}",
+        "3^{6}",
+        "3^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "9⁴ = (3²)⁴ = 3⁸. Then 3⁸ ÷ 3² = 3⁶.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has edge 2³ cm. Its volume is (2³)³ cm³. Which is the volume as a power of 2?",
+      "latex": "\\text{A cube has edge } 2^{3}\\text{ cm. Its volume is } (2^{3})^{3}\\text{ cm³.}\\\\ \\text{Which is the volume as a power of 2?}",
+      "options": [
+        "2^{27}",
+        "2^{9}",
+        "6^{3}",
+        "2^{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply the indices: (2³)³ = 2⁹ = 512 cm³.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "((10²)⁴ × 10³)/10ⁿ = 10⁶. What is the value of n? Type the number.",
+      "latex": "\\dfrac{(10^{2})^{4}\\times10^{3}}{10^{n}}=10^{6}\\text{.}\\\\ \\text{What is the value of } n\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Top: 10⁸ × 10³ = 10¹¹. Then 11 − n = 6, so n = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "ilaw8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which expression has the value 1?",
+      "latex": "\\text{Which expression has the value 1?}",
+      "options": [
+        "5^{0}+5^{0}",
+        "5^{0}\\times5^{0}\\times5",
+        "5^{3}\\times5^{0}",
+        "(5^{0})^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(5⁰)³ = 1³ = 1. The others equal 125, 2 and 5.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
