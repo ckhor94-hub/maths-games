@@ -1,0 +1,1956 @@
+{
+  "slug": "geometry-language-year7",
+  "title": "Geometry Language and Notation",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "geo7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures 35°. What type of angle is it?",
+      "latex": "\\text{An angle measures } 35^\\circ\\text{. What type of angle is it?}",
+      "options": [
+        "\\text{obtuse}",
+        "\\text{acute}",
+        "\\text{right}",
+        "\\text{reflex}"
+      ],
+      "correctIndex": 1,
+      "explanation": "35° is more than 0° but less than 90°, so it is acute.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many sides does a hexagon have? Type the number only.",
+      "latex": "\\text{How many sides does a hexagon have?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6",
+        "6sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Hexa means six, so a hexagon has 6 sides.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon has 5 sides. What is it called?",
+      "latex": "\\text{A polygon has } 5\\text{ sides. What is it called?}",
+      "options": [
+        "\\text{hexagon}",
+        "\\text{quadrilateral}",
+        "\\text{octagon}",
+        "\\text{pentagon}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Penta means five, so a 5-sided polygon is a pentagon.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures exactly 90°. What type of angle is it?",
+      "latex": "\\text{An angle measures exactly } 90^\\circ\\text{.}\\\\ \\text{What type of angle is it?}",
+      "options": [
+        "\\text{right}",
+        "\\text{acute}",
+        "\\text{straight}",
+        "\\text{obtuse}"
+      ],
+      "correctIndex": 0,
+      "explanation": "An angle of exactly 90° is a right angle.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A revolution is one full turn. How many degrees is a revolution? Type the number only.",
+      "latex": "\\text{A revolution is one full turn.}\\\\ \\text{How many degrees is a revolution?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "360",
+        "360°",
+        "360degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One full turn is 4 right angles: 4 × 90° = 360°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these angles has its vertex at point M?",
+      "latex": "\\text{Which of these angles has its vertex at point } M\\text{?}",
+      "options": [
+        "\\angle MLN",
+        "\\angle LNM",
+        "\\angle LMN",
+        "\\angle MNL"
+      ],
+      "correctIndex": 2,
+      "explanation": "The vertex is always the middle letter, so ∠LMN has its vertex at M.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures 130°. What type of angle is it?",
+      "latex": "\\text{An angle measures } 130^\\circ\\text{. What type of angle is it?}",
+      "options": [
+        "\\text{acute}",
+        "\\text{reflex}",
+        "\\text{obtuse}",
+        "\\text{straight}"
+      ],
+      "correctIndex": 2,
+      "explanation": "130° is between 90° and 180°, so it is obtuse.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many sides does an octagon have? Type the number only.",
+      "latex": "\\text{How many sides does an octagon have?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "8",
+        "8sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Octa means eight (like an octopus), so an octagon has 8 sides.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol means 'is parallel to'?",
+      "latex": "\\text{Which symbol means “is parallel to”?}",
+      "options": [
+        "\\parallel",
+        "\\perp",
+        "\\angle",
+        "="
+      ],
+      "correctIndex": 0,
+      "explanation": "The symbol ∥ (two upright lines that never meet) means 'is parallel to'.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol means 'is perpendicular to'?",
+      "latex": "\\text{Which symbol means “is perpendicular to”?}",
+      "options": [
+        "\\parallel",
+        "\\angle",
+        "\\approx",
+        "\\perp"
+      ],
+      "correctIndex": 3,
+      "explanation": "The symbol ⊥ shows two lines meeting at a right angle, so it means 'is perpendicular to'.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In angle DEF, which letter is the vertex? Type the letter only.",
+      "latex": "\\text{In } \\angle DEF\\text{, which letter is the vertex?}\\\\ \\text{Type the letter only.}",
+      "acceptedAnswers": [
+        "e"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The vertex is the middle letter, so the vertex of ∠DEF is E.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures exactly 180°. What type of angle is it?",
+      "latex": "\\text{An angle measures exactly } 180^\\circ\\text{.}\\\\ \\text{What type of angle is it?}",
+      "options": [
+        "\\text{revolution}",
+        "\\text{straight}",
+        "\\text{reflex}",
+        "\\text{obtuse}"
+      ],
+      "correctIndex": 1,
+      "explanation": "An angle of exactly 180° makes a straight line, so it is a straight angle.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two lines meet at a right angle. What are the lines called?",
+      "latex": "\\text{Two lines meet at a right angle.}\\\\ \\text{What are the lines called?}",
+      "options": [
+        "\\text{perpendicular}",
+        "\\text{parallel}",
+        "\\text{collinear}",
+        "\\text{concurrent}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lines that meet at 90° are perpendicular.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many degrees are in a right angle? Type the number only.",
+      "latex": "\\text{How many degrees are in a right angle?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90°",
+        "90degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A right angle is a quarter turn: 360° ÷ 4 = 90°.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "geo7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures 250°. What type of angle is it?",
+      "latex": "\\text{An angle measures } 250^\\circ\\text{. What type of angle is it?}",
+      "options": [
+        "\\text{obtuse}",
+        "\\text{straight}",
+        "\\text{reflex}",
+        "\\text{revolution}"
+      ],
+      "correctIndex": 2,
+      "explanation": "250° is between 180° and 360°, so it is reflex.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two lines on a flat page never meet, even when extended. What are they?",
+      "latex": "\\text{Two lines on a flat page never meet, even when}\\\\ \\text{extended. What are they?}",
+      "options": [
+        "\\text{perpendicular}",
+        "\\text{parallel}",
+        "\\text{concurrent}",
+        "\\text{collinear}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lines in the same flat surface that never meet are parallel.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many sides does a decagon have? Type the number only.",
+      "latex": "\\text{How many sides does a decagon have?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "10",
+        "10sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Deca means ten (a decade is 10 years), so a decagon has 10 sides.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ray AB starts at one point and goes on forever. Where does ray AB start?",
+      "latex": "\\overrightarrow{AB}\\text{ is ray } AB\\text{.}\\\\ \\text{A ray starts at one point and goes on forever.}\\\\ \\text{Where does ray } AB\\text{ start?}",
+      "options": [
+        "\\text{at }B",
+        "\\text{at both }A\\text{ and }B",
+        "\\text{it has no start}",
+        "\\text{at }A"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ray is named from its starting point first, so ray AB starts at A and passes through B.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two angles are complementary. One is 25°. What is the other?",
+      "latex": "\\text{Two angles are complementary. One is } 25^\\circ\\text{.}\\\\ \\text{What is the other?}",
+      "options": [
+        "155^\\circ",
+        "65^\\circ",
+        "335^\\circ",
+        "25^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Complementary angles add to 90°: 90° − 25° = 65°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two angles are supplementary. One is 70°. Find the other. Type the number only.",
+      "latex": "\\text{Two angles are supplementary. One is } 70^\\circ\\text{.}\\\\ \\text{Find the other. Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°",
+        "110degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Supplementary angles add to 180°: 180° − 70° = 110°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three angles meet at a point. Two are 60° and 75°. Find the third angle.",
+      "latex": "\\text{Three angles meet at a point.}\\\\ \\text{Two are } 60^\\circ\\text{ and } 75^\\circ\\text{. Find the third angle.}",
+      "options": [
+        "45^\\circ",
+        "135^\\circ",
+        "300^\\circ",
+        "225^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Angles at a point add to 360°: 360° − 60° − 75° = 225°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two straight lines cross. One angle is 48°. What is the angle vertically opposite it?",
+      "latex": "\\text{Two straight lines cross. One angle is } 48^\\circ\\text{.}\\\\ \\text{What is the angle vertically opposite it?}",
+      "options": [
+        "48^\\circ",
+        "132^\\circ",
+        "42^\\circ",
+        "312^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vertically opposite angles are equal, so it is also 48°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two straight lines cross. One angle is 65°. Find the angle next to it on the same straight line. Type the number only.",
+      "latex": "\\text{Two straight lines cross. One angle is } 65^\\circ\\text{.}\\\\ \\text{Find the angle next to it on the same straight}\\\\ \\text{line. Type the number only.}",
+      "acceptedAnswers": [
+        "115",
+        "115°",
+        "115degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angles on a straight line add to 180°: 180° − 65° = 115°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle has vertex T and arms TS and TU. Which is a correct name?",
+      "latex": "\\text{An angle has vertex } T\\text{ and arms } TS\\text{ and } TU\\text{.}\\\\ \\text{Which is a correct name?}",
+      "options": [
+        "\\angle TSU",
+        "\\angle TUS",
+        "\\angle STU",
+        "\\angle SUT"
+      ],
+      "correctIndex": 2,
+      "explanation": "Put the vertex in the middle: ∠STU (or ∠UTS).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which notation means the interval (line segment) with end points A and B?",
+      "latex": "\\text{Which notation means the interval (line segment)}\\\\ \\text{with end points } A\\text{ and } B\\text{?}",
+      "options": [
+        "\\overrightarrow{AB}",
+        "\\overleftrightarrow{AB}",
+        "\\overline{AB}",
+        "\\angle AB"
+      ],
+      "correctIndex": 2,
+      "explanation": "A bar over AB means the interval from A to B. An arrow means a ray, and a double arrow means a line.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Angle ABC and angle CBD are complementary. Angle ABC = 32°. Find angle CBD. Type the number only.",
+      "latex": "\\angle ABC\\text{ and } \\angle CBD\\text{ are complementary.}\\\\ \\angle ABC=32^\\circ\\text{. Find }\\angle CBD\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "58",
+        "58°",
+        "58degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complementary angles add to 90°: 90° − 32° = 58°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon has 9 sides. What is it called?",
+      "latex": "\\text{A polygon has } 9\\text{ sides. What is it called?}",
+      "options": [
+        "\\text{nonagon}",
+        "\\text{heptagon}",
+        "\\text{decagon}",
+        "\\text{octagon}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 9-sided polygon is a nonagon (nona means nine).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle measures 179°. What type of angle is it?",
+      "latex": "\\text{An angle measures } 179^\\circ\\text{. What type of angle is it?}",
+      "options": [
+        "\\text{straight}",
+        "\\text{reflex}",
+        "\\text{acute}",
+        "\\text{obtuse}"
+      ],
+      "correctIndex": 3,
+      "explanation": "179° is more than 90° but less than 180°, so it is obtuse, not straight.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four angles meet at a point. Three are 100°, 80° and 110°. Find the fourth angle. Type the number only.",
+      "latex": "\\text{Four angles meet at a point.}\\\\ \\text{Three are } 100^\\circ\\text{, } 80^\\circ\\text{ and } 110^\\circ\\text{.}\\\\ \\text{Find the fourth angle. Type the number only.}",
+      "acceptedAnswers": [
+        "70",
+        "70°",
+        "70degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angles at a point add to 360°: 360° − 100° − 80° − 110° = 70°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points A, B and C all lie on one straight line. What are the points?",
+      "latex": "\\text{Points } A\\text{, } B\\text{ and } C\\text{ all lie on one straight line.}\\\\ \\text{What are the points?}",
+      "options": [
+        "\\text{concurrent}",
+        "\\text{collinear}",
+        "\\text{parallel}",
+        "\\text{perpendicular}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Points on the same straight line are collinear.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three lines all pass through the same point. What are the lines?",
+      "latex": "\\text{Three lines all pass through the same point.}\\\\ \\text{What are the lines?}",
+      "options": [
+        "\\text{concurrent}",
+        "\\text{collinear}",
+        "\\text{parallel}",
+        "\\text{perpendicular}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three or more lines that meet at one point are concurrent.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many sides does a dodecagon have? Type the number only.",
+      "latex": "\\text{How many sides does a dodecagon have?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "12",
+        "12sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Dodeca means twelve, so a dodecagon has 12 sides.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement says that line AB is perpendicular to line CD?",
+      "latex": "\\text{Which statement says that line } AB\\text{ is}\\\\ \\text{perpendicular to line } CD\\text{?}",
+      "options": [
+        "AB\\parallel CD",
+        "AB=CD",
+        "AB\\perp CD",
+        "\\angle ABC=90^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "The symbol ⊥ means 'is perpendicular to', so we write AB ⊥ CD.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two arms make an obtuse angle of 120°. What is the reflex angle between the same two arms?",
+      "latex": "\\text{Two arms make an obtuse angle of } 120^\\circ\\text{.}\\\\ \\text{What is the reflex angle between the}\\\\ \\text{same two arms?}",
+      "options": [
+        "60^\\circ",
+        "240^\\circ",
+        "300^\\circ",
+        "480^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two angles make a full turn: 360° − 120° = 240°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A straight angle is split into three angles: 40°, 75° and x°. Find x. Type the number only.",
+      "latex": "\\text{A straight angle is split into three angles: } 40^\\circ\\text{,}\\\\ 75^\\circ\\text{ and } x^\\circ\\text{. Find } x\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "65",
+        "65°",
+        "65degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A straight angle is 180°: 180° − 40° − 75° = 65°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which describes a regular polygon?",
+      "latex": "\\text{Which describes a regular polygon?}",
+      "options": [
+        "\\text{equal sides only}",
+        "\\text{equal angles only}",
+        "\\text{at least one right angle}",
+        "\\text{equal sides and equal angles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A regular polygon has all sides equal and all angles equal.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 3 o'clock, what type of angle do the hands of a clock make?",
+      "latex": "\\text{At 3 o'clock, what type of angle do the hands}\\\\ \\text{of a clock make?}",
+      "options": [
+        "\\text{acute}",
+        "\\text{right}",
+        "\\text{obtuse}",
+        "\\text{straight}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each hour mark is 360° ÷ 12 = 30° apart, so 3 hours is 90°: a right angle.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "At 5 o'clock, find the smaller angle between the hands of a clock. Type the number only.",
+      "latex": "\\text{At 5 o'clock, find the smaller angle between the}\\\\ \\text{hands of a clock. Type the number only.}",
+      "acceptedAnswers": [
+        "150",
+        "150°",
+        "150degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Hour marks are 30° apart: 5 × 30° = 150°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At a Perth skate park, Jai spins one full turn. What type of angle is that?",
+      "latex": "\\text{At a Perth skate park, Jai spins one full turn.}\\\\ \\text{What type of angle is that?}",
+      "options": [
+        "\\text{straight}",
+        "\\text{reflex}",
+        "\\text{right}",
+        "\\text{revolution}"
+      ],
+      "correctIndex": 3,
+      "explanation": "One full turn is 360°, which is a revolution.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Facing north, Kai turns clockwise to face south-west. Through what angle does Kai turn?",
+      "latex": "\\text{Facing north, Kai turns clockwise to face}\\\\ \\text{south-west. Through what angle does Kai turn?}",
+      "options": [
+        "225^\\circ",
+        "135^\\circ",
+        "45^\\circ",
+        "315^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "North to south is 180°, then south to south-west is 45° more: 225°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x and 50° are complementary. y and x are supplementary. Find y. Type the number only.",
+      "latex": "x\\text{ and } 50^\\circ\\text{ are complementary. } y\\text{ and } x\\text{ are}\\\\ \\text{supplementary. Find } y\\text{. Type the number only.}",
+      "acceptedAnswers": [
+        "140",
+        "140°",
+        "140degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x = 90° − 50° = 40°. Then y = 180° − 40° = 140°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a map, Hay St is parallel to Murray St and Barrack St is perpendicular to Hay St. Which symbol goes in the gap: Barrack St _ Murray St?",
+      "latex": "\\text{On a map, Hay St } \\parallel\\text{ Murray}\\\\ \\text{St and Barrack St } \\perp\\text{ Hay St.}\\\\ \\text{Which symbol goes in: Barrack St } \\;\\square\\;\\text{ Murray St?}",
+      "options": [
+        "\\parallel",
+        "=",
+        "\\perp",
+        "\\angle"
+      ],
+      "correctIndex": 2,
+      "explanation": "A street at right angles to Hay St is also at right angles to Murray St, which runs parallel to it. So Barrack St ⊥ Murray St.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has vertices P, Q, R and S in order around it. Which is a correct name for it?",
+      "latex": "\\text{A quadrilateral has vertices } P\\text{, } Q\\text{, } R\\text{ and } S\\text{ in}\\\\ \\text{order around it. Which is a correct name for it?}",
+      "options": [
+        "PRQS",
+        "PQSR",
+        "PSRQ",
+        "PSQR"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go around the shape in either direction. PSRQ goes backwards around P, S, R, Q, so it is correct.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Five rays start from one point and make five equal angles around it. Find each angle. Type the number only.",
+      "latex": "\\text{Five rays start from one point and make five}\\\\ \\text{equal angles around it. Find each angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "72",
+        "72°",
+        "72degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angles at a point add to 360°: 360° ÷ 5 = 72°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Angle AOB and angle BOC make the right angle AOC. If angle AOB = 37°, find angle BOC.",
+      "latex": "\\angle AOB\\text{ and } \\angle BOC\\text{ make the right angle } \\angle AOC\\text{.}\\\\ \\text{If } \\angle AOB=37^\\circ\\text{, find }\\angle BOC\\text{.}",
+      "options": [
+        "53^\\circ",
+        "143^\\circ",
+        "323^\\circ",
+        "127^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "The two parts add to 90°: 90° − 37° = 53°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, sides AB and AC each have one tick mark. What does this tell you?",
+      "latex": "\\text{In triangle } ABC\\text{, sides } AB\\text{ and } AC\\text{ each have one}\\\\ \\text{tick mark. What does this tell you?}",
+      "options": [
+        "AB\\parallel AC",
+        "AB\\perp AC",
+        "AB=BC",
+        "AB=AC"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sides with the same tick marks are equal in length, so AB = AC.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two straight lines cross. One angle is 58°. Find the total of the other three angles. Type the number only.",
+      "latex": "\\text{Two straight lines cross. One angle is } 58^\\circ\\text{.}\\\\ \\text{Find the total of the other three angles.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "302",
+        "302°",
+        "302degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The four angles make 360°, so the other three total 360° − 58° = 302°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon has 4 more sides than a hexagon. What is it called?",
+      "latex": "\\text{A polygon has } 4\\text{ more sides than a hexagon.}\\\\ \\text{What is it called?}",
+      "options": [
+        "\\text{octagon}",
+        "\\text{decagon}",
+        "\\text{dodecagon}",
+        "\\text{nonagon}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A hexagon has 6 sides. 6 + 4 = 10 sides, which is a decagon.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In quadrilateral WXYZ, sides WX and ZY each have one arrow mark. What does this tell you?",
+      "latex": "\\text{In quadrilateral } WXYZ\\text{, sides } WX\\text{ and } ZY\\text{ each have}\\\\ \\text{one arrow mark. What does this tell you?}",
+      "options": [
+        "WX\\parallel ZY",
+        "WX=ZY",
+        "WX\\perp ZY",
+        "WZ\\parallel XY"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sides with matching arrow marks are parallel, so WX ∥ ZY.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two arms make an acute angle of 40°. Find the reflex angle between the same arms. Type the number only.",
+      "latex": "\\text{Two arms make an acute angle of } 40^\\circ\\text{.}\\\\ \\text{Find the reflex angle between the same arms.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "320",
+        "320°",
+        "320degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Together they make a full turn: 360° − 40° = 320°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle is two right angles plus 10°. What type of angle is it?",
+      "latex": "\\text{An angle is two right angles plus } 10^\\circ\\text{.}\\\\ \\text{What type of angle is it?}",
+      "options": [
+        "\\text{obtuse}",
+        "\\text{straight}",
+        "\\text{reflex}",
+        "\\text{revolution}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 90° + 10° = 190°. That is between 180° and 360°, so it is reflex.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points R, S, T are collinear, with S between R and T. If angle RSU = 125°, find angle UST.",
+      "latex": "\\text{Points } R\\text{, } S\\text{, } T\\text{ are collinear, with } S\\text{ between } R\\text{ and } T\\text{.}\\\\ \\text{If } \\angle RSU=125^\\circ\\text{, find }\\angle UST\\text{.}",
+      "options": [
+        "235^\\circ",
+        "55^\\circ",
+        "125^\\circ",
+        "35^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "RST is a straight line, so the angles add to 180°: 180° − 125° = 55°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the total number of sides of a pentagon, a hexagon and an octagon. Type the number only.",
+      "latex": "\\text{Find the total number of sides of a pentagon, a}\\\\ \\text{hexagon and an octagon. Type the number only.}",
+      "acceptedAnswers": [
+        "19",
+        "19sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 + 6 + 8 = 19 sides.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ray AB starts at A and passes through B. Which ray starts at B and passes through A?",
+      "latex": "\\overrightarrow{AB}\\text{ starts at } A\\text{ and passes through } B\\text{.}\\\\ \\text{Which ray starts at } B\\text{ and passes}\\\\ \\text{through }A\\text{?}",
+      "options": [
+        "\\overrightarrow{AB}",
+        "\\overline{BA}",
+        "\\overleftrightarrow{BA}",
+        "\\overrightarrow{BA}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ray is named starting point first, so the ray from B through A is ray BA.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these names the same interval as interval PQ?",
+      "latex": "\\text{Which of these names the same interval as } \\overline{PQ}\\text{?}",
+      "options": [
+        "\\overrightarrow{QP}",
+        "\\overline{QP}",
+        "\\overleftrightarrow{PQ}",
+        "\\overline{PR}"
+      ],
+      "correctIndex": 1,
+      "explanation": "An interval has two end points and no direction, so interval PQ is the same as interval QP.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many of these angles are reflex? 95°, 185°, 270°, 360°, 179°, 300°. Type the number only.",
+      "latex": "\\text{How many of these angles are reflex?}\\\\ 95^\\circ,\\ 185^\\circ,\\ 270^\\circ,\\ 360^\\circ,\\ 179^\\circ,\\ 300^\\circ\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflex angles are between 180° and 360°: 185°, 270° and 300°. 360° is a revolution.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which angle is NOT acute?",
+      "latex": "\\text{Which angle is NOT acute?}",
+      "options": [
+        "89^\\circ",
+        "45^\\circ",
+        "1^\\circ",
+        "90^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Acute angles are less than 90°. An angle of exactly 90° is a right angle.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One angle has vertex K and arms KJ and KL. Which name is NOT correct?",
+      "latex": "\\text{One angle has vertex } K\\text{ and arms } KJ\\text{ and } KL\\text{.}\\\\ \\text{Which name is NOT correct?}",
+      "options": [
+        "\\angle KJL",
+        "\\angle JKL",
+        "\\angle LKJ",
+        "\\angle K"
+      ],
+      "correctIndex": 0,
+      "explanation": "In ∠KJL the middle letter is J, so its vertex would be J, not K.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The complement of an angle is 18°. Find the angle. Type the number only.",
+      "latex": "\\text{The complement of an angle is } 18^\\circ\\text{.}\\\\ \\text{Find the angle. Type the number only.}",
+      "acceptedAnswers": [
+        "72",
+        "72°",
+        "72degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "An angle and its complement add to 90°: 90° − 18° = 72°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which polygon has the most sides?",
+      "latex": "\\text{Which polygon has the most sides?}",
+      "options": [
+        "\\text{nonagon}",
+        "\\text{octagon}",
+        "\\text{decagon}",
+        "\\text{heptagon}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Decagon 10, nonagon 9, octagon 8, heptagon 7. The decagon has the most.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An angle is three right angles. What type of angle is it?",
+      "latex": "\\text{An angle is three right angles.}\\\\ \\text{What type of angle is it?}",
+      "options": [
+        "\\text{straight}",
+        "\\text{obtuse}",
+        "\\text{reflex}",
+        "\\text{revolution}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 × 90° = 270°, which is between 180° and 360°, so it is reflex.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An angle of 145° and a reflex angle make a full turn. Find the reflex angle. Type the number only.",
+      "latex": "\\text{An angle of } 145^\\circ\\text{ and a reflex angle make a full}\\\\ \\text{turn. Find the reflex angle. Type the number only.}",
+      "acceptedAnswers": [
+        "215",
+        "215°",
+        "215degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A full turn is 360°: 360° − 145° = 215°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lines AB, CD and EF all pass through point P. What are they?",
+      "latex": "\\text{Lines } AB\\text{, } CD\\text{ and } EF\\text{ all pass through point } P\\text{.}\\\\ \\text{What are they?}",
+      "options": [
+        "\\text{concurrent}",
+        "\\text{collinear}",
+        "\\text{parallel}",
+        "\\text{perpendicular}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three or more lines meeting at one point are concurrent.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does EF ⊥ GH mean?",
+      "latex": "\\text{What does } EF\\perp GH\\text{ mean?}",
+      "options": [
+        "EF\\text{ never meets }GH",
+        "EF\\text{ and }GH\\text{ are equal}",
+        "EF\\text{ is longer than }GH",
+        "EF\\text{ meets }GH\\text{ at }90^\\circ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The symbol ⊥ means the lines meet at a right angle.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A regular octagon has one side of 7 cm. Find its perimeter in cm. Type the number only.",
+      "latex": "\\text{A regular octagon has one side of } 7\\text{ cm.}\\\\ \\text{Find its perimeter in cm. Type the number only.}",
+      "acceptedAnswers": [
+        "56",
+        "56cm"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Regular means all 8 sides are equal: 8 × 7 = 56 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does it mean for points to be collinear?",
+      "latex": "\\text{What does it mean for points to be collinear?}",
+      "options": [
+        "\\text{all the same distance apart}",
+        "\\text{on the same straight line}",
+        "\\text{joined to make a triangle}",
+        "\\text{on lines that meet}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collinear points all lie on one straight line.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Angle ABC = 40° and angle CBD = 50° are next to each other. What type of angle is angle ABD?",
+      "latex": "\\angle ABC=40^\\circ\\text{ and } \\angle CBD=50^\\circ\\text{ are next to each}\\\\ \\text{other. What type of angle is } \\angle ABD\\text{?}",
+      "options": [
+        "\\text{right}",
+        "\\text{acute}",
+        "\\text{obtuse}",
+        "\\text{straight}"
+      ],
+      "correctIndex": 0,
+      "explanation": "∠ABD = 40° + 50° = 90°, so it is a right angle.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "geo7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the total number of sides of a heptagon and a nonagon. Type the number only.",
+      "latex": "\\text{Find the total number of sides of a heptagon and a}\\\\ \\text{nonagon. Type the number only.}",
+      "acceptedAnswers": [
+        "16",
+        "16sides"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A heptagon has 7 sides and a nonagon has 9: 7 + 9 = 16.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which angle is reflex?",
+      "latex": "\\text{Which angle is reflex?}",
+      "options": [
+        "180^\\circ",
+        "160^\\circ",
+        "200^\\circ",
+        "360^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflex angles are more than 180° and less than 360°. Only 200° fits.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "geo7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two straight lines cross. One angle is 72°. Which list gives all four angles in order going around?",
+      "latex": "\\text{Two straight lines cross. One angle is } 72^\\circ\\text{.}\\\\ \\text{Which list gives all four angles in}\\\\ \\text{order going around?}",
+      "options": [
+        "72^\\circ, 18^\\circ, 72^\\circ, 18^\\circ",
+        "72^\\circ, 108^\\circ, 72^\\circ, 108^\\circ",
+        "72^\\circ, 72^\\circ, 72^\\circ, 72^\\circ",
+        "72^\\circ, 108^\\circ, 108^\\circ, 72^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Neighbours add to 180°, so 108° sits next to 72°. Vertically opposite angles are equal: 72°, 108°, 72°, 108°.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many degrees are in three-quarters of a revolution? Type the number only.",
+      "latex": "\\text{How many degrees are in three- quarters of a}\\\\ \\text{revolution? Type the number only.}",
+      "acceptedAnswers": [
+        "270",
+        "270°",
+        "270degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A revolution is 360°: ¾ × 360° = 270°.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 8 cm long and 5 cm wide. Which describes it?",
+      "latex": "\\text{A rectangle is } 8\\text{ cm long and } 5\\text{ cm wide.}\\\\ \\text{Which describes it?}",
+      "options": [
+        "\\text{a regular quadrilateral}",
+        "\\text{an irregular pentagon}",
+        "\\text{a regular hexagon}",
+        "\\text{an irregular quadrilateral}"
+      ],
+      "correctIndex": 3,
+      "explanation": "It has 4 sides, so it is a quadrilateral. Its sides are not all equal, so it is irregular.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "geo7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two angles are complementary. One is 20° more than the other. Find the larger angle.",
+      "latex": "\\text{Two angles are complementary.}\\\\ \\text{One is } 20^\\circ\\text{ more than the other.}\\\\ \\text{Find the larger angle.}",
+      "options": [
+        "35^\\circ",
+        "55^\\circ",
+        "70^\\circ",
+        "100^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take 20° off 90° to get 70°, then halve: 35°. The larger angle is 35° + 20° = 55°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two angles are supplementary. One is 4 times the other. Find the smaller angle. Type the number only.",
+      "latex": "\\text{Two angles are supplementary.}\\\\ \\text{One is } 4\\text{ times the other. Find the smaller angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "36",
+        "36°",
+        "36degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Together they make 5 equal parts of 180°: 180° ÷ 5 = 36°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pentagon ABCDE has its vertices in order. Which interval is a diagonal?",
+      "latex": "\\text{Pentagon } ABCDE\\text{ has its vertices in order.}\\\\ \\text{Which interval is a diagonal?}",
+      "options": [
+        "\\overline{AB}",
+        "\\overline{DE}",
+        "\\overline{EA}",
+        "\\overline{AC}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A diagonal joins two vertices that are not next to each other. A and C are not neighbours.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two straight lines cross. An angle of 3x° is vertically opposite an angle of 111°. Find x.",
+      "latex": "\\text{Two straight lines cross.}\\\\ \\text{An angle of } 3x^\\circ\\text{ is vertically opposite an angle of}\\\\ 111^\\circ\\text{. Find }x\\text{.}",
+      "options": [
+        "37",
+        "23",
+        "111",
+        "333"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vertically opposite angles are equal, so 3x = 111 and x = 111 ÷ 3 = 37.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four angles meet at a point. Two are 85° each. The other two are equal. Find one of them. Type the number only.",
+      "latex": "\\text{Four angles meet at a point. Two are } 85^\\circ\\text{ each.}\\\\ \\text{The other two are equal. Find one of them.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "95",
+        "95°",
+        "95degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360° − 85° − 85° = 190°, and 190° ÷ 2 = 95°.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many correct names does quadrilateral ABCD have? Start at any vertex and go either way around.",
+      "latex": "\\text{How many correct names does quadrilateral}\\\\ ABCD\\text{ have? (Start at any vertex and go}\\\\ \\text{either way around.)}",
+      "options": [
+        "4",
+        "24",
+        "8",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are 4 starting vertices and 2 directions: 4 × 2 = 8 names.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Hexagon ABCDEF has its vertices in order. Which name is NOT correct?",
+      "latex": "\\text{Hexagon } ABCDEF\\text{ has its vertices in order.}\\\\ \\text{Which name is NOT correct?}",
+      "options": [
+        "CDEFAB",
+        "FEDCBA",
+        "ABDCEF",
+        "DCBAFE"
+      ],
+      "correctIndex": 2,
+      "explanation": "In ABDCEF, B is followed by D, but B and D are not neighbours. The other names go around in order.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ray OB lies inside the right angle AOC. Angle AOB is twice angle BOC. Find angle BOC. Type the number only.",
+      "latex": "\\text{Ray } OB\\text{ lies inside the right angle } \\angle AOC\\text{.}\\\\ \\angle AOB\\text{ is twice } \\angle BOC\\text{. Find } \\angle BOC\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "30",
+        "30°",
+        "30degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∠BOC is 1 part and ∠AOB is 2 parts. 3 parts = 90°, so ∠BOC = 30°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pentagon PQRST: PQ, QR and RS have two tick marks; ST and TP have one tick mark. PQ = 6 cm and ST = 4 cm. Find the perimeter.",
+      "latex": "\\text{Pentagon } PQRST\\text{ : } PQ\\text{, } QR\\text{, } RS\\text{ have two ticks;}\\\\ ST\\text{, } TP\\text{ have one tick. } PQ=6\\text{ cm, } ST=4\\text{ cm.}\\\\ \\text{Find the perimeter.}",
+      "options": [
+        "26\\text{ cm}",
+        "30\\text{ cm}",
+        "20\\text{ cm}",
+        "10\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two-tick sides are all 6 cm and one-tick sides are all 4 cm: 3 × 6 + 2 × 4 = 26 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "AB is parallel to CD and CD is parallel to EF. What can you say about AB and EF?",
+      "latex": "AB\\parallel CD\\text{ and }CD\\parallel EF\\text{.}\\\\ \\text{What can you say about } AB\\text{ and } EF\\text{?}",
+      "options": [
+        "AB\\perp EF",
+        "AB=EF",
+        "\\text{nothing at all}",
+        "AB\\parallel EF"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lines parallel to the same line are parallel to each other, so AB ∥ EF.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An angle and a reflex angle make a full turn. The reflex angle is 5 times the other. Find the reflex angle. Type the number only.",
+      "latex": "\\text{An angle and a reflex angle make a full}\\\\ \\text{turn. The reflex angle is } 5\\text{ times the other.}\\\\ \\text{Find the reflex angle. Type the number only.}",
+      "acceptedAnswers": [
+        "300",
+        "300°",
+        "300degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 equal parts make 360°, so 1 part is 60°. The reflex angle is 5 × 60° = 300°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella says 180° is obtuse because it is more than 90°. What is wrong?",
+      "latex": "\\text{Ella says } 180^\\circ\\text{ is obtuse because it is more than}\\\\ 90^\\circ\\text{. What is wrong?}",
+      "options": [
+        "\\text{It is a reflex angle}",
+        "\\text{It is a straight angle}",
+        "\\text{It is a right angle}",
+        "\\text{Nothing is wrong}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obtuse angles are less than 180°. An angle of exactly 180° is a straight angle.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon has twice as many sides as a pentagon. What is it called?",
+      "latex": "\\text{A polygon has twice as many sides as a pentagon.}\\\\ \\text{What is it called?}",
+      "options": [
+        "\\text{decagon}",
+        "\\text{dodecagon}",
+        "\\text{octagon}",
+        "\\text{heptagon}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A pentagon has 5 sides. 2 × 5 = 10 sides, which is a decagon.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "geo7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A diagonal joins two vertices that are not next to each other. How many diagonals does a pentagon have? Type the number only.",
+      "latex": "\\text{A diagonal joins two vertices}\\\\ \\text{that are not next to each other.}\\\\ \\text{How many diagonals does a pentagon have?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "5",
+        "5diagonals"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In ABCDE the diagonals are AC, AD, BD, BE and CE: 5 diagonals.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three lines meet at one point, making six angles. Five are 50°, 70°, 60°, 50° and 70°. Find the sixth angle.",
+      "latex": "\\text{Three lines meet at one point, making six}\\\\ \\text{angles. Five are } 50^\\circ\\text{, } 70^\\circ\\text{, } 60^\\circ\\text{, } 50^\\circ\\text{ and } 70^\\circ\\text{.}\\\\ \\text{Find the sixth angle.}",
+      "options": [
+        "120^\\circ",
+        "300^\\circ",
+        "60^\\circ",
+        "70^\\circ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Angles at a point add to 360°: 360° − 300° = 60°. It matches the 60° angle vertically opposite it.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Angle ABC is obtuse and angle ABC + angle CBD = 180°. What type of angle must angle CBD be?",
+      "latex": "\\angle ABC\\text{ is obtuse and } \\angle ABC+\\angle CBD =180^\\circ\\text{.}\\\\ \\text{What type of angle must}\\\\ \\angle CBD\\text{ be?}",
+      "options": [
+        "\\text{obtuse}",
+        "\\text{acute}",
+        "\\text{right}",
+        "\\text{reflex}"
+      ],
+      "correctIndex": 1,
+      "explanation": "An obtuse angle is more than 90°, so what is left of 180° must be less than 90°: acute.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A, O, B are collinear. Rays OC and OD are on one side, with angle AOC = 50° and angle COD = 75°. Find angle DOB. Type the number only.",
+      "latex": "A\\text{, } O\\text{, } B\\text{ are collinear.}\\\\ \\text{Rays } OC\\text{ and } OD\\text{ are on one side, with}\\\\ \\angle AOC=50^\\circ\\text{,}\\\\ \\angle COD=75^\\circ\\text{. Find }\\angle DOB\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "55",
+        "55°",
+        "55degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "AOB is a straight angle of 180°: 180° − 50° − 75° = 55°.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In EFGH, EF and HG have one arrow; FG and EH have two arrows. Which sides are parallel?",
+      "latex": "\\text{In } EFGH\\text{, } EF\\text{ and } HG\\text{ have one arrow; } FG\\text{ and } EH\\text{ have}\\\\ \\text{two arrows. Which sides are parallel?}",
+      "options": [
+        "EF\\parallel HG\\text{ only}",
+        "EF\\parallel FG,\\ HG\\parallel EH",
+        "EF\\parallel EH,\\ FG\\parallel HG",
+        "EF\\parallel HG,\\ FG\\parallel EH"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matching arrows show parallel sides: one-arrow sides EF ∥ HG and two-arrow sides FG ∥ EH.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "geo7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 4 o'clock, find the reflex angle between the hands of a clock.",
+      "latex": "\\text{At 4 o'clock, find the reflex angle between the}\\\\ \\text{hands of a clock.}",
+      "options": [
+        "120^\\circ",
+        "240^\\circ",
+        "60^\\circ",
+        "300^\\circ"
+      ],
+      "correctIndex": 1,
+      "explanation": "The smaller angle is 4 × 30° = 120°. The reflex angle is 360° − 120° = 240°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Through how many degrees does the minute hand of a clock turn in 20 minutes? Type the number only.",
+      "latex": "\\text{Through how many degrees does the minute hand of a}\\\\ \\text{clock turn in } 20\\text{ minutes? Type the number only.}",
+      "acceptedAnswers": [
+        "120",
+        "120°",
+        "120degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The minute hand turns 360° in 60 minutes, which is 6° per minute: 20 × 6° = 120°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three angles on a straight line are x, 2x and 3x. What type of angle is the largest one?",
+      "latex": "\\text{Three angles on a straight line are } x\\text{, } 2x\\text{ and}\\\\ 3x\\text{. What type of angle is the largest one?}",
+      "options": [
+        "\\text{acute}",
+        "\\text{obtuse}",
+        "\\text{straight}",
+        "\\text{right}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 parts make 180°, so x = 30°. The largest is 3 × 30° = 90°: a right angle.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia faces west on Cottesloe Beach and turns 135° anticlockwise. Which direction does she face now?",
+      "latex": "\\text{Mia faces west on Cottesloe Beach and turns } 135^\\circ\\\\ \\text{anticlockwise. Which direction does she face now?}",
+      "options": [
+        "\\text{south-east}",
+        "\\text{north-east}",
+        "\\text{south}",
+        "\\text{south-west}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anticlockwise from west: 90° takes her to south, and 45° more to south-east.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two straight lines cross. One angle is 40° more than the angle next to it. Find the larger angle. Type the number only.",
+      "latex": "\\text{Two straight lines cross.}\\\\ \\text{One angle is } 40^\\circ\\text{ more than the angle next to it.}\\\\ \\text{Find the larger angle. Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°",
+        "110degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Neighbours add to 180°. (180° − 40°) ÷ 2 = 70°, so the larger is 70° + 40° = 110°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "geo7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A regular polygon has a perimeter of 72 cm and sides of 8 cm. What is it?",
+      "latex": "\\text{A regular polygon has a perimeter of } 72\\text{ cm and}\\\\ \\text{sides of } 8\\text{ cm. What is it?}",
+      "options": [
+        "\\text{octagon}",
+        "\\text{decagon}",
+        "\\text{nonagon}",
+        "\\text{dodecagon}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regular means all sides are 8 cm. 72 ÷ 8 = 9 sides, so it is a nonagon.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "AB is perpendicular to CD and EF is perpendicular to CD on a flat page. What must be true about AB and EF?",
+      "latex": "AB\\perp CD\\text{ and } EF\\perp CD\\text{ on a flat page.}\\\\ \\text{What must be true about } AB\\text{ and } EF\\text{?}",
+      "options": [
+        "AB\\perp EF",
+        "AB=EF",
+        "AB\\parallel EF",
+        "\\text{they are concurrent}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both lines meet CD at 90°, so they point the same way and never meet: AB ∥ EF.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four angles at a point are x, 2x, 3x and 4x. Find the largest angle. Type the number only.",
+      "latex": "\\text{Four angles at a point are } x\\text{, } 2x\\text{, } 3x\\text{ and } 4x\\text{.}\\\\ \\text{Find the largest angle. Type the number only.}",
+      "acceptedAnswers": [
+        "144",
+        "144°",
+        "144degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 parts make 360°, so x = 36°. The largest is 4 × 36° = 144°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "geo7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list has an acute, an obtuse and a reflex angle, in that order?",
+      "latex": "\\text{Which list has an acute, an obtuse and a reflex}\\\\ \\text{angle, in that order?}",
+      "options": [
+        "40^\\circ,\\ 100^\\circ,\\ 200^\\circ",
+        "40^\\circ,\\ 90^\\circ,\\ 200^\\circ",
+        "40^\\circ,\\ 100^\\circ,\\ 180^\\circ",
+        "90^\\circ,\\ 100^\\circ,\\ 200^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "40° is acute, 100° is obtuse and 200° is reflex. 90° is right and 180° is straight.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon is named JKLMNOP. What type of polygon is it?",
+      "latex": "\\text{A polygon is named } JKLMNOP\\text{.}\\\\ \\text{What type of polygon is it?}",
+      "options": [
+        "\\text{hexagon}",
+        "\\text{octagon}",
+        "\\text{nonagon}",
+        "\\text{heptagon}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each letter is one vertex. 7 vertices means 7 sides: a heptagon.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Five angles meet at a point. Four of them are 70° each. Find the fifth angle. Type the number only.",
+      "latex": "\\text{Five angles meet at a point.}\\\\ \\text{Four of them are } 70^\\circ\\text{ each. Find the fifth angle.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "80",
+        "80°",
+        "80degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 70° = 280°, and 360° − 280° = 80°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "geo7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The vertices of a quadrilateral go A, B, C, D around it. Rory names it ACBD. Why is this wrong?",
+      "latex": "\\text{The vertices of a quadrilateral go } A\\text{, } B\\text{, } C\\text{, } D\\\\ \\text{around it. Rory names it } ACBD\\text{. Why is this wrong?}",
+      "options": [
+        "\\text{It must not start with }A",
+        "AC\\text{ is a diagonal, not a side}",
+        "\\text{Names use only 3 letters}",
+        "\\text{Nothing is wrong}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Letters next to each other in a name must be neighbouring vertices. A and C are opposite, so AC is a diagonal.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The supplement of an angle is 3 times its complement. Which angle is it?",
+      "latex": "\\text{The supplement of an angle is } 3\\text{ times its}\\\\ \\text{complement. Which angle is it?}",
+      "options": [
+        "45^\\circ",
+        "30^\\circ",
+        "60^\\circ",
+        "15^\\circ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Test 45°: supplement 135°, complement 45°, and 135 = 3 × 45. It works.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "geo7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two straight lines cross. Two vertically opposite angles add to 250°. Find one of the smaller angles. Type the number only.",
+      "latex": "\\text{Two straight lines cross.}\\\\ \\text{Two vertically opposite angles add to}\\\\ 250^\\circ\\text{. Find one of the smaller angles.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "55",
+        "55°",
+        "55degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each of the pair is 250° ÷ 2 = 125°. The angle next to it is 180° − 125° = 55°.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "geo7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A hexagon has one tick mark on every side. Its angles alternate 100°, 140°, 100° and so on. Is it a regular hexagon?",
+      "latex": "\\text{A hexagon has one tick on every side.}\\\\ \\text{Its angles go } 100^\\circ\\text{, } 140^\\circ\\text{, } 100^\\circ\\text{, ...}\\\\ \\text{Is it a regular hexagon?}",
+      "options": [
+        "\\text{Yes: all sides are equal}",
+        "\\text{No: sides are not equal}",
+        "\\text{No: angles are not all equal}",
+        "\\text{Yes: it has six sides}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equal ticks mean equal sides, but a regular polygon also needs all angles equal. These angles are not.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "geo7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points A, B, C, D, E are collinear. How many intervals have two of these points as end points?",
+      "latex": "\\text{Points } A\\text{, } B\\text{, } C\\text{, } D\\text{, } E\\text{ are collinear.}\\\\ \\text{How many intervals have two of these points}\\\\ \\text{as end points?}",
+      "options": [
+        "4",
+        "10",
+        "5",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "A pairs with 4 points, B with 3 more, C with 2, D with 1: 4 + 3 + 2 + 1 = 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "geo7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A, O, B are collinear. Ray OP splits angle AOB. Angle AOP is 30° less than angle POB. Find angle POB. Type the number only.",
+      "latex": "A\\text{, } O\\text{, } B\\text{ are collinear.}\\\\ \\text{Ray } OP\\text{ splits } \\angle AOB\\text{. } \\angle AOP\\\\ \\text{is } 30^\\circ\\text{ less than}\\\\ \\angle POB\\text{. Find }\\angle POB\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "105",
+        "105°",
+        "105degrees"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The two angles add to 180°. (180° + 30°) ÷ 2 = 105°, and 105° − 30° = 75° checks out.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "geo7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of angles could be supplementary?",
+      "latex": "\\text{Which pair of angles could be supplementary?}",
+      "options": [
+        "\\text{two obtuse angles}",
+        "\\text{two acute angles}",
+        "\\text{an obtuse and a reflex}",
+        "\\text{an acute and an obtuse}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Supplementary angles add to 180°. Two acute angles are too small and the others are too big. 50° + 130° works.",
+      "estimatedSeconds": 70
+    }
+  ]
+}

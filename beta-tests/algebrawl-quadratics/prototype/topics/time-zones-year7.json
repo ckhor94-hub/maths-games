@@ -1,0 +1,1961 @@
+{
+  "slug": "time-zones-year7",
+  "title": "Time Zones in Australia",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "tmz7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 3:45 pm in 24-hour time.",
+      "latex": "\\text{Write 3:45 pm in 24-hour time.}",
+      "options": [
+        "\\text{03:45}",
+        "\\text{13:45}",
+        "\\text{15:45}",
+        "\\text{16:45}"
+      ],
+      "correctIndex": 2,
+      "explanation": "For pm times add 12 to the hour: 3 + 12 = 15, so 3:45 pm is 15:45.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tmz7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is 19:20 in 12-hour time?",
+      "latex": "\\text{What is 19:20 in 12-hour time?}",
+      "options": [
+        "\\text{7:20 pm}",
+        "\\text{7:20 am}",
+        "\\text{9:20 pm}",
+        "\\text{5:20 pm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Take 12 from the hour: 19 − 12 = 7. It is after noon, so it is 7:20 pm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tmz7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 9:05 am in 24-hour time. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Write 9:05 am in 24-hour time.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0905",
+        "09:05",
+        "9:05"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Morning times keep their hour; write it with four digits: 0905.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tmz7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Write 12:30 am (just after midnight) in 24-hour time.",
+      "latex": "\\text{Write 12:30 am (just after midnight)}\\\\ \\text{in 24-hour time.}",
+      "options": [
+        "\\text{12:30}",
+        "\\text{24:30}",
+        "\\text{11:30}",
+        "\\text{00:30}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The hour after midnight starts at 00:00, so 12:30 am is 00:30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight board shows 00:15. What is this in 12-hour time?",
+      "latex": "\\text{A flight board shows 00:15.}\\\\ \\text{What is this in 12-hour time?}",
+      "options": [
+        "\\text{12:15 pm}",
+        "\\text{12:15 am}",
+        "\\text{11:15 pm}",
+        "\\text{1:15 am}"
+      ],
+      "correctIndex": 1,
+      "explanation": "00 is the midnight hour, so 00:15 is 12:15 am.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 11:40 pm in 24-hour time. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Write 11:40 pm in 24-hour time.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2340",
+        "23:40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 12 to the hour for pm: 11 + 12 = 23, so 11:40 pm is 2340.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tmz7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these cities does NOT use daylight saving?",
+      "latex": "\\text{Which of these cities does NOT use}\\\\ \\text{daylight saving?}",
+      "options": [
+        "\\text{Sydney}",
+        "\\text{Brisbane}",
+        "\\text{Melbourne}",
+        "\\text{Adelaide}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Queensland does not use daylight saving, so Brisbane stays at UTC+10 all year.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Brisbane is 2 hours ahead of Perth all year. It is 10:00 am in Perth. What time is it in Brisbane?",
+      "latex": "\\text{Brisbane is 2 hours ahead of Perth}\\\\ \\text{all year. It is 10:00 am in Perth.}\\\\ \\text{What time is it in Brisbane?}",
+      "options": [
+        "\\text{8:00 am}",
+        "\\text{12 midnight}",
+        "\\text{11:00 am}",
+        "\\text{12 noon}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ahead means later: 10:00 am + 2 hours = 12 noon.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Brisbane is 2 hours ahead of Perth all year. It is 15:00 in Brisbane. What time is it in Perth? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Brisbane is 2 hours ahead of Perth all year.}\\\\ \\text{It is 15:00 in Brisbane. What time is it in Perth?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1300",
+        "13:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is behind, so take away 2 hours: 15:00 − 2 h = 13:00.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Adelaide is 1 h 30 min ahead of Perth in July. It is 9:00 am in Perth. What time is it in Adelaide?",
+      "latex": "\\text{Adelaide is 1 h 30 min ahead of Perth}\\\\ \\text{in July. It is 9:00 am in Perth.}\\\\ \\text{What time is it in Adelaide?}",
+      "options": [
+        "\\text{10:30 am}",
+        "\\text{10:00 am}",
+        "\\text{7:30 am}",
+        "\\text{10:50 am}"
+      ],
+      "correctIndex": 0,
+      "explanation": "9:00 am + 1 h = 10:00 am, then + 30 min = 10:30 am. 1 h 30 min is 90 minutes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8. Sydney is UTC+10 in July. How far ahead of Perth is Sydney?",
+      "latex": "\\text{Perth is UTC+8. Sydney is UTC+10 in July.}\\\\ \\text{How far ahead of Perth is Sydney?}",
+      "options": [
+        "\\text{18 hours}",
+        "\\text{10 hours}",
+        "\\text{2 hours}",
+        "\\text{1 hour}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Find the difference: 10 − 8 = 2, so Sydney is 2 hours ahead.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A movie starts at 18:30 and ends at 20:45. How many minutes long is it? Type the number of minutes.",
+      "latex": "\\text{A movie starts at 18:30 and ends at}\\\\ \\text{20:45. How many minutes long is it?}\\\\ \\text{Type the number of minutes.}",
+      "acceptedAnswers": [
+        "135",
+        "135min",
+        "135mins",
+        "135minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18:30 to 20:30 is 2 hours (120 min), plus 15 min: 135 minutes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which 24-hour time is quarter past 6 in the evening?",
+      "latex": "\\text{Which 24-hour time is quarter past 6}\\\\ \\text{in the evening?}",
+      "options": [
+        "\\text{06:15}",
+        "\\text{18:45}",
+        "\\text{16:15}",
+        "\\text{18:15}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Evening means add 12: 6 + 12 = 18. Quarter past is 15 minutes, so 18:15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, Perth is 2 hours behind Melbourne. It is 4:00 pm in Melbourne. What time is it in Perth?",
+      "latex": "\\text{In July, Perth is 2 hours behind}\\\\ \\text{Melbourne. It is 4:00 pm in Melbourne.}\\\\ \\text{What time is it in Perth?}",
+      "options": [
+        "\\text{6:00 pm}",
+        "\\text{2:00 pm}",
+        "\\text{2:00 am}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Behind means earlier: 4:00 pm − 2 hours = 2:00 pm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, Sydney is 2 hours ahead of Perth. It is 07:30 in Perth. What time is it in Sydney? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, Sydney is 2 hours ahead of Perth.}\\\\ \\text{It is 07:30 in Perth. What time is it in Sydney?}\\\\ \\text{Type 24-hour time,}\\\\ \\text{e.g. 0945.}",
+      "acceptedAnswers": [
+        "0930",
+        "09:30",
+        "9:30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 2 hours: 07:30 + 2 h = 09:30.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How is midday written in 24-hour time?",
+      "latex": "\\text{How is midday written in 24-hour time?}",
+      "options": [
+        "\\text{00:00}",
+        "\\text{11:00}",
+        "\\text{12:00}",
+        "\\text{13:00}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Midday is 12 noon, which is 12:00. Midnight is 00:00.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "tmz7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bus leaves at 10:50 am and arrives at 1:15 pm. How long is the trip?",
+      "latex": "\\text{A bus leaves at 10:50 am and arrives at 1:15 pm.}\\\\ \\text{How long is the trip?}",
+      "options": [
+        "\\text{2 h 25 min}",
+        "\\text{2 h 35 min}",
+        "\\text{3 h 25 min}",
+        "\\text{1 h 25 min}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10:50 to 12:50 is 2 hours, then 25 more minutes to 1:15: 2 h 25 min.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many minutes is it from 07:40 to 09:10? Type the number of minutes.",
+      "latex": "\\text{How many minutes is it from 07:40}\\\\ \\text{to 09:10?}\\\\ \\text{Type the number of minutes.}",
+      "acceptedAnswers": [
+        "90",
+        "90min",
+        "90mins",
+        "90minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "07:40 to 09:00 is 80 minutes, plus 10 more: 90 minutes.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, Perth is UTC+8 and Adelaide is UTC+9:30. It is 2:45 pm in Perth. What time is it in Adelaide?",
+      "latex": "\\text{In July, Perth is UTC+8 and Adelaide}\\\\ \\text{is UTC+9:30. It is 2:45 pm in Perth.}\\\\ \\text{What time is it in Adelaide?}",
+      "options": [
+        "\\text{1:15 pm}",
+        "\\text{4:15 pm}",
+        "\\text{4:45 pm}",
+        "\\text{4:35 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adelaide is 1 h 30 min ahead: 2:45 pm + 1 h 30 min = 4:15 pm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, Melbourne is UTC+10 and Perth is UTC+8. It is 8:20 am in Melbourne. What time is it in Perth?",
+      "latex": "\\text{In July, Melbourne is UTC+10 and Perth}\\\\ \\text{is UTC+8. It is 8:20 am in Melbourne.}\\\\ \\text{What time is it in Perth?}",
+      "options": [
+        "\\text{10:20 am}",
+        "\\text{6:20 pm}",
+        "\\text{7:20 am}",
+        "\\text{6:20 am}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perth is 2 hours behind: 8:20 am − 2 h = 6:20 am.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Perth is UTC+8 and Brisbane is UTC+10 all year. It is 23:00 in Perth. What time is it in Brisbane? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Perth is UTC+8 and Brisbane is UTC+10 all year.}\\\\ \\text{It is 23:00 in Perth. What time is it in Brisbane?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0100",
+        "01:00",
+        "1:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 2 hours: 23:00 + 2 h goes past midnight to 01:00 the next day.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Darwin is UTC+9:30 and Perth is UTC+8 all year. It is 11:00 am in Darwin. What time is it in Perth?",
+      "latex": "\\text{Darwin is UTC+9:30 and Perth is UTC+8}\\\\ \\text{all year. It is 11:00 am in Darwin.}\\\\ \\text{What time is it in Perth?}",
+      "options": [
+        "\\text{9:30 am}",
+        "\\text{12:30 pm}",
+        "\\text{10:30 am}",
+        "\\text{9:10 am}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perth is 1 h 30 min behind: 11:00 am − 1 h 30 min = 9:30 am.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shift runs from 06:45 to 15:15. How long is the shift?",
+      "latex": "\\text{A shift runs from 06:45 to 15:15.}\\\\ \\text{How long is the shift?}",
+      "options": [
+        "\\text{9 h 30 min}",
+        "\\text{9 h 10 min}",
+        "\\text{8 h 30 min}",
+        "\\text{7 h 30 min}"
+      ],
+      "correctIndex": 2,
+      "explanation": "06:45 to 14:45 is 8 hours, plus 30 minutes to 15:15: 8 h 30 min.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Netball training starts at 4:50 pm and lasts 1 h 25 min. What time does it finish? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Netball training starts at 4:50 pm and}\\\\ \\text{lasts 1 h 25 min. What time does it finish?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1815",
+        "18:15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4:50 pm + 1 h = 5:50 pm, + 25 min = 6:15 pm, which is 1815.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Sydney uses daylight saving (UTC+11). Perth is UTC+8. How far ahead of Perth is Sydney?",
+      "latex": "\\text{In January, Sydney uses daylight saving (UTC+11).}\\\\ \\text{Perth is UTC+8. How far ahead of Perth is Sydney?}",
+      "options": [
+        "\\text{3 hours}",
+        "\\text{2 hours}",
+        "\\text{4 hours}",
+        "\\text{19 hours}"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 − 8 = 3, so Sydney is 3 hours ahead during daylight saving.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "It is 9:00 am in Perth (UTC+8) in July. Sydney is UTC+10 with no daylight saving. What time is it in Sydney?",
+      "latex": "\\text{It is 9:00 am in Perth (UTC+8) in July.}\\\\ \\text{Sydney is UTC+10 with no daylight saving.}\\\\ \\text{What time is it in Sydney?}",
+      "options": [
+        "\\text{12 noon}",
+        "\\text{7:00 am}",
+        "\\text{11:00 am}",
+        "\\text{11:00 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sydney is 2 hours ahead in July: 9:00 am + 2 h = 11:00 am.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, Hobart is UTC+10 and Perth is UTC+8. It is 16:40 in Hobart. What time is it in Perth? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, Hobart is UTC+10 and Perth is UTC+8.}\\\\ \\text{It is 16:40 in Hobart. What time is it in Perth?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1440",
+        "14:40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 2 hours behind: 16:40 − 2 h = 14:40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8. A city is 1 h 30 min ahead of Perth. What is its time zone?",
+      "latex": "\\text{Perth is UTC+8.}\\\\ \\text{A city is 1 h 30 min ahead of Perth.}\\\\ \\text{What is its time zone?}",
+      "options": [
+        "\\text{UTC+9:50}",
+        "\\text{UTC+6:30}",
+        "\\text{UTC+9:15}",
+        "\\text{UTC+9:30}"
+      ],
+      "correctIndex": 3,
+      "explanation": "8 hours + 1 h 30 min = 9 h 30 min, so the city is UTC+9:30, like Darwin.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A train leaves at 22:35 and the trip takes 50 minutes. What time does it arrive (12-hour time)?",
+      "latex": "\\text{A train leaves at 22:35 and}\\\\ \\text{the trip takes 50 minutes.}\\\\ \\text{What time does it arrive (12-hour time)?}",
+      "options": [
+        "\\text{11:25 am}",
+        "\\text{11:25 pm}",
+        "\\text{11:15 pm}",
+        "\\text{10:25 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "22:35 + 25 min = 23:00, + 25 min = 23:25, which is 11:25 pm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many minutes is it from 10:45 pm to 1:20 am the next morning? Type the number of minutes.",
+      "latex": "\\text{How many minutes is it from 10:45 pm to 1:20 am}\\\\ \\text{the next morning? Type the number of minutes.}",
+      "acceptedAnswers": [
+        "155",
+        "155min",
+        "155mins",
+        "155minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10:45 pm to midnight is 75 min; midnight to 1:20 am is 80 min. 75 + 80 = 155.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, Perth is UTC+8 and Canberra is UTC+10. It is 21:30 in Perth. What time is it in Canberra?",
+      "latex": "\\text{In July, Perth is UTC+8 and Canberra is UTC+10.}\\\\ \\text{It is 21:30 in Perth. What time is it in Canberra?}",
+      "options": [
+        "\\text{19:30}",
+        "\\text{00:30}",
+        "\\text{23:30}",
+        "\\text{22:30}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add 2 hours: 21:30 + 2 h = 23:30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, Sydney is UTC+10 and Adelaide is UTC+9:30. It is 3:00 pm in Sydney. What time is it in Adelaide?",
+      "latex": "\\text{In July, Sydney is UTC+10 and Adelaide}\\\\ \\text{is UTC+9:30. It is 3:00 pm in Sydney.}\\\\ \\text{What time is it in Adelaide?}",
+      "options": [
+        "\\text{2:30 pm}",
+        "\\text{3:30 pm}",
+        "\\text{2:00 pm}",
+        "\\text{1:30 pm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adelaide is 30 minutes behind Sydney: 3:00 pm − 30 min = 2:30 pm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Perth is UTC+8 and Darwin is UTC+9:30 all year. It is 06:50 in Perth. What time is it in Darwin? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Perth is UTC+8 and Darwin is UTC+9:30 all year.}\\\\ \\text{It is 06:50 in Perth. What time is it in Darwin?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0820",
+        "08:20",
+        "8:20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 1 h 30 min: 06:50 + 1 h = 07:50, + 30 min = 08:20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these times is earliest in the day?",
+      "latex": "\\text{Which of these times is earliest in the day?}",
+      "options": [
+        "\\text{9:40 pm}",
+        "\\text{10:55}",
+        "\\text{11:50 am}",
+        "\\text{13:05}"
+      ],
+      "correctIndex": 1,
+      "explanation": "10:55 is 10:55 am. 11:50 am is later, 13:05 is 1:05 pm and 9:40 pm is night.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In December, Sydney uses daylight saving (UTC+11). Perth is UTC+8. It is 6:00 pm in Perth. What time is it in Sydney?",
+      "latex": "\\text{In December, Sydney uses daylight saving}\\\\ \\text{(UTC+11). Perth is UTC+8. It is 6:00 pm in Perth.}\\\\ \\text{What time is it in Sydney?}",
+      "options": [
+        "\\text{8:00 pm}",
+        "\\text{3:00 pm}",
+        "\\text{9:00 am}",
+        "\\text{9:00 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sydney is 3 hours ahead in summer: 6:00 pm + 3 h = 9:00 pm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sausage sizzle runs from 10:30 am to 2:15 pm. How many minutes is that? Type the number of minutes.",
+      "latex": "\\text{A sausage sizzle runs from 10:30 am}\\\\ \\text{to 2:15 pm. How many minutes is that?}\\\\ \\text{Type the number of minutes.}",
+      "acceptedAnswers": [
+        "225",
+        "225min",
+        "225mins",
+        "225minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10:30 am to 2:30 pm is 4 hours (240 min). Take off 15 min: 225 minutes.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 4-hour flight leaves Perth (UTC+8) at 9:00 am. Brisbane is UTC+10 all year. What time does it land, Brisbane time?",
+      "latex": "\\text{A 4-hour flight leaves Perth (UTC+8) at}\\\\ \\text{9:00 am. Brisbane is UTC+10 all year.}\\\\ \\text{What time does it land, Brisbane time?}",
+      "options": [
+        "\\text{1:00 pm}",
+        "\\text{11:00 am}",
+        "\\text{3:00 am}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "9:00 am + 4 h = 1:00 pm Perth time. Brisbane is 2 h ahead, so 3:00 pm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, a flight lands in Sydney (UTC+10) at 5:30 pm after 4 h 30 min. What time did it leave Perth (UTC+8)?",
+      "latex": "\\text{In July, a flight lands in Sydney}\\\\ \\text{(UTC+10) at 5:30 pm after 4 h 30 min.}\\\\ \\text{What time did it leave Perth (UTC+8)?}",
+      "options": [
+        "\\text{1:00 pm}",
+        "\\text{11:00 am}",
+        "\\text{3:00 pm}",
+        "\\text{11:00 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "5:30 pm − 4 h 30 min = 1:00 pm Sydney time. Perth is 2 h behind: 11:00 am.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A footy game starts at 7:40 pm in Melbourne (UTC+10, July). What time is it in Perth (UTC+8)? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A footy game starts at 7:40 pm in Melbourne}\\\\ \\text{(UTC+10, July). What time is it in Perth (UTC+8)?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1740",
+        "17:40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7:40 pm is 19:40. Perth is 2 h behind: 19:40 − 2 h = 17:40.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth (UTC+8) and Sydney (UTC+10) offices open 9 am to 5 pm local time in July. In Perth time, when are both open?",
+      "latex": "\\text{Perth (UTC+8) and Sydney (UTC+10) offices}\\\\ \\text{open 9 am to 5 pm local time in July.}\\\\ \\text{In Perth time, when are both open?}",
+      "options": [
+        "\\text{11 am to 5 pm}",
+        "\\text{7 am to 3 pm}",
+        "\\text{9 am to 3 pm}",
+        "\\text{9 am to 5 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sydney's 9 am to 5 pm is 7 am to 3 pm in Perth. Perth opens at 9 am, so both are open 9 am to 3 pm.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An overnight train leaves at 21:50 and arrives at 06:15 the next day. How long is the trip?",
+      "latex": "\\text{An overnight train leaves at 21:50 and arrives at}\\\\ \\text{06:15 the next day. How long is the trip?}",
+      "options": [
+        "\\text{8 h 25 min}",
+        "\\text{15 h 35 min}",
+        "\\text{9 h 25 min}",
+        "\\text{8 h 35 min}"
+      ],
+      "correctIndex": 0,
+      "explanation": "21:50 to midnight is 2 h 10 min. Midnight to 06:15 is 6 h 15 min. Total 8 h 25 min.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, a flight leaves Perth (UTC+8) at 23:30 and takes 3 h 20 min. Melbourne is UTC+10. When does it land, Melbourne time? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, a flight leaves Perth (UTC+8) at 23:30}\\\\ \\text{and takes 3 h 20 min. Melbourne is UTC+10.}\\\\ \\text{When does it land, Melbourne time?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0450",
+        "04:50",
+        "4:50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "23:30 + 3 h 20 min = 02:50 Perth time. Add 2 h for Melbourne: 04:50.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, a show starts at 8:00 pm in Adelaide (UTC+9:30). What time is that in Perth (UTC+8)?",
+      "latex": "\\text{In July, a show starts at 8:00 pm in Adelaide}\\\\ \\text{(UTC+9:30). What time is that in Perth (UTC+8)?}",
+      "options": [
+        "\\text{9:30 pm}",
+        "\\text{6:10 pm}",
+        "\\text{6:30 pm}",
+        "\\text{7:30 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perth is 1 h 30 min behind: 8:00 pm − 1 h 30 min = 6:30 pm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "It is 13:15 in Brisbane (UTC+10). Darwin is UTC+9:30. Neither uses daylight saving. What time is it in Darwin?",
+      "latex": "\\text{It is 13:15 in Brisbane (UTC+10).}\\\\ \\text{Darwin is UTC+9:30. Neither uses daylight saving.}\\\\ \\text{What time is it in Darwin?}",
+      "options": [
+        "\\text{12:45}",
+        "\\text{13:45}",
+        "\\text{12:15}",
+        "\\text{11:15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Darwin is 30 minutes behind Brisbane: 13:15 − 30 min = 12:45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A ferry leaves Fremantle at 9:45 am. The return ferry gets back at 4:10 pm. How many minutes is that altogether? Type the number of minutes.",
+      "latex": "\\text{A ferry leaves Fremantle at 9:45 am.}\\\\ \\text{The return ferry gets back at 4:10 pm.}\\\\ \\text{How many minutes is that altogether?}\\\\ \\text{Type the number of minutes.}",
+      "acceptedAnswers": [
+        "385",
+        "385min",
+        "385mins",
+        "385minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9:45 am to 3:45 pm is 6 h (360 min), then 25 min more: 385 minutes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "When it is 10:00 am in Perth (UTC+8), it is 12 noon in another city. What is that city's time zone?",
+      "latex": "\\text{When it is 10:00 am in Perth (UTC+8),}\\\\ \\text{it is 12 noon in another city.}\\\\ \\text{What is that city's time zone?}",
+      "options": [
+        "\\text{UTC+6}",
+        "\\text{UTC+10}",
+        "\\text{UTC+12}",
+        "\\text{UTC+2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The city is 2 hours ahead of Perth, so its time zone is 8 + 2 = UTC+10.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball game in Sydney ends at 9:15 pm in December (daylight saving, UTC+11). What time is that in Perth (UTC+8)?",
+      "latex": "\\text{A netball game in Sydney ends at 9:15 pm}\\\\ \\text{in December (daylight saving, UTC+11).}\\\\ \\text{What time is that in Perth (UTC+8)?}",
+      "options": [
+        "\\text{7:15 pm}",
+        "\\text{12:15 am}",
+        "\\text{6:15 am}",
+        "\\text{6:15 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sydney is 3 hours ahead in summer: 9:15 pm − 3 h = 6:15 pm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 07:45 and takes 3 h 50 min. Darwin is UTC+9:30 all year. When does it land, Darwin time? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 07:45 and}\\\\ \\text{takes 3 h 50 min. Darwin is UTC+9:30 all year.}\\\\ \\text{When does it land, Darwin time?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1305",
+        "13:05"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "07:45 + 3 h 50 min = 11:35 Perth time. Add 1 h 30 min: 13:05 Darwin time.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, a flight leaves Sydney (UTC+10) at 7:00 am and takes 4 h 10 min. What time does it land in Perth (UTC+8)?",
+      "latex": "\\text{In July, a flight leaves Sydney (UTC+10)}\\\\ \\text{at 7:00 am and takes 4 h 10 min.}\\\\ \\text{What time does it land in Perth (UTC+8)?}",
+      "options": [
+        "\\text{9:10 am}",
+        "\\text{11:10 am}",
+        "\\text{1:10 pm}",
+        "\\text{9:10 pm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "7:00 am + 4 h 10 min = 11:10 am Sydney time. Perth is 2 h behind: 9:10 am.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 1:00 pm and lands in Melbourne (UTC+10, July) at 7:30 pm Melbourne time. How long is it?",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 1:00 pm and lands}\\\\ \\text{in Melbourne (UTC+10, July) at 7:30 pm Melbourne}\\\\ \\text{time. How long is it?}",
+      "options": [
+        "\\text{6 h 30 min}",
+        "\\text{8 h 30 min}",
+        "\\text{3 h 30 min}",
+        "\\text{4 h 30 min}"
+      ],
+      "correctIndex": 3,
+      "explanation": "7:30 pm in Melbourne is 5:30 pm in Perth. 1:00 pm to 5:30 pm is 4 h 30 min.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, it is 10:20 pm in Perth (UTC+8). Hobart is UTC+10. What time is it in Hobart? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, it is 10:20 pm in Perth (UTC+8).}\\\\ \\text{Hobart is UTC+10. What time is it in Hobart?}\\\\ \\text{Type 24-hour time,}\\\\ \\text{e.g. 0945.}",
+      "acceptedAnswers": [
+        "0020",
+        "00:20",
+        "0:20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10:20 pm is 22:20. Add 2 h: 22:20 + 2 h goes past midnight to 00:20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, a game in Adelaide (UTC+9:30) starts at 4:40 pm and lasts 2 h 45 min. When does it end in Perth (UTC+8)?",
+      "latex": "\\text{In July, a game in Adelaide (UTC+9:30)}\\\\ \\text{starts at 4:40 pm and lasts 2 h 45 min.}\\\\ \\text{When does it end in Perth (UTC+8)?}",
+      "options": [
+        "\\text{7:25 pm}",
+        "\\text{5:55 pm}",
+        "\\text{8:55 pm}",
+        "\\text{6:25 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "It ends at 7:25 pm Adelaide time. Perth is 1 h 30 min behind: 5:55 pm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "It is 4:35 pm in Brisbane (UTC+10). Neither Brisbane nor Perth (UTC+8) uses daylight saving. Perth time (24-hour)?",
+      "latex": "\\text{It is 4:35 pm in Brisbane (UTC+10).}\\\\ \\text{Neither Brisbane nor Perth (UTC+8) uses daylight}\\\\ \\text{saving. Perth time (24-hour)?}",
+      "options": [
+        "\\text{16:35}",
+        "\\text{18:35}",
+        "\\text{14:35}",
+        "\\text{02:35}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4:35 pm is 16:35. Perth is 2 h behind: 16:35 − 2 h = 14:35.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A movie marathon starts at 20:15 and ends at 01:40 the next day. How many minutes is that? Type the number of minutes.",
+      "latex": "\\text{A movie marathon starts at 20:15 and ends at}\\\\ \\text{01:40 the next day. How many minutes is that?}\\\\ \\text{Type the number of minutes.}",
+      "acceptedAnswers": [
+        "325",
+        "325min",
+        "325mins",
+        "325minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20:15 to midnight is 225 min. Midnight to 01:40 is 100 min. 225 + 100 = 325.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these states uses daylight saving?",
+      "latex": "\\text{Which of these states uses daylight saving?}",
+      "options": [
+        "\\text{Tasmania}",
+        "\\text{Queensland}",
+        "\\text{Western Australia}",
+        "\\text{Northern Territory}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tasmania uses daylight saving. WA, the NT and Queensland do not.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Adelaide uses daylight saving (UTC+10:30). Perth is UTC+8. How far ahead of Perth is Adelaide?",
+      "latex": "\\text{In January, Adelaide uses daylight}\\\\ \\text{saving (UTC+10:30). Perth is UTC+8.}\\\\ \\text{How far ahead of Perth is Adelaide?}",
+      "options": [
+        "\\text{1 h 30 min}",
+        "\\text{3 hours}",
+        "\\text{2 h 30 min}",
+        "\\text{3 h 30 min}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 h 30 min − 8 h = 2 h 30 min ahead during daylight saving.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Write 12:05 am (just after midnight) in 24-hour time. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Write 12:05 am (just after midnight) in 24-hour}\\\\ \\text{time. Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0005",
+        "00:05",
+        "0:05"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The midnight hour is 00 in 24-hour time, so 12:05 am is 0005.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tmz7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In December, Sydney uses daylight saving (UTC+11). Brisbane is UTC+10. When it is 8:00 am in Brisbane, Sydney time is:",
+      "latex": "\\text{In December, Sydney uses daylight}\\\\ \\text{saving (UTC+11). Brisbane is UTC+10.}\\\\ \\text{When it is 8:00 am in Brisbane, Sydney time is:}",
+      "options": [
+        "\\text{8:00 am}",
+        "\\text{9:00 am}",
+        "\\text{7:00 am}",
+        "\\text{9:00 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sydney is 1 hour ahead of Brisbane in summer: 8:00 am + 1 h = 9:00 am.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Daylight saving runs from early October to early April. In which month is Melbourne NOT on daylight saving?",
+      "latex": "\\text{Daylight saving runs from}\\\\ \\text{early October to early April.}\\\\ \\text{In which month is Melbourne NOT on}\\\\ \\text{daylight saving?}",
+      "options": [
+        "\\text{January}",
+        "\\text{December}",
+        "\\text{February}",
+        "\\text{July}"
+      ],
+      "correctIndex": 3,
+      "explanation": "July is in winter, between April and October, so there is no daylight saving.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In February, Melbourne uses daylight saving (UTC+11). Perth is UTC+8. It is 2:15 pm in Perth. What time is it in Melbourne? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In February, Melbourne uses daylight saving}\\\\ \\text{(UTC+11). Perth is UTC+8. It is 2:15 pm in Perth.}\\\\ \\text{What time is it in Melbourne?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1715",
+        "17:15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Melbourne is 3 h ahead in summer: 2:15 pm + 3 h = 5:15 pm, which is 1715.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In March, Sydney uses daylight saving (UTC+11) and Brisbane is UTC+10. When it is 6:00 pm in Sydney, Brisbane time is:",
+      "latex": "\\text{In March, Sydney uses daylight saving}\\\\ \\text{(UTC+11) and Brisbane is UTC+10.}\\\\ \\text{When it is 6:00 pm in Sydney, Brisbane time is:}",
+      "options": [
+        "\\text{7:00 pm}",
+        "\\text{6:00 pm}",
+        "\\text{5:00 am}",
+        "\\text{5:00 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Brisbane is 1 hour behind Sydney in summer: 6:00 pm − 1 h = 5:00 pm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In November, Darwin is UTC+9:30 and Adelaide is UTC+10:30. It is 10:00 am in Darwin. Adelaide time?",
+      "latex": "\\text{In November, Darwin is UTC+9:30 and Adelaide}\\\\ \\text{is UTC+10:30. It is 10:00 am in Darwin.}\\\\ \\text{Adelaide time?}",
+      "options": [
+        "\\text{10:00 am}",
+        "\\text{11:00 am}",
+        "\\text{9:00 am}",
+        "\\text{11:30 am}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adelaide is 1 hour ahead of Darwin in summer: 11:00 am.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, Hobart is UTC+11 and Perth is UTC+8. It is 07:30 in Hobart. What time is it in Perth? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In January, Hobart is UTC+11 and Perth is UTC+8.}\\\\ \\text{It is 07:30 in Hobart. What time is it in Perth?}\\\\ \\text{Type 24-hour time,}\\\\ \\text{e.g. 0945.}",
+      "acceptedAnswers": [
+        "0430",
+        "04:30",
+        "4:30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 3 h behind in summer: 07:30 − 3 h = 04:30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Daylight saving runs from early October to early April. In which month do Sydney and Brisbane clocks show the same time?",
+      "latex": "\\text{Daylight saving runs from}\\\\ \\text{early October to early April.}\\\\ \\text{In which month do Sydney and Brisbane clocks show}\\\\ \\text{the same time?}",
+      "options": [
+        "\\text{January}",
+        "\\text{December}",
+        "\\text{July}",
+        "\\text{March}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both are UTC+10 when Sydney is not on daylight saving, which is in winter, like July.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What time is it 9 h 30 min after 6:45 pm?",
+      "latex": "\\text{What time is it 9 h 30 min after}\\\\ \\text{6:45 pm?}",
+      "options": [
+        "\\text{4:15 am}",
+        "\\text{4:15 pm}",
+        "\\text{3:15 am}",
+        "\\text{5:15 am}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6:45 pm + 9 h = 3:45 am, + 30 min = 4:15 am the next day.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In December, Adelaide is UTC+10:30 and Perth is UTC+8. It is 13:00 in Adelaide. What time is it in Perth? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In December, Adelaide is UTC+10:30 and}\\\\ \\text{Perth is UTC+8. It is 13:00 in Adelaide.}\\\\ \\text{What time is it in Perth?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1030",
+        "10:30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 2 h 30 min behind: 13:00 − 2 h 30 min = 10:30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8. Sydney is UTC+10, or UTC+11 with daylight saving. In which month is Perth 3 hours behind Sydney?",
+      "latex": "\\text{Perth is UTC+8.}\\\\ \\text{Sydney is UTC+10, or UTC+11 with daylight saving.}\\\\ \\text{In which month is Perth 3 hours behind Sydney?}",
+      "options": [
+        "\\text{July}",
+        "\\text{January}",
+        "\\text{June}",
+        "\\text{August}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perth is 3 h behind only when Sydney is on daylight saving (UTC+11), as in January.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "When daylight saving starts, Sydney clocks go forward 1 hour at 2:00 am. What time do they show straight after?",
+      "latex": "\\text{When daylight saving starts, Sydney}\\\\ \\text{clocks go forward 1 hour at 2:00 am.}\\\\ \\text{What time do they show straight after?}",
+      "options": [
+        "\\text{1:00 am}",
+        "\\text{2:00 am}",
+        "\\text{3:00 am}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Forward means later: 2:00 am becomes 3:00 am. That night has one hour fewer.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In November, Canberra is UTC+11 and Perth is UTC+8. A meeting starts at 09:15 Canberra time. What time is it in Perth? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In November, Canberra is UTC+11 and Perth is}\\\\ \\text{UTC+8. A meeting starts at 09:15 Canberra time.}\\\\ \\text{What time is it in Perth?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0615",
+        "06:15",
+        "6:15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 3 h behind in summer: 09:15 − 3 h = 06:15.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tmz7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Hobart is UTC+11 and Brisbane is UTC+10. How far ahead of Brisbane is Hobart?",
+      "latex": "\\text{In January, Hobart is UTC+11 and Brisbane is}\\\\ \\text{UTC+10. How far ahead of Brisbane is Hobart?}",
+      "options": [
+        "\\text{1 hour}",
+        "\\text{0 hours}",
+        "\\text{2 hours}",
+        "\\text{3 hours}"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 − 10 = 1, so Hobart is 1 hour ahead of Brisbane in summer.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "When daylight saving ends, Melbourne clocks go back 1 hour at 3:00 am. What time do they show straight after?",
+      "latex": "\\text{When daylight saving ends, Melbourne}\\\\ \\text{clocks go back 1 hour at 3:00 am.}\\\\ \\text{What time do they show straight after?}",
+      "options": [
+        "\\text{4:00 am}",
+        "\\text{3:00 am}",
+        "\\text{2:00 pm}",
+        "\\text{2:00 am}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Back means earlier: 3:00 am becomes 2:00 am, so that night has an extra hour.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "tmz7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, it is 11:50 pm in Perth (UTC+8). Sydney is UTC+11. What time is it in Sydney? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In January, it is 11:50 pm in Perth (UTC+8).}\\\\ \\text{Sydney is UTC+11. What time is it in Sydney?}\\\\ \\text{Type 24-hour time,}\\\\ \\text{e.g. 0945.}",
+      "acceptedAnswers": [
+        "0250",
+        "02:50",
+        "2:50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11:50 pm is 23:50. Add 3 h: past midnight to 02:50 the next day.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Adelaide is UTC+10:30 and Brisbane is UTC+10. It is 3:00 pm in Adelaide. What time is it in Brisbane?",
+      "latex": "\\text{In January, Adelaide is UTC+10:30 and}\\\\ \\text{Brisbane is UTC+10. It is 3:00 pm in Adelaide.}\\\\ \\text{What time is it in Brisbane?}",
+      "options": [
+        "\\text{3:30 pm}",
+        "\\text{2:00 pm}",
+        "\\text{2:30 pm}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "In summer Brisbane is 30 min behind Adelaide: 3:00 pm − 30 min = 2:30 pm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A February flight leaves Perth (UTC+8) at 10:00 am and takes 4 h 15 min. What is the landing time in Sydney (UTC+11)?",
+      "latex": "\\text{A February flight leaves Perth (UTC+8)}\\\\ \\text{at 10:00 am and takes 4 h 15 min.}\\\\ \\text{What is the landing time in Sydney (UTC+11)?}",
+      "options": [
+        "\\text{4:15 pm}",
+        "\\text{2:15 pm}",
+        "\\text{11:15 am}",
+        "\\text{5:15 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10:00 am + 4 h 15 min = 2:15 pm Perth time. Add 3 h: 5:15 pm.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, Melbourne is UTC+10 and Darwin is UTC+9:30. It is 00:10 in Melbourne. What time is it in Darwin? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, Melbourne is UTC+10 and Darwin}\\\\ \\text{is UTC+9:30. It is 00:10 in Melbourne.}\\\\ \\text{What time is it in Darwin? Type 24-hour}\\\\ \\text{time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2340",
+        "23:40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Darwin is 30 min behind: 00:10 − 30 min goes back past midnight to 23:40.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Perth (UTC+8) and Melbourne (UTC+11) offices open 9 am to 5 pm local time. In Perth time, when are both open?",
+      "latex": "\\text{In January, Perth (UTC+8) and Melbourne}\\\\ \\text{(UTC+11) offices open 9 am to 5 pm local time.}\\\\ \\text{In Perth time, when are both open?}",
+      "options": [
+        "\\text{9 am to 3 pm}",
+        "\\text{9 am to 2 pm}",
+        "\\text{12 pm to 5 pm}",
+        "\\text{6 am to 2 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Melbourne's 9 am to 5 pm is 6 am to 2 pm in Perth. Both are open 9 am to 2 pm.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In December, a flight leaves Sydney (UTC+11) at 8:00 pm and lands in Perth (UTC+8) at 10:30 pm. How long is it?",
+      "latex": "\\text{In December, a flight leaves Sydney (UTC+11) at}\\\\ \\text{8:00 pm and lands in Perth (UTC+8) at 10:30 pm.}\\\\ \\text{How long is it?}",
+      "options": [
+        "\\text{5 h 30 min}",
+        "\\text{2 h 30 min}",
+        "\\text{4 h 30 min}",
+        "\\text{8 h 30 min}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10:30 pm in Perth is 1:30 am in Sydney. 8:00 pm to 1:30 am is 5 h 30 min.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, Brisbane is UTC+10 and Adelaide is UTC+10:30. It is 13:20 in Brisbane. What time is it in Adelaide? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In January, Brisbane is UTC+10 and Adelaide}\\\\ \\text{is UTC+10:30. It is 13:20 in Brisbane.}\\\\ \\text{What time is it in Adelaide?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1350",
+        "13:50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In summer Adelaide is 30 min AHEAD of Brisbane: 13:20 + 30 min = 13:50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Sydney is UTC+11 and Darwin is UTC+9:30. How far behind Sydney is Darwin?",
+      "latex": "\\text{In January, Sydney is UTC+11 and Darwin is}\\\\ \\text{UTC+9:30. How far behind Sydney is Darwin?}",
+      "options": [
+        "\\text{1 h 30 min}",
+        "\\text{30 min}",
+        "\\text{2 h 30 min}",
+        "\\text{1 hour}"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 h − 9 h 30 min = 1 h 30 min, so Darwin is 1 h 30 min behind.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, a call starts at 9:50 pm in Perth (UTC+8) and ends at 1:20 am in Hobart (UTC+11). How long is the call?",
+      "latex": "\\text{In January, a call starts at 9:50 pm in Perth}\\\\ \\text{(UTC+8) and ends at 1:20 am in Hobart (UTC+11).}\\\\ \\text{How long is the call?}",
+      "options": [
+        "\\text{3 h 30 min}",
+        "\\text{30 min}",
+        "\\text{1 h 30 min}",
+        "\\text{2 h 30 min}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1:20 am in Hobart is 10:20 pm in Perth. 9:50 pm to 10:20 pm is 30 min.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In December, it is 4:45 pm in Perth (UTC+8). Adelaide is UTC+10:30. What time is it in Adelaide? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In December, it is 4:45 pm in Perth}\\\\ \\text{(UTC+8). Adelaide is UTC+10:30.}\\\\ \\text{What time is it in Adelaide? Type 24-hour}\\\\ \\text{time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1915",
+        "19:15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 2 h 30 min: 4:45 pm + 2 h 30 min = 7:15 pm, which is 1915.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Adelaide is UTC+10:30 and Hobart is UTC+11. It is 11:45 pm in Adelaide. What time is it in Hobart?",
+      "latex": "\\text{In January, Adelaide is UTC+10:30 and Hobart}\\\\ \\text{is UTC+11. It is 11:45 pm in Adelaide.}\\\\ \\text{What time is it in Hobart?}",
+      "options": [
+        "\\text{11:15 pm}",
+        "\\text{12:15 pm}",
+        "\\text{12:45 am}",
+        "\\text{12:15 am}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hobart is 30 min ahead: 11:45 pm + 30 min = 12:15 am the next day.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Perth student (UTC+8) joins a 7:00 pm Sydney class in November (Sydney UTC+11). What time is it in Perth?",
+      "latex": "\\text{A Perth student (UTC+8) joins a 7:00 pm}\\\\ \\text{Sydney class in November (Sydney UTC+11).}\\\\ \\text{What time is it in Perth?}",
+      "options": [
+        "\\text{5:00 pm}",
+        "\\text{10:00 pm}",
+        "\\text{4:00 pm}",
+        "\\text{4:00 am}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perth is 3 h behind in summer: 7:00 pm − 3 h = 4:00 pm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Melbourne (UTC+11) at 6:15 am and takes 4 h 5 min. When does it land in Perth (UTC+8), Perth time? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Melbourne (UTC+11)}\\\\ \\text{at 6:15 am and takes 4 h 5 min.}\\\\ \\text{When does it land in Perth (UTC+8), Perth time?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0720",
+        "07:20",
+        "7:20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6:15 am + 4 h 5 min = 10:20 am Melbourne time. Perth is 3 h behind: 07:20.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In late April (no daylight saving), Sydney is UTC+10 and Perth UTC+8. When it is 1:00 pm in Perth, Sydney time is:",
+      "latex": "\\text{In late April (no daylight saving),}\\\\ \\text{Sydney is UTC+10 and Perth UTC+8.}\\\\ \\text{When it is 1:00 pm in Perth, Sydney time is:}",
+      "options": [
+        "\\text{4:00 pm}",
+        "\\text{11:00 am}",
+        "\\text{3:00 am}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "After early April there is no daylight saving, so add 2 h: 3:00 pm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Darwin is UTC+9:30 all year. Adelaide is UTC+9:30, or UTC+10:30 from October to April. In which month do they match?",
+      "latex": "\\text{Darwin is UTC+9:30 all year.}\\\\ \\text{Adelaide is UTC+9:30, or UTC+10:30 from October to}\\\\ \\text{April. In which month do they match?}",
+      "options": [
+        "\\text{January}",
+        "\\text{December}",
+        "\\text{July}",
+        "\\text{November}"
+      ],
+      "correctIndex": 2,
+      "explanation": "They match only when Adelaide is off daylight saving, in winter months like July.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tmz7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, a game stream starts at 20:00 Sydney time (UTC+11) and runs 2 h 40 min. When does it end in Perth (UTC+8)? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In January, a game stream starts at}\\\\ \\text{20:00 Sydney time (UTC+11) and runs 2 h}\\\\ \\text{40 min. When does it end in Perth (UTC+8)?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1940",
+        "19:40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It ends at 22:40 Sydney time. Perth is 3 h behind: 19:40.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In December: Darwin UTC+9:30, Brisbane UTC+10, Adelaide UTC+10:30, Perth UTC+8. When Perth is 6 am, where is it 8:30 am?",
+      "latex": "\\text{In December: Darwin UTC+9:30, Brisbane}\\\\ \\text{UTC+10, Adelaide UTC+10:30, Perth UTC+8.}\\\\ \\text{When Perth is 6 am, where is it 8:30 am?}",
+      "options": [
+        "\\text{Adelaide}",
+        "\\text{Darwin}",
+        "\\text{Brisbane}",
+        "\\text{Perth}"
+      ],
+      "correctIndex": 0,
+      "explanation": "8:30 am is 2 h 30 min ahead of Perth, which is UTC+10:30: Adelaide on daylight saving.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, it is 1:00 am Saturday in Sydney (UTC+11). What day and time is it in Perth (UTC+8)?",
+      "latex": "\\text{In January, it is 1:00 am}\\\\ \\text{Saturday in Sydney (UTC+11).}\\\\ \\text{What day and time is it in Perth (UTC+8)?}",
+      "options": [
+        "\\text{Saturday 10:00 pm}",
+        "\\text{Friday 10:00 pm}",
+        "\\text{Friday 11:00 pm}",
+        "\\text{Saturday 4:00 am}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Go back 3 hours from 1:00 am Saturday: that passes midnight, so it is 10:00 pm Friday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In February, Melbourne is UTC+11 and Adelaide is UTC+10:30. It is 00:20 in Melbourne. What time is it in Adelaide? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In February, Melbourne is UTC+11 and Adelaide}\\\\ \\text{is UTC+10:30. It is 00:20 in Melbourne.}\\\\ \\text{What time is it in Adelaide?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2350",
+        "23:50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Adelaide is 30 min behind: 00:20 − 30 min goes back past midnight to 23:50.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "tmz7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, Perth (UTC+8), Adelaide (UTC+10:30) and Sydney (UTC+11) staff work 9 am to 5 pm local. In Perth time, when can all three meet?",
+      "latex": "\\text{In January, Perth (UTC+8), Adelaide (UTC+10:30)}\\\\ \\text{and Sydney (UTC+11) staff work 9 am to 5 pm local.}\\\\ \\text{In Perth time, when can all three meet?}",
+      "options": [
+        "\\text{9 am to 2:30 pm}",
+        "\\text{9 am to 2 pm}",
+        "\\text{9 am to 3 pm}",
+        "\\text{12 pm to 5 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "In Perth time Sydney works 6 am to 2 pm and Adelaide 6:30 am to 2:30 pm. All overlap 9 am to 2 pm.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In December, a Melbourne (UTC+11) flight lands in Perth (UTC+8) at 11:40 am after 5 h 10 min. Melbourne time at take-off?",
+      "latex": "\\text{In December, a Melbourne (UTC+11) flight lands}\\\\ \\text{in Perth (UTC+8) at 11:40 am after 5 h 10 min.}\\\\ \\text{Melbourne time at take-off?}",
+      "options": [
+        "\\text{9:30 am}",
+        "\\text{6:30 am}",
+        "\\text{8:30 am}",
+        "\\text{3:30 am}"
+      ],
+      "correctIndex": 0,
+      "explanation": "11:40 am − 5 h 10 min = 6:30 am Perth time. Melbourne is 3 h ahead: 9:30 am.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In July, a flight leaves Sydney (UTC+10) at 22:40 and takes 4 h 50 min. When does it land in Perth (UTC+8), Perth time? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In July, a flight leaves Sydney}\\\\ \\text{(UTC+10) at 22:40 and takes 4 h 50 min.}\\\\ \\text{When does it land in Perth (UTC+8), Perth time?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0130",
+        "01:30",
+        "1:30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "22:40 + 4 h 50 min = 03:30 Sydney time. Perth is 2 h behind: 01:30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth (UTC+8) and Brisbane (UTC+10, no daylight saving) classes run 8:30 am to 3:00 pm local. Latest Perth start for a 1-hour call?",
+      "latex": "\\text{Perth (UTC+8) and Brisbane (UTC+10, no daylight}\\\\ \\text{saving) classes run 8:30 am to 3:00 pm local.}\\\\ \\text{Latest Perth start for a 1-hour call?}",
+      "options": [
+        "\\text{1:00 pm}",
+        "\\text{2:00 pm}",
+        "\\text{12 noon}",
+        "\\text{3:00 pm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brisbane's 3:00 pm is 1:00 pm in Perth, so the call must end by 1:00 pm. Start by 12 noon.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, friends in Perth (UTC+8) and Hobart (UTC+11) start a 2 h 15 min movie at 8:00 pm Hobart time. Perth end time?",
+      "latex": "\\text{In January, friends in Perth (UTC+8) and Hobart}\\\\ \\text{(UTC+11) start a 2 h 15 min movie at 8:00 pm}\\\\ \\text{Hobart time. Perth end time?}",
+      "options": [
+        "\\text{8:15 pm}",
+        "\\text{10:15 pm}",
+        "\\text{1:15 am}",
+        "\\text{7:15 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "It ends at 10:15 pm Hobart time. Perth is 3 h behind: 7:15 pm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A February flight leaves Perth (UTC+8) at 13:25 and lands in Brisbane (UTC+10, no daylight saving) at 19:35 local time. Type the flight length in minutes.",
+      "latex": "\\text{A February flight leaves Perth (UTC+8)}\\\\ \\text{at 13:25 and lands in Brisbane (UTC+10,}\\\\ \\text{no daylight saving) at 19:35 local time.}\\\\ \\text{Type the flight length in minutes.}",
+      "acceptedAnswers": [
+        "250",
+        "250min",
+        "250mins",
+        "250minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "19:35 in Brisbane is 17:35 in Perth. 13:25 to 17:35 is 4 h 10 min = 250 minutes.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Without daylight saving, Darwin and Adelaide are UTC+9:30; Brisbane and Sydney UTC+10. Which is true in January?",
+      "latex": "\\text{Without daylight saving, Darwin and Adelaide}\\\\ \\text{are UTC+9:30; Brisbane and Sydney UTC+10.}\\\\ \\text{Which is true in January?}",
+      "options": [
+        "\\text{Brisbane and Sydney match}",
+        "\\text{Darwin and Adelaide match}",
+        "\\text{Brisbane is behind Sydney}",
+        "\\text{Darwin is ahead of Brisbane}"
+      ],
+      "correctIndex": 2,
+      "explanation": "In January Sydney is on daylight saving (UTC+11) but Brisbane is not (UTC+10).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In November, a Sydney (UTC+11) client is free 3 pm to 9 pm local time. A Perth (UTC+8) worker is free 9 am to 5 pm. For how long are both free?",
+      "latex": "\\text{In November, a Sydney (UTC+11) client}\\\\ \\text{is free 3 pm to 9 pm local time.}\\\\ \\text{A Perth (UTC+8) worker is free 9 am to 5 pm.}\\\\ \\text{For how long are both free?}",
+      "options": [
+        "\\text{4 hours}",
+        "\\text{2 hours}",
+        "\\text{6 hours}",
+        "\\text{5 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 pm to 9 pm Sydney time is 12 pm to 6 pm in Perth. The overlap is 12 pm to 5 pm: 5 hours.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, a live stream starts at 21:50 Melbourne time (UTC+11) and runs 1 h 55 min. When does it end in Perth (UTC+8)? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{In January, a live stream starts at 21:50}\\\\ \\text{Melbourne time (UTC+11) and runs 1 h}\\\\ \\text{55 min. When does it end in Perth (UTC+8)?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2045",
+        "20:45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "It ends at 23:45 Melbourne time. Perth is 3 h behind: 20:45.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Clocks in Sydney jump from 2:00 am to 3:00 am when daylight saving starts. A party runs 10 pm to 4 am by the clock. How long does it really last?",
+      "latex": "\\text{Clocks in Sydney jump from 2:00 am to}\\\\ \\text{3:00 am when daylight saving starts.}\\\\ \\text{A party runs 10 pm to 4 am by the clock.}\\\\ \\text{How long does it really last?}",
+      "options": [
+        "\\text{5 hours}",
+        "\\text{6 hours}",
+        "\\text{7 hours}",
+        "\\text{4 hours}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 pm to 2 am is 4 h. The clock jumps to 3 am, then 3 am to 4 am is 1 h. Total 5 hours.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, 6:00 am in Perth is 7:30 am in Adelaide. Adelaide adds 1 h in summer, Perth does not. In January, 6:00 am in Perth is what time in Adelaide?",
+      "latex": "\\text{In July, 6:00 am in Perth is 7:30 am in Adelaide.}\\\\ \\text{Adelaide adds 1 h in summer, Perth does not.}\\\\ \\text{In January, 6:00 am in Perth is what}\\\\ \\text{time in Adelaide?}",
+      "options": [
+        "\\text{7:30 am}",
+        "\\text{8:30 am}",
+        "\\text{6:30 am}",
+        "\\text{9:30 am}"
+      ],
+      "correctIndex": 1,
+      "explanation": "In summer Adelaide is 1 h further ahead: 2 h 30 min, so 8:30 am.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "tmz7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, 3:00 pm in Perth (UTC+8) is 6:00 pm in Canberra. What is Canberra's UTC offset? Type the number, e.g. 9.5.",
+      "latex": "\\text{In January, 3:00 pm in Perth (UTC+8) is 6:00}\\\\ \\text{pm in Canberra. What is Canberra's UTC offset?}\\\\ \\text{Type the number, e.g. 9.5.}",
+      "acceptedAnswers": [
+        "11",
+        "+11",
+        "utc+11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Canberra is 3 hours ahead of Perth, so its offset is 8 + 3 = UTC+11.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In January, a match starts at 7:30 pm in Adelaide (UTC+10:30). Brisbane is UTC+10. What time is it in Brisbane?",
+      "latex": "\\text{In January, a match starts at 7:30 pm in}\\\\ \\text{Adelaide (UTC+10:30). Brisbane is UTC+10.}\\\\ \\text{What time is it in Brisbane?}",
+      "options": [
+        "\\text{7:00 pm}",
+        "\\text{8:00 pm}",
+        "\\text{7:30 pm}",
+        "\\text{6:30 pm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In summer Brisbane is 30 min behind Adelaide: 7:30 pm − 30 min = 7:00 pm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tmz7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In July, teams in Perth (UTC+8) and Adelaide (UTC+9:30) work 8:30 am to 4:30 pm local. Perth times both work?",
+      "latex": "\\text{In July, teams in Perth (UTC+8) and Adelaide}\\\\ \\text{(UTC+9:30) work 8:30 am to 4:30 pm local.}\\\\ \\text{Perth times both work?}",
+      "options": [
+        "\\text{10 am to 4:30 pm}",
+        "\\text{8:30 am to 3 pm}",
+        "\\text{8:30 am to 2 pm}",
+        "\\text{7 am to 3 pm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adelaide's day is 7 am to 3 pm in Perth time. Both work 8:30 am to 3 pm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tmz7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Leah leaves Perth (UTC+8) at 07:30. Flight 1: 2 h 50 min. Wait: 1 h 15 min. Flight 2: 2 h 10 min to Hobart (UTC+11). Hobart landing time? 24-hour, e.g. 0945.",
+      "latex": "\\text{Leah leaves Perth (UTC+8) at 07:30.}\\\\ \\text{Flight 1: 2 h 50 min. Wait: 1 h 15 min.}\\\\ \\text{Flight 2: 2 h 10 min to Hobart (UTC+11).}\\\\ \\text{Hobart landing time? 24-hour, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1645",
+        "16:45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total 6 h 15 min: 07:30 + 6 h 15 min = 13:45 Perth time. Hobart is 3 h ahead: 16:45.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "December: a Perth (UTC+8) office opens 8 am to 4 pm; a Hobart (UTC+11) office 9 am to 5 pm local. Hours both open?",
+      "latex": "\\text{December: a Perth (UTC+8) office opens 8 am to 4}\\\\ \\text{pm; a Hobart (UTC+11) office 9 am to 5 pm local.}\\\\ \\text{Hours both open?}",
+      "options": [
+        "\\text{7 hours}",
+        "\\text{4 hours}",
+        "\\text{8 hours}",
+        "\\text{6 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hobart's 9 am to 5 pm is 6 am to 2 pm in Perth. Both are open 8 am to 2 pm: 6 hours.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "tmz7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which city is 2 h 30 min ahead of Perth in January, but 1 h 30 min ahead in July?",
+      "latex": "\\text{Which city is 2 h 30 min ahead of Perth in}\\\\ \\text{January, but 1 h 30 min ahead in July?}",
+      "options": [
+        "\\text{Darwin}",
+        "\\text{Sydney}",
+        "\\text{Adelaide}",
+        "\\text{Brisbane}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adelaide is UTC+9:30 in July and UTC+10:30 with daylight saving. Perth stays UTC+8.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "tmz7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In January, Perth (UTC+8) and Melbourne (UTC+11) schools run 8:45 am to 3:15 pm local time. For how many minutes a day are both in class? Type the number.",
+      "latex": "\\text{In January, Perth (UTC+8) and Melbourne (UTC+11)}\\\\ \\text{schools run 8:45 am to 3:15 pm local time.}\\\\ \\text{For how many minutes a day are both in class?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "210",
+        "210min",
+        "210mins",
+        "210minutes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Melbourne's day is 5:45 am to 12:15 pm in Perth. Both run 8:45 am to 12:15 pm: 210 minutes.",
+      "estimatedSeconds": 90
+    }
+  ]
+}

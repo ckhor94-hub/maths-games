@@ -1,0 +1,1909 @@
+{
+  "slug": "transformations-year7",
+  "title": "Transformations on the Cartesian Plane",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "trf7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which quadrant is the point (−4, 3) in?",
+      "latex": "\\text{Which quadrant is the point } (-4, 3)\\text{ in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 1,
+      "explanation": "x is negative and y is positive, so (−4, 3) is in the second quadrant (top left).",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "trf7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the x-coordinate of the point (−5, 2)? Type the number only.",
+      "latex": "\\text{What is the } x\\text{ -coordinate of the point } (-5, 2)\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The x-coordinate comes first in the pair, so it is −5.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "trf7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Start at the origin. Move 3 units right and 4 units down. Which point is this?",
+      "latex": "\\text{Start at the origin.}\\\\ \\text{Move } 3\\text{ units right and } 4\\text{ units down.}\\\\ \\text{Which point is this?}",
+      "options": [
+        "(-4, 3)",
+        "(-3, 4)",
+        "(3, 4)",
+        "(3, -4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Right 3 makes x = 3 and down 4 makes y = −4, so the point is (3, −4).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point lies on the y-axis?",
+      "latex": "\\text{Which point lies on the } y\\text{ -axis?}",
+      "options": [
+        "(0, 5)",
+        "(5, 0)",
+        "(5, 5)",
+        "(-5, 5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Points on the y-axis have x-coordinate 0, so (0, 5) is on the y-axis.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "trf7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Which quadrant contains (−2, −7)? Type the quadrant number: 1, 2, 3 or 4.",
+      "latex": "\\text{Which quadrant contains } (-2, -7)\\text{?}\\\\ \\text{Type the quadrant number: 1, 2, 3 or 4.}",
+      "acceptedAnswers": [
+        "3",
+        "third",
+        "3rd",
+        "quadrant3",
+        "q3",
+        "iii"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both coordinates are negative, so (−2, −7) is in the third quadrant (bottom left).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Point A is on the x-axis, 6 units left of the origin. What are its coordinates?",
+      "latex": "\\text{Point } A\\text{ is on the } x\\text{-axis, } 6\\text{ units left of the}\\\\ \\text{origin. What are its coordinates?}",
+      "options": [
+        "(0, -6)",
+        "(6, 0)",
+        "(-6, 0)",
+        "(-6, -6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Left 6 gives x = −6. It is on the x-axis, so y = 0. A is (−6, 0).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(3, 5) is reflected in the x-axis. What is the image P′?",
+      "latex": "P(3, 5)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image } P'\\text{?}",
+      "options": [
+        "(-3, 5)",
+        "(-3, -5)",
+        "(3, -5)",
+        "(5, 3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting in the x-axis keeps x and changes the sign of y: (3, 5) becomes (3, −5).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Q(−4, 1) is reflected in the y-axis. What is the x-coordinate of Q′? Type the number only.",
+      "latex": "Q(-4, 1)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the } x\\text{ -coordinate of } Q'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflecting in the y-axis changes the sign of x: −4 becomes 4. Q′ is (4, 1).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (2, 1) is translated 4 units right. What is the image?",
+      "latex": "\\text{The point } (2, 1)\\text{ is translated } 4\\text{ units right.}\\\\ \\text{What is the image?}",
+      "options": [
+        "(6, 1)",
+        "(2, 5)",
+        "(-2, 1)",
+        "(6, 5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moving right adds to x: 2 + 4 = 6. The y-coordinate stays 1. The image is (6, 1).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point is in the fourth quadrant?",
+      "latex": "\\text{Which point is in the fourth quadrant?}",
+      "options": [
+        "(-6, 1)",
+        "(-6, -1)",
+        "(6, 1)",
+        "(6, -1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The fourth quadrant (bottom right) has x positive and y negative, like (6, −1).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "R(−1, 4) is translated 3 units down. What is the y-coordinate of R′? Type the number only.",
+      "latex": "R(-1, 4)\\text{ is translated } 3\\text{ units down.}\\\\ \\text{What is the } y\\text{ -coordinate of } R'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Moving down subtracts from y: 4 − 3 = 1. R′ is (−1, 1).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A(−3, −2) is reflected in the y-axis. What is the image A′?",
+      "latex": "A(-3, -2)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } A'\\text{?}",
+      "options": [
+        "(-3, 2)",
+        "(3, -2)",
+        "(3, 2)",
+        "(-2, -3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting in the y-axis changes the sign of x only: (−3, −2) becomes (3, −2).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a map of the school, the canteen is at (4, −2). How do you plot it, starting from the origin?",
+      "latex": "\\text{On a map of the school,}\\\\ \\text{the canteen is at } (4, -2)\\text{.}\\\\ \\text{How do you plot it, starting from the origin?}",
+      "options": [
+        "\\text{4 right, 2 down}",
+        "\\text{2 left, 4 up}",
+        "\\text{4 left, 2 up}",
+        "\\text{4 right, 2 up}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first number tells you left or right, the second up or down: 4 right, then 2 down.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (0, 6) is reflected in the x-axis. What is the y-coordinate of the image? Type the number only.",
+      "latex": "\\text{The point } (0, 6)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflecting in the x-axis changes the sign of y: 6 becomes −6. The image is (0, −6).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B(5, −4) is translated 2 units left. What is the image B′?",
+      "latex": "B(5, -4)\\text{ is translated } 2\\text{ units left.}\\\\ \\text{What is the image } B'\\text{?}",
+      "options": [
+        "(7, -4)",
+        "(5, -6)",
+        "(3, -4)",
+        "(5, -2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moving left subtracts from x: 5 − 2 = 3. The y-coordinate stays −4. B′ is (3, −4).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point lies on the x-axis?",
+      "latex": "\\text{Which point lies on the } x\\text{ -axis?}",
+      "options": [
+        "(0, -3)",
+        "(-3, 0)",
+        "(-3, -3)",
+        "(3, 3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Points on the x-axis have y-coordinate 0, so (−3, 0) is on the x-axis.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "trf7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (−6, 8) is translated 5 units right. What is the x-coordinate of the image? Type the number only.",
+      "latex": "\\text{The point } (-6, 8)\\text{ is translated } 5\\text{ units}\\\\ \\text{right. What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Moving right adds to x: −6 + 5 = −1. The image is (−1, 8).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "C(4, 4) is reflected in the y-axis. What is the image C′?",
+      "latex": "C(4, 4)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } C'\\text{?}",
+      "options": [
+        "(4, -4)",
+        "(-4, -4)",
+        "(0, 4)",
+        "(-4, 4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reflecting in the y-axis changes the sign of x: (4, 4) becomes (−4, 4).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "trf7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(3, −2) is reflected in the x-axis. What is the image P′?",
+      "latex": "P(3, -2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image } P'\\text{?}",
+      "options": [
+        "(-3, -2)",
+        "(3, 2)",
+        "(-3, 2)",
+        "(-2, -3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting in the x-axis keeps x and changes the sign of y: (3, −2) becomes (3, 2).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "K(−5, 4) is translated 3 units right and 6 units down. What is the y-coordinate of K′? Type the number only.",
+      "latex": "K(-5, 4)\\text{ is translated } 3\\text{ units right and } 6\\\\ \\text{units down. What is the } y\\text{ -coordinate of } K'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Down 6 subtracts from y: 4 − 6 = −2. K′ is (−2, −2).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "M(−1, 6) is translated 4 units left and 2 units up. What is the image M′?",
+      "latex": "M(-1, 6)\\text{ is translated } 4\\text{ units left and } 2\\text{ units}\\\\ \\text{up. What is the image } M'\\text{?}",
+      "options": [
+        "(3, 8)",
+        "(-5, 4)",
+        "(-3, 10)",
+        "(-5, 8)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Left 4: −1 − 4 = −5. Up 2: 6 + 2 = 8. M′ is (−5, 8).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has vertices A(1, 2), B(4, 2) and C(1, 5). It is translated 3 units down. What is the image of B?",
+      "latex": "\\text{Triangle } ABC\\text{ has vertices } A(1, 2)\\text{, } B(4, 2)\\\\ \\text{and } C(1, 5)\\text{. It is translated } 3\\text{ units down.}\\\\ \\text{What is the image of } B\\text{?}",
+      "options": [
+        "(4, -1)",
+        "(4, 5)",
+        "(1, 2)",
+        "(4, -2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Every vertex moves down 3, so subtract 3 from each y. B(4, 2) becomes (4, −1).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "N(6, −7) is reflected in the x-axis. What is the y-coordinate of N′? Type the number only.",
+      "latex": "N(6, -7)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of } N'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflecting in the x-axis changes the sign of y: −7 becomes 7. N′ is (6, 7).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point is the image of (−4, −3) after a reflection in the y-axis?",
+      "latex": "\\text{Which point is the image of } (-4, -3)\\text{ after a}\\\\ \\text{reflection in the } y\\text{ -axis?}",
+      "options": [
+        "(-4, 3)",
+        "(4, 3)",
+        "(4, -3)",
+        "(-3, -4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting in the y-axis changes the sign of x only: (−4, −3) becomes (4, −3).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A robot on a grid starts at (2, −3). It moves 5 units left and 4 units up. Where does it finish?",
+      "latex": "\\text{A robot on a grid starts at } (2, -3)\\text{.}\\\\ \\text{It moves } 5\\text{ units left and } 4\\text{ units up.}\\\\ \\text{Where does it finish?}",
+      "options": [
+        "(7, 1)",
+        "(-3, -7)",
+        "(-3, 1)",
+        "(-2, 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Left 5: 2 − 5 = −3. Up 4: −3 + 4 = 1. The robot finishes at (−3, 1).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "D(−3, −8) is translated 7 units up. What is the y-coordinate of D′? Type the number only.",
+      "latex": "D(-3, -8)\\text{ is translated } 7\\text{ units up.}\\\\ \\text{What is the } y\\text{ -coordinate of } D'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Up 7 adds to y: −8 + 7 = −1. D′ is (−3, −1).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Q(−6, 2) is reflected in the x-axis. Which quadrant is the image Q′ in?",
+      "latex": "Q(-6, 2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{Which quadrant is the image } Q'\\text{ in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Q′ is (−6, −2). Both coordinates are negative, so it is in the third quadrant.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which translation moves the point (1, 4) to the point (5, 1)?",
+      "latex": "\\text{Which translation moves the point } (1, 4)\\text{ to the}\\\\ \\text{point } (5, 1)\\text{?}",
+      "options": [
+        "\\text{4 left, 3 up}",
+        "\\text{3 right, 4 down}",
+        "\\text{4 right, 3 up}",
+        "\\text{4 right, 3 down}"
+      ],
+      "correctIndex": 3,
+      "explanation": "x goes from 1 to 5, which is 4 right. y goes from 4 to 1, which is 3 down.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many units apart are the points (−3, 2) and (5, 2)? Type the number only.",
+      "latex": "\\text{How many units apart are the points } (-3, 2)\\text{ and}\\\\ (5, 2)\\text{? Type the number only.}",
+      "acceptedAnswers": [
+        "8",
+        "8units"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "They are on the same horizontal line. From −3 to 0 is 3 units, then 0 to 5 is 5 more: 8 units.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (7, 0) is reflected in the x-axis. What is the image?",
+      "latex": "\\text{The point } (7, 0)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image?}",
+      "options": [
+        "(-7, 0)",
+        "(7, 0)",
+        "(0, 7)",
+        "(0, -7)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The point is on the x-axis, which is the mirror line, so it does not move. The image is (7, 0).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The square (1, 1), (3, 1), (3, 3), (1, 3) is reflected in the y-axis. Which is a vertex of the image?",
+      "latex": "\\text{The square } (1, 1)\\text{, } (3, 1)\\text{, } (3, 3)\\text{,}\\\\ (1, 3)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{Which is a vertex of the image?}",
+      "options": [
+        "(-3, 1)",
+        "(3, -1)",
+        "(1, 3)",
+        "(-3, -3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflecting in the y-axis changes the sign of each x: the image vertices are (−1, 1), (−3, 1), (−3, 3) and (−1, 3).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "E(4, −5) is translated 6 units left. What is the x-coordinate of E′? Type the number only.",
+      "latex": "E(4, -5)\\text{ is translated } 6\\text{ units left.}\\\\ \\text{What is the } x\\text{ -coordinate of } E'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Left 6 subtracts from x: 4 − 6 = −2. E′ is (−2, −5).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "R(−2, 7) is translated 3 units right and 9 units down. What is the image R′?",
+      "latex": "R(-2, 7)\\text{ is translated } 3\\text{ units right and } 9\\text{ units}\\\\ \\text{down. What is the image } R'\\text{?}",
+      "options": [
+        "(-5, -2)",
+        "(1, 16)",
+        "(1, -2)",
+        "(7, 4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Right 3: −2 + 3 = 1. Down 9: 7 − 9 = −2. R′ is (1, −2).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point does NOT move when it is reflected in the y-axis?",
+      "latex": "\\text{Which point does NOT move when it is reflected}\\\\ \\text{in the } y\\text{ -axis?}",
+      "options": [
+        "(-4, 0)",
+        "(0, -4)",
+        "(4, 4)",
+        "(-4, -4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "A point on the mirror line stays where it is. (0, −4) is on the y-axis, so it does not move.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "On a netball court grid, a player at (−3, 2) runs 4 units right and 1 unit down. What is the new x-coordinate? Type the number only.",
+      "latex": "\\text{On a netball court grid, a player at}\\\\ (-3, 2)\\text{ runs } 4\\text{ units right and } 1\\text{ unit}\\\\ \\text{down. What is the new } x\\text{ -coordinate?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Right 4 adds to x: −3 + 4 = 1. The player is now at (1, 1).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "L(−8, −2) is reflected in the y-axis. What is the image L′?",
+      "latex": "L(-8, -2)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } L'\\text{?}",
+      "options": [
+        "(-8, 2)",
+        "(8, 2)",
+        "(0, -2)",
+        "(8, -2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reflecting in the y-axis changes the sign of x: (−8, −2) becomes (8, −2).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a treasure map, a pirate at (4, −1) wants the chest at (−2, 3). Which translation gets there?",
+      "latex": "\\text{On a treasure map, a pirate at } (4, -1)\\text{ wants the}\\\\ \\text{chest at } (-2, 3)\\text{. Which translation gets there?}",
+      "options": [
+        "\\text{6 right, 4 down}",
+        "\\text{6 left, 4 up}",
+        "\\text{4 right, 6 up}",
+        "\\text{2 left, 2 up}"
+      ],
+      "correctIndex": 1,
+      "explanation": "x goes from 4 to −2: that is 6 left. y goes from −1 to 3: that is 4 up.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle PQR has vertices P(−1, 2), Q(3, 2) and R(3, 5). It is reflected in the x-axis. What is the y-coordinate of R′? Type the number only.",
+      "latex": "\\text{Triangle } PQR\\text{ has vertices } P(-1, 2)\\text{, } Q(3, 2)\\\\ \\text{and } R(3, 5)\\text{. It is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of } R'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflecting in the x-axis changes the sign of each y. R(3, 5) becomes (3, −5).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rectangle A(−4, 1), B(2, 1), C(2, 3), D(−4, 3) is translated 3 right and 5 down. Find the image of D.",
+      "latex": "\\text{Rectangle }A(-4, 1)\\text{, }B(2, 1)\\text{, }C(2, 3)\\text{,}\\\\ D(-4, 3)\\text{ is translated } 3\\text{ right and } 5\\text{ down.}\\\\ \\text{Find the image of } D\\text{.}",
+      "options": [
+        "(-7, -2)",
+        "(-1, 8)",
+        "(1, 0)",
+        "(-1, -2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Right 3: −4 + 3 = −1. Down 5: 3 − 5 = −2. D′ is (−1, −2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A drone at (−3, −2) flies 5 units right, then 6 units up, then 2 units left. Where does it finish?",
+      "latex": "\\text{A drone at } (-3, -2)\\text{ flies } 5\\text{ units right, then } 6\\\\ \\text{units up, then } 2\\text{ units left. Where does it finish?}",
+      "options": [
+        "(0, 4)",
+        "(2, 4)",
+        "(4, 4)",
+        "(0, -8)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x: −3 + 5 − 2 = 0. y: −2 + 6 = 4. The drone finishes at (0, 4).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(−7, 3) is translated to P′(2, 3). How many units right did it move? Type the number only.",
+      "latex": "P(-7, 3)\\text{ is translated to } P'(2, 3)\\text{.}\\\\ \\text{How many units right did it move?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "9",
+        "9units"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "From −7 to 0 is 7 units, then 0 to 2 is 2 more: 9 units right.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation moves A(2, 5) to B(2, −5)?",
+      "latex": "\\text{Which transformation moves } A(2, 5)\\text{ to}\\\\ B(2, -5)\\text{?}",
+      "options": [
+        "\\text{reflection in the }y\\text{-axis}",
+        "\\text{translation 5 down}",
+        "\\text{reflection in the }x\\text{-axis}",
+        "\\text{translation 10 left}"
+      ],
+      "correctIndex": 2,
+      "explanation": "x stays 2 and y changes sign from 5 to −5, so it is a reflection in the x-axis. (A translation would need 10 down.)",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The triangle (1, 4), (5, 4), (1, 1) is reflected in the y-axis. Find the image vertices.",
+      "latex": "\\text{The triangle } (1, 4)\\text{, } (5, 4)\\text{, } (1, 1)\\text{ is reflected}\\\\ \\text{in the } y\\text{ -axis. Find the image vertices.}",
+      "options": [
+        "(1, -4), (5, -4), (1, -1)",
+        "(-1, -4), (-5, -4), (-1, -1)",
+        "(-1, 4), (-5, 4), (-1, 1)",
+        "(0, 4), (4, 4), (0, 1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Change the sign of every x and keep every y: (−1, 4), (−5, 4) and (−1, 1).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "On a grid map in km, a ferry leaves Fremantle at (−4, 1) and sails straight to Rottnest at (−9, 1). How far does it sail? Type the number of km only.",
+      "latex": "\\text{On a grid map in km, a ferry leaves}\\\\ \\text{Fremantle at } (-4, 1)\\text{ and sails straight to}\\\\ \\text{Rottnest at } (-9, 1)\\text{. How far does it sail?}\\\\ \\text{Type the number of km only.}",
+      "acceptedAnswers": [
+        "5",
+        "5km"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only x changes, from −4 to −9. That is 5 units left, so 5 km.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (−2, 3) is translated 5 units right and 4 units down. Which quadrant is the image in?",
+      "latex": "\\text{The point } (-2, 3)\\text{ is translated } 5\\text{ units right and}\\\\ 4\\text{ units down. Which quadrant is the image in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The image is (−2 + 5, 3 − 4) = (3, −1). x positive, y negative: fourth quadrant.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "When a point is reflected in the y-axis, what happens to its coordinates?",
+      "latex": "\\text{When a point is reflected in the } y\\text{-axis, what}\\\\ \\text{happens to its coordinates?}",
+      "options": [
+        "\\text{sign of }y\\text{ changes}",
+        "\\text{both signs change}",
+        "x\\text{ and }y\\text{ swap}",
+        "\\text{sign of }x\\text{ changes}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Example: (2, 7) becomes (−2, 7). Only the sign of x changes; y stays the same.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Square ABCD has A(−3, −1), B(1, −1), C(1, 3), D(−3, 3). It is translated 2 left and 4 up. What is the y-coordinate of A′? Type the number only.",
+      "latex": "\\text{Square } ABCD\\text{ has } A(-3, -1)\\text{, } B(1, -1)\\text{, } C(1, 3)\\text{,}\\\\ D(-3, 3)\\text{. It is translated } 2\\text{ left and } 4\\text{ up.}\\\\ \\text{What is the } y\\text{ -coordinate of } A'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Up 4 adds to y: −1 + 4 = 3. A′ is (−5, 3).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point in the second quadrant is reflected in the x-axis. Which quadrant is the image in?",
+      "latex": "\\text{A point in the second quadrant is reflected in the}\\\\ x\\text{ -axis. Which quadrant is the image in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Second-quadrant points have x negative, y positive. The reflection makes y negative, so the image is in the third quadrant.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A translation moves corner (2, 1) of a rectangle to (−1, −4). Where does corner (6, 3) go?",
+      "latex": "\\text{A translation moves corner } (2, 1)\\text{ of a rectangle}\\\\ \\text{to } (-1, -4)\\text{. Where does corner } (6, 3)\\text{ go?}",
+      "options": [
+        "(3, -2)",
+        "(9, 8)",
+        "(-1, -4)",
+        "(1, 0)"
+      ],
+      "correctIndex": 0,
+      "explanation": "(2, 1) to (−1, −4) is 3 left and 5 down. Do the same to (6, 3): (6 − 3, 3 − 5) = (3, −2).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(4, −6) is reflected in the x-axis to give P′. How many units apart are P and P′? Type the number only.",
+      "latex": "P(4, -6)\\text{ is reflected in the } x\\text{-axis to give}\\\\ P'\\text{. How many units apart are } P\\text{ and } P'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "12",
+        "12units"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P′ is (4, 6). From y = −6 up to y = 6 is 6 + 6 = 12 units.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The triangle (0, 0), (4, 0), (0, 3) is reflected in the y-axis. Which vertices do not move?",
+      "latex": "\\text{The triangle } (0, 0)\\text{, } (4, 0)\\text{, } (0, 3)\\text{ is reflected}\\\\ \\text{in the } y\\text{ -axis. Which vertices do not move?}",
+      "options": [
+        "(0, 0), (4, 0)\\text{ only}",
+        "(4, 0), (0, 3)\\text{ only}",
+        "(0, 0), (0, 3)\\text{ only}",
+        "\\text{none of them}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(0, 0) and (0, 3) are on the y-axis, the mirror line, so they stay. (4, 0) moves to (−4, 0).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a game, a sprite at (−6, −2) moves 2 units right and 3 units up. It does this three times. Where does it finish?",
+      "latex": "\\text{In a game, a sprite at } (-6, -2)\\text{ moves } 2\\text{ units}\\\\ \\text{right and } 3\\text{ units up. It does this three times.}\\\\ \\text{Where does it finish?}",
+      "options": [
+        "(-4, 1)",
+        "(0, 7)",
+        "(3, 4)",
+        "(0, -11)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Three moves give 6 right and 9 up: (−6 + 6, −2 + 9) = (0, 7).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A translation moves A(−2, −3) to A′(4, 1). The same translation moves B(0, 5). What is the y-coordinate of B′? Type the number only.",
+      "latex": "\\text{A translation moves } A(-2, -3)\\text{ to } A'(4, 1)\\text{.}\\\\ \\text{The same translation moves } B(0, 5)\\text{.}\\\\ \\text{What is the } y\\text{ -coordinate of } B'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A to A′ is 6 right, 4 up. Up 4 from B: 5 + 4 = 9. B′ is (6, 9).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (a, b) is translated 3 units left and 2 units up. What is the image?",
+      "latex": "\\text{The point } (a, b)\\text{ is translated } 3\\text{ units left and } 2\\\\ \\text{units up. What is the image?}",
+      "options": [
+        "(a + 3, b + 2)",
+        "(a - 2, b + 3)",
+        "(a - 3, b - 2)",
+        "(a - 3, b + 2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Left 3 subtracts 3 from the x-coordinate and up 2 adds 2 to the y-coordinate: (a − 3, b + 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(3, 1) is rotated 180° about the origin. What is the image P′?",
+      "latex": "P(3, 1)\\text{ is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image } P'\\text{?}",
+      "options": [
+        "(-3, 1)",
+        "(-3, -1)",
+        "(3, -1)",
+        "(-1, -3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "A 180° rotation about the origin changes the sign of both coordinates: (3, 1) becomes (−3, −1).",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Q(−2, 5) is rotated 180° about the origin. What is the x-coordinate of Q′? Type the number only.",
+      "latex": "Q(-2, 5)\\text{ is rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. What is the } x\\text{ -coordinate of } Q'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A 180° rotation changes both signs: Q′ is (2, −5), so x = 2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A(4, 2) is rotated 90° anticlockwise about the origin. What is A′?",
+      "latex": "A(4, 2)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. What is } A'\\text{?}",
+      "options": [
+        "(2, -4)",
+        "(-4, -2)",
+        "(-4, 2)",
+        "(-2, 4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x). So (4, 2) becomes (−2, 4), in the second quadrant.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "B(1, 5) is rotated 90° clockwise about the origin. What is B′?",
+      "latex": "B(1, 5)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is } B'\\text{?}",
+      "options": [
+        "(5, -1)",
+        "(-5, 1)",
+        "(-1, -5)",
+        "(5, 1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "For 90° clockwise, (x, y) becomes (y, −x). So (1, 5) becomes (5, −1), in the fourth quadrant.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P is reflected in the x-axis to give P′(−6, 2). What is the y-coordinate of P? Type the number only.",
+      "latex": "P\\text{ is reflected in the } x\\text{-axis to give}\\\\ P'(-6, 2)\\text{. What is the } y\\text{ -coordinate of } P\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflect P′ back in the x-axis: P is (−6, −2), so y = −2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (−3, 4) is rotated 180° about the origin. Which quadrant is the image in?",
+      "latex": "\\text{The point } (-3, 4)\\text{ is rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. Which quadrant is the image in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The image is (3, −4). x positive, y negative: fourth quadrant.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rotation of 180° about the origin gives the same image as:",
+      "latex": "\\text{A rotation of } 180^\\circ\\text{ about the origin gives the}\\\\ \\text{same image as:}",
+      "options": [
+        "\\text{reflecting in the }x\\text{-axis}",
+        "\\text{rotating }90^\\circ\\text{ clockwise}",
+        "\\text{reflecting in both axes}",
+        "\\text{reflecting in the }y\\text{-axis}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting in both axes changes both signs, just like a 180° rotation: (2, 5) becomes (−2, −5).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "C(0, 7) is rotated 90° clockwise about the origin. What is the x-coordinate of C′? Type the number only.",
+      "latex": "C(0, 7)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is the } x\\text{ -coordinate of } C'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A quarter turn clockwise moves the point from the positive y-axis to the positive x-axis: C′ is (7, 0).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(−2, −6) is reflected in the y-axis, then translated 1 unit up. Find the image.",
+      "latex": "P(-2, -6)\\text{ is reflected in the } y\\text{-axis, then}\\\\ \\text{translated } 1\\text{ unit up. Find the image.}",
+      "options": [
+        "(2, -5)",
+        "(-2, 7)",
+        "(2, -6)",
+        "(2, -7)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflect in the y-axis: (2, −6). Then up 1: (2, −5).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point is translated 3 units right. Its image is (1, −4). Find the original point.",
+      "latex": "\\text{A point is translated } 3\\text{ units right.}\\\\ \\text{Its image is } (1, -4)\\text{. Find the original point.}",
+      "options": [
+        "(4, -4)",
+        "(1, -1)",
+        "(-2, 4)",
+        "(-2, -4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Undo the move: go 3 units left from (1, −4). The original point is (−2, −4).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "D(5, −3) is rotated 90° anticlockwise about the origin. What is the y-coordinate of D′? Type the number only.",
+      "latex": "D(5, -3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about}\\\\ \\text{the origin. What is the } y\\text{ -coordinate of } D'\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x): (5, −3) becomes (3, 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which point stays in the same place after a 90° rotation about the origin?",
+      "latex": "\\text{Which point stays in the same place after a } 90^\\circ\\\\ \\text{rotation about the origin?}",
+      "options": [
+        "(1, 1)",
+        "(0, 0)",
+        "(0, 5)",
+        "(-5, 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The origin is the centre of the rotation, so it is the only point that does not move.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "trf7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "E(−4, 3) is rotated 90° clockwise about the origin. What is E′?",
+      "latex": "E(-4, 3)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is } E'\\text{?}",
+      "options": [
+        "(3, 4)",
+        "(-3, -4)",
+        "(4, -3)",
+        "(3, -4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "For 90° clockwise, (x, y) becomes (y, −x). So (−4, 3) becomes (3, 4).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A point is reflected in the y-axis. The image is (−8, −1). What is the x-coordinate of the original point? Type the number only.",
+      "latex": "\\text{A point is reflected in the } y\\\\ \\text{-axis. The image is } (-8, -1)\\text{.}\\\\ \\text{What is the } x\\text{ -coordinate of the original point?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflect back in the y-axis: the original point is (8, −1).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "F(6, −2) is reflected in the x-axis, then in the y-axis. What is the final image?",
+      "latex": "F(6, -2)\\text{ is reflected in the } x\\text{-axis, then in the}\\\\ y\\text{ -axis. What is the final image?}",
+      "options": [
+        "(6, 2)",
+        "(-6, -2)",
+        "(-6, 2)",
+        "(-2, 6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x-axis: (6, 2). Then y-axis: (−6, 2). Both signs have changed.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation moves (2, 5) to (−2, −5)?",
+      "latex": "\\text{Which transformation moves } (2, 5)\\text{ to}\\\\ (-2, -5)\\text{?}",
+      "options": [
+        "\\text{reflection in the }x\\text{-axis}",
+        "\\text{rotation }180^\\circ",
+        "\\text{reflection in the }y\\text{-axis}",
+        "\\text{rotation }90^\\circ\\text{ clockwise}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both signs change, so it is a 180° rotation about the origin.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "trf7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "G(−1, −9) is translated 4 units left, then reflected in the x-axis. What is the y-coordinate of the final image? Type the number only.",
+      "latex": "G(-1, -9)\\text{ is translated } 4\\text{ units}\\\\ \\text{left, then reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of the final image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Left 4: (−5, −9). Reflect in the x-axis: (−5, 9).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point in the first quadrant is rotated 90° anticlockwise about the origin. Which quadrant is the image in?",
+      "latex": "\\text{A point in the first quadrant is rotated}\\\\ 90^\\circ\\text{ anticlockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A quarter turn anticlockwise moves the first quadrant to the second. Example: (3, 2) becomes (−2, 3).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(5, −1) is rotated 90° anticlockwise about the origin. What is P′?",
+      "latex": "P(5, -1)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. What is } P'\\text{?}",
+      "options": [
+        "(-1, -5)",
+        "(1, 5)",
+        "(-5, 1)",
+        "(-1, 5)"
+      ],
+      "correctIndex": 1,
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x): (5, −1) becomes (1, 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Q(3, −4) is translated 2 units left and 5 units up, then reflected in the y-axis. What is the x-coordinate of the image? Type the number only.",
+      "latex": "Q(3, -4)\\text{ is translated } 2\\text{ units left and } 5\\\\ \\text{units up, then reflected in the } y\\text{ -axis.}\\\\ \\text{What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Translate: (1, 1). Reflect in the y-axis: (−1, 1).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has A(1, 2), B(4, 2), C(4, 6). It is rotated 180° about the origin. What is the image of C?",
+      "latex": "\\text{Triangle } ABC\\text{ has } A(1, 2)\\text{, } B(4, 2)\\text{,}\\\\ C(4, 6)\\text{. It is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image of } C\\text{?}",
+      "options": [
+        "(-4, 6)",
+        "(4, -6)",
+        "(-6, -4)",
+        "(-4, -6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 180° rotation changes both signs: C(4, 6) becomes (−4, −6).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "R is reflected in the x-axis, then translated 3 units right. The image is (1, 4). Find R.",
+      "latex": "R\\text{ is reflected in the } x\\text{-axis, then translated } 3\\\\ \\text{units right. The image is}\\\\ (1, 4)\\text{. Find }R\\text{.}",
+      "options": [
+        "(-2, -4)",
+        "(4, -4)",
+        "(-2, 4)",
+        "(4, 4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work backwards: 3 left gives (−2, 4), then reflect in the x-axis: R is (−2, −4).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "S is rotated 180° about the origin to give S′(7, −3). What is the x-coordinate of S? Type the number only.",
+      "latex": "S\\text{ is rotated } 180^\\circ\\text{ about the origin to give}\\\\ S'(7, -3)\\text{. What is the } x\\text{ -coordinate of } S\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rotating 180° again undoes it: S is (−7, 3).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "trf7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which single transformation maps (−3, 5) to (5, 3)? Rotations are about the origin.",
+      "latex": "\\text{Which single transformation maps } (-3, 5)\\text{ to}\\\\ (5, 3)\\text{? Rotations are about the origin.}",
+      "options": [
+        "90^\\circ\\text{ anticlockwise}",
+        "180^\\circ\\text{ rotation}",
+        "90^\\circ\\text{ clockwise}",
+        "\\text{reflection in }x\\text{-axis}"
+      ],
+      "correctIndex": 2,
+      "explanation": "90° clockwise turns (x, y) into (y, −x): (−3, 5) becomes (5, 3).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "T(2, 6) is rotated 90° clockwise about the origin, then reflected in the x-axis. What is the final image?",
+      "latex": "T(2, 6)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then reflected in the } x\\text{ -axis.}\\\\ \\text{What is the final image?}",
+      "options": [
+        "(-6, -2)",
+        "(6, -2)",
+        "(6, 2)",
+        "(-6, 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Clockwise: (2, 6) becomes (6, −2). Reflect in the x-axis: (6, 2).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Rectangle A(1, 1), B(5, 1), C(5, 3), D(1, 3) is rotated 90° anticlockwise about the origin. Find the y-coordinate of C′. Type the number only.",
+      "latex": "\\text{Rectangle }A(1, 1)\\text{, }B(5, 1)\\text{, }C(5, 3)\\text{,}\\\\ D(1, 3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about}\\\\ \\text{the origin. Find the } y\\text{ -coordinate of } C'\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x): C(5, 3) becomes (−3, 5).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "K(−4, −1) is reflected in the y-axis, then rotated 180° about the origin. What is the final image?",
+      "latex": "K(-4, -1)\\text{ is reflected in the } y\\text{-axis,}\\\\ \\text{then rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the final image?}",
+      "options": [
+        "(-4, 1)",
+        "(4, -1)",
+        "(4, 1)",
+        "(1, -4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "y-axis: (4, −1). Rotate 180°: (−4, 1). It is the same as one reflection in the x-axis.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P is rotated 90° clockwise about the origin to give P′(2, −5). Find P.",
+      "latex": "P\\text{ is rotated } 90^\\circ\\text{ clockwise about the origin to}\\\\ \\text{give } P'(2, -5)\\text{. Find } P\\text{.}",
+      "options": [
+        "(-5, -2)",
+        "(-2, 5)",
+        "(-5, 2)",
+        "(5, 2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Undo it with a 90° anticlockwise turn: (2, −5) becomes (5, 2). Check: (5, 2) clockwise is (2, −5).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A point is translated 4 units left and 3 units down. Its image is (−1, −7). What is the y-coordinate of the original point? Type the number only.",
+      "latex": "\\text{A point is translated } 4\\text{ units left and}\\\\ 3\\text{ units down. Its image is } (-1, -7)\\text{.}\\\\ \\text{What is the } y\\text{ -coordinate of the original point?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo it: 4 right and 3 up from (−1, −7) gives (3, −4).",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "trf7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has vertices (0, 0), (3, 0) and (3, 2). It is rotated 90° clockwise about the origin. Find the image.",
+      "latex": "\\text{A triangle has vertices}\\\\ (0, 0)\\text{, } (3, 0)\\text{ and } (3, 2)\\text{.}\\\\ \\text{It is rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Find the image.}",
+      "options": [
+        "(0, 0), (0, 3), (-2, 3)",
+        "(0, 0), (0, -3), (2, -3)",
+        "(0, 0), (-3, 0), (-3, -2)",
+        "(0, 0), (0, 3), (2, 3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Use (x, y) becomes (y, −x): (0, 0) stays, (3, 0) becomes (0, −3), (3, 2) becomes (2, −3).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation moves (−2, 7) into the fourth quadrant?",
+      "latex": "\\text{Which transformation moves } (-2, 7)\\text{ into the}\\\\ \\text{fourth quadrant?}",
+      "options": [
+        "\\text{rotation }180^\\circ",
+        "\\text{reflection in }x\\text{-axis}",
+        "\\text{reflection in }y\\text{-axis}",
+        "\\text{rotation }90^\\circ\\text{ clockwise}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rotating 180° gives (2, −7): x positive, y negative, fourth quadrant. The others give (−2, −7), (2, 7) and (7, 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "U(−6, 4) is rotated 90° clockwise about the origin, then translated 7 units left. What is the x-coordinate of the image? Type the number only.",
+      "latex": "U(-6, 4)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then translated } 7\\text{ units left.}\\\\ \\text{What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Clockwise: (4, 6). Then left 7: (−3, 6).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(4, 3) is reflected in the y-axis, then translated to (−1, 0). Which translation was used?",
+      "latex": "P(4, 3)\\text{ is reflected in the } y\\\\ \\text{-axis, then translated to } (-1, 0)\\text{.}\\\\ \\text{Which translation was used?}",
+      "options": [
+        "\\text{5 left, 3 down}",
+        "\\text{3 left, 3 up}",
+        "\\text{3 right, 3 down}",
+        "\\text{3 right, 3 up}"
+      ],
+      "correctIndex": 2,
+      "explanation": "After the reflection the point is (−4, 3). From (−4, 3) to (−1, 0) is 3 right and 3 down.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A(2, 0) is moved 3 units right, then reflected in the y-axis. Where does it land?",
+      "latex": "A(2, 0)\\text{ is moved } 3\\text{ units right, then reflected in}\\\\ \\text{the } y\\text{ -axis. Where does it land?}",
+      "options": [
+        "(1, 0)",
+        "(-5, 0)",
+        "(5, 0)",
+        "(-2, 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Move first: (5, 0). Then reflect in the y-axis: (−5, 0). Reflecting first would give (1, 0), so order matters.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (−2, 3) is rotated 90° anticlockwise about the origin, then reflected in the x-axis. Find the final y-coordinate. Type the number only.",
+      "latex": "\\text{The point } (-2, 3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin, then reflected in the}\\\\ x\\text{ -axis. Find the final } y\\text{ -coordinate.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Anticlockwise: (−3, −2). Reflect in the x-axis: (−3, 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has opposite corners (1, −1) and (4, −4). After a 90° anticlockwise turn about O, which is NOT a corner?",
+      "latex": "\\text{A square has opposite}\\\\ \\text{corners } (1, -1)\\text{ and } (4, -4)\\text{.}\\\\ \\text{After a } 90^\\circ\\text{ anticlockwise turn about } O\\text{, which}\\\\ \\text{is NOT a corner?}",
+      "options": [
+        "(1, 1)",
+        "(4, 4)",
+        "(1, 4)",
+        "(4, -4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "O is the origin. The corners are (1, −1), (4, −1), (4, −4), (1, −4). Using (x, y) to (−y, x) gives (1, 1), (1, 4), (4, 4), (4, 1). (4, −4) is an old corner.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Q is rotated 180° about the origin, then translated 2 left and 3 up. The image is (−5, 1). Find Q.",
+      "latex": "Q\\text{ is rotated } 180^\\circ\\text{ about the origin,}\\\\ \\text{then translated } 2\\text{ left and } 3\\text{ up.}\\\\ \\text{The image is } (-5, 1)\\text{. Find } Q\\text{.}",
+      "options": [
+        "(-3, -2)",
+        "(3, 2)",
+        "(7, -4)",
+        "(5, -1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Work backwards: 2 right and 3 down gives (−3, −2). Rotate 180° back: Q is (3, 2).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Rectangle (−3, 1), (2, 1), (2, 4), (−3, 4) is reflected in the x-axis. Find the area of the image in square units. Type the number only.",
+      "latex": "\\text{Rectangle }(-3, 1)\\text{, }(2, 1)\\text{, }(2, 4)\\text{,}\\\\ (-3, 4)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{Find the area of the image in square units.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "15",
+        "15units²",
+        "15units2",
+        "15squareunits"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A reflection does not change size. The rectangle is 5 units wide and 3 units tall: 5 × 3 = 15.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation always maps (a, b) to (b, −a)? Rotations are about the origin.",
+      "latex": "\\text{Which transformation always maps } (a, b)\\text{ to}\\\\ (b, -a)\\text{? Rotations are about the origin.}",
+      "options": [
+        "90^\\circ\\text{ anticlockwise}",
+        "180^\\circ\\text{ rotation}",
+        "\\text{reflection in }x\\text{-axis}",
+        "90^\\circ\\text{ clockwise}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Test (2, 5): it must go to (5, −2). A 90° clockwise turn does that, e.g. (0, 1) turns to (1, 0).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spaceship at (−3, 2) is rotated 90° clockwise about the origin, then moves 4 units down. Where does it finish?",
+      "latex": "\\text{A spaceship at } (-3, 2)\\text{ is rotated } 90^\\circ\\text{ clockwise}\\\\ \\text{about the origin, then moves } 4\\text{ units down.}\\\\ \\text{Where does it finish?}",
+      "options": [
+        "(2, -1)",
+        "(-2, -7)",
+        "(2, 7)",
+        "(-2, 3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clockwise: (−3, 2) becomes (2, 3). Down 4: (2, −1).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P is reflected in the y-axis, then moved 3 right and 2 down, giving (1, −6). Find the x-coordinate of P. Type the number only.",
+      "latex": "P\\text{ is reflected in the } y\\text{-axis, then}\\\\ \\text{moved } 3\\text{ right and } 2\\text{ down, giving}\\\\ (1, -6)\\text{. Find the } x\\text{ -coordinate of } P\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Work backwards: 3 left and 2 up gives (−2, −4). Reflect back in the y-axis: P is (2, −4).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rectangle ABCD has A(−2, 1), B(3, 1), C(3, −2). It is rotated 180° about the origin. Find D′.",
+      "latex": "\\text{Rectangle } ABCD\\text{ has } A(-2, 1)\\text{, } B(3, 1)\\text{, } C(3, -2)\\text{.}\\\\ \\text{It is rotated } 180^\\circ\\text{ about the origin. Find } D'\\text{.}",
+      "options": [
+        "(-2, -2)",
+        "(2, -2)",
+        "(2, 2)",
+        "(-2, 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "D is (−2, −2), the fourth corner. A 180° rotation changes both signs: D′ is (2, 2).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point in the second quadrant is rotated 90° clockwise about the origin. Which quadrant is the image in?",
+      "latex": "\\text{A point in the second quadrant is}\\\\ \\text{rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
+      "options": [
+        "\\text{first}",
+        "\\text{second}",
+        "\\text{third}",
+        "\\text{fourth}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A quarter turn clockwise moves the top-left quadrant to the top-right. Example: (−5, 4) becomes (4, 5).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(2, −3) is rotated 90° anticlockwise, then 180°, both about the origin. What is the x-coordinate of the final image? Type the number only.",
+      "latex": "P(2, -3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise,}\\\\ \\text{then } 180^\\circ\\text{, both about the origin.}\\\\ \\text{What is the } x\\text{ -coordinate of the final image?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Anticlockwise: (3, 2). Then 180°: (−3, −2). Same as one 90° clockwise turn.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point is rotated 90° anticlockwise about the origin, then reflected in the y-axis, giving (4, −1). Find the point.",
+      "latex": "\\text{A point is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin, then reflected in the } y\\text{-axis, giving}\\\\ (4, -1)\\text{. Find the point.}",
+      "options": [
+        "(-1, 4)",
+        "(1, -4)",
+        "(-4, -1)",
+        "(-1, -4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work backwards: reflect (4, −1) in the y-axis to get (−4, −1). Turn it 90° clockwise: (−1, 4).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "trf7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (x, y) is reflected in the x-axis, then in the x-axis again. Find the final image.",
+      "latex": "\\text{The point } (x, y)\\text{ is reflected in the } x\\text{-axis, then}\\\\ \\text{in the } x\\text{-axis again. Find the final image.}",
+      "options": [
+        "(x, -y)",
+        "(-x, -y)",
+        "(-x, y)",
+        "(x, y)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first reflection gives (x, −y). The second changes the sign of y back: (x, y). It ends where it started.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "trf7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tile corner at (6, 2) is translated 2 units left and 1 unit up, again and again. After how many moves is it on the y-axis? Type the number only.",
+      "latex": "\\text{A tile corner at } (6, 2)\\text{ is translated } 2\\\\ \\text{units left and } 1\\text{ unit up, again and again.}\\\\ \\text{After how many moves is it on the } y\\text{ -axis?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "3",
+        "3moves"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x goes 6, 4, 2, 0, so it takes 3 moves. The corner is then at (0, 5).",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "trf7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which combination maps (3, −1) to (1, 3)? All rotations are about the origin.",
+      "latex": "\\text{Which combination maps } (3, -1)\\text{ to } (1, 3)\\text{?}\\\\ \\text{All rotations are about the origin.}",
+      "options": [
+        "180^\\circ\\text{, then }90^\\circ\\text{ anticlockwise}",
+        "180^\\circ\\text{, then }90^\\circ\\text{ clockwise}",
+        "90^\\circ\\text{ clockwise twice}",
+        "\\text{reflect in both axes}"
+      ],
+      "correctIndex": 1,
+      "explanation": "180° gives (−3, 1). Then 90° clockwise gives (1, 3). The other three choices all finish at (−3, 1) or (−1, −3).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "trf7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle P(−1, 2), Q(−4, 2), R(−4, 5) is translated so that P′ is (3, −1). What is Q′?",
+      "latex": "\\text{Triangle }P(-1, 2)\\text{, }Q(-4, 2)\\text{, }R(-4, 5)\\\\ \\text{is translated so that } P'\\text{ is } (3, -1)\\text{. What is } Q'\\text{?}",
+      "options": [
+        "(0, -1)",
+        "(-8, 5)",
+        "(-4, -1)",
+        "(0, 5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "P to P′ is 4 right and 3 down. Do the same to Q(−4, 2): (0, −1).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(a, b) is rotated 90° clockwise about the origin. The image is P′(−2, 6). What is the value of a+b? Type the number only.",
+      "latex": "P(a, b)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. The image is } P'(-2, 6)\\text{.}\\\\ \\text{What is the value of } a+b\\text{? Type the number only.}",
+      "acceptedAnswers": [
+        "-8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo with 90° anticlockwise: P is (−6, −2). So a + b = −6 + (−2) = −8.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "trf7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "For which point do a 180° rotation about the origin and a reflection in the y-axis give the same image?",
+      "latex": "\\text{For which point do a } 180^\\circ\\text{ rotation about the}\\\\ \\text{origin and a reflection in the } y\\text{-axis give}\\\\ \\text{the same image?}",
+      "options": [
+        "(0, 5)",
+        "(5, 5)",
+        "(5, 0)",
+        "(-5, 5)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both change the sign of x. They agree only if y = −y, so y = 0. (5, 0) goes to (−5, 0) either way.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A drone flies 3 km west and 5 km north to (−1, 2). The x-axis points east. Where did it start?",
+      "latex": "\\text{A drone flies } 3\\text{ km west and } 5\\text{ km north}\\\\ \\text{to } (-1, 2)\\text{. The } x\\text{-axis points east.}\\\\ \\text{Where did it start?}",
+      "options": [
+        "(-4, 7)",
+        "(2, -3)",
+        "(4, -1)",
+        "(2, 7)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Undo the flight: 3 km east and 5 km south from (−1, 2) gives (2, −3).",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "trf7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Corner C(2, 3) of a square is moved 1 unit left, then rotated 180° about the origin. Find the y-coordinate of C′. Type the number only.",
+      "latex": "\\text{Corner } C(2, 3)\\text{ of a square is moved } 1\\\\ \\text{unit left, then rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. Find the } y\\text{ -coordinate of } C'\\text{.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Left 1: C becomes (1, 3). Rotate 180°: (−1, −3).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "trf7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rotating a point 90° clockwise about the origin three times is the same as:",
+      "latex": "\\text{Rotating a point } 90^\\circ\\text{ clockwise about the origin}\\\\ \\text{three times is the same as:}",
+      "options": [
+        "180^\\circ\\text{ rotation}",
+        "\\text{reflection in }x\\text{-axis}",
+        "90^\\circ\\text{ clockwise}",
+        "90^\\circ\\text{ anticlockwise}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Three quarter turns clockwise is 270°, which ends in the same place as one quarter turn anticlockwise.",
+      "estimatedSeconds": 80
+    }
+  ]
+}

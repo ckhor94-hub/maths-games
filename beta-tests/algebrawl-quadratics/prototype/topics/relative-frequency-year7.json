@@ -1,0 +1,1920 @@
+{
+  "slug": "relative-frequency-year7",
+  "title": "Chance Experiments and Relative Frequency",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "rfq7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed 20 times. It lands on heads 9 times. What is the relative frequency of heads?",
+      "latex": "\\text{A coin is tossed } 20\\text{ times.}\\\\ \\text{It lands on heads } 9\\text{ times.}\\\\ \\text{What is the relative frequency of heads?}",
+      "options": [
+        "\\dfrac{9}{11}",
+        "\\dfrac{9}{20}",
+        "\\dfrac{11}{20}",
+        "\\dfrac{20}{9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Relative frequency = heads ÷ tosses = 9 ÷ 20 = 9/20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner is spun 10 times. It lands on red 3 times. What is the relative frequency of red? Type it as a decimal.",
+      "latex": "\\text{A spinner is spun } 10\\text{ times.}\\\\ \\text{It lands on red } 3\\text{ times.}\\\\ \\text{What is the relative frequency of red?}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.3",
+        "3/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency = 3 ÷ 10 = 0.3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How do you find a relative frequency?",
+      "latex": "\\text{How do you find a relative frequency?}",
+      "options": [
+        "\\text{trials}\\div\\text{frequency}",
+        "\\text{frequency}\\times\\text{trials}",
+        "\\text{frequency}+\\text{trials}",
+        "\\text{frequency}\\div\\text{trials}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide the number of times the outcome happened by the total number of trials.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "rfq7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. What is the theoretical probability of rolling a 5?",
+      "latex": "\\text{A fair die is rolled once.}\\\\ \\text{What is the theoretical probability}\\\\ \\text{of rolling a } 5\\text{?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{5}{6}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A die has 6 equally likely faces and only one of them is a 5, so the probability is 1/6.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "rfq7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die is rolled 50 times. A 4 comes up 8 times. Find the relative frequency of a 4. Type it as a decimal.",
+      "latex": "\\text{A die is rolled } 50\\text{ times. A } 4\\text{ comes up } 8\\text{ times.}\\\\ \\text{Find the relative frequency of a } 4\\text{.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.16",
+        "4/25",
+        "8/50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency = 8 ÷ 50 = 4/25 = 0.16.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An outcome happens 10 times in 40 trials. What is its relative frequency as a percentage?",
+      "latex": "\\text{An outcome happens } 10\\text{ times in } 40\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}",
+      "options": [
+        "10\\%",
+        "40\\%",
+        "25\\%",
+        "4\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 ÷ 40 = 1/4 = 25%.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Results of 20 spins: Table: Red 8, Blue 5, Green 7. What is the relative frequency of blue?",
+      "latex": "\\text{Results of } 20\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 8 & 5 & 7 \\end{array}\\\\ \\text{What is the relative frequency of blue?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{7}{20}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Blue came up 5 times out of 20 spins, so 5/20 = 1/4.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A basketballer takes 20 free throws and scores 15. What is the relative frequency of scoring? Type it as a decimal.",
+      "latex": "\\text{A basketballer takes } 20\\text{ free throws and scores}\\\\ 15\\text{. What is the relative frequency of scoring?}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.75",
+        "3/4",
+        "15/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "15 ÷ 20 = 3/4 = 0.75.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed 30 times and lands on heads 14 times. What is the relative frequency of tails?",
+      "latex": "\\text{A coin is tossed } 30\\text{ times and lands on heads } 14\\\\ \\text{times. What is the relative frequency of tails?}",
+      "options": [
+        "\\dfrac{8}{15}",
+        "\\dfrac{7}{15}",
+        "\\dfrac{8}{7}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tails came up 30 − 14 = 16 times, so 16/30 = 8/15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 25 ferry trips to Rottnest, 5 were late. What is the relative frequency of a late trip?",
+      "latex": "\\text{Of } 25\\text{ ferry trips to Rottnest, } 5\\text{ were late.}\\\\ \\text{What is the relative frequency of a late trip?}",
+      "options": [
+        "0.5",
+        "0.05",
+        "0.8",
+        "0.2"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 ÷ 25 = 1/5 = 0.2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An outcome happens 18 times in 50 trials. What is its relative frequency as a percentage? Type the percentage, number only.",
+      "latex": "\\text{An outcome happens } 18\\text{ times in } 50\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "36",
+        "36%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 ÷ 50 = 9/25 = 36%.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The relative frequencies of all the outcomes, written as decimals, add up to:",
+      "latex": "\\text{The relative frequencies of all the outcomes,}\\\\ \\text{written as decimals, add up to:}",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "\\text{the number of trials}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every trial gives exactly one outcome, so the relative frequencies share out the whole: they add to 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 4 equal sections: red, blue, green and yellow. What is the theoretical probability of green?",
+      "latex": "\\text{A spinner has } 4\\text{ equal sections:}\\\\ \\text{red, blue, green and yellow.}\\\\ \\text{What is the theoretical probability of green?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{4}",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "There are 4 equally likely sections and 1 is green, so the probability is 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Results of tossing a coin: Table: Heads 13, Tails 17. How many tosses were there altogether? Type the number only.",
+      "latex": "\\text{Results of tossing a coin:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 13 & 17 \\end{array}\\\\ \\text{How many tosses were there altogether?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total trials = 13 + 17 = 30.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "rfq7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed 100 times. About how many heads would you expect?",
+      "latex": "\\text{A fair coin is tossed } 100\\text{ times.}\\\\ \\text{About how many heads would you expect?}",
+      "options": [
+        "100",
+        "25",
+        "50",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "The probability of heads is 1/2, and 1/2 × 100 = 50.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "rfq7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Experimental probability is another name for:",
+      "latex": "\\text{Experimental probability is another name for:}",
+      "options": [
+        "\\text{theoretical probability}",
+        "\\text{relative frequency}",
+        "\\text{the number of trials}",
+        "\\text{the frequency}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The experimental probability of an outcome is its relative frequency: frequency ÷ number of trials.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "rfq7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on blue 6 times in 24 spins. What is the relative frequency of blue? Type it as a decimal.",
+      "latex": "\\text{A spinner lands on blue } 6\\text{ times in } 24\\text{ spins.}\\\\ \\text{What is the relative frequency of blue?}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.25",
+        "1/4",
+        "6/24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 ÷ 24 = 1/4 = 0.25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is rolled 30 times. A six comes up 5 times. What is the relative frequency of a six?",
+      "latex": "\\text{A die is rolled } 30\\text{ times. A six comes up } 5\\text{ times.}\\\\ \\text{What is the relative frequency of a six?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{5}{6}",
+        "6",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 sixes out of 30 rolls: 5/30 = 1/6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rfq7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Results of 50 spins: Table: Red 20, Blue 18, Yellow 12. Find the relative frequency of yellow.",
+      "latex": "\\text{Results of } 50\\text{ spins:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Yellow}\\\\ \\hline 20 & 18 & 12 \\end{array}\\\\ \\text{Find the relative frequency of yellow.}",
+      "options": [
+        "0.12",
+        "0.24",
+        "0.36",
+        "0.76"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yellow: 12 out of 50, so 12 ÷ 50 = 0.24.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Results of 50 coin tosses: Table: Heads 27, Tails 23. Find the relative frequency of tails. Type the percentage, number only.",
+      "latex": "\\text{Results of } 50\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 27 & 23 \\end{array}\\\\ \\text{Find the relative frequency of tails.}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "46",
+        "46%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "23 ÷ 50 = 23/50 = 46%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 came up 12 times in 60 rolls of a die. Use this to estimate the number of 3s in 300 rolls.",
+      "latex": "\\text{A } 3\\text{ came up } 12\\text{ times in } 60\\text{ rolls of a die.}\\\\ \\text{Use this to estimate the number of}\\\\ \\text{3s in } 300\\text{ rolls.}",
+      "options": [
+        "50",
+        "240",
+        "25",
+        "60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Relative frequency = 12/60 = 1/5. Then 1/5 × 300 = 60.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Results of 20 spins: Table: Red 9, Blue 6, Green 3, Yellow 2. Relative frequency 0.3: which colour?",
+      "latex": "\\text{Results of } 20\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 9 & 6 & 3 & 2 \\end{array}\\\\ \\text{Relative frequency } 0.3\\text{ : which colour?}",
+      "options": [
+        "\\text{Red}",
+        "\\text{Blue}",
+        "\\text{Green}",
+        "\\text{Yellow}"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.3 × 20 = 6, and blue came up 6 times.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "At the canteen, 14 of 40 students chose a sausage roll. Find the relative frequency of a sausage roll. Type it as a decimal.",
+      "latex": "\\text{At the canteen, } 14\\text{ of}\\\\ 40\\text{ students chose a sausage roll.}\\\\ \\text{Find the relative frequency of a sausage}\\\\ \\text{roll. Type it as}\\\\ \\text{a decimal.}",
+      "acceptedAnswers": [
+        "0.35",
+        "7/20",
+        "14/40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 ÷ 40 = 7/20 = 0.35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed 50 times. It lands on heads 31 times. How many heads were expected?",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times.}\\\\ \\text{It lands on heads } 31\\text{ times.}\\\\ \\text{How many heads were expected?}",
+      "options": [
+        "31",
+        "50",
+        "25",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theoretical probability of heads is 1/2, so expect 1/2 × 50 = 25 heads.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 80 trials, an outcome has relative frequency 0.25. How many times did it happen?",
+      "latex": "\\text{In } 80\\text{ trials, an outcome has relative frequency}\\\\ 0.25\\text{. How many times did it happen?}",
+      "options": [
+        "25",
+        "320",
+        "20",
+        "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.25 × 80 = 20.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair coin is tossed 50 times and lands on heads 31 times. How many more heads than expected is this? Type the number only.",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times}\\\\ \\text{and lands on heads } 31\\text{ times.}\\\\ \\text{How many more heads than expected is this?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Expected heads = 1/2 × 50 = 25. So 31 − 25 = 6 more.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A netball team's last 20 games: Table: Win 12, Draw 2, Loss 6. What percentage of games were wins?",
+      "latex": "\\text{A netball team's last } 20\\text{ games:}\\\\ \\begin{array}{c|c|c} \\text{Win} & \\text{Draw} & \\text{Loss}\\\\ \\hline 12 & 2 & 6 \\end{array}\\\\ \\text{What percentage of games were wins?}",
+      "options": [
+        "60\\%",
+        "12\\%",
+        "40\\%",
+        "30\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 wins out of 20: 12 ÷ 20 = 60%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four students toss a coin. Whose relative frequency of heads is closest to 1/2?",
+      "latex": "\\text{Four students toss a coin.}\\\\ \\text{Whose relative frequency of heads is closest}\\\\ \\text{to }\\frac{1}{2}\\text{?}",
+      "options": [
+        "\\dfrac{12}{20}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{40}{100}",
+        "\\dfrac{26}{50}"
+      ],
+      "correctIndex": 3,
+      "explanation": "As decimals: 0.6, 0.52, 0.7 and 0.4. The closest to 0.5 is 26/50 = 0.52.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die is rolled 120 times. An even number comes up 66 times. Find the relative frequency of even. Type it as a decimal.",
+      "latex": "\\text{A die is rolled } 120\\text{ times.}\\\\ \\text{An even number comes up } 66\\text{ times.}\\\\ \\text{Find the relative frequency of even. Type it as}\\\\ \\text{a decimal.}",
+      "acceptedAnswers": [
+        "0.55",
+        "11/20",
+        "66/120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "66 ÷ 120 = 11/20 = 0.55.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "20 spins (blue count missing): Table: Red 7, Blue ?, Green 5. What is the relative frequency of blue?",
+      "latex": "20\\text{ spins (blue count missing):}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 7 & ? & 5 \\end{array}\\\\ \\text{What is the relative frequency of blue?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blue = 20 − 7 − 5 = 8. Relative frequency = 8/20 = 2/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 seeds planted, 34 sprouted. Estimate how many of 200 seeds will sprout.",
+      "latex": "\\text{Of } 40\\text{ seeds planted, } 34\\text{ sprouted.}\\\\ \\text{Estimate how many of } 200\\text{ seeds will sprout.}",
+      "options": [
+        "170",
+        "234",
+        "160",
+        "194"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relative frequency = 34/40 = 0.85. Then 0.85 × 200 = 170.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A drawing pin is dropped 200 times and lands point up 70 times. Find the relative frequency of point up. Type the percentage, number only.",
+      "latex": "\\text{A drawing pin is dropped } 200\\\\ \\text{times and lands point up } 70\\text{ times.}\\\\ \\text{Find the relative frequency of point up.}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "35",
+        "35%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "70 ÷ 200 = 7/20 = 35%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled once. What is the theoretical probability of a number greater than 4?",
+      "latex": "\\text{A fair die is rolled once.}\\\\ \\text{What is the theoretical probability of a number}\\\\ \\text{greater than } 4\\text{?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Greater than 4 means 5 or 6: 2 of the 6 faces, so 2/6 = 1/3.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 3 equal sections: red, blue and green. It is spun 60 times. How many greens would you expect?",
+      "latex": "\\text{A spinner has } 3\\text{ equal sections: red,}\\\\ \\text{blue and green. It is spun } 60\\text{ times.}\\\\ \\text{How many greens would you expect?}",
+      "options": [
+        "30",
+        "20",
+        "15",
+        "180"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each colour has probability 1/3, so expect 1/3 × 60 = 20 greens.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin is tossed 60 times. The relative frequency of heads is 0.45. How many heads were there? Type the number only.",
+      "latex": "\\text{A coin is tossed } 60\\text{ times.}\\\\ \\text{The relative frequency of heads is } 0.45\\text{.}\\\\ \\text{How many heads were there? Type the number only.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.45 × 60 = 27 heads.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jo throws 25 darts and hits the bullseye 9 times. What is the relative frequency of a bullseye?",
+      "latex": "\\text{Jo throws } 25\\text{ darts and hits the bullseye } 9\\text{ times.}\\\\ \\text{What is the relative frequency of a bullseye?}",
+      "options": [
+        "0.09",
+        "0.925",
+        "0.64",
+        "0.36"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 ÷ 25 = 36/100 = 0.36.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is more likely to give a relative frequency of heads close to 0.5?",
+      "latex": "\\text{Which is more likely to give a relative frequency}\\\\ \\text{of heads close to } 0.5\\text{?}",
+      "options": [
+        "10\\text{ coin tosses}",
+        "1000\\text{ coin tosses}",
+        "\\text{Both equally likely}",
+        "\\text{Neither of them}"
+      ],
+      "correctIndex": 1,
+      "explanation": "More trials usually give a relative frequency closer to the theoretical probability, so 1000 tosses.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 300 times. In theory, how many times would you expect a 4? Type the number only.",
+      "latex": "\\text{A fair die is rolled } 300\\text{ times.}\\\\ \\text{In theory, how many times would you expect a } 4\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(4) = 1/6, so expect 1/6 × 300 = 50.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed 1000 times. Which result is most likely?",
+      "latex": "\\text{A fair coin is tossed } 1000\\text{ times.}\\\\ \\text{Which result is most likely?}",
+      "options": [
+        "\\text{Exactly }1000\\text{ heads}",
+        "\\text{About }250\\text{ heads}",
+        "\\text{About }900\\text{ heads}",
+        "\\text{About }500\\text{ heads}"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(heads) = 1/2, so about 1/2 × 1000 = 500 heads. Results will vary a little around that.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is rolled 600 times. A six comes up 310 times. What can you say about the die?",
+      "latex": "\\text{A die is rolled } 600\\text{ times.}\\\\ \\text{A six comes up } 310\\text{ times.}\\\\ \\text{What can you say about the die?}",
+      "options": [
+        "\\text{It is probably biased}",
+        "\\text{It is probably fair}",
+        "\\text{It is certainly fair}",
+        "\\text{Too few rolls to tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A fair die should give about 1/6 × 600 = 100 sixes. 310 in 600 rolls is far too many, so it is probably biased.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Last season a netball shooter scored with 0.8 of shots. Estimate the goals from 45 shots. Type the number only.",
+      "latex": "\\text{Last season a netball shooter scored with } 0.8\\\\ \\text{of shots. Estimate the goals from } 45\\text{ shots.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.8 × 45 = 36 goals.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A baby is equally likely to be a boy or a girl. Which is the best way to simulate this?",
+      "latex": "\\text{A baby is equally likely to be a boy or a girl.}\\\\ \\text{Which is the best way to simulate this?}",
+      "options": [
+        "\\text{Roll a die: }1\\text{ is a girl}",
+        "\\text{Spin a }3\\text{-part spinner}",
+        "\\text{Toss a coin}",
+        "\\text{Pick from }3\\text{ red, }1\\text{ blue}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A coin has two equally likely outcomes, so heads = girl and tails = boy matches a chance of 1/2.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair die is rolled 60 times: Table: 1 or 2 18, 3 or 4 22, 5 or 6 20. How many 1s or 2s would theory predict?",
+      "latex": "\\text{A fair die is rolled } 60\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{1 or 2} & \\text{3 or 4} & \\text{5 or 6}\\\\ \\hline 18 & 22 & 20 \\end{array}\\\\ \\text{How many 1s or 2s would theory predict?}",
+      "options": [
+        "18",
+        "30",
+        "20",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "P(1 or 2) = 2/6 = 1/3, so expect 1/3 × 60 = 20. The 18 seen is close to this.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Dockers forward kicked 26 goals from 40 shots. What percentage of shots were goals? Type the percentage, number only.",
+      "latex": "\\text{A Dockers forward kicked } 26\\text{ goals from } 40\\\\ \\text{shots. What percentage of shots were goals?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "65",
+        "65%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "26 ÷ 40 = 13/20 = 65%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Class A: 13 heads in 20 tosses. Class B: 104 heads in 200 tosses. Whose result is closer to 0.5?",
+      "latex": "\\text{Class A: } 13\\text{ heads in } 20\\text{ tosses.}\\\\ \\text{Class B: } 104\\text{ heads in } 200\\text{ tosses.}\\\\ \\text{Whose result is closer to } 0.5\\text{?}",
+      "options": [
+        "\\text{Class B}",
+        "\\text{Class A}",
+        "\\text{They are the same}",
+        "\\text{You cannot tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Class A: 13 ÷ 20 = 0.65. Class B: 104 ÷ 200 = 0.52, which is closer to 0.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai tosses a coin 4 times and gets 3 heads. Kai says the chance of heads is 3/4. The best reply is:",
+      "latex": "\\text{Kai tosses a coin } 4\\text{ times and gets } 3\\\\ \\text{heads. Kai says the chance of heads is } \\frac{3}{4}\\text{.}\\\\ \\text{The best reply is:}",
+      "options": [
+        "\\text{Kai is right}",
+        "\\text{The coin must be biased}",
+        "\\text{Tails is due next}",
+        "\\text{Too few tosses to be sure}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Four tosses is far too few. Over many tosses a fair coin gives heads close to half the time.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on red 15 times in 50 spins. Estimate the number of reds in 200 spins. Type the number only.",
+      "latex": "\\text{A spinner lands on red } 15\\text{ times in } 50\\text{ spins.}\\\\ \\text{Estimate the number of reds in } 200\\text{ spins.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency = 15/50 = 0.3. Then 0.3 × 200 = 60.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "100 spins, 4 equal sections: Table: Red 52, Blue 25, Green 23. Which spinner colouring is most likely?",
+      "latex": "100\\text{ spins, } 4\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 52 & 25 & 23 \\end{array}\\\\ \\text{Which spinner colouring is most likely?}",
+      "options": [
+        "1\\text{ red, }2\\text{ blue, }1\\text{ green}",
+        "2\\text{ red, }1\\text{ blue, }1\\text{ green}",
+        "1\\text{ red, }1\\text{ blue, }2\\text{ green}",
+        "3\\text{ red, }1\\text{ blue, }0\\text{ green}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Red came up about half the time (52/100) and blue and green about a quarter each, so 2 red, 1 blue, 1 green.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "rfq7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two groups each toss a coin 30 times. One gets 14 heads and the other gets 18. Why?",
+      "latex": "\\text{Two groups each toss a coin } 30\\text{ times.}\\\\ \\text{One gets } 14\\text{ heads and the other gets}\\\\ 18\\text{. Why?}",
+      "options": [
+        "\\text{Chance variation}",
+        "\\text{One coin is biased}",
+        "\\text{Someone made a mistake}",
+        "\\text{Heads got more likely}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Results of chance experiments vary. 14 and 18 are both reasonable for 30 tosses of a fair coin.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 90 times. A 5 comes up 11 times. How many fewer 5s than expected is this? Type the number only.",
+      "latex": "\\text{A fair die is rolled } 90\\\\ \\text{times. A } 5\\text{ comes up } 11\\text{ times.}\\\\ \\text{How many fewer 5s than expected is this?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Expected 5s = 1/6 × 90 = 15. So 15 − 11 = 4 fewer.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "There is a 1 in 6 chance of rain each day. Which is the best way to simulate one day?",
+      "latex": "\\text{There is a } 1\\text{ in } 6\\text{ chance of rain each day.}\\\\ \\text{Which is the best way to simulate one day?}",
+      "options": [
+        "\\text{Toss a coin}",
+        "\\text{Spin a }4\\text{-part spinner}",
+        "\\text{Roll a die}",
+        "\\text{Pick a day of the week}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A die has 6 equally likely faces. Let a 1 mean rain, giving a chance of 1/6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "60 spins, 3 equal sections: Table: Red 26, Blue 18, Green 16. Which colour is furthest from theory?",
+      "latex": "60\\text{ spins, } 3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 26 & 18 & 16 \\end{array}\\\\ \\text{Which colour is furthest from theory?}",
+      "options": [
+        "\\text{Red}",
+        "\\text{Blue}",
+        "\\text{Green}",
+        "\\text{All the same}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theory expects 1/3 × 60 = 20 of each. Red is 6 away, more than blue or green.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner has 5 equal sections and 1 is gold. It is spun 400 times. How many golds would you expect? Type the number only.",
+      "latex": "\\text{A spinner has } 5\\text{ equal sections and}\\\\ 1\\text{ is gold. It is spun } 400\\text{ times.}\\\\ \\text{How many golds would you expect?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(gold) = 1/5, so expect 1/5 × 400 = 80.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The bus was late on 6 of the last 40 school days. Estimate the late days in a 200-day school year.",
+      "latex": "\\text{The bus was late on } 6\\text{ of the last } 40\\text{ school days.}\\\\ \\text{Estimate the late days in a } 200\\text{ -day school year.}",
+      "options": [
+        "170",
+        "240",
+        "5",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Relative frequency = 6/40 = 0.15. Then 0.15 × 200 = 30 days.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An outcome happens 28 times in 80 trials. What is its relative frequency as a decimal?",
+      "latex": "\\text{An outcome happens } 28\\text{ times in } 80\\text{ trials.}\\\\ \\text{What is its relative frequency as a decimal?}",
+      "options": [
+        "0.28",
+        "0.35",
+        "0.65",
+        "0.52"
+      ],
+      "correctIndex": 1,
+      "explanation": "28 ÷ 80 = 7/20 = 0.35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "After 120 trials, an outcome has a relative frequency of 0.15. How many times did it happen? Type the number only.",
+      "latex": "\\text{After } 120\\text{ trials, an outcome has a relative}\\\\ \\text{frequency of } 0.15\\text{. How many times did it happen?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.15 × 120 = 18.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Experiment A: 18 heads in 30 tosses. Experiment B: 33 heads in 60 tosses. Which relative frequency is higher?",
+      "latex": "\\text{Experiment A: } 18\\text{ heads in } 30\\text{ tosses.}\\\\ \\text{Experiment B: } 33\\text{ heads in } 60\\text{ tosses.}\\\\ \\text{Which relative frequency is higher?}",
+      "options": [
+        "\\text{Experiment B}",
+        "\\text{They are equal}",
+        "\\text{You cannot compare them}",
+        "\\text{Experiment A}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 18 ÷ 30 = 0.6. B: 33 ÷ 60 = 0.55. A is higher, even though B has more heads.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An outcome happens 7 times in 35 trials. What is its relative frequency as a percentage?",
+      "latex": "\\text{An outcome happens } 7\\text{ times in } 35\\text{ trials.}\\\\ \\text{What is its relative frequency as a percentage?}",
+      "options": [
+        "20\\%",
+        "7\\%",
+        "80\\%",
+        "5\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "7/35 = 1/5 = 20%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 240 times. In theory, how many times would you expect a 1 or a 2? Type the number only.",
+      "latex": "\\text{A fair die is rolled } 240\\text{ times.}\\\\ \\text{In theory, how many times would you expect a } 1\\text{ or}\\\\ \\text{a } 2\\text{? Type the number only.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(1 or 2) = 2/6 = 1/3, so expect 1/3 × 240 = 80.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In theory, P(blue)=0.25. Blue came up 36 times in 120 spins. How much higher is the relative frequency?",
+      "latex": "\\text{In theory, } P(\\text{blue})=0.25\\text{.}\\\\ \\text{Blue came up } 36\\text{ times in } 120\\text{ spins.}\\\\ \\text{How much higher is the relative frequency?}",
+      "options": [
+        "6",
+        "0.11",
+        "0.05",
+        "0.3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative frequency = 36 ÷ 120 = 0.3. Then 0.3 − 0.25 = 0.05.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these can NOT be a relative frequency?",
+      "latex": "\\text{Which of these can NOT be a relative frequency?}",
+      "options": [
+        "0",
+        "1",
+        "\\dfrac{6}{5}",
+        "\\dfrac{7}{10}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A relative frequency is frequency ÷ trials, so it is between 0 and 1. 6/5 is more than 1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Results of 100 coin tosses: Table: Heads 46, Tails 54. Use them to estimate the tails in 250 tosses. Type the number only.",
+      "latex": "\\text{Results of } 100\\text{ coin tosses:}\\\\ \\begin{array}{c|c} \\text{Heads} & \\text{Tails}\\\\ \\hline 46 & 54 \\end{array}\\\\ \\text{Use them to estimate the tails in } 250\\text{ tosses.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "135"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency of tails = 54/100 = 0.54. Then 0.54 × 250 = 135.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin lands on heads 36 times in 60 tosses. What is the experimental probability of heads?",
+      "latex": "\\text{A coin lands on heads } 36\\text{ times in } 60\\text{ tosses.}\\\\ \\text{What is the experimental probability of heads?}",
+      "options": [
+        "0.6",
+        "0.36",
+        "0.5",
+        "0.4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Experimental probability = relative frequency = 36 ÷ 60 = 0.6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In 25 penalty shots the relative frequency of a goal was 0.64. How many shots missed?",
+      "latex": "\\text{In } 25\\text{ penalty shots the relative frequency of a}\\\\ \\text{goal was } 0.64\\text{. How many shots missed?}",
+      "options": [
+        "16",
+        "36",
+        "64",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Goals = 0.64 × 25 = 16, so misses = 25 − 16 = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Results of 40 spins: Table: Red 14, Blue 11, Green 9, Yellow 6. Find the relative frequency of red or blue. Type it as a decimal.",
+      "latex": "\\text{Results of } 40\\text{ spins:}\\\\ \\begin{array}{cccc} \\text{Red} & \\text{Blue} & \\text{Green} & \\text{Yellow}\\\\ \\hline 14 & 11 & 9 & 6 \\end{array}\\\\ \\text{Find the relative frequency of red or blue.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.625",
+        "5/8",
+        "25/40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Red or blue = 14 + 11 = 25 times. 25 ÷ 40 = 5/8 = 0.625.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four students toss coins to estimate the chance of heads. Whose estimate is most reliable?",
+      "latex": "\\text{Four students toss coins to estimate the chance of}\\\\ \\text{heads. Whose estimate is most reliable?}",
+      "options": [
+        "\\text{Ava: }7\\text{ heads in }10",
+        "\\text{Dee: }510\\text{ heads in }1000",
+        "\\text{Ben: }28\\text{ heads in }50",
+        "\\text{Cal: }45\\text{ heads in }100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dee did by far the most tosses. More trials give a more reliable estimate.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 5 equal sections and 2 are red. It is spun 200 times. How many reds are expected?",
+      "latex": "\\text{A spinner has } 5\\text{ equal sections and } 2\\text{ are red.}\\\\ \\text{It is spun } 200\\text{ times. How many reds are expected?}",
+      "options": [
+        "80",
+        "40",
+        "100",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "P(red) = 2/5, so expect 2/5 × 200 = 80.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair die is rolled 30 times. A 2 comes up 7 times. How many more 2s than expected is this? Type the number only.",
+      "latex": "\\text{A fair die is rolled } 30\\\\ \\text{times. A } 2\\text{ comes up } 7\\text{ times.}\\\\ \\text{How many more 2s than expected is this?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Expected 2s = 1/6 × 30 = 5. So 7 − 5 = 2 more.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about relative frequency is true?",
+      "latex": "\\text{Which statement about relative frequency is true?}",
+      "options": [
+        "\\text{It can be more than }1",
+        "\\text{It never changes}",
+        "\\text{It is between }0\\text{ and }1",
+        "\\text{It always equals theory}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative frequency = frequency ÷ trials, and the frequency is never more than the trials, so it is from 0 to 1.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After 50 tosses, the relative frequency of heads is 0.52. How many tails were there?",
+      "latex": "\\text{After } 50\\text{ tosses, the relative frequency of heads}\\\\ \\text{is } 0.52\\text{. How many tails were there?}",
+      "options": [
+        "26",
+        "24",
+        "48",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heads = 0.52 × 50 = 26, so tails = 50 − 26 = 24.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An outcome happens 45 times in 300 trials. Find its relative frequency. Type the percentage, number only.",
+      "latex": "\\text{An outcome happens } 45\\text{ times in } 300\\\\ \\text{trials. Find its relative frequency.}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "15",
+        "15%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45 ÷ 300 = 3/20 = 15%.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die shows an even number 26 times in 40 rolls. How does this compare with the theoretical probability?",
+      "latex": "\\text{A die shows an even number } 26\\text{ times in } 40\\text{ rolls.}\\\\ \\text{How does this compare with the}\\\\ \\text{theoretical probability?}",
+      "options": [
+        "\\text{Lower by }0.15",
+        "\\text{Higher by }0.26",
+        "\\text{Exactly the same}",
+        "\\text{Higher by }0.15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Experimental = 26 ÷ 40 = 0.65. Theoretical = 3/6 = 0.5. So it is 0.15 higher.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Group A: 12 heads in 20 tosses. Group B: 21 heads in 40 tosses. Combined relative frequency of heads?",
+      "latex": "\\text{Group A: } 12\\text{ heads in } 20\\text{ tosses.}\\\\ \\text{Group B: } 21\\text{ heads in } 40\\text{ tosses.}\\\\ \\text{Combined relative frequency of heads?}",
+      "options": [
+        "\\dfrac{33}{40}",
+        "\\dfrac{11}{20}",
+        "\\dfrac{9}{8}",
+        "\\dfrac{9}{16}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Combine the counts: 12 + 21 = 33 heads in 20 + 40 = 60 tosses, so 33/60 = 11/20.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "rfq7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Blue came up 14 times in 40 spins, then 16 times in the next 60. Find the overall relative frequency of blue. Type it as a decimal.",
+      "latex": "\\text{Blue came up } 14\\text{ times in } 40\\text{ spins,}\\\\ \\text{then } 16\\text{ times in the next } 60\\text{.}\\\\ \\text{Find the overall relative frequency of blue.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.3",
+        "3/10",
+        "30/100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Blue: 14 + 16 = 30 in 100 spins. 30 ÷ 100 = 0.3.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "rfq7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin gave heads 0.7 of the time in 20 tosses. After 2000 tosses, this will most likely be near:",
+      "latex": "\\text{A fair coin gave heads } 0.7\\\\ \\text{of the time in } 20\\text{ tosses.}\\\\ \\text{After } 2000\\text{ tosses, this will most likely be near:}",
+      "options": [
+        "0.7",
+        "1",
+        "0.3",
+        "0.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Over many tosses, the relative frequency settles near the theoretical probability of 0.5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 4 equal sections. In 400 spins, red came up 180 times. What can you say?",
+      "latex": "\\text{A spinner has } 4\\text{ equal sections.}\\\\ \\text{In } 400\\text{ spins, red came up } 180\\text{ times.}\\\\ \\text{What can you say?}",
+      "options": [
+        "\\text{Probably biased to red}",
+        "\\text{Probably fair}",
+        "\\text{Probably biased against red}",
+        "\\text{Too few spins to tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A fair spinner gives about 1/4 × 400 = 100 reds. 180 is far more, over many spins, so it is probably biased to red.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The relative frequency of a drawing pin landing point up is 0.36. Estimate the point-up landings in 250 drops. Type the number only.",
+      "latex": "\\text{The relative frequency of a drawing}\\\\ \\text{pin landing point up is } 0.36\\text{.}\\\\ \\text{Estimate the point-up landings in } 250\\text{ drops.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.36 × 250 = 90.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is used to simulate an event with probability 1/3. Which rule works?",
+      "latex": "\\text{A die is used to simulate an event with}\\\\ \\text{probability } \\frac{1}{3}\\text{. Which rule works?}",
+      "options": [
+        "\\text{Roll 1 means yes}",
+        "\\text{Roll 1, 2 or 3 means yes}",
+        "\\text{Roll 1 or 2 means yes}",
+        "\\text{Roll 1, 2, 3 or 4 means yes}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two of the six faces give 2/6 = 1/3, so 1 or 2 means yes and 3 to 6 means no.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "60 rolls of a die: Table: face 1 came up 8 times, face 2 came up 11 times, face 3 came up 9 times, face 4 came up 10 times, face 5 came up 7 times, face 6 came up 15 times. Which face is furthest from theory?",
+      "latex": "60\\text{ rolls of a die:}\\\\ \\begin{array}{cc|cc} \\text{Face} & \\text{Freq.} & \\text{Face} & \\text{Freq.}\\\\ \\hline 1 & 8 & 4 & 10\\\\ 2 & 11 & 5 & 7\\\\ 3 & 9 & 6 & 15 \\end{array}\\\\ \\text{Which face is furthest from theory?}",
+      "options": [
+        "5",
+        "1",
+        "6",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theory expects 1/6 × 60 = 10 of each face. Face 6 came up 15 times, 5 away: the most.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "rfq7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die is rolled 50 times and shows an odd number 28 times. What is the relative frequency of even? Type the percentage, number only.",
+      "latex": "\\text{A die is rolled } 50\\text{ times and shows an odd number}\\\\ 28\\text{ times. What is the relative frequency of even?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "44",
+        "44%"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Even = 50 − 28 = 22 times. 22 ÷ 50 = 44%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella: 7 heads in 10 tosses. Ollie: 54 heads in 100 tosses. Who better estimates P(heads)?",
+      "latex": "\\text{Ella: } 7\\text{ heads in } 10\\text{ tosses.}\\\\ \\text{Ollie: } 54\\text{ heads in } 100\\text{ tosses.}\\\\ \\text{Who better estimates } P(\\text{heads})\\text{?}",
+      "options": [
+        "\\text{Ollie: more tosses}",
+        "\\text{Ella: more heads}",
+        "\\text{Ella: higher result}",
+        "\\text{Both equally good}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ollie did ten times as many tosses, so his relative frequency (0.54) is more reliable than Ella's (0.7).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin is tossed 50 times. Which number of heads would be most surprising?",
+      "latex": "\\text{A fair coin is tossed } 50\\text{ times.}\\\\ \\text{Which number of heads would be most surprising?}",
+      "options": [
+        "24",
+        "27",
+        "31",
+        "45"
+      ],
+      "correctIndex": 3,
+      "explanation": "About 25 heads are expected. 45 is furthest from 25, so it would be most surprising.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on green 18 times in 60 spins. Estimate the greens in 450 spins. Type the number only.",
+      "latex": "\\text{A spinner lands on green } 18\\text{ times in } 60\\\\ \\text{spins. Estimate the greens in } 450\\text{ spins.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "135"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency = 18/60 = 0.3. Then 0.3 × 450 = 135.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin gave a relative frequency of heads of 0.42 in 50 tosses. How can the estimate get closer to 0.5?",
+      "latex": "\\text{A coin gave a relative frequency}\\\\ \\text{of heads of } 0.42\\text{ in } 50\\text{ tosses.}\\\\ \\text{How can the estimate get closer to } 0.5\\text{?}",
+      "options": [
+        "\\text{Do fewer tosses}",
+        "\\text{Do many more tosses}",
+        "\\text{Start again with 10 tosses}",
+        "\\text{Ignore some results}"
+      ],
+      "correctIndex": 1,
+      "explanation": "More trials usually bring the relative frequency closer to the theoretical probability.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin was tossed 50 times. The relative frequency of heads was 0.46. How many fewer heads than expected?",
+      "latex": "\\text{A fair coin was tossed } 50\\text{ times.}\\\\ \\text{The relative frequency of heads was } 0.46\\text{.}\\\\ \\text{How many fewer heads than expected?}",
+      "options": [
+        "2",
+        "4",
+        "23",
+        "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heads = 0.46 × 50 = 23. Expected = 25. So 25 − 23 = 2 fewer.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Three classes each toss a coin 40 times. They get 18, 23 and 19 heads. Find the combined relative frequency of heads. Type it as a decimal.",
+      "latex": "\\text{Three classes each toss a coin } 40\\\\ \\text{times. They get } 18\\text{, } 23\\text{ and } 19\\text{ heads.}\\\\ \\text{Find the combined relative frequency of heads.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.5",
+        "1/2",
+        "60/120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Heads: 18 + 23 + 19 = 60 in 120 tosses. 60 ÷ 120 = 0.5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "rfq7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A student guesses a multiple-choice answer with 4 options. Which device simulates one guess?",
+      "latex": "\\text{A student guesses a multiple-choice answer with } 4\\\\ \\text{options. Which device simulates one guess?}",
+      "options": [
+        "\\text{A coin}",
+        "\\text{A die}",
+        "\\text{A }4\\text{-part equal spinner}",
+        "\\text{A }3\\text{-part equal spinner}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A correct guess has chance 1/4. A spinner with 4 equal parts, one marked correct, gives the same chance.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "300 spins, 3 equal sections: Table: Red 95, Blue 110, Green 95. What is the best conclusion?",
+      "latex": "300\\text{ spins, } 3\\text{ equal sections:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 95 & 110 & 95 \\end{array}\\\\ \\text{What is the best conclusion?}",
+      "options": [
+        "\\text{It is biased to blue}",
+        "\\text{The spinner is probably fair}",
+        "\\text{It is biased against red}",
+        "\\text{It is certainly fair}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Theory expects 100 of each. 95, 110 and 95 are all close, so the spinner is probably fair. You can never be certain.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rfq7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Records show the canteen sold out of pies on 0.15 of days. Estimate the sell-out days in a 40-day term. Type the number only.",
+      "latex": "\\text{Records show the canteen sold}\\\\ \\text{out of pies on } 0.15\\text{ of days.}\\\\ \\text{Estimate the sell-out days in a } 40\\text{ -day term.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.15 × 40 = 6 days.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "As the number of tosses of a fair coin grows, the relative frequency of heads usually gets:",
+      "latex": "\\text{As the number of tosses of a fair coin grows, the}\\\\ \\text{relative frequency of heads usually gets:}",
+      "options": [
+        "\\text{further from }0.5",
+        "\\text{closer to }1",
+        "\\text{exactly }0.5",
+        "\\text{closer to }0.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "With more trials the relative frequency settles near the theoretical probability, 0.5, but rarely exactly on it.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "rfq7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "After 40 tosses, the relative frequency of heads is 0.45. How many heads in a row would bring it to 0.5?",
+      "latex": "\\text{After } 40\\text{ tosses, the relative}\\\\ \\text{frequency of heads is } 0.45\\text{.}\\\\ \\text{How many heads in a row would bring it to } 0.5\\text{?}",
+      "options": [
+        "2",
+        "4",
+        "20",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are 0.45 × 40 = 18 heads. After 4 more heads: 22 out of 44 = 0.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rfq7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag holds 20 marbles. A marble is drawn and put back 40 times: Table: Red 10, Blue 22, Green 8. Estimate the blue marbles in the bag. Type the number only.",
+      "latex": "\\text{A bag holds } 20\\text{ marbles.}\\\\ \\text{A marble is drawn and put back } 40\\text{ times:}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline 10 & 22 & 8 \\end{array}\\\\ \\text{Estimate the blue marbles in the bag.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Relative frequency of blue = 22/40 = 0.55. Then 0.55 × 20 = 11 blue marbles.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "rfq7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner has 10 equal sections. Some are red. In 500 spins, red came up 148 times. How many sections are red?",
+      "latex": "\\text{A spinner has } 10\\text{ equal sections. Some are red.}\\\\ \\text{In } 500\\text{ spins, red came up } 148\\text{ times.}\\\\ \\text{How many sections are red?}",
+      "options": [
+        "1",
+        "5",
+        "15",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Red came up 148/500 ≈ 0.3 of the time, and 0.3 × 10 = 3. So 3 red sections is most likely.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die gave 10 sixes in 60 rolls, then 38 sixes in the next 180 rolls. Relative frequency of a six overall?",
+      "latex": "\\text{A die gave } 10\\text{ sixes in } 60\\text{ rolls,}\\\\ \\text{then } 38\\text{ sixes in the next } 180\\text{ rolls.}\\\\ \\text{Relative frequency of a six overall?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{17}{90}",
+        "\\dfrac{17}{45}",
+        "\\dfrac{4}{15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Combine the counts: 48 sixes in 240 rolls, so 48/240 = 1/5.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "rfq7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin is tossed 80 times. The relative frequency of heads is 0.4. How many more tails than heads were there? Type the number only.",
+      "latex": "\\text{A coin is tossed } 80\\text{ times.}\\\\ \\text{The relative frequency of heads is } 0.4\\text{.}\\\\ \\text{How many more tails than heads were there?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Heads = 0.4 × 80 = 32, tails = 48. Difference = 16.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which result gives the strongest evidence that a coin is biased?",
+      "latex": "\\text{Which result gives the strongest evidence that a}\\\\ \\text{coin is biased?}",
+      "options": [
+        "6\\text{ heads in }10\\text{ tosses}",
+        "55\\text{ heads in }100\\text{ tosses}",
+        "600\\text{ heads in }1000\\text{ tosses}",
+        "60\\text{ heads in }100\\text{ tosses}"
+      ],
+      "correctIndex": 2,
+      "explanation": "600 heads in 1000 tosses is 0.6 over a huge number of tosses. A fair coin would almost never do that. Small runs vary a lot more.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In theory, P(red)=0.4. In 50 spins red came up 19 times. About how many reds in 5000 spins?",
+      "latex": "\\text{In theory, } P(\\text{red})=0.4\\text{.}\\\\ \\text{In } 50\\text{ spins red came up } 19\\text{ times.}\\\\ \\text{About how many reds in } 5000\\text{ spins?}",
+      "options": [
+        "1900",
+        "2500",
+        "2000",
+        "3000"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the long run the relative frequency settles near the theoretical 0.4, so about 0.4 × 5000 = 2000.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The red count is missing. The relative frequency of red is 0.3. Table: Red ?, Blue 12, Green 9. How many reds were there? Type the number only.",
+      "latex": "\\text{The red count is missing.}\\\\ \\text{The relative frequency of red is } 0.3\\text{.}\\\\ \\begin{array}{c|c|c} \\text{Red} & \\text{Blue} & \\text{Green}\\\\ \\hline ? & 12 & 9 \\end{array}\\\\ \\text{How many reds were there? Type the number only.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Blue and green make 21, which is 0.7 of the spins. So there were 30 spins and 9 reds (9/30 = 0.3).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rfq7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin lands tails 5 times in a row. What is the chance of heads on the next toss?",
+      "latex": "\\text{A fair coin lands tails } 5\\text{ times in a row.}\\\\ \\text{What is the chance of heads on the next toss?}",
+      "options": [
+        "\\text{Still }\\dfrac{1}{2}",
+        "\\text{More than }\\dfrac{1}{2}",
+        "\\text{Less than }\\dfrac{1}{2}",
+        "\\text{Certain: }1"
+      ],
+      "correctIndex": 0,
+      "explanation": "The coin has no memory. Each toss is a new trial, so heads still has a chance of 1/2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rfq7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed 30 times. Which can NOT be the relative frequency of heads?",
+      "latex": "\\text{A coin is tossed } 30\\text{ times.}\\\\ \\text{Which can NOT be the relative frequency of heads?}",
+      "options": [
+        "0.2",
+        "0.5",
+        "0.6",
+        "0.25"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.25 × 30 = 7.5, but the number of heads must be a whole number. The others give 6, 15 and 18.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simulating kicks, 1 to 4 is a goal. Rolls: 3, 6, 1, 5, 4, 2, 6, 4, 1. Find the relative frequency of goals. Type a fraction in simplest form.",
+      "latex": "\\text{Simulating kicks, } 1\\text{ to } 4\\text{ is a goal.}\\\\ \\text{Rolls: }3, 6, 1, 5, 4, 2, 6, 4, 1\\text{.}\\\\ \\text{Find the relative frequency of goals.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/3",
+        "6/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Goals: 6 of the 9 rolls were 1 to 4, so 6/9 = 2/3.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "rfq7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair coin was tossed 200 times and landed heads 46% of the time. How many fewer heads than expected?",
+      "latex": "\\text{A fair coin was tossed } 200\\text{ times}\\\\ \\text{and landed heads } 46\\%\\text{ of the time.}\\\\ \\text{How many fewer heads than expected?}",
+      "options": [
+        "4",
+        "8",
+        "92",
+        "54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heads = 46% of 200 = 92. Expected 100. So 8 fewer.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rfq7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is rolled 600 times. A six has relative frequency 0.25. How many more sixes than a fair die would expect?",
+      "latex": "\\text{A die is rolled } 600\\text{ times.}\\\\ \\text{A six has relative frequency } 0.25\\text{.}\\\\ \\text{How many more sixes than a fair die would expect?}",
+      "options": [
+        "50",
+        "100",
+        "150",
+        "450"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sixes = 0.25 × 600 = 150. A fair die expects 1/6 × 600 = 100. So 50 more.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "rfq7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In theory, P(blue)=1/4. In 80 spins, the relative frequency of blue was 0.05 higher than this. How many blues? Type the number only.",
+      "latex": "\\text{In theory, } P(\\text{blue})=\\frac{1}{4}\\text{.}\\\\ \\text{In } 80\\text{ spins, the relative frequency of blue}\\\\ \\text{was } 0.05\\text{ higher than this. How many blues?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/4 = 0.25, so the relative frequency was 0.25 + 0.05 = 0.3. Then 0.3 × 80 = 24 blues.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "rfq7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin simulates 40 births: heads is a girl. There were 23 heads. Compare the boys' relative frequency with 0.5.",
+      "latex": "\\text{A coin simulates } 40\\text{ births: heads}\\\\ \\text{is a girl. There were } 23\\text{ heads.}\\\\ \\text{Compare the boys' relative frequency with } 0.5\\text{.}",
+      "options": [
+        "0.075\\text{ higher}",
+        "0.425\\text{ lower}",
+        "0.075\\text{ lower}",
+        "0.15\\text{ lower}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Boys = 40 − 23 = 17, so 17 ÷ 40 = 0.425. That is 0.075 lower than 0.5.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "rfq7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Red's relative frequency was 0.3 after 100 spins and 0.35 after 200. How many reds in the last 100?",
+      "latex": "\\text{Red's relative frequency was } 0.3\\\\ \\text{after } 100\\text{ spins and } 0.35\\text{ after } 200\\text{.}\\\\ \\text{How many reds in the last } 100\\text{?}",
+      "options": [
+        "35",
+        "40",
+        "5",
+        "70"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reds at first: 0.3 × 100 = 30. Reds overall: 0.35 × 200 = 70. Second lot: 40.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rfq7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pin is dropped: 12 point up in 30 drops, then 25 in 70 drops. Use all the results to estimate point up in 500 drops. Type the number only.",
+      "latex": "\\text{A pin is dropped: } 12\\text{ point up in}\\\\ 30\\text{ drops, then } 25\\text{ in } 70\\text{ drops.}\\\\ \\text{Use all the results to estimate point up in } 500\\\\ \\text{drops. Type the number only.}",
+      "acceptedAnswers": [
+        "185"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Combined: 37 point up in 100 drops = 0.37. Then 0.37 × 500 = 185.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rfq7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kim: blue in 0.3 of 50 spins. Lee: blue in 0.4 of 150 spins. Best combined estimate of P(blue)?",
+      "latex": "\\text{Kim: blue in } 0.3\\text{ of } 50\\text{ spins.}\\\\ \\text{Lee: blue in } 0.4\\text{ of } 150\\text{ spins.}\\\\ \\text{Best combined estimate of } P(\\text{blue})\\text{?}",
+      "options": [
+        "0.35",
+        "0.7",
+        "0.4",
+        "0.375"
+      ],
+      "correctIndex": 3,
+      "explanation": "Blues: 0.3 × 50 = 15 and 0.4 × 150 = 60. Total 75 in 200 spins = 0.375.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

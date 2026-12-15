@@ -1,0 +1,1901 @@
+{
+  "slug": "data-displays-venn-year7",
+  "title": "Data Displays and Venn Diagrams",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "dsp7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows test scores. Stem-and-leaf plot: 1 | 2 5 8; 2 | 1 3 3 7; 3 | 0 4. Key: 1 | 2 = 12. What is the lowest score?",
+      "latex": "\\text{The plot shows test scores.}\\\\ \\begin{array}{r|l} 1 & 2\\;5\\;8\\\\ 2 & 1\\;3\\;3\\;7\\\\ 3 & 0\\;4 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{What is the lowest score?}",
+      "options": [
+        "2",
+        "12",
+        "1",
+        "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "The first stem is 1 and its first leaf is 2, so the lowest score is 12.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows ages at a sausage sizzle. Stem-and-leaf plot: 4 | 3 7; 5 | 1 2 8; 6 | 0 4 9. Key: 4 | 3 = 43. What is the oldest age? Type the number only.",
+      "latex": "\\text{The plot shows ages at a sausage sizzle.}\\\\ \\begin{array}{r|l} 4 & 3\\;7\\\\ 5 & 1\\;2\\;8\\\\ 6 & 0\\;4\\;9 \\end{array}\\\\ \\text{Key: }4\\,|\\,3=43\\\\ \\text{What is the oldest age? Type the number only.}",
+      "acceptedAnswers": [
+        "69"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The last stem is 6 and its last leaf is 9, so the oldest age is 69.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows ages at a surf club. Stem-and-leaf plot: 3 | 1 5 8; 4 | 2 4 7; 5 | 0 6. Key: 3 | 1 = 31. What is the highest age?",
+      "latex": "\\text{The plot shows ages at a surf club.}\\\\ \\begin{array}{r|l} 3 & 1\\;5\\;8\\\\ 4 & 2\\;4\\;7\\\\ 5 & 0\\;6 \\end{array}\\\\ \\text{Key: }3\\,|\\,1=31\\\\ \\text{What is the highest age?}",
+      "options": [
+        "6",
+        "50",
+        "65",
+        "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "The last stem is 5 and its last leaf is 6, so the highest age is 56.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A stem-and-leaf plot shows some scores. Stem-and-leaf plot: 2 | 2 5 5 8; 3 | 1 3 6 6 9; 4 | 1 4. Key: 2 | 2 = 22. How many scores are shown?",
+      "latex": "\\text{A stem-and-leaf plot shows some scores.}\\\\ \\begin{array}{r|l} 2 & 2\\;5\\;5\\;8\\\\ 3 & 1\\;3\\;6\\;6\\;9\\\\ 4 & 1\\;4 \\end{array}\\\\ \\text{Key: }2\\,|\\,2=22\\\\ \\text{How many scores are shown?}",
+      "options": [
+        "11",
+        "3",
+        "5",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "Count the leaves, not the stems: 4 + 5 + 2 = 11 scores.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a stem-and-leaf plot the key is 2 | 5=25. What value does 7 | 3 show? Type the number only.",
+      "latex": "\\text{In a stem-and-leaf plot the key is}\\\\ 2\\,|\\,5=25\\text{.}\\\\ \\text{What value does } 7\\,|\\,3\\text{ show? Type the number only.}",
+      "acceptedAnswers": [
+        "73"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Stem 7 is the tens digit and leaf 3 is the ones digit, so 7 | 3 means 73.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a stem-and-leaf plot the key is 4 | 7=47. What value does 6 | 2 show?",
+      "latex": "\\text{In a stem-and-leaf plot the key is}\\\\ 4\\,|\\,7=47\\text{.}\\\\ \\text{What value does } 6\\,|\\,2\\text{ show?}",
+      "options": [
+        "26",
+        "8",
+        "62",
+        "6.2"
+      ],
+      "correctIndex": 2,
+      "explanation": "The stem is the tens digit and the leaf is the ones digit, so 6 | 2 means 62.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A dot plot of pets per home: Table: Pets: 0, 1, 2, 3. Homes: 4, 6, 3, 2. What is the mode?",
+      "latex": "\\text{A dot plot of pets per home:}\\\\ \\begin{array}{c|cccc} \\text{Pets}&0&1&2&3\\\\ \\hline \\text{Homes}&4&6&3&2 \\end{array}\\\\ \\text{What is the mode?}",
+      "options": [
+        "6",
+        "0",
+        "1",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tallest column of dots (6 homes) is above 1 pet, so the mode is 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A dot plot of goals in footy games: Table: Goals: 0, 1, 2, 3. Games: 3, 5, 4, 2. How many games are shown? Type the number only.",
+      "latex": "\\text{A dot plot of goals in footy games:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Games}&3&5&4&2 \\end{array}\\\\ \\text{How many games are shown? Type the number only.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each dot is one game. Add the counts: 3 + 5 + 4 + 2 = 14.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A column graph shows canteen votes. Table: Item: Pie, Wrap, Sushi. Votes: 8, 12, 5. How many more chose wrap than sushi?",
+      "latex": "\\text{A column graph shows canteen votes.}\\\\ \\begin{array}{c|ccc} \\text{Item}&\\text{Pie}&\\text{Wrap}&\\text{Sushi}\\\\ \\hline \\text{Votes}&8&12&5 \\end{array}\\\\ \\text{How many more chose wrap than sushi?}",
+      "options": [
+        "7",
+        "17",
+        "12",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wrap got 12 and sushi got 5. 12 − 5 = 7 more.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 25 students, 9 play only netball, 6 only basketball and 4 both. The rest play neither. How many play neither?",
+      "latex": "\\text{Of } 25\\text{ students, } 9\\text{ play only netball, } 6\\text{ only}\\\\ \\text{basketball and } 4\\text{ both. The rest play neither.}\\\\ \\text{How many play neither?}",
+      "options": [
+        "10",
+        "2",
+        "19",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Players: 9 + 6 + 4 = 19. Neither: 25 − 19 = 6.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a Venn diagram, 8 students play only footy, 5 only soccer, 3 both and 4 neither. How many students are there? Type the number only.",
+      "latex": "\\text{In a Venn diagram, } 8\\text{ students play only}\\\\ \\text{footy, } 5\\text{ only soccer, } 3\\text{ both and } 4\\text{ neither.}\\\\ \\text{How many students are there? Type the number only.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add every region, including neither: 8 + 5 + 3 + 4 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 30 students, 11 only surf, 7 only skate and 5 do both. How many students surf?",
+      "latex": "\\text{Of } 30\\text{ students, } 11\\text{ only surf, } 7\\text{ only skate and } 5\\\\ \\text{do both. How many students surf?}",
+      "options": [
+        "11",
+        "16",
+        "23",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Surfers are the 'only surf' group plus the 'both' group: 11 + 5 = 16.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A player's points in 7 games: Stem-and-leaf plot: 2 | 1 3 4 5 6 7; 3 | (no leaves); 4 | (no leaves); 5 | 8. Key: 2 | 1 = 21. Which score is an outlier?",
+      "latex": "\\text{A player's points in } 7\\text{ games:}\\\\ \\begin{array}{r|l} 2 & 1\\;3\\;4\\;5\\;6\\;7\\\\ 3 & \\\\ 4 & \\\\ 5 & 8 \\end{array}\\\\ \\text{Key: }2\\,|\\,1=21\\\\ \\text{Which score is an outlier?}",
+      "options": [
+        "58",
+        "21",
+        "27",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "58 is far away from all the other scores, which are between 21 and 27.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows quiz scores. Stem-and-leaf plot: 2 | 8; 3 | 1 5 8; 4 | 0 4 7; 5 | 2 5. Key: 2 | 8 = 28. How many scores are 40 or more? Type the number only.",
+      "latex": "\\text{The plot shows quiz scores.}\\\\ \\begin{array}{r|l} 2 & 8\\\\ 3 & 1\\;5\\;8\\\\ 4 & 0\\;4\\;7\\\\ 5 & 2\\;5 \\end{array}\\\\ \\text{Key: }2\\,|\\,8=28\\\\ \\text{How many scores are } 40\\text{ or more?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40, 44, 47, 52 and 55 are 40 or more. That is 5 scores.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A column graph shows rain in Perth. Table: Day: Mon, Tue, Wed, Thu. Rain (mm): 6, 14, 9, 11. Which day had the most rain?",
+      "latex": "\\text{A column graph shows rain in Perth.}\\\\ \\begin{array}{c|cccc} \\text{Day}&\\text{Mon}&\\text{Tue}&\\text{Wed}&\\text{Thu}\\\\ \\hline \\text{Rain (mm)}&6&14&9&11 \\end{array}\\\\ \\text{Which day had the most rain?}",
+      "options": [
+        "\\text{Thursday}",
+        "\\text{Wednesday}",
+        "\\text{Tuesday}",
+        "\\text{Monday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tallest column is Tuesday, with 14 mm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "dsp7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Minutes spent on homework: Stem-and-leaf plot: 1 | 4 7 9; 2 | 2 5 5 9; 3 | 1 6; 4 | 3. Key: 1 | 4 = 14. How many values are less than 30?",
+      "latex": "\\text{Minutes spent on homework:}\\\\ \\begin{array}{r|l} 1 & 4\\;7\\;9\\\\ 2 & 2\\;5\\;5\\;9\\\\ 3 & 1\\;6\\\\ 4 & 3 \\end{array}\\\\ \\text{Key: }1\\,|\\,4=14\\\\ \\text{How many values are less than } 30\\text{?}",
+      "options": [
+        "4",
+        "7",
+        "3",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 10s row has 3 values and the 20s row has 4. 3 + 4 = 7.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows shots at goal in netball. Stem-and-leaf plot: 1 | 5 8; 2 | 2 6 9; 3 | 3 7. Key: 1 | 5 = 15. Find the range. Type the number only.",
+      "latex": "\\text{The plot shows shots at goal in netball.}\\\\ \\begin{array}{r|l} 1 & 5\\;8\\\\ 2 & 2\\;6\\;9\\\\ 3 & 3\\;7 \\end{array}\\\\ \\text{Key: }1\\,|\\,5=15\\\\ \\text{Find the range. Type the number only.}",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = highest − lowest = 37 − 15 = 22.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 20 students, 7 have only a cat, 4 only a dog, 5 both and 4 neither. What fraction have both?",
+      "latex": "\\text{Of } 20\\text{ students, } 7\\text{ have only a cat, } 4\\text{ only a dog, } 5\\\\ \\text{both and } 4\\text{ neither. What fraction have both?}",
+      "options": [
+        "\\dfrac{5}{16}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both = 5 of the 20 students, so 5/20 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Heights of seedlings (mm): Stem-and-leaf plot: 3 | 1 4 6 6 6; 4 | 2 5 7; 5 | 1 3. Key: 3 | 1 = 31. What is the mode?",
+      "latex": "\\text{Heights of seedlings (mm):}\\\\ \\begin{array}{r|l} 3 & 1\\;4\\;6\\;6\\;6\\\\ 4 & 2\\;5\\;7\\\\ 5 & 1\\;3 \\end{array}\\\\ \\text{Key: }3\\,|\\,1=31\\\\ \\text{What is the mode?}",
+      "options": [
+        "6",
+        "36",
+        "39",
+        "22"
+      ],
+      "correctIndex": 1,
+      "explanation": "36 appears three times, more than any other value, so the mode is 36.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows laps run by students. Stem-and-leaf plot: 1 | 8; 2 | 2 5 9; 3 | 1 6; 4 | 0. Key: 1 | 8 = 18. What is the median? Type the number only.",
+      "latex": "\\text{The plot shows laps run by students.}\\\\ \\begin{array}{r|l} 1 & 8\\\\ 2 & 2\\;5\\;9\\\\ 3 & 1\\;6\\\\ 4 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{What is the median? Type the number only.}",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are 7 values, so the median is the 4th one: 29.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows ages at a swim class. Stem-and-leaf plot: 1 | 2 6; 2 | 3 5 8; 3 | 4 9; 4 | 1. Key: 1 | 2 = 12. What is the range?",
+      "latex": "\\text{The plot shows ages at a swim class.}\\\\ \\begin{array}{r|l} 1 & 2\\;6\\\\ 2 & 3\\;5\\;8\\\\ 3 & 4\\;9\\\\ 4 & 1 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{What is the range?}",
+      "options": [
+        "8",
+        "30",
+        "41",
+        "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "Range = highest − lowest = 41 − 12 = 29.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points in basketball games: Stem-and-leaf plot: 2 | 4 7; 3 | 1 3 4 8 8; 4 | 2 9. Key: 2 | 4 = 24. What is the median?",
+      "latex": "\\text{Points in basketball games:}\\\\ \\begin{array}{r|l} 2 & 4\\;7\\\\ 3 & 1\\;3\\;4\\;8\\;8\\\\ 4 & 2\\;9 \\end{array}\\\\ \\text{Key: }2\\,|\\,4=24\\\\ \\text{What is the median?}",
+      "options": [
+        "34",
+        "38",
+        "36.5",
+        "33"
+      ],
+      "correctIndex": 0,
+      "explanation": "There are 9 values, so the median is the 5th one: 34.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows bus trip times in minutes. Stem-and-leaf plot: 3 | 5 8; 4 | 1 7; 5 | 2 8; 6 | 3. Key: 3 | 5 = 35. Find the range. Type the number only.",
+      "latex": "\\text{The plot shows bus trip times in minutes.}\\\\ \\begin{array}{r|l} 3 & 5\\;8\\\\ 4 & 1\\;7\\\\ 5 & 2\\;8\\\\ 6 & 3 \\end{array}\\\\ \\text{Key: }3\\,|\\,5=35\\\\ \\text{Find the range. Type the number only.}",
+      "acceptedAnswers": [
+        "28"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Range = 63 − 35 = 28.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Some quiz scores: Stem-and-leaf plot: 2 | 3 7; 3 | 1 3 5 8; 4 | 1 6. Key: 2 | 3 = 23. Which best describes the shape?",
+      "latex": "\\text{Some quiz scores:}\\\\ \\begin{array}{r|l} 2 & 3\\;7\\\\ 3 & 1\\;3\\;5\\;8\\\\ 4 & 1\\;6 \\end{array}\\\\ \\text{Key: }2\\,|\\,3=23\\\\ \\text{Which best describes the shape?}",
+      "options": [
+        "\\text{Tail to the high values}",
+        "\\text{Tail to the low values}",
+        "\\text{Symmetric}",
+        "\\text{Two clusters with a gap}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The rows have 2, 4 and 2 leaves. The data is balanced either side of the middle row.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "dsp7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A dot plot of siblings per student: Table: Siblings: 0, 1, 2, 3. Students: 7, 5, 2, 1. Which best describes the shape?",
+      "latex": "\\text{A dot plot of siblings per student:}\\\\ \\begin{array}{c|cccc} \\text{Siblings}&0&1&2&3\\\\ \\hline \\text{Students}&7&5&2&1 \\end{array}\\\\ \\text{Which best describes the shape?}",
+      "options": [
+        "\\text{Symmetric}",
+        "\\text{Tail to the low values}",
+        "\\text{Tail to the high values}",
+        "\\text{An outlier at }3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Most students have 0 or 1 siblings. The counts get smaller towards 3, so the tail is at the high values.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A dot plot of shoe sizes: Table: Size: 6, 7, 8, 9. Students: 3, 5, 7, 2. What is the mode? Type the number only.",
+      "latex": "\\text{A dot plot of shoe sizes:}\\\\ \\begin{array}{c|cccc} \\text{Size}&6&7&8&9\\\\ \\hline \\text{Students}&3&5&7&2 \\end{array}\\\\ \\text{What is the mode? Type the number only.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Size 8 has the most dots (7 students), so the mode is 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 30 students, 12 play only soccer, 8 only tennis and 5 both. What fraction play only soccer?",
+      "latex": "\\text{Of } 30\\text{ students, } 12\\text{ play only soccer, } 8\\text{ only tennis}\\\\ \\text{and } 5\\text{ both. What fraction play only soccer?}",
+      "options": [
+        "\\dfrac{2}{5}",
+        "\\dfrac{17}{30}",
+        "\\dfrac{12}{25}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only soccer = 12 of all 30 students, so 12/30 = 2/5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 24 people at a Rottnest camp, 10 only swim, 6 only cycle and 3 do both. What fraction do neither?",
+      "latex": "\\text{Of } 24\\text{ people at a Rottnest camp, } 10\\\\ \\text{only swim, } 6\\text{ only cycle and } 3\\text{ do both.}\\\\ \\text{What fraction do neither?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{19}{24}",
+        "\\dfrac{1}{8}",
+        "\\dfrac{5}{24}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Neither = 24 − 10 − 6 − 3 = 5. So the fraction is 5/24.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 40 students, 15 have only a phone, 9 only a tablet and 8 both. What fraction have both? Type a fraction in simplest form.",
+      "latex": "\\text{Of } 40\\text{ students, } 15\\text{ have only a phone, } 9\\text{ only}\\\\ \\text{a tablet and } 8\\text{ both. What fraction have both?}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/5",
+        "8/40",
+        "0.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both = 8 of 40, so 8/40 = 1/5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals in netball quarters: Table: Goals: 0, 1, 2, 3. Quarters: 4, 1, 2, 2. What is the median?",
+      "latex": "\\text{Goals in netball quarters:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Quarters}&4&1&2&2 \\end{array}\\\\ \\text{What is the median?}",
+      "options": [
+        "0",
+        "1",
+        "1.5",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "List the 9 values: 0, 0, 0, 0, 1, 2, 2, 3, 3. The 5th value is 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A column graph shows favourite sports. Table: Sport: Footy, Golf, Swim, Surf. Votes: 9, 7, 5, 4. How many students voted?",
+      "latex": "\\text{A column graph shows favourite sports.}\\\\ \\begin{array}{c|cccc} \\text{Sport}&\\text{Footy}&\\text{Golf}&\\text{Swim}&\\text{Surf}\\\\ \\hline \\text{Votes}&9&7&5&4 \\end{array}\\\\ \\text{How many students voted?}",
+      "options": [
+        "25",
+        "4",
+        "9",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the column heights: 9 + 7 + 5 + 4 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "dsp7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 32 students, 13 do only drama, 9 only music and 4 do both. How many do neither? Type the number only.",
+      "latex": "\\text{Of } 32\\text{ students, } 13\\text{ do only drama, } 9\\text{ only}\\\\ \\text{music and } 4\\text{ do both. How many do neither?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "13 + 9 + 4 = 26 do at least one. 32 − 26 = 6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals kicked in footy games: Table: Goals: 0, 1, 2, 3. Games: 2, 6, 5, 3. How many games had 2 or more goals?",
+      "latex": "\\text{Goals kicked in footy games:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Games}&2&6&5&3 \\end{array}\\\\ \\text{How many games had } 2\\text{ or more goals?}",
+      "options": [
+        "5",
+        "14",
+        "8",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Games with 2 goals: 5. Games with 3 goals: 3. 5 + 3 = 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 students, 14 like only pizza, 10 only pasta, 6 both and 10 neither. What fraction like pizza?",
+      "latex": "\\text{Of } 40\\text{ students, } 14\\text{ like only pizza, } 10\\text{ only pasta,}\\\\ 6\\text{ both and } 10\\text{ neither. What fraction like pizza?}",
+      "options": [
+        "\\dfrac{7}{20}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{3}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pizza = only pizza + both = 14 + 6 = 20. So 20/40 = 1/2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 20 students, 9 play only cricket, 6 only hockey, 2 both, 3 neither. Find the relative frequency of only cricket. Type it as a decimal.",
+      "latex": "\\text{Of } 20\\text{ students, } 9\\text{ play only cricket,}\\\\ 6\\text{ only hockey, } 2\\text{ both, } 3\\text{ neither.}\\\\ \\text{Find the relative frequency of only cricket.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "0.45",
+        "9/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only cricket = 9 out of 20. 9 ÷ 20 = 0.45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A column graph groups these in tens. Stem-and-leaf plot: 1 | 3 7; 2 | 1 4 4 6 8; 3 | 2 5. Key: 1 | 3 = 13. How tall is the 20 to 29 column?",
+      "latex": "\\text{A column graph groups these in tens.}\\\\ \\begin{array}{r|l} 1 & 3\\;7\\\\ 2 & 1\\;4\\;4\\;6\\;8\\\\ 3 & 2\\;5 \\end{array}\\\\ \\text{Key: }1\\,|\\,3=13\\\\ \\text{How tall is the } 20\\text{ to } 29\\text{ column?}",
+      "options": [
+        "2",
+        "9",
+        "28",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 20s row has 5 leaves (21, 24, 24, 26, 28), so that column is 5 tall.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Scores of 10 students: Stem-and-leaf plot: 2 | 1 4 6; 3 | 0 3 5 7; 4 | 1 4 8. Key: 2 | 1 = 21. What is the median?",
+      "latex": "\\text{Scores of } 10\\text{ students:}\\\\ \\begin{array}{r|l} 2 & 1\\;4\\;6\\\\ 3 & 0\\;3\\;5\\;7\\\\ 4 & 1\\;4\\;8 \\end{array}\\\\ \\text{Key: }2\\,|\\,1=21\\\\ \\text{What is the median?}",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "34.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "With 10 values, the median is halfway between the 5th and 6th: (33 + 35) ÷ 2 = 34.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Times (seconds) to run 300 m: Stem-and-leaf plot: 4 | 2 5 8; 5 | 1 4 7; 6 | 0 3. Key: 4 | 2 = 42. What is the median? Type the number only.",
+      "latex": "\\text{Times (seconds) to run } 300\\text{ m:}\\\\ \\begin{array}{r|l} 4 & 2\\;5\\;8\\\\ 5 & 1\\;4\\;7\\\\ 6 & 0\\;3 \\end{array}\\\\ \\text{Key: }4\\,|\\,2=42\\\\ \\text{What is the median? Type the number only.}",
+      "acceptedAnswers": [
+        "52.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 values, so take the 4th and 5th: (51 + 54) ÷ 2 = 52.5.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Long jumps (metres) at a carnival: Stem-and-leaf plot: 2 | 8; 3 | 1 4 5 7; 4 | 0 2 6. Key: 2 | 8 = 2.8 m. What is the range in metres?",
+      "latex": "\\text{Long jumps (metres) at a carnival:}\\\\ \\begin{array}{r|l} 2 & 8\\\\ 3 & 1\\;4\\;5\\;7\\\\ 4 & 0\\;2\\;6 \\end{array}\\\\ \\text{Key: }2\\,|\\,8=2.8\\text{ m}\\\\ \\text{What is the range in metres?}",
+      "options": [
+        "18",
+        "4.6",
+        "2",
+        "1.8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Highest 4.6 m, lowest 2.8 m. Range = 4.6 − 2.8 = 1.8 m.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 50 students, 18 catch only a bus, 14 only a train and 10 both. What percentage catch both?",
+      "latex": "\\text{Of } 50\\text{ students, } 18\\text{ catch only a bus, } 14\\text{ only a}\\\\ \\text{train and } 10\\text{ both. What percentage catch both?}",
+      "options": [
+        "20\\%",
+        "10\\%",
+        "56\\%",
+        "16\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both = 10 out of 50 = 20 out of 100 = 20%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 25 students, 9 are only in art club, 7 only in chess club and 4 in both. What percentage are in neither? Type the percentage, number only.",
+      "latex": "\\text{Of } 25\\text{ students, } 9\\text{ are only in art}\\\\ \\text{club, } 7\\text{ only in chess club and } 4\\text{ in}\\\\ \\text{both. What percentage are in neither?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Neither = 25 − 20 = 5. 5 out of 25 = 20 out of 100 = 20%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 36 students, 14 play only hockey, 10 only netball and 6 both. What fraction play exactly one sport?",
+      "latex": "\\text{Of } 36\\text{ students, } 14\\text{ play only}\\\\ \\text{hockey, } 10\\text{ only netball and } 6\\text{ both.}\\\\ \\text{What fraction play exactly one sport?}",
+      "options": [
+        "\\dfrac{5}{6}",
+        "\\dfrac{7}{18}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exactly one = only hockey + only netball = 24. 24/36 = 2/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 30 students, 9 play only soccer, 11 only tennis and 4 both. What fraction do NOT play soccer?",
+      "latex": "\\text{Of } 30\\text{ students, } 9\\text{ play only soccer, } 11\\text{ only tennis}\\\\ \\text{and } 4\\text{ both. What fraction do NOT play soccer?}",
+      "options": [
+        "\\dfrac{11}{30}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{17}{30}",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Not soccer = only tennis + neither. Neither = 6, so 11 + 6 = 17. That is 17/30.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Heights of seedlings (cm): Stem-and-leaf plot: 1 | 4 7; 2 | 1 3 6; 3 | 2 5. Key: 1 | 4 = 1.4 cm. Find the range. Type it as a decimal.",
+      "latex": "\\text{Heights of seedlings (cm):}\\\\ \\begin{array}{r|l} 1 & 4\\;7\\\\ 2 & 1\\;3\\;6\\\\ 3 & 2\\;5 \\end{array}\\\\ \\text{Key: } 1\\,|\\,4=1.4\\text{ cm Find the range.}\\\\ \\text{Type it as a decimal.}",
+      "acceptedAnswers": [
+        "2.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Highest 3.5 cm, lowest 1.4 cm. 3.5 − 1.4 = 2.1 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Minutes spent at the beach: Stem-and-leaf plot: 1 | 1 3 4 5 6; 2 | (no leaves); 3 | (no leaves); 4 | 2 5 7. Key: 1 | 1 = 11. Which best describes the shape?",
+      "latex": "\\text{Minutes spent at the beach:}\\\\ \\begin{array}{r|l} 1 & 1\\;3\\;4\\;5\\;6\\\\ 2 & \\\\ 3 & \\\\ 4 & 2\\;5\\;7 \\end{array}\\\\ \\text{Key: }1\\,|\\,1=11\\\\ \\text{Which best describes the shape?}",
+      "options": [
+        "\\text{Two clusters with a gap}",
+        "\\text{Symmetric}",
+        "\\text{Tail to the high values}",
+        "\\text{Tail to the low values}"
+      ],
+      "correctIndex": 0,
+      "explanation": "There is a group in the 10s and another in the 40s, with nothing in the 20s or 30s.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kicks in 7 footy games: Stem-and-leaf plot: 1 | 2 5 6 8; 2 | 1 3; 3 | (no leaves); 4 | 7. Key: 1 | 2 = 12. If the outlier is removed, the range:",
+      "latex": "\\text{Kicks in } 7\\text{ footy games:}\\\\ \\begin{array}{r|l} 1 & 2\\;5\\;6\\;8\\\\ 2 & 1\\;3\\\\ 3 & \\\\ 4 & 7 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{If the outlier is removed, the range:}",
+      "options": [
+        "\\text{Falls by }35",
+        "\\text{Falls by }11",
+        "\\text{Stays the same}",
+        "\\text{Falls by }24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Range with 47: 47 − 12 = 35. Without: 23 − 12 = 11. It falls by 24.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 30 students, 8 play only guitar, 7 only piano and 5 both. What fraction play exactly one? Type a fraction in simplest form.",
+      "latex": "\\text{Of } 30\\text{ students, } 8\\text{ play only guitar, } 7\\text{ only piano}\\\\ \\text{and } 5\\text{ both. What fraction play exactly one?}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/2",
+        "15/30",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Exactly one = 8 + 7 = 15. 15/30 = 1/2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Siblings of students in a class: Table: Siblings: 0, 1, 2, 3. Students: 4, 8, 5, 3. What fraction have 2 or more siblings?",
+      "latex": "\\text{Siblings of students in a class:}\\\\ \\begin{array}{c|cccc} \\text{Siblings}&0&1&2&3\\\\ \\hline \\text{Students}&4&8&5&3 \\end{array}\\\\ \\text{What fraction have } 2\\text{ or more siblings?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{3}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 or more: 5 + 3 = 8. Total: 20. 8/20 = 2/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ages of people in a Fremantle choir: Stem-and-leaf plot: 1 | 8; 2 | 2 5 7; 3 | 1 4 8; 4 | 0 5. Key: 1 | 8 = 18. How many are 25 to 40, including both?",
+      "latex": "\\text{Ages of people in a Fremantle choir:}\\\\ \\begin{array}{r|l} 1 & 8\\\\ 2 & 2\\;5\\;7\\\\ 3 & 1\\;4\\;8\\\\ 4 & 0\\;5 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{How many are } 25\\text{ to } 40\\text{, including both?}",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "25, 27, 31, 34, 38 and 40 are from 25 to 40. That is 6 people.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Goals scored by a soccer team: Table: Goals: 0, 1, 2, 3. Games: 2, 4, 3, 1. How many goals were scored in total? Type the number only.",
+      "latex": "\\text{Goals scored by a soccer team:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Games}&2&4&3&1 \\end{array}\\\\ \\text{How many goals were scored in total?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0 × 2 + 1 × 4 + 2 × 3 + 3 × 1 = 0 + 4 + 6 + 3 = 13 goals.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Scores out of 50 on a test: Stem-and-leaf plot: 1 | 9; 2 | 3 6 8; 3 | 0 3 5 8; 4 | 1 4. Key: 1 | 9 = 19. What percentage are 30 or more?",
+      "latex": "\\text{Scores out of } 50\\text{ on a test:}\\\\ \\begin{array}{r|l} 1 & 9\\\\ 2 & 3\\;6\\;8\\\\ 3 & 0\\;3\\;5\\;8\\\\ 4 & 1\\;4 \\end{array}\\\\ \\text{Key: }1\\,|\\,9=19\\\\ \\text{What percentage are } 30\\text{ or more?}",
+      "options": [
+        "40\\%",
+        "6\\%",
+        "60\\%",
+        "50\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 of the 10 scores are 30 or more. 6 out of 10 = 60%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 28 students, 10 like only maths, 6 only art and 8 both. What fraction like maths?",
+      "latex": "\\text{Of } 28\\text{ students, } 10\\text{ like only maths, } 6\\text{ only art and}\\\\ 8\\text{ both. What fraction like maths?}",
+      "options": [
+        "\\dfrac{5}{14}",
+        "\\dfrac{9}{14}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{2}{7}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maths = only maths + both = 10 + 8 = 18. 18/28 = 9/14.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Points scored by netball players: Stem-and-leaf plot: 1 | 2 8; 2 | 3 5 6 9; 3 | 1 4 8; 4 | 0. Key: 1 | 2 = 12. How many scored more than 25? Type the number only.",
+      "latex": "\\text{Points scored by netball players:}\\\\ \\begin{array}{r|l} 1 & 2\\;8\\\\ 2 & 3\\;5\\;6\\;9\\\\ 3 & 1\\;4\\;8\\\\ 4 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{How many scored more than } 25\\text{?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "26, 29, 31, 34, 38 and 40 are more than 25. That is 6.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Quiz scores: Stem-and-leaf plot: 2 | 2 5 5 9; 3 | 1 4 6 8; 4 | 0. Key: 2 | 2 = 22. Find the median minus the mode.",
+      "latex": "\\text{Quiz scores:}\\\\ \\begin{array}{r|l} 2 & 2\\;5\\;5\\;9\\\\ 3 & 1\\;4\\;6\\;8\\\\ 4 & 0 \\end{array}\\\\ \\text{Key: }2\\,|\\,2=22\\\\ \\text{Find the median minus the mode.}",
+      "options": [
+        "9",
+        "2",
+        "18",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Median = 5th value = 31. Mode = 25. 31 − 25 = 6.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 1: 7A leaves 8, 7B leaves none; stem 2: 7A leaves 3 5 7, 7B leaves 1 4 9; stem 3: 7A leaves 1 4, 7B leaves 2 5 6 8. Key: 3 | 2 | 5 is 23 (7A) and 25 (7B). What is the highest score in 7A?",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8 & 1 & \\\\ 7\\;5\\;3 & 2 & 1\\;4\\;9\\\\ 4\\;1 & 3 & 2\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (7A), } 25\\text{ (7B) What is the}\\\\ \\text{highest score in 7A?}",
+      "options": [
+        "31",
+        "34",
+        "38",
+        "43"
+      ],
+      "correctIndex": 1,
+      "explanation": "7A's leaves are on the left and read outwards from the stem. Stem 3 has leaves 1 and 4, so the highest is 34.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 1: 7A leaves 8, 7B leaves none; stem 2: 7A leaves 3 5 7, 7B leaves 1 4 9; stem 3: 7A leaves 1 4, 7B leaves 2 5 6 8. Key: 3 | 2 | 5 is 23 (7A) and 25 (7B). What is the lowest score in 7B? Type the number only.",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8 & 1 & \\\\ 7\\;5\\;3 & 2 & 1\\;4\\;9\\\\ 4\\;1 & 3 & 2\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (7A), } 25\\text{ (7B) What is the}\\\\ \\text{lowest score in 7B? Type the number only.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7B is on the right. The first stem with a 7B leaf is 2, and its first leaf is 1, so 21.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 1: 7A leaves 8, 7B leaves none; stem 2: 7A leaves 3 5 7, 7B leaves 1 4 9; stem 3: 7A leaves 1 4, 7B leaves 2 5 6 8. Key: 3 | 2 | 5 is 23 (7A) and 25 (7B). Which class has the larger range?",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8 & 1 & \\\\ 7\\;5\\;3 & 2 & 1\\;4\\;9\\\\ 4\\;1 & 3 & 2\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (7A), } 25\\text{ (7B) Which class has}\\\\ \\text{the larger range?}",
+      "options": [
+        "\\text{7A, by }1",
+        "\\text{Same range}",
+        "\\text{7B, by }4",
+        "\\text{7B, by }1"
+      ],
+      "correctIndex": 3,
+      "explanation": "7A: 34 − 18 = 16. 7B: 38 − 21 = 17. So 7B has the larger range, by 1.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a stem-and-leaf plot, the lowest value is 14 and the range is 35. What is the highest value?",
+      "latex": "\\text{In a stem-and-leaf plot, the lowest value is } 14\\\\ \\text{and the range is } 35\\text{. What is the highest value?}",
+      "options": [
+        "49",
+        "21",
+        "35",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Range = highest − lowest, so highest = lowest + range = 14 + 35 = 49.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 28 students, 17 play netball, including 6 who also play basketball. How many play only netball? Type the number only.",
+      "latex": "\\text{Of } 28\\text{ students, } 17\\text{ play netball, including } 6\\text{ who}\\\\ \\text{also play basketball. How many play only netball?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only netball = 17 − 6 = 11.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 30 students, 18 play soccer, including 5 who also play tennis. How many play only soccer?",
+      "latex": "\\text{Of } 30\\text{ students, } 18\\text{ play soccer, including } 5\\text{ who}\\\\ \\text{also play tennis. How many play only soccer?}",
+      "options": [
+        "23",
+        "18",
+        "13",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 18 soccer players include the 5 who play both. Only soccer = 18 − 5 = 13.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 students, a quarter play both sports, 12 only hockey and 9 only netball. How many play neither?",
+      "latex": "\\text{Of } 40\\text{ students, a quarter play both}\\\\ \\text{sports, } 12\\text{ only hockey and } 9\\text{ only netball.}\\\\ \\text{How many play neither?}",
+      "options": [
+        "19",
+        "31",
+        "9",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both = ¼ × 40 = 10. Neither = 40 − 12 − 9 − 10 = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a stem-and-leaf plot, the highest value is 63 and the range is 38. What is the lowest value? Type the number only.",
+      "latex": "\\text{In a stem-and-leaf plot, the highest value is } 63\\\\ \\text{and the range is } 38\\text{. What is the lowest value?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Lowest = highest − range = 63 − 38 = 25.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "dsp7-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A column graph shows scores grouped in tens. What does a stem-and-leaf plot show that the column graph does not?",
+      "latex": "\\text{A column graph shows scores grouped in tens.}\\\\ \\text{What does a stem-and-leaf plot show that the}\\\\ \\text{column graph does not?}",
+      "options": [
+        "\\text{Each actual score}",
+        "\\text{How many in each group}",
+        "\\text{The shape of the data}",
+        "\\text{Which group is biggest}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both displays show how many scores are in each group and the shape. Only the stem-and-leaf plot keeps every actual score.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points in 8 basketball games: Stem-and-leaf plot: 2 | 3 6 8; 3 | 1 4 7; 4 | 0 5. Key: 2 | 3 = 23. Add 50. What is the new median?",
+      "latex": "\\text{Points in } 8\\text{ basketball games:}\\\\ \\begin{array}{r|l} 2 & 3\\;6\\;8\\\\ 3 & 1\\;4\\;7\\\\ 4 & 0\\;5 \\end{array}\\\\ \\text{Key: }2\\,|\\,3=23\\\\ \\text{Add } 50\\text{. What is the new median?}",
+      "options": [
+        "32.5",
+        "31",
+        "37",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "Now there are 9 scores, so the median is the 5th: 34. (It was 32.5 before.)",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 35 students, one fifth play neither sport. 10 play only footy and 9 only cricket. How many play both? Type the number only.",
+      "latex": "\\text{Of } 35\\text{ students, one fifth play neither}\\\\ \\text{sport. } 10\\text{ play only footy and } 9\\text{ only cricket.}\\\\ \\text{How many play both? Type the number only.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Neither = ⅕ × 35 = 7. Both = 35 − 7 − 10 − 9 = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 50 students, 16 have only a bike, 12 only a scooter and 7 both. Find the relative frequency of both.",
+      "latex": "\\text{Of } 50\\text{ students, } 16\\text{ have only a}\\\\ \\text{bike, } 12\\text{ only a scooter and } 7\\text{ both.}\\\\ \\text{Find the relative frequency of both.}",
+      "options": [
+        "0.07",
+        "0.14",
+        "0.2",
+        "0.46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both = 7 out of 50 = 14 out of 100 = 0.14.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals in netball quarters: Table: Goals: 0, 1, 2, 3. Quarters: 0, 4, 6, 3. What is the range of the goals?",
+      "latex": "\\text{Goals in netball quarters:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Quarters}&0&4&6&3 \\end{array}\\\\ \\text{What is the range of the goals?}",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "No quarter had 0 goals, so the lowest value is 1. The highest is 3, so the range is 3 − 1 = 2.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Minutes to walk to school: Stem-and-leaf plot: 1 | 4 6 7 9; 2 | 1 3; 3 | (no leaves); 4 | 8. Key: 1 | 4 = 14. The outlier is removed. Find the new median. Type the number only.",
+      "latex": "\\text{Minutes to walk to school:}\\\\ \\begin{array}{r|l} 1 & 4\\;6\\;7\\;9\\\\ 2 & 1\\;3\\\\ 3 & \\\\ 4 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,4=14\\\\ \\text{The outlier is removed. Find the new median.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Without 48 there are 6 values: the median is (17 + 19) ÷ 2 = 18.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals per game for two teams: Table: Goals: 0, 1, 2, 3. Team A: 1, 3, 4, 1. Team B: 3, 4, 1, 1. Which team has the higher median?",
+      "latex": "\\text{Goals per game for two teams:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Team A}&1&3&4&1\\\\ \\text{Team B}&3&4&1&1 \\end{array}\\\\ \\text{Which team has the higher median?}",
+      "options": [
+        "\\text{Team B, by }1",
+        "\\text{Team A, by }2",
+        "\\text{Team A, by }1",
+        "\\text{Same median}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each team has 9 games, so take the 5th value. Team A: 0,1,1,1,2,… gives 2. Team B: 0,0,0,1,1,… gives 1.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 32 students, 20 play soccer and 14 play tennis. 6 play both. What fraction play tennis but not soccer?",
+      "latex": "\\text{Of } 32\\text{ students, } 20\\text{ play soccer}\\\\ \\text{and } 14\\text{ play tennis. } 6\\text{ play both.}\\\\ \\text{What fraction play tennis but not soccer?}",
+      "options": [
+        "\\dfrac{7}{16}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{16}",
+        "\\dfrac{1}{8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tennis but not soccer = 14 − 6 = 8. 8/32 = 1/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 24 students, 9 only surf, 5 only skate and 6 do both. What percentage do both? Type the percentage, number only.",
+      "latex": "\\text{Of } 24\\text{ students, } 9\\text{ only surf, } 5\\text{ only skate}\\\\ \\text{and } 6\\text{ do both. What percentage do both?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both = 6/24 = 1/4 = 25%.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Prices of school shoes (dollars): Stem-and-leaf plot: 5 | 1 3 4 5 6 7 8; 6 | (no leaves); 7 | (no leaves); 8 | 9. Key: 5 | 1 = 51. Which best describes the data?",
+      "latex": "\\text{Prices of school shoes (dollars):}\\\\ \\begin{array}{r|l} 5 & 1\\;3\\;4\\;5\\;6\\;7\\;8\\\\ 6 & \\\\ 7 & \\\\ 8 & 9 \\end{array}\\\\ \\text{Key: }5\\,|\\,1=51\\\\ \\text{Which best describes the data?}",
+      "options": [
+        "\\text{Symmetric, no outliers}",
+        "\\text{Two even clusters}",
+        "\\text{Evenly spread out}",
+        "\\text{Clustered, with an outlier}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Seven prices are bunched from 51 to 58. 89 is far away from them, so it is an outlier.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points scored by two teams: Back-to-back stem-and-leaf plot (Reds on the left, Blues on the right): stem 1: Reds leaves 2 5, Blues leaves 9; stem 2: Reds leaves 1 4 6 8, Blues leaves 7 8; stem 3: Reds leaves 3, Blues leaves 1 3 5 6 8. Key: 3 | 2 | 5 is 23 (Reds) and 25 (Blues). What is the median for the Blues?",
+      "latex": "\\text{Points scored by two teams:}\\\\ \\begin{array}{r|c|l} \\text{Reds} & & \\text{Blues}\\\\ \\hline 5\\;2 & 1 & 9\\\\ 8\\;6\\;4\\;1 & 2 & 7\\;8\\\\ 3 & 3 & 1\\;3\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (Reds), } 25\\text{ (Blues) What is}\\\\ \\text{the median for the Blues?}",
+      "options": [
+        "24",
+        "32",
+        "31",
+        "33"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Blues have 8 scores. Median = (4th + 5th) ÷ 2 = (31 + 33) ÷ 2 = 32.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Points scored by two teams: Back-to-back stem-and-leaf plot (Reds on the left, Blues on the right): stem 1: Reds leaves 2 5, Blues leaves 9; stem 2: Reds leaves 1 4 6 8, Blues leaves 7 8; stem 3: Reds leaves 3, Blues leaves 1 3 5 6 8. Key: 3 | 2 | 5 is 23 (Reds) and 25 (Blues). What is the range for the Reds? Type the number only.",
+      "latex": "\\text{Points scored by two teams:}\\\\ \\begin{array}{r|c|l} \\text{Reds} & & \\text{Blues}\\\\ \\hline 5\\;2 & 1 & 9\\\\ 8\\;6\\;4\\;1 & 2 & 7\\;8\\\\ 3 & 3 & 1\\;3\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (Reds), } 25\\text{ (Blues) What is}\\\\ \\text{the range for the Reds? Type the number only.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reds: highest 33, lowest 12. Range = 33 − 12 = 21.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "dsp7-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points scored by two teams: Back-to-back stem-and-leaf plot (Reds on the left, Blues on the right): stem 1: Reds leaves 2 5, Blues leaves 9; stem 2: Reds leaves 1 4 6 8, Blues leaves 7 8; stem 3: Reds leaves 3, Blues leaves 1 3 5 6 8. Key: 3 | 2 | 5 is 23 (Reds) and 25 (Blues). Compare the medians.",
+      "latex": "\\text{Points scored by two teams:}\\\\ \\begin{array}{r|c|l} \\text{Reds} & & \\text{Blues}\\\\ \\hline 5\\;2 & 1 & 9\\\\ 8\\;6\\;4\\;1 & 2 & 7\\;8\\\\ 3 & 3 & 1\\;3\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (Reds), } 25\\text{ (Blues)}\\\\ \\text{Compare the medians.}",
+      "options": [
+        "\\text{Reds higher, by }8",
+        "\\text{Blues higher, by }2",
+        "\\text{Same median}",
+        "\\text{Blues higher, by }8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reds median = 4th of 7 = 24. Blues median = 32. Difference = 8.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 students, 20 play footy, 15 play soccer and 6 play both. How many play neither?",
+      "latex": "\\text{Of } 40\\text{ students, } 20\\text{ play footy, } 15\\text{ play soccer and}\\\\ 6\\text{ play both. How many play neither?}",
+      "options": [
+        "11",
+        "5",
+        "17",
+        "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only footy = 14, only soccer = 9, both = 6: 29 play. Neither = 40 − 29 = 11.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 36 students, 20 do drama, 14 do music and 5 do both. How many do neither? Type the number only.",
+      "latex": "\\text{Of } 36\\text{ students, } 20\\text{ do drama, } 14\\text{ do music and } 5\\text{ do}\\\\ \\text{both. How many do neither? Type the number only.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only drama 15, only music 9, both 5: 29 in total. 36 − 29 = 7.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 45 students, 25 like footy, 18 like cricket and 8 like both. What fraction like exactly one?",
+      "latex": "\\text{Of } 45\\text{ students, } 25\\text{ like footy, } 18\\text{ like cricket and}\\\\ 8\\text{ like both. What fraction like exactly one?}",
+      "options": [
+        "\\dfrac{43}{45}",
+        "\\dfrac{7}{9}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{2}{9}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only footy 17, only cricket 10. Exactly one = 27. 27/45 = 3/5.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One leaf is hidden. The median is 25.5. Stem-and-leaf plot: 1 | 2 5; 2 | 1 ? 8; 3 | 0 3 7. Key: 1 | 2 = 12. What is the hidden leaf?",
+      "latex": "\\text{One leaf is hidden. The median is } 25.5\\text{.}\\\\ \\begin{array}{r|l} 1 & 2\\;5\\\\ 2 & 1\\;\\square\\;8\\\\ 3 & 0\\;3\\;7 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{What is the hidden leaf?}",
+      "options": [
+        "23",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 values, so the median is halfway between the 4th and 5th. (23 + 28) ÷ 2 = 25.5, so the hidden value is 23 and its leaf is 3.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "One leaf is hidden. The median is 29. Stem-and-leaf plot: 2 | 2 5 7; 3 | ? 4 6. Key: 2 | 2 = 22. What is the hidden value? Type the number only.",
+      "latex": "\\text{One leaf is hidden. The median is } 29\\text{.}\\\\ \\begin{array}{r|l} 2 & 2\\;5\\;7\\\\ 3 & \\square\\;4\\;6 \\end{array}\\\\ \\text{Key: }2\\,|\\,2=22\\\\ \\text{What is the hidden value? Type the number only.}",
+      "acceptedAnswers": [
+        "31"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 values, so the median is halfway between the 3rd and 4th. 27 + ? = 2 × 29 = 58, so the hidden value is 31.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ages of children at a party: Stem-and-leaf plot: 1 | 1 4 5 7 8; 2 | (no leaves); 3 | (no leaves); 4 | 2. Key: 1 | 1 = 11. Remove the outlier. The range falls by:",
+      "latex": "\\text{Ages of children at a party:}\\\\ \\begin{array}{r|l} 1 & 1\\;4\\;5\\;7\\;8\\\\ 2 & \\\\ 3 & \\\\ 4 & 2 \\end{array}\\\\ \\text{Key: }1\\,|\\,1=11\\\\ \\text{Remove the outlier. The range falls by:}",
+      "options": [
+        "24",
+        "31",
+        "7",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "With 42: 42 − 11 = 31. Without: 18 − 11 = 7. It falls by 24.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Goals per game for two teams: Table: Goals: 0, 1, 2, 3. Team A: 1, 4, 3, 0. Team B: 0, 2, 4, 3. Which statement is true?",
+      "latex": "\\text{Goals per game for two teams:}\\\\ \\begin{array}{c|cccc} \\text{Goals}&0&1&2&3\\\\ \\hline \\text{Team A}&1&4&3&0\\\\ \\text{Team B}&0&2&4&3 \\end{array}\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{Same range, same median}",
+        "\\text{A has the larger range}",
+        "\\text{A has the higher median}",
+        "\\text{Same range, B higher median}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 0 to 2, range 2, median 1. B: 1 to 3, range 2, median 2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 60 students, 21 play hockey. The relative frequency of playing hockey and tennis is 0.15. How many play only hockey? Type the number only.",
+      "latex": "\\text{Of } 60\\text{ students, } 21\\text{ play hockey.}\\\\ \\text{The relative frequency of playing hockey and}\\\\ \\text{tennis is } 0.15\\text{. How many play only hockey?}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both = 0.15 × 60 = 9. Only hockey = 21 − 9 = 12.",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "dsp7-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 students, 8 play both and 6 only tennis. Only soccer has relative frequency 0.3. How many play neither?",
+      "latex": "\\text{Of } 40\\text{ students, } 8\\text{ play both and } 6\\text{ only tennis.}\\\\ \\text{Only soccer has relative frequency } 0.3\\text{.}\\\\ \\text{How many play neither?}",
+      "options": [
+        "26",
+        "14",
+        "22",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only soccer = 0.3 × 40 = 12. Neither = 40 − 12 − 8 − 6 = 14.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "These go in a column graph in tens. Stem-and-leaf plot: 1 | 3 6 8; 2 | 1 2 5 7 9; 3 | 4 6. Key: 1 | 3 = 13. What are the column heights?",
+      "latex": "\\text{These go in a column graph in tens.}\\\\ \\begin{array}{r|l} 1 & 3\\;6\\;8\\\\ 2 & 1\\;2\\;5\\;7\\;9\\\\ 3 & 4\\;6 \\end{array}\\\\ \\text{Key: }1\\,|\\,3=13\\\\ \\text{What are the column heights?}",
+      "options": [
+        "3,\\ 5,\\ 2",
+        "1,\\ 2,\\ 3",
+        "2,\\ 5,\\ 3",
+        "3,\\ 6,\\ 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Count the leaves in each row: 3, 5, 2. Each row becomes one column.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Points scored by two teams: Back-to-back stem-and-leaf plot (Reds on the left, Blues on the right): stem 1: Reds leaves 2 5, Blues leaves 9; stem 2: Reds leaves 1 4 6 8, Blues leaves 7 8; stem 3: Reds leaves 3, Blues leaves 1 3 5 6 8. Key: 3 | 2 | 5 is 23 (Reds) and 25 (Blues). How much bigger is the Reds' range? Type the number only.",
+      "latex": "\\text{Points scored by two teams:}\\\\ \\begin{array}{r|c|l} \\text{Reds} & & \\text{Blues}\\\\ \\hline 5\\;2 & 1 & 9\\\\ 8\\;6\\;4\\;1 & 2 & 7\\;8\\\\ 3 & 3 & 1\\;3\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (Reds), } 25\\text{ (Blues) How much}\\\\ \\text{bigger is the Reds' range? Type the number only.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reds: 33 − 12 = 21. Blues: 38 − 19 = 19. 21 − 19 = 2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 80 students, 30 only walk to school, 25 only ride and 9 do both. What percentage do neither?",
+      "latex": "\\text{Of } 80\\text{ students, } 30\\text{ only walk to school, } 25\\text{ only}\\\\ \\text{ride and } 9\\text{ do both. What percentage do neither?}",
+      "options": [
+        "16\\%",
+        "31.25\\%",
+        "20\\%",
+        "80\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither = 80 − 64 = 16. 16/80 = 1/5 = 20%.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Points scored by two teams: Back-to-back stem-and-leaf plot (Reds on the left, Blues on the right): stem 1: Reds leaves 2 5, Blues leaves 9; stem 2: Reds leaves 1 4 6 8, Blues leaves 7 8; stem 3: Reds leaves 3, Blues leaves 1 3 5 6 8. Key: 3 | 2 | 5 is 23 (Reds) and 25 (Blues). Which describes the Blues' scores?",
+      "latex": "\\text{Points scored by two teams:}\\\\ \\begin{array}{r|c|l} \\text{Reds} & & \\text{Blues}\\\\ \\hline 5\\;2 & 1 & 9\\\\ 8\\;6\\;4\\;1 & 2 & 7\\;8\\\\ 3 & 3 & 1\\;3\\;5\\;6\\;8 \\end{array}\\\\ \\text{Key: } 3\\,|\\,2\\,|\\,5\\text{ is } 23\\text{ (Reds), } 25\\text{ (Blues) Which}\\\\ \\text{describes the Blues' scores?}",
+      "options": [
+        "\\text{Symmetric}",
+        "\\text{Tail to the low values}",
+        "\\text{Tail to the high values}",
+        "\\text{Two clusters with a gap}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Most Blues scores are in the 30s, with only a few lower ones. The tail is towards the low values.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "dsp7-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A dot plot shows siblings of 20 students. One count is missing. Table: Siblings: 0, 1, 2, 3. Students: 4, 7, ?, 3. How many have 2 siblings? Type the number only.",
+      "latex": "\\text{A dot plot shows siblings of } 20\\text{ students.}\\\\ \\text{One count is missing.}\\\\ \\begin{array}{c|cccc} \\text{Siblings}&0&1&2&3\\\\ \\hline \\text{Students}&4&7&?&3 \\end{array}\\\\ \\text{How many have } 2\\text{ siblings? Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The counts add to 20. 20 − 4 − 7 − 3 = 6.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "dsp7-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 32 students, 1/4 play both, 3/8 play only soccer and 7 only tennis. What fraction play neither?",
+      "latex": "\\text{Of } 32\\text{ students, } \\frac{1}{4}\\text{ play both, } \\frac{3}{8}\\text{ play only soccer}\\\\ \\text{and } 7\\text{ only tennis. What fraction play neither?}",
+      "options": [
+        "\\dfrac{3}{8}",
+        "\\dfrac{7}{32}",
+        "\\dfrac{13}{32}",
+        "\\dfrac{5}{32}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both = 8, only soccer = 12. Neither = 32 − 8 − 12 − 7 = 5, so 5/32.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 50 students, 28 play soccer, 20 play tennis and 9 play neither. How many play both?",
+      "latex": "\\text{Of } 50\\text{ students, } 28\\text{ play soccer, } 20\\text{ play tennis and}\\\\ 9\\text{ play neither. How many play both?}",
+      "options": [
+        "2",
+        "7",
+        "41",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "50 − 9 = 41 play at least one. 28 + 20 = 48, which counts 'both' twice. 48 − 41 = 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 45 students, 24 do art, 19 do music and 8 do neither. How many do both? Type the number only.",
+      "latex": "\\text{Of } 45\\text{ students, } 24\\text{ do art, } 19\\text{ do music and } 8\\text{ do}\\\\ \\text{neither. How many do both? Type the number only.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45 − 8 = 37 do at least one. 24 + 19 = 43. 43 − 37 = 6 do both.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a class of 30, 2/5 play only footy, 1/6 play both and 7 only basketball. What fraction play neither?",
+      "latex": "\\text{In a class of } 30\\text{, } \\frac{2}{5}\\text{ play only footy,}\\\\ \\frac{1}{6}\\text{ play both and } 7\\text{ only basketball.}\\\\ \\text{What fraction play neither?}",
+      "options": [
+        "\\dfrac{13}{30}",
+        "\\dfrac{7}{30}",
+        "\\dfrac{11}{30}",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only footy = 12, both = 5. Neither = 30 − 12 − 5 − 7 = 6. 6/30 = 1/5.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "dsp7-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 2: 7A leaves 1 6 8, 7B leaves 4 9; stem 3: 7A leaves 3 5 7, 7B leaves 1 6 8; stem 4: 7A leaves 4, 7B leaves 2 5 7. Key: 3 | 3 | 5 is 33 (7A) and 35 (7B). Which statement is true?",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8\\;6\\;1 & 2 & 4\\;9\\\\ 7\\;5\\;3 & 3 & 1\\;6\\;8\\\\ 4 & 4 & 2\\;5\\;7 \\end{array}\\\\ \\text{Key: } 3\\,|\\,3\\,|\\,5\\text{ is } 33\\text{ (7A), } 35\\text{ (7B) Which}\\\\ \\text{statement is true?}",
+      "options": [
+        "\\text{Same range, 7B higher median}",
+        "\\text{Same range, same median}",
+        "\\text{7A has the larger range}",
+        "\\text{7A has the higher median}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ranges: 44 − 21 = 23 and 47 − 24 = 23. Medians: 33 and (36 + 38) ÷ 2 = 37.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "dsp7-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 40 students, 18 only swim, 10 only run and 7 do both. What percentage do exactly one? Type the percentage, number only.",
+      "latex": "\\text{Of } 40\\text{ students, } 18\\text{ only swim, } 10\\text{ only run and}\\\\ 7\\text{ do both. What percentage do exactly one?}\\\\ \\text{Type the percentage, number only.}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Exactly one = 18 + 10 = 28. 28/40 = 70%.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Six scores: Stem-and-leaf plot: 1 | 8; 2 | 2 5 8; 3 | 2 5. Key: 1 | 8 = 18. Add a score above 40. New median?",
+      "latex": "\\text{Six scores:}\\\\ \\begin{array}{r|l} 1 & 8\\\\ 2 & 2\\;5\\;8\\\\ 3 & 2\\;5 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{Add a score above } 40\\text{. New median?}",
+      "options": [
+        "26.5",
+        "30",
+        "28",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "Now there are 7 scores and the new one is the highest. The median is the 4th: 28.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 25 students, 40% play both sports, 6 only footy and 5 only netball. What fraction play exactly one?",
+      "latex": "\\text{Of } 25\\text{ students, } 40\\%\\text{ play both sports,}\\\\ 6\\text{ only footy and } 5\\text{ only netball.}\\\\ \\text{What fraction play exactly one?}",
+      "options": [
+        "\\dfrac{21}{25}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{11}{25}",
+        "\\dfrac{4}{25}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both = 40% of 25 = 10. Exactly one = 6 + 5 = 11, so 11/25.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "One leaf is hidden. The median is 28. Stem-and-leaf plot: 1 | 5 9; 2 | 4 ?; 3 | 1 7; 4 | 0 3. Key: 1 | 5 = 15. What is the hidden value? Type the number only.",
+      "latex": "\\text{One leaf is hidden. The median is } 28\\text{.}\\\\ \\begin{array}{r|l} 1 & 5\\;9\\\\ 2 & 4\\;\\square\\\\ 3 & 1\\;7\\\\ 4 & 0\\;3 \\end{array}\\\\ \\text{Key: }1\\,|\\,5=15\\\\ \\text{What is the hidden value? Type the number only.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 values, so the median is halfway between the 4th and 5th. ? + 31 = 2 × 28 = 56, so the hidden value is 25.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "dsp7-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 50 students, 22 play soccer, 15 play tennis and 6 play both. Relative frequency of only tennis?",
+      "latex": "\\text{Of } 50\\text{ students, } 22\\text{ play soccer, } 15\\text{ play tennis and}\\\\ 6\\text{ play both. Relative frequency of only tennis?}",
+      "options": [
+        "0.18",
+        "0.3",
+        "0.12",
+        "0.38"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tennis but not soccer = 15 − 6 = 9. 9/50 = 0.18.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kayak hire times (minutes): Stem-and-leaf plot: 2 | 1 4 6 6 8; 3 | 2 5; 4 | (no leaves); 5 | 1. Key: 2 | 1 = 21. Which is unchanged without the outlier?",
+      "latex": "\\text{Kayak hire times (minutes):}\\\\ \\begin{array}{r|l} 2 & 1\\;4\\;6\\;6\\;8\\\\ 3 & 2\\;5\\\\ 4 & \\\\ 5 & 1 \\end{array}\\\\ \\text{Key: }2\\,|\\,1=21\\\\ \\text{Which is unchanged without the outlier?}",
+      "options": [
+        "\\text{The median}",
+        "\\text{The range}",
+        "\\text{The highest value}",
+        "\\text{The mode}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Without 51, the median falls from 27 to 26 and the range from 30 to 14. The mode stays 26.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 2: 7A leaves 1 6 8, 7B leaves 4 9; stem 3: 7A leaves 3 5 7, 7B leaves 1 6 8; stem 4: 7A leaves 4, 7B leaves 2 5 7. Key: 3 | 3 | 5 is 33 (7A) and 35 (7B). How much higher is 7B's median than 7A's? Type the number only.",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8\\;6\\;1 & 2 & 4\\;9\\\\ 7\\;5\\;3 & 3 & 1\\;6\\;8\\\\ 4 & 4 & 2\\;5\\;7 \\end{array}\\\\ \\text{Key: } 3\\,|\\,3\\,|\\,5\\text{ is } 33\\text{ (7A), } 35\\text{ (7B) How much higher}\\\\ \\text{is 7B's median than 7A's? Type the number only.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7A: 4th of 7 = 33. 7B: (36 + 38) ÷ 2 = 37. Difference = 4.",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "dsp7-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 30 students, 12 are in the choir, 15 in the band and 7 in both. What fraction are in neither?",
+      "latex": "\\text{Of } 30\\text{ students, } 12\\text{ are in the choir, } 15\\text{ in the}\\\\ \\text{band and } 7\\text{ in both. What fraction are in neither?}",
+      "options": [
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{7}{30}"
+      ],
+      "correctIndex": 1,
+      "explanation": "In at least one: 12 + 15 − 7 = 20. Neither = 10. 10/30 = 1/3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Nine scores: Stem-and-leaf plot: 1 | 3 7; 2 | 2 4 6 8; 3 | 5 8; 4 | 2. Key: 1 | 3 = 13. What fraction are above the median?",
+      "latex": "\\text{Nine scores:}\\\\ \\begin{array}{r|l} 1 & 3\\;7\\\\ 2 & 2\\;4\\;6\\;8\\\\ 3 & 5\\;8\\\\ 4 & 2 \\end{array}\\\\ \\text{Key: }1\\,|\\,3=13\\\\ \\text{What fraction are above the median?}",
+      "options": [
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{5}{9}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The median is the 5th score, 26. Four scores are above it, so 4/9 (not ½, as 9 is odd).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 40 students, 14 play only A, 10 only B. The relative frequency of neither is 0.15. How many play both? Type the number only.",
+      "latex": "\\text{Of } 40\\text{ students, } 14\\text{ play only A, } 10\\text{ only B.}\\\\ \\text{The relative frequency of neither is } 0.15\\text{.}\\\\ \\text{How many play both? Type the number only.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Neither = 0.15 × 40 = 6. Both = 40 − 6 − 14 − 10 = 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a group of 60, relative frequencies: only soccer 0.35, only tennis 0.25, both 0.15. How many play neither?",
+      "latex": "\\text{In a group of } 60\\text{, relative frequencies: only}\\\\ \\text{soccer } 0.35\\text{, only tennis } 0.25\\text{, both } 0.15\\text{.}\\\\ \\text{How many play neither?}",
+      "options": [
+        "45",
+        "24",
+        "15",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Neither = 1 − 0.35 − 0.25 − 0.15 = 0.25. 0.25 × 60 = 15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a survey, 0.6 like apples, 0.5 like bananas and 0.2 like neither. What relative frequency like both?",
+      "latex": "\\text{In a survey, } 0.6\\text{ like apples, } 0.5\\\\ \\text{like bananas and } 0.2\\text{ like neither.}\\\\ \\text{What relative frequency like both?}",
+      "options": [
+        "0.1",
+        "0.3",
+        "0.8",
+        "0.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least one = 1 − 0.2 = 0.8. 0.6 + 0.5 = 1.1 counts 'both' twice, so both = 1.1 − 0.8 = 0.3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "dsp7-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Laps swum by squad members: Stem-and-leaf plot: 1 | 8; 2 | 3 7; 3 | 1 6; 4 | 4 7. Key: 1 | 8 = 18. A new score, higher than all the others, makes the range 50. What is it? Type the number only.",
+      "latex": "\\text{Laps swum by squad members:}\\\\ \\begin{array}{r|l} 1 & 8\\\\ 2 & 3\\;7\\\\ 3 & 1\\;6\\\\ 4 & 4\\;7 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{A new score, higher than all the others, makes the}\\\\ \\text{range } 50\\text{. What is it? Type the number only.}",
+      "acceptedAnswers": [
+        "68"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The lowest is still 18. New highest = 18 + 50 = 68.",
+      "estimatedSeconds": 80
+    },
+    {
+      "id": "dsp7-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Test scores for two classes: Back-to-back stem-and-leaf plot (7A on the left, 7B on the right): stem 2: 7A leaves 1 6 8, 7B leaves 4 9; stem 3: 7A leaves 3 5 7, 7B leaves 1 6 8; stem 4: 7A leaves 4, 7B leaves 2 5 7. Key: 3 | 3 | 5 is 33 (7A) and 35 (7B). How many 7B scores beat 7A's median?",
+      "latex": "\\text{Test scores for two classes:}\\\\ \\begin{array}{r|c|l} \\text{7A} & & \\text{7B}\\\\ \\hline 8\\;6\\;1 & 2 & 4\\;9\\\\ 7\\;5\\;3 & 3 & 1\\;6\\;8\\\\ 4 & 4 & 2\\;5\\;7 \\end{array}\\\\ \\text{Key: } 3\\,|\\,3\\,|\\,5\\text{ is } 33\\text{ (7A), } 35\\text{ (7B) How many 7B}\\\\ \\text{scores beat 7A's median?}",
+      "options": [
+        "4",
+        "3",
+        "8",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "7A's median is 33. 7B scores above it: 36, 38, 42, 45, 47. That is 5.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
