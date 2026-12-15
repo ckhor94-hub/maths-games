@@ -124,7 +124,8 @@ Full schema is in the merged topic guide below. Essentials:
 - Current production: v24 (Leonardo Fibonacci, no Continue button,
   PLAY skips SELECT MODE, PlayMenu code dormant, funny About story
   with original credits kept below it, multiple-choice answer options
-  shuffled on every load).
+  shuffled on every load, Year 7 question line breaks re-wrapped
+  15 Dec 2026).
   Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.

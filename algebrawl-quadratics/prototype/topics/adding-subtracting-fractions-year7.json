@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/7 + 3/7.",
-      "latex": "\\text{Work out }\\frac{2}{7}+\\frac{3}{7}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{7}+\\frac{3}{7}\\text{.}",
       "options": [
         "\\dfrac{5}{14}",
         "\\dfrac{5}{7}",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 7/9 − 2/9. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{7}{9}-\\frac{2}{9}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{7}{9}-\\frac{2}{9}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "5/9"
       ],
@@ -61,7 +61,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equal to 3/4?",
-      "latex": "\\text{Which fraction is equal to }\\frac{3}{4}\\text{?}",
+      "latex": "\\text{Which fraction is equal to } \\frac{3}{4}\\text{?}",
       "options": [
         "\\dfrac{4}{5}",
         "\\dfrac{3}{8}",
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/10 + 4/10.",
-      "latex": "\\text{Work out }\\frac{3}{10}+\\frac{4}{10}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{10}+\\frac{4}{10}\\text{.}",
       "options": [
         "\\dfrac{7}{10}",
         "\\dfrac{7}{20}",
@@ -113,7 +113,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 6/10 in simplest form.",
-      "latex": "\\text{Write }\\frac{6}{10}\\text{ in simplest form.}",
+      "latex": "\\text{Write } \\frac{6}{10}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{3}{10}",
         "\\dfrac{6}{5}",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/4 + 1/8.",
-      "latex": "\\text{Work out }\\frac{1}{4}+\\frac{1}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{4}+\\frac{1}{8}\\text{.}",
       "options": [
         "\\dfrac{2}{12}",
         "\\dfrac{2}{8}",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the lowest common denominator of 1/3 and 1/6? Type the number.",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{1}{3}\\text{ and }\\frac{1}{6}\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{What is the lowest common denominator of } \\frac{1}{3}\\text{ and}\\\\ \\frac{1}{6}\\text{? Type the number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7/8 − 3/8. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{7}{8}-\\frac{3}{8}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{7}{8}-\\frac{3}{8}\\text{. Give the answer in simplest form.}",
       "options": [
         "\\dfrac{1}{2}",
         "\\dfrac{10}{8}",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equal to 2/3?",
-      "latex": "\\text{Which fraction is equal to }\\frac{2}{3}\\text{?}",
+      "latex": "\\text{Which fraction is equal to } \\frac{2}{3}\\text{?}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{2}{9}",
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/2 + 1/4.",
-      "latex": "\\text{Work out }\\frac{1}{2}+\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}+\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{2}{6}",
         "\\dfrac{3}{4}",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 9/12 in simplest form.",
-      "latex": "\\text{Write }\\frac{9}{12}\\text{ in simplest form.}",
+      "latex": "\\text{Write } \\frac{9}{12}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{3}{12}",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 3/8 + 2/8. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{3}{8}+\\frac{2}{8}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{3}{8}+\\frac{2}{8}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "5/8",
         "0.625"
@@ -270,7 +270,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the lowest common denominator of 1/4 and 5/12?",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{1}{4}\\text{ and }\\frac{5}{12}\\text{?}",
+      "latex": "\\text{What is the lowest common denominator}\\\\ \\text{of } \\frac{1}{4}\\text{ and } \\frac{5}{12}\\text{?}",
       "options": [
         "16",
         "48",
@@ -288,7 +288,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/12 + 1/12. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{5}{12}+\\frac{1}{12}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{5}{12}+\\frac{1}{12}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
       "options": [
         "\\dfrac{6}{24}",
         "\\dfrac{1}{2}",
@@ -322,7 +322,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/4 + 1/4.",
-      "latex": "\\text{Work out }\\frac{3}{4}+\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}+\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{4}{8}",
         "\\dfrac{3}{16}",
@@ -340,7 +340,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/4 + 3/8.",
-      "latex": "\\text{Work out }\\frac{1}{4}+\\frac{3}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{4}+\\frac{3}{8}\\text{.}",
       "options": [
         "\\dfrac{4}{12}",
         "\\dfrac{5}{8}",
@@ -358,7 +358,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2/3 + 1/6. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{2}{3}+\\frac{1}{6}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{2}{3}+\\frac{1}{6}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "5/6"
       ],
@@ -374,7 +374,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/6 − 1/3. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{5}{6}-\\frac{1}{3}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{5}{6}-\\frac{1}{3}\\text{. Give the answer in simplest form.}",
       "options": [
         "\\dfrac{4}{3}",
         "\\dfrac{4}{6}",
@@ -392,7 +392,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/10 + 1/5. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{3}{10}+\\frac{1}{5}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{3}{10}+\\frac{1}{5}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
       "options": [
         "\\dfrac{1}{2}",
         "\\dfrac{4}{15}",
@@ -410,7 +410,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1/2 + 3/8. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{1}{2}+\\frac{3}{8}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{1}{2}+\\frac{3}{8}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "7/8",
         "0.875"
@@ -427,7 +427,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7/12 − 1/4. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{7}{12}-\\frac{1}{4}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{7}{12}-\\frac{1}{4}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
       "options": [
         "\\dfrac{6}{8}",
         "\\dfrac{6}{12}",
@@ -445,7 +445,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/4 − 1/8.",
-      "latex": "\\text{Work out }\\frac{3}{4}-\\frac{1}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}-\\frac{1}{8}\\text{.}",
       "options": [
         "\\dfrac{2}{4}",
         "\\dfrac{7}{8}",
@@ -479,7 +479,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/5 + 3/10.",
-      "latex": "\\text{Work out }\\frac{2}{5}+\\frac{3}{10}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{5}+\\frac{3}{10}\\text{.}",
       "options": [
         "\\dfrac{7}{10}",
         "\\dfrac{5}{15}",
@@ -497,7 +497,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/6 + 1/2. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{1}{6}+\\frac{1}{2}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{1}{6}+\\frac{1}{2}\\text{. Give the answer in simplest form.}",
       "options": [
         "\\dfrac{2}{8}",
         "\\dfrac{2}{6}",
@@ -515,7 +515,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 11/12 − 2/3. Give the answer in simplest form. Type it like 3/5.",
-      "latex": "\\text{Work out }\\frac{11}{12}-\\frac{2}{3}\\text{.}\\\\ \\text{Give the answer in simplest form.}\\\\ \\text{Type it like 3/5.}",
+      "latex": "\\text{Work out } \\frac{11}{12}-\\frac{2}{3}\\text{.}\\\\ \\text{Give the answer in simplest form.}\\\\ \\text{Type it like 3/5.}",
       "acceptedAnswers": [
         "1/4",
         "0.25"
@@ -532,7 +532,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/8 + 1/4.",
-      "latex": "\\text{Work out }\\frac{5}{8}+\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{5}{8}+\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{6}{12}",
         "\\dfrac{7}{8}",
@@ -550,7 +550,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 9/10 − 2/5. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{9}{10}-\\frac{2}{5}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{9}{10}-\\frac{2}{5}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
       "options": [
         "\\dfrac{1}{2}",
         "\\dfrac{7}{5}",
@@ -568,7 +568,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the lowest common denominator of 2/3 and 5/9? Type the number.",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{2}{3}\\text{ and }\\frac{5}{9}\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{What is the lowest common denominator of } \\frac{2}{3}\\text{ and}\\\\ \\frac{5}{9}\\text{? Type the number.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -584,7 +584,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/4 + 1/2 + 1/8.",
-      "latex": "\\text{Work out }\\frac{1}{4}+\\frac{1}{2}+\\frac{1}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{4}+\\frac{1}{2}+\\frac{1}{8}\\text{.}",
       "options": [
         "\\dfrac{3}{14}",
         "\\dfrac{3}{8}",
@@ -602,7 +602,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7/10 − 1/2. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{7}{10}-\\frac{1}{2}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{7}{10}-\\frac{1}{2}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
       "options": [
         "\\dfrac{6}{8}",
         "\\dfrac{1}{5}",
@@ -636,7 +636,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/6 − 1/2. Give the answer in simplest form.",
-      "latex": "\\text{Work out }\\frac{5}{6}-\\frac{1}{2}\\text{.}\\\\ \\text{Give the answer in simplest form.}",
+      "latex": "\\text{Work out } \\frac{5}{6}-\\frac{1}{2}\\text{. Give the answer in simplest form.}",
       "options": [
         "\\dfrac{4}{4}",
         "\\dfrac{4}{6}",
@@ -654,7 +654,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Mia ate 1/3 of a pizza and Jai ate 1/6. What fraction did they eat in all? Give the simplest form.",
-      "latex": "\\text{Mia ate }\\frac{1}{3}\\text{ of a pizza and Jai ate }\\frac{1}{6}\\text{.}\\\\ \\text{What fraction did they eat in all?}\\\\ \\text{Give the simplest form.}",
+      "latex": "\\text{Mia ate } \\frac{1}{3}\\text{ of a pizza and Jai ate } \\frac{1}{6}\\text{.}\\\\ \\text{What fraction did they eat in all?}\\\\ \\text{Give the simplest form.}",
       "options": [
         "\\dfrac{2}{9}",
         "\\dfrac{1}{2}",
@@ -672,7 +672,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A jug holds 3/4 L of juice. Sam pours out 3/8 L. How much is left? Type the fraction only, like 1/2.",
-      "latex": "\\text{A jug holds }\\frac{3}{4}\\text{ L of juice.}\\\\ \\text{Sam pours out }\\frac{3}{8}\\text{ L. How much is left?}\\\\ \\text{Type the fraction only, like 1/2.}",
+      "latex": "\\text{A jug holds } \\frac{3}{4}\\text{ L of juice.}\\\\ \\text{Sam pours out } \\frac{3}{8}\\text{ L. How much is left?}\\\\ \\text{Type the fraction only, like 1/2.}",
       "acceptedAnswers": [
         "3/8",
         "0.375",
@@ -690,7 +690,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At Kings Park, Ella walks 1/2 km, then another 3/10 km. How far is that? Give the simplest form.",
-      "latex": "\\text{At Kings Park, Ella walks }\\frac{1}{2}\\text{ km,}\\\\ \\text{then another }\\frac{3}{10}\\text{ km. How far is that?}\\\\ \\text{Give the simplest form.}",
+      "latex": "\\text{At Kings Park, Ella walks } \\frac{1}{2}\\text{ km, then another}\\\\ \\frac{3}{10}\\text{ km. How far is that? Give the simplest form.}",
       "options": [
         "\\dfrac{4}{12}\\text{ km}",
         "\\dfrac{4}{10}\\text{ km}",
@@ -708,7 +708,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At a sausage sizzle, 1/4 of the sausages sold before 10 am and 11/12 had sold by noon. What fraction sold between 10 am and noon? Give the simplest form.",
-      "latex": "\\text{At a sausage sizzle, }\\frac{1}{4}\\text{ of the}\\\\ \\text{sausages sold before 10 am and }\\frac{11}{12}\\\\ \\text{by noon. What fraction sold between}\\\\ \\text{10 am and noon? Give the simplest form.}",
+      "latex": "\\text{At a sausage sizzle, } \\frac{1}{4}\\text{ of the sausages}\\\\ \\text{sold before 10 am and } \\frac{11}{12}\\text{ by noon.}\\\\ \\text{What fraction sold between 10 am and noon?}\\\\ \\text{Give the simplest form.}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{10}{8}",
@@ -726,7 +726,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Gina runs 1/4 of a fun run, then another 3/8. What fraction is left? Type it like 1/2.",
-      "latex": "\\text{Gina runs }\\frac{1}{4}\\text{ of a fun run, then}\\\\ \\text{another }\\frac{3}{8}\\text{. What fraction is left?}\\\\ \\text{Type it like 1/2.}",
+      "latex": "\\text{Gina runs } \\frac{1}{4}\\text{ of a fun run, then another } \\frac{3}{8}\\text{.}\\\\ \\text{What fraction is left? Type it like 1/2.}",
       "acceptedAnswers": [
         "3/8",
         "0.375"
@@ -743,7 +743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which sum is equal to 3/4?",
-      "latex": "\\text{Which sum is equal to }\\frac{3}{4}\\text{?}",
+      "latex": "\\text{Which sum is equal to } \\frac{3}{4}\\text{?}",
       "options": [
         "\\dfrac{1}{2}+\\dfrac{2}{4}",
         "\\dfrac{1}{8}+\\dfrac{2}{8}",
@@ -761,7 +761,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A recipe uses 1/2 cup of white sugar and 1/8 cup of brown sugar. How much sugar is that in total?",
-      "latex": "\\text{A recipe uses }\\frac{1}{2}\\text{ cup of white sugar}\\\\ \\text{and }\\frac{1}{8}\\text{ cup of brown sugar.}\\\\ \\text{How much sugar is that in total?}",
+      "latex": "\\text{A recipe uses } \\frac{1}{2}\\text{ cup of white sugar and } \\frac{1}{8}\\text{ cup of}\\\\ \\text{brown sugar. How much sugar is that in total?}",
       "options": [
         "\\dfrac{2}{10}\\text{ cup}",
         "\\dfrac{2}{8}\\text{ cup}",
@@ -795,7 +795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rainwater tank was 7/8 full. After watering the garden it was 1/2 full. What fraction of the tank was used?",
-      "latex": "\\text{A rainwater tank was }\\frac{7}{8}\\text{ full. After}\\\\ \\text{watering the garden it was }\\frac{1}{2}\\text{ full.}\\\\ \\text{What fraction of the tank was used?}",
+      "latex": "\\text{A rainwater tank was } \\frac{7}{8}\\text{ full.}\\\\ \\text{After watering the garden it was } \\frac{1}{2}\\text{ full.}\\\\ \\text{What fraction of the tank was used?}",
       "options": [
         "\\dfrac{3}{8}",
         "\\dfrac{6}{6}",
@@ -813,7 +813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Leo spends 1/3 of his money on lunch and 1/12 on a drink. What fraction of his money is left?",
-      "latex": "\\text{Leo spends }\\frac{1}{3}\\text{ of his money on lunch}\\\\ \\text{and }\\frac{1}{12}\\text{ on a drink. What fraction}\\\\ \\text{of his money is left?}",
+      "latex": "\\text{Leo spends } \\frac{1}{3}\\text{ of his money on lunch and } \\frac{1}{12}\\text{ on a}\\\\ \\text{drink. What fraction of his money is left?}",
       "options": [
         "\\dfrac{5}{12}",
         "\\dfrac{13}{15}",
@@ -831,7 +831,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Kai cycles 2/3 km to a friend's house, then 5/6 km to the beach. How far is that? Type the decimal only.",
-      "latex": "\\text{Kai cycles }\\frac{2}{3}\\text{ km to a friend's house,}\\\\ \\text{then }\\frac{5}{6}\\text{ km to the beach. How far}\\\\ \\text{is that? Type the decimal only.}",
+      "latex": "\\text{Kai cycles } \\frac{2}{3}\\text{ km to a friend's house,}\\\\ \\text{then } \\frac{5}{6}\\text{ km to the beach. How far is that?}\\\\ \\text{Type the decimal only.}",
       "acceptedAnswers": [
         "1.5",
         "1.5km"
@@ -866,7 +866,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A netball team won 5/12 of its games and drew 1/6. It lost the rest. What fraction of its games did it lose?",
-      "latex": "\\text{A netball team won }\\frac{5}{12}\\text{ of its games}\\\\ \\text{and drew }\\frac{1}{6}\\text{. It lost the rest. What}\\\\ \\text{fraction of its games did it lose?}",
+      "latex": "\\text{A netball team won } \\frac{5}{12}\\text{ of its games}\\\\ \\text{and drew } \\frac{1}{6}\\text{. It lost the rest.}\\\\ \\text{What fraction of its games did it lose?}",
       "options": [
         "\\dfrac{5}{12}",
         "\\dfrac{7}{12}",
@@ -884,7 +884,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On Rottnest, Ava walks 3/4 km, then 7/8 km. How far is that in total? Type an improper fraction, like 9/4.",
-      "latex": "\\text{On Rottnest, Ava walks }\\frac{3}{4}\\text{ km, then}\\\\ \\frac{7}{8}\\text{ km. How far is that in total?}\\\\ \\text{Type an improper fraction, like 9/4.}",
+      "latex": "\\text{On Rottnest, Ava walks } \\frac{3}{4}\\text{ km, then}\\\\ \\frac{7}{8}\\text{ km. How far is that in total?}\\\\ \\text{Type an improper fraction, like 9/4.}",
       "acceptedAnswers": [
         "13/8",
         "1.625",
@@ -902,7 +902,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Tom says 1/2 + 1/4 = 2/6. What mistake did Tom make?",
-      "latex": "\\text{Tom says }\\frac{1}{2}+\\frac{1}{4}=\\frac{2}{6}\\text{.}\\\\ \\text{What mistake did Tom make?}",
+      "latex": "\\text{Tom says } \\frac{1}{2}+\\frac{1}{4}=\\frac{2}{6}\\text{. What mistake did Tom make?}",
       "options": [
         "\\text{He forgot to simplify}",
         "\\text{He subtracted, not added}",
@@ -920,7 +920,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bottle has 9/10 L of water. Ben drinks 1/5 L, then 1/2 L. How much is left? Give the simplest form.",
-      "latex": "\\text{A bottle has }\\frac{9}{10}\\text{ L of water. Ben drinks}\\\\ \\frac{1}{5}\\text{ L, then }\\frac{1}{2}\\text{ L. How much is left?}\\\\ \\text{Give the simplest form.}",
+      "latex": "\\text{A bottle has } \\frac{9}{10}\\text{ L of water.}\\\\ \\text{Ben drinks } \\frac{1}{5}\\text{ L, then } \\frac{1}{2}\\text{ L. How much is left?}\\\\ \\text{Give the simplest form.}",
       "options": [
         "\\dfrac{7}{10}\\text{ L}",
         "\\dfrac{1}{5}\\text{ L}",
@@ -972,7 +972,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/2 + 1/3.",
-      "latex": "\\text{Work out }\\frac{1}{2}+\\frac{1}{3}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}+\\frac{1}{3}\\text{.}",
       "options": [
         "\\dfrac{2}{5}",
         "\\dfrac{5}{6}",
@@ -990,7 +990,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the lowest common denominator of 1/4 and 1/6? Type the number.",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{1}{4}\\text{ and }\\frac{1}{6}\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{What is the lowest common denominator of } \\frac{1}{4}\\text{ and}\\\\ \\frac{1}{6}\\text{? Type the number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -1006,7 +1006,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/4 − 2/3.",
-      "latex": "\\text{Work out }\\frac{3}{4}-\\frac{2}{3}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}-\\frac{2}{3}\\text{.}",
       "options": [
         "1",
         "\\dfrac{1}{7}",
@@ -1024,7 +1024,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/5 + 1/3.",
-      "latex": "\\text{Work out }\\frac{2}{5}+\\frac{1}{3}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{5}+\\frac{1}{3}\\text{.}",
       "options": [
         "\\dfrac{11}{15}",
         "\\dfrac{3}{8}",
@@ -1058,7 +1058,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 7/4 as a mixed number.",
-      "latex": "\\text{Write }\\frac{7}{4}\\text{ as a mixed number.}",
+      "latex": "\\text{Write } \\frac{7}{4}\\text{ as a mixed number.}",
       "options": [
         "3\\dfrac{1}{4}",
         "1\\dfrac{4}{7}",
@@ -1076,7 +1076,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/3 + 1/4.",
-      "latex": "\\text{Work out }\\frac{1}{3}+\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{3}+\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{2}{7}",
         "\\dfrac{2}{12}",
@@ -1094,7 +1094,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 5/6 − 1/4. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{5}{6}-\\frac{1}{4}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{5}{6}-\\frac{1}{4}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "7/12"
       ],
@@ -1110,7 +1110,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1/2 − 1/5.",
-      "latex": "\\text{Work out }\\frac{1}{2}-\\frac{1}{5}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}-\\frac{1}{5}\\text{.}",
       "options": [
         "\\dfrac{3}{10}",
         "\\dfrac{4}{10}",
@@ -1128,7 +1128,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the lowest common denominator of 3/8 and 5/6?",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{3}{8}\\text{ and }\\frac{5}{6}\\text{?}",
+      "latex": "\\text{What is the lowest common denominator}\\\\ \\text{of } \\frac{3}{8}\\text{ and } \\frac{5}{6}\\text{?}",
       "options": [
         "48",
         "14",
@@ -1146,7 +1146,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Write 2 and 1/3 as an improper fraction. Type it like 9/4.",
-      "latex": "\\text{Write }2\\tfrac{1}{3}\\text{ as an improper fraction.}\\\\ \\text{Type it like 9/4.}",
+      "latex": "\\text{Write } 2\\tfrac{1}{3}\\text{ as an improper fraction.}\\\\ \\text{Type it like 9/4.}",
       "acceptedAnswers": [
         "7/3"
       ],
@@ -1162,7 +1162,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/3 + 1/5.",
-      "latex": "\\text{Work out }\\frac{2}{3}+\\frac{1}{5}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{3}+\\frac{1}{5}\\text{.}",
       "options": [
         "\\dfrac{3}{8}",
         "\\dfrac{13}{15}",
@@ -1180,7 +1180,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 4/5 − 1/2.",
-      "latex": "\\text{Work out }\\frac{4}{5}-\\frac{1}{2}\\text{.}",
+      "latex": "\\text{Work out } \\frac{4}{5}-\\frac{1}{2}\\text{.}",
       "options": [
         "\\dfrac{3}{10}",
         "\\dfrac{3}{3}",
@@ -1198,7 +1198,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1/2 + 2/5. Type it like 3/4.",
-      "latex": "\\text{Work out }\\frac{1}{2}+\\frac{2}{5}\\text{.}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{Work out } \\frac{1}{2}+\\frac{2}{5}\\text{. Type it like 3/4.}",
       "acceptedAnswers": [
         "9/10",
         "0.9"
@@ -1215,7 +1215,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/4 + 1/6.",
-      "latex": "\\text{Work out }\\frac{3}{4}+\\frac{1}{6}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}+\\frac{1}{6}\\text{.}",
       "options": [
         "\\dfrac{4}{10}",
         "\\dfrac{4}{24}",
@@ -1233,7 +1233,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/6 − 3/4.",
-      "latex": "\\text{Work out }\\frac{5}{6}-\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{5}{6}-\\frac{3}{4}\\text{.}",
       "options": [
         "\\dfrac{2}{2}",
         "\\dfrac{1}{12}",
@@ -1251,7 +1251,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the lowest common denominator of 2/9 and 1/6? Type the number.",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{2}{9}\\text{ and }\\frac{1}{6}\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{What is the lowest common denominator of } \\frac{2}{9}\\text{ and}\\\\ \\frac{1}{6}\\text{? Type the number.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -1267,7 +1267,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and 1/2 + 1/4.",
-      "latex": "\\text{Work out }1\\tfrac{1}{2}+\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } 1\\tfrac{1}{2}+\\frac{1}{4}\\text{.}",
       "options": [
         "1\\dfrac{2}{6}",
         "1\\dfrac{2}{4}",
@@ -1285,7 +1285,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2 and 1/3 + 1 and 1/2.",
-      "latex": "\\text{Work out }2\\tfrac{1}{3}+1\\tfrac{1}{2}\\text{.}",
+      "latex": "\\text{Work out } 2\\tfrac{1}{3}+1\\tfrac{1}{2}\\text{.}",
       "options": [
         "3\\dfrac{2}{5}",
         "3\\dfrac{5}{6}",
@@ -1303,7 +1303,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1 and 3/4 + 2 and 1/2. Type the answer as a decimal.",
-      "latex": "\\text{Work out }1\\tfrac{3}{4}+2\\tfrac{1}{2}\\text{.}\\\\ \\text{Type the answer as a decimal.}",
+      "latex": "\\text{Work out } 1\\tfrac{3}{4}+2\\tfrac{1}{2}\\text{. Type the answer as a decimal.}",
       "acceptedAnswers": [
         "4.25"
       ],
@@ -1319,7 +1319,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3 and 1/4 − 1 and 3/4.",
-      "latex": "\\text{Work out }3\\tfrac{1}{4}-1\\tfrac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } 3\\tfrac{1}{4}-1\\tfrac{3}{4}\\text{.}",
       "options": [
         "2\\dfrac{1}{2}",
         "5",
@@ -1337,7 +1337,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5/6 + 3/4.",
-      "latex": "\\text{Work out }\\frac{5}{6}+\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{5}{6}+\\frac{3}{4}\\text{.}",
       "options": [
         "1\\dfrac{7}{12}",
         "\\dfrac{8}{10}",
@@ -1355,7 +1355,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the lowest common denominator of 3/10 and 4/15? Type the number.",
-      "latex": "\\text{What is the lowest common}\\\\ \\text{denominator of }\\frac{3}{10}\\text{ and }\\frac{4}{15}\\text{?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{What is the lowest common denominator of } \\frac{3}{10}\\text{ and}\\\\ \\frac{4}{15}\\text{? Type the number.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -1371,7 +1371,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 4 − 2/3.",
-      "latex": "\\text{Work out }4-\\frac{2}{3}\\text{.}",
+      "latex": "\\text{Work out } 4-\\frac{2}{3}\\text{.}",
       "options": [
         "3\\dfrac{2}{3}",
         "4\\dfrac{2}{3}",
@@ -1389,7 +1389,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and 1/2 + 2 and 2/3.",
-      "latex": "\\text{Work out }1\\tfrac{1}{2}+2\\tfrac{2}{3}\\text{.}",
+      "latex": "\\text{Work out } 1\\tfrac{1}{2}+2\\tfrac{2}{3}\\text{.}",
       "options": [
         "3\\dfrac{3}{5}",
         "3\\dfrac{1}{6}",
@@ -1407,7 +1407,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2 and 1/2 − 3/4. Type the answer as a decimal.",
-      "latex": "\\text{Work out }2\\tfrac{1}{2}-\\frac{3}{4}\\text{.}\\\\ \\text{Type the answer as a decimal.}",
+      "latex": "\\text{Work out } 2\\tfrac{1}{2}-\\frac{3}{4}\\text{. Type the answer as a decimal.}",
       "acceptedAnswers": [
         "1.75"
       ],
@@ -1423,7 +1423,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3/8 + 1/3.",
-      "latex": "\\text{Work out }\\frac{3}{8}+\\frac{1}{3}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{8}+\\frac{1}{3}\\text{.}",
       "options": [
         "\\dfrac{17}{24}",
         "\\dfrac{4}{11}",
@@ -1441,7 +1441,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 5 and 1/6 − 2 and 1/2.",
-      "latex": "\\text{Work out }5\\tfrac{1}{6}-2\\tfrac{1}{2}\\text{.}",
+      "latex": "\\text{Work out } 5\\tfrac{1}{6}-2\\tfrac{1}{2}\\text{.}",
       "options": [
         "3\\dfrac{1}{3}",
         "7\\dfrac{2}{3}",
@@ -1475,7 +1475,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2/3 + 3/4 + 1/6.",
-      "latex": "\\text{Work out }\\frac{2}{3}+\\frac{3}{4}+\\frac{1}{6}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{3}+\\frac{3}{4}+\\frac{1}{6}\\text{.}",
       "options": [
         "\\dfrac{6}{13}",
         "1\\dfrac{7}{12}",
@@ -1493,7 +1493,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7/10 − 1/4.",
-      "latex": "\\text{Work out }\\frac{7}{10}-\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{7}{10}-\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{9}{20}",
         "\\dfrac{6}{6}",
@@ -1511,7 +1511,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 3 and 1/3 − 1 and 5/6. Type the answer as a decimal.",
-      "latex": "\\text{Work out }3\\tfrac{1}{3}-1\\tfrac{5}{6}\\text{.}\\\\ \\text{Type the answer as a decimal.}",
+      "latex": "\\text{Work out } 3\\tfrac{1}{3}-1\\tfrac{5}{6}\\text{. Type the answer as a decimal.}",
       "acceptedAnswers": [
         "1.5"
       ],
@@ -1527,7 +1527,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and 3/5 + 2 and 1/2.",
-      "latex": "\\text{Work out }1\\tfrac{3}{5}+2\\tfrac{1}{2}\\text{.}",
+      "latex": "\\text{Work out } 1\\tfrac{3}{5}+2\\tfrac{1}{2}\\text{.}",
       "options": [
         "3\\dfrac{4}{7}",
         "3\\dfrac{1}{10}",
@@ -1545,7 +1545,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 11/12 − 3/8.",
-      "latex": "\\text{Work out }\\frac{11}{12}-\\frac{3}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{11}{12}-\\frac{3}{8}\\text{.}",
       "options": [
         "\\dfrac{8}{4}",
         "\\dfrac{13}{24}",
@@ -1563,7 +1563,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2 and 1/4 + 1 and 2/3. Type it as an improper fraction, like 9/4.",
-      "latex": "\\text{Work out }2\\tfrac{1}{4}+1\\tfrac{2}{3}\\text{.}\\\\ \\text{Type it as an improper fraction,}\\\\ \\text{like 9/4.}",
+      "latex": "\\text{Work out } 2\\tfrac{1}{4}+1\\tfrac{2}{3}\\text{.}\\\\ \\text{Type it as an improper fraction,}\\\\ \\text{like 9/4.}",
       "acceptedAnswers": [
         "47/12"
       ],
@@ -1579,7 +1579,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 6 − 2 and 3/8.",
-      "latex": "\\text{Work out }6-2\\tfrac{3}{8}\\text{.}",
+      "latex": "\\text{Work out } 6-2\\tfrac{3}{8}\\text{.}",
       "options": [
         "4\\dfrac{3}{8}",
         "4\\dfrac{5}{8}",
@@ -1597,7 +1597,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A Fremantle bakery uses 2/3 of a bag of flour on Monday and 1/4 on Tuesday. What fraction of the bag is left?",
-      "latex": "\\text{A Fremantle bakery uses }\\frac{2}{3}\\text{ of a bag}\\\\ \\text{of flour on Monday and }\\frac{1}{4}\\text{ on Tuesday.}\\\\ \\text{What fraction of the bag is left?}",
+      "latex": "\\text{A Fremantle bakery uses } \\frac{2}{3}\\text{ of a bag}\\\\ \\text{of flour on Monday and } \\frac{1}{4}\\text{ on Tuesday.}\\\\ \\text{What fraction of the bag is left?}",
       "options": [
         "\\dfrac{11}{12}",
         "\\dfrac{1}{12}",
@@ -1615,7 +1615,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Jess walks 1 and 1/2 km to the beach and 2 and 2/5 km along the shore. How far is that? Type the decimal only.",
-      "latex": "\\text{Jess walks }1\\tfrac{1}{2}\\text{ km to the beach and}\\\\ 2\\tfrac{2}{5}\\text{ km along the shore. How far is}\\\\ \\text{that? Type the decimal only.}",
+      "latex": "\\text{Jess walks } 1\\tfrac{1}{2}\\text{ km to the beach and } 2\\tfrac{2}{5}\\text{ km along}\\\\ \\text{the shore. How far is that? Type the decimal only.}",
       "acceptedAnswers": [
         "3.9",
         "3.9km"
@@ -1632,7 +1632,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ribbon is 3 and 1/4 m long. A piece 1 and 5/6 m long is cut off. How much ribbon is left?",
-      "latex": "\\text{A ribbon is }3\\tfrac{1}{4}\\text{ m long. A piece}\\\\ 1\\tfrac{5}{6}\\text{ m long is cut off.}\\\\ \\text{How much ribbon is left?}",
+      "latex": "\\text{A ribbon is } 3\\tfrac{1}{4}\\text{ m long.}\\\\ \\text{A piece } 1\\tfrac{5}{6}\\text{ m long is cut off.}\\\\ \\text{How much ribbon is left?}",
       "options": [
         "2\\dfrac{7}{12}\\text{ m}",
         "5\\dfrac{1}{12}\\text{ m}",
@@ -1668,7 +1668,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A water tank is 5/8 full. After rain, it is 11/12 full. What fraction of the tank did the rain add? Type it like 3/4.",
-      "latex": "\\text{A water tank is }\\frac{5}{8}\\text{ full. After rain,}\\\\ \\text{it is }\\frac{11}{12}\\text{ full. What fraction of}\\\\ \\text{the tank did the rain add?}\\\\ \\text{Type it like 3/4.}",
+      "latex": "\\text{A water tank is } \\frac{5}{8}\\text{ full.}\\\\ \\text{After rain, it is } \\frac{11}{12}\\text{ full.}\\\\ \\text{What fraction of the tank did the rain add?}\\\\ \\text{Type it like 3/4.}",
       "acceptedAnswers": [
         "7/24"
       ],
@@ -1684,7 +1684,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ari spends 1/4 of a day at school, 1/3 asleep and 1/12 eating. What fraction of the day is left?",
-      "latex": "\\text{Ari spends }\\frac{1}{4}\\text{ of a day at school, }\\frac{1}{3}\\\\ \\text{asleep and }\\frac{1}{12}\\text{ eating. What fraction}\\\\ \\text{of the day is left?}",
+      "latex": "\\text{Ari spends } \\frac{1}{4}\\text{ of a day at school, } \\frac{1}{3}\\text{ asleep and}\\\\ \\frac{1}{12}\\text{ eating. What fraction of the day is left?}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{16}{19}",
@@ -1702,7 +1702,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At the footy, 3/8 of the crowd wore blue and 1/3 wore yellow. What fraction of the crowd wore other colours?",
-      "latex": "\\text{At the footy, }\\frac{3}{8}\\text{ of the crowd wore blue}\\\\ \\text{and }\\frac{1}{3}\\text{ wore yellow. What fraction}\\\\ \\text{of the crowd wore other colours?}",
+      "latex": "\\text{At the footy, } \\frac{3}{8}\\text{ of the crowd}\\\\ \\text{wore blue and } \\frac{1}{3}\\text{ wore yellow.}\\\\ \\text{What fraction of the crowd wore other colours?}",
       "options": [
         "\\dfrac{17}{24}",
         "\\dfrac{7}{11}",
@@ -1736,7 +1736,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Zoe runs 2 and 3/4 km on Monday and 1 and 5/6 km on Tuesday. How much further is the Monday run?",
-      "latex": "\\text{Zoe runs }2\\tfrac{3}{4}\\text{ km on Monday and}\\\\ 1\\tfrac{5}{6}\\text{ km on Tuesday. How much further}\\\\ \\text{is the Monday run?}",
+      "latex": "\\text{Zoe runs } 2\\tfrac{3}{4}\\text{ km on Monday and } 1\\tfrac{5}{6}\\text{ km on Tuesday.}\\\\ \\text{How much further is the Monday run?}",
       "options": [
         "\\dfrac{11}{12}\\text{ km}",
         "4\\dfrac{7}{12}\\text{ km}",
@@ -1754,7 +1754,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Without working it out exactly, which is true about 4/5 + 3/8?",
-      "latex": "\\text{Without working it out exactly,}\\\\ \\text{which is true about }\\frac{4}{5}+\\frac{3}{8}\\text{?}",
+      "latex": "\\text{Without working it out exactly, which is}\\\\ \\text{true about } \\frac{4}{5}+\\frac{3}{8}\\text{?}",
       "options": [
         "\\text{It is less than }\\dfrac{1}{2}",
         "\\text{It is exactly }1",
@@ -1772,7 +1772,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A jug holds 2 L of cordial. Sam pours 3/4 L, then 2/5 L. How many litres are left? Type the decimal only.",
-      "latex": "\\text{A jug holds }2\\text{ L of cordial. Sam pours}\\\\ \\frac{3}{4}\\text{ L, then }\\frac{2}{5}\\text{ L. How many litres are}\\\\ \\text{left? Type the decimal only.}",
+      "latex": "\\text{A jug holds } 2\\text{ L of cordial.}\\\\ \\text{Sam pours } \\frac{3}{4}\\text{ L, then } \\frac{2}{5}\\text{ L.}\\\\ \\text{How many litres are left? Type the decimal only.}",
       "acceptedAnswers": [
         "0.85",
         "0.85l"
@@ -1789,7 +1789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which sum is equal to 11/12?",
-      "latex": "\\text{Which sum is equal to }\\frac{11}{12}\\text{?}",
+      "latex": "\\text{Which sum is equal to } \\frac{11}{12}\\text{?}",
       "options": [
         "\\dfrac{3}{5}+\\dfrac{8}{7}",
         "\\dfrac{1}{4}+\\dfrac{2}{3}",
@@ -1807,7 +1807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A painter needs 1 and 2/3 tins for a fence and 2 and 3/4 tins for a shed. Paint comes in whole tins. How many tins must be bought?",
-      "latex": "\\text{A painter needs }1\\tfrac{2}{3}\\text{ tins for a fence}\\\\ \\text{and }2\\tfrac{3}{4}\\text{ tins for a shed. Paint comes}\\\\ \\text{in whole tins. How many tins must}\\\\ \\text{be bought?}",
+      "latex": "\\text{A painter needs } 1\\tfrac{2}{3}\\text{ tins for a fence and } 2\\tfrac{3}{4}\\\\ \\text{tins for a shed. Paint comes in whole tins.}\\\\ \\text{How many tins must be bought?}",
       "options": [
         "5\\text{ tins}",
         "4\\text{ tins}",
@@ -1842,7 +1842,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Noor has 3 and 1/2 hours of homework. Noor does 1 and 1/4 hours on Saturday and 1 and 2/3 hours on Sunday. How long is left?",
-      "latex": "\\text{Noor has }3\\tfrac{1}{2}\\text{ hours of homework.}\\\\ \\text{Noor does }1\\tfrac{1}{4}\\text{ hours on Saturday and}\\\\ 1\\tfrac{2}{3}\\text{ hours on Sunday. How long is left?}",
+      "latex": "\\text{Noor has } 3\\tfrac{1}{2}\\text{ hours of homework.}\\\\ \\text{Noor does } 1\\tfrac{1}{4}\\text{ hours on Saturday and } 1\\tfrac{2}{3}\\text{ hours on}\\\\ \\text{Sunday. How long is left?}",
       "options": [
         "2\\dfrac{11}{12}\\text{ h}",
         "2\\dfrac{1}{4}\\text{ h}",
@@ -1860,7 +1860,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank is 1/2 full. Then 1/3 of the tank is used and 3/4 of the tank is added. How full is the tank now?",
-      "latex": "\\text{A tank is }\\frac{1}{2}\\text{ full. Then }\\frac{1}{3}\\text{ of the tank}\\\\ \\text{is used and }\\frac{3}{4}\\text{ of the tank is added.}\\\\ \\text{How full is the tank now?}",
+      "latex": "\\text{A tank is } \\frac{1}{2}\\text{ full.}\\\\ \\text{Then } \\frac{1}{3}\\text{ of the tank is used and } \\frac{3}{4}\\text{ of the tank is}\\\\ \\text{added. How full is the tank now?}",
       "options": [
         "1\\dfrac{7}{12}",
         "\\dfrac{11}{12}",
@@ -1878,7 +1878,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A triangle has a perimeter of 2 m. Two sides are 3/4 m and 5/8 m long. How long is the third side? Type the decimal only.",
-      "latex": "\\text{A triangle has a perimeter of }2\\text{ m.}\\\\ \\text{Two sides are }\\frac{3}{4}\\text{ m and }\\frac{5}{8}\\text{ m long.}\\\\ \\text{How long is the third side?}\\\\ \\text{Type the decimal only.}",
+      "latex": "\\text{A triangle has a perimeter of } 2\\text{ m.}\\\\ \\text{Two sides are } \\frac{3}{4}\\text{ m and } \\frac{5}{8}\\text{ m long.}\\\\ \\text{How long is the third side? Type the decimal only.}",
       "acceptedAnswers": [
         "0.625",
         "0.625m"
@@ -1895,7 +1895,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Lena eats 1/3 of a pizza and Tom eats 1/4. Kim eats some, and 1/6 is left. What fraction did Kim eat?",
-      "latex": "\\text{Lena eats }\\frac{1}{3}\\text{ of a pizza and Tom eats }\\frac{1}{4}\\text{.}\\\\ \\text{Kim eats some, and }\\frac{1}{6}\\text{ is left.}\\\\ \\text{What fraction did Kim eat?}",
+      "latex": "\\text{Lena eats } \\frac{1}{3}\\text{ of a pizza and Tom eats}\\\\ \\frac{1}{4}\\text{. Kim eats some, and } \\frac{1}{6}\\text{ is left.}\\\\ \\text{What fraction did Kim eat?}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{5}{12}",

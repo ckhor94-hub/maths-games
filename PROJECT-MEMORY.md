@@ -383,7 +383,8 @@ Teacher page itself: https://ckhor94-hub.github.io/maths-games/
 Dated change history: see `CHANGELOG.md`. Current Algebrawl production is v24
 (Leonardo Fibonacci, no Continue button, PLAY skips SELECT MODE,
 funny About story with credits kept, multiple-choice answer options
-shuffled on every load in all Algebrawls).
+shuffled on every load in all Algebrawls, Year 7 question line
+breaks re-wrapped 15 Dec 2026).
 
 1. **Álgebra 3D live** — Pages enabled, English link verified 2026-12-09.
 2. **Browser false-positive warnings still intermittent** — Chrome Safe

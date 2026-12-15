@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many vertices (corners) does a rectangular prism have? Type a whole number.",
-      "latex": "\\text{How many vertices (corners) does a}\\\\ \\text{rectangular prism have?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{How many vertices (corners) does a rectangular}\\\\ \\text{prism have? Type a whole number.}",
       "acceptedAnswers": [
         "8",
         "8vertices"
@@ -98,7 +98,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 2; front row 2, 1. How many cubes are there? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there? Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6cubes"
@@ -133,7 +133,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which view looks straight down on an object from above?",
-      "latex": "\\text{Which view looks straight down}\\\\ \\text{on an object from above?}",
+      "latex": "\\text{Which view looks straight down on an}\\\\ \\text{object from above?}",
       "options": [
         "\\text{front view}",
         "\\text{side view}",
@@ -151,7 +151,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism of cubes is 3 long, 2 deep and 2 high. How many squares do you see in its front view? Type a whole number.",
-      "latex": "\\text{A solid prism of cubes is 3 long, 2 deep}\\\\ \\text{and 2 high. How many squares do you}\\\\ \\text{see in its front view?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A solid prism of cubes is}\\\\ \\text{3 long, 2 deep and 2 high.}\\\\ \\text{How many squares do you see in its front view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6squares"
@@ -204,7 +204,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 2, 1, 1; front row 3, 2, 1. How many cubes are there? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 1 & 1\\\\ \\hline 3 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there? Type a whole number.}",
       "acceptedAnswers": [
         "10",
         "10cubes"
@@ -239,7 +239,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of cubes is 4 long, 2 deep and 1 high. What size is its top view?",
-      "latex": "\\text{A solid prism of cubes is 4 long, 2 deep}\\\\ \\text{and 1 high. What size is its top view?}",
+      "latex": "\\text{A solid prism of cubes is 4 long, 2 deep and 1}\\\\ \\text{high. What size is its top view?}",
       "options": [
         "\\text{4 by 2 squares}",
         "\\text{4 by 1 squares}",
@@ -257,7 +257,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "At each vertex (corner) of a cube, how many faces meet? Type a whole number.",
-      "latex": "\\text{At each vertex (corner) of a cube, how}\\\\ \\text{many faces meet?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{At each vertex (corner) of a cube, how many faces}\\\\ \\text{meet? Type a whole number.}",
       "acceptedAnswers": [
         "3",
         "3faces"
@@ -292,7 +292,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many cubes does it use?",
-      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many cubes does it use?}",
+      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep and 2}\\\\ \\text{high. How many cubes does it use?}",
       "options": [
         "9",
         "24",
@@ -327,7 +327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A big cube is made of 8 small cubes (2 by 2 by 2). How many squares are in its front view?",
-      "latex": "\\text{A big cube is made of 8 small cubes}\\\\ \\text{(2 by 2 by 2). How many squares are in}\\\\ \\text{its front view?}",
+      "latex": "\\text{A big cube is made of 8 small cubes (2 by 2 by 2).}\\\\ \\text{How many squares are in its front view?}",
       "options": [
         "8",
         "2",
@@ -363,7 +363,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 2, 3, 1; front row 1, 2, 2. How many cubes are there? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there? Type a whole number.}",
       "acceptedAnswers": [
         "11",
         "11cubes"
@@ -416,7 +416,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many squares are in its top view? Type a whole number.",
-      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many squares are in}\\\\ \\text{its top view? Type a whole number.}",
+      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep and}\\\\ \\text{2 high. How many squares are in its top view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "12",
         "12squares"
@@ -433,7 +433,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of cubes is 5 long, 2 deep and 3 high. Which view is 2 squares wide and 3 squares tall?",
-      "latex": "\\text{A solid prism of cubes is 5 long, 2 deep}\\\\ \\text{and 3 high. Which view is 2 squares}\\\\ \\text{wide and 3 squares tall?}",
+      "latex": "\\text{A solid prism of cubes is}\\\\ \\text{5 long, 2 deep and 3 high.}\\\\ \\text{Which view is 2 squares wide and 3 squares tall?}",
       "options": [
         "\\text{front view}",
         "\\text{top view}",
@@ -486,7 +486,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism's front view is 4 squares wide and 2 tall. Its side view is 3 wide and 2 tall. How many cubes is it made of?",
-      "latex": "\\text{A solid prism's front view is 4 squares}\\\\ \\text{wide, 2 tall. Its side view is 3 wide,}\\\\ \\text{2 tall. How many cubes is it made of?}",
+      "latex": "\\text{A solid prism's front view is 4 squares wide,}\\\\ \\text{2 tall. Its side view is 3 wide, 2 tall.}\\\\ \\text{How many cubes is it made of?}",
       "options": [
         "24",
         "14",
@@ -504,7 +504,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A row of stacks has this front view, top row to bottom row: □■□ / □■■ / ■■■. (■ = square seen, □ = empty.) What are the stack heights, left to right?",
-      "latex": "\\text{A row of stacks has this front view.}\\\\ \\blacksquare\\text{ = square seen, }\\square\\text{ = empty.}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\square&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{What are the heights, left to right?}",
+      "latex": "\\text{A row of stacks has this front view. } \\blacksquare\\\\ \\text{= square seen, } \\square\\text{ = empty.}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\square&\\blacksquare&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{What are the heights, left to right?}",
       "options": [
         "2,\\ 3,\\ 1",
         "1,\\ 2,\\ 3",
@@ -539,7 +539,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism's faces come in opposite, parallel pairs. How many pairs are there?",
-      "latex": "\\text{A rectangular prism's faces come in}\\\\ \\text{opposite, parallel pairs.}\\\\ \\text{How many pairs are there?}",
+      "latex": "\\text{A rectangular prism's faces come in opposite,}\\\\ \\text{parallel pairs. How many pairs are there?}",
       "options": [
         "6",
         "3",
@@ -557,7 +557,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of cubes is 6 long, 2 deep and 1 high. How many squares are in its front view?",
-      "latex": "\\text{A solid prism of cubes is 6 long, 2 deep}\\\\ \\text{and 1 high. How many squares are in its}\\\\ \\text{front view?}",
+      "latex": "\\text{A solid prism of cubes is 6 long, 2 deep and 1}\\\\ \\text{high. How many squares are in its front view?}",
       "options": [
         "6",
         "12",
@@ -575,7 +575,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1; middle row 2, 1; front row 3, 2. How many squares are in the right side view? Type a whole number.",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 1\\\\ \\hline 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 1\\\\ \\hline 2 & 1\\\\ \\hline 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6squares"
@@ -592,7 +592,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 2, 2; front row 2, 1, 1. How many more cubes are needed so every stack is 2 high?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 2 high?}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every}\\\\ \\text{stack is 2 high?}",
       "options": [
         "9",
         "12",
@@ -628,7 +628,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism uses 30 cubes. It is 5 cubes long and 3 cubes deep. How many cubes high is it? Type a whole number.",
-      "latex": "\\text{A solid prism uses 30 cubes. It is 5}\\\\ \\text{cubes long and 3 cubes deep. How many}\\\\ \\text{cubes high is it? Type a whole number.}",
+      "latex": "\\text{A solid prism uses 30 cubes.}\\\\ \\text{It is 5 cubes long and 3 cubes deep.}\\\\ \\text{How many cubes high is it? Type a whole number.}",
       "acceptedAnswers": [
         "2",
         "2high",
@@ -646,7 +646,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 1; middle row 1, 1; front row 4, 2. The right side view is how many squares wide?",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 2 & 1\\\\ \\hline 1 & 1\\\\ \\hline 4 & 2\\\\ \\hline\\end{array}\\\\ \\text{The right side view is how many}\\\\ \\text{squares wide?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|}\\hline 2 & 1\\\\ \\hline 1 & 1\\\\ \\hline 4 & 2\\\\ \\hline\\end{array}\\\\ \\text{The right side view is how many squares wide?}",
       "options": [
         "2",
         "4",
@@ -682,7 +682,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cube-shaped boxes in a Fremantle shed form a solid prism 4 long, 3 deep and 3 high. How many boxes are there? Type a whole number.",
-      "latex": "\\text{Cube-shaped boxes in a Fremantle shed}\\\\ \\text{form a solid prism 4 long, 3 deep and}\\\\ \\text{3 high. How many boxes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Cube-shaped boxes in a Fremantle shed form}\\\\ \\text{a solid prism 4 long, 3 deep and 3 high.}\\\\ \\text{How many boxes are there? Type a whole number.}",
       "acceptedAnswers": [
         "36",
         "36boxes"
@@ -717,7 +717,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 2, 1; front row 2, 3, 2. How many more cubes are needed so every stack is 3 high?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 3 high?}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 1\\\\ \\hline 2 & 3 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every}\\\\ \\text{stack is 3 high?}",
       "options": [
         "7",
         "11",
@@ -788,7 +788,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 2, 0, 3; front row 1, 2, 2. How many more cubes are needed so every space has a stack 3 high? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every}\\\\ \\text{space has a stack 3 high?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 0 & 3\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every space has}\\\\ \\text{a stack 3 high? Type a whole number.}",
       "acceptedAnswers": [
         "8",
         "8cubes"
@@ -805,7 +805,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A stack's front view, top row to bottom row: □■□ / ■■□ / ■■■ (■ = seen). Which stack map gives it? The front is the bottom row of each map.",
-      "latex": "\\text{A stack's front view (}\\blacksquare\\text{ = square seen):}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{Which stack map gives it?}\\\\ \\text{(Front = bottom row.)}",
+      "latex": "\\text{A stack's front view ( } \\blacksquare\\\\ \\text{= square seen):}\\\\ \\begin{array}{ccc}\\square&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}\\\\ \\text{Which stack map gives it? (Front = bottom row.)}",
       "options": [
         "\\begin{array}{ccc}2&1&1\\\\1&3&1\\end{array}",
         "\\begin{array}{ccc}1&2&1\\\\2&1&1\\end{array}",
@@ -823,7 +823,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam looks at a box-shaped prism from one spot. What is the most faces Sam can see at once?",
-      "latex": "\\text{Sam looks at a box-shaped prism from}\\\\ \\text{one spot. What is the most faces}\\\\ \\text{Sam can see at once?}",
+      "latex": "\\text{Sam looks at a box-shaped prism from one spot.}\\\\ \\text{What is the most faces Sam can see at once?}",
       "options": [
         "6",
         "2",
@@ -841,7 +841,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Layers of cubes: bottom 4 by 2, middle 2 by 2, top 1 by 2. How many cubes in all? Type a whole number.",
-      "latex": "\\text{Layers of cubes: bottom 4 by 2,}\\\\ \\text{middle 2 by 2, top 1 by 2.}\\\\ \\text{How many cubes in all?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Layers of cubes: bottom 4 by 2, middle 2}\\\\ \\text{by 2, top 1 by 2. How many cubes in all?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "14",
         "14cubes"
@@ -858,7 +858,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cube stairs. Top view: numbers are stack heights. The front is the bottom row. back row 1, 2, 3; front row 1, 2, 3. Looking from the right side, what are the heights from front to back?",
-      "latex": "\\text{Cube stairs.}\\\\ \\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 3\\\\ \\hline 1 & 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
+      "latex": "\\text{Cube stairs. Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 2 & 3\\\\ \\hline 1 & 2 & 3\\\\ \\hline\\end{array}\\\\ \\text{Right side view heights, front to back?}",
       "options": [
         "1,\\ 2,\\ 3",
         "3,\\ 3",
@@ -876,7 +876,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of 24 cubes has a top view of 4 by 3 squares. How many cubes high is it?",
-      "latex": "\\text{A solid prism of 24 cubes has a top view}\\\\ \\text{of 4 by 3 squares. How many cubes high}\\\\ \\text{is it?}",
+      "latex": "\\text{A solid prism of 24 cubes has a top view of 4 by 3}\\\\ \\text{squares. How many cubes high is it?}",
       "options": [
         "2",
         "12",
@@ -894,7 +894,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 2; middle row 3, 1; front row 2, 2. How many cubes must be removed so every stack is 1 high? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes must be removed so every}\\\\ \\text{stack is 1 high? Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|}\\hline 1 & 2\\\\ \\hline 3 & 1\\\\ \\hline 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes must be removed so every stack is 1}\\\\ \\text{high? Type a whole number.}",
       "acceptedAnswers": [
         "5",
         "5cubes"
@@ -929,7 +929,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cube hay bales are stacked 6 long, 2 deep and 3 high. How many bales can you see from the front?",
-      "latex": "\\text{Cube hay bales are stacked 6 long,}\\\\ \\text{2 deep and 3 high. How many bales can}\\\\ \\text{you see from the front?}",
+      "latex": "\\text{Cube hay bales are stacked 6 long, 2 deep and 3}\\\\ \\text{high. How many bales can you see from the front?}",
       "options": [
         "36",
         "18",
@@ -947,7 +947,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism's front view is 4 wide and 3 tall. Its side view is 2 wide and 3 tall. How many cubes is it made of? Type a whole number.",
-      "latex": "\\text{A solid prism's front view is 4 wide,}\\\\ \\text{3 tall. Its side view: 2 wide, 3 tall.}\\\\ \\text{How many cubes is it made of?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A solid prism's front view is 4 wide,}\\\\ \\text{3 tall. Its side view: 2 wide, 3 tall.}\\\\ \\text{How many cubes is it made of? Type a whole number.}",
       "acceptedAnswers": [
         "24",
         "24cubes"
@@ -964,7 +964,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 1, 1, 2; front row 2, 1, 1. Which is the front view? (■ = seen)",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which is the front view? (}\\blacksquare\\text{ = seen)}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 1 & 2\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{Which is the front view? ( } \\blacksquare\\text{ = seen)}",
       "options": [
         "\\begin{array}{ccc}\\blacksquare&\\square&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
         "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
@@ -982,7 +982,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism has an L-shaped front face with 6 sides and goes straight back. How many faces does it have?",
-      "latex": "\\text{A prism has an L-shaped front face}\\\\ \\text{(6 sides) and goes straight back.}\\\\ \\text{How many faces does it have?}",
+      "latex": "\\text{A prism has an L-shaped front face (6 sides) and}\\\\ \\text{goes straight back. How many faces does it have?}",
       "options": [
         "6",
         "8",
@@ -1000,7 +1000,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 0, 2, 1; middle row 2, 1, 3, 1; front row 1, 1, 2, 0. How many cubes are there? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 0 & 2 & 1\\\\ \\hline 2 & 1 & 3 & 1\\\\ \\hline 1 & 1 & 2 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 0 & 2 & 1\\\\ \\hline 2 & 1 & 3 & 1\\\\ \\hline 1 & 1 & 2 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there? Type a whole number.}",
       "acceptedAnswers": [
         "15",
         "15cubes"
@@ -1053,7 +1053,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism of cubes is 5 long, 4 deep and 3 high. How many squares are in its right side view? Type a whole number.",
-      "latex": "\\text{A solid prism of cubes is 5 long, 4 deep}\\\\ \\text{and 3 high. How many squares are in its}\\\\ \\text{right side view? Type a whole number.}",
+      "latex": "\\text{A solid prism of cubes is 5 long, 4 deep and 3}\\\\ \\text{high. How many squares are in its right side view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "12",
         "12squares"
@@ -1070,7 +1070,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which stack map has front view heights 3, 1, 2 (left to right)? Numbers are stack heights; the front is the bottom row.",
-      "latex": "\\text{Front view heights: }3, 1, 2\\text{.}\\\\ \\text{Which stack map? (Front = bottom row.)}",
+      "latex": "\\text{Front view heights: } 3, 1, 2\\text{.}\\\\ \\text{Which stack map? (Front = bottom row.)}",
       "options": [
         "\\begin{array}{ccc}2&1&1\\\\1&1&2\\end{array}",
         "\\begin{array}{ccc}1&2&1\\\\3&1&1\\end{array}",
@@ -1088,7 +1088,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of cubes is 4 long, 3 deep and 2 high. How many squares are in its front, side and top views altogether?",
-      "latex": "\\text{A solid prism of cubes is 4 long, 3 deep}\\\\ \\text{and 2 high. How many squares are in its}\\\\ \\text{front, side and top views altogether?}",
+      "latex": "\\text{A solid prism of cubes is}\\\\ \\text{4 long, 3 deep and 2 high.}\\\\ \\text{How many squares are in its front, side and top}\\\\ \\text{views altogether?}",
       "options": [
         "24",
         "52",
@@ -1106,7 +1106,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 2, 1; middle row 1, 3, 1; front row 2, 1, 1. How many squares are in the right side view? Type a whole number.",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 2 & 1\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side}\\\\ \\text{view? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 2 & 1\\\\ \\hline 1 & 3 & 1\\\\ \\hline 2 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the right side view?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7squares"
@@ -1123,7 +1123,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. back row 0, 1, 0; middle row 1, 3, 1; front row 0, 1, 0. How many cubes can't be seen from directly above?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 0 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 0 & 1 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from}\\\\ \\text{directly above?}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 0 & 1 & 0\\\\ \\hline 1 & 3 & 1\\\\ \\hline 0 & 1 & 0\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from directly above?}",
       "options": [
         "2",
         "5",
@@ -1159,7 +1159,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 2, 1, 2; front row 3, 1, 2, 1. How many more cubes are needed so every stack is 3 high? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 1 & 2\\\\ \\hline 3 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so}\\\\ \\text{every stack is 3 high? Type a number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|c|}\\hline 1 & 2 & 1 & 2\\\\ \\hline 3 & 1 & 2 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many more cubes are needed so every stack is 3}\\\\ \\text{high? Type a number.}",
       "acceptedAnswers": [
         "11",
         "11cubes"
@@ -1176,7 +1176,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "You look straight down on a rectangular prism lying flat. How many of its faces can you see?",
-      "latex": "\\text{You look straight down on a rectangular}\\\\ \\text{prism lying flat. How many of its faces}\\\\ \\text{can you see?}",
+      "latex": "\\text{You look straight down on a rectangular prism}\\\\ \\text{lying flat. How many of its faces can you see?}",
       "options": [
         "3",
         "1",
@@ -1229,7 +1229,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A layer of cubes is 3 wide and 2 deep. 2 more cubes sit on its left end, one behind the other. Which is its front view?",
-      "latex": "\\text{A layer of cubes is 3 wide, 2 deep.}\\\\ \\text{2 more sit on its left end, one behind}\\\\ \\text{the other. Front view? (}\\blacksquare\\text{ = seen)}",
+      "latex": "\\text{A layer of cubes is 3 wide, 2 deep. 2 more}\\\\ \\text{sit on its left end, one behind the other.}\\\\ \\text{Front view? ( } \\blacksquare\\text{ = seen)}",
       "options": [
         "\\begin{array}{ccc}\\square&\\square&\\blacksquare\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
         "\\begin{array}{ccc}\\blacksquare&\\blacksquare&\\square\\\\\\blacksquare&\\blacksquare&\\blacksquare\\end{array}",
@@ -1247,7 +1247,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism of 36 cubes has a front view 6 wide and 2 tall. How many cubes deep is it?",
-      "latex": "\\text{A solid prism of 36 cubes has a front}\\\\ \\text{view 6 wide and 2 tall. How many cubes}\\\\ \\text{deep is it?}",
+      "latex": "\\text{A solid prism of 36 cubes has a front view 6 wide}\\\\ \\text{and 2 tall. How many cubes deep is it?}",
       "options": [
         "6",
         "3",
@@ -1265,7 +1265,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. back row 1, 3, 2; middle row 2, 0, 1; front row 1, 2, 2. How many cubes are there? Type a whole number.",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline 2 & 0 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 1 & 3 & 2\\\\ \\hline 2 & 0 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes are there? Type a whole number.}",
       "acceptedAnswers": [
         "14",
         "14cubes"
@@ -1300,7 +1300,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 2 by 2 base; some spaces may be empty. Front view heights 2, 1 (left to right). Right side view heights 2, 1 (front to back). What is the fewest cubes possible?",
-      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 1\\text{ (left to right) Right view: } 2, 1\\\\ \\text{(front to back) What is the fewest cubes possible?}",
       "options": [
         "5",
         "3",
@@ -1318,7 +1318,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 3 by 3 by 3 cube is made of 27 small cubes. How many small cubes can't be seen from any direction, even from below? Type a whole number.",
-      "latex": "\\text{A 3 by 3 by 3 cube is made of 27 small}\\\\ \\text{cubes. How many can't be seen from}\\\\ \\text{any direction, even from below?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A 3 by 3 by 3 cube is made of 27 small cubes.}\\\\ \\text{How many can't be seen from any direction, even}\\\\ \\text{from below? Type a whole number.}",
       "acceptedAnswers": [
         "1",
         "1cube",
@@ -1336,7 +1336,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 2 by 2 base; some spaces may be empty. Front view heights 2, 1 (left to right). Right side view heights 2, 1 (front to back). What is the most cubes possible?",
-      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "latex": "\\text{2 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 1\\text{ (left to right) Right view: } 2, 1\\\\ \\text{(front to back) What is the most cubes possible?}",
       "options": [
         "3",
         "8",
@@ -1354,7 +1354,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 3, 2, 1; front row 1, 2, 2. How many cubes can't be seen from the front?",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 2 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen}\\\\ \\text{from the front?}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 3 & 2 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the front?}",
       "options": [
         "4",
         "7",
@@ -1372,7 +1372,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A prism has an L-shaped front face with 6 sides and goes straight back. How many edges does it have? Type a whole number.",
-      "latex": "\\text{A prism has an L-shaped front face}\\\\ \\text{(6 sides) and goes straight back.}\\\\ \\text{How many edges does it have?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A prism has an L-shaped front face (6 sides) and}\\\\ \\text{goes straight back. How many edges does it have?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "18",
         "18edges"
@@ -1389,7 +1389,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 by 2 by 2 prism of cubes has a 1 by 2 by 1 block of cubes on top at one end. How many cubes are there altogether?",
-      "latex": "\\text{A 3 by 2 by 2 prism of cubes has a}\\\\ \\text{1 by 2 by 1 block of cubes on top at}\\\\ \\text{one end. How many cubes altogether?}",
+      "latex": "\\text{A 3 by 2 by 2 prism of cubes has a 1 by}\\\\ \\text{2 by 1 block of cubes on top at one end.}\\\\ \\text{How many cubes altogether?}",
       "options": [
         "12",
         "13",
@@ -1407,7 +1407,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top view: numbers are stack heights. back row 2, 3, 1; front row 1, 2, 2. How many cubes can't be seen from directly above?",
-      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from}\\\\ \\text{directly above?}",
+      "latex": "\\text{Top view: numbers are stack heights.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 2 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from directly above?}",
       "options": [
         "6",
         "11",
@@ -1425,7 +1425,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 1, 2 (left to right). Right side view heights 3, 2 (front to back). What is the fewest cubes? Type a whole number.",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }3, 2\\text{ (front to back)}\\\\ \\text{Fewest cubes? Type a whole number.}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 3, 1, 2\\text{ (left to right) Right}\\\\ \\text{view: } 3, 2\\text{ (front to back) Fewest cubes?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6cubes"
@@ -1442,7 +1442,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism of cubes is 4 long, 3 deep and 2 high. It is on a table. Looking from all 4 sides and the top, how many cubes are hidden?",
-      "latex": "\\text{A cube prism: 4 long, 3 deep, 2 high.}\\\\ \\text{It is on a table. Looking from 4 sides}\\\\ \\text{and the top, how many cubes are hidden?}",
+      "latex": "\\text{A cube prism: 4 long, 3 deep,}\\\\ \\text{2 high. It is on a table.}\\\\ \\text{Looking from 4 sides and the top, how many}\\\\ \\text{cubes are hidden?}",
       "options": [
         "2",
         "0",
@@ -1460,7 +1460,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A model of Perth apartments. Top view: numbers are stack heights. The front is the bottom row. back row 2, 4, 1; front row 3, 1, 2. How many squares are in the front view?",
-      "latex": "\\text{A model of Perth apartments.}\\\\ \\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 4 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
+      "latex": "\\text{A model of Perth apartments. Stack heights.}\\\\ \\text{Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 4 & 1\\\\ \\hline 3 & 1 & 2\\\\ \\hline\\end{array}\\\\ \\text{How many squares are in the front view?}",
       "options": [
         "13",
         "6",
@@ -1478,7 +1478,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Top view: numbers are stack heights. The front is the bottom row. back row 2, 3, 1; middle row 1, 1, 2; front row 3, 1, 1. How many cubes can't be seen from the front? Type a whole number.",
-      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 1 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
+      "latex": "\\text{Stack heights. Front = bottom row.}\\\\ \\begin{array}{|c|c|c|}\\hline 2 & 3 & 1\\\\ \\hline 1 & 1 & 2\\\\ \\hline 3 & 1 & 1\\\\ \\hline\\end{array}\\\\ \\text{How many cubes can't be seen from the front?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "7",
         "7cubes"
@@ -1531,7 +1531,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism's front view is 5 wide and 3 tall. Its top view is 5 wide and 4 deep. How many cubes can't be seen from the front? Type a whole number.",
-      "latex": "\\text{A solid prism's front view is 5 wide,}\\\\ \\text{3 tall. Its top view is 5 wide, 4 deep.}\\\\ \\text{How many cubes can't be seen from the}\\\\ \\text{front? Type a whole number.}",
+      "latex": "\\text{A solid prism's front view is 5 wide,}\\\\ \\text{3 tall. Its top view is 5 wide, 4 deep.}\\\\ \\text{How many cubes can't be seen from the front?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "45",
         "45cubes"
@@ -1548,7 +1548,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 by 3 by 3 cube of small cubes is painted on the outside. How many small cubes have paint on exactly 3 faces?",
-      "latex": "\\text{A 3 by 3 by 3 cube of small cubes is}\\\\ \\text{painted outside. How many small cubes}\\\\ \\text{have paint on exactly 3 faces?}",
+      "latex": "\\text{A 3 by 3 by 3 cube of small}\\\\ \\text{cubes is painted outside.}\\\\ \\text{How many small cubes have paint on}\\\\ \\text{exactly 3 faces?}",
       "options": [
         "12",
         "6",
@@ -1566,7 +1566,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 2, 2, 2. Right side view heights 2, 2. What is the most cubes possible?",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 2, 2\\text{ (left to right)}\\\\ \\text{Right view: }2, 2\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 2, 2\\text{ (left to right) Right view: } 2,\\\\ 2\\text{ (front to back) What is the most cubes possible?}",
       "options": [
         "6",
         "12",
@@ -1584,7 +1584,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cube stairs: layer 1 is 4 by 3 cubes, layer 2 is 4 by 2 at the back, layer 3 is 4 by 1 at the back. How many cubes? Type a whole number.",
-      "latex": "\\text{Cube stairs: layer 1 is 4 by 3 cubes,}\\\\ \\text{layer 2 is 4 by 2 at the back, layer 3}\\\\ \\text{is 4 by 1 at the back. How many cubes?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Cube stairs: layer 1 is 4 by 3 cubes, layer 2 is}\\\\ \\text{4 by 2 at the back, layer 3 is 4 by 1 at the back.}\\\\ \\text{How many cubes? Type a whole number.}",
       "acceptedAnswers": [
         "24",
         "24cubes"
@@ -1601,7 +1601,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The front view of a stack of cubes has 7 squares. There are 10 cubes. How many cubes are hidden from the front?",
-      "latex": "\\text{The front view of a stack of cubes has}\\\\ \\text{7 squares. There are 10 cubes. How many}\\\\ \\text{cubes are hidden from the front?}",
+      "latex": "\\text{The front view of a stack of cubes}\\\\ \\text{has 7 squares. There are 10 cubes.}\\\\ \\text{How many cubes are hidden from the front?}",
       "options": [
         "17",
         "10",
@@ -1619,7 +1619,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 2, 1 (left to right). Right side view heights 3, 1 (front to back). What is the most cubes possible?",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 2, 1\\text{ (left to right)}\\\\ \\text{Right view: }3, 1\\text{ (front to back)}\\\\ \\text{What is the most cubes possible?}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 3, 2, 1\\text{ (left to right) Right view: } 3,\\\\ 1\\text{ (front to back) What is the most cubes possible?}",
       "options": [
         "6",
         "9",
@@ -1637,7 +1637,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cubes stand on a 3 by 3 base; some spaces may be empty. Front view heights 2, 2, 1 (left to right). Right side view heights 2, 1, 1 (front to back). What is the fewest cubes? Type a whole number.",
-      "latex": "\\text{3 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 2, 1\\text{ (left to right)}\\\\ \\text{Right view: }2, 1, 1\\text{ (front to back)}\\\\ \\text{Fewest cubes? Type a whole number.}",
+      "latex": "\\text{3 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 2, 1\\text{ (left to right) Right}\\\\ \\text{view: } 2, 1, 1\\text{ (front to back) Fewest cubes?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "6",
         "6cubes"
@@ -1654,7 +1654,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Front view heights 2, 3 (left to right). Right side view heights 2, 3 (front to back). Which stack map fits? Numbers are heights; the front is the bottom row.",
-      "latex": "\\text{Front view: }2, 3\\text{ (left to right).}\\\\ \\text{Right view: }2, 3\\text{ (front to back).}\\\\ \\text{Which map fits? Front = bottom row.}",
+      "latex": "\\text{Front view: } 2, 3\\text{ (left to right).}\\\\ \\text{Right view: } 2, 3\\text{ (front to back). Which map fits?}\\\\ \\text{Front = bottom row.}",
       "options": [
         "\\begin{array}{cc}2&1\\\\1&3\\end{array}",
         "\\begin{array}{cc}3&1\\\\1&2\\end{array}",
@@ -1672,7 +1672,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism of cubes is 5 long, 4 deep and 3 high. It is on the floor. Looking from all 4 sides and the top, how many cubes are hidden?",
-      "latex": "\\text{A cube prism: 5 long, 4 deep, 3 high.}\\\\ \\text{On the floor, looking from 4 sides}\\\\ \\text{and the top, how many cubes are hidden?}",
+      "latex": "\\text{A cube prism: 5 long, 4 deep, 3 high.}\\\\ \\text{On the floor, looking from 4 sides and the top,}\\\\ \\text{how many cubes are hidden?}",
       "options": [
         "12",
         "6",
@@ -1690,7 +1690,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 4 by 4 by 4 cube of small cubes is painted on the outside. How many small cubes have no paint at all? Type a whole number.",
-      "latex": "\\text{A 4 by 4 by 4 cube of small cubes is}\\\\ \\text{painted on the outside. How many small}\\\\ \\text{cubes have no paint at all?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A 4 by 4 by 4 cube of small}\\\\ \\text{cubes is painted on the outside.}\\\\ \\text{How many small cubes have no paint at all?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "8",
         "8cubes"
@@ -1707,7 +1707,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Each space on a 2 by 3 base has cubes. Front view heights 2, 1, 2 (left to right). Right side view heights 2, 1 (front to back). How many cubes are there?",
-      "latex": "\\text{Each space on a 2 by 3 base has cubes.}\\\\ \\text{Front view: }2, 1, 2\\text{ (left to right).}\\\\ \\text{Right view: }2, 1\\text{ (front to back).}\\\\ \\text{How many cubes are there?}",
+      "latex": "\\text{Each space on a 2 by 3 base has cubes.}\\\\ \\text{Front view: } 2, 1, 2\\text{ (left to right).}\\\\ \\text{Right view: } 2, 1\\text{ (front to back).}\\\\ \\text{How many cubes are there?}",
       "options": [
         "5",
         "12",
@@ -1743,7 +1743,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 1, 2 (left to right). Right side view heights 3, 2 (front to back). What is the most cubes possible? Type a whole number.",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }3, 2\\text{ (front to back)}\\\\ \\text{Most cubes? Type a whole number.}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 3, 1, 2\\text{ (left to right) Right view: } 3,\\\\ 2\\text{ (front to back) Most cubes? Type a whole number.}",
       "acceptedAnswers": [
         "11",
         "11cubes"
@@ -1760,7 +1760,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid prism's front view has 12 squares, its side view has 8 and its top view has 6. How many cubes is it made of?",
-      "latex": "\\text{A solid prism's front view has 12}\\\\ \\text{squares, its side view 8 and its top}\\\\ \\text{view 6. How many cubes is it made of?}",
+      "latex": "\\text{A solid prism's front view has 12 squares,}\\\\ \\text{its side view 8 and its top view 6.}\\\\ \\text{How many cubes is it made of?}",
       "options": [
         "24",
         "26",
@@ -1778,7 +1778,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 3 rows by 2 columns base; some spaces may be empty. Front view heights 2, 3 (left to right). Right side view heights 3, 1, 1 (front to back). What is the fewest cubes possible?",
-      "latex": "\\text{3 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 3\\text{ (left to right)}\\\\ \\text{Right view: }3, 1, 1\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "latex": "\\text{3 by 2 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 3\\text{ (left to right) Right view:}\\\\ 3, 1, 1\\text{ (front to back) What is the fewest}\\\\ \\text{cubes possible?}",
       "options": [
         "9",
         "10",
@@ -1796,7 +1796,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 3 by 3 by 3 cube of 27 small cubes is on a table. Looking from all four sides and the top, how many small cubes can you see? Type a whole number.",
-      "latex": "\\text{A 3 by 3 by 3 cube of 27 small cubes is}\\\\ \\text{on a table. Looking from all four sides}\\\\ \\text{and the top, how many small cubes can}\\\\ \\text{you see? Type a whole number.}",
+      "latex": "\\text{A 3 by 3 by 3 cube of 27}\\\\ \\text{small cubes is on a table.}\\\\ \\text{Looking from all four sides and the top, how many}\\\\ \\text{small cubes can you see? Type a whole number.}",
       "acceptedAnswers": [
         "25",
         "25cubes"
@@ -1831,7 +1831,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 by 3 by 3 cube of small cubes is painted on the outside. How many small cubes have paint on exactly one face?",
-      "latex": "\\text{A 3 by 3 by 3 cube of small cubes is}\\\\ \\text{painted outside. How many small cubes}\\\\ \\text{have paint on exactly one face?}",
+      "latex": "\\text{A 3 by 3 by 3 cube of small}\\\\ \\text{cubes is painted outside.}\\\\ \\text{How many small cubes have paint on}\\\\ \\text{exactly one face?}",
       "options": [
         "6",
         "8",
@@ -1849,7 +1849,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 2, 1, 2 (left to right). Right side view heights 2, 2 (front to back). What is the most cubes possible? Type a whole number.",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }2, 1, 2\\text{ (left to right)}\\\\ \\text{Right view: }2, 2\\text{ (front to back)}\\\\ \\text{Most cubes? Type a whole number.}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 2, 1, 2\\text{ (left to right) Right view: } 2,\\\\ 2\\text{ (front to back) Most cubes? Type a whole number.}",
       "acceptedAnswers": [
         "10",
         "10cubes"
@@ -1884,7 +1884,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cubes stand on a 2 by 3 base; some spaces may be empty. Front view heights 3, 3, 3. Right side view heights 3, 3. What is the fewest cubes possible?",
-      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: }3, 3, 3\\text{ (left to right)}\\\\ \\text{Right view: }3, 3\\text{ (front to back)}\\\\ \\text{What is the fewest cubes possible?}",
+      "latex": "\\text{2 by 3 base; some spaces may be empty.}\\\\ \\text{Front view: } 3, 3, 3\\text{ (left to right) Right}\\\\ \\text{view: } 3, 3\\text{ (front to back) What is the fewest}\\\\ \\text{cubes possible?}",
       "options": [
         "18",
         "9",
@@ -1902,7 +1902,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid prism's front view has 10 squares, its side view has 15 and its top view has 6. How many cubes is it made of? Type a whole number.",
-      "latex": "\\text{A solid prism's front view has 10}\\\\ \\text{squares, its side view 15 and its top}\\\\ \\text{view 6. How many cubes is it made of?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A solid prism's front view has 10 squares,}\\\\ \\text{its side view 15 and its top view 6.}\\\\ \\text{How many cubes is it made of? Type a whole number.}",
       "acceptedAnswers": [
         "30",
         "30cubes"
@@ -1919,7 +1919,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The front view of a stack of cubes has 9 squares. Which must be true?",
-      "latex": "\\text{The front view of a stack of cubes has}\\\\ \\text{9 squares. Which must be true?}",
+      "latex": "\\text{The front view of a stack of cubes has 9 squares.}\\\\ \\text{Which must be true?}",
       "options": [
         "\\text{exactly 9 cubes}",
         "\\text{at most 9 cubes}",

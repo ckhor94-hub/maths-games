@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fruit bowl has 3 apples and 5 pears. What is the ratio of apples to pears?",
-      "latex": "\\text{A fruit bowl has }3\\text{ apples and}\\\\ 5\\text{ pears. What is the ratio of}\\\\ \\text{apples to pears?}",
+      "latex": "\\text{A fruit bowl has } 3\\text{ apples and } 5\\text{ pears.}\\\\ \\text{What is the ratio of apples to pears?}",
       "options": [
         "5:3",
         "3:5",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The ratio of cats to dogs at a shelter is 2:3. How many parts are there in total? Type a whole number.",
-      "latex": "\\text{The ratio of cats to dogs at a}\\\\ \\text{shelter is }2:3\\text{. How many parts}\\\\ \\text{are there in total?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The ratio of cats to dogs at a shelter is}\\\\ 2:3\\text{. How many parts are there in total?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "5",
         "5parts"
@@ -62,7 +62,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 6:8.",
-      "latex": "\\text{Simplify the ratio }6:8\\text{.}",
+      "latex": "\\text{Simplify the ratio } 6:8\\text{.}",
       "options": [
         "4:3",
         "2:4",
@@ -80,7 +80,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 10:15.",
-      "latex": "\\text{Simplify the ratio }10:15\\text{.}",
+      "latex": "\\text{Simplify the ratio } 10:15\\text{.}",
       "options": [
         "2:3",
         "3:2",
@@ -114,7 +114,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a class, 12 students walk to school and 9 ride. Write the ratio of walkers to riders in simplest form.",
-      "latex": "\\text{In a class, }12\\text{ students walk to school}\\\\ \\text{and }9\\text{ ride. Write the ratio of walkers}\\\\ \\text{to riders in simplest form.}",
+      "latex": "\\text{In a class, } 12\\text{ students walk to school and } 9\\text{ ride.}\\\\ \\text{Write the ratio of walkers to riders in}\\\\ \\text{simplest form.}",
       "options": [
         "3:4",
         "4:7",
@@ -132,7 +132,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is equivalent to 2:5?",
-      "latex": "\\text{Which ratio is equivalent to }2:5\\text{?}",
+      "latex": "\\text{Which ratio is equivalent to } 2:5\\text{?}",
       "options": [
         "5:2",
         "4:7",
@@ -150,7 +150,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "To simplify 12:18 fully, you divide both parts by the same number. Which number? Type a whole number.",
-      "latex": "\\text{To simplify }12:18\\text{ fully, you divide}\\\\ \\text{both parts by the same number.}\\\\ \\text{Which number? Type a whole number.}",
+      "latex": "\\text{To simplify } 12:18\\text{ fully, you divide both}\\\\ \\text{parts by the same number. Which number?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -166,7 +166,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A recipe uses 2 cups of rice and 3 cups of water. What is the ratio of water to rice?",
-      "latex": "\\text{A recipe uses }2\\text{ cups of rice and}\\\\ 3\\text{ cups of water. What is the ratio}\\\\ \\text{of water to rice?}",
+      "latex": "\\text{A recipe uses } 2\\text{ cups of rice and } 3\\text{ cups of water.}\\\\ \\text{What is the ratio of water to rice?}",
       "options": [
         "3:2",
         "2:3",
@@ -184,7 +184,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 20:5.",
-      "latex": "\\text{Simplify the ratio }20:5\\text{.}",
+      "latex": "\\text{Simplify the ratio } 20:5\\text{.}",
       "options": [
         "1:4",
         "4:5",
@@ -218,7 +218,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A class has 9 girls and 11 boys. What fraction of the class are girls?",
-      "latex": "\\text{A class has }9\\text{ girls and }11\\text{ boys.}\\\\ \\text{What fraction of the class are girls?}",
+      "latex": "\\text{A class has } 9\\text{ girls and } 11\\text{ boys.}\\\\ \\text{What fraction of the class are girls?}",
       "options": [
         "\\dfrac{9}{11}",
         "\\dfrac{9}{20}",
@@ -254,7 +254,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Red and blue beads are in the ratio 1:3. There are 4 red beads. How many blue beads? Type a whole number.",
-      "latex": "\\text{Red and blue beads are in the ratio}\\\\ 1:3\\text{. There are }4\\text{ red beads. How}\\\\ \\text{many blue beads? Type a whole number.}",
+      "latex": "\\text{Red and blue beads are in the ratio } 1:3\\text{.}\\\\ \\text{There are } 4\\text{ red beads. How many blue beads?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -270,7 +270,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 14:35.",
-      "latex": "\\text{Simplify the ratio }14:35\\text{.}",
+      "latex": "\\text{Simplify the ratio } 14:35\\text{.}",
       "options": [
         "5:2",
         "1:4",
@@ -288,7 +288,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car park has 4 utes and 6 vans. Write the ratio of vans to all vehicles in simplest form.",
-      "latex": "\\text{A car park has }4\\text{ utes and }6\\text{ vans.}\\\\ \\text{Write the ratio of vans to all}\\\\ \\text{vehicles in simplest form.}",
+      "latex": "\\text{A car park has } 4\\text{ utes and } 6\\text{ vans.}\\\\ \\text{Write the ratio of vans to all vehicles in}\\\\ \\text{simplest form.}",
       "options": [
         "3:2",
         "3:5",
@@ -322,7 +322,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 25:100.",
-      "latex": "\\text{Simplify the ratio }25:100\\text{.}",
+      "latex": "\\text{Simplify the ratio } 25:100\\text{.}",
       "options": [
         "4:1",
         "1:76",
@@ -340,7 +340,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A sausage sizzle sold 24 sausages and 16 veggie burgers. Write the ratio of sausages to veggie burgers in simplest form.",
-      "latex": "\\text{A sausage sizzle sold }24\\text{ sausages}\\\\ \\text{and }16\\text{ veggie burgers. Write the}\\\\ \\text{ratio of sausages to veggie burgers}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{A sausage sizzle sold } 24\\\\ \\text{sausages and } 16\\text{ veggie burgers.}\\\\ \\text{Write the ratio of sausages to veggie burgers in}\\\\ \\text{simplest form.}",
       "options": [
         "2:3",
         "3:2",
@@ -358,7 +358,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 18:24.",
-      "latex": "\\text{Simplify the ratio }18:24\\text{.}",
+      "latex": "\\text{Simplify the ratio } 18:24\\text{.}",
       "options": [
         "4:3",
         "3:8",
@@ -376,7 +376,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On a trip to Rottnest, the ratio of teachers to students is 1:8. There are 5 teachers. How many students? Type a whole number.",
-      "latex": "\\text{On a trip to Rottnest, the ratio of}\\\\ \\text{teachers to students is }1:8\\text{. There}\\\\ \\text{are }5\\text{ teachers. How many students?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{On a trip to Rottnest, the ratio of teachers}\\\\ \\text{to students is } 1:8\\text{. There are } 5\\text{ teachers.}\\\\ \\text{How many students? Type a whole number.}",
       "acceptedAnswers": [
         "40",
         "40students"
@@ -393,7 +393,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bag has 5 red and 15 green lollies. What fraction of the lollies are red?",
-      "latex": "\\text{A bag has }5\\text{ red and }15\\text{ green lollies.}\\\\ \\text{What fraction of the lollies are red?}",
+      "latex": "\\text{A bag has } 5\\text{ red and } 15\\text{ green lollies.}\\\\ \\text{What fraction of the lollies are red?}",
       "options": [
         "\\dfrac{1}{4}",
         "\\dfrac{1}{3}",
@@ -445,7 +445,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A footy team kicked 36 points in the first half and 48 in the second. Find the ratio of first-half to second-half points in simplest form.",
-      "latex": "\\text{A footy team kicked }36\\text{ points in the}\\\\ \\text{first half and }48\\text{ in the second. Find}\\\\ \\text{the ratio of first-half to second-half}\\\\ \\text{points in simplest form.}",
+      "latex": "\\text{A footy team kicked } 36\\text{ points in}\\\\ \\text{the first half and } 48\\text{ in the second.}\\\\ \\text{Find the ratio of first-half to second-half points}\\\\ \\text{in simplest form.}",
       "options": [
         "4:3",
         "3:7",
@@ -463,7 +463,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A class has 14 boys and 16 girls. What fraction of the class are boys?",
-      "latex": "\\text{A class has }14\\text{ boys and }16\\text{ girls.}\\\\ \\text{What fraction of the class are boys?}",
+      "latex": "\\text{A class has } 14\\text{ boys and } 16\\text{ girls.}\\\\ \\text{What fraction of the class are boys?}",
       "options": [
         "\\dfrac{7}{15}",
         "\\dfrac{7}{8}",
@@ -481,7 +481,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A packet has chocolate and plain biscuits in the ratio 2:3. There are 12 chocolate biscuits. How many plain biscuits? Type a whole number.",
-      "latex": "\\text{A packet has chocolate and plain}\\\\ \\text{biscuits in the ratio }2:3\\text{. There are}\\\\ 12\\text{ chocolate biscuits. How many plain}\\\\ \\text{biscuits? Type a whole number.}",
+      "latex": "\\text{A packet has chocolate and plain biscuits in}\\\\ \\text{the ratio } 2:3\\text{. There are } 12\\text{ chocolate biscuits.}\\\\ \\text{How many plain biscuits? Type a whole number.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -497,7 +497,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 32:40.",
-      "latex": "\\text{Simplify the ratio }32:40\\text{.}",
+      "latex": "\\text{Simplify the ratio } 32:40\\text{.}",
       "options": [
         "5:4",
         "4:8",
@@ -515,7 +515,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fruit box has 6 mangoes and 9 peaches. Find the ratio of mangoes to all the fruit, in simplest form.",
-      "latex": "\\text{A fruit box has }6\\text{ mangoes and }9\\text{ peaches.}\\\\ \\text{Find the ratio of mangoes to all the}\\\\ \\text{fruit, in simplest form.}",
+      "latex": "\\text{A fruit box has } 6\\text{ mangoes and } 9\\text{ peaches.}\\\\ \\text{Find the ratio of mangoes to all the fruit, in}\\\\ \\text{simplest form.}",
       "options": [
         "2:3",
         "2:5",
@@ -533,7 +533,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A choir has girls and boys in the ratio 5:3. There are 15 boys. How many girls? Type a whole number.",
-      "latex": "\\text{A choir has girls and boys in the}\\\\ \\text{ratio }5:3\\text{. There are }15\\text{ boys. How}\\\\ \\text{many girls? Type a whole number.}",
+      "latex": "\\text{A choir has girls and boys in the ratio}\\\\ 5:3\\text{. There are } 15\\text{ boys. How many girls?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "25",
         "25girls"
@@ -568,7 +568,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A surf club has 50 adult and 30 junior members. Write the ratio of adults to juniors in simplest form.",
-      "latex": "\\text{A surf club has }50\\text{ adult and }30\\text{ junior}\\\\ \\text{members. Write the ratio of adults}\\\\ \\text{to juniors in simplest form.}",
+      "latex": "\\text{A surf club has } 50\\text{ adult and } 30\\text{ junior members.}\\\\ \\text{Write the ratio of adults to juniors in}\\\\ \\text{simplest form.}",
       "options": [
         "3:5",
         "5:8",
@@ -602,7 +602,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A concrete mix has sand and cement in the ratio 5:1. What fraction of the mix is cement?",
-      "latex": "\\text{A concrete mix has sand and cement}\\\\ \\text{in the ratio }5:1\\text{. What fraction of}\\\\ \\text{the mix is cement?}",
+      "latex": "\\text{A concrete mix has sand and cement in the ratio}\\\\ 5:1\\text{. What fraction of the mix is cement?}",
       "options": [
         "\\dfrac{1}{5}",
         "\\dfrac{1}{6}",
@@ -620,7 +620,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is equivalent to 12:20?",
-      "latex": "\\text{Which ratio is equivalent to }12:20\\text{?}",
+      "latex": "\\text{Which ratio is equivalent to } 12:20\\text{?}",
       "options": [
         "5:3",
         "6:14",
@@ -638,7 +638,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A flag's length and width are in the ratio 3:2. Its width is 60 cm. Find its length. Type the number of cm only.",
-      "latex": "\\text{A flag's length and width are in the}\\\\ \\text{ratio }3:2\\text{. Its width is }60\\text{ cm. Find its}\\\\ \\text{length. Type the number of cm only.}",
+      "latex": "\\text{A flag's length and width are in the ratio}\\\\ 3:2\\text{. Its width is } 60\\text{ cm. Find its length.}\\\\ \\text{Type the number of cm only.}",
       "acceptedAnswers": [
         "90",
         "90cm"
@@ -655,7 +655,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A class of 28 students has 12 girls. The rest are boys. What is the ratio of girls to boys in simplest form?",
-      "latex": "\\text{A class of }28\\text{ students has }12\\text{ girls.}\\\\ \\text{The rest are boys. What is the ratio}\\\\ \\text{of girls to boys in simplest form?}",
+      "latex": "\\text{A class of } 28\\text{ students has}\\\\ 12\\text{ girls. The rest are boys.}\\\\ \\text{What is the ratio of girls to boys in}\\\\ \\text{simplest form?}",
       "options": [
         "4:3",
         "3:4",
@@ -689,7 +689,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The canteen sold 45 pies and 27 sausage rolls. Write the ratio of pies to sausage rolls in simplest form.",
-      "latex": "\\text{The canteen sold }45\\text{ pies and }27\\text{ sausage}\\\\ \\text{rolls. Write the ratio of pies to}\\\\ \\text{sausage rolls in simplest form.}",
+      "latex": "\\text{The canteen sold } 45\\text{ pies and } 27\\text{ sausage rolls.}\\\\ \\text{Write the ratio of pies to sausage rolls in}\\\\ \\text{simplest form.}",
       "options": [
         "3:5",
         "5:8",
@@ -707,7 +707,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bag of 30 marbles has 18 blue ones. The rest are white. What is the ratio of white to blue marbles?",
-      "latex": "\\text{A bag of }30\\text{ marbles has }18\\text{ blue ones.}\\\\ \\text{The rest are white. What is the ratio}\\\\ \\text{of white to blue marbles?}",
+      "latex": "\\text{A bag of } 30\\text{ marbles has } 18\\\\ \\text{blue ones. The rest are white.}\\\\ \\text{What is the ratio of white to blue marbles?}",
       "options": [
         "2:3",
         "3:2",
@@ -725,7 +725,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The ratio of girls to boys at a camp is 4:5. There are 20 girls. How many students are there altogether? Type a whole number.",
-      "latex": "\\text{The ratio of girls to boys at a camp}\\\\ \\text{is }4:5\\text{. There are }20\\text{ girls. How many}\\\\ \\text{students are there altogether?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The ratio of girls to boys at a}\\\\ \\text{camp is } 4:5\\text{. There are } 20\\text{ girls.}\\\\ \\text{How many students are there altogether?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "45",
         "45students"
@@ -742,7 +742,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Red and blue counters are in the ratio 2:3. Which statement is true?",
-      "latex": "\\text{Red and blue counters are in the}\\\\ \\text{ratio }2:3\\text{. Which statement is true?}",
+      "latex": "\\text{Red and blue counters are in the ratio } 2:3\\text{.}\\\\ \\text{Which statement is true?}",
       "options": [
         "\\dfrac{2}{3}\\text{ are red}",
         "\\dfrac{3}{5}\\text{ are red}",
@@ -760,7 +760,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A smoothie uses 2 cups of milk for every 3 bananas. How many cups of milk are needed for 12 bananas?",
-      "latex": "\\text{A smoothie uses }2\\text{ cups of milk for}\\\\ \\text{every }3\\text{ bananas. How many cups of}\\\\ \\text{milk are needed for }12\\text{ bananas?}",
+      "latex": "\\text{A smoothie uses } 2\\text{ cups of}\\\\ \\text{milk for every } 3\\text{ bananas.}\\\\ \\text{How many cups of milk are needed for } 12\\text{ bananas?}",
       "options": [
         "18\\text{ cups}",
         "11\\text{ cups}",
@@ -778,7 +778,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The ratio of a dog's mass to a cat's mass is 7:2. The cat has a mass of 6 kg. Find the dog's mass. Type the number of kg only.",
-      "latex": "\\text{The ratio of a dog's mass to a cat's}\\\\ \\text{mass is }7:2\\text{. The cat has a mass of}\\\\ 6\\text{ kg. Find the dog's mass.}\\\\ \\text{Type the number of kg only.}",
+      "latex": "\\text{The ratio of a dog's mass to a cat's mass is } 7:2\\text{.}\\\\ \\text{The cat has a mass of } 6\\text{ kg. Find the dog's mass.}\\\\ \\text{Type the number of kg only.}",
       "acceptedAnswers": [
         "21",
         "21kg"
@@ -795,7 +795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is equivalent to 8:14 and has a first part of 20?",
-      "latex": "\\text{Which ratio is equivalent to }8:14\\\\ \\text{and has a first part of }20\\text{?}",
+      "latex": "\\text{Which ratio is equivalent to } 8:14\\text{ and has a}\\\\ \\text{first part of } 20\\text{?}",
       "options": [
         "20:35",
         "20:26",
@@ -813,7 +813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 84:56.",
-      "latex": "\\text{Simplify the ratio }84:56\\text{.}",
+      "latex": "\\text{Simplify the ratio } 84:56\\text{.}",
       "options": [
         "2:3",
         "3:5",
@@ -831,7 +831,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The ratio of boys to girls in a club is 3:4. There are 21 boys. How many more girls than boys are there? Type a whole number.",
-      "latex": "\\text{The ratio of boys to girls in a club}\\\\ \\text{is }3:4\\text{. There are }21\\text{ boys. How many}\\\\ \\text{more girls than boys are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The ratio of boys to girls in a}\\\\ \\text{club is } 3:4\\text{. There are } 21\\text{ boys.}\\\\ \\text{How many more girls than boys are there?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -847,7 +847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 35 students, 15 play netball. What fraction of the students do not play netball?",
-      "latex": "\\text{Of }35\\text{ students, }15\\text{ play netball. What}\\\\ \\text{fraction of the students do not}\\\\ \\text{play netball?}",
+      "latex": "\\text{Of } 35\\text{ students, } 15\\text{ play netball.}\\\\ \\text{What fraction of the students do not play netball?}",
       "options": [
         "\\dfrac{3}{7}",
         "\\dfrac{4}{7}",
@@ -865,7 +865,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pink paint uses red and white paint in the ratio 3:5. How much red paint goes with 15 L of white paint?",
-      "latex": "\\text{Pink paint uses red and white paint}\\\\ \\text{in the ratio }3:5\\text{. How much red paint}\\\\ \\text{goes with }15\\text{ L of white paint?}",
+      "latex": "\\text{Pink paint uses red and white}\\\\ \\text{paint in the ratio } 3:5\\text{.}\\\\ \\text{How much red paint goes with } 15\\text{ L of white paint?}",
       "options": [
         "9\\text{ L}",
         "25\\text{ L}",
@@ -883,7 +883,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The ratio 36:? simplifies to 4:5. What number goes in the box?",
-      "latex": "\\text{The ratio }36:\\square\\text{ simplifies to }4:5\\text{.}\\\\ \\text{What number goes in the box?}",
+      "latex": "\\text{The ratio } 36:\\square\\text{ simplifies to } 4:5\\text{.}\\\\ \\text{What number goes in the box?}",
       "acceptedAnswers": [
         "45"
       ],
@@ -917,7 +917,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A jar has 16 blue and 24 yellow beads. What fraction of the beads are blue, in simplest form?",
-      "latex": "\\text{A jar has }16\\text{ blue and }24\\text{ yellow beads.}\\\\ \\text{What fraction of the beads are blue,}\\\\ \\text{in simplest form?}",
+      "latex": "\\text{A jar has } 16\\text{ blue and } 24\\text{ yellow beads.}\\\\ \\text{What fraction of the beads are blue, in}\\\\ \\text{simplest form?}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{2}{5}",
@@ -935,7 +935,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On a Rottnest ferry, the ratio of adults to children is 2:7. There are 63 children. How many adults? Type a whole number.",
-      "latex": "\\text{On a Rottnest ferry, the ratio of adults}\\\\ \\text{to children is }2:7\\text{. There are }63\\\\ \\text{children. How many adults?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{On a Rottnest ferry, the ratio of adults}\\\\ \\text{to children is } 2:7\\text{. There are } 63\\text{ children.}\\\\ \\text{How many adults? Type a whole number.}",
       "acceptedAnswers": [
         "18",
         "18adults"
@@ -952,7 +952,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 40 cars in a car park, 16 are white. What is the ratio of white cars to other cars, in simplest form?",
-      "latex": "\\text{Of }40\\text{ cars in a car park, }16\\text{ are white.}\\\\ \\text{What is the ratio of white cars to}\\\\ \\text{other cars, in simplest form?}",
+      "latex": "\\text{Of } 40\\text{ cars in a car park, } 16\\text{ are white.}\\\\ \\text{What is the ratio of white cars to other cars, in}\\\\ \\text{simplest form?}",
       "options": [
         "2:5",
         "3:2",
@@ -970,7 +970,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 50 cm : 2 m as a ratio in simplest form.",
-      "latex": "\\text{Write }50\\text{ cm}:2\\text{ m as a ratio in}\\\\ \\text{simplest form.}",
+      "latex": "\\text{Write } 50\\text{ cm } :2\\text{ m as a ratio in simplest form.}",
       "options": [
         "25:1",
         "1:4",
@@ -988,7 +988,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "40 minutes : 2 hours = 1:? What number goes in the box?",
-      "latex": "40\\text{ minutes}:2\\text{ hours}=1:\\square\\\\ \\text{What number goes in the box?}",
+      "latex": "40\\text{ minutes } :2\\text{ hours } =1:\\square\\text{ What number}\\\\ \\text{goes in the box?}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1004,7 +1004,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three eighths of a class are girls. What is the ratio of girls to boys?",
-      "latex": "\\frac{3}{8}\\text{ of a class are girls. What is the}\\\\ \\text{ratio of girls to boys?}",
+      "latex": "\\frac{3}{8}\\text{ of a class are girls.}\\\\ \\text{What is the ratio of girls to boys?}",
       "options": [
         "3:8",
         "5:3",
@@ -1022,7 +1022,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 750 g : 1 kg in simplest form.",
-      "latex": "\\text{Write }750\\text{ g}:1\\text{ kg in simplest form.}",
+      "latex": "\\text{Write } 750\\text{ g } :1\\text{ kg in simplest form.}",
       "options": [
         "3:4",
         "750:1",
@@ -1040,7 +1040,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "4:10 = 1:? What number goes in the box? Type a decimal.",
-      "latex": "4:10=1:\\square\\\\ \\text{What number goes in the box?}\\\\ \\text{Type a decimal.}",
+      "latex": "4:10=1:\\square\\\\ \\text{What number goes in the box? Type a decimal.}",
       "acceptedAnswers": [
         "2.5"
       ],
@@ -1056,7 +1056,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The ratio of boys to girls in a class is 2:3. What fraction of the class are girls?",
-      "latex": "\\text{The ratio of boys to girls in a class}\\\\ \\text{is }2:3\\text{. What fraction of the class}\\\\ \\text{are girls?}",
+      "latex": "\\text{The ratio of boys to girls in a class is } 2:3\\text{.}\\\\ \\text{What fraction of the class are girls?}",
       "options": [
         "\\dfrac{3}{2}",
         "\\dfrac{2}{5}",
@@ -1074,7 +1074,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 20 seconds : 1 minute in simplest form.",
-      "latex": "\\text{Write }20\\text{ seconds}:1\\text{ minute in}\\\\ \\text{simplest form.}",
+      "latex": "\\text{Write } 20\\text{ seconds } :1\\text{ minute in simplest form.}",
       "options": [
         "20:1",
         "3:1",
@@ -1108,7 +1108,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A recipe uses sugar and flour in the ratio 1:3. What fraction of the mixture is flour?",
-      "latex": "\\text{A recipe uses sugar and flour in the}\\\\ \\text{ratio }1:3\\text{. What fraction of the}\\\\ \\text{mixture is flour?}",
+      "latex": "\\text{A recipe uses sugar and flour in the ratio } 1:3\\text{.}\\\\ \\text{What fraction of the mixture is flour?}",
       "options": [
         "\\dfrac{3}{4}",
         "3",
@@ -1126,7 +1126,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 60 cents : 2 dollars in simplest form.",
-      "latex": "\\text{Write }60\\text{c}:\\$2\\text{ in simplest form.}",
+      "latex": "\\text{Write } 60\\text{ c } :\\$2\\text{ in simplest form.}",
       "options": [
         "30:1",
         "10:3",
@@ -1160,7 +1160,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One quarter of the students walk to school. What is the ratio of students who walk to students who do not?",
-      "latex": "\\frac{1}{4}\\text{ of the students walk to school.}\\\\ \\text{What is the ratio of students who walk}\\\\ \\text{to students who do not?}",
+      "latex": "\\frac{1}{4}\\text{ of the students walk to school.}\\\\ \\text{What is the ratio of students who walk to}\\\\ \\text{students who do not?}",
       "options": [
         "1:4",
         "1:3",
@@ -1178,7 +1178,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Three fifths of the beads in a jar are red. The ratio of red beads to other beads is 3:? What goes in the box?",
-      "latex": "\\frac{3}{5}\\text{ of the beads in a jar are red.}\\\\ \\text{The ratio of red beads to other beads}\\\\ \\text{is }3:\\square\\text{. What goes in the box?}",
+      "latex": "\\frac{3}{5}\\text{ of the beads in a jar are red.}\\\\ \\text{The ratio of red beads to other beads is } 3:\\square\\text{.}\\\\ \\text{What goes in the box?}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1194,7 +1194,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 1.2 m : 80 cm in simplest form.",
-      "latex": "\\text{Write }1.2\\text{ m}:80\\text{ cm in simplest form.}",
+      "latex": "\\text{Write } 1.2\\text{ m } :80\\text{ cm in simplest form.}",
       "options": [
         "3:2",
         "2:3",
@@ -1212,7 +1212,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify the ratio 3.5:7.",
-      "latex": "\\text{Simplify the ratio }3.5:7\\text{.}",
+      "latex": "\\text{Simplify the ratio } 3.5:7\\text{.}",
       "options": [
         "2:1",
         "5:1",
@@ -1264,7 +1264,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Cordial and water are mixed in the ratio 1:4. How much water is needed for 6 cups of cordial?",
-      "latex": "\\text{Cordial and water are mixed in the}\\\\ \\text{ratio }1:4\\text{. How much water is needed}\\\\ \\text{for }6\\text{ cups of cordial?}",
+      "latex": "\\text{Cordial and water are mixed in the ratio } 1:4\\text{.}\\\\ \\text{How much water is needed for } 6\\text{ cups of cordial?}",
       "options": [
         "9\\text{ cups}",
         "1.5\\text{ cups}",
@@ -1282,7 +1282,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pancakes use 2 eggs for every 250 mL of milk. How much milk is needed for 6 eggs?",
-      "latex": "\\text{Pancakes use }2\\text{ eggs for every }250\\text{ mL}\\\\ \\text{of milk. How much milk is needed}\\\\ \\text{for }6\\text{ eggs?}",
+      "latex": "\\text{Pancakes use } 2\\text{ eggs for every } 250\\text{ mL of milk.}\\\\ \\text{How much milk is needed for } 6\\text{ eggs?}",
       "options": [
         "254\\text{ mL}",
         "750\\text{ mL}",
@@ -1300,7 +1300,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cordial and water are mixed in the ratio 1:5. Ari uses 200 mL of cordial. How much drink is made in total? Type the number of mL only.",
-      "latex": "\\text{Cordial and water are mixed in the}\\\\ \\text{ratio }1:5\\text{. Ari uses }200\\text{ mL of cordial.}\\\\ \\text{How much drink is made in total?}\\\\ \\text{Type the number of mL only.}",
+      "latex": "\\text{Cordial and water are mixed in the}\\\\ \\text{ratio } 1:5\\text{. Ari uses } 200\\text{ mL of cordial.}\\\\ \\text{How much drink is made in total?}\\\\ \\text{Type the number of mL only.}",
       "acceptedAnswers": [
         "1200",
         "1200ml"
@@ -1317,7 +1317,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 1.5 hours : 45 minutes in simplest form.",
-      "latex": "\\text{Write }1.5\\text{ hours}:45\\text{ minutes in}\\\\ \\text{simplest form.}",
+      "latex": "\\text{Write } 1.5\\text{ hours } :45\\text{ minutes in simplest form.}",
       "options": [
         "1:2",
         "1:30",
@@ -1335,7 +1335,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a class, the ratio of students who surf to students who do not is 2:7. What fraction of the class surf?",
-      "latex": "\\text{In a class, the ratio of students who}\\\\ \\text{surf to students who do not is }2:7\\text{.}\\\\ \\text{What fraction of the class surf?}",
+      "latex": "\\text{In a class, the ratio of students who}\\\\ \\text{surf to students who do not is } 2:7\\text{.}\\\\ \\text{What fraction of the class surf?}",
       "options": [
         "\\dfrac{2}{9}",
         "\\dfrac{2}{7}",
@@ -1353,7 +1353,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On a map, 1 cm stands for 4 km. Two towns are 6.5 cm apart on the map. How far apart are they really? Type the number of km only.",
-      "latex": "\\text{On a map, }1\\text{ cm stands for }4\\text{ km. Two}\\\\ \\text{towns are }6.5\\text{ cm apart on the map.}\\\\ \\text{How far apart are they really?}\\\\ \\text{Type the number of km only.}",
+      "latex": "\\text{On a map, } 1\\text{ cm stands for } 4\\text{ km.}\\\\ \\text{Two towns are } 6.5\\text{ cm apart on the}\\\\ \\text{map. How far apart are they really?}\\\\ \\text{Type the number of km only.}",
       "acceptedAnswers": [
         "26",
         "26km"
@@ -1370,7 +1370,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five eighths of the fish caught off a jetty were herring. The rest were tailor. Find the ratio of herring to tailor.",
-      "latex": "\\frac{5}{8}\\text{ of the fish caught off a jetty were}\\\\ \\text{herring. The rest were tailor. Find the}\\\\ \\text{ratio of herring to tailor.}",
+      "latex": "\\frac{5}{8}\\text{ of the fish caught off a jetty}\\\\ \\text{were herring. The rest were tailor.}\\\\ \\text{Find the ratio of herring to tailor.}",
       "options": [
         "5:8",
         "3:5",
@@ -1388,7 +1388,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Drink A has cordial to water 1:4. Drink B has cordial to water 2:6. Which drink is stronger?",
-      "latex": "\\text{Drink A: cordial to water is }1:4\\text{.}\\\\ \\text{Drink B: cordial to water is }2:6\\text{.}\\\\ \\text{Which drink is stronger?}",
+      "latex": "\\text{Drink A: cordial to water is } 1:4\\text{.}\\\\ \\text{Drink B: cordial to water is } 2:6\\text{.}\\\\ \\text{Which drink is stronger?}",
       "options": [
         "\\text{Drink A}",
         "\\text{Both the same}",
@@ -1406,7 +1406,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A garden bed's length and width are in the ratio 5:3. The width is 1.2 m. Find the length in cm. Type the number of cm only.",
-      "latex": "\\text{A garden bed's length and width are}\\\\ \\text{in the ratio }5:3\\text{. The width is }1.2\\text{ m.}\\\\ \\text{Find the length in cm.}\\\\ \\text{Type the number of cm only.}",
+      "latex": "\\text{A garden bed's length and width are in the ratio}\\\\ 5:3\\text{. The width is } 1.2\\text{ m. Find the length in cm.}\\\\ \\text{Type the number of cm only.}",
       "acceptedAnswers": [
         "200",
         "200cm"
@@ -1423,7 +1423,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 2 kg : 800 g in simplest form.",
-      "latex": "\\text{Write }2\\text{ kg}:800\\text{ g in simplest form.}",
+      "latex": "\\text{Write } 2\\text{ kg } :800\\text{ g in simplest form.}",
       "options": [
         "5:2",
         "1:400",
@@ -1441,7 +1441,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rice dish for 4 people uses 300 g of rice. How much rice is needed for 10 people?",
-      "latex": "\\text{A rice dish for }4\\text{ people uses }300\\text{ g}\\\\ \\text{of rice. How much rice is needed}\\\\ \\text{for }10\\text{ people?}",
+      "latex": "\\text{A rice dish for } 4\\text{ people uses } 300\\text{ g of rice.}\\\\ \\text{How much rice is needed for } 10\\text{ people?}",
       "options": [
         "306\\text{ g}",
         "3000\\text{ g}",
@@ -1459,7 +1459,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Concrete uses cement and sand in the ratio 1:3. A builder uses 12 buckets of sand. How many buckets of mix in total? Type a whole number.",
-      "latex": "\\text{Concrete uses cement and sand in the}\\\\ \\text{ratio }1:3\\text{. A builder uses }12\\text{ buckets}\\\\ \\text{of sand. How many buckets of mix in}\\\\ \\text{total? Type a whole number.}",
+      "latex": "\\text{Concrete uses cement and sand in the ratio}\\\\ 1:3\\text{. A builder uses } 12\\text{ buckets of sand.}\\\\ \\text{How many buckets of mix in total?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "16",
         "16buckets"
@@ -1476,7 +1476,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 7B, girls and boys are in the ratio 4:3. There are 12 girls. What fraction of 7B are boys?",
-      "latex": "\\text{In 7B, girls and boys are in the ratio}\\\\ 4:3\\text{. There are }12\\text{ girls. What fraction}\\\\ \\text{of 7B are boys?}",
+      "latex": "\\text{In 7B, girls and boys are in the ratio } 4:3\\text{.}\\\\ \\text{There are } 12\\text{ girls. What fraction of 7B are boys?}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{3}{7}",
@@ -1494,7 +1494,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a map, 2 cm stands for 5 km. Two beaches are 8 cm apart on the map. How far apart are they really?",
-      "latex": "\\text{On a map, }2\\text{ cm stands for }5\\text{ km. Two}\\\\ \\text{beaches are }8\\text{ cm apart on the map.}\\\\ \\text{How far apart are they really?}",
+      "latex": "\\text{On a map, } 2\\text{ cm stands for } 5\\text{ km.}\\\\ \\text{Two beaches are } 8\\text{ cm apart on the map.}\\\\ \\text{How far apart are they really?}",
       "options": [
         "20\\text{ km}",
         "11\\text{ km}",
@@ -1512,7 +1512,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A paint mix is 2 parts blue to 3 parts white. How many litres of blue are in 10 L of the mix? Type the number of litres only.",
-      "latex": "\\text{A paint mix is }2\\text{ parts blue to }3\\text{ parts}\\\\ \\text{white. How many litres of blue are in}\\\\ 10\\text{ L of the mix?}\\\\ \\text{Type the number of litres only.}",
+      "latex": "\\text{A paint mix is } 2\\text{ parts blue to } 3\\text{ parts white.}\\\\ \\text{How many litres of blue are in } 10\\text{ L of the mix?}\\\\ \\text{Type the number of litres only.}",
       "acceptedAnswers": [
         "4",
         "4l",
@@ -1530,7 +1530,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The ratio of boys to girls in a club is 3:5. Which statement must be true?",
-      "latex": "\\text{The ratio of boys to girls in a club}\\\\ \\text{is }3:5\\text{. Which statement must be true?}",
+      "latex": "\\text{The ratio of boys to girls in a club is } 3:5\\text{.}\\\\ \\text{Which statement must be true?}",
       "options": [
         "\\text{There are 8 members}",
         "\\dfrac{3}{5}\\text{ are boys}",
@@ -1548,7 +1548,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 250 mL : 1.5 L in simplest form.",
-      "latex": "\\text{Write }250\\text{ mL}:1.5\\text{ L in simplest form.}",
+      "latex": "\\text{Write } 250\\text{ mL } :1.5\\text{ L in simplest form.}",
       "options": [
         "6:1",
         "1:6",
@@ -1566,7 +1566,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Damper uses flour and milk in the ratio 3:2. How many cups of milk go with 7.5 cups of flour? Type a whole number.",
-      "latex": "\\text{Damper uses flour and milk in the}\\\\ \\text{ratio }3:2\\text{. How many cups of milk go}\\\\ \\text{with }7.5\\text{ cups of flour?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Damper uses flour and milk in the ratio } 3:2\\text{.}\\\\ \\text{How many cups of milk go with } 7.5\\text{ cups of flour?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "5",
         "5cups"
@@ -1583,7 +1583,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two thirds of a fruit drink is water. The rest is juice. Find the ratio of water to juice.",
-      "latex": "\\frac{2}{3}\\text{ of a fruit drink is water. The rest}\\\\ \\text{is juice. Find the ratio of water}\\\\ \\text{to juice.}",
+      "latex": "\\frac{2}{3}\\text{ of a fruit drink is water. The rest is juice.}\\\\ \\text{Find the ratio of water to juice.}",
       "options": [
         "2:3",
         "1:2",
@@ -1601,7 +1601,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The ratio of boys to girls in a class is 3:4. Which could be the number of students in the class?",
-      "latex": "\\text{The ratio of boys to girls in a class}\\\\ \\text{is }3:4\\text{. Which could be the number}\\\\ \\text{of students in the class?}",
+      "latex": "\\text{The ratio of boys to girls in a class is } 3:4\\text{.}\\\\ \\text{Which could be the number of}\\\\ \\text{students in the class?}",
       "options": [
         "12",
         "28",
@@ -1619,7 +1619,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Red and blue counters are in the ratio 2:5. There are 21 more blue than red. How many red counters are there? Type a whole number.",
-      "latex": "\\text{Red and blue counters are in the ratio}\\\\ 2:5\\text{. There are }21\\text{ more blue than red.}\\\\ \\text{How many red counters are there?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Red and blue counters are in the ratio}\\\\ 2:5\\text{. There are } 21\\text{ more blue than red.}\\\\ \\text{How many red counters are there?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1635,7 +1635,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Drink A has cordial to water 1:4. Drink B has cordial to water 2:9. Which drink is stronger?",
-      "latex": "\\text{Drink A: cordial to water is }1:4\\text{.}\\\\ \\text{Drink B: cordial to water is }2:9\\text{.}\\\\ \\text{Which drink is stronger?}",
+      "latex": "\\text{Drink A: cordial to water is } 1:4\\text{.}\\\\ \\text{Drink B: cordial to water is } 2:9\\text{.}\\\\ \\text{Which drink is stronger?}",
       "options": [
         "\\text{Drink B}",
         "\\text{Both the same}",
@@ -1653,7 +1653,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Punch for 8 people uses 1.2 litres of juice. How much juice is needed for 20 people?",
-      "latex": "\\text{Punch for }8\\text{ people uses }1.2\\text{ L of juice.}\\\\ \\text{How much juice is needed for}\\\\ 20\\text{ people?}",
+      "latex": "\\text{Punch for } 8\\text{ people uses } 1.2\\text{ L of juice.}\\\\ \\text{How much juice is needed for}\\\\ 20\\text{ people?}",
       "options": [
         "3\\text{ L}",
         "13.2\\text{ L}",
@@ -1671,7 +1671,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two ribbons have lengths in the ratio 5:2. The longer ribbon is 1.5 m. How long is the shorter one, in cm? Type the number of cm only.",
-      "latex": "\\text{Two ribbons have lengths in the ratio}\\\\ 5:2\\text{. The longer ribbon is }1.5\\text{ m. How}\\\\ \\text{long is the shorter one, in cm?}\\\\ \\text{Type the number of cm only.}",
+      "latex": "\\text{Two ribbons have lengths in the ratio}\\\\ 5:2\\text{. The longer ribbon is } 1.5\\text{ m.}\\\\ \\text{How long is the shorter one, in cm?}\\\\ \\text{Type the number of cm only.}",
       "acceptedAnswers": [
         "60",
         "60cm"
@@ -1688,7 +1688,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "7C has 15 girls and 12 boys. Then 3 more boys join. What is the new ratio of girls to boys?",
-      "latex": "\\text{7C has }15\\text{ girls and }12\\text{ boys. Then }3\\\\ \\text{more boys join. What is the new ratio}\\\\ \\text{of girls to boys?}",
+      "latex": "\\text{7C has } 15\\text{ girls and } 12\\\\ \\text{boys. Then } 3\\text{ more boys join.}\\\\ \\text{What is the new ratio of girls to boys?}",
       "options": [
         "5:4",
         "5:7",
@@ -1706,7 +1706,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Share 20 lollies in the ratio 2:3. How many lollies are in the smaller share?",
-      "latex": "\\text{Share }20\\text{ lollies in the ratio }2:3\\text{. How}\\\\ \\text{many lollies are in the smaller share?}",
+      "latex": "\\text{Share } 20\\text{ lollies in the ratio } 2:3\\text{.}\\\\ \\text{How many lollies are in the smaller share?}",
       "options": [
         "10",
         "12",
@@ -1724,7 +1724,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "50 cent and 1 dollar coins are in the ratio 3:2. There are 12 fifty-cent coins. Find the total value of all the coins. Type the number of dollars only.",
-      "latex": "50\\text{c and }\\$1\\text{ coins are in the ratio }3:2\\text{.}\\\\ \\text{There are }12\\text{ fifty-cent coins. Find the}\\\\ \\text{total value of all the coins. Type}\\\\ \\text{the number of dollars only.}",
+      "latex": "50\\text{ c and } \\$1\\text{ coins are in the ratio}\\\\ 3:2\\text{. There are } 12\\text{ fifty-cent coins.}\\\\ \\text{Find the total value of all the coins.}\\\\ \\text{Type the number of dollars only.}",
       "acceptedAnswers": [
         "14",
         "14dollars"
@@ -1741,7 +1741,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Four netball teams each give their ratio of wins to losses. Which ratio shows the best record?",
-      "latex": "\\text{Four netball teams each give their}\\\\ \\text{ratio of wins to losses. Which ratio}\\\\ \\text{shows the best record?}",
+      "latex": "\\text{Four netball teams each give their ratio of wins}\\\\ \\text{to losses. Which ratio shows the best record?}",
       "options": [
         "3:2",
         "5:4",
@@ -1759,7 +1759,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three tenths of a fruit box is mangoes. The rest are peaches. Find the ratio of peaches to mangoes.",
-      "latex": "\\frac{3}{10}\\text{ of a fruit box is mangoes. The rest}\\\\ \\text{are peaches. Find the ratio of peaches}\\\\ \\text{to mangoes.}",
+      "latex": "\\frac{3}{10}\\text{ of a fruit box is}\\\\ \\text{mangoes. The rest are peaches.}\\\\ \\text{Find the ratio of peaches to mangoes.}",
       "options": [
         "3:7",
         "7:10",
@@ -1777,7 +1777,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle's length and width are in the ratio 7:4. The length is 35 cm. Find the perimeter. Type the number of cm only.",
-      "latex": "\\text{A rectangle's length and width are in}\\\\ \\text{the ratio }7:4\\text{. The length is }35\\text{ cm.}\\\\ \\text{Find the perimeter.}\\\\ \\text{Type the number of cm only.}",
+      "latex": "\\text{A rectangle's length and width are in the ratio}\\\\ 7:4\\text{. The length is } 35\\text{ cm. Find the perimeter.}\\\\ \\text{Type the number of cm only.}",
       "acceptedAnswers": [
         "110",
         "110cm"
@@ -1794,7 +1794,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is NOT equal to 4:6?",
-      "latex": "\\text{Which ratio is NOT equal to }4:6\\text{?}",
+      "latex": "\\text{Which ratio is NOT equal to } 4:6\\text{?}",
       "options": [
         "2:3",
         "6:8",
@@ -1812,7 +1812,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is equal to 30 minutes : 2 hours?",
-      "latex": "\\text{Which ratio is equal to}\\\\ 30\\text{ minutes}:2\\text{ hours?}",
+      "latex": "\\text{Which ratio is equal to } 30\\text{ minutes } :2\\text{ hours?}",
       "options": [
         "45\\text{ s}:3\\text{ min}",
         "3\\text{ min}:45\\text{ s}",
@@ -1830,7 +1830,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Kai wants cordial to water in the ratio 1:4 and uses 400 mL of cordial. He has added 1 L of water. How many more mL of water? Type the number of mL only.",
-      "latex": "\\text{Kai wants cordial to water in the ratio}\\\\ 1:4\\text{ and uses }400\\text{ mL of cordial. He has}\\\\ \\text{added }1\\text{ L of water. How many more mL}\\\\ \\text{of water? Type the number of mL only.}",
+      "latex": "\\text{Kai wants cordial to water in the ratio } 1:4\\text{ and}\\\\ \\text{uses } 400\\text{ mL of cordial. He has added } 1\\text{ L of water.}\\\\ \\text{How many more mL of water?}\\\\ \\text{Type the number of mL only.}",
       "acceptedAnswers": [
         "600",
         "600ml"
@@ -1847,7 +1847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a map, 3 cm stands for 12 km. Two towns are 30 km apart. How far apart are they on the map?",
-      "latex": "\\text{On a map, }3\\text{ cm stands for }12\\text{ km. Two}\\\\ \\text{towns are }30\\text{ km apart. How far apart}\\\\ \\text{are they on the map?}",
+      "latex": "\\text{On a map, } 3\\text{ cm stands for } 12\\text{ km.}\\\\ \\text{Two towns are } 30\\text{ km apart.}\\\\ \\text{How far apart are they on the map?}",
       "options": [
         "120\\text{ cm}",
         "21\\text{ cm}",
@@ -1865,7 +1865,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A biscuit recipe uses flour and sugar in the ratio 5:2. How much sugar goes with 1.5 kg of flour?",
-      "latex": "\\text{A biscuit recipe uses flour and sugar}\\\\ \\text{in the ratio }5:2\\text{. How much sugar goes}\\\\ \\text{with }1.5\\text{ kg of flour?}",
+      "latex": "\\text{A biscuit recipe uses flour and sugar in the ratio}\\\\ 5:2\\text{. How much sugar goes with } 1.5\\text{ kg of flour?}",
       "options": [
         "3750\\text{ g}",
         "600\\text{ g}",
@@ -1883,7 +1883,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Red and yellow lollies are in the ratio 4:7. Adding 6 red lollies makes the numbers equal. How many yellow lollies are there? Type a whole number.",
-      "latex": "\\text{Red and yellow lollies are in the ratio}\\\\ 4:7\\text{. Adding }6\\text{ red lollies makes the}\\\\ \\text{numbers equal. How many yellow}\\\\ \\text{lollies are there? Type a whole number.}",
+      "latex": "\\text{Red and yellow lollies are in the ratio } 4:7\\text{.}\\\\ \\text{Adding } 6\\text{ red lollies makes the numbers}\\\\ \\text{equal. How many yellow lollies are there?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1899,7 +1899,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "7A has 10 girls and 15 boys. 7B has 12 girls and 8 boys. Find the ratio of girls to boys for both classes together.",
-      "latex": "\\text{7A has }10\\text{ girls and }15\\text{ boys.}\\\\ \\text{7B has }12\\text{ girls and }8\\text{ boys. Find the}\\\\ \\text{ratio of girls to boys for both}\\\\ \\text{classes together.}",
+      "latex": "\\text{7A has } 10\\text{ girls and } 15\\text{ boys.}\\\\ \\text{7B has } 12\\text{ girls and } 8\\text{ boys.}\\\\ \\text{Find the ratio of girls to boys for both}\\\\ \\text{classes together.}",
       "options": [
         "1:1",
         "2:3",

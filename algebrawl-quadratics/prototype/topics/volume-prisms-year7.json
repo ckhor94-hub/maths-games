@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism is built from 1 cm cubes. Each layer has 6 cubes. There are 4 layers. How many cubes are used?",
-      "latex": "\\text{A prism is built from }1\\text{ cm cubes.}\\\\ \\text{Each layer has }6\\text{ cubes. There are}\\\\ 4\\text{ layers. How many cubes are used?}",
+      "latex": "\\text{A prism is built from } 1\\text{ cm cubes.}\\\\ \\text{Each layer has } 6\\text{ cubes. There are } 4\\text{ layers.}\\\\ \\text{How many cubes are used?}",
       "options": [
         "10",
         "24",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 5 cm long, 3 cm wide and 2 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }5\\text{ cm long,}\\\\ 3\\text{ cm wide and }2\\text{ cm high. Find its}\\\\ \\text{volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 5\\text{ cm long, } 3\\text{ cm wide}\\\\ \\text{and } 2\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "30",
         "30cm³",
@@ -63,7 +63,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism has length l, width w and height h. Which formula gives its volume?",
-      "latex": "\\text{A rectangular prism has length }l\\text{,}\\\\ \\text{width }w\\text{ and height }h\\text{.}\\\\ \\text{Which formula gives its volume?}",
+      "latex": "\\text{A rectangular prism has length } l\\text{, width } w\\text{ and}\\\\ \\text{height } h\\text{. Which formula gives its volume?}",
       "options": [
         "V=l+w+h",
         "V=l\\times w",
@@ -81,7 +81,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 4 cm long, 2 cm wide and 3 cm high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }4\\text{ cm long,}\\\\ 2\\text{ cm wide and }3\\text{ cm high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 4\\text{ cm long, } 2\\text{ cm wide and}\\\\ 3\\text{ cm high. What is its volume?}",
       "options": [
         "24\\text{ cm}^{3}",
         "9\\text{ cm}^{3}",
@@ -99,7 +99,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The bottom layer of a prism is 4 cubes by 5 cubes. The prism is 3 layers high. How many cubes is that? Type the number only.",
-      "latex": "\\text{The bottom layer of a prism is }4\\text{ cubes}\\\\ \\text{by }5\\text{ cubes. The prism is }3\\text{ layers}\\\\ \\text{high. How many cubes is that?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{The bottom layer of a prism is } 4\\text{ cubes}\\\\ \\text{by } 5\\text{ cubes. The prism is } 3\\text{ layers high.}\\\\ \\text{How many cubes is that? Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60cubes"
@@ -116,7 +116,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which unit could measure the volume of a lunchbox?",
-      "latex": "\\text{Which unit could measure the}\\\\ \\text{volume of a lunchbox?}",
+      "latex": "\\text{Which unit could measure the volume of a lunchbox?}",
       "options": [
         "\\text{cm}^{2}",
         "\\text{cm}",
@@ -134,7 +134,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube is 4 cm long, 4 cm wide and 4 cm high. What is its volume?",
-      "latex": "\\text{A cube is }4\\text{ cm long, }4\\text{ cm wide}\\\\ \\text{and }4\\text{ cm high. What is its volume?}",
+      "latex": "\\text{A cube is } 4\\text{ cm long, } 4\\text{ cm wide and } 4\\text{ cm high.}\\\\ \\text{What is its volume?}",
       "options": [
         "16\\text{ cm}^{3}",
         "12\\text{ cm}^{3}",
@@ -152,7 +152,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 6 m long, 2 m wide and 5 m high. Find its volume in m³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }6\\text{ m long,}\\\\ 2\\text{ m wide and }5\\text{ m high. Find its}\\\\ \\text{volume in m}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 6\\text{ m long, } 2\\text{ m wide}\\\\ \\text{and } 5\\text{ m high. Find its volume in m } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60",
         "60m³",
@@ -170,7 +170,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A box is filled with 1 cm cubes in 3 layers. Each layer is 7 cubes by 2 cubes. How many cubes are in the box?",
-      "latex": "\\text{A box is filled with }1\\text{ cm cubes in }3\\\\ \\text{layers. Each layer is }7\\text{ cubes by }2\\\\ \\text{cubes. How many cubes are in the box?}",
+      "latex": "\\text{A box is filled with } 1\\text{ cm cubes in } 3\\\\ \\text{layers. Each layer is } 7\\text{ cubes by } 2\\text{ cubes.}\\\\ \\text{How many cubes are in the box?}",
       "options": [
         "42",
         "12",
@@ -188,7 +188,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 10 cm long, 2 cm wide and 3 cm high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }10\\text{ cm long,}\\\\ 2\\text{ cm wide and }3\\text{ cm high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 10\\text{ cm long, } 2\\text{ cm wide and}\\\\ 3\\text{ cm high. What is its volume?}",
       "options": [
         "15\\text{ cm}^{3}",
         "20\\text{ cm}^{3}",
@@ -206,7 +206,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 8 cm long, 5 cm wide and 1 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }8\\text{ cm long,}\\\\ 5\\text{ cm wide and }1\\text{ cm high. Find its}\\\\ \\text{volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 8\\text{ cm long, } 5\\text{ cm wide}\\\\ \\text{and } 1\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "40",
         "40cm³",
@@ -224,7 +224,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What does a volume of 1 cm³ mean?",
-      "latex": "\\text{What does a volume of }1\\text{ cm}^{3}\\text{ mean?}",
+      "latex": "\\text{What does a volume of } 1\\text{ cm } ^{3}\\text{ mean?}",
       "options": [
         "\\text{The area of a 1 cm square}",
         "\\text{The space in a 1 cm cube}",
@@ -242,7 +242,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 9 cm long, 2 cm wide and 2 cm high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }9\\text{ cm long,}\\\\ 2\\text{ cm wide and }2\\text{ cm high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 9\\text{ cm long, } 2\\text{ cm wide and}\\\\ 2\\text{ cm high. What is its volume?}",
       "options": [
         "36\\text{ cm}^{3}",
         "13\\text{ cm}^{3}",
@@ -260,7 +260,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A prism is made of 1 cm cubes. Each layer has 9 cubes and there are 5 layers. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A prism is made of }1\\text{ cm cubes. Each}\\\\ \\text{layer has }9\\text{ cubes and there are }5\\\\ \\text{layers. Find its volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A prism is made of } 1\\text{ cm cubes.}\\\\ \\text{Each layer has } 9\\text{ cubes and there are } 5\\text{ layers.}\\\\ \\text{Find its volume in cm } ^{3}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "45",
         "45cm³",
@@ -278,7 +278,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which unit is best for the volume of a swimming pool?",
-      "latex": "\\text{Which unit is best for the volume}\\\\ \\text{of a swimming pool?}",
+      "latex": "\\text{Which unit is best for the volume of a}\\\\ \\text{swimming pool?}",
       "options": [
         "\\text{cm}^{3}",
         "\\text{m}^{2}",
@@ -296,7 +296,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 7 m long, 3 m wide and 2 m high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }7\\text{ m long,}\\\\ 3\\text{ m wide and }2\\text{ m high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 7\\text{ m long, } 3\\text{ m wide and } 2\\text{ m}\\\\ \\text{high. What is its volume?}",
       "options": [
         "12\\text{ m}^{3}",
         "42\\text{ m}^{3}",
@@ -314,7 +314,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube has edges of 3 cm. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A cube has edges of }3\\text{ cm.}\\\\ \\text{Find its volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A cube has edges of } 3\\text{ cm.}\\\\ \\text{Find its volume in cm } ^{3}\\text{. Type the number only.}",
       "acceptedAnswers": [
         "27",
         "27cm³",
@@ -332,7 +332,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism is 8 cm long, 4 cm wide and 2 cm high. Which calculation gives its volume?",
-      "latex": "\\text{A prism is }8\\text{ cm long, }4\\text{ cm wide and}\\\\ 2\\text{ cm high. Which calculation gives}\\\\ \\text{its volume?}",
+      "latex": "\\text{A prism is } 8\\text{ cm long, } 4\\text{ cm wide and } 2\\text{ cm high.}\\\\ \\text{Which calculation gives its volume?}",
       "options": [
         "8+4+2",
         "8\\times4",
@@ -350,7 +350,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A lunchbox is 20 cm long, 10 cm wide and 5 cm high. What is its volume?",
-      "latex": "\\text{A lunchbox is }20\\text{ cm long, }10\\text{ cm wide}\\\\ \\text{and }5\\text{ cm high. What is its volume?}",
+      "latex": "\\text{A lunchbox is } 20\\text{ cm long, } 10\\text{ cm wide and } 5\\text{ cm}\\\\ \\text{high. What is its volume?}",
       "options": [
         "35\\text{ cm}^{3}",
         "1000\\text{ cm}^{3}",
@@ -368,7 +368,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A fish tank is 50 cm long, 30 cm wide and 40 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A fish tank is }50\\text{ cm long, }30\\text{ cm wide}\\\\ \\text{and }40\\text{ cm high. Find its volume}\\\\ \\text{in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A fish tank is } 50\\text{ cm long, } 30\\text{ cm wide and}\\\\ 40\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "60000",
         "60000cm³",
@@ -386,7 +386,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A storage container is 7 m long, 2 m wide and 3 m high. What is its volume?",
-      "latex": "\\text{A storage container is }7\\text{ m long, }2\\text{ m}\\\\ \\text{wide and }3\\text{ m high. What is its volume?}",
+      "latex": "\\text{A storage container is } 7\\text{ m long, } 2\\text{ m wide and } 3\\text{ m}\\\\ \\text{high. What is its volume?}",
       "options": [
         "12\\text{ m}^{3}",
         "14\\text{ m}^{3}",
@@ -404,7 +404,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Dice are packed in a box in layers. Each layer is 6 dice by 4 dice. There are 5 layers. How many dice?",
-      "latex": "\\text{Dice are packed in a box in layers.}\\\\ \\text{Each layer is }6\\text{ dice by }4\\text{ dice. There}\\\\ \\text{are }5\\text{ layers. How many dice?}",
+      "latex": "\\text{Dice are packed in a box in layers.}\\\\ \\text{Each layer is } 6\\text{ dice by } 4\\text{ dice.}\\\\ \\text{There are } 5\\text{ layers. How many dice?}",
       "options": [
         "120",
         "15",
@@ -422,7 +422,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cereal box is 20 cm long, 8 cm wide and 30 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A cereal box is }20\\text{ cm long, }8\\text{ cm wide}\\\\ \\text{and }30\\text{ cm high. Find its volume}\\\\ \\text{in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A cereal box is } 20\\text{ cm long, } 8\\text{ cm wide and}\\\\ 30\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "4800",
         "4800cm³",
@@ -440,7 +440,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A shoebox is 30 cm by 20 cm by 10 cm. What is its volume?",
-      "latex": "\\text{A shoebox is }30\\text{ cm by }20\\text{ cm by }10\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A shoebox is } 30\\text{ cm by } 20\\text{ cm by } 10\\text{ cm.}\\\\ \\text{What is its volume?}",
       "options": [
         "6000\\text{ cm}^{2}",
         "60\\text{ cm}^{3}",
@@ -458,7 +458,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A brick is 20 cm long, 10 cm wide and 8 cm high. What is its volume?",
-      "latex": "\\text{A brick is }20\\text{ cm long, }10\\text{ cm wide and}\\\\ 8\\text{ cm high. What is its volume?}",
+      "latex": "\\text{A brick is } 20\\text{ cm long, } 10\\text{ cm wide and } 8\\text{ cm high.}\\\\ \\text{What is its volume?}",
       "options": [
         "38\\text{ cm}^{3}",
         "200\\text{ cm}^{3}",
@@ -476,7 +476,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Boxes of water bottles are stacked in a shed. Each layer has 12 boxes and there are 8 layers. How many boxes? Type the number only.",
-      "latex": "\\text{Boxes of water bottles are stacked}\\\\ \\text{in a shed. Each layer has }12\\text{ boxes}\\\\ \\text{and there are }8\\text{ layers. How many boxes?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Boxes of water bottles are stacked in a shed.}\\\\ \\text{Each layer has } 12\\text{ boxes and there are } 8\\text{ layers.}\\\\ \\text{How many boxes? Type the number only.}",
       "acceptedAnswers": [
         "96",
         "96boxes"
@@ -493,7 +493,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube-shaped box has edges of 10 cm. What is its volume?",
-      "latex": "\\text{A cube-shaped box has edges of }10\\text{ cm.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A cube-shaped box has edges of } 10\\text{ cm.}\\\\ \\text{What is its volume?}",
       "options": [
         "1000\\text{ cm}^{3}",
         "100\\text{ cm}^{3}",
@@ -511,7 +511,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Box A is 4 cm by 3 cm by 2 cm. Box B is 5 cm by 2 cm by 2 cm. How much more volume does box A have?",
-      "latex": "\\text{Box A is }4\\text{ cm by }3\\text{ cm by }2\\text{ cm. Box B is}\\\\ 5\\text{ cm by }2\\text{ cm by }2\\text{ cm. How much more}\\\\ \\text{volume does box A have?}",
+      "latex": "\\text{Box A is } 4\\text{ cm by } 3\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Box B is } 5\\text{ cm by } 2\\text{ cm by } 2\\text{ cm.}\\\\ \\text{How much more volume does box A have?}",
       "options": [
         "44\\text{ cm}^{3}",
         "20\\text{ cm}^{3}",
@@ -529,7 +529,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An esky is 60 cm long, 40 cm wide and 30 cm high on the inside. Find the volume inside in cm³. Type the number only.",
-      "latex": "\\text{An esky is }60\\text{ cm long, }40\\text{ cm wide and}\\\\ 30\\text{ cm high on the inside. Find the}\\\\ \\text{volume inside in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{An esky is } 60\\text{ cm long, } 40\\text{ cm wide and } 30\\text{ cm high}\\\\ \\text{on the inside. Find the volume inside in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "72000",
         "72000cm³",
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism has 15 cubes in each layer and is 6 layers high. Which calculation gives the number of cubes?",
-      "latex": "\\text{A prism has }15\\text{ cubes in each layer and}\\\\ \\text{is }6\\text{ layers high. Which calculation}\\\\ \\text{gives the number of cubes?}",
+      "latex": "\\text{A prism has } 15\\text{ cubes in each layer and is } 6\\text{ layers}\\\\ \\text{high. Which calculation gives the number of cubes?}",
       "options": [
         "15+6",
         "15\\times6",
@@ -565,7 +565,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pool is 25 m long, 10 m wide and 2 m deep all over. What volume of water fills it?",
-      "latex": "\\text{A pool is }25\\text{ m long, }10\\text{ m wide and}\\\\ 2\\text{ m deep all over. What volume of}\\\\ \\text{water fills it?}",
+      "latex": "\\text{A pool is } 25\\text{ m long, } 10\\text{ m wide and } 2\\text{ m deep all}\\\\ \\text{over. What volume of water fills it?}",
       "options": [
         "500\\text{ m}^{3}",
         "37\\text{ m}^{3}",
@@ -583,7 +583,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A textbook is 25 cm long, 20 cm wide and 3 cm thick. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A textbook is }25\\text{ cm long, }20\\text{ cm wide}\\\\ \\text{and }3\\text{ cm thick. Find its volume}\\\\ \\text{in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A textbook is } 25\\text{ cm long, } 20\\text{ cm wide and}\\\\ 3\\text{ cm thick. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1500",
         "1500cm³",
@@ -601,7 +601,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A jewellery box is 8 cm long, 5 cm wide and 5 cm high. What is its volume?",
-      "latex": "\\text{A jewellery box is }8\\text{ cm long, }5\\text{ cm wide}\\\\ \\text{and }5\\text{ cm high. What is its volume?}",
+      "latex": "\\text{A jewellery box is } 8\\text{ cm long, } 5\\text{ cm wide and } 5\\text{ cm}\\\\ \\text{high. What is its volume?}",
       "options": [
         "18\\text{ cm}^{3}",
         "40\\text{ cm}^{3}",
@@ -619,7 +619,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism is 4 m long, 3 m wide and 2 m high. What is its volume?",
-      "latex": "\\text{A prism is }4\\text{ m long, }3\\text{ m wide and}\\\\ 2\\text{ m high. What is its volume?}",
+      "latex": "\\text{A prism is } 4\\text{ m long, } 3\\text{ m wide and } 2\\text{ m high.}\\\\ \\text{What is its volume?}",
       "options": [
         "24\\text{ m}^{2}",
         "24\\text{ m}^{3}",
@@ -637,7 +637,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A prism is made of 1 cm cubes. The bottom layer is 7 cubes by 5 cubes. It is 4 layers high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A prism is made of }1\\text{ cm cubes. The}\\\\ \\text{bottom layer is }7\\text{ cubes by }5\\text{ cubes.}\\\\ \\text{It is }4\\text{ layers high. Find its volume}\\\\ \\text{in cm}^{3}\\text{. Type the number only.}",
+      "latex": "\\text{A prism is made of } 1\\text{ cm cubes.}\\\\ \\text{The bottom layer is } 7\\text{ cubes by } 5\\text{ cubes.}\\\\ \\text{It is } 4\\text{ layers high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "140",
         "140cm³",
@@ -655,7 +655,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A planter box is 60 cm long, 30 cm wide and 20 cm deep. How much soil fills it?",
-      "latex": "\\text{A planter box is }60\\text{ cm long, }30\\text{ cm}\\\\ \\text{wide and }20\\text{ cm deep. How much soil}\\\\ \\text{fills it?}",
+      "latex": "\\text{A planter box is } 60\\text{ cm long, } 30\\text{ cm wide and } 20\\text{ cm}\\\\ \\text{deep. How much soil fills it?}",
       "options": [
         "110\\text{ cm}^{3}",
         "1800\\text{ cm}^{3}",
@@ -673,7 +673,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two identical boxes are each 5 cm long, 4 cm wide and 3 cm high. What is their total volume?",
-      "latex": "\\text{Two identical boxes are each }5\\text{ cm long,}\\\\ 4\\text{ cm wide and }3\\text{ cm high. What is}\\\\ \\text{their total volume?}",
+      "latex": "\\text{Two identical boxes are each } 5\\text{ cm long, } 4\\text{ cm wide}\\\\ \\text{and } 3\\text{ cm high. What is their total volume?}",
       "options": [
         "60\\text{ cm}^{3}",
         "120\\text{ cm}^{3}",
@@ -691,7 +691,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A prism is made of 72 cubes in 6 identical layers. How many cubes are in each layer? Type the number only.",
-      "latex": "\\text{A prism is made of }72\\text{ cubes in }6\\\\ \\text{identical layers. How many cubes are}\\\\ \\text{in each layer?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A prism is made of } 72\\text{ cubes in } 6\\text{ identical}\\\\ \\text{layers. How many cubes are in each layer?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "12",
         "12cubes"
@@ -708,7 +708,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The bottom layer of a prism is 8 cubes by 3 cubes. The prism has 96 cubes. How many layers does it have?",
-      "latex": "\\text{The bottom layer of a prism is }8\\text{ cubes}\\\\ \\text{by }3\\text{ cubes. The prism has }96\\text{ cubes.}\\\\ \\text{How many layers does it have?}",
+      "latex": "\\text{The bottom layer of a prism is } 8\\text{ cubes}\\\\ \\text{by } 3\\text{ cubes. The prism has } 96\\text{ cubes.}\\\\ \\text{How many layers does it have?}",
       "options": [
         "12",
         "32",
@@ -726,7 +726,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Box A is 10 cm by 5 cm by 4 cm. Box B is 8 cm by 6 cm by 4 cm. Which has the greater volume, and by how much?",
-      "latex": "\\text{Box A is }10\\text{ cm by }5\\text{ cm by }4\\text{ cm. Box B is}\\\\ 8\\text{ cm by }6\\text{ cm by }4\\text{ cm. Which has the}\\\\ \\text{greater volume, and by how much?}",
+      "latex": "\\text{Box A is } 10\\text{ cm by } 5\\text{ cm by } 4\\text{ cm.}\\\\ \\text{Box B is } 8\\text{ cm by } 6\\text{ cm by } 4\\text{ cm.}\\\\ \\text{Which has the greater volume, and by how much?}",
       "options": [
         "\\text{A, by }8\\text{ cm}^{3}",
         "\\text{B, by }8\\text{ cm}^{3}",
@@ -744,7 +744,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pool is 20 m long, 8 m wide and 2 m deep all over. How many m³ of water does it hold when full? Type the number only.",
-      "latex": "\\text{A pool is }20\\text{ m long, }8\\text{ m wide and}\\\\ 2\\text{ m deep all over. How many m}^{3}\\\\ \\text{of water does it hold when full?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A pool is } 20\\text{ m long, } 8\\text{ m}\\\\ \\text{wide and } 2\\text{ m deep all over.}\\\\ \\text{How many m } ^{3}\\text{ of water does it hold when full?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "320",
         "320m³",
@@ -762,7 +762,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A stack has 4 layers, each 5 cubes by 5 cubes. How many more cubes are needed to make it 6 layers high?",
-      "latex": "\\text{A stack has }4\\text{ layers, each }5\\text{ cubes by }5\\\\ \\text{cubes. How many more cubes are}\\\\ \\text{needed to make it }6\\text{ layers high?}",
+      "latex": "\\text{A stack has } 4\\text{ layers, each } 5\\text{ cubes by } 5\\text{ cubes.}\\\\ \\text{How many more cubes are needed to make it}\\\\ 6\\text{ layers high?}",
       "options": [
         "25",
         "150",
@@ -780,7 +780,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tray is 30 cm long, 20 cm wide and 10 cm deep. It is filled with sand. What volume of sand is in it?",
-      "latex": "\\text{A tray is }30\\text{ cm long, }20\\text{ cm wide and}\\\\ 10\\text{ cm deep. It is filled with sand.}\\\\ \\text{What volume of sand is in it?}",
+      "latex": "\\text{A tray is } 30\\text{ cm long, } 20\\text{ cm wide and}\\\\ 10\\text{ cm deep. It is filled with sand.}\\\\ \\text{What volume of sand is in it?}",
       "options": [
         "60\\text{ cm}^{3}",
         "600\\text{ cm}^{3}",
@@ -798,7 +798,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A canteen fridge holds juice boxes in 6 layers. Each layer is 3 boxes by 8 boxes. How many juice boxes fit? Type the number only.",
-      "latex": "\\text{A canteen fridge holds juice boxes in}\\\\ 6\\text{ layers. Each layer is }3\\text{ boxes by }8\\\\ \\text{boxes. How many juice boxes fit?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A canteen fridge holds juice boxes in } 6\\\\ \\text{layers. Each layer is } 3\\text{ boxes by } 8\\text{ boxes.}\\\\ \\text{How many juice boxes fit? Type the number only.}",
       "acceptedAnswers": [
         "144",
         "144boxes"
@@ -815,7 +815,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube has edges of 5 cm. A prism is 10 cm by 5 cm by 2 cm. Which has the greater volume, and by how much?",
-      "latex": "\\text{A cube has edges of }5\\text{ cm. A prism is}\\\\ 10\\text{ cm by }5\\text{ cm by }2\\text{ cm. Which has the}\\\\ \\text{greater volume, and by how much?}",
+      "latex": "\\text{A cube has edges of } 5\\text{ cm.}\\\\ \\text{A prism is } 10\\text{ cm by } 5\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Which has the greater volume, and by how much?}",
       "options": [
         "\\text{Cube, by }25\\text{ cm}^{3}",
         "\\text{Prism, by }25\\text{ cm}^{3}",
@@ -833,7 +833,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Prism A is 9 cm long, 4 cm wide and 5 cm high. Prism B is the same but twice as high. What is the volume of B?",
-      "latex": "\\text{Prism A is }9\\text{ cm long, }4\\text{ cm wide and}\\\\ 5\\text{ cm high. Prism B is the same but}\\\\ \\text{twice as high. What is B's volume?}",
+      "latex": "\\text{Prism A is } 9\\text{ cm long, } 4\\text{ cm wide and } 5\\text{ cm}\\\\ \\text{high. Prism B is the same but twice as high.}\\\\ \\text{What is B's volume?}",
       "options": [
         "180\\text{ cm}^{3}",
         "36\\text{ cm}^{3}",
@@ -851,7 +851,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A classroom is 9 m long, 7 m wide and 3 m high. Find the volume of air in the room in m³. Type the number only.",
-      "latex": "\\text{A classroom is }9\\text{ m long, }7\\text{ m wide and}\\\\ 3\\text{ m high. Find the volume of air}\\\\ \\text{in the room in m}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A classroom is } 9\\text{ m long, } 7\\text{ m wide and } 3\\text{ m high.}\\\\ \\text{Find the volume of air in the room in m } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "189",
         "189m³",
@@ -869,7 +869,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism is 5 cubes long, 3 cubes wide and 4 cubes high. How many cubes are in the bottom layer, and in total?",
-      "latex": "\\text{A prism is }5\\text{ cubes long, }3\\text{ cubes wide}\\\\ \\text{and }4\\text{ cubes high. How many cubes are}\\\\ \\text{in the bottom layer, and in total?}",
+      "latex": "\\text{A prism is } 5\\text{ cubes long, } 3\\\\ \\text{cubes wide and } 4\\text{ cubes high.}\\\\ \\text{How many cubes are in the bottom}\\\\ \\text{layer, and in total?}",
       "options": [
         "12\\text{ and }60",
         "15\\text{ and }60",
@@ -887,7 +887,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A trench is 10 m long, 1 m wide and 2 m deep. Removing soil costs 30 dollars per cubic metre. What does it cost?",
-      "latex": "\\text{A trench is }10\\text{ m long, }1\\text{ m wide and}\\\\ 2\\text{ m deep. Removing soil costs }\\$30\\\\ \\text{per m}^{3}\\text{. What does it cost?}",
+      "latex": "\\text{A trench is } 10\\text{ m long, } 1\\text{ m wide and } 2\\text{ m}\\\\ \\text{deep. Removing soil costs } \\$30\\text{ per m } ^{3}\\text{.}\\\\ \\text{What does it cost?}",
       "options": [
         "\\$600",
         "\\$390",
@@ -905,7 +905,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A gift box is 12 cm long, 5 cm wide and 10 cm high. How many 1 cm cubes would fill it? Type the number only.",
-      "latex": "\\text{A gift box is }12\\text{ cm long, }5\\text{ cm wide}\\\\ \\text{and }10\\text{ cm high. How many }1\\text{ cm cubes}\\\\ \\text{would fill it?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A gift box is } 12\\text{ cm long, } 5\\text{ cm wide and } 10\\text{ cm}\\\\ \\text{high. How many } 1\\text{ cm cubes would fill it?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "600",
         "600cubes"
@@ -922,7 +922,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rectangular prism has a volume of 24 cm³? All lengths are in cm.",
-      "latex": "\\text{Which rectangular prism has a}\\\\ \\text{volume of }24\\text{ cm}^{3}\\text{? (All lengths in cm.)}",
+      "latex": "\\text{Which rectangular prism has a volume of } 24\\text{ cm } ^{3}\\text{?}\\\\ \\text{(All lengths in cm.)}",
       "options": [
         "12\\times10\\times2",
         "8\\times3\\times2",
@@ -940,7 +940,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank is 50 cm long, 20 cm wide and 30 cm high. It is half full of water. What volume of water is in it?",
-      "latex": "\\text{A tank is }50\\text{ cm long, }20\\text{ cm wide and}\\\\ 30\\text{ cm high. It is half full of water.}\\\\ \\text{What volume of water is in it?}",
+      "latex": "\\text{A tank is } 50\\text{ cm long, } 20\\text{ cm wide and}\\\\ 30\\text{ cm high. It is half full of water.}\\\\ \\text{What volume of water is in it?}",
       "options": [
         "30\\,000\\text{ cm}^{3}",
         "15\\,000\\text{ cm}^{3}",
@@ -958,7 +958,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tower of cubes is 3 cubes long, 3 cubes wide and 10 cubes high. The top 2 layers are removed. How many cubes are left? Type the number only.",
-      "latex": "\\text{A tower of cubes is }3\\text{ cubes long, }3\\\\ \\text{cubes wide and }10\\text{ cubes high. The top}\\\\ 2\\text{ layers are removed. How many cubes}\\\\ \\text{are left? Type the number only.}",
+      "latex": "\\text{A tower of cubes is } 3\\text{ cubes long, } 3\\text{ cubes wide}\\\\ \\text{and } 10\\text{ cubes high. The top } 2\\text{ layers are removed.}\\\\ \\text{How many cubes are left? Type the number only.}",
       "acceptedAnswers": [
         "72",
         "72cubes"
@@ -975,7 +975,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Prism A is 6 cm by 4 cm by 5 cm. Prism B is 6 cm by 4 cm by 10 cm. How many times greater is the volume of B?",
-      "latex": "\\text{Prism A is }6\\text{ cm by }4\\text{ cm by }5\\text{ cm.}\\\\ \\text{Prism B is }6\\text{ cm by }4\\text{ cm by }10\\text{ cm.}\\\\ \\text{How many times greater is B's volume?}",
+      "latex": "\\text{Prism A is } 6\\text{ cm by } 4\\text{ cm by } 5\\text{ cm.}\\\\ \\text{Prism B is } 6\\text{ cm by } 4\\text{ cm by } 10\\text{ cm.}\\\\ \\text{How many times greater is B's volume?}",
       "options": [
         "5",
         "120",
@@ -993,7 +993,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 2.5 cm long, 4 cm wide and 2 cm high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }2.5\\text{ cm long,}\\\\ 4\\text{ cm wide and }2\\text{ cm high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 2.5\\text{ cm long, } 4\\text{ cm wide and}\\\\ 2\\text{ cm high. What is its volume?}",
       "options": [
         "8.5\\text{ cm}^{3}",
         "20\\text{ cm}^{3}",
@@ -1011,7 +1011,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 1.5 m long, 4 m wide and 2 m high. Find its volume in m³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }1.5\\text{ m long,}\\\\ 4\\text{ m wide and }2\\text{ m high. Find its}\\\\ \\text{volume in m}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 1.5\\text{ m long, } 4\\text{ m wide}\\\\ \\text{and } 2\\text{ m high. Find its volume in m } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "12",
         "12m³",
@@ -1029,7 +1029,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism has a volume of 60 cm³. It is 5 cm long and 4 cm wide. How high is it?",
-      "latex": "\\text{A prism has a volume of }60\\text{ cm}^{3}\\text{. It is}\\\\ 5\\text{ cm long and }4\\text{ cm wide.}\\\\ \\text{How high is it?}",
+      "latex": "\\text{A prism has a volume of } 60\\text{ cm } ^{3}\\text{.}\\\\ \\text{It is } 5\\text{ cm long and } 4\\text{ cm wide. How high is it?}",
       "options": [
         "51\\text{ cm}",
         "15\\text{ cm}",
@@ -1047,7 +1047,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid is two rectangular prisms joined. Part A is 4 cm by 3 cm by 2 cm. Part B is 2 cm by 3 cm by 2 cm. What is the total volume?",
-      "latex": "\\text{A solid is two prisms joined. Part A is}\\\\ 4\\text{ cm by }3\\text{ cm by }2\\text{ cm. Part B is }2\\text{ cm}\\\\ \\text{by }3\\text{ cm by }2\\text{ cm. Find the total volume.}",
+      "latex": "\\text{A solid is two prisms joined.}\\\\ \\text{Part A is } 4\\text{ cm by } 3\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Part B is } 2\\text{ cm by } 3\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Find the total volume.}",
       "options": [
         "36\\text{ cm}^{3}",
         "24\\text{ cm}^{3}",
@@ -1065,7 +1065,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube has a volume of 27 cm³. How long is each edge, in cm? Type the number only.",
-      "latex": "\\text{A cube has a volume of }27\\text{ cm}^{3}\\text{.}\\\\ \\text{How long is each edge, in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A cube has a volume of } 27\\text{ cm } ^{3}\\text{.}\\\\ \\text{How long is each edge, in cm?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "3",
         "3cm"
@@ -1082,7 +1082,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 0.5 m long, 6 m wide and 4 m high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }0.5\\text{ m long,}\\\\ 6\\text{ m wide and }4\\text{ m high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 0.5\\text{ m long, } 6\\text{ m wide and}\\\\ 4\\text{ m high. What is its volume?}",
       "options": [
         "120\\text{ m}^{3}",
         "10.5\\text{ m}^{3}",
@@ -1100,7 +1100,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism of 1 cm cubes has 20 cubes in each layer. Its volume is 140 cm³. How many layers does it have?",
-      "latex": "\\text{A prism of }1\\text{ cm cubes has }20\\text{ cubes in}\\\\ \\text{each layer. Its volume is }140\\text{ cm}^{3}\\text{.}\\\\ \\text{How many layers does it have?}",
+      "latex": "\\text{A prism of } 1\\text{ cm cubes has } 20\\text{ cubes in}\\\\ \\text{each layer. Its volume is } 140\\text{ cm } ^{3}\\text{.}\\\\ \\text{How many layers does it have?}",
       "options": [
         "120",
         "160",
@@ -1118,7 +1118,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 2.5 cm long, 2 cm wide and 10 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }2.5\\text{ cm long,}\\\\ 2\\text{ cm wide and }10\\text{ cm high. Find its}\\\\ \\text{volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 2.5\\text{ cm long, } 2\\text{ cm wide}\\\\ \\text{and } 10\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "50",
         "50cm³",
@@ -1136,7 +1136,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A box has a volume of 240 cm³. It is 10 cm long and 4 cm high. How wide is it?",
-      "latex": "\\text{A box has a volume of }240\\text{ cm}^{3}\\text{. It is}\\\\ 10\\text{ cm long and }4\\text{ cm high.}\\\\ \\text{How wide is it?}",
+      "latex": "\\text{A box has a volume of } 240\\text{ cm } ^{3}\\text{.}\\\\ \\text{It is } 10\\text{ cm long and } 4\\text{ cm high. How wide is it?}",
       "options": [
         "6\\text{ cm}",
         "24\\text{ cm}",
@@ -1154,7 +1154,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The length of a rectangular prism is doubled. The width and height stay the same. What happens to the volume?",
-      "latex": "\\text{The length of a rectangular prism is}\\\\ \\text{doubled. The width and height stay}\\\\ \\text{the same. What happens to the volume?}",
+      "latex": "\\text{The length of a rectangular prism is}\\\\ \\text{doubled. The width and height stay the same.}\\\\ \\text{What happens to the volume?}",
       "options": [
         "\\text{It stays the same}",
         "\\text{It is 4 times as big}",
@@ -1172,7 +1172,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangular prism is 3.5 cm long, 2 cm wide and 4 cm high. Find its volume in cm³. Type the number only.",
-      "latex": "\\text{A rectangular prism is }3.5\\text{ cm long,}\\\\ 2\\text{ cm wide and }4\\text{ cm high. Find its}\\\\ \\text{volume in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A rectangular prism is } 3.5\\text{ cm long, } 2\\text{ cm wide}\\\\ \\text{and } 4\\text{ cm high. Find its volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "28",
         "28cm³",
@@ -1190,7 +1190,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A concrete step is two blocks. The bottom is 6 m by 2 m by 1 m. The top is 3 m by 2 m by 1 m. What is the total volume?",
-      "latex": "\\text{A concrete step is two blocks. The}\\\\ \\text{bottom is }6\\text{ m by }2\\text{ m by }1\\text{ m. The top}\\\\ \\text{is }3\\text{ m by }2\\text{ m by }1\\text{ m. Total volume?}",
+      "latex": "\\text{A concrete step is two blocks.}\\\\ \\text{The bottom is } 6\\text{ m by } 2\\text{ m by } 1\\text{ m.}\\\\ \\text{The top is } 3\\text{ m by } 2\\text{ m by } 1\\text{ m. Total volume?}",
       "options": [
         "12\\text{ m}^{3}",
         "18\\text{ m}^{3}",
@@ -1208,7 +1208,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pool holds 300 m³ of water. It is 10 m wide and 2 m deep all over. How long is it?",
-      "latex": "\\text{A pool holds }300\\text{ m}^{3}\\text{ of water. It is}\\\\ 10\\text{ m wide and }2\\text{ m deep all over.}\\\\ \\text{How long is it?}",
+      "latex": "\\text{A pool holds } 300\\text{ m } ^{3}\\text{ of water.}\\\\ \\text{It is } 10\\text{ m wide and } 2\\text{ m deep all over.}\\\\ \\text{How long is it?}",
       "options": [
         "15\\text{ m}",
         "30\\text{ m}",
@@ -1226,7 +1226,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A solid is two prisms joined. Part A is 5 cm by 2 cm by 2 cm. Part B is 3 cm by 2 cm by 2 cm. Find the total volume in cm³. Type the number only.",
-      "latex": "\\text{A solid is two prisms joined. Part A is}\\\\ 5\\text{ cm by }2\\text{ cm by }2\\text{ cm. Part B is }3\\text{ cm}\\\\ \\text{by }2\\text{ cm by }2\\text{ cm. Find the total}\\\\ \\text{volume in cm}^{3}\\text{. Type the number only.}",
+      "latex": "\\text{A solid is two prisms joined.}\\\\ \\text{Part A is } 5\\text{ cm by } 2\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Part B is } 3\\text{ cm by } 2\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Find the total volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "32",
         "32cm³",
@@ -1244,7 +1244,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangular prism is 1.2 cm long, 5 cm wide and 2 cm high. What is its volume?",
-      "latex": "\\text{A rectangular prism is }1.2\\text{ cm long,}\\\\ 5\\text{ cm wide and }2\\text{ cm high.}\\\\ \\text{What is its volume?}",
+      "latex": "\\text{A rectangular prism is } 1.2\\text{ cm long, } 5\\text{ cm wide and}\\\\ 2\\text{ cm high. What is its volume?}",
       "options": [
         "8.2\\text{ cm}^{3}",
         "6\\text{ cm}^{3}",
@@ -1262,7 +1262,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism has a volume of 48 cm³. Which could be its dimensions, in cm?",
-      "latex": "\\text{A prism has a volume of }48\\text{ cm}^{3}\\text{. Which}\\\\ \\text{could be its dimensions, in cm?}",
+      "latex": "\\text{A prism has a volume of } 48\\text{ cm } ^{3}\\text{.}\\\\ \\text{Which could be its dimensions, in cm?}",
       "options": [
         "20\\times20\\times8",
         "4\\times3\\times4",
@@ -1280,7 +1280,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A prism has a volume of 90 cm³. Its base is 6 cm by 5 cm. How high is it, in cm? Type the number only.",
-      "latex": "\\text{A prism has a volume of }90\\text{ cm}^{3}\\text{. Its}\\\\ \\text{base is }6\\text{ cm by }5\\text{ cm. How high is it,}\\\\ \\text{in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A prism has a volume of } 90\\text{ cm } ^{3}\\text{.}\\\\ \\text{Its base is } 6\\text{ cm by } 5\\text{ cm. How high is it, in cm?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "3",
         "3cm"
@@ -1297,7 +1297,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A garden shed is 2.5 m long, 2 m wide and 2 m high. What is its volume?",
-      "latex": "\\text{A garden shed is }2.5\\text{ m long, }2\\text{ m wide}\\\\ \\text{and }2\\text{ m high. What is its volume?}",
+      "latex": "\\text{A garden shed is } 2.5\\text{ m long, } 2\\text{ m wide and } 2\\text{ m}\\\\ \\text{high. What is its volume?}",
       "options": [
         "10\\text{ m}^{2}",
         "6.5\\text{ m}^{3}",
@@ -1315,7 +1315,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A planter is 1.5 m long, 0.5 m wide and 0.4 m deep. How much soil fills it?",
-      "latex": "\\text{A planter is }1.5\\text{ m long, }0.5\\text{ m wide and}\\\\ 0.4\\text{ m deep. How much soil fills it?}",
+      "latex": "\\text{A planter is } 1.5\\text{ m long, } 0.5\\text{ m wide and } 0.4\\text{ m}\\\\ \\text{deep. How much soil fills it?}",
       "options": [
         "2.4\\text{ m}^{3}",
         "0.3\\text{ m}^{3}",
@@ -1333,7 +1333,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An L-shaped block is two prisms joined. Part A is 8 cm by 3 cm by 2 cm. Part B is 3 cm by 3 cm by 2 cm. Find the total volume in cm³. Type the number only.",
-      "latex": "\\text{An L-shaped block is two prisms joined.}\\\\ \\text{Part A is }8\\text{ cm by }3\\text{ cm by }2\\text{ cm. Part B}\\\\ \\text{is }3\\text{ cm by }3\\text{ cm by }2\\text{ cm. Find the total}\\\\ \\text{volume in cm}^{3}\\text{. Type the number only.}",
+      "latex": "\\text{An L-shaped block is two prisms}\\\\ \\text{joined. Part A is } 8\\text{ cm by } 3\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Part B is } 3\\text{ cm by } 3\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Find the total volume in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "66",
         "66cm³",
@@ -1351,7 +1351,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fish tank holds 48 000 cm³ when full. It is 60 cm long and 40 cm wide. How high is it?",
-      "latex": "\\text{A fish tank holds }48\\,000\\text{ cm}^{3}\\text{ when full.}\\\\ \\text{It is }60\\text{ cm long and }40\\text{ cm wide.}\\\\ \\text{How high is it?}",
+      "latex": "\\text{A fish tank holds } 48\\,000\\text{ cm } ^{3}\\text{ when full.}\\\\ \\text{It is } 60\\text{ cm long and } 40\\text{ cm wide. How high is it?}",
       "options": [
         "800\\text{ cm}",
         "1200\\text{ cm}",
@@ -1369,7 +1369,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Concrete costs 120 dollars per cubic metre. A slab is 5 m long, 4 m wide and 0.1 m thick. What does the concrete cost?",
-      "latex": "\\text{Concrete costs }\\$120\\text{ per m}^{3}\\text{. A slab is}\\\\ 5\\text{ m long, }4\\text{ m wide and }0.1\\text{ m thick.}\\\\ \\text{What does the concrete cost?}",
+      "latex": "\\text{Concrete costs } \\$120\\text{ per m } ^{3}\\text{.}\\\\ \\text{A slab is } 5\\text{ m long, } 4\\text{ m wide and } 0.1\\text{ m thick.}\\\\ \\text{What does the concrete cost?}",
       "options": [
         "\\$240",
         "\\$1092",
@@ -1387,7 +1387,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A box has a volume of 45 cm³. Its base is 6 cm by 3 cm. How high is it? Give a decimal in cm. Type the number only.",
-      "latex": "\\text{A box has a volume of }45\\text{ cm}^{3}\\text{. Its base}\\\\ \\text{is }6\\text{ cm by }3\\text{ cm. How high is it?}\\\\ \\text{Give a decimal in cm.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A box has a volume of } 45\\text{ cm } ^{3}\\text{.}\\\\ \\text{Its base is } 6\\text{ cm by } 3\\text{ cm. How high is it?}\\\\ \\text{Give a decimal in cm. Type the number only.}",
       "acceptedAnswers": [
         "2.5",
         "2.5cm"
@@ -1404,7 +1404,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A stack of paper sheets is 30 cm long, 20 cm wide and 5 cm high. What is the volume of the stack?",
-      "latex": "\\text{A stack of paper sheets is }30\\text{ cm long,}\\\\ 20\\text{ cm wide and }5\\text{ cm high. What is}\\\\ \\text{the volume of the stack?}",
+      "latex": "\\text{A stack of paper sheets is } 30\\text{ cm long, } 20\\text{ cm wide}\\\\ \\text{and } 5\\text{ cm high. What is the volume of the stack?}",
       "options": [
         "600\\text{ cm}^{3}",
         "55\\text{ cm}^{3}",
@@ -1422,7 +1422,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Every edge of a cube is doubled. How many times greater is its new volume?",
-      "latex": "\\text{Every edge of a cube is doubled.}\\\\ \\text{How many times greater is its}\\\\ \\text{new volume?}",
+      "latex": "\\text{Every edge of a cube is doubled.}\\\\ \\text{How many times greater is its new volume?}",
       "options": [
         "2",
         "4",
@@ -1440,7 +1440,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A wooden block is 10 cm by 6 cm by 4 cm. A piece 2 cm by 6 cm by 4 cm is cut off. Find the volume left in cm³. Type the number only.",
-      "latex": "\\text{A wooden block is }10\\text{ cm by }6\\text{ cm by}\\\\ 4\\text{ cm. A piece }2\\text{ cm by }6\\text{ cm by }4\\text{ cm is}\\\\ \\text{cut off. Find the volume left in cm}^{3}\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A wooden block is } 10\\text{ cm by } 6\\text{ cm by } 4\\text{ cm.}\\\\ \\text{A piece } 2\\text{ cm by } 6\\text{ cm by } 4\\text{ cm is cut}\\\\ \\text{off. Find the volume left in cm } ^{3}\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "192",
         "192cm³",
@@ -1458,7 +1458,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism has a volume of 30 cm³. It is 4 cm wide and 3 cm high. How long is it?",
-      "latex": "\\text{A prism has a volume of }30\\text{ cm}^{3}\\text{. It is}\\\\ 4\\text{ cm wide and }3\\text{ cm high.}\\\\ \\text{How long is it?}",
+      "latex": "\\text{A prism has a volume of } 30\\text{ cm } ^{3}\\text{.}\\\\ \\text{It is } 4\\text{ cm wide and } 3\\text{ cm high. How long is it?}",
       "options": [
         "2.5\\text{ cm}",
         "23\\text{ cm}",
@@ -1476,7 +1476,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Box A is 2.5 cm by 4 cm by 6 cm. Box B is 3 cm by 3 cm by 6 cm. Which has the greater volume, and by how much?",
-      "latex": "\\text{Box A is }2.5\\text{ cm by }4\\text{ cm by }6\\text{ cm. Box B}\\\\ \\text{is }3\\text{ cm by }3\\text{ cm by }6\\text{ cm. Which has the}\\\\ \\text{greater volume, and by how much?}",
+      "latex": "\\text{Box A is } 2.5\\text{ cm by } 4\\text{ cm by } 6\\text{ cm.}\\\\ \\text{Box B is } 3\\text{ cm by } 3\\text{ cm by } 6\\text{ cm.}\\\\ \\text{Which has the greater volume, and by how much?}",
       "options": [
         "\\text{B, by }6\\text{ cm}^{3}",
         "\\text{A, by }0.5\\text{ cm}^{3}",
@@ -1494,7 +1494,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tank is 2 m long and 1.5 m wide. It is filled with water to a depth of 0.5 m. Find the volume of water in m³. Give a decimal. Type the number only.",
-      "latex": "\\text{A tank is }2\\text{ m long and }1.5\\text{ m wide. It}\\\\ \\text{is filled with water to a depth of}\\\\ 0.5\\text{ m. Find the volume of water in m}^{3}\\text{.}\\\\ \\text{Give a decimal. Type the number only.}",
+      "latex": "\\text{A tank is } 2\\text{ m long and } 1.5\\text{ m wide.}\\\\ \\text{It is filled with water to a depth of } 0.5\\text{ m.}\\\\ \\text{Find the volume of water in m } ^{3}\\text{. Give a decimal.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1.5",
         "1.5m³",
@@ -1512,7 +1512,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many 2 cm cubes fit exactly into a box 6 cm long, 4 cm wide and 2 cm high?",
-      "latex": "\\text{How many }2\\text{ cm cubes fit exactly into a}\\\\ \\text{box }6\\text{ cm long, }4\\text{ cm wide and }2\\text{ cm high?}",
+      "latex": "\\text{How many } 2\\text{ cm cubes fit exactly into a box } 6\\text{ cm}\\\\ \\text{long, } 4\\text{ cm wide and } 2\\text{ cm high?}",
       "options": [
         "48",
         "6",
@@ -1530,7 +1530,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A solid has a bottom prism 6 cm by 4 cm by 2 cm, with a prism 2 cm by 4 cm by 3 cm on top. What is the total volume?",
-      "latex": "\\text{A solid has a bottom prism }6\\text{ cm by }4\\text{ cm}\\\\ \\text{by }2\\text{ cm, with a prism }2\\text{ cm by }4\\text{ cm by}\\\\ 3\\text{ cm on top. What is the total volume?}",
+      "latex": "\\text{A solid has a bottom prism } 6\\text{ cm by } 4\\text{ cm by}\\\\ 2\\text{ cm, with a prism } 2\\text{ cm by } 4\\text{ cm by } 3\\text{ cm on top.}\\\\ \\text{What is the total volume?}",
       "options": [
         "72\\text{ cm}^{3}",
         "48\\text{ cm}^{3}",
@@ -1548,7 +1548,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A sandpit holds 3 m³ of sand. It is 3 m long and 2 m wide. How deep is the sand? Give a decimal in metres. Type the number only.",
-      "latex": "\\text{A sandpit holds }3\\text{ m}^{3}\\text{ of sand. It is }3\\text{ m}\\\\ \\text{long and }2\\text{ m wide. How deep is the}\\\\ \\text{sand? Give a decimal in metres.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A sandpit holds } 3\\text{ m } ^{3}\\text{ of sand.}\\\\ \\text{It is } 3\\text{ m long and } 2\\text{ m wide. How deep is the sand?}\\\\ \\text{Give a decimal in metres. Type the number only.}",
       "acceptedAnswers": [
         "0.5",
         "0.5m",
@@ -1566,7 +1566,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube has a volume of 125 cm³. How long is each edge?",
-      "latex": "\\text{A cube has a volume of }125\\text{ cm}^{3}\\text{.}\\\\ \\text{How long is each edge?}",
+      "latex": "\\text{A cube has a volume of } 125\\text{ cm } ^{3}\\text{.}\\\\ \\text{How long is each edge?}",
       "options": [
         "25\\text{ cm}",
         "62.5\\text{ cm}",
@@ -1584,7 +1584,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rectangular prism has the greatest volume? All lengths are in cm.",
-      "latex": "\\text{Which rectangular prism has the}\\\\ \\text{greatest volume? (All lengths in cm.)}",
+      "latex": "\\text{Which rectangular prism has the greatest volume?}\\\\ \\text{(All lengths in cm.)}",
       "options": [
         "2\\times3\\times10",
         "4\\times4\\times4",
@@ -1602,7 +1602,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sand costs 40 dollars per cubic metre. A sandpit is 3 m long, 2 m wide and 0.5 m deep. What does the sand cost, in dollars? Type the number only.",
-      "latex": "\\text{Sand costs }\\$40\\text{ per m}^{3}\\text{. A sandpit is }3\\text{ m}\\\\ \\text{long, }2\\text{ m wide and }0.5\\text{ m deep. What}\\\\ \\text{does the sand cost, in dollars?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Sand costs } \\$40\\text{ per m } ^{3}\\text{.}\\\\ \\text{A sandpit is } 3\\text{ m long, } 2\\text{ m wide and } 0.5\\text{ m}\\\\ \\text{deep. What does the sand cost, in dollars?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "120",
         "120dollars"
@@ -1619,7 +1619,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A prism is made of 84 cubes. Its bottom layer is 7 cubes by 3 cubes. How many layers high is it?",
-      "latex": "\\text{A prism is made of }84\\text{ cubes. Its bottom}\\\\ \\text{layer is }7\\text{ cubes by }3\\text{ cubes. How many}\\\\ \\text{layers high is it?}",
+      "latex": "\\text{A prism is made of } 84\\text{ cubes.}\\\\ \\text{Its bottom layer is } 7\\text{ cubes by } 3\\text{ cubes.}\\\\ \\text{How many layers high is it?}",
       "options": [
         "12",
         "28",
@@ -1637,7 +1637,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two prisms are joined, with a total volume of 100 cm³. Part A is 5 cm by 4 cm by 3 cm. Part B has a 5 cm by 4 cm base. How high is B?",
-      "latex": "\\text{Two prisms are joined, total }100\\text{ cm}^{3}\\text{.}\\\\ \\text{Part A is }5\\text{ cm by }4\\text{ cm by }3\\text{ cm. Part B}\\\\ \\text{has a }5\\text{ cm by }4\\text{ cm base. How high is B?}",
+      "latex": "\\text{Two prisms are joined, total } 100\\text{ cm}\\\\ ^{3}\\text{. Part A is } 5\\text{ cm by } 4\\text{ cm by } 3\\text{ cm.}\\\\ \\text{Part B has a } 5\\text{ cm by } 4\\text{ cm base. How high is B?}",
       "options": [
         "40\\text{ cm}",
         "2\\text{ cm}",
@@ -1655,7 +1655,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A concrete path is 10 m long, 1.5 m wide and 0.1 m thick. Find its volume in m³. Give a decimal. Type the number only.",
-      "latex": "\\text{A concrete path is }10\\text{ m long, }1.5\\text{ m}\\\\ \\text{wide and }0.1\\text{ m thick. Find its volume}\\\\ \\text{in m}^{3}\\text{. Give a decimal.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A concrete path is } 10\\text{ m long, } 1.5\\text{ m wide and } 0.1\\text{ m}\\\\ \\text{thick. Find its volume in m } ^{3}\\text{. Give a decimal.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1.5",
         "1.5m³",
@@ -1673,7 +1673,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many 5 cm cubes fit exactly into a box 20 cm long, 10 cm wide and 15 cm high?",
-      "latex": "\\text{How many }5\\text{ cm cubes fit exactly into a}\\\\ \\text{box }20\\text{ cm long, }10\\text{ cm wide and}\\\\ 15\\text{ cm high?}",
+      "latex": "\\text{How many } 5\\text{ cm cubes fit exactly into a box } 20\\text{ cm}\\\\ \\text{long, } 10\\text{ cm wide and } 15\\text{ cm high?}",
       "options": [
         "3000",
         "600",
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank is 50 cm long and 40 cm wide. 10 000 cm³ of water is poured in. How deep is the water?",
-      "latex": "\\text{A tank is }50\\text{ cm long and }40\\text{ cm wide.}\\\\ 10\\,000\\text{ cm}^{3}\\text{ of water is poured in.}\\\\ \\text{How deep is the water?}",
+      "latex": "\\text{A tank is } 50\\text{ cm long and } 40\\text{ cm wide. } 10\\,000\\text{ cm } ^{3}\\\\ \\text{of water is poured in. How deep is the water?}",
       "options": [
         "5\\text{ cm}",
         "200\\text{ cm}",
@@ -1709,7 +1709,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A concrete slab has two parts: 4 m by 3 m by 0.1 m, and 2 m by 1 m by 0.1 m. Find the total volume in m³. Give a decimal. Type the number only.",
-      "latex": "\\text{A concrete slab has two parts: }4\\text{ m by}\\\\ 3\\text{ m by }0.1\\text{ m, and }2\\text{ m by }1\\text{ m by }0.1\\text{ m.}\\\\ \\text{Find the total volume in m}^{3}\\text{.}\\\\ \\text{Give a decimal. Type the number only.}",
+      "latex": "\\text{A concrete slab has two parts: } 4\\text{ m by}\\\\ 3\\text{ m by } 0.1\\text{ m, and } 2\\text{ m by } 1\\text{ m by } 0.1\\text{ m.}\\\\ \\text{Find the total volume in m } ^{3}\\text{. Give a decimal.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1.4",
         "1.4m³",
@@ -1727,7 +1727,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Prism A is 6 cm by 4 cm by 2 cm. Prism B has the same volume. It is 3 cm long and 4 cm wide. How high is B?",
-      "latex": "\\text{Prism A is }6\\text{ cm by }4\\text{ cm by }2\\text{ cm. Prism B}\\\\ \\text{has the same volume. It is }3\\text{ cm long}\\\\ \\text{and }4\\text{ cm wide. How high is B?}",
+      "latex": "\\text{Prism A is } 6\\text{ cm by } 4\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Prism B has the same volume.}\\\\ \\text{It is } 3\\text{ cm long and } 4\\text{ cm wide. How high is B?}",
       "options": [
         "2\\text{ cm}",
         "16\\text{ cm}",
@@ -1745,7 +1745,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pool is 10 m wide. One part is 10 m long and 1 m deep. The other part is 15 m long and 2 m deep. What is the total volume?",
-      "latex": "\\text{A pool is }10\\text{ m wide. One part is }10\\text{ m}\\\\ \\text{long and }1\\text{ m deep. The other part is}\\\\ 15\\text{ m long and }2\\text{ m deep. Total volume?}",
+      "latex": "\\text{A pool is } 10\\text{ m wide.}\\\\ \\text{One part is } 10\\text{ m long and } 1\\text{ m deep.}\\\\ \\text{The other part is } 15\\text{ m long and } 2\\text{ m}\\\\ \\text{deep. Total volume?}",
       "options": [
         "750\\text{ m}^{3}",
         "375\\text{ m}^{3}",
@@ -1763,7 +1763,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cube has edges of 4 cm. A prism has the same volume. It is 8 cm long and 4 cm wide. How high is it, in cm? Type the number only.",
-      "latex": "\\text{A cube has edges of }4\\text{ cm. A prism has}\\\\ \\text{the same volume. It is }8\\text{ cm long and}\\\\ 4\\text{ cm wide. How high is it, in cm?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A cube has edges of } 4\\text{ cm.}\\\\ \\text{A prism has the same volume.}\\\\ \\text{It is } 8\\text{ cm long and } 4\\text{ cm wide.}\\\\ \\text{How high is it, in cm? Type the number only.}",
       "acceptedAnswers": [
         "2",
         "2cm"
@@ -1780,7 +1780,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Fudge fills a tray 20 cm by 16 cm by 2 cm. It is cut into 2 cm cubes. How many pieces are there?",
-      "latex": "\\text{Fudge fills a tray }20\\text{ cm by }16\\text{ cm by}\\\\ 2\\text{ cm. It is cut into }2\\text{ cm cubes.}\\\\ \\text{How many pieces are there?}",
+      "latex": "\\text{Fudge fills a tray } 20\\text{ cm by } 16\\text{ cm}\\\\ \\text{by } 2\\text{ cm. It is cut into } 2\\text{ cm cubes.}\\\\ \\text{How many pieces are there?}",
       "options": [
         "80",
         "640",
@@ -1798,7 +1798,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Box A is 10 cm by 5 cm by 2 cm. Box B has half the length of A, the same width and twice the height of A. Compare the volumes.",
-      "latex": "\\text{Box A is }10\\text{ cm by }5\\text{ cm by }2\\text{ cm. Box B}\\\\ \\text{has half A's length, the same width and}\\\\ \\text{twice A's height. Compare the volumes.}",
+      "latex": "\\text{Box A is } 10\\text{ cm by } 5\\text{ cm by } 2\\text{ cm.}\\\\ \\text{Box B has half A's length, the same width and}\\\\ \\text{twice A's height. Compare the volumes.}",
       "options": [
         "\\text{B is twice as big}",
         "\\text{B is half as big}",
@@ -1816,7 +1816,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tank is 1.5 m long, 1 m wide and 1 m high. Water is 0.8 m deep in it. How many more cubic metres will fill it? Give a decimal. Type the number only.",
-      "latex": "\\text{A tank is }1.5\\text{ m long, }1\\text{ m wide and}\\\\ 1\\text{ m high. Water is }0.8\\text{ m deep in it.}\\\\ \\text{How many more m}^{3}\\text{ will fill it?}\\\\ \\text{Give a decimal. Type the number only.}",
+      "latex": "\\text{A tank is } 1.5\\text{ m long, } 1\\text{ m wide and}\\\\ 1\\text{ m high. Water is } 0.8\\text{ m deep in it.}\\\\ \\text{How many more m } ^{3}\\text{ will fill it? Give a decimal.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "0.3",
         "0.3m³",
@@ -1835,7 +1835,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 2 m by 2 m by 2 m block has a tunnel 1 m by 1 m by 2 m cut right through it. What volume is left?",
-      "latex": "\\text{A }2\\text{ m by }2\\text{ m by }2\\text{ m block has a tunnel}\\\\ 1\\text{ m by }1\\text{ m by }2\\text{ m cut right through it.}\\\\ \\text{What volume is left?}",
+      "latex": "\\text{A } 2\\text{ m by } 2\\text{ m by } 2\\text{ m block has a tunnel } 1\\text{ m by } 1\\text{ m}\\\\ \\text{by } 2\\text{ m cut right through it. What volume is left?}",
       "options": [
         "8\\text{ m}^{3}",
         "6\\text{ m}^{3}",
@@ -1853,7 +1853,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Concrete costs 150 dollars per cubic metre. A slab 4 m wide and 0.1 m thick costs 300 dollars. How long is the slab?",
-      "latex": "\\text{Concrete costs }\\$150\\text{ per m}^{3}\\text{. A slab }4\\text{ m}\\\\ \\text{wide and }0.1\\text{ m thick costs }\\$300\\text{.}\\\\ \\text{How long is the slab?}",
+      "latex": "\\text{Concrete costs } \\$150\\text{ per m } ^{3}\\text{.}\\\\ \\text{A slab } 4\\text{ m wide and } 0.1\\text{ m thick costs } \\$300\\text{.}\\\\ \\text{How long is the slab?}",
       "options": [
         "5\\text{ m}",
         "2\\text{ m}",
@@ -1871,7 +1871,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A carton holds 72 boxes in 3 identical layers. Each layer has 4 rows. How many boxes are in each row? Type the number only.",
-      "latex": "\\text{A carton holds }72\\text{ boxes in }3\\text{ identical}\\\\ \\text{layers. Each layer has }4\\text{ rows. How}\\\\ \\text{many boxes are in each row?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A carton holds } 72\\text{ boxes in } 3\\text{ identical}\\\\ \\text{layers. Each layer has } 4\\text{ rows.}\\\\ \\text{How many boxes are in each row?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "6",
         "6boxes"
@@ -1888,7 +1888,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A garden bed is 2.5 m by 1 m by 0.4 m. Soil comes in 0.5 cubic metre bags. How many bags fill the bed?",
-      "latex": "\\text{A garden bed is }2.5\\text{ m by }1\\text{ m by }0.4\\text{ m.}\\\\ \\text{Soil comes in }0.5\\text{ m}^{3}\\text{ bags. How many}\\\\ \\text{bags fill the bed?}",
+      "latex": "\\text{A garden bed is } 2.5\\text{ m by } 1\\text{ m by}\\\\ 0.4\\text{ m. Soil comes in } 0.5\\text{ m } ^{3}\\text{ bags.}\\\\ \\text{How many bags fill the bed?}",
       "options": [
         "1",
         "0.5",
@@ -1906,7 +1906,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cube with edges of 10 cm is cut into 8 identical smaller cubes. How long is each edge of a small cube?",
-      "latex": "\\text{A cube with edges of }10\\text{ cm is cut into }8\\\\ \\text{identical smaller cubes. How long is}\\\\ \\text{each edge of a small cube?}",
+      "latex": "\\text{A cube with edges of } 10\\text{ cm is cut}\\\\ \\text{into } 8\\text{ identical smaller cubes.}\\\\ \\text{How long is each edge of a small cube?}",
       "options": [
         "125\\text{ cm}",
         "5\\text{ cm}",
@@ -1924,7 +1924,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two prisms are joined to make 90 cm³. Part A is 6 cm by 3 cm by 3 cm. Part B is 4 cm long and 3 cm wide. How high is part B, in cm? Type the number only.",
-      "latex": "\\text{Two prisms are joined to make }90\\text{ cm}^{3}\\text{.}\\\\ \\text{Part A is }6\\text{ cm by }3\\text{ cm by }3\\text{ cm. Part B}\\\\ \\text{is }4\\text{ cm long and }3\\text{ cm wide. How high}\\\\ \\text{is part B, in cm? Type the number only.}",
+      "latex": "\\text{Two prisms are joined to make } 90\\text{ cm}\\\\ ^{3}\\text{. Part A is } 6\\text{ cm by } 3\\text{ cm by } 3\\text{ cm.}\\\\ \\text{Part B is } 4\\text{ cm long and } 3\\text{ cm wide.}\\\\ \\text{How high is part B, in cm? Type the number only.}",
       "acceptedAnswers": [
         "3",
         "3cm"
@@ -1941,7 +1941,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Prism A is 8 cm by 6 cm by 3 cm. Prism B has the same volume, is 4 cm wide and 3 cm high. How long is B?",
-      "latex": "\\text{Prism A is }8\\text{ cm by }6\\text{ cm by }3\\text{ cm. Prism B}\\\\ \\text{has the same volume, is }4\\text{ cm wide and}\\\\ 3\\text{ cm high. How long is B?}",
+      "latex": "\\text{Prism A is } 8\\text{ cm by } 6\\text{ cm by } 3\\text{ cm.}\\\\ \\text{Prism B has the same volume, is } 4\\text{ cm wide and } 3\\text{ cm}\\\\ \\text{high. How long is B?}",
       "options": [
         "36\\text{ cm}",
         "48\\text{ cm}",

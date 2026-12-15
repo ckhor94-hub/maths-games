@@ -3,7 +3,21 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
-## 2026-12-15 — Algebrawl v24 (shuffled answer options)
+## 2026-12-15 — Year 7 Algebrawl line breaks re-wrapped — Muse
+
+- All 28 Year 7 topics: question prose re-wrapped by script so sentences
+  start on a new line when they would wrap, no lone word is left on the
+  last line, and numbers stay with their units. Wording, options and
+  correct answers unchanged; only line breaks moved. Applied to the live
+  topics, the `web/public` mirror and a beta copy in
+  `beta-tests/algebrawl-quadratics/prototype/topics/`.
+- Checked in beta first: all 28 topics, Fibonacci General and Extension
+  at 1280px and 700px (2,016 renders), no clipping and no lone-word
+  lines. See `algebrawl-quadratics/testing/Y7-CLIPPING-RESULTS.md`.
+- Repo `AGENTS.md`: changelog entries are signed by their author, and
+  rules live in one place only.
+
+## 2026-12-15 — Algebrawl v24 (shuffled answer options) — Muse
 
 - Multiple-choice answer options are now shuffled on every load in all
   Algebrawls, with the correct answer remapped to its new position.

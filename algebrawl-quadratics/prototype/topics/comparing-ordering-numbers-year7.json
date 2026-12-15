@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equivalent to 1/2?",
-      "latex": "\\text{Which fraction is equivalent to }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which fraction is equivalent to } \\frac{1}{2}\\text{?}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{1}{4}",
@@ -167,7 +167,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 1 has 10 equal parts. A point is at the 7th mark after 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from 0 to 1 has 10}\\\\ \\text{equal parts. A point is at the 7th}\\\\ \\text{mark after 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from 0 to 1 has 10 equal}\\\\ \\text{parts. A point is at the 7th mark after 0.}\\\\ \\text{What number is it? Type it as a decimal.}",
       "acceptedAnswers": [
         "0.7",
         "7/10"
@@ -184,7 +184,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Write 6/8 in simplest form.",
-      "latex": "\\text{Write }\\frac{6}{8}\\text{ in simplest form.}",
+      "latex": "\\text{Write } \\frac{6}{8}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{3}{8}",
@@ -202,7 +202,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is between −5 and −2 on a number line?",
-      "latex": "\\text{Which number is between }{-}5\\text{ and }{-}2\\\\ \\text{on a number line?}",
+      "latex": "\\text{Which number is between } {-}5\\text{ and } {-}2\\text{ on}\\\\ \\text{a number line?}",
       "options": [
         "-6",
         "-1",
@@ -220,7 +220,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which integer is halfway between −6 and 2 on a number line?",
-      "latex": "\\text{Which integer is halfway between}\\\\ {-}6\\text{ and }2\\text{ on a number line?}",
+      "latex": "\\text{Which integer is halfway between } {-}6\\text{ and } 2\\text{ on}\\\\ \\text{a number line?}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -306,7 +306,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which decimal is equal to 3/10?",
-      "latex": "\\text{Which decimal is equal to }\\frac{3}{10}\\text{?}",
+      "latex": "\\text{Which decimal is equal to } \\frac{3}{10}\\text{?}",
       "options": [
         "0.3",
         "3.1",
@@ -324,7 +324,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which is larger, 0.6 or 0.58? Type the larger number.",
-      "latex": "\\text{Which is larger, }0.6\\text{ or }0.58\\text{?}\\\\ \\text{Type the larger number.}",
+      "latex": "\\text{Which is larger, } 0.6\\text{ or } 0.58\\text{?}\\\\ \\text{Type the larger number.}",
       "acceptedAnswers": [
         "0.6"
       ],
@@ -410,7 +410,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is between 0.4 and 0.5?",
-      "latex": "\\text{Which number is between }0.4\\text{ and }0.5\\text{?}",
+      "latex": "\\text{Which number is between } 0.4\\text{ and } 0.5\\text{?}",
       "options": [
         "0.54",
         "0.39",
@@ -428,7 +428,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 1 is marked in quarters. A point is 3 marks right of 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from 0 to 1 is marked}\\\\ \\text{in quarters. A point is 3 marks right}\\\\ \\text{of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from 0 to 1 is marked in quarters.}\\\\ \\text{A point is 3 marks right of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.75",
         "3/4"
@@ -533,7 +533,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which integer is halfway between −9 and −1 on a number line?",
-      "latex": "\\text{Which integer is halfway between}\\\\ {-}9\\text{ and }{-}1\\text{ on a number line?}",
+      "latex": "\\text{Which integer is halfway between } {-}9\\text{ and } {-}1\\text{ on}\\\\ \\text{a number line?}",
       "acceptedAnswers": [
         "-5"
       ],
@@ -549,7 +549,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is between 1/2 and 1?",
-      "latex": "\\text{Which fraction is between }\\frac{1}{2}\\text{ and }1\\text{?}",
+      "latex": "\\text{Which fraction is between } \\frac{1}{2}\\text{ and } 1\\text{?}",
       "options": [
         "\\dfrac{1}{3}",
         "\\dfrac{2}{5}",
@@ -619,7 +619,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is halfway between 1.2 and 1.4 on a number line?",
-      "latex": "\\text{Which number is halfway between}\\\\ 1.2\\text{ and }1.4\\text{ on a number line?}",
+      "latex": "\\text{Which number is halfway between } 1.2\\text{ and } 1.4\\text{ on}\\\\ \\text{a number line?}",
       "options": [
         "2.6",
         "1.25",
@@ -637,7 +637,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from −1 to 1 is marked in tenths. A point is 3 marks left of 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from }{-}1\\text{ to }1\\text{ is marked}\\\\ \\text{in tenths. A point is 3 marks left}\\\\ \\text{of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from } {-}1\\text{ to } 1\\text{ is marked in tenths.}\\\\ \\text{A point is 3 marks left of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "-0.3",
         "-3/10"
@@ -654,7 +654,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Four drink bottles are partly full. A is 3/5 full, B is 0.55 full, C is 62% full, D is 0.58 full. Which is the most full?",
-      "latex": "\\text{Four drink bottles are partly full.}\\\\ \\text{A: }\\frac{3}{5}\\text{ full, B: }0.55\\text{ full,}\\\\ \\text{C: }62\\%\\text{ full, D: }0.58\\text{ full.}\\\\ \\text{Which bottle is the most full?}",
+      "latex": "\\text{Four drink bottles are partly full.}\\\\ \\text{A: } \\frac{3}{5}\\text{ full, B: } 0.55\\text{ full, C: } 62\\%\\text{ full, D: } 0.58\\\\ \\text{full. Which bottle is the most full?}",
       "options": [
         "\\text{Bottle A}",
         "\\text{Bottle B}",
@@ -706,7 +706,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is closest to 1/2?",
-      "latex": "\\text{Which number is closest to }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which number is closest to } \\frac{1}{2}\\text{?}",
       "options": [
         "0.45",
         "0.6",
@@ -742,7 +742,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 2 is marked in quarters. A point is 6 marks right of 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from 0 to 2 is marked}\\\\ \\text{in quarters. A point is 6 marks right}\\\\ \\text{of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from 0 to 2 is marked in quarters.}\\\\ \\text{A point is 6 marks right of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "1.5",
         "3/2",
@@ -760,7 +760,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Netball shooting accuracy: Mia 7/10, Tia 75%, Ren 0.68, Bo 3/5. Who was the most accurate?",
-      "latex": "\\text{Netball shooting accuracy this season:}\\\\ \\text{Mia }\\frac{7}{10}\\text{, Tia }75\\%\\text{, Ren }0.68\\text{, Bo }\\frac{3}{5}\\text{.}\\\\ \\text{Who was the most accurate?}",
+      "latex": "\\text{Netball shooting accuracy this season:}\\\\ \\text{Mia } \\frac{7}{10}\\text{, Tia } 75\\%\\text{, Ren } 0.68\\text{, Bo } \\frac{3}{5}\\text{.}\\\\ \\text{Who was the most accurate?}",
       "options": [
         "\\text{Mia}",
         "\\text{Ren}",
@@ -778,7 +778,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equal to 0.4?",
-      "latex": "\\text{Which fraction is equal to }0.4\\text{?}",
+      "latex": "\\text{Which fraction is equal to } 0.4\\text{?}",
       "options": [
         "\\dfrac{2}{5}",
         "\\dfrac{1}{4}",
@@ -796,7 +796,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which number is halfway between −2 and 3? Type it as a decimal.",
-      "latex": "\\text{Which number is halfway between}\\\\ {-}2\\text{ and }3\\text{? Type it as a decimal.}",
+      "latex": "\\text{Which number is halfway between } {-}2\\text{ and } 3\\text{?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.5",
         "1/2"
@@ -813,7 +813,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three snack bars are 0.8, 3/4 and 78% fruit. Order them from least to most fruit.",
-      "latex": "\\text{At the canteen, three snack bars are}\\\\ 0.8\\text{, }\\frac{3}{4}\\text{ and }78\\%\\text{ fruit. Order them}\\\\ \\text{from least to most fruit.}",
+      "latex": "\\text{At the canteen, three snack bars are } 0.8\\text{, } \\frac{3}{4}\\text{ and}\\\\ 78\\%\\text{ fruit. Order them from least to most fruit.}",
       "options": [
         "\\dfrac{3}{4},\\ 0.8,\\ 78\\%",
         "\\dfrac{3}{4},\\ 78\\%,\\ 0.8",
@@ -831,7 +831,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is furthest from 0 on a number line?",
-      "latex": "\\text{Which number is furthest from 0}\\\\ \\text{on a number line?}",
+      "latex": "\\text{Which number is furthest from 0 on a number line?}",
       "options": [
         "4",
         "-5",
@@ -901,7 +901,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 2 is split into 8 equal parts. What number is at the 3rd mark after 0? Type it as a decimal.",
-      "latex": "\\text{A number line from 0 to 2 is split}\\\\ \\text{into 8 equal parts. What number is}\\\\ \\text{at the 3rd mark after 0?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from 0 to 2 is split into 8 equal}\\\\ \\text{parts. What number is at the 3rd mark after 0?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.75"
       ],
@@ -935,7 +935,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equivalent to 18/24?",
-      "latex": "\\text{Which fraction is equivalent to }\\frac{18}{24}\\text{?}",
+      "latex": "\\text{Which fraction is equivalent to } \\frac{18}{24}\\text{?}",
       "options": [
         "\\dfrac{12}{18}",
         "\\dfrac{9}{24}",
@@ -953,7 +953,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 1 is split into 5 equal parts. At which mark after 0 is the number 0.6? Type the mark number.",
-      "latex": "\\text{A number line from 0 to 1 is split}\\\\ \\text{into 5 equal parts. At which mark}\\\\ \\text{after 0 is the number }0.6\\text{?}\\\\ \\text{Type the mark number.}",
+      "latex": "\\text{A number line from 0 to 1 is split into 5 equal}\\\\ \\text{parts. At which mark after 0 is the number } 0.6\\text{?}\\\\ \\text{Type the mark number.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1091,7 +1091,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is between −1 and −1/2?",
-      "latex": "\\text{Which number is between }{-}1\\text{ and }{-}\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which number is between } {-}1\\text{ and } {-}\\frac{1}{2}\\text{?}",
       "options": [
         "-0.4",
         "-0.75",
@@ -1109,7 +1109,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which number is halfway between −1.5 and 0.5? Type it as a decimal.",
-      "latex": "\\text{Which number is halfway between}\\\\ {-}1.5\\text{ and }0.5\\text{? Type it as a decimal.}",
+      "latex": "\\text{Which number is halfway between } {-}1.5\\text{ and } 0.5\\text{?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "-0.5",
         "-1/2"
@@ -1126,7 +1126,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is equal to 45%?",
-      "latex": "\\text{Which fraction is equal to }45\\%\\text{?}",
+      "latex": "\\text{Which fraction is equal to } 45\\%\\text{?}",
       "options": [
         "\\dfrac{4}{5}",
         "\\dfrac{45}{10}",
@@ -1144,7 +1144,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Only one statement is true. Which one is it?",
-      "latex": "\\text{Only one statement is true.}\\\\ \\text{Which one is it?}",
+      "latex": "\\text{Only one statement is true. Which one is it?}",
       "options": [
         "\\dfrac{5}{8}>0.6",
         "\\dfrac{2}{3}<0.6",
@@ -1214,7 +1214,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from −1 to 0 is marked in fifths. A point is 2 marks left of 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from }{-}1\\text{ to }0\\text{ is marked}\\\\ \\text{in fifths. A point is 2 marks left}\\\\ \\text{of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from } {-}1\\text{ to } 0\\text{ is marked in fifths.}\\\\ \\text{A point is 2 marks left of 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "-0.4",
         "-2/5"
@@ -1249,7 +1249,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is greater than 2/3?",
-      "latex": "\\text{Which fraction is greater than }\\frac{2}{3}\\text{?}",
+      "latex": "\\text{Which fraction is greater than } \\frac{2}{3}\\text{?}",
       "options": [
         "\\dfrac{3}{5}",
         "\\dfrac{5}{8}",
@@ -1335,7 +1335,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is halfway between 1/4 and 1/2 on a number line?",
-      "latex": "\\text{Which number is halfway between}\\\\ \\frac{1}{4}\\text{ and }\\frac{1}{2}\\text{ on a number line?}",
+      "latex": "\\text{Which number is halfway between } \\frac{1}{4}\\text{ and } \\frac{1}{2}\\text{ on}\\\\ \\text{a number line?}",
       "options": [
         "\\dfrac{1}{3}",
         "\\dfrac{3}{8}",
@@ -1371,7 +1371,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from 0 to 1 is marked in eighths. A point is at the 5th mark after 0. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from 0 to 1 is marked}\\\\ \\text{in eighths. A point is at the 5th mark}\\\\ \\text{after 0. What number is it?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from 0 to 1 is marked in}\\\\ \\text{eighths. A point is at the 5th mark after 0.}\\\\ \\text{What number is it? Type it as a decimal.}",
       "acceptedAnswers": [
         "0.625",
         "5/8"
@@ -1406,7 +1406,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Without calculating, which reason shows that 7/8 > 6/7?",
-      "latex": "\\text{Without calculating, which reason}\\\\ \\text{shows that }\\frac{7}{8}>\\frac{6}{7}\\text{?}",
+      "latex": "\\text{Without calculating, which reason}\\\\ \\text{shows that } \\frac{7}{8}>\\frac{6}{7}\\text{?}",
       "options": [
         "\\text{Its numerator is bigger}",
         "\\text{Its gap from 1 is smaller}",
@@ -1424,7 +1424,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which integer is exactly halfway between −13 and 5?",
-      "latex": "\\text{Which integer is exactly halfway}\\\\ \\text{between }{-}13\\text{ and }5\\text{?}",
+      "latex": "\\text{Which integer is exactly halfway}\\\\ \\text{between } {-}13\\text{ and } 5\\text{?}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -1440,7 +1440,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which fraction is between 2/5 and 1/2?",
-      "latex": "\\text{Which fraction is between }\\frac{2}{5}\\text{ and }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which fraction is between } \\frac{2}{5}\\text{ and } \\frac{1}{2}\\text{?}",
       "options": [
         "\\dfrac{3}{10}",
         "\\dfrac{11}{20}",
@@ -1492,7 +1492,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Four test results: Ali 17/20, Bea 84%, Cy 0.82, Dee 4/5. Who scored the highest?",
-      "latex": "\\text{Four test results:}\\\\ \\text{Ali }\\frac{17}{20}\\text{, Bea }84\\%\\text{, Cy }0.82\\text{, Dee }\\frac{4}{5}\\text{.}\\\\ \\text{Who scored the highest?}",
+      "latex": "\\text{Four test results: Ali } \\frac{17}{20}\\text{, Bea } 84\\%\\text{, Cy } 0.82\\text{,}\\\\ \\text{Dee } \\frac{4}{5}\\text{. Who scored the highest?}",
       "options": [
         "\\text{Bea}",
         "\\text{Cy}",
@@ -1510,7 +1510,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which value is closest to 2/3?",
-      "latex": "\\text{Which value is closest to }\\frac{2}{3}\\text{?}",
+      "latex": "\\text{Which value is closest to } \\frac{2}{3}\\text{?}",
       "options": [
         "0.6",
         "0.7",
@@ -1528,7 +1528,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from −2 to 2 is marked in halves. A point is 3 marks right of −2. What number is it? Type it as a decimal.",
-      "latex": "\\text{A number line from }{-}2\\text{ to }2\\text{ is marked}\\\\ \\text{in halves. A point is 3 marks right of}\\\\ {-}2\\text{. What number is it? Type a decimal.}",
+      "latex": "\\text{A number line from } {-}2\\text{ to } 2\\text{ is marked in}\\\\ \\text{halves. A point is 3 marks right of } {-}2\\text{.}\\\\ \\text{What number is it? Type a decimal.}",
       "acceptedAnswers": [
         "-0.5",
         "-1/2"
@@ -1563,7 +1563,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a number line, A is at −0.6, B at −3/4, C at −1/2 and D at −0.7. Which point is furthest left?",
-      "latex": "\\text{On a number line, A is at }{-}0.6\\text{,}\\\\ \\text{B at }{-}\\frac{3}{4}\\text{, C at }{-}\\frac{1}{2}\\text{ and D at }{-}0.7\\text{.}\\\\ \\text{Which point is furthest left?}",
+      "latex": "\\text{On a number line, A is at } {-}0.6\\text{, B at } {-}\\frac{3}{4}\\text{, C at}\\\\ {-}\\frac{1}{2}\\text{ and D at } {-}0.7\\text{. Which point is furthest left?}",
       "options": [
         "\\text{A}",
         "\\text{B}",
@@ -1581,7 +1581,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the smallest integer that is greater than −7/2?",
-      "latex": "\\text{What is the smallest integer that}\\\\ \\text{is greater than }{-}\\frac{7}{2}\\text{?}",
+      "latex": "\\text{What is the smallest integer that is}\\\\ \\text{greater than } {-}\\frac{7}{2}\\text{?}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1597,7 +1597,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Footy win rates: Dockers 13/20, Eagles 5/8, Swans 0.6, Lions 64%. Which team has the best win rate?",
-      "latex": "\\text{Footy win rates this season:}\\\\ \\text{Dockers }\\frac{13}{20}\\text{, Eagles }\\frac{5}{8}\\text{,}\\\\ \\text{Swans }0.6\\text{, Lions }64\\%\\text{.}\\\\ \\text{Which team has the best win rate?}",
+      "latex": "\\text{Footy win rates this season: Dockers}\\\\ \\frac{13}{20}\\text{, Eagles } \\frac{5}{8}\\text{, Swans } 0.6\\text{, Lions } 64\\%\\text{.}\\\\ \\text{Which team has the best win rate?}",
       "options": [
         "\\text{Eagles}",
         "\\text{Dockers}",
@@ -1615,7 +1615,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Without calculating, which reason shows that 5/8 > 4/9?",
-      "latex": "\\text{Without calculating, which reason}\\\\ \\text{shows that }\\frac{5}{8}>\\frac{4}{9}\\text{?}",
+      "latex": "\\text{Without calculating, which reason}\\\\ \\text{shows that } \\frac{5}{8}>\\frac{4}{9}\\text{?}",
       "options": [
         "\\dfrac{4}{9}<\\dfrac{1}{2}\\text{ but }\\dfrac{5}{8}>\\dfrac{1}{2}",
         "5>4\\text{, so }\\dfrac{5}{8}\\text{ is bigger}",
@@ -1633,7 +1633,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from −1 to 1 is split into 8 equal parts. What number is at the 5th mark right of −1? Type it as a decimal.",
-      "latex": "\\text{A number line from }{-}1\\text{ to }1\\text{ is split}\\\\ \\text{into 8 equal parts. What number is at}\\\\ \\text{the 5th mark right of }{-}1\\text{?}\\\\ \\text{Type it as a decimal.}",
+      "latex": "\\text{A number line from } {-}1\\text{ to } 1\\\\ \\text{is split into 8 equal parts.}\\\\ \\text{What number is at the 5th mark right of } {-}1\\text{?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
         "0.25",
         "1/4"
@@ -1668,7 +1668,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is exactly halfway between 1/3 and 1/2?",
-      "latex": "\\text{Which number is exactly halfway}\\\\ \\text{between }\\frac{1}{3}\\text{ and }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which number is exactly halfway}\\\\ \\text{between } \\frac{1}{3}\\text{ and } \\frac{1}{2}\\text{?}",
       "options": [
         "\\dfrac{2}{5}",
         "\\dfrac{5}{6}",
@@ -1686,7 +1686,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A number line from −1 to 1 is marked in fifths. Counting from −1, at which mark is the number 0.4? Type the mark number.",
-      "latex": "\\text{A number line from }{-}1\\text{ to }1\\text{ is marked}\\\\ \\text{in fifths. Counting from }{-}1\\text{, at which}\\\\ \\text{mark is the number }0.4\\text{?}\\\\ \\text{Type the mark number.}",
+      "latex": "\\text{A number line from } {-}1\\text{ to } 1\\text{ is marked in fifths.}\\\\ \\text{Counting from } {-}1\\text{, at which mark is the number}\\\\ 0.4\\text{? Type the mark number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1702,7 +1702,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella says −0.5 > −0.45 because 0.5 > 0.45. Is she right?",
-      "latex": "\\text{Ella says }{-}0.5>{-}0.45\\text{ because}\\\\ 0.5>0.45\\text{. Is she right?}",
+      "latex": "\\text{Ella says } {-}0.5>{-}0.45\\text{ because}\\\\ 0.5>0.45\\text{. Is she right?}",
       "options": [
         "\\text{Yes, }0.5>0.45",
         "\\text{No, they are equal}",
@@ -1738,7 +1738,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many integers are greater than −4.5 and less than 2.5?",
-      "latex": "\\text{How many integers are greater than}\\\\ {-}4.5\\text{ and less than }2.5\\text{?}",
+      "latex": "\\text{How many integers are greater than } {-}4.5\\text{ and}\\\\ \\text{less than } 2.5\\text{?}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1790,7 +1790,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find the missing numerator: 3/4 = ?/20 = ?/100. Type the numerator over 100.",
-      "latex": "\\text{Find the missing numerator.}\\\\ \\frac{3}{4}=\\frac{\\square}{20}=\\frac{\\square}{100}\\\\ \\text{Type the numerator over }100\\text{.}",
+      "latex": "\\text{Find the missing numerator.}\\\\ \\frac{3}{4}=\\frac{\\square}{20}=\\frac{\\square}{100}\\\\ \\text{Type the numerator over } 100\\text{.}",
       "acceptedAnswers": [
         "75"
       ],
@@ -1806,7 +1806,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is closest to −1?",
-      "latex": "\\text{Which number is closest to }{-}1\\text{?}",
+      "latex": "\\text{Which number is closest to } {-}1\\text{?}",
       "options": [
         "-1.08",
         "-\\dfrac{4}{5}",
@@ -1824,7 +1824,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Marco says 2/3 and 3/4 are equal, because each is one part short of a whole. Which is correct?",
-      "latex": "\\text{Marco says }\\frac{2}{3}\\text{ and }\\frac{3}{4}\\text{ are equal, because}\\\\ \\text{each is one part short of a whole.}\\\\ \\text{Which is correct?}",
+      "latex": "\\text{Marco says } \\frac{2}{3}\\text{ and } \\frac{3}{4}\\text{ are equal, because each is}\\\\ \\text{one part short of a whole. Which is correct?}",
       "options": [
         "\\text{Right: they are equal}",
         "\\text{Wrong: }\\dfrac{3}{4}\\text{ is larger}",
@@ -1842,7 +1842,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "7/[box] is more than 1/2. What is the largest whole number that can go in the box?",
-      "latex": "\\frac{7}{\\square}\\text{ is more than }\\frac{1}{2}\\text{. What is the}\\\\ \\text{largest whole number that can go}\\\\ \\text{in the box?}",
+      "latex": "\\frac{7}{\\square}\\text{ is more than } \\frac{1}{2}\\text{.}\\\\ \\text{What is the largest whole number that can}\\\\ \\text{go in the box?}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1876,7 +1876,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a number line, P is at −2.4 and Q is at 1.6. What number is halfway between P and Q?",
-      "latex": "\\text{On a number line, P is at }{-}2.4\\\\ \\text{and Q is at }1.6\\text{. What number is}\\\\ \\text{halfway between P and Q?}",
+      "latex": "\\text{On a number line, P is at } {-}2.4\\text{ and Q is at } 1.6\\text{.}\\\\ \\text{What number is halfway between P and Q?}",
       "options": [
         "-0.8",
         "2",

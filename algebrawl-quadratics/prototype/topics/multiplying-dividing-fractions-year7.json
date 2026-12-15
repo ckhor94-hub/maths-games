@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out one third times 6.",
-      "latex": "\\text{Work out }\\frac{1}{3}\\times 6\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{3}\\times 6\\text{.}",
       "options": [
         "\\dfrac{6}{18}",
         "2",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out two fifths times 10. Type a whole number.",
-      "latex": "\\text{Work out }\\frac{2}{5}\\times 10\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } \\frac{2}{5}\\times 10\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -61,7 +61,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out one half times one quarter.",
-      "latex": "\\text{Work out }\\frac{1}{2}\\times\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}\\times\\frac{1}{4}\\text{.}",
       "options": [
         "\\dfrac{2}{6}",
         "\\dfrac{1}{6}",
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which means the same as 3 times one quarter?",
-      "latex": "\\text{Which means the same as }3\\times\\frac{1}{4}\\text{?}",
+      "latex": "\\text{Which means the same as } 3\\times\\frac{1}{4}\\text{?}",
       "options": [
         "\\dfrac{1}{4}+\\dfrac{1}{4}+\\dfrac{1}{4}",
         "\\dfrac{3}{12}",
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find one quarter of 20. Type a whole number.",
-      "latex": "\\text{Find }\\frac{1}{4}\\text{ of }20\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Find } \\frac{1}{4}\\text{ of } 20\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -113,7 +113,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out two thirds times one fifth.",
-      "latex": "\\text{Work out }\\frac{2}{3}\\times\\frac{1}{5}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{3}\\times\\frac{1}{5}\\text{.}",
       "options": [
         "\\dfrac{3}{8}",
         "\\dfrac{10}{3}",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out three quarters times 8.",
-      "latex": "\\text{Work out }\\frac{3}{4}\\times 8\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}\\times 8\\text{.}",
       "options": [
         "\\dfrac{32}{3}",
         "24",
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is one half of three fifths?",
-      "latex": "\\text{What is }\\frac{1}{2}\\text{ of }\\frac{3}{5}\\text{?}",
+      "latex": "\\text{What is } \\frac{1}{2}\\text{ of } \\frac{3}{5}\\text{?}",
       "options": [
         "\\dfrac{3}{10}",
         "\\dfrac{4}{7}",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 4 times five sixths. Give a mixed number in simplest form.",
-      "latex": "\\text{Work out }4\\times\\frac{5}{6}\\text{.}\\\\ \\text{Give a mixed number in simplest form.}",
+      "latex": "\\text{Work out } 4\\times\\frac{5}{6}\\text{.}\\\\ \\text{Give a mixed number in simplest form.}",
       "options": [
         "\\dfrac{20}{24}",
         "1\\dfrac{1}{2}",
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find three eighths of 40 m.",
-      "latex": "\\text{Find }\\frac{3}{8}\\text{ of }40\\text{ m.}",
+      "latex": "\\text{Find } \\frac{3}{8}\\text{ of } 40\\text{ m.}",
       "options": [
         "5\\text{ m}",
         "15\\text{ m}",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the same answer as two thirds times 6?",
-      "latex": "\\text{Which calculation gives the same}\\\\ \\text{answer as }\\frac{2}{3}\\times 6\\text{?}",
+      "latex": "\\text{Which calculation gives the same answer as } \\frac{2}{3}\\times 6\\text{?}",
       "options": [
         "6\\div 3\\times 2",
         "6\\div 2\\times 3",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 5 times three tenths. Type your answer as a decimal.",
-      "latex": "\\text{Work out }5\\times\\frac{3}{10}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "latex": "\\text{Work out } 5\\times\\frac{3}{10}\\text{. Type your answer as a decimal.}",
       "acceptedAnswers": [
         "1.5"
       ],
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out three quarters times two thirds in simplest form.",
-      "latex": "\\text{Work out }\\frac{3}{4}\\times\\frac{2}{3}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Work out } \\frac{3}{4}\\times\\frac{2}{3}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{5}{7}",
         "\\dfrac{9}{8}",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is half of seven eighths?",
-      "latex": "\\text{What is half of }\\frac{7}{8}\\text{?}",
+      "latex": "\\text{What is half of } \\frac{7}{8}\\text{?}",
       "options": [
         "\\dfrac{8}{10}",
         "\\dfrac{7}{16}",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find two thirds of 15. Type a whole number.",
-      "latex": "\\text{Find }\\frac{2}{3}\\text{ of }15\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Find } \\frac{2}{3}\\text{ of } 15\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -321,7 +321,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 6 times two ninths in simplest form.",
-      "latex": "\\text{Work out }6\\times\\frac{2}{9}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Work out } 6\\times\\frac{2}{9}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{12}{54}",
         "\\dfrac{8}{9}",
@@ -339,7 +339,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Find three fifths of 45 dollars.",
-      "latex": "\\text{Find }\\frac{3}{5}\\text{ of }\\$45\\text{.}",
+      "latex": "\\text{Find } \\frac{3}{5}\\text{ of } \\$45\\text{.}",
       "options": [
         "\\$9",
         "\\$27",
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find five sixths of 42. Type a whole number.",
-      "latex": "\\text{Find }\\frac{5}{6}\\text{ of }42\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Find } \\frac{5}{6}\\text{ of } 42\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "35"
       ],
@@ -373,7 +373,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out four ninths times three eighths in simplest form.",
-      "latex": "\\text{Work out }\\frac{4}{9}\\times\\frac{3}{8}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Work out } \\frac{4}{9}\\times\\frac{3}{8}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{7}{17}",
         "\\dfrac{32}{27}",
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo eats two thirds of half a pizza. What fraction of the whole pizza does Jo eat?",
-      "latex": "\\text{Jo eats }\\frac{2}{3}\\text{ of half a pizza.}\\\\ \\text{What fraction of the whole}\\\\ \\text{pizza does Jo eat?}",
+      "latex": "\\text{Jo eats } \\frac{2}{3}\\text{ of half a pizza.}\\\\ \\text{What fraction of the whole pizza does Jo eat?}",
       "options": [
         "\\dfrac{1}{3}",
         "\\dfrac{3}{5}",
@@ -409,7 +409,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A netball game lasts 60 minutes. Ava plays three quarters of the game. How many minutes is that? Type the number only.",
-      "latex": "\\text{A netball game lasts }60\\text{ minutes.}\\\\ \\text{Ava plays }\\frac{3}{4}\\text{ of the game. How}\\\\ \\text{many minutes is that? Type the}\\\\ \\text{number only.}",
+      "latex": "\\text{A netball game lasts } 60\\text{ minutes.}\\\\ \\text{Ava plays } \\frac{3}{4}\\text{ of the game.}\\\\ \\text{How many minutes is that? Type the number only.}",
       "acceptedAnswers": [
         "45",
         "45min",
@@ -427,7 +427,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 7 times three quarters. Give a mixed number.",
-      "latex": "\\text{Work out }7\\times\\frac{3}{4}\\text{.}\\\\ \\text{Give a mixed number.}",
+      "latex": "\\text{Work out } 7\\times\\frac{3}{4}\\text{. Give a mixed number.}",
       "options": [
         "\\dfrac{21}{28}",
         "7\\dfrac{3}{4}",
@@ -445,7 +445,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which product is less than one half?",
-      "latex": "\\text{Which product is less than }\\frac{1}{2}\\text{?}",
+      "latex": "\\text{Which product is less than } \\frac{1}{2}\\text{?}",
       "options": [
         "\\dfrac{1}{2}\\times 2",
         "\\dfrac{1}{2}\\times\\dfrac{5}{4}",
@@ -463,7 +463,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A bottle holds 2 L of water. Three eighths of it is drunk. How many mL are drunk? Type the number only.",
-      "latex": "\\text{A bottle holds }2\\text{ L of water.}\\\\ \\frac{3}{8}\\text{ of it is drunk. How many mL}\\\\ \\text{are drunk? Type the number only.}",
+      "latex": "\\text{A bottle holds } 2\\text{ L of water. } \\frac{3}{8}\\text{ of it is drunk.}\\\\ \\text{How many mL are drunk? Type the number only.}",
       "acceptedAnswers": [
         "750",
         "750ml"
@@ -480,7 +480,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out five sixths times three tenths in simplest form.",
-      "latex": "\\text{Work out }\\frac{5}{6}\\times\\frac{3}{10}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{Work out } \\frac{5}{6}\\times\\frac{3}{10}\\text{ in simplest form.}",
       "options": [
         "\\dfrac{1}{4}",
         "\\dfrac{8}{16}",
@@ -498,7 +498,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ferry trip to Rottnest takes 90 minutes. Two fifths of the trip is in open sea. How long is that?",
-      "latex": "\\text{A ferry trip to Rottnest takes}\\\\ 90\\text{ minutes. }\\frac{2}{5}\\text{ of the trip is in}\\\\ \\text{open sea. How long is that?}",
+      "latex": "\\text{A ferry trip to Rottnest takes } 90\\text{ minutes. } \\frac{2}{5}\\text{ of}\\\\ \\text{the trip is in open sea. How long is that?}",
       "options": [
         "18\\text{ min}",
         "180\\text{ min}",
@@ -516,7 +516,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out three quarters times two thirds times 8. Type a whole number.",
-      "latex": "\\text{Work out }\\frac{3}{4}\\times\\frac{2}{3}\\times 8\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } \\frac{3}{4}\\times\\frac{2}{3}\\times 8\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -532,7 +532,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is three quarters of a metre long and two fifths of a metre wide. Find its area in simplest form.",
-      "latex": "\\text{A rectangle is }\\frac{3}{4}\\text{ m long and}\\\\ \\frac{2}{5}\\text{ m wide. Find its area}\\\\ \\text{in simplest form.}",
+      "latex": "\\text{A rectangle is } \\frac{3}{4}\\text{ m long and } \\frac{2}{5}\\text{ m wide.}\\\\ \\text{Find its area in simplest form.}",
       "options": [
         "\\dfrac{5}{9}\\text{ m}^2",
         "\\dfrac{3}{10}\\text{ m}^2",
@@ -550,7 +550,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is one third of two sevenths?",
-      "latex": "\\text{What is }\\frac{1}{3}\\text{ of }\\frac{2}{7}\\text{?}",
+      "latex": "\\text{What is } \\frac{1}{3}\\text{ of } \\frac{2}{7}\\text{?}",
       "options": [
         "\\dfrac{2}{21}",
         "\\dfrac{3}{10}",
@@ -568,7 +568,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A class has 28 students. Three sevenths of them walk to school. How many walk? Type a whole number.",
-      "latex": "\\text{A class has }28\\text{ students.}\\\\ \\frac{3}{7}\\text{ of them walk to school.}\\\\ \\text{How many walk? Type a whole number.}",
+      "latex": "\\text{A class has } 28\\text{ students. } \\frac{3}{7}\\text{ of them walk to}\\\\ \\text{school. How many walk? Type a whole number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -584,7 +584,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square is split into 3 equal columns and 5 equal rows. Where 2 columns and 4 rows overlap is shaded. What fraction is shaded?",
-      "latex": "\\text{A square is split into }3\\text{ equal}\\\\ \\text{columns and }5\\text{ equal rows. Where}\\\\ 2\\text{ columns and }4\\text{ rows overlap is}\\\\ \\text{shaded. What fraction is shaded?}",
+      "latex": "\\text{A square is split into } 3\\text{ equal}\\\\ \\text{columns and } 5\\text{ equal rows.}\\\\ \\text{Where } 2\\text{ columns and } 4\\text{ rows overlap is shaded.}\\\\ \\text{What fraction is shaded?}",
       "options": [
         "\\dfrac{6}{8}",
         "\\dfrac{2}{5}",
@@ -602,7 +602,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is bigger: three quarters of 20 or two thirds of 24?",
-      "latex": "\\text{Which is bigger: }\\frac{3}{4}\\text{ of }20\\\\ \\text{or }\\frac{2}{3}\\text{ of }24\\text{?}",
+      "latex": "\\text{Which is bigger: } \\frac{3}{4}\\text{ of } 20\\text{ or } \\frac{2}{3}\\text{ of } 24\\text{?}",
       "options": [
         "\\dfrac{3}{4}\\text{ of }20\\text{, by }1",
         "\\dfrac{2}{3}\\text{ of }24\\text{, by }1",
@@ -620,7 +620,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 6 times three quarters. Type your answer as a decimal.",
-      "latex": "\\text{Work out }6\\times\\frac{3}{4}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "latex": "\\text{Work out } 6\\times\\frac{3}{4}\\text{. Type your answer as a decimal.}",
       "acceptedAnswers": [
         "4.5"
       ],
@@ -636,7 +636,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank holds 120 L when full. It is five eighths full. How many litres are in it?",
-      "latex": "\\text{A tank holds }120\\text{ L when full.}\\\\ \\text{It is }\\frac{5}{8}\\text{ full. How many litres}\\\\ \\text{are in it?}",
+      "latex": "\\text{A tank holds } 120\\text{ L when full. It is } \\frac{5}{8}\\text{ full.}\\\\ \\text{How many litres are in it?}",
       "options": [
         "15\\text{ L}",
         "45\\text{ L}",
@@ -654,7 +654,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 32 students, three quarters play a sport. Of those, one third play footy. How many play footy?",
-      "latex": "\\text{Of }32\\text{ students, }\\frac{3}{4}\\text{ play a sport.}\\\\ \\text{Of those, }\\frac{1}{3}\\text{ play footy.}\\\\ \\text{How many play footy?}",
+      "latex": "\\text{Of } 32\\text{ students, } \\frac{3}{4}\\text{ play a sport.}\\\\ \\text{Of those, } \\frac{1}{3}\\text{ play footy. How many play footy?}",
       "options": [
         "24",
         "8",
@@ -672,7 +672,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A recipe uses three quarters of a cup of sugar per batch. How many cups for 10 batches? Type a decimal.",
-      "latex": "\\text{A recipe uses }\\frac{3}{4}\\text{ cup of sugar}\\\\ \\text{per batch. How many cups for}\\\\ 10\\text{ batches? Type a decimal.}",
+      "latex": "\\text{A recipe uses } \\frac{3}{4}\\text{ cup of sugar per batch.}\\\\ \\text{How many cups for } 10\\text{ batches? Type a decimal.}",
       "acceptedAnswers": [
         "7.5",
         "7.5cups"
@@ -707,7 +707,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Mia has 60 dollars. She spends one quarter of it on a ticket, then one third of what is left on food. How much is left?",
-      "latex": "\\text{Mia has }\\$60\\text{. She spends }\\frac{1}{4}\\text{ of it}\\\\ \\text{on a ticket, then }\\frac{1}{3}\\text{ of what is}\\\\ \\text{left on food. How much is left?}",
+      "latex": "\\text{Mia has } \\$60\\text{.}\\\\ \\text{She spends } \\frac{1}{4}\\text{ of it on a ticket, then } \\frac{1}{3}\\text{ of what}\\\\ \\text{is left on food. How much is left?}",
       "options": [
         "\\$30",
         "\\$25",
@@ -725,7 +725,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A board is 3 m long. Five sixths of it is cut off. How many cm are cut off? Type the number only.",
-      "latex": "\\text{A board is }3\\text{ m long. }\\frac{5}{6}\\text{ of it is}\\\\ \\text{cut off. How many cm are cut off?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A board is } 3\\text{ m long. } \\frac{5}{6}\\text{ of it is cut off.}\\\\ \\text{How many cm are cut off? Type the number only.}",
       "acceptedAnswers": [
         "250",
         "250cm"
@@ -742,7 +742,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Without working it out, which is greater than 20?",
-      "latex": "\\text{Without working it out, which}\\\\ \\text{is greater than }20\\text{?}",
+      "latex": "\\text{Without working it out, which is greater than } 20\\text{?}",
       "options": [
         "20\\times\\dfrac{3}{4}",
         "20\\times\\dfrac{7}{8}",
@@ -760,7 +760,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bus has 45 seats. Two thirds are taken. At the next stop, one fifth of those people get off. How many seats are taken now?",
-      "latex": "\\text{A bus has }45\\text{ seats. }\\frac{2}{3}\\text{ are taken.}\\\\ \\text{At the next stop, }\\frac{1}{5}\\text{ of those}\\\\ \\text{people get off. How many seats}\\\\ \\text{are taken now?}",
+      "latex": "\\text{A bus has } 45\\text{ seats. } \\frac{2}{3}\\text{ are taken.}\\\\ \\text{At the next stop, } \\frac{1}{5}\\text{ of those people get off.}\\\\ \\text{How many seats are taken now?}",
       "options": [
         "30",
         "6",
@@ -794,7 +794,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three eighths of a number is 24. What is the number?",
-      "latex": "\\frac{3}{8}\\text{ of a number is }24\\text{.}\\\\ \\text{What is the number?}",
+      "latex": "\\frac{3}{8}\\text{ of a number is } 24\\text{. What is the number?}",
       "options": [
         "64",
         "9",
@@ -812,7 +812,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai walks three quarters of a km to school each day. How far is that in 5 days? Give a mixed number.",
-      "latex": "\\text{Kai walks }\\frac{3}{4}\\text{ km to school each}\\\\ \\text{day. How far is that in }5\\text{ days?}\\\\ \\text{Give a mixed number.}",
+      "latex": "\\text{Kai walks } \\frac{3}{4}\\text{ km to school each day.}\\\\ \\text{How far is that in } 5\\text{ days? Give a mixed number.}",
       "options": [
         "\\dfrac{3}{20}\\text{ km}",
         "\\dfrac{15}{20}\\text{ km}",
@@ -830,7 +830,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A canteen makes 120 sandwiches. Two fifths are ham, and three quarters of the ham ones are sold. How many ham sandwiches are sold?",
-      "latex": "\\text{A canteen makes }120\\text{ sandwiches.}\\\\ \\frac{2}{5}\\text{ are ham, and }\\frac{3}{4}\\text{ of the ham}\\\\ \\text{ones are sold. How many ham}\\\\ \\text{sandwiches are sold?}",
+      "latex": "\\text{A canteen makes } 120\\text{ sandwiches. } \\frac{2}{5}\\text{ are}\\\\ \\text{ham, and } \\frac{3}{4}\\text{ of the ham ones are sold.}\\\\ \\text{How many ham sandwiches are sold?}",
       "acceptedAnswers": [
         "36"
       ],
@@ -846,7 +846,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One half of a choir are in Year 7, and two fifths of those play an instrument. What fraction of the choir are Year 7s who play an instrument?",
-      "latex": "\\frac{1}{2}\\text{ of a choir are in Year 7, and}\\\\ \\frac{2}{5}\\text{ of those play an instrument.}\\\\ \\text{What fraction of the choir are}\\\\ \\text{Year 7s who play an instrument?}",
+      "latex": "\\frac{1}{2}\\text{ of a choir are in Year 7, and}\\\\ \\frac{2}{5}\\text{ of those play an instrument.}\\\\ \\text{What fraction of the choir are Year 7s who play}\\\\ \\text{an instrument?}",
       "options": [
         "\\dfrac{9}{10}",
         "\\dfrac{1}{5}",
@@ -864,7 +864,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A fraction times 12 equals 9. What is the fraction?",
-      "latex": "\\text{A fraction times }12\\text{ equals }9\\text{.}\\\\ \\text{What is the fraction?}",
+      "latex": "\\text{A fraction times } 12\\text{ equals } 9\\text{.}\\\\ \\text{What is the fraction?}",
       "options": [
         "\\dfrac{3}{4}",
         "\\dfrac{4}{3}",
@@ -882,7 +882,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Find three quarters of two thirds of 60. Type a whole number.",
-      "latex": "\\text{Find }\\frac{3}{4}\\text{ of }\\frac{2}{3}\\text{ of }60\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Find } \\frac{3}{4}\\text{ of } \\frac{2}{3}\\text{ of } 60\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -898,7 +898,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 600 g bag of trail mix is one third nuts. One quarter of the nuts are almonds. How many grams are almonds?",
-      "latex": "\\text{A }600\\text{ g bag of trail mix is }\\frac{1}{3}\\\\ \\text{nuts. }\\frac{1}{4}\\text{ of the nuts are almonds.}\\\\ \\text{How many grams are almonds?}",
+      "latex": "\\text{A } 600\\text{ g bag of trail mix is } \\frac{1}{3}\\text{ nuts. } \\frac{1}{4}\\text{ of the}\\\\ \\text{nuts are almonds. How many grams are almonds?}",
       "options": [
         "200\\text{ g}",
         "150\\text{ g}",
@@ -916,7 +916,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Lena says five sixths times three quarters is bigger than five sixths. Is she right?",
-      "latex": "\\text{Lena says }\\frac{5}{6}\\times\\frac{3}{4}\\text{ is bigger}\\\\ \\text{than }\\frac{5}{6}\\text{. Is she right?}",
+      "latex": "\\text{Lena says } \\frac{5}{6}\\times\\frac{3}{4}\\text{ is bigger than } \\frac{5}{6}\\text{. Is she right?}",
       "options": [
         "\\text{Yes, × makes it bigger}",
         "\\text{No, it is smaller}",
@@ -934,7 +934,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Tom has 45 footy cards. He gives two ninths of them to a friend. How many does he keep? Type a whole number.",
-      "latex": "\\text{Tom has }45\\text{ footy cards. He gives}\\\\ \\frac{2}{9}\\text{ of them to a friend. How many}\\\\ \\text{does he keep? Type a whole number.}",
+      "latex": "\\text{Tom has } 45\\text{ footy cards.}\\\\ \\text{He gives } \\frac{2}{9}\\text{ of them to a friend.}\\\\ \\text{How many does he keep? Type a whole number.}",
       "acceptedAnswers": [
         "35"
       ],
@@ -950,7 +950,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tray has 24 muffins. Five eighths are blueberry, and two thirds of those have icing. How many blueberry muffins have no icing?",
-      "latex": "\\text{A tray has }24\\text{ muffins. }\\frac{5}{8}\\text{ are}\\\\ \\text{blueberry, and }\\frac{2}{3}\\text{ of those have}\\\\ \\text{icing. How many blueberry}\\\\ \\text{muffins have no icing?}",
+      "latex": "\\text{A tray has } 24\\text{ muffins. } \\frac{5}{8}\\text{ are}\\\\ \\text{blueberry, and } \\frac{2}{3}\\text{ of those have icing.}\\\\ \\text{How many blueberry muffins have no icing?}",
       "options": [
         "10",
         "15",
@@ -968,7 +968,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out one half divided by 3.",
-      "latex": "\\text{Work out }\\frac{1}{2}\\div 3\\text{.}",
+      "latex": "\\text{Work out } \\frac{1}{2}\\div 3\\text{.}",
       "options": [
         "\\dfrac{3}{2}",
         "\\dfrac{1}{6}",
@@ -986,7 +986,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many quarters are in 3? Type a whole number.",
-      "latex": "\\text{How many quarters are in }3\\text{?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{How many quarters are in } 3\\text{? Type a whole number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -1002,7 +1002,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out two thirds divided by one sixth.",
-      "latex": "\\text{Work out }\\frac{2}{3}\\div\\frac{1}{6}\\text{.}",
+      "latex": "\\text{Work out } \\frac{2}{3}\\div\\frac{1}{6}\\text{.}",
       "options": [
         "\\dfrac{1}{9}",
         "\\dfrac{1}{4}",
@@ -1020,7 +1020,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and a half times 4.",
-      "latex": "\\text{Work out }1\\frac{1}{2}\\times 4\\text{.}",
+      "latex": "\\text{Work out } 1\\frac{1}{2}\\times 4\\text{.}",
       "options": [
         "6",
         "4\\dfrac{1}{2}",
@@ -1038,7 +1038,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 6 divided by two thirds. Type a whole number.",
-      "latex": "\\text{Work out }6\\div\\frac{2}{3}\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } 6\\div\\frac{2}{3}\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1054,7 +1054,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Before multiplying, 2 and three quarters is written as an improper fraction. Which one?",
-      "latex": "\\text{Before multiplying, }2\\frac{3}{4}\\text{ is}\\\\ \\text{written as an improper fraction.}\\\\ \\text{Which one?}",
+      "latex": "\\text{Before multiplying, } 2\\frac{3}{4}\\text{ is written as an improper}\\\\ \\text{fraction. Which one?}",
       "options": [
         "\\dfrac{5}{4}",
         "\\dfrac{10}{4}",
@@ -1072,7 +1072,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out three fifths divided by 2.",
-      "latex": "\\text{Work out }\\frac{3}{5}\\div 2\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{5}\\div 2\\text{.}",
       "options": [
         "\\dfrac{6}{5}",
         "\\dfrac{3}{7}",
@@ -1090,7 +1090,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many thirds are in 5? Type a whole number.",
-      "latex": "\\text{How many }\\frac{1}{3}\\text{s are in }5\\text{?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{How many } \\frac{1}{3}\\text{ s are in } 5\\text{? Type a whole number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1106,7 +1106,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out three quarters divided by three eighths.",
-      "latex": "\\text{Work out }\\frac{3}{4}\\div\\frac{3}{8}\\text{.}",
+      "latex": "\\text{Work out } \\frac{3}{4}\\div\\frac{3}{8}\\text{.}",
       "options": [
         "2",
         "\\dfrac{9}{32}",
@@ -1124,7 +1124,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the same as four fifths divided by two thirds?",
-      "latex": "\\text{Which is the same as }\\frac{4}{5}\\div\\frac{2}{3}\\text{?}",
+      "latex": "\\text{Which is the same as } \\frac{4}{5}\\div\\frac{2}{3}\\text{?}",
       "options": [
         "\\dfrac{5}{4}\\times\\dfrac{2}{3}",
         "\\dfrac{4}{5}\\times\\dfrac{2}{3}",
@@ -1142,7 +1142,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 2 and a half times 6. Type a whole number.",
-      "latex": "\\text{Work out }2\\frac{1}{2}\\times 6\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } 2\\frac{1}{2}\\times 6\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1158,7 +1158,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out five sixths divided by 5.",
-      "latex": "\\text{Work out }\\frac{5}{6}\\div 5\\text{.}",
+      "latex": "\\text{Work out } \\frac{5}{6}\\div 5\\text{.}",
       "options": [
         "\\dfrac{25}{6}",
         "\\dfrac{1}{6}",
@@ -1176,7 +1176,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and one third times one half.",
-      "latex": "\\text{Work out }1\\frac{1}{3}\\times\\frac{1}{2}\\text{.}",
+      "latex": "\\text{Work out } 1\\frac{1}{3}\\times\\frac{1}{2}\\text{.}",
       "options": [
         "\\dfrac{2}{3}",
         "1\\dfrac{1}{6}",
@@ -1194,7 +1194,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out three quarters divided by one eighth. Type a whole number.",
-      "latex": "\\text{Work out }\\frac{3}{4}\\div\\frac{1}{8}\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } \\frac{3}{4}\\div\\frac{1}{8}\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1210,7 +1210,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2 divided by four fifths.",
-      "latex": "\\text{Work out }2\\div\\frac{4}{5}\\text{.}",
+      "latex": "\\text{Work out } 2\\div\\frac{4}{5}\\text{.}",
       "options": [
         "1\\dfrac{3}{5}",
         "\\dfrac{2}{5}",
@@ -1228,7 +1228,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 2 m rope is cut into pieces two fifths of a metre long. How many pieces?",
-      "latex": "\\text{A }2\\text{ m rope is cut into pieces}\\\\ \\frac{2}{5}\\text{ m long. How many pieces?}",
+      "latex": "\\text{A } 2\\text{ m rope is cut into pieces } \\frac{2}{5}\\text{ m long.}\\\\ \\text{How many pieces?}",
       "options": [
         "\\dfrac{4}{5}",
         "5",
@@ -1246,7 +1246,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out 1 and a quarter times 8. Type a whole number.",
-      "latex": "\\text{Work out }1\\frac{1}{4}\\times 8\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } 1\\frac{1}{4}\\times 8\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1262,7 +1262,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3 and one third divided by 5.",
-      "latex": "\\text{Work out }3\\frac{1}{3}\\div 5\\text{.}",
+      "latex": "\\text{Work out } 3\\frac{1}{3}\\div 5\\text{.}",
       "options": [
         "3\\dfrac{1}{15}",
         "16\\dfrac{2}{3}",
@@ -1280,7 +1280,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 1 and a half times 2 and two thirds.",
-      "latex": "\\text{Work out }1\\frac{1}{2}\\times 2\\frac{2}{3}\\text{.}",
+      "latex": "\\text{Work out } 1\\frac{1}{2}\\times 2\\frac{2}{3}\\text{.}",
       "options": [
         "2\\dfrac{1}{3}",
         "4",
@@ -1298,7 +1298,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 5 L jug fills cups that hold one quarter of a litre each. How many cups can be filled? Type a whole number.",
-      "latex": "\\text{A }5\\text{ L jug fills cups that hold}\\\\ \\frac{1}{4}\\text{ L each. How many cups can}\\\\ \\text{be filled? Type a whole number.}",
+      "latex": "\\text{A } 5\\text{ L jug fills cups that hold } \\frac{1}{4}\\text{ L each.}\\\\ \\text{How many cups can be filled? Type a whole number.}",
       "acceptedAnswers": [
         "20",
         "20cups"
@@ -1315,7 +1315,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2 and a quarter divided by three quarters.",
-      "latex": "\\text{Work out }2\\frac{1}{4}\\div\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } 2\\frac{1}{4}\\div\\frac{3}{4}\\text{.}",
       "options": [
         "1\\dfrac{11}{16}",
         "\\dfrac{1}{3}",
@@ -1333,7 +1333,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (one half plus one quarter) times 8.",
-      "latex": "\\text{Work out }\\left(\\frac{1}{2}+\\frac{1}{4}\\right)\\times 8\\text{.}",
+      "latex": "\\text{Work out } \\left(\\frac{1}{2}+\\frac{1}{4}\\right)\\times 8\\text{.}",
       "options": [
         "6",
         "2\\dfrac{1}{2}",
@@ -1351,7 +1351,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 15 kg sack of rice is packed into bags of 1 and a half kg. How many bags? Type a whole number.",
-      "latex": "\\text{A }15\\text{ kg sack of rice is packed}\\\\ \\text{into bags of }1\\frac{1}{2}\\text{ kg. How many}\\\\ \\text{bags? Type a whole number.}",
+      "latex": "\\text{A } 15\\text{ kg sack of rice is packed into bags of}\\\\ 1\\frac{1}{2}\\text{ kg. How many bags? Type a whole number.}",
       "acceptedAnswers": [
         "10",
         "10bags"
@@ -1368,7 +1368,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A recipe needs 2 and a quarter cups of flour. How much flour for two thirds of the recipe?",
-      "latex": "\\text{A recipe needs }2\\frac{1}{4}\\text{ cups of flour.}\\\\ \\text{How much flour for }\\frac{2}{3}\\text{ of the}\\\\ \\text{recipe?}",
+      "latex": "\\text{A recipe needs } 2\\frac{1}{4}\\text{ cups of flour.}\\\\ \\text{How much flour for } \\frac{2}{3}\\text{ of the recipe?}",
       "options": [
         "2\\dfrac{1}{6}\\text{ cups}",
         "3\\dfrac{3}{8}\\text{ cups}",
@@ -1386,7 +1386,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Without working it out, which is greater than 6?",
-      "latex": "\\text{Without working it out, which}\\\\ \\text{is greater than }6\\text{?}",
+      "latex": "\\text{Without working it out, which is greater than } 6\\text{?}",
       "options": [
         "6\\times\\dfrac{2}{3}",
         "6\\div\\dfrac{5}{4}",
@@ -1404,7 +1404,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many quarters are in 3 and three quarters? Type a whole number.",
-      "latex": "\\text{How many quarters are in }3\\frac{3}{4}\\text{?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{How many quarters are in } 3\\frac{3}{4}\\text{?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1420,7 +1420,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out five sixths divided by five twelfths times three quarters.",
-      "latex": "\\text{Work out }\\frac{5}{6}\\div\\frac{5}{12}\\times\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } \\frac{5}{6}\\div\\frac{5}{12}\\times\\frac{3}{4}\\text{.}",
       "options": [
         "1\\dfrac{1}{2}",
         "2\\dfrac{2}{3}",
@@ -1438,7 +1438,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ribbon 4 and a half metres long is cut into 6 equal pieces. How long is each piece?",
-      "latex": "\\text{A ribbon }4\\frac{1}{2}\\text{ m long is cut into}\\\\ 6\\text{ equal pieces. How long is}\\\\ \\text{each piece?}",
+      "latex": "\\text{A ribbon } 4\\frac{1}{2}\\text{ m long is cut into } 6\\text{ equal pieces.}\\\\ \\text{How long is each piece?}",
       "options": [
         "27\\text{ m}",
         "1\\dfrac{1}{3}\\text{ m}",
@@ -1456,7 +1456,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Two thirds of a number is 18. What is the number? Type a whole number.",
-      "latex": "\\frac{2}{3}\\text{ of a number is }18\\text{.}\\\\ \\text{What is the number?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\frac{2}{3}\\text{ of a number is } 18\\text{. What is the number?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "27"
       ],
@@ -1472,7 +1472,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 2 and two fifths times 1 and a quarter.",
-      "latex": "\\text{Work out }2\\frac{2}{5}\\times 1\\frac{1}{4}\\text{.}",
+      "latex": "\\text{Work out } 2\\frac{2}{5}\\times 1\\frac{1}{4}\\text{.}",
       "options": [
         "2\\dfrac{1}{10}",
         "3",
@@ -1490,7 +1490,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation finds how many two thirds of a cup serves are in 4 cups?",
-      "latex": "\\text{Which calculation finds how many}\\\\ \\frac{2}{3}\\text{ cup serves are in }4\\text{ cups?}",
+      "latex": "\\text{Which calculation finds how many } \\frac{2}{3}\\text{ cup serves}\\\\ \\text{are in } 4\\text{ cups?}",
       "options": [
         "4\\div\\dfrac{2}{3}",
         "\\dfrac{2}{3}\\div 4",
@@ -1508,7 +1508,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (one quarter plus one third) times 24. Type a whole number.",
-      "latex": "\\text{Work out }\\left(\\frac{1}{4}+\\frac{1}{3}\\right)\\times 24\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{Work out } \\left(\\frac{1}{4}+\\frac{1}{3}\\right)\\times 24\\text{. Type a whole number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1524,7 +1524,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A drive from Perth to Busselton takes 2 and a half hours. Ali drives three fifths of the time. How long is that?",
-      "latex": "\\text{A drive from Perth to Busselton}\\\\ \\text{takes }2\\frac{1}{2}\\text{ hours. Ali drives }\\frac{3}{5}\\\\ \\text{of the time. How long is that?}",
+      "latex": "\\text{A drive from Perth to Busselton takes } 2\\frac{1}{2}\\text{ hours.}\\\\ \\text{Ali drives } \\frac{3}{5}\\text{ of the time. How long is that?}",
       "options": [
         "60\\text{ min}",
         "150\\text{ min}",
@@ -1542,7 +1542,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out 3 and a half divided by 1 and three quarters.",
-      "latex": "\\text{Work out }3\\frac{1}{2}\\div 1\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } 3\\frac{1}{2}\\div 1\\frac{3}{4}\\text{.}",
       "options": [
         "\\dfrac{1}{2}",
         "2",
@@ -1560,7 +1560,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 9 m plank is cut into shelves three quarters of a metre long. How many shelves? Type a whole number.",
-      "latex": "\\text{A }9\\text{ m plank is cut into shelves}\\\\ \\frac{3}{4}\\text{ m long. How many shelves?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{A } 9\\text{ m plank is cut into shelves } \\frac{3}{4}\\text{ m long.}\\\\ \\text{How many shelves? Type a whole number.}",
       "acceptedAnswers": [
         "12",
         "12shelves"
@@ -1577,7 +1577,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank holds 36 L when it is three quarters full. How much does it hold when full?",
-      "latex": "\\text{A tank holds }36\\text{ L when it is }\\frac{3}{4}\\\\ \\text{full. How much does it hold}\\\\ \\text{when full?}",
+      "latex": "\\text{A tank holds } 36\\text{ L when it is } \\frac{3}{4}\\text{ full.}\\\\ \\text{How much does it hold when full?}",
       "options": [
         "27\\text{ L}",
         "12\\text{ L}",
@@ -1595,7 +1595,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (three quarters plus 1 and a half) divided by three eighths.",
-      "latex": "\\text{Work out }\\left(\\frac{3}{4}+1\\frac{1}{2}\\right)\\div\\frac{3}{8}\\text{.}",
+      "latex": "\\text{Work out } \\left(\\frac{3}{4}+1\\frac{1}{2}\\right)\\div\\frac{3}{8}\\text{.}",
       "options": [
         "4\\dfrac{3}{4}",
         "6",
@@ -1613,7 +1613,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Each sausage at a sizzle weighs one eighth of a kg. How many sausages are in 2 and a half kg? Type a whole number.",
-      "latex": "\\text{Each sausage at a sizzle weighs}\\\\ \\frac{1}{8}\\text{ kg. How many sausages are in}\\\\ 2\\frac{1}{2}\\text{ kg? Type a whole number.}",
+      "latex": "\\text{Each sausage at a sizzle weighs } \\frac{1}{8}\\text{ kg.}\\\\ \\text{How many sausages are in } 2\\frac{1}{2}\\text{ kg?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -1647,7 +1647,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two thirds of a tank is 48 L. Then one quarter of the full tank is used. How many litres are used?",
-      "latex": "\\frac{2}{3}\\text{ of a tank is }48\\text{ L. Then }\\frac{1}{4}\\\\ \\text{of the full tank is used. How}\\\\ \\text{many litres are used?}",
+      "latex": "\\frac{2}{3}\\text{ of a tank is } 48\\text{ L.}\\\\ \\text{Then } \\frac{1}{4}\\text{ of the full tank is used.}\\\\ \\text{How many litres are used?}",
       "options": [
         "18\\text{ L}",
         "12\\text{ L}",
@@ -1665,7 +1665,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A running track is 400 m. How many metres is 3 and three quarters laps? Type the number only.",
-      "latex": "\\text{A running track is }400\\text{ m. How}\\\\ \\text{many metres is }3\\frac{3}{4}\\text{ laps?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A running track is } 400\\text{ m.}\\\\ \\text{How many metres is } 3\\frac{3}{4}\\text{ laps? Type the number only.}",
       "acceptedAnswers": [
         "1500",
         "1500m"
@@ -1682,7 +1682,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rhys says 6 divided by one half equals 3. What went wrong?",
-      "latex": "\\text{Rhys says }6\\div\\frac{1}{2}=3\\text{.}\\\\ \\text{What went wrong?}",
+      "latex": "\\text{Rhys says } 6\\div\\frac{1}{2}=3\\text{. What went wrong?}",
       "options": [
         "\\text{Nothing; }6\\div\\dfrac{1}{2}=3",
         "\\text{It should be }\\dfrac{1}{12}",
@@ -1700,7 +1700,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rice for 6 people uses 2 and a quarter cups. How many cups for 4 people?",
-      "latex": "\\text{Rice for }6\\text{ people uses }2\\frac{1}{4}\\text{ cups.}\\\\ \\text{How many cups for }4\\text{ people?}",
+      "latex": "\\text{Rice for } 6\\text{ people uses } 2\\frac{1}{4}\\text{ cups.}\\\\ \\text{How many cups for } 4\\text{ people?}",
       "options": [
         "3\\dfrac{3}{8}\\text{ cups}",
         "\\dfrac{3}{8}\\text{ cups}",
@@ -1734,7 +1734,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A Fremantle market stall has 60 mangoes. It sells two fifths in the morning and three quarters of the rest in the afternoon. How many are left?",
-      "latex": "\\text{A Fremantle market stall has }60\\\\ \\text{mangoes. It sells }\\frac{2}{5}\\text{ in the morning}\\\\ \\text{and }\\frac{3}{4}\\text{ of the rest in the afternoon.}\\\\ \\text{How many are left?}",
+      "latex": "\\text{A Fremantle market stall has } 60\\text{ mangoes.}\\\\ \\text{It sells } \\frac{2}{5}\\text{ in the morning and } \\frac{3}{4}\\text{ of the rest in}\\\\ \\text{the afternoon. How many are left?}",
       "options": [
         "9",
         "27",
@@ -1770,7 +1770,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 4 and a half kg bag of dog food lasts how many days if the dog eats three eighths of a kg a day? Type a whole number.",
-      "latex": "\\text{A }4\\frac{1}{2}\\text{ kg bag of dog food lasts}\\\\ \\text{how many days if the dog eats}\\\\ \\frac{3}{8}\\text{ kg a day? Type a whole number.}",
+      "latex": "\\text{A } 4\\frac{1}{2}\\text{ kg bag of dog food lasts how many days if}\\\\ \\text{the dog eats } \\frac{3}{8}\\text{ kg a day? Type a whole number.}",
       "acceptedAnswers": [
         "12",
         "12days"
@@ -1787,7 +1787,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has area 3 and three quarters square metres and width 1 and a half metres. How long is it?",
-      "latex": "\\text{A rectangle has area }3\\frac{3}{4}\\text{ m}^2\\text{ and}\\\\ \\text{width }1\\frac{1}{2}\\text{ m. How long is it?}",
+      "latex": "\\text{A rectangle has area } 3\\frac{3}{4}\\text{ m } ^2\\text{ and width } 1\\frac{1}{2}\\text{ m.}\\\\ \\text{How long is it?}",
       "options": [
         "5\\dfrac{5}{8}\\text{ m}",
         "2\\dfrac{1}{2}\\text{ m}",
@@ -1805,7 +1805,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One third of a year group go to camp, and three quarters of the campers go kayaking. If 18 students kayak, how many are in the year group?",
-      "latex": "\\frac{1}{3}\\text{ of a year group go to camp, and}\\\\ \\frac{3}{4}\\text{ of the campers go kayaking. If}\\\\ 18\\text{ students kayak, how many are}\\\\ \\text{in the year group?}",
+      "latex": "\\frac{1}{3}\\text{ of a year group go to camp,}\\\\ \\text{and } \\frac{3}{4}\\text{ of the campers go kayaking.}\\\\ \\text{If } 18\\text{ students kayak, how many are in}\\\\ \\text{the year group?}",
       "options": [
         "72",
         "24",
@@ -1823,7 +1823,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Work out (1 and a half plus three quarters) times two fifths. Type your answer as a decimal.",
-      "latex": "\\text{Work out }\\left(1\\frac{1}{2}+\\frac{3}{4}\\right)\\times\\frac{2}{5}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
+      "latex": "\\text{Work out } \\left(1\\frac{1}{2}+\\frac{3}{4}\\right)\\times\\frac{2}{5}\\text{.}\\\\ \\text{Type your answer as a decimal.}",
       "acceptedAnswers": [
         "0.9"
       ],
@@ -1839,7 +1839,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A painter has 5 and one third litres of paint and uses two thirds of a litre on each wall. How many walls can be painted?",
-      "latex": "\\text{A painter has }5\\frac{1}{3}\\text{ L of paint and}\\\\ \\text{uses }\\frac{2}{3}\\text{ L on each wall. How many}\\\\ \\text{walls can be painted?}",
+      "latex": "\\text{A painter has } 5\\frac{1}{3}\\text{ L of paint and uses } \\frac{2}{3}\\text{ L on each}\\\\ \\text{wall. How many walls can be painted?}",
       "options": [
         "3\\dfrac{5}{9}",
         "\\dfrac{1}{8}",
@@ -1857,7 +1857,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Work out (one half plus one third) divided by five sixths times three quarters.",
-      "latex": "\\text{Work out }\\left(\\frac{1}{2}+\\frac{1}{3}\\right)\\div\\frac{5}{6}\\times\\frac{3}{4}\\text{.}",
+      "latex": "\\text{Work out } \\left(\\frac{1}{2}+\\frac{1}{3}\\right)\\div\\frac{5}{6}\\times\\frac{3}{4}\\text{.}",
       "options": [
         "\\dfrac{4}{3}",
         "\\dfrac{3}{4}",
@@ -1875,7 +1875,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A canteen has 7 and a half litres of juice. Each cup holds three tenths of a litre. How many cups can be filled? Type a whole number.",
-      "latex": "\\text{A canteen has }7\\frac{1}{2}\\text{ L of juice. Each}\\\\ \\text{cup holds }\\frac{3}{10}\\text{ L. How many cups}\\\\ \\text{can be filled? Type a whole number.}",
+      "latex": "\\text{A canteen has } 7\\frac{1}{2}\\text{ L of juice.}\\\\ \\text{Each cup holds } \\frac{3}{10}\\text{ L. How many cups can be filled?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "25",
         "25cups"
@@ -1892,7 +1892,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Three fifths of Year 7s chose surfing, and five sixths of the surfers had surfed before. 12 surfers had not. How many Year 7s are there?",
-      "latex": "\\frac{3}{5}\\text{ of Year 7s chose surfing, and}\\\\ \\frac{5}{6}\\text{ of the surfers had surfed before.}\\\\ 12\\text{ surfers had not. How many}\\\\ \\text{Year 7s are there?}",
+      "latex": "\\frac{3}{5}\\text{ of Year 7s chose surfing, and } \\frac{5}{6}\\text{ of the}\\\\ \\text{surfers had surfed before. } 12\\text{ surfers had not.}\\\\ \\text{How many Year 7s are there?}",
       "options": [
         "72",
         "20",

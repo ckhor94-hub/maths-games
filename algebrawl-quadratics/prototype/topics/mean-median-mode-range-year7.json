@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What should you do first to find the median of a list of numbers?",
-      "latex": "\\text{What should you do first to find}\\\\ \\text{the median of a list of numbers?}",
+      "latex": "\\text{What should you do first to find the median of a}\\\\ \\text{list of numbers?}",
       "options": [
         "\\text{Put them in order}",
         "\\text{Add them all up}",
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Top temperatures in Perth last week, in degrees Celsius: 18, 25, 21, 30, 23. Find the range.",
-      "latex": "\\text{Top temperatures in Perth last week}\\\\ \\text{(degrees Celsius): }18, 25, 21, 30, 23\\\\ \\text{Find the range.}",
+      "latex": "\\text{Top temperatures in Perth last week (degrees}\\\\ \\text{Celsius): } 18, 25, 21, 30, 23\\text{ Find the range.}",
       "options": [
         "30^\\circ\\text{C}",
         "12^\\circ\\text{C}",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "No value appears more than once in a data set. What is its mode?",
-      "latex": "\\text{No value appears more than once in}\\\\ \\text{a data set. What is its mode?}",
+      "latex": "\\text{No value appears more than once in a data set.}\\\\ \\text{What is its mode?}",
       "options": [
         "\\text{There is no mode}",
         "0",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which measure is the middle value when the data are in order?",
-      "latex": "\\text{Which measure is the middle value}\\\\ \\text{when the data are in order?}",
+      "latex": "\\text{Which measure is the middle value when the}\\\\ \\text{data are in order?}",
       "options": [
         "\\text{Mean}",
         "\\text{Median}",
@@ -427,7 +427,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Overnight temperatures in Canberra in degrees Celsius: −3, 5, 2, −1, 4. Find the range.",
-      "latex": "\\text{Overnight temperatures in Canberra,}\\\\ \\text{in degrees Celsius: }{-}3, 5, 2, -1, 4\\\\ \\text{Find the range.}",
+      "latex": "\\text{Overnight temperatures in Canberra, in degrees}\\\\ \\text{Celsius: } {-}3, 5, 2, -1, 4\\text{ Find the range.}",
       "options": [
         "2^\\circ\\text{C}",
         "5^\\circ\\text{C}",
@@ -568,7 +568,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Prices of 5 snacks: 2.50, 3, 4.50, 3 and 2 dollars. Find the mean price. Type the number of dollars only.",
-      "latex": "\\text{Prices of 5 snacks: }\\$2.50, \\$3, \\$4.50,\\\\ \\$3\\text{ and }\\$2\\text{. Find the mean price.}\\\\ \\text{Type the number of dollars only.}",
+      "latex": "\\text{Prices of 5 snacks: } \\$2.50, \\$3, \\$4.50,\\\\ \\$3\\text{ and } \\$2\\text{. Find the mean price.}\\\\ \\text{Type the number of dollars only.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -584,7 +584,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Favourite sports of 7 students: footy, netball, soccer, footy, cricket, netball, footy. What is the mode?",
-      "latex": "\\text{Favourite sports of 7 students: footy,}\\\\ \\text{netball, soccer, footy, cricket,}\\\\ \\text{netball, footy. What is the mode?}",
+      "latex": "\\text{Favourite sports of 7 students: footy, netball,}\\\\ \\text{soccer, footy, cricket, netball, footy.}\\\\ \\text{What is the mode?}",
       "options": [
         "\\text{Netball}",
         "\\text{Soccer}",
@@ -654,7 +654,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Wave heights at Cottesloe over 5 days, in metres: 0.5, 1.8, 1.0, 0.9, 1.8. Find the mean wave height.",
-      "latex": "\\text{Wave heights at Cottesloe over 5 days,}\\\\ \\text{in metres: }0.5, 1.8, 1.0, 0.9, 1.8\\\\ \\text{Find the mean wave height.}",
+      "latex": "\\text{Wave heights at Cottesloe over 5 days, in metres:}\\\\ 0.5, 1.8, 1.0, 0.9, 1.8\\text{ Find the mean wave height.}",
       "options": [
         "1\\text{ m}",
         "1.2\\text{ m}",
@@ -672,7 +672,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "For the data 2, 3, 5, 6, 14, how much bigger is the mean than the median? Type a whole number.",
-      "latex": "\\text{For the data }2, 3, 5, 6, 14\\text{, how much}\\\\ \\text{bigger is the mean than the median?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{For the data } 2, 3, 5, 6, 14\\text{, how much bigger is}\\\\ \\text{the mean than the median? Type a whole number.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -688,7 +688,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ari scored 12, 15, 9, 14 goals. Bo scored 11, 13, 13, 15. Who has the higher mean, and by how much?",
-      "latex": "\\text{Ari scored 12, 15, 9, 14 goals. Bo}\\\\ \\text{scored 11, 13, 13, 15. Who has the}\\\\ \\text{higher mean, and by how much?}",
+      "latex": "\\text{Ari scored 12, 15, 9, 14 goals.}\\\\ \\text{Bo scored 11, 13, 13, 15.}\\\\ \\text{Who has the higher mean, and by how much?}",
       "options": [
         "\\text{Ari, by 0.5}",
         "\\text{Bo, by 2}",
@@ -741,7 +741,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For 6, 8, 8, 10, 13, which measure has the largest value?",
-      "latex": "\\text{For }6, 8, 8, 10, 13\\text{, which measure}\\\\ \\text{has the largest value?}",
+      "latex": "\\text{For } 6, 8, 8, 10, 13\\text{, which measure has the}\\\\ \\text{largest value?}",
       "options": [
         "\\text{Median}",
         "\\text{Mode}",
@@ -831,7 +831,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Daily top temperatures in Albany, in degrees Celsius: 17, 20, 15, 22, 19, 18. Find the mean. Type a decimal.",
-      "latex": "\\text{Daily top temperatures in Albany, in}\\\\ \\text{degrees Celsius: }17, 20, 15, 22, 19, 18\\\\ \\text{Find the mean. Type a decimal.}",
+      "latex": "\\text{Daily top temperatures in Albany, in degrees}\\\\ \\text{Celsius: } 17, 20, 15, 22, 19, 18\\text{ Find the mean.}\\\\ \\text{Type a decimal.}",
       "acceptedAnswers": [
         "18.5"
       ],
@@ -865,7 +865,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai's mean score in 5 cricket innings is 20 runs. How many runs did Kai score altogether?",
-      "latex": "\\text{Kai's mean score in 5 cricket innings}\\\\ \\text{is 20 runs. How many runs did Kai}\\\\ \\text{score altogether?}",
+      "latex": "\\text{Kai's mean score in 5 cricket innings is 20 runs.}\\\\ \\text{How many runs did Kai score altogether?}",
       "options": [
         "100\\text{ runs}",
         "25\\text{ runs}",
@@ -899,7 +899,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Prices of 5 drinks: 4.50, 3.20, 6.10, 5 and 2.80 dollars. Find the range of the prices.",
-      "latex": "\\text{Prices of 5 drinks: }\\$4.50, \\$3.20,\\\\ \\$6.10, \\$5\\text{ and }\\$2.80\\text{.}\\\\ \\text{Find the range of the prices.}",
+      "latex": "\\text{Prices of 5 drinks: } \\$4.50, \\$3.20,\\\\ \\$6.10, \\$5\\text{ and }\\$2.80\\text{.}\\\\ \\text{Find the range of the prices.}",
       "options": [
         "\\$6.10",
         "\\$8.90",
@@ -917,7 +917,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement about 2, 4, 4, 6, 9 is false?",
-      "latex": "\\text{Which statement about}\\\\ 2, 4, 4, 6, 9\\text{ is FALSE?}",
+      "latex": "\\text{Which statement about } 2, 4, 4, 6, 9\\text{ is FALSE?}",
       "options": [
         "\\text{Median} = \\text{mode}",
         "\\text{The mean is 4}",
@@ -951,7 +951,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Six students spent 2, 8, 5, 8, 9 and 4 dollars at the sausage sizzle. Find the mean amount spent.",
-      "latex": "\\text{Six students spent }\\$2, \\$8, \\$5, \\$8,\\\\ \\$9\\text{ and }\\$4\\text{ at the sausage sizzle.}\\\\ \\text{Find the mean amount spent.}",
+      "latex": "\\text{Six students spent } \\$2, \\$8, \\$5, \\$8, \\$9\\text{ and } \\$4\\text{ at}\\\\ \\text{the sausage sizzle. Find the mean amount spent.}",
       "options": [
         "\\$6.50",
         "\\$8",
@@ -969,7 +969,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 4 numbers is 6. Three of them are 5, 7 and 4. Find the fourth number.",
-      "latex": "\\text{The mean of 4 numbers is 6. Three of}\\\\ \\text{them are 5, 7 and 4. Find the fourth.}",
+      "latex": "\\text{The mean of 4 numbers is 6.}\\\\ \\text{Three of them are 5, 7 and 4. Find the fourth.}",
       "options": [
         "6",
         "8",
@@ -1003,7 +1003,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A class records each student's favourite colour. Which measure suits these data best?",
-      "latex": "\\text{A class records each student's}\\\\ \\text{favourite colour. Which measure suits}\\\\ \\text{these data best?}",
+      "latex": "\\text{A class records each student's favourite colour.}\\\\ \\text{Which measure suits these data best?}",
       "options": [
         "\\text{Mean: uses every value}",
         "\\text{Median: the middle one}",
@@ -1021,7 +1021,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 4, 6 and 8 is 6. Another 6 is added to the list. What happens to the mean?",
-      "latex": "\\text{The mean of 4, 6 and 8 is 6. Another}\\\\ \\text{6 is added to the list. What happens}\\\\ \\text{to the mean?}",
+      "latex": "\\text{The mean of 4, 6 and 8 is 6.}\\\\ \\text{Another 6 is added to the list.}\\\\ \\text{What happens to the mean?}",
       "options": [
         "\\text{It stays the same}",
         "\\text{It goes up}",
@@ -1039,7 +1039,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 5 numbers is 10. Four of them are 8, 12, 7 and 11. Find the fifth number. Type a whole number.",
-      "latex": "\\text{The mean of 5 numbers is 10. Four of}\\\\ \\text{them are 8, 12, 7 and 11.}\\\\ \\text{Find the fifth number.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 5 numbers is 10.}\\\\ \\text{Four of them are 8, 12, 7 and 11.}\\\\ \\text{Find the fifth number. Type a whole number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -1091,7 +1091,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 6 numbers is 4.5. What is their total? Type a whole number.",
-      "latex": "\\text{The mean of 6 numbers is 4.5.}\\\\ \\text{What is their total?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 6 numbers is 4.5. What is their total?}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "27"
       ],
@@ -1125,7 +1125,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In 3, 5, 7, 9, 11 the 11 is changed to 21. What happens to the median?",
-      "latex": "\\text{In 3, 5, 7, 9, 11 the 11 is changed to}\\\\ \\text{21. What happens to the median?}",
+      "latex": "\\text{In 3, 5, 7, 9, 11 the 11 is changed to 21.}\\\\ \\text{What happens to the median?}",
       "options": [
         "\\text{It goes up by 10}",
         "\\text{It goes up by 2}",
@@ -1159,7 +1159,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 2, 4, 6, 8 is 5. Each number is increased by 3. Find the new mean.",
-      "latex": "\\text{The mean of 2, 4, 6, 8 is 5. Each number}\\\\ \\text{is increased by 3. Find the new mean.}",
+      "latex": "\\text{The mean of 2, 4, 6, 8 is 5.}\\\\ \\text{Each number is increased by 3. Find the new mean.}",
       "options": [
         "5",
         "8",
@@ -1195,7 +1195,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 4, 7 and a missing number is 6. What is the missing number? Type a whole number.",
-      "latex": "\\text{The mean of }4, 7\\text{ and }\\square\\text{ is 6.}\\\\ \\text{What number goes in the box?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of } 4, 7\\text{ and } \\square\\text{ is 6.}\\\\ \\text{What number goes in the box? Type a whole number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1229,7 +1229,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A data set has a range of 15. The smallest value is 8. Find the largest value.",
-      "latex": "\\text{A data set has a range of 15. The}\\\\ \\text{smallest value is 8. Find the largest.}",
+      "latex": "\\text{A data set has a range of 15.}\\\\ \\text{The smallest value is 8. Find the largest.}",
       "options": [
         "7",
         "23",
@@ -1263,7 +1263,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 6 numbers is 5. The number 12 is added. Find the new mean.",
-      "latex": "\\text{The mean of 6 numbers is 5. The number}\\\\ \\text{12 is added. Find the new mean.}",
+      "latex": "\\text{The mean of 6 numbers is 5.}\\\\ \\text{The number 12 is added. Find the new mean.}",
       "options": [
         "8.5",
         "7",
@@ -1281,7 +1281,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 6 test scores is 15. Five of them are 12, 18, 14, 16 and 13. Find the sixth score.",
-      "latex": "\\text{The mean of 6 test scores is 15. Five}\\\\ \\text{of them are 12, 18, 14, 16 and 13.}\\\\ \\text{Find the sixth score.}",
+      "latex": "\\text{The mean of 6 test scores is 15.}\\\\ \\text{Five of them are 12, 18, 14, 16 and 13.}\\\\ \\text{Find the sixth score.}",
       "options": [
         "15",
         "17",
@@ -1315,7 +1315,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A shoe shop wants to know which size to order the most of. Which measure should it use?",
-      "latex": "\\text{A shoe shop wants to know which size}\\\\ \\text{to order the most of. Which measure}\\\\ \\text{should it use?}",
+      "latex": "\\text{A shoe shop wants to know which size to order the}\\\\ \\text{most of. Which measure should it use?}",
       "options": [
         "\\text{Mean: average size}",
         "\\text{Median: middle size}",
@@ -1333,7 +1333,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In the data 12, 15, 15, 18, 20 the 20 should be 30. Which measures change when it is fixed?",
-      "latex": "\\text{In the data 12, 15, 15, 18, 20 the 20}\\\\ \\text{should be 30. Which measures change}\\\\ \\text{when it is fixed?}",
+      "latex": "\\text{In the data 12, 15, 15, 18, 20 the 20 should be}\\\\ \\text{30. Which measures change when it is fixed?}",
       "options": [
         "\\text{Mean and range}",
         "\\text{Mean only}",
@@ -1351,7 +1351,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 5 numbers is 7.2. Four of them are 6, 8, 5 and 9. Find the fifth number. Type a whole number.",
-      "latex": "\\text{The mean of 5 numbers is 7.2. Four of}\\\\ \\text{them are 6, 8, 5 and 9.}\\\\ \\text{Find the fifth number.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 5 numbers is 7.2.}\\\\ \\text{Four of them are 6, 8, 5 and 9.}\\\\ \\text{Find the fifth number. Type a whole number.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1385,7 +1385,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 2, 8, 9, 10, 11 is 8. The 2 is removed. By how much does the mean go up?",
-      "latex": "\\text{The mean of 2, 8, 9, 10, 11 is 8. The 2}\\\\ \\text{is removed. By how much does the}\\\\ \\text{mean go up?}",
+      "latex": "\\text{The mean of 2, 8, 9, 10, 11 is 8.}\\\\ \\text{The 2 is removed. By how much does the mean go up?}",
       "options": [
         "9.5",
         "2",
@@ -1419,7 +1419,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coach wants to know how consistent a bowler's scores are. Which measure helps most?",
-      "latex": "\\text{A coach wants to know how consistent}\\\\ \\text{a bowler's scores are. Which measure}\\\\ \\text{helps most?}",
+      "latex": "\\text{A coach wants to know how consistent a bowler's}\\\\ \\text{scores are. Which measure helps most?}",
       "options": [
         "\\text{Range: shows the spread}",
         "\\text{Mean: the typical score}",
@@ -1437,7 +1437,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The data 3, 5, 10 have a range of 7. Every value is doubled. Find the new range.",
-      "latex": "\\text{The data 3, 5, 10 have a range of 7.}\\\\ \\text{Every value is doubled. Find the}\\\\ \\text{new range.}",
+      "latex": "\\text{The data 3, 5, 10 have a range of 7.}\\\\ \\text{Every value is doubled. Find the new range.}",
       "options": [
         "7",
         "17",
@@ -1455,7 +1455,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 6 numbers is 8. Five of them are 5, 9, 10, 6 and 11. Find the sixth number. Type a whole number.",
-      "latex": "\\text{The mean of 6 numbers is 8. Five of}\\\\ \\text{them are 5, 9, 10, 6 and 11.}\\\\ \\text{Find the sixth number.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 6 numbers is 8.}\\\\ \\text{Five of them are 5, 9, 10, 6 and 11.}\\\\ \\text{Find the sixth number. Type a whole number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1489,7 +1489,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five friends put their money together and share it equally. Which measure gives each person's share?",
-      "latex": "\\text{Five friends put their money together}\\\\ \\text{and share it equally. Which measure}\\\\ \\text{gives each person's share?}",
+      "latex": "\\text{Five friends put their money together and share it}\\\\ \\text{equally. Which measure gives each person's share?}",
       "options": [
         "\\text{Mean}",
         "\\text{Median}",
@@ -1507,7 +1507,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The data 4, 7, 9, 12 have a median of 8. A 10 is added. Find the new median. Type a whole number.",
-      "latex": "\\text{The data 4, 7, 9, 12 have a median of 8.}\\\\ \\text{A 10 is added. Find the new median.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The data 4, 7, 9, 12 have a median of}\\\\ \\text{8. A 10 is added. Find the new median.}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1523,7 +1523,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 5 numbers is 12. A 20 is removed. Find the mean of the rest.",
-      "latex": "\\text{The mean of 5 numbers is 12. A 20 is}\\\\ \\text{removed. Find the mean of the rest.}",
+      "latex": "\\text{The mean of 5 numbers is 12. A 20 is removed.}\\\\ \\text{Find the mean of the rest.}",
       "options": [
         "8",
         "12",
@@ -1541,7 +1541,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which data set has a mean of 6 and a median of 5?",
-      "latex": "\\text{Which data set has a mean of 6 and}\\\\ \\text{a median of 5?}",
+      "latex": "\\text{Which data set has a mean of 6 and a median of 5?}",
       "options": [
         "4, 6, 8",
         "3, 5, 10",
@@ -1559,7 +1559,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The range of 4 numbers is 9. Three are 5, 8 and 11. The fourth is the smallest. Find it. Type a whole number.",
-      "latex": "\\text{The range of 4 numbers is 9. Three}\\\\ \\text{are 5, 8 and 11. The fourth is the}\\\\ \\text{smallest. Find it.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The range of 4 numbers is 9.}\\\\ \\text{Three are 5, 8 and 11. The fourth is the smallest.}\\\\ \\text{Find it. Type a whole number.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1575,7 +1575,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For 10, 12, 13, 15, 50, how much bigger is the mean than the median?",
-      "latex": "\\text{For 10, 12, 13, 15, 50, how much bigger}\\\\ \\text{is the mean than the median?}",
+      "latex": "\\text{For 10, 12, 13, 15, 50, how much bigger is the}\\\\ \\text{mean than the median?}",
       "options": [
         "37",
         "40",
@@ -1593,7 +1593,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 5 numbers is 6. A sixth number is added and the mean becomes 7. Find the sixth number.",
-      "latex": "\\text{The mean of 5 numbers is 6. A sixth}\\\\ \\text{number is added and the mean becomes}\\\\ \\text{7. Find the sixth number.}",
+      "latex": "\\text{The mean of 5 numbers is 6.}\\\\ \\text{A sixth number is added and the mean becomes 7.}\\\\ \\text{Find the sixth number.}",
       "options": [
         "7",
         "12",
@@ -1645,7 +1645,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One of 5 numbers is changed and the mean goes up by 2. By how much did that number go up?",
-      "latex": "\\text{One of 5 numbers is changed and the}\\\\ \\text{mean goes up by 2. By how much did}\\\\ \\text{that number go up?}",
+      "latex": "\\text{One of 5 numbers is changed and the mean goes up}\\\\ \\text{by 2. By how much did that number go up?}",
       "options": [
         "10",
         "2",
@@ -1663,7 +1663,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 4 numbers is 10. Two are 6 and 8. The other two are equal. Find one of them. Type a whole number.",
-      "latex": "\\text{The mean of 4 numbers is 10. Two are}\\\\ \\text{6 and 8. The other two are equal.}\\\\ \\text{Find one of them.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 4 numbers is 10. Two are 6 and 8.}\\\\ \\text{The other two are equal. Find one of them.}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1731,7 +1731,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five café staff earn 900 dollars a week. The owner earns 4000 dollars. Which measure makes the pay look highest?",
-      "latex": "\\text{Five café staff earn \\$900 a week. The}\\\\ \\text{owner earns \\$4000. Which measure makes}\\\\ \\text{the pay look highest?}",
+      "latex": "\\text{Five café staff earn \\$900 a}\\\\ \\text{week. The owner earns \\$4000.}\\\\ \\text{Which measure makes the pay look highest?}",
       "options": [
         "\\text{Mean: 4000 pulls it up}",
         "\\text{Median: the middle wage}",
@@ -1749,7 +1749,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which set has mode 4, median 5 and mean 6?",
-      "latex": "\\text{Which set has mode 4, median 5}\\\\ \\text{and mean 6?}",
+      "latex": "\\text{Which set has mode 4, median 5 and mean 6?}",
       "options": [
         "4, 4, 5, 6, 6",
         "4, 4, 6, 7, 9",
@@ -1767,7 +1767,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The mean of 6 numbers is 10. One is removed and the mean of the rest is 11. Which number was removed? Type a whole number.",
-      "latex": "\\text{The mean of 6 numbers is 10. One is}\\\\ \\text{removed and the mean of the rest is 11.}\\\\ \\text{Which number was removed?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The mean of 6 numbers is 10.}\\\\ \\text{One is removed and the mean of the rest is 11.}\\\\ \\text{Which number was removed? Type a whole number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1783,7 +1783,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Scores 1, 2 and 3 have frequencies 4, a missing number, and 2. The only mode is 2. Find the smallest number that can be the missing frequency.",
-      "latex": "\\begin{array}{c|ccc} \\text{Score} & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 4 & \\square & 2 \\end{array}\\\\ \\text{The only mode is 2. Find the smallest}\\\\ \\text{number that can go in the box.}",
+      "latex": "\\begin{array}{c|ccc} \\text{Score} & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 4 & \\square & 2 \\end{array}\\\\ \\text{The only mode is 2.}\\\\ \\text{Find the smallest number that can go in the box.}",
       "options": [
         "4",
         "5",
@@ -1801,7 +1801,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In the data 3, 6, 8, 10, 13 the 6 is changed to 12. Find the new median.",
-      "latex": "\\text{In the data 3, 6, 8, 10, 13 the 6 is}\\\\ \\text{changed to 12. Find the new median.}",
+      "latex": "\\text{In the data 3, 6, 8, 10, 13 the 6 is changed to}\\\\ \\text{12. Find the new median.}",
       "options": [
         "10",
         "8",
@@ -1819,7 +1819,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The data are 4, 6, 8 and x. x is the largest value, and the mean equals the median. Find x. Type a whole number.",
-      "latex": "\\text{The data are 4, 6, 8 and }x\\text{.}\\\\ x\\text{ is the largest value, and the mean}\\\\ \\text{equals the median. Find }x\\text{.}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{The data are 4, 6, 8 and } x\\text{. } x\\text{ is the largest}\\\\ \\text{value, and the mean equals the median. Find } x\\text{.}\\\\ \\text{Type a whole number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1835,7 +1835,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two archers have the same mean score. Archer A has a range of 4. Archer B has a range of 15. Who is more consistent?",
-      "latex": "\\text{Two archers have the same mean score.}\\\\ \\text{Archer A has a range of 4 and Archer B}\\\\ \\text{a range of 15. Who is more consistent?}",
+      "latex": "\\text{Two archers have the same mean score.}\\\\ \\text{Archer A has a range of 4 and Archer B a range of}\\\\ \\text{15. Who is more consistent?}",
       "options": [
         "\\text{B: bigger range}",
         "\\text{Same: equal means}",
@@ -1853,7 +1853,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The mean of 7 numbers is 12. The number 4 is added. Find the new mean.",
-      "latex": "\\text{The mean of 7 numbers is 12. The number}\\\\ \\text{4 is added. Find the new mean.}",
+      "latex": "\\text{The mean of 7 numbers is 12.}\\\\ \\text{The number 4 is added. Find the new mean.}",
       "options": [
         "8",
         "11",
@@ -1871,7 +1871,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "From 5, 8, 9, 12, 15 one number is removed. The mean of the other four is 10. Which number was removed? Type a whole number.",
-      "latex": "\\text{From 5, 8, 9, 12, 15 one number is}\\\\ \\text{removed. The mean of the other four is}\\\\ \\text{10. Which number was removed?}\\\\ \\text{Type a whole number.}",
+      "latex": "\\text{From 5, 8, 9, 12, 15 one number is}\\\\ \\text{removed. The mean of the other four is 10.}\\\\ \\text{Which number was removed? Type a whole number.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1887,7 +1887,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Each score in 3, 5, 5, 8, 11 goes up by 4. Which measure stays the same?",
-      "latex": "\\text{Each score in 3, 5, 5, 8, 11 goes}\\\\ \\text{up by 4. Which measure stays the same?}",
+      "latex": "\\text{Each score in 3, 5, 5, 8, 11 goes up by 4.}\\\\ \\text{Which measure stays the same?}",
       "options": [
         "\\text{Mean}",
         "\\text{Median}",

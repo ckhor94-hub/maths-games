@@ -7,7 +7,10 @@ Change history: `CHANGELOG.md` in this repo root — read it for dated history, 
 
 Before working on any game, read PROJECT-MEMORY.md, then that game folder's
 `GAME-MEMORY.md` via its pointers. Update master + game MD in the same push
-as any change. Also update `CHANGELOG.md` in the same push (newest first: date, what changed, commit if known).
+as any change. Also update `CHANGELOG.md` in the same push (newest first: date, author — sign your entry, e.g. Muse or Claude — what changed, commit if known).
+
+Rules live in one place only. Other files point to that place instead of
+repeating the rule.
 
 Beta tests: before trying a beta test, first copy the current `main` version
 of the files being tested into `beta-tests/` (update `beta-tests/` from `main`

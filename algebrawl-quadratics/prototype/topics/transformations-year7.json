@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which quadrant is the point (−4, 3) in?",
-      "latex": "\\text{Which quadrant is the point }(-4, 3)\\text{ in?}",
+      "latex": "\\text{Which quadrant is the point } (-4, 3)\\text{ in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "What is the x-coordinate of the point (−5, 2)? Type the number only.",
-      "latex": "\\text{What is the }x\\text{-coordinate of the point}\\\\ (-5, 2)\\text{? Type the number only.}",
+      "latex": "\\text{What is the } x\\text{ -coordinate of the point } (-5, 2)\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-5"
       ],
@@ -61,7 +61,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Start at the origin. Move 3 units right and 4 units down. Which point is this?",
-      "latex": "\\text{Start at the origin. Move }3\\text{ units right}\\\\ \\text{and }4\\text{ units down. Which point is this?}",
+      "latex": "\\text{Start at the origin.}\\\\ \\text{Move } 3\\text{ units right and } 4\\text{ units down.}\\\\ \\text{Which point is this?}",
       "options": [
         "(-4, 3)",
         "(-3, 4)",
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point lies on the y-axis?",
-      "latex": "\\text{Which point lies on the }y\\text{-axis?}",
+      "latex": "\\text{Which point lies on the } y\\text{ -axis?}",
       "options": [
         "(0, 5)",
         "(5, 0)",
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Which quadrant contains (−2, −7)? Type the quadrant number: 1, 2, 3 or 4.",
-      "latex": "\\text{Which quadrant contains }(-2, -7)\\text{? Type}\\\\ \\text{the quadrant number: 1, 2, 3 or 4.}",
+      "latex": "\\text{Which quadrant contains } (-2, -7)\\text{?}\\\\ \\text{Type the quadrant number: 1, 2, 3 or 4.}",
       "acceptedAnswers": [
         "3",
         "third",
@@ -118,7 +118,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Point A is on the x-axis, 6 units left of the origin. What are its coordinates?",
-      "latex": "\\text{Point }A\\text{ is on the }x\\text{-axis, }6\\text{ units left}\\\\ \\text{of the origin. What are its}\\\\ \\text{coordinates?}",
+      "latex": "\\text{Point } A\\text{ is on the } x\\text{-axis, } 6\\text{ units left of the}\\\\ \\text{origin. What are its coordinates?}",
       "options": [
         "(0, -6)",
         "(6, 0)",
@@ -136,7 +136,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(3, 5) is reflected in the x-axis. What is the image P′?",
-      "latex": "P(3, 5)\\text{ is reflected in the }x\\text{-axis.}\\\\ \\text{What is the image }P'\\text{?}",
+      "latex": "P(3, 5)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image } P'\\text{?}",
       "options": [
         "(-3, 5)",
         "(-3, -5)",
@@ -154,7 +154,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Q(−4, 1) is reflected in the y-axis. What is the x-coordinate of Q′? Type the number only.",
-      "latex": "Q(-4, 1)\\text{ is reflected in the }y\\text{-axis.}\\\\ \\text{What is the }x\\text{-coordinate of }Q'\\text{? Type}\\\\ \\text{the number only.}",
+      "latex": "Q(-4, 1)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the } x\\text{ -coordinate of } Q'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -170,7 +170,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (2, 1) is translated 4 units right. What is the image?",
-      "latex": "\\text{The point }(2, 1)\\text{ is translated }4\\text{ units}\\\\ \\text{right. What is the image?}",
+      "latex": "\\text{The point } (2, 1)\\text{ is translated } 4\\text{ units right.}\\\\ \\text{What is the image?}",
       "options": [
         "(6, 1)",
         "(2, 5)",
@@ -206,7 +206,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "R(−1, 4) is translated 3 units down. What is the y-coordinate of R′? Type the number only.",
-      "latex": "R(-1, 4)\\text{ is translated }3\\text{ units down.}\\\\ \\text{What is the }y\\text{-coordinate of }R'\\text{? Type}\\\\ \\text{the number only.}",
+      "latex": "R(-1, 4)\\text{ is translated } 3\\text{ units down.}\\\\ \\text{What is the } y\\text{ -coordinate of } R'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -222,7 +222,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A(−3, −2) is reflected in the y-axis. What is the image A′?",
-      "latex": "A(-3, -2)\\text{ is reflected in the }y\\text{-axis.}\\\\ \\text{What is the image }A'\\text{?}",
+      "latex": "A(-3, -2)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } A'\\text{?}",
       "options": [
         "(-3, 2)",
         "(3, -2)",
@@ -240,7 +240,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a map of the school, the canteen is at (4, −2). How do you plot it, starting from the origin?",
-      "latex": "\\text{On a map of the school, the canteen is}\\\\ \\text{at }(4, -2)\\text{. How do you plot it,}\\\\ \\text{starting from the origin?}",
+      "latex": "\\text{On a map of the school,}\\\\ \\text{the canteen is at } (4, -2)\\text{.}\\\\ \\text{How do you plot it, starting from the origin?}",
       "options": [
         "\\text{4 right, 2 down}",
         "\\text{2 left, 4 up}",
@@ -258,7 +258,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (0, 6) is reflected in the x-axis. What is the y-coordinate of the image? Type the number only.",
-      "latex": "\\text{The point }(0, 6)\\text{ is reflected in the}\\\\ x\\text{-axis. What is the }y\\text{-coordinate of the}\\\\ \\text{image? Type the number only.}",
+      "latex": "\\text{The point } (0, 6)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-6"
       ],
@@ -274,7 +274,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B(5, −4) is translated 2 units left. What is the image B′?",
-      "latex": "B(5, -4)\\text{ is translated }2\\text{ units left.}\\\\ \\text{What is the image }B'\\text{?}",
+      "latex": "B(5, -4)\\text{ is translated } 2\\text{ units left.}\\\\ \\text{What is the image } B'\\text{?}",
       "options": [
         "(7, -4)",
         "(5, -6)",
@@ -292,7 +292,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point lies on the x-axis?",
-      "latex": "\\text{Which point lies on the }x\\text{-axis?}",
+      "latex": "\\text{Which point lies on the } x\\text{ -axis?}",
       "options": [
         "(0, -3)",
         "(-3, 0)",
@@ -310,7 +310,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (−6, 8) is translated 5 units right. What is the x-coordinate of the image? Type the number only.",
-      "latex": "\\text{The point }(-6, 8)\\text{ is translated }5\\text{ units}\\\\ \\text{right. What is the }x\\text{-coordinate of the}\\\\ \\text{image? Type the number only.}",
+      "latex": "\\text{The point } (-6, 8)\\text{ is translated } 5\\text{ units}\\\\ \\text{right. What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-1"
       ],
@@ -326,7 +326,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "C(4, 4) is reflected in the y-axis. What is the image C′?",
-      "latex": "C(4, 4)\\text{ is reflected in the }y\\text{-axis.}\\\\ \\text{What is the image }C'\\text{?}",
+      "latex": "C(4, 4)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } C'\\text{?}",
       "options": [
         "(4, -4)",
         "(-4, -4)",
@@ -344,7 +344,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(3, −2) is reflected in the x-axis. What is the image P′?",
-      "latex": "P(3, -2)\\text{ is reflected in the }x\\text{-axis.}\\\\ \\text{What is the image }P'\\text{?}",
+      "latex": "P(3, -2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image } P'\\text{?}",
       "options": [
         "(-3, -2)",
         "(3, 2)",
@@ -362,7 +362,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "K(−5, 4) is translated 3 units right and 6 units down. What is the y-coordinate of K′? Type the number only.",
-      "latex": "K(-5, 4)\\text{ is translated }3\\text{ units right}\\\\ \\text{and }6\\text{ units down. What is the}\\\\ y\\text{-coordinate of }K'\\text{? Type the number}\\\\ \\text{only.}",
+      "latex": "K(-5, 4)\\text{ is translated } 3\\text{ units right and } 6\\\\ \\text{units down. What is the } y\\text{ -coordinate of } K'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -378,7 +378,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "M(−1, 6) is translated 4 units left and 2 units up. What is the image M′?",
-      "latex": "M(-1, 6)\\text{ is translated }4\\text{ units left and}\\\\ 2\\text{ units up. What is the image }M'\\text{?}",
+      "latex": "M(-1, 6)\\text{ is translated } 4\\text{ units left and } 2\\text{ units}\\\\ \\text{up. What is the image } M'\\text{?}",
       "options": [
         "(3, 8)",
         "(-5, 4)",
@@ -396,7 +396,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Triangle ABC has vertices A(1, 2), B(4, 2) and C(1, 5). It is translated 3 units down. What is the image of B?",
-      "latex": "\\text{Triangle }ABC\\text{ has vertices }A(1, 2)\\text{,}\\\\ B(4, 2)\\text{ and }C(1, 5)\\text{. It is translated }3\\\\ \\text{units down. What is the image of }B\\text{?}",
+      "latex": "\\text{Triangle } ABC\\text{ has vertices } A(1, 2)\\text{, } B(4, 2)\\\\ \\text{and } C(1, 5)\\text{. It is translated } 3\\text{ units down.}\\\\ \\text{What is the image of } B\\text{?}",
       "options": [
         "(4, -1)",
         "(4, 5)",
@@ -414,7 +414,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "N(6, −7) is reflected in the x-axis. What is the y-coordinate of N′? Type the number only.",
-      "latex": "N(6, -7)\\text{ is reflected in the }x\\text{-axis.}\\\\ \\text{What is the }y\\text{-coordinate of }N'\\text{? Type}\\\\ \\text{the number only.}",
+      "latex": "N(6, -7)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of } N'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -430,7 +430,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point is the image of (−4, −3) after a reflection in the y-axis?",
-      "latex": "\\text{Which point is the image of }(-4, -3)\\\\ \\text{after a reflection in the }y\\text{-axis?}",
+      "latex": "\\text{Which point is the image of } (-4, -3)\\text{ after a}\\\\ \\text{reflection in the } y\\text{ -axis?}",
       "options": [
         "(-4, 3)",
         "(4, 3)",
@@ -448,7 +448,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A robot on a grid starts at (2, −3). It moves 5 units left and 4 units up. Where does it finish?",
-      "latex": "\\text{A robot on a grid starts at }(2, -3)\\text{. It}\\\\ \\text{moves }5\\text{ units left and }4\\text{ units up.}\\\\ \\text{Where does it finish?}",
+      "latex": "\\text{A robot on a grid starts at } (2, -3)\\text{.}\\\\ \\text{It moves } 5\\text{ units left and } 4\\text{ units up.}\\\\ \\text{Where does it finish?}",
       "options": [
         "(7, 1)",
         "(-3, -7)",
@@ -466,7 +466,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "D(−3, −8) is translated 7 units up. What is the y-coordinate of D′? Type the number only.",
-      "latex": "D(-3, -8)\\text{ is translated }7\\text{ units up.}\\\\ \\text{What is the }y\\text{-coordinate of }D'\\text{? Type}\\\\ \\text{the number only.}",
+      "latex": "D(-3, -8)\\text{ is translated } 7\\text{ units up.}\\\\ \\text{What is the } y\\text{ -coordinate of } D'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-1"
       ],
@@ -482,7 +482,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Q(−6, 2) is reflected in the x-axis. Which quadrant is the image Q′ in?",
-      "latex": "Q(-6, 2)\\text{ is reflected in the }x\\text{-axis.}\\\\ \\text{Which quadrant is the image }Q'\\text{ in?}",
+      "latex": "Q(-6, 2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{Which quadrant is the image } Q'\\text{ in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -500,7 +500,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which translation moves the point (1, 4) to the point (5, 1)?",
-      "latex": "\\text{Which translation moves the point}\\\\ (1, 4)\\text{ to the point }(5, 1)\\text{?}",
+      "latex": "\\text{Which translation moves the point } (1, 4)\\text{ to the}\\\\ \\text{point } (5, 1)\\text{?}",
       "options": [
         "\\text{4 left, 3 up}",
         "\\text{3 right, 4 down}",
@@ -518,7 +518,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "How many units apart are the points (−3, 2) and (5, 2)? Type the number only.",
-      "latex": "\\text{How many units apart are the points}\\\\ (-3, 2)\\text{ and }(5, 2)\\text{? Type the number}\\\\ \\text{only.}",
+      "latex": "\\text{How many units apart are the points } (-3, 2)\\text{ and}\\\\ (5, 2)\\text{? Type the number only.}",
       "acceptedAnswers": [
         "8",
         "8units"
@@ -535,7 +535,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (7, 0) is reflected in the x-axis. What is the image?",
-      "latex": "\\text{The point }(7, 0)\\text{ is reflected in the}\\\\ x\\text{-axis. What is the image?}",
+      "latex": "\\text{The point } (7, 0)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image?}",
       "options": [
         "(-7, 0)",
         "(7, 0)",
@@ -553,7 +553,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The square (1, 1), (3, 1), (3, 3), (1, 3) is reflected in the y-axis. Which is a vertex of the image?",
-      "latex": "\\text{The square }(1, 1)\\text{, }(3, 1)\\text{, }(3, 3)\\text{,}\\\\ (1, 3)\\text{ is reflected in the }y\\text{-axis.}\\\\ \\text{Which is a vertex of the image?}",
+      "latex": "\\text{The square } (1, 1)\\text{, } (3, 1)\\text{, } (3, 3)\\text{,}\\\\ (1, 3)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{Which is a vertex of the image?}",
       "options": [
         "(-3, 1)",
         "(3, -1)",
@@ -571,7 +571,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "E(4, −5) is translated 6 units left. What is the x-coordinate of E′? Type the number only.",
-      "latex": "E(4, -5)\\text{ is translated }6\\text{ units left.}\\\\ \\text{What is the }x\\text{-coordinate of }E'\\text{? Type}\\\\ \\text{the number only.}",
+      "latex": "E(4, -5)\\text{ is translated } 6\\text{ units left.}\\\\ \\text{What is the } x\\text{ -coordinate of } E'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -587,7 +587,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "R(−2, 7) is translated 3 units right and 9 units down. What is the image R′?",
-      "latex": "R(-2, 7)\\text{ is translated }3\\text{ units right}\\\\ \\text{and }9\\text{ units down. What is the image }R'\\text{?}",
+      "latex": "R(-2, 7)\\text{ is translated } 3\\text{ units right and } 9\\text{ units}\\\\ \\text{down. What is the image } R'\\text{?}",
       "options": [
         "(-5, -2)",
         "(1, 16)",
@@ -605,7 +605,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point does NOT move when it is reflected in the y-axis?",
-      "latex": "\\text{Which point does NOT move when it is}\\\\ \\text{reflected in the }y\\text{-axis?}",
+      "latex": "\\text{Which point does NOT move when it is reflected}\\\\ \\text{in the } y\\text{ -axis?}",
       "options": [
         "(-4, 0)",
         "(0, -4)",
@@ -623,7 +623,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On a netball court grid, a player at (−3, 2) runs 4 units right and 1 unit down. What is the new x-coordinate? Type the number only.",
-      "latex": "\\text{On a netball court grid, a player at}\\\\ (-3, 2)\\text{ runs }4\\text{ units right and }1\\text{ unit}\\\\ \\text{down. What is the new }x\\text{-coordinate?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{On a netball court grid, a player at}\\\\ (-3, 2)\\text{ runs } 4\\text{ units right and } 1\\text{ unit}\\\\ \\text{down. What is the new } x\\text{ -coordinate?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -639,7 +639,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "L(−8, −2) is reflected in the y-axis. What is the image L′?",
-      "latex": "L(-8, -2)\\text{ is reflected in the }y\\text{-axis.}\\\\ \\text{What is the image }L'\\text{?}",
+      "latex": "L(-8, -2)\\text{ is reflected in the } y\\text{ -axis.}\\\\ \\text{What is the image } L'\\text{?}",
       "options": [
         "(-8, 2)",
         "(8, 2)",
@@ -657,7 +657,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a treasure map, a pirate at (4, −1) wants the chest at (−2, 3). Which translation gets there?",
-      "latex": "\\text{On a treasure map, a pirate at }(4, -1)\\\\ \\text{wants the chest at }(-2, 3)\\text{. Which}\\\\ \\text{translation gets there?}",
+      "latex": "\\text{On a treasure map, a pirate at } (4, -1)\\text{ wants the}\\\\ \\text{chest at } (-2, 3)\\text{. Which translation gets there?}",
       "options": [
         "\\text{6 right, 4 down}",
         "\\text{6 left, 4 up}",
@@ -675,7 +675,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Triangle PQR has vertices P(−1, 2), Q(3, 2) and R(3, 5). It is reflected in the x-axis. What is the y-coordinate of R′? Type the number only.",
-      "latex": "\\text{Triangle }PQR\\text{ has vertices }P(-1, 2)\\text{,}\\\\ Q(3, 2)\\text{ and }R(3, 5)\\text{. It is reflected in}\\\\ \\text{the }x\\text{-axis. What is the }y\\text{-coordinate of}\\\\ R'\\text{? Type the number only.}",
+      "latex": "\\text{Triangle } PQR\\text{ has vertices } P(-1, 2)\\text{, } Q(3, 2)\\\\ \\text{and } R(3, 5)\\text{. It is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of } R'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-5"
       ],
@@ -691,7 +691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rectangle A(−4, 1), B(2, 1), C(2, 3), D(−4, 3) is translated 3 right and 5 down. Find the image of D.",
-      "latex": "\\text{Rectangle }A(-4, 1)\\text{, }B(2, 1)\\text{, }C(2, 3)\\text{,}\\\\ D(-4, 3)\\text{ is translated }3\\text{ right and }5\\\\ \\text{down. Find the image of }D\\text{.}",
+      "latex": "\\text{Rectangle }A(-4, 1)\\text{, }B(2, 1)\\text{, }C(2, 3)\\text{,}\\\\ D(-4, 3)\\text{ is translated } 3\\text{ right and } 5\\text{ down.}\\\\ \\text{Find the image of } D\\text{.}",
       "options": [
         "(-7, -2)",
         "(-1, 8)",
@@ -709,7 +709,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A drone at (−3, −2) flies 5 units right, then 6 units up, then 2 units left. Where does it finish?",
-      "latex": "\\text{A drone at }(-3, -2)\\text{ flies }5\\text{ units}\\\\ \\text{right, then }6\\text{ units up, then }2\\text{ units}\\\\ \\text{left. Where does it finish?}",
+      "latex": "\\text{A drone at } (-3, -2)\\text{ flies } 5\\text{ units right, then } 6\\\\ \\text{units up, then } 2\\text{ units left. Where does it finish?}",
       "options": [
         "(0, 4)",
         "(2, 4)",
@@ -727,7 +727,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P(−7, 3) is translated to P′(2, 3). How many units right did it move? Type the number only.",
-      "latex": "P(-7, 3)\\text{ is translated to }P'(2, 3)\\text{. How}\\\\ \\text{many units right did it move? Type the}\\\\ \\text{number only.}",
+      "latex": "P(-7, 3)\\text{ is translated to } P'(2, 3)\\text{.}\\\\ \\text{How many units right did it move?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "9",
         "9units"
@@ -744,7 +744,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which transformation moves A(2, 5) to B(2, −5)?",
-      "latex": "\\text{Which transformation moves }A(2, 5)\\text{ to}\\\\ B(2, -5)\\text{?}",
+      "latex": "\\text{Which transformation moves } A(2, 5)\\text{ to}\\\\ B(2, -5)\\text{?}",
       "options": [
         "\\text{reflection in the }y\\text{-axis}",
         "\\text{translation 5 down}",
@@ -762,7 +762,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The triangle (1, 4), (5, 4), (1, 1) is reflected in the y-axis. Find the image vertices.",
-      "latex": "\\text{The triangle }(1, 4)\\text{, }(5, 4)\\text{, }(1, 1)\\text{ is}\\\\ \\text{reflected in the }y\\text{-axis. Find the image}\\\\ \\text{vertices.}",
+      "latex": "\\text{The triangle } (1, 4)\\text{, } (5, 4)\\text{, } (1, 1)\\text{ is reflected}\\\\ \\text{in the } y\\text{ -axis. Find the image vertices.}",
       "options": [
         "(1, -4), (5, -4), (1, -1)",
         "(-1, -4), (-5, -4), (-1, -1)",
@@ -780,7 +780,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "On a grid map in km, a ferry leaves Fremantle at (−4, 1) and sails straight to Rottnest at (−9, 1). How far does it sail? Type the number of km only.",
-      "latex": "\\text{On a grid map in km, a ferry leaves}\\\\ \\text{Fremantle at }(-4, 1)\\text{ and sails straight}\\\\ \\text{to Rottnest at }(-9, 1)\\text{. How far does it}\\\\ \\text{sail? Type the number of km only.}",
+      "latex": "\\text{On a grid map in km, a ferry leaves}\\\\ \\text{Fremantle at } (-4, 1)\\text{ and sails straight to}\\\\ \\text{Rottnest at } (-9, 1)\\text{. How far does it sail?}\\\\ \\text{Type the number of km only.}",
       "acceptedAnswers": [
         "5",
         "5km"
@@ -797,7 +797,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (−2, 3) is translated 5 units right and 4 units down. Which quadrant is the image in?",
-      "latex": "\\text{The point }(-2, 3)\\text{ is translated }5\\text{ units}\\\\ \\text{right and }4\\text{ units down. Which quadrant}\\\\ \\text{is the image in?}",
+      "latex": "\\text{The point } (-2, 3)\\text{ is translated } 5\\text{ units right and}\\\\ 4\\text{ units down. Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -815,7 +815,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "When a point is reflected in the y-axis, what happens to its coordinates?",
-      "latex": "\\text{When a point is reflected in the}\\\\ y\\text{-axis, what happens to its}\\\\ \\text{coordinates?}",
+      "latex": "\\text{When a point is reflected in the } y\\text{-axis, what}\\\\ \\text{happens to its coordinates?}",
       "options": [
         "\\text{sign of }y\\text{ changes}",
         "\\text{both signs change}",
@@ -833,7 +833,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Square ABCD has A(−3, −1), B(1, −1), C(1, 3), D(−3, 3). It is translated 2 left and 4 up. What is the y-coordinate of A′? Type the number only.",
-      "latex": "\\text{Square }ABCD\\text{ has }A(-3, -1)\\text{, }B(1, -1)\\text{,}\\\\ C(1, 3)\\text{, }D(-3, 3)\\text{. It is translated }2\\\\ \\text{left and }4\\text{ up. What is the }y\\text{-coordinate}\\\\ \\text{of }A'\\text{? Type the number only.}",
+      "latex": "\\text{Square } ABCD\\text{ has } A(-3, -1)\\text{, } B(1, -1)\\text{, } C(1, 3)\\text{,}\\\\ D(-3, 3)\\text{. It is translated } 2\\text{ left and } 4\\text{ up.}\\\\ \\text{What is the } y\\text{ -coordinate of } A'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -849,7 +849,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A point in the second quadrant is reflected in the x-axis. Which quadrant is the image in?",
-      "latex": "\\text{A point in the second quadrant is}\\\\ \\text{reflected in the }x\\text{-axis. Which quadrant}\\\\ \\text{is the image in?}",
+      "latex": "\\text{A point in the second quadrant is reflected in the}\\\\ x\\text{ -axis. Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -867,7 +867,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A translation moves corner (2, 1) of a rectangle to (−1, −4). Where does corner (6, 3) go?",
-      "latex": "\\text{A translation moves corner }(2, 1)\\text{ of a}\\\\ \\text{rectangle to }(-1, -4)\\text{. Where does}\\\\ \\text{corner }(6, 3)\\text{ go?}",
+      "latex": "\\text{A translation moves corner } (2, 1)\\text{ of a rectangle}\\\\ \\text{to } (-1, -4)\\text{. Where does corner } (6, 3)\\text{ go?}",
       "options": [
         "(3, -2)",
         "(9, 8)",
@@ -885,7 +885,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P(4, −6) is reflected in the x-axis to give P′. How many units apart are P and P′? Type the number only.",
-      "latex": "P(4, -6)\\text{ is reflected in the }x\\text{-axis to}\\\\ \\text{give }P'\\text{. How many units apart are }P\\text{ and}\\\\ P'\\text{? Type the number only.}",
+      "latex": "P(4, -6)\\text{ is reflected in the } x\\text{-axis to give}\\\\ P'\\text{. How many units apart are } P\\text{ and } P'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "12",
         "12units"
@@ -902,7 +902,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The triangle (0, 0), (4, 0), (0, 3) is reflected in the y-axis. Which vertices do not move?",
-      "latex": "\\text{The triangle }(0, 0)\\text{, }(4, 0)\\text{, }(0, 3)\\text{ is}\\\\ \\text{reflected in the }y\\text{-axis. Which vertices}\\\\ \\text{do not move?}",
+      "latex": "\\text{The triangle } (0, 0)\\text{, } (4, 0)\\text{, } (0, 3)\\text{ is reflected}\\\\ \\text{in the } y\\text{ -axis. Which vertices do not move?}",
       "options": [
         "(0, 0), (4, 0)\\text{ only}",
         "(4, 0), (0, 3)\\text{ only}",
@@ -920,7 +920,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a game, a sprite at (−6, −2) moves 2 units right and 3 units up. It does this three times. Where does it finish?",
-      "latex": "\\text{In a game, a sprite at }(-6, -2)\\text{ moves }2\\\\ \\text{units right and }3\\text{ units up. It does}\\\\ \\text{this three times. Where does it finish?}",
+      "latex": "\\text{In a game, a sprite at } (-6, -2)\\text{ moves } 2\\text{ units}\\\\ \\text{right and } 3\\text{ units up. It does this three times.}\\\\ \\text{Where does it finish?}",
       "options": [
         "(-4, 1)",
         "(0, 7)",
@@ -938,7 +938,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A translation moves A(−2, −3) to A′(4, 1). The same translation moves B(0, 5). What is the y-coordinate of B′? Type the number only.",
-      "latex": "\\text{A translation moves }A(-2, -3)\\text{ to}\\\\ A'(4, 1)\\text{. The same translation moves}\\\\ B(0, 5)\\text{. What is the }y\\text{-coordinate of}\\\\ B'\\text{? Type the number only.}",
+      "latex": "\\text{A translation moves } A(-2, -3)\\text{ to } A'(4, 1)\\text{.}\\\\ \\text{The same translation moves } B(0, 5)\\text{.}\\\\ \\text{What is the } y\\text{ -coordinate of } B'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -954,7 +954,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (a, b) is translated 3 units left and 2 units up. What is the image?",
-      "latex": "\\text{The point }(a, b)\\text{ is translated }3\\text{ units}\\\\ \\text{left and }2\\text{ units up. What is the image?}",
+      "latex": "\\text{The point } (a, b)\\text{ is translated } 3\\text{ units left and } 2\\\\ \\text{units up. What is the image?}",
       "options": [
         "(a + 3, b + 2)",
         "(a - 2, b + 3)",
@@ -972,7 +972,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(3, 1) is rotated 180° about the origin. What is the image P′?",
-      "latex": "P(3, 1)\\text{ is rotated }180^\\circ\\text{ about the}\\\\ \\text{origin. What is the image }P'\\text{?}",
+      "latex": "P(3, 1)\\text{ is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image } P'\\text{?}",
       "options": [
         "(-3, 1)",
         "(-3, -1)",
@@ -990,7 +990,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Q(−2, 5) is rotated 180° about the origin. What is the x-coordinate of Q′? Type the number only.",
-      "latex": "Q(-2, 5)\\text{ is rotated }180^\\circ\\text{ about the}\\\\ \\text{origin. What is the }x\\text{-coordinate of }Q'\\text{?}\\\\ \\text{Type the number only.}",
+      "latex": "Q(-2, 5)\\text{ is rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. What is the } x\\text{ -coordinate of } Q'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1006,7 +1006,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A(4, 2) is rotated 90° anticlockwise about the origin. What is A′?",
-      "latex": "A(4, 2)\\text{ is rotated }90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin. What is }A'\\text{?}",
+      "latex": "A(4, 2)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. What is } A'\\text{?}",
       "options": [
         "(2, -4)",
         "(-4, -2)",
@@ -1024,7 +1024,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "B(1, 5) is rotated 90° clockwise about the origin. What is B′?",
-      "latex": "B(1, 5)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. What is }B'\\text{?}",
+      "latex": "B(1, 5)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is } B'\\text{?}",
       "options": [
         "(5, -1)",
         "(-5, 1)",
@@ -1042,7 +1042,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P is reflected in the x-axis to give P′(−6, 2). What is the y-coordinate of P? Type the number only.",
-      "latex": "P\\text{ is reflected in the }x\\text{-axis to give}\\\\ P'(-6, 2)\\text{. What is the }y\\text{-coordinate of}\\\\ P\\text{? Type the number only.}",
+      "latex": "P\\text{ is reflected in the } x\\text{-axis to give}\\\\ P'(-6, 2)\\text{. What is the } y\\text{ -coordinate of } P\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -1058,7 +1058,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (−3, 4) is rotated 180° about the origin. Which quadrant is the image in?",
-      "latex": "\\text{The point }(-3, 4)\\text{ is rotated }180^\\circ\\text{ about}\\\\ \\text{the origin. Which quadrant is the image}\\\\ \\text{in?}",
+      "latex": "\\text{The point } (-3, 4)\\text{ is rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -1076,7 +1076,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rotation of 180° about the origin gives the same image as:",
-      "latex": "\\text{A rotation of }180^\\circ\\text{ about the origin}\\\\ \\text{gives the same image as:}",
+      "latex": "\\text{A rotation of } 180^\\circ\\text{ about the origin gives the}\\\\ \\text{same image as:}",
       "options": [
         "\\text{reflecting in the }x\\text{-axis}",
         "\\text{rotating }90^\\circ\\text{ clockwise}",
@@ -1094,7 +1094,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "C(0, 7) is rotated 90° clockwise about the origin. What is the x-coordinate of C′? Type the number only.",
-      "latex": "C(0, 7)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. What is the }x\\text{-coordinate of}\\\\ C'\\text{? Type the number only.}",
+      "latex": "C(0, 7)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is the } x\\text{ -coordinate of } C'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1110,7 +1110,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(−2, −6) is reflected in the y-axis, then translated 1 unit up. Find the image.",
-      "latex": "P(-2, -6)\\text{ is reflected in the }y\\text{-axis,}\\\\ \\text{then translated }1\\text{ unit up. Find the}\\\\ \\text{image.}",
+      "latex": "P(-2, -6)\\text{ is reflected in the } y\\text{-axis, then}\\\\ \\text{translated } 1\\text{ unit up. Find the image.}",
       "options": [
         "(2, -5)",
         "(-2, 7)",
@@ -1128,7 +1128,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A point is translated 3 units right. Its image is (1, −4). Find the original point.",
-      "latex": "\\text{A point is translated }3\\text{ units right.}\\\\ \\text{Its image is }(1, -4)\\text{. Find the original}\\\\ \\text{point.}",
+      "latex": "\\text{A point is translated } 3\\text{ units right.}\\\\ \\text{Its image is } (1, -4)\\text{. Find the original point.}",
       "options": [
         "(4, -4)",
         "(1, -1)",
@@ -1146,7 +1146,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "D(5, −3) is rotated 90° anticlockwise about the origin. What is the y-coordinate of D′? Type the number only.",
-      "latex": "D(5, -3)\\text{ is rotated }90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin. What is the}\\\\ y\\text{-coordinate of }D'\\text{? Type the number}\\\\ \\text{only.}",
+      "latex": "D(5, -3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about}\\\\ \\text{the origin. What is the } y\\text{ -coordinate of } D'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1162,7 +1162,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point stays in the same place after a 90° rotation about the origin?",
-      "latex": "\\text{Which point stays in the same place}\\\\ \\text{after a }90^\\circ\\text{ rotation about the origin?}",
+      "latex": "\\text{Which point stays in the same place after a } 90^\\circ\\\\ \\text{rotation about the origin?}",
       "options": [
         "(1, 1)",
         "(0, 0)",
@@ -1180,7 +1180,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "E(−4, 3) is rotated 90° clockwise about the origin. What is E′?",
-      "latex": "E(-4, 3)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. What is }E'\\text{?}",
+      "latex": "E(-4, 3)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is } E'\\text{?}",
       "options": [
         "(3, 4)",
         "(-3, -4)",
@@ -1198,7 +1198,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A point is reflected in the y-axis. The image is (−8, −1). What is the x-coordinate of the original point? Type the number only.",
-      "latex": "\\text{A point is reflected in the }y\\text{-axis. The}\\\\ \\text{image is }(-8, -1)\\text{. What is the}\\\\ x\\text{-coordinate of the original point?}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{A point is reflected in the } y\\\\ \\text{-axis. The image is } (-8, -1)\\text{.}\\\\ \\text{What is the } x\\text{ -coordinate of the original point?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1214,7 +1214,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "F(6, −2) is reflected in the x-axis, then in the y-axis. What is the final image?",
-      "latex": "F(6, -2)\\text{ is reflected in the }x\\text{-axis,}\\\\ \\text{then in the }y\\text{-axis. What is the final}\\\\ \\text{image?}",
+      "latex": "F(6, -2)\\text{ is reflected in the } x\\text{-axis, then in the}\\\\ y\\text{ -axis. What is the final image?}",
       "options": [
         "(6, 2)",
         "(-6, -2)",
@@ -1232,7 +1232,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which transformation moves (2, 5) to (−2, −5)?",
-      "latex": "\\text{Which transformation moves }(2, 5)\\text{ to}\\\\ (-2, -5)\\text{?}",
+      "latex": "\\text{Which transformation moves } (2, 5)\\text{ to}\\\\ (-2, -5)\\text{?}",
       "options": [
         "\\text{reflection in the }x\\text{-axis}",
         "\\text{rotation }180^\\circ",
@@ -1250,7 +1250,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "G(−1, −9) is translated 4 units left, then reflected in the x-axis. What is the y-coordinate of the final image? Type the number only.",
-      "latex": "G(-1, -9)\\text{ is translated }4\\text{ units left,}\\\\ \\text{then reflected in the }x\\text{-axis. What is}\\\\ \\text{the }y\\text{-coordinate of the final image?}\\\\ \\text{Type the number only.}",
+      "latex": "G(-1, -9)\\text{ is translated } 4\\text{ units}\\\\ \\text{left, then reflected in the } x\\text{ -axis.}\\\\ \\text{What is the } y\\text{ -coordinate of the final image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1266,7 +1266,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A point in the first quadrant is rotated 90° anticlockwise about the origin. Which quadrant is the image in?",
-      "latex": "\\text{A point in the first quadrant is}\\\\ \\text{rotated }90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. Which quadrant is the image in?}",
+      "latex": "\\text{A point in the first quadrant is rotated}\\\\ 90^\\circ\\text{ anticlockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -1284,7 +1284,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(5, −1) is rotated 90° anticlockwise about the origin. What is P′?",
-      "latex": "P(5, -1)\\text{ is rotated }90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin. What is }P'\\text{?}",
+      "latex": "P(5, -1)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. What is } P'\\text{?}",
       "options": [
         "(-1, -5)",
         "(1, 5)",
@@ -1302,7 +1302,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Q(3, −4) is translated 2 units left and 5 units up, then reflected in the y-axis. What is the x-coordinate of the image? Type the number only.",
-      "latex": "Q(3, -4)\\text{ is translated }2\\text{ units left and}\\\\ 5\\text{ units up, then reflected in the}\\\\ y\\text{-axis. What is the }x\\text{-coordinate of the}\\\\ \\text{image? Type the number only.}",
+      "latex": "Q(3, -4)\\text{ is translated } 2\\text{ units left and } 5\\\\ \\text{units up, then reflected in the } y\\text{ -axis.}\\\\ \\text{What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-1"
       ],
@@ -1318,7 +1318,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Triangle ABC has A(1, 2), B(4, 2), C(4, 6). It is rotated 180° about the origin. What is the image of C?",
-      "latex": "\\text{Triangle }ABC\\text{ has }A(1, 2)\\text{, }B(4, 2)\\text{,}\\\\ C(4, 6)\\text{. It is rotated }180^\\circ\\text{ about the}\\\\ \\text{origin. What is the image of }C\\text{?}",
+      "latex": "\\text{Triangle } ABC\\text{ has } A(1, 2)\\text{, } B(4, 2)\\text{,}\\\\ C(4, 6)\\text{. It is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image of } C\\text{?}",
       "options": [
         "(-4, 6)",
         "(4, -6)",
@@ -1336,7 +1336,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "R is reflected in the x-axis, then translated 3 units right. The image is (1, 4). Find R.",
-      "latex": "R\\text{ is reflected in the }x\\text{-axis, then}\\\\ \\text{translated }3\\text{ units right. The image is}\\\\ (1, 4)\\text{. Find }R\\text{.}",
+      "latex": "R\\text{ is reflected in the } x\\text{-axis, then translated } 3\\\\ \\text{units right. The image is}\\\\ (1, 4)\\text{. Find }R\\text{.}",
       "options": [
         "(-2, -4)",
         "(4, -4)",
@@ -1354,7 +1354,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "S is rotated 180° about the origin to give S′(7, −3). What is the x-coordinate of S? Type the number only.",
-      "latex": "S\\text{ is rotated }180^\\circ\\text{ about the origin to}\\\\ \\text{give }S'(7, -3)\\text{. What is the}\\\\ x\\text{-coordinate of }S\\text{? Type the number}\\\\ \\text{only.}",
+      "latex": "S\\text{ is rotated } 180^\\circ\\text{ about the origin to give}\\\\ S'(7, -3)\\text{. What is the } x\\text{ -coordinate of } S\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-7"
       ],
@@ -1370,7 +1370,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which single transformation maps (−3, 5) to (5, 3)? Rotations are about the origin.",
-      "latex": "\\text{Which single transformation maps}\\\\ (-3, 5)\\text{ to }(5, 3)\\text{? Rotations are about}\\\\ \\text{the origin.}",
+      "latex": "\\text{Which single transformation maps } (-3, 5)\\text{ to}\\\\ (5, 3)\\text{? Rotations are about the origin.}",
       "options": [
         "90^\\circ\\text{ anticlockwise}",
         "180^\\circ\\text{ rotation}",
@@ -1388,7 +1388,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "T(2, 6) is rotated 90° clockwise about the origin, then reflected in the x-axis. What is the final image?",
-      "latex": "T(2, 6)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then reflected in the}\\\\ x\\text{-axis. What is the final image?}",
+      "latex": "T(2, 6)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then reflected in the } x\\text{ -axis.}\\\\ \\text{What is the final image?}",
       "options": [
         "(-6, -2)",
         "(6, -2)",
@@ -1406,7 +1406,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Rectangle A(1, 1), B(5, 1), C(5, 3), D(1, 3) is rotated 90° anticlockwise about the origin. Find the y-coordinate of C′. Type the number only.",
-      "latex": "\\text{Rectangle }A(1, 1)\\text{, }B(5, 1)\\text{, }C(5, 3)\\text{,}\\\\ D(1, 3)\\text{ is rotated }90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin. Find the }y\\text{-coordinate}\\\\ \\text{of }C'\\text{. Type the number only.}",
+      "latex": "\\text{Rectangle }A(1, 1)\\text{, }B(5, 1)\\text{, }C(5, 3)\\text{,}\\\\ D(1, 3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about}\\\\ \\text{the origin. Find the } y\\text{ -coordinate of } C'\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1422,7 +1422,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "K(−4, −1) is reflected in the y-axis, then rotated 180° about the origin. What is the final image?",
-      "latex": "K(-4, -1)\\text{ is reflected in the }y\\text{-axis,}\\\\ \\text{then rotated }180^\\circ\\text{ about the origin.}\\\\ \\text{What is the final image?}",
+      "latex": "K(-4, -1)\\text{ is reflected in the } y\\text{-axis,}\\\\ \\text{then rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the final image?}",
       "options": [
         "(-4, 1)",
         "(4, -1)",
@@ -1440,7 +1440,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P is rotated 90° clockwise about the origin to give P′(2, −5). Find P.",
-      "latex": "P\\text{ is rotated }90^\\circ\\text{ clockwise about the}\\\\ \\text{origin to give }P'(2, -5)\\text{. Find }P\\text{.}",
+      "latex": "P\\text{ is rotated } 90^\\circ\\text{ clockwise about the origin to}\\\\ \\text{give } P'(2, -5)\\text{. Find } P\\text{.}",
       "options": [
         "(-5, -2)",
         "(-2, 5)",
@@ -1458,7 +1458,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A point is translated 4 units left and 3 units down. Its image is (−1, −7). What is the y-coordinate of the original point? Type the number only.",
-      "latex": "\\text{A point is translated }4\\text{ units left and}\\\\ 3\\text{ units down. Its image is }(-1, -7)\\text{.}\\\\ \\text{What is the }y\\text{-coordinate of the}\\\\ \\text{original point? Type the number only.}",
+      "latex": "\\text{A point is translated } 4\\text{ units left and}\\\\ 3\\text{ units down. Its image is } (-1, -7)\\text{.}\\\\ \\text{What is the } y\\text{ -coordinate of the original point?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -1474,7 +1474,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A triangle has vertices (0, 0), (3, 0) and (3, 2). It is rotated 90° clockwise about the origin. Find the image.",
-      "latex": "\\text{A triangle has vertices }(0, 0)\\text{, }(3, 0)\\\\ \\text{and }(3, 2)\\text{. It is rotated }90^\\circ\\text{ clockwise}\\\\ \\text{about the origin. Find the image.}",
+      "latex": "\\text{A triangle has vertices}\\\\ (0, 0)\\text{, } (3, 0)\\text{ and } (3, 2)\\text{.}\\\\ \\text{It is rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Find the image.}",
       "options": [
         "(0, 0), (0, 3), (-2, 3)",
         "(0, 0), (0, -3), (2, -3)",
@@ -1492,7 +1492,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which transformation moves (−2, 7) into the fourth quadrant?",
-      "latex": "\\text{Which transformation moves }(-2, 7)\\text{ into}\\\\ \\text{the fourth quadrant?}",
+      "latex": "\\text{Which transformation moves } (-2, 7)\\text{ into the}\\\\ \\text{fourth quadrant?}",
       "options": [
         "\\text{rotation }180^\\circ",
         "\\text{reflection in }x\\text{-axis}",
@@ -1510,7 +1510,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "U(−6, 4) is rotated 90° clockwise about the origin, then translated 7 units left. What is the x-coordinate of the image? Type the number only.",
-      "latex": "U(-6, 4)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then translated }7\\text{ units}\\\\ \\text{left. What is the }x\\text{-coordinate of the}\\\\ \\text{image? Type the number only.}",
+      "latex": "U(-6, 4)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin, then translated } 7\\text{ units left.}\\\\ \\text{What is the } x\\text{ -coordinate of the image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1526,7 +1526,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "P(4, 3) is reflected in the y-axis, then translated to (−1, 0). Which translation was used?",
-      "latex": "P(4, 3)\\text{ is reflected in the }y\\text{-axis,}\\\\ \\text{then translated to }(-1, 0)\\text{. Which}\\\\ \\text{translation was used?}",
+      "latex": "P(4, 3)\\text{ is reflected in the } y\\\\ \\text{-axis, then translated to } (-1, 0)\\text{.}\\\\ \\text{Which translation was used?}",
       "options": [
         "\\text{5 left, 3 down}",
         "\\text{3 left, 3 up}",
@@ -1544,7 +1544,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A(2, 0) is moved 3 units right, then reflected in the y-axis. Where does it land?",
-      "latex": "A(2, 0)\\text{ is moved }3\\text{ units right, then}\\\\ \\text{reflected in the }y\\text{-axis. Where does it}\\\\ \\text{land?}",
+      "latex": "A(2, 0)\\text{ is moved } 3\\text{ units right, then reflected in}\\\\ \\text{the } y\\text{ -axis. Where does it land?}",
       "options": [
         "(1, 0)",
         "(-5, 0)",
@@ -1562,7 +1562,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The point (−2, 3) is rotated 90° anticlockwise about the origin, then reflected in the x-axis. Find the final y-coordinate. Type the number only.",
-      "latex": "\\text{The point }(-2, 3)\\text{ is rotated }90^\\circ\\\\ \\text{anticlockwise about the origin, then}\\\\ \\text{reflected in the }x\\text{-axis. Find the final}\\\\ y\\text{-coordinate. Type the number only.}",
+      "latex": "\\text{The point } (-2, 3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin, then reflected in the}\\\\ x\\text{ -axis. Find the final } y\\text{ -coordinate.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1578,7 +1578,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has opposite corners (1, −1) and (4, −4). After a 90° anticlockwise turn about O, which is NOT a corner?",
-      "latex": "\\text{A square has opposite corners }(1, -1)\\\\ \\text{and }(4, -4)\\text{. After a }90^\\circ\\text{ anticlockwise}\\\\ \\text{turn about }O\\text{, which is NOT a corner?}",
+      "latex": "\\text{A square has opposite}\\\\ \\text{corners } (1, -1)\\text{ and } (4, -4)\\text{.}\\\\ \\text{After a } 90^\\circ\\text{ anticlockwise turn about } O\\text{, which}\\\\ \\text{is NOT a corner?}",
       "options": [
         "(1, 1)",
         "(4, 4)",
@@ -1596,7 +1596,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Q is rotated 180° about the origin, then translated 2 left and 3 up. The image is (−5, 1). Find Q.",
-      "latex": "Q\\text{ is rotated }180^\\circ\\text{ about the origin,}\\\\ \\text{then translated }2\\text{ left and }3\\text{ up. The}\\\\ \\text{image is }(-5, 1)\\text{. Find }Q\\text{.}",
+      "latex": "Q\\text{ is rotated } 180^\\circ\\text{ about the origin,}\\\\ \\text{then translated } 2\\text{ left and } 3\\text{ up.}\\\\ \\text{The image is } (-5, 1)\\text{. Find } Q\\text{.}",
       "options": [
         "(-3, -2)",
         "(3, 2)",
@@ -1614,7 +1614,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Rectangle (−3, 1), (2, 1), (2, 4), (−3, 4) is reflected in the x-axis. Find the area of the image in square units. Type the number only.",
-      "latex": "\\text{Rectangle }(-3, 1)\\text{, }(2, 1)\\text{, }(2, 4)\\text{,}\\\\ (-3, 4)\\text{ is reflected in the }x\\text{-axis.}\\\\ \\text{Find the area of the image in square}\\\\ \\text{units. Type the number only.}",
+      "latex": "\\text{Rectangle }(-3, 1)\\text{, }(2, 1)\\text{, }(2, 4)\\text{,}\\\\ (-3, 4)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{Find the area of the image in square units.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "15",
         "15units²",
@@ -1633,7 +1633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which transformation always maps (a, b) to (b, −a)? Rotations are about the origin.",
-      "latex": "\\text{Which transformation always maps }(a, b)\\\\ \\text{to }(b, -a)\\text{? Rotations are about the}\\\\ \\text{origin.}",
+      "latex": "\\text{Which transformation always maps } (a, b)\\text{ to}\\\\ (b, -a)\\text{? Rotations are about the origin.}",
       "options": [
         "90^\\circ\\text{ anticlockwise}",
         "180^\\circ\\text{ rotation}",
@@ -1651,7 +1651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spaceship at (−3, 2) is rotated 90° clockwise about the origin, then moves 4 units down. Where does it finish?",
-      "latex": "\\text{A spaceship at }(-3, 2)\\text{ is rotated }90^\\circ\\\\ \\text{clockwise about the origin, then moves}\\\\ 4\\text{ units down. Where does it finish?}",
+      "latex": "\\text{A spaceship at } (-3, 2)\\text{ is rotated } 90^\\circ\\text{ clockwise}\\\\ \\text{about the origin, then moves } 4\\text{ units down.}\\\\ \\text{Where does it finish?}",
       "options": [
         "(2, -1)",
         "(-2, -7)",
@@ -1669,7 +1669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P is reflected in the y-axis, then moved 3 right and 2 down, giving (1, −6). Find the x-coordinate of P. Type the number only.",
-      "latex": "P\\text{ is reflected in the }y\\text{-axis, then}\\\\ \\text{moved }3\\text{ right and }2\\text{ down, giving}\\\\ (1, -6)\\text{. Find the }x\\text{-coordinate of }P\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "P\\text{ is reflected in the } y\\text{-axis, then}\\\\ \\text{moved } 3\\text{ right and } 2\\text{ down, giving}\\\\ (1, -6)\\text{. Find the } x\\text{ -coordinate of } P\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1685,7 +1685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rectangle ABCD has A(−2, 1), B(3, 1), C(3, −2). It is rotated 180° about the origin. Find D′.",
-      "latex": "\\text{Rectangle }ABCD\\text{ has }A(-2, 1)\\text{, }B(3, 1)\\text{,}\\\\ C(3, -2)\\text{. It is rotated }180^\\circ\\text{ about the}\\\\ \\text{origin. Find }D'\\text{.}",
+      "latex": "\\text{Rectangle } ABCD\\text{ has } A(-2, 1)\\text{, } B(3, 1)\\text{, } C(3, -2)\\text{.}\\\\ \\text{It is rotated } 180^\\circ\\text{ about the origin. Find } D'\\text{.}",
       "options": [
         "(-2, -2)",
         "(2, -2)",
@@ -1703,7 +1703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A point in the second quadrant is rotated 90° clockwise about the origin. Which quadrant is the image in?",
-      "latex": "\\text{A point in the second quadrant is}\\\\ \\text{rotated }90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
+      "latex": "\\text{A point in the second quadrant is}\\\\ \\text{rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
@@ -1721,7 +1721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P(2, −3) is rotated 90° anticlockwise, then 180°, both about the origin. What is the x-coordinate of the final image? Type the number only.",
-      "latex": "P(2, -3)\\text{ is rotated }90^\\circ\\text{ anticlockwise,}\\\\ \\text{then }180^\\circ\\text{, both about the origin. What}\\\\ \\text{is the }x\\text{-coordinate of the final image?}\\\\ \\text{Type the number only.}",
+      "latex": "P(2, -3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise,}\\\\ \\text{then } 180^\\circ\\text{, both about the origin.}\\\\ \\text{What is the } x\\text{ -coordinate of the final image?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1737,7 +1737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A point is rotated 90° anticlockwise about the origin, then reflected in the y-axis, giving (4, −1). Find the point.",
-      "latex": "\\text{A point is rotated }90^\\circ\\text{ anticlockwise}\\\\ \\text{about the origin, then reflected in the}\\\\ y\\text{-axis, giving }(4, -1)\\text{. Find the point.}",
+      "latex": "\\text{A point is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin, then reflected in the } y\\text{-axis, giving}\\\\ (4, -1)\\text{. Find the point.}",
       "options": [
         "(-1, 4)",
         "(1, -4)",
@@ -1755,7 +1755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (x, y) is reflected in the x-axis, then in the x-axis again. Find the final image.",
-      "latex": "\\text{The point }(x, y)\\text{ is reflected in the}\\\\ x\\text{-axis, then in the }x\\text{-axis again. Find}\\\\ \\text{the final image.}",
+      "latex": "\\text{The point } (x, y)\\text{ is reflected in the } x\\text{-axis, then}\\\\ \\text{in the } x\\text{-axis again. Find the final image.}",
       "options": [
         "(x, -y)",
         "(-x, -y)",
@@ -1773,7 +1773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tile corner at (6, 2) is translated 2 units left and 1 unit up, again and again. After how many moves is it on the y-axis? Type the number only.",
-      "latex": "\\text{A tile corner at }(6, 2)\\text{ is translated }2\\\\ \\text{units left and }1\\text{ unit up, again and}\\\\ \\text{again. After how many moves is it on}\\\\ \\text{the }y\\text{-axis? Type the number only.}",
+      "latex": "\\text{A tile corner at } (6, 2)\\text{ is translated } 2\\\\ \\text{units left and } 1\\text{ unit up, again and again.}\\\\ \\text{After how many moves is it on the } y\\text{ -axis?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "3",
         "3moves"
@@ -1790,7 +1790,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which combination maps (3, −1) to (1, 3)? All rotations are about the origin.",
-      "latex": "\\text{Which combination maps }(3, -1)\\text{ to}\\\\ (1, 3)\\text{? All rotations are about the}\\\\ \\text{origin.}",
+      "latex": "\\text{Which combination maps } (3, -1)\\text{ to } (1, 3)\\text{?}\\\\ \\text{All rotations are about the origin.}",
       "options": [
         "180^\\circ\\text{, then }90^\\circ\\text{ anticlockwise}",
         "180^\\circ\\text{, then }90^\\circ\\text{ clockwise}",
@@ -1808,7 +1808,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Triangle P(−1, 2), Q(−4, 2), R(−4, 5) is translated so that P′ is (3, −1). What is Q′?",
-      "latex": "\\text{Triangle }P(-1, 2)\\text{, }Q(-4, 2)\\text{, }R(-4, 5)\\\\ \\text{is translated so that }P'\\text{ is }(3, -1)\\text{.}\\\\ \\text{What is }Q'\\text{?}",
+      "latex": "\\text{Triangle }P(-1, 2)\\text{, }Q(-4, 2)\\text{, }R(-4, 5)\\\\ \\text{is translated so that } P'\\text{ is } (3, -1)\\text{. What is } Q'\\text{?}",
       "options": [
         "(0, -1)",
         "(-8, 5)",
@@ -1826,7 +1826,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "P(a, b) is rotated 90° clockwise about the origin. The image is P′(−2, 6). What is the value of a+b? Type the number only.",
-      "latex": "P(a, b)\\text{ is rotated }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. The image is }P'(-2, 6)\\text{.}\\\\ \\text{What is the value of }a+b\\text{? Type the}\\\\ \\text{number only.}",
+      "latex": "P(a, b)\\text{ is rotated } 90^\\circ\\text{ clockwise about}\\\\ \\text{the origin. The image is } P'(-2, 6)\\text{.}\\\\ \\text{What is the value of } a+b\\text{? Type the number only.}",
       "acceptedAnswers": [
         "-8"
       ],
@@ -1842,7 +1842,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For which point do a 180° rotation about the origin and a reflection in the y-axis give the same image?",
-      "latex": "\\text{For which point do a }180^\\circ\\text{ rotation}\\\\ \\text{about the origin and a reflection in}\\\\ \\text{the }y\\text{-axis give the same image?}",
+      "latex": "\\text{For which point do a } 180^\\circ\\text{ rotation about the}\\\\ \\text{origin and a reflection in the } y\\text{-axis give}\\\\ \\text{the same image?}",
       "options": [
         "(0, 5)",
         "(5, 5)",
@@ -1860,7 +1860,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A drone flies 3 km west and 5 km north to (−1, 2). The x-axis points east. Where did it start?",
-      "latex": "\\text{A drone flies }3\\text{ km west and }5\\text{ km north}\\\\ \\text{to }(-1, 2)\\text{. The }x\\text{-axis points east.}\\\\ \\text{Where did it start?}",
+      "latex": "\\text{A drone flies } 3\\text{ km west and } 5\\text{ km north}\\\\ \\text{to } (-1, 2)\\text{. The } x\\text{-axis points east.}\\\\ \\text{Where did it start?}",
       "options": [
         "(-4, 7)",
         "(2, -3)",
@@ -1878,7 +1878,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Corner C(2, 3) of a square is moved 1 unit left, then rotated 180° about the origin. Find the y-coordinate of C′. Type the number only.",
-      "latex": "\\text{Corner }C(2, 3)\\text{ of a square is moved }1\\\\ \\text{unit left, then rotated }180^\\circ\\text{ about the}\\\\ \\text{origin. Find the }y\\text{-coordinate of }C'\\text{.}\\\\ \\text{Type the number only.}",
+      "latex": "\\text{Corner } C(2, 3)\\text{ of a square is moved } 1\\\\ \\text{unit left, then rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. Find the } y\\text{ -coordinate of } C'\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1894,7 +1894,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rotating a point 90° clockwise about the origin three times is the same as:",
-      "latex": "\\text{Rotating a point }90^\\circ\\text{ clockwise about}\\\\ \\text{the origin three times is the same as:}",
+      "latex": "\\text{Rotating a point } 90^\\circ\\text{ clockwise about the origin}\\\\ \\text{three times is the same as:}",
       "options": [
         "180^\\circ\\text{ rotation}",
         "\\text{reflection in }x\\text{-axis}",
