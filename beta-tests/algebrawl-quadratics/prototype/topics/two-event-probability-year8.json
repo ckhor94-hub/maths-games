@@ -1,0 +1,1905 @@
+{
+  "slug": "two-event-probability-year8",
+  "title": "Two-Event Probability",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "tep8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed twice. How many outcomes are in the sample space?",
+      "latex": "\\text{A coin is tossed twice.}\\\\ \\text{How many outcomes are in the sample space?}",
+      "options": [
+        "2",
+        "3",
+        "8",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "HH, HT, TH, TT: 4 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A menu has 3 mains and 4 desserts. Type how many main-and-dessert meals are possible.",
+      "latex": "\\text{A menu has 3 mains and 4 desserts.}\\\\ \\text{Type how many main-and-dessert meals are possible.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 4 = 12 meals.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. How many outcomes are in the sample space?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{How many outcomes are in the sample space?}",
+      "options": [
+        "12",
+        "8",
+        "36",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 6 = 12 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. How many outcomes are in the sample space?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{How many outcomes are in the sample space?}",
+      "options": [
+        "12",
+        "36",
+        "6",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 × 6 = 36 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed. Type the probability of two tails. Type a fraction in simplest form.",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of two tails.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/4",
+        "0.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "TT is 1 of the 4 outcomes, so 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed twice. Which list is the sample space?",
+      "latex": "\\text{A coin is tossed twice.}\\\\ \\text{Which list is the sample space?}",
+      "options": [
+        "\\text{HH, TT}",
+        "\\text{H, T}",
+        "\\text{HH, HT, TT}",
+        "\\text{HH, HT, TH, TT}"
+      ],
+      "correctIndex": 3,
+      "explanation": "HT and TH are different outcomes, so there are 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed. What is the probability of two heads?",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{What is the probability of two heads?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "HH is 1 of 4 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a head and a 6?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a head and a 6?}",
+      "options": [
+        "\\dfrac{1}{8}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only H6 works: 1 of 12 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is 2. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is 2.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only (1, 1) gives 2: 1 of 36.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair spinner shows red, blue or green. It is spun twice. How many outcomes are there?",
+      "latex": "\\text{A fair spinner shows red, blue or green.}\\\\ \\text{It is spun twice. How many outcomes are there?}",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 3 = 9 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed. What is the probability of one head and one tail?",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{What is the probability of one head and one tail?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "HT and TH: 2 of 4 = 1/2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair spinner numbered 1 to 4 is spun twice. Type how many outcomes there are.",
+      "latex": "\\text{A fair spinner numbered 1 to 4 is spun twice.}\\\\ \\text{Type how many outcomes there are.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 = 16 outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability of a double six?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability of a double six?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{36}",
+        "\\dfrac{1}{18}",
+        "\\dfrac{1}{12}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only (6, 6): 1 of 36.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "You choose a sandwich (ham or egg) and a drink (juice, milk or water). How many choices are there?",
+      "latex": "\\text{You choose a sandwich (ham or egg)}\\\\ \\text{and a drink (juice, milk or water).}\\\\ \\text{How many choices are there?}",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × 3 = 6 choices.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin is tossed and a die is rolled. Type the probability of a head and a number less than 3. Type a fraction in simplest form.",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{Type the probability of a head and a number less}\\\\ \\text{than 3. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "H1 and H2: 2 of 12 = 1/6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a tail and an even number?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a tail and}\\\\ \\text{an even number?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "T2, T4, T6: 3 of 12 = 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a 6 by 6 table of totals for two dice, how many cells show a total of 7?",
+      "latex": "\\text{In a 6 by 6 table of totals for two dice, how many}\\\\ \\text{cells show a total of 7?}",
+      "options": [
+        "1",
+        "6",
+        "7",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1): 6 cells.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type how many outcomes give a total of 12.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type how many outcomes give a total of 12.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only (6, 6).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tep8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is 7?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is 7?}",
+      "options": [
+        "\\dfrac{7}{36}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{36}"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 of 36 outcomes = 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type how many outcomes give a total of 8.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type how many outcomes give a total of 8.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(2, 6), (3, 5), (4, 4), (5, 3), (6, 2): 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is 10?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is 10?}",
+      "options": [
+        "\\dfrac{1}{36}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(4, 6), (5, 5), (6, 4): 3 of 36 = 1/12.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. Which total is most likely?",
+      "latex": "\\text{Two dice are rolled. Which total is most likely?}",
+      "options": [
+        "6",
+        "12",
+        "2",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "A total of 7 can be made in 6 ways, more than any other total.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is 5. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is 5.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(1, 4), (2, 3), (3, 2), (4, 1): 4 of 36 = 1/9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed. What is the probability of NOT getting two heads?",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{What is the probability of NOT getting two heads?}",
+      "options": [
+        "\\dfrac{3}{4}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "HT, TH, TT: 3 of 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a head and an odd number?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a head and}\\\\ \\text{an odd number?}",
+      "options": [
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "H1, H3, H5: 3 of 12 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that both show an even number?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that both show}\\\\ \\text{an even number?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 3 = 9 of 36 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die is rolled twice. Type the probability of a 6 first and then a 1. Type a fraction in simplest form.",
+      "latex": "\\text{A die is rolled twice.}\\\\ \\text{Type the probability of a 6 first and then a 1.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only (6, 1): 1 of 36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair spinner numbered 1 to 3 is spun twice. What is the probability that the total is 4?",
+      "latex": "\\text{A fair spinner numbered 1 to 3 is spun twice.}\\\\ \\text{What is the probability that the total is 4?}",
+      "options": [
+        "\\dfrac{2}{9}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1, 3), (2, 2), (3, 1): 3 of 9 = 1/3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that both show the same number?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that both show}\\\\ \\text{the same number?}",
+      "options": [
+        "\\dfrac{1}{36}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 doubles out of 36 = 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed. Type the probability of NOT getting two tails. Type a fraction in simplest form.",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of NOT getting two tails.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/4",
+        "0.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "HH, HT, TH: 3 of 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bag A has a red and a blue counter. Bag B has a red, a blue and a green counter. One counter is taken from each bag. What is the probability that both are red?",
+      "latex": "\\text{Bag A has a red and a blue counter.}\\\\ \\text{Bag B has a red, a blue and a green counter.}\\\\ \\text{One counter is taken from each bag.}\\\\ \\text{What is the probability that both are red?}",
+      "options": [
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × 3 = 6 outcomes and only red–red works: 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tree diagram shows a coin tossed twice. How many outcomes are at the ends of the branches?",
+      "latex": "\\text{A tree diagram shows a coin tossed twice.}\\\\ \\text{How many outcomes are at the ends of the branches?}",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 branches, then 2 more on each: 4 ends.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Spinner A shows 1 or 2. Spinner B shows 1, 2 or 3. Both are fair and are spun. Type the probability that the total is 3. Type a fraction in simplest form.",
+      "latex": "\\text{Spinner A shows 1 or 2. Spinner B shows 1, 2 or 3.}\\\\ \\text{Both are fair and are spun.}\\\\ \\text{Type the probability that the total is 3.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(1, 2) and (2, 1): 2 of 6 = 1/3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the two numbers multiply to 6?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the two numbers}\\\\ \\text{multiply to 6?}",
+      "options": [
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{36}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1, 6), (6, 1), (2, 3), (3, 2): 4 of 36 = 1/9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a tail and NOT a 6?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a tail and NOT a 6?}",
+      "options": [
+        "\\dfrac{1}{12}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{5}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "T1 to T5: 5 of 12.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ana picks a shirt from 3 shirts and pants from 2 pairs, at random. Type the probability she picks one particular outfit. Type a fraction in simplest form.",
+      "latex": "\\text{Ana picks a shirt from 3 shirts}\\\\ \\text{and pants from 2 pairs, at random.}\\\\ \\text{Type the probability she picks one particular}\\\\ \\text{outfit. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 2 = 6 outfits, so 1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tep8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two players play rock, paper, scissors and each picks at random. What is the probability they pick the same?",
+      "latex": "\\text{Two players play rock, paper,}\\\\ \\text{scissors and each picks at random.}\\\\ \\text{What is the probability they pick the same?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 matching pairs out of 9 = 1/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 180 times. Type how many totals of 7 you would expect.",
+      "latex": "\\text{Two dice are rolled 180 times.}\\\\ \\text{Type how many totals of 7 you would expect.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(7) = 1/6. 180 × 1/6 = 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A family has two children. A boy or a girl is equally likely each time. What is the probability of two girls?",
+      "latex": "\\text{A family has two children.}\\\\ \\text{A boy or a girl is equally likely each time.}\\\\ \\text{What is the probability of two girls?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "BB, BG, GB, GG: GG is 1 of 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is more than 10?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total}\\\\ \\text{is more than 10?}",
+      "options": [
+        "\\dfrac{1}{18}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{36}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Totals 11 (2 ways) and 12 (1 way): 3 of 36 = 1/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A family has two children. A boy or a girl is equally likely each time. Type the probability of one boy and one girl. Type a fraction in simplest form.",
+      "latex": "\\text{A family has two children.}\\\\ \\text{A boy or a girl is equally likely each time.}\\\\ \\text{Type the probability of one boy and one girl.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "BG and GB: 2 of 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A café sells 2 drinks (coffee, tea) and 3 cakes (muffin, slice, tart). You pick one of each at random. What is the probability of coffee and a muffin?",
+      "latex": "\\text{A café sells 2 drinks (coffee, tea)}\\\\ \\text{and 3 cakes (muffin, slice, tart).}\\\\ \\text{You pick one of each at random.}\\\\ \\text{What is the probability of coffee and a muffin?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × 3 = 6 pairs; coffee and muffin is 1 of them.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is even?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is even?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 of the 36 totals are even.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A PIN uses two digits, each from 0 to 9. Type how many PINs are possible.",
+      "latex": "\\text{A PIN uses two digits, each from 0 to 9.}\\\\ \\text{Type how many PINs are possible.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × 10 = 100.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A code has two digits. Each digit is 1, 2 or 3. How many codes are possible?",
+      "latex": "\\text{A code has two digits. Each digit is 1, 2 or 3.}\\\\ \\text{How many codes are possible?}",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 3 = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed 100 times. About how many times would you expect two heads?",
+      "latex": "\\text{Two coins are tossed 100 times.}\\\\ \\text{About how many times would you expect two heads?}",
+      "options": [
+        "50",
+        "75",
+        "33",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(HH) = 1/4. 100 × 1/4 = 25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is less than 4. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is less than}\\\\ \\text{4. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Totals 2 (1 way) and 3 (2 ways): 3 of 36 = 1/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the two numbers differ by 1?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the two}\\\\ \\text{numbers differ by 1?}",
+      "options": [
+        "\\dfrac{5}{18}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{5}{36}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 outcomes such as (1, 2) and (2, 1): 10 of 36 = 5/18.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair spinner shows red or blue, and a coin is tossed. What is the probability of blue and a head?",
+      "latex": "\\text{A fair spinner shows red or}\\\\ \\text{blue, and a coin is tossed.}\\\\ \\text{What is the probability of blue and a head?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{8}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × 2 = 4 outcomes; blue–head is 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair spinner numbered 1 to 4 is spun twice. Type the probability that both spins show 4. Type a fraction in simplest form.",
+      "latex": "\\text{A fair spinner numbered 1 to 4 is spun twice.}\\\\ \\text{Type the probability that both spins show 4.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/16",
+        "0.0625"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 of 16 outcomes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. Which is more likely, a total of 6 or a total of 9?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Which is more likely, a total of 6}\\\\ \\text{or a total of 9?}",
+      "options": [
+        "\\text{A total of 6}",
+        "\\text{A total of 9}",
+        "\\text{They are equally likely}",
+        "\\text{You can’t tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A total of 6 has 5 ways. A total of 9 has 4 ways.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled 72 times. About how many doubles would you expect?",
+      "latex": "\\text{Two dice are rolled 72 times.}\\\\ \\text{About how many doubles would you expect?}",
+      "options": [
+        "6",
+        "12",
+        "2",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(double) = 1/6. 72 × 1/6 = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An ice cream shop has 4 flavours and 2 kinds of cone. Type how many flavour-and-cone choices there are.",
+      "latex": "\\text{An ice cream shop has 4}\\\\ \\text{flavours and 2 kinds of cone.}\\\\ \\text{Type how many flavour-and-cone choices there are.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 2 = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a tail and a square number?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a tail and a}\\\\ \\text{square number?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Square numbers on a die: 1 and 4. T1, T4: 2 of 12 = 1/6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed. What is the probability of at least one head?",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{What is the probability of at least one head?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "HH, HT, TH: 3 of 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed. Type the probability of at least one tail. Type a fraction in simplest form.",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of at least one tail.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/4",
+        "0.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "HT, TH, TT: 3 of 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability of at least one 6?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability of at least one 6?}",
+      "options": [
+        "\\dfrac{5}{36}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{11}{36}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 + 6 − 1 = 11 outcomes have a 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability of exactly one 6?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability of exactly one 6?}",
+      "options": [
+        "\\dfrac{11}{36}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{5}{18}"
+      ],
+      "correctIndex": 3,
+      "explanation": "11 outcomes have a 6; take away (6, 6): 10 of 36 = 5/18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type how many outcomes have at least one 5.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type how many outcomes have at least one 5.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 + 6 − 1 = 11, as (5, 5) is counted once.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does \"A or B\" mean when \"or\" is inclusive?",
+      "latex": "\\text{What does \"A or B\" mean when \"or\" is inclusive?}",
+      "options": [
+        "\\text{Both A and B only}",
+        "\\text{A or B or both}",
+        "\\text{Neither A nor B}",
+        "\\text{A or B but not both}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inclusive \"or\" includes the outcomes where both happen.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is 7 or 11?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is 7 or 11?}",
+      "options": [
+        "\\dfrac{2}{9}",
+        "\\dfrac{7}{36}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{18}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6 ways for 7 and 2 ways for 11: 8 of 36 = 2/9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability of a double or a total of 8?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability of a double}\\\\ \\text{or a total of 8?}",
+      "options": [
+        "\\dfrac{11}{36}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{5}{18}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 doubles + 5 ways for 8 − 1 for (4, 4) = 10 of 36 = 5/18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability of at least one even number. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability of at least one even number.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/4",
+        "0.75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both odd: 9 outcomes. 36 − 9 = 27 of 36 = 3/4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a head or a 6, or both?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a head or a 6, or both?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{7}{12}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 heads + T6 = 7 of 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a die is rolled. What is the probability of a head or a 6, but not both?",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{What is the probability of a head or a}\\\\ \\text{6, but not both?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{7}{12}"
+      ],
+      "correctIndex": 0,
+      "explanation": "H1 to H5 and T6: 6 of 12 = 1/2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair spinner numbered 1 to 4 is spun twice. Type the probability of at least one 1. Type a fraction in simplest form.",
+      "latex": "\\text{A fair spinner numbered 1 to 4 is spun twice.}\\\\ \\text{Type the probability of at least one 1.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "7/16",
+        "0.4375"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 + 4 − 1 = 7 of 16.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that neither die shows a 1?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that neither}\\\\ \\text{die shows a 1?}",
+      "options": [
+        "\\dfrac{25}{36}",
+        "\\dfrac{5}{6}",
+        "\\dfrac{11}{36}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 × 5 = 25 of 36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that both dice show more than 4?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that both dice}\\\\ \\text{show more than 4?}",
+      "options": [
+        "\\dfrac{1}{36}",
+        "\\dfrac{2}{9}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each die 5 or 6: 2 × 2 = 4 of 36 = 1/9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin is tossed and a die is rolled. Type how many outcomes have a head or an even number, or both.",
+      "latex": "\\text{A coin is tossed and a die is rolled.}\\\\ \\text{Type how many outcomes have a head or an even}\\\\ \\text{number, or both.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 heads + T2, T4, T6 = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair spinner numbered 1 to 3 is spun twice. What is the probability of at least one 3?",
+      "latex": "\\text{A fair spinner numbered 1 to 3 is spun twice.}\\\\ \\text{What is the probability of at least one 3?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{5}{9}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 + 3 − 1 = 5 of 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is at least 10?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total}\\\\ \\text{is at least 10?}",
+      "options": [
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Totals 10, 11, 12: 3 + 2 + 1 = 6 of 36 = 1/6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is at most 4. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is at most 4.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Totals 2, 3, 4: 1 + 2 + 3 = 6 of 36 = 1/6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tep8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bag A has 1 red and 2 blue balls. Bag B has 2 red and 1 blue ball. One ball is taken from each bag. What is the probability both are red?",
+      "latex": "\\text{Bag A has 1 red and 2 blue balls.}\\\\ \\text{Bag B has 2 red and 1 blue ball.}\\\\ \\text{One ball is taken from each bag.}\\\\ \\text{What is the probability both are red?}",
+      "options": [
+        "\\dfrac{2}{9}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{9}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 3 = 9 pairs. Red–red: 1 × 2 = 2 pairs. 2/9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bag A has 1 red and 2 blue balls. Bag B has 2 red and 1 blue ball. One ball is taken from each bag. Type the probability both are blue. Type a fraction in simplest form.",
+      "latex": "\\text{Bag A has 1 red and 2 blue balls.}\\\\ \\text{Bag B has 2 red and 1 blue ball.}\\\\ \\text{One ball is taken from each bag.}\\\\ \\text{Type the probability both are blue.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Blue–blue: 2 × 1 = 2 of 9 pairs.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Bag A has 1 red and 2 blue balls. Bag B has 2 red and 1 blue ball. One ball is taken from each bag. What is the probability they are different colours?",
+      "latex": "\\text{Bag A has 1 red and 2 blue balls.}\\\\ \\text{Bag B has 2 red and 1 blue ball.}\\\\ \\text{One ball is taken from each bag.}\\\\ \\text{What is the probability they are}\\\\ \\text{different colours?}",
+      "options": [
+        "\\dfrac{4}{9}",
+        "\\dfrac{2}{9}",
+        "\\dfrac{5}{9}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Red–blue: 1 × 1 = 1. Blue–red: 2 × 2 = 4. 5 of 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Spinner A shows red or blue. Spinner B shows 1, 2, 3 or 4. Both are fair and are spun. What is the probability of red or a 4, or both?",
+      "latex": "\\text{Spinner A shows red or blue.}\\\\ \\text{Spinner B shows 1, 2, 3 or 4.}\\\\ \\text{Both are fair and are spun.}\\\\ \\text{What is the probability of red or a 4, or both?}",
+      "options": [
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{8}",
+        "\\dfrac{5}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 red outcomes + blue–4 = 5 of 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type how many outcomes have a product of 12.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type how many outcomes have a product of 12.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(2, 6), (6, 2), (3, 4), (4, 3): 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the product is even?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the product is even?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The product is odd only when both are odd: 9 outcomes. 27 of 36 = 3/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the product is odd?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the product is odd?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{9}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both must be odd: 3 × 3 = 9 of 36 = 1/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ari and Ben each roll one die. Type the probability that Ari rolls higher than Ben. Type a fraction in simplest form.",
+      "latex": "\\text{Ari and Ben each roll one die.}\\\\ \\text{Type the probability that Ari rolls higher than}\\\\ \\text{Ben. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "36 − 6 ties = 30, half of them Ari higher: 15 of 36 = 5/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed 200 times. About how many times would you expect at least one head?",
+      "latex": "\\text{Two coins are tossed 200 times.}\\\\ \\text{About how many times would you expect at}\\\\ \\text{least one head?}",
+      "options": [
+        "150",
+        "50",
+        "100",
+        "75"
+      ],
+      "correctIndex": 0,
+      "explanation": "P = 3/4. 200 × 3/4 = 150.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "You win if the total of two dice is 2, 3 or 12. What is the probability you win?",
+      "latex": "\\text{You win if the total of two dice is 2, 3 or 12.}\\\\ \\text{What is the probability you win?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 + 2 + 1 = 4 of 36 = 1/9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 360 times. Type how many times you would expect at least one 6.",
+      "latex": "\\text{Two dice are rolled 360 times.}\\\\ \\text{Type how many times you would expect}\\\\ \\text{at least one 6.}",
+      "acceptedAnswers": [
+        "110"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P = 11/36. 360 × 11/36 = 110.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the numbers differ by at least 3?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the numbers differ}\\\\ \\text{by at least 3?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Differences 3, 4, 5: 6 + 4 + 2 = 12 of 36 = 1/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed. What is the probability of a head on the first coin or the second coin, but not both?",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{What is the probability of a head on the first}\\\\ \\text{coin or the second coin, but not both?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "HT and TH: 2 of 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Spinner A is numbered 1 to 5. Spinner B shows 1 or 2. Both are fair and are spun. Type the probability that the total is 4. Type a fraction in simplest form.",
+      "latex": "\\text{Spinner A is numbered 1 to 5.}\\\\ \\text{Spinner B shows 1 or 2.}\\\\ \\text{Both are fair and are spun.}\\\\ \\text{Type the probability that the total is 4.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/5",
+        "0.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(2, 2) and (3, 1): 2 of 10 = 1/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam says the chance of at least one 6 in two rolls of a die is 1/6 + 1/6. What is wrong?",
+      "latex": "\\text{Sam says the chance of at least one 6 in two rolls}\\\\ \\text{of a die is } \\dfrac{1}{6}+\\dfrac{1}{6}\\text{. What is wrong?}",
+      "options": [
+        "\\text{It should be }\\dfrac{1}{36}",
+        "\\text{Nothing is wrong}",
+        "\\text{It should be }\\dfrac{1}{2}",
+        "\\text{Sam counts (6, 6) twice}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1/6 + 1/6 = 12/36, but (6, 6) is in both parts. The answer is 11/36.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is a prime number?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is}\\\\ \\text{a prime number?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{7}{18}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Totals 2, 3, 5, 7, 11: 1 + 2 + 4 + 6 + 2 = 15 of 36 = 5/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin is tossed and a fair spinner numbered 1 to 5 is spun. What is the probability of a tail and an odd number?",
+      "latex": "\\text{A coin is tossed and a fair}\\\\ \\text{spinner numbered 1 to 5 is spun.}\\\\ \\text{What is the probability of a tail and}\\\\ \\text{an odd number?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "T1, T3, T5: 3 of 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed. Type the probability of exactly one head as a decimal.",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of exactly one}\\\\ \\text{head as a decimal.}",
+      "acceptedAnswers": [
+        "0.5",
+        "1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "HT and TH: 2 of 4 = 0.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tep8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a game, you score if the total of two dice is at least 9. What is the probability you score?",
+      "latex": "\\text{In a game, you score if the total of two dice is}\\\\ \\text{at least 9. What is the probability you score?}",
+      "options": [
+        "\\dfrac{5}{18}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{4}{9}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Totals 9, 10, 11, 12: 4 + 3 + 2 + 1 = 10 of 36 = 5/18.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type how many outcomes have the first die higher than the second.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type how many outcomes have the first die higher}\\\\ \\text{than the second.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "36 − 6 doubles = 30. Half of these: 15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability of at least one 6 or a total of 7?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability of at least one 6}\\\\ \\text{or a total of 7?}",
+      "options": [
+        "\\dfrac{5}{12}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{17}{36}",
+        "\\dfrac{11}{36}"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 outcomes have a 6. Totals of 7 without a 6: (2, 5), (5, 2), (3, 4), (4, 3). 15 of 36 = 5/12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lock code is two letters from A, B, C and D, and letters may repeat. What is the probability of guessing the code in one try?",
+      "latex": "\\text{A lock code is two letters from A,}\\\\ \\text{B, C and D, and letters may repeat.}\\\\ \\text{What is the probability of guessing the}\\\\ \\text{code in one try?}",
+      "options": [
+        "\\dfrac{1}{8}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{16}",
+        "\\dfrac{1}{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × 4 = 16 codes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that neither die is a 6. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that neither die is a 6.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "25/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5 × 5 = 25 of 36.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that neither die shows a 1 or a 6?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that neither die}\\\\ \\text{shows a 1 or a 6?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{5}{9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each die 2 to 5: 4 × 4 = 16 of 36 = 4/9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the first die is a 6 or the total is 7, but not both?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the first die is a 6}\\\\ \\text{or the total is 7, but not both?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{11}{36}",
+        "\\dfrac{5}{18}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 + 6 − 2 × 1 for (6, 1) = 10 of 36 = 5/18.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A code is two letters from A, B, C and D, and letters may repeat. Type how many codes are possible.",
+      "latex": "\\text{A code is two letters from A, B,}\\\\ \\text{C and D, and letters may repeat.}\\\\ \\text{Type how many codes are possible.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 = 16.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two fair spinners are each numbered 1 to 3 and are spun. What is the probability that the product is at least 4?",
+      "latex": "\\text{Two fair spinners are each}\\\\ \\text{numbered 1 to 3 and are spun.}\\\\ \\text{What is the probability that the product}\\\\ \\text{is at least 4?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{5}{9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(2, 2), (2, 3), (3, 2), (3, 3): 4 of 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled 90 times. About how many times would you expect a total of at least 10?",
+      "latex": "\\text{Two dice are rolled 90 times.}\\\\ \\text{About how many times would you expect a total}\\\\ \\text{of at least 10?}",
+      "options": [
+        "9",
+        "30",
+        "10",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "P = 6/36 = 1/6. 90 × 1/6 = 15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 120 times. Type how many doubles you would expect.",
+      "latex": "\\text{Two dice are rolled 120 times.}\\\\ \\text{Type how many doubles you would expect.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P = 1/6. 120 × 1/6 = 20.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia wins if two dice show the same number. Leo wins if the total is 7. Who is more likely to win?",
+      "latex": "\\text{Mia wins if two dice show the same number.}\\\\ \\text{Leo wins if the total is 7.}\\\\ \\text{Who is more likely to win?}",
+      "options": [
+        "\\text{Leo}",
+        "\\text{They are equally likely}",
+        "\\text{You can’t tell}",
+        "\\text{Mia}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both events have 6 outcomes out of 36.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is a multiple of 3?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is a}\\\\ \\text{multiple of 3?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{5}{18}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Totals 3, 6, 9, 12: 2 + 5 + 4 + 1 = 12 of 36 = 1/3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is odd and at least one die is a 5. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total}\\\\ \\text{is odd and at least one die is a 5.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(5, 2), (5, 4), (5, 6), (2, 5), (4, 5), (6, 5): 6 of 36 = 1/6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that at least one die shows 4 or more?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that at least one die}\\\\ \\text{shows 4 or more?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both 3 or less: 9 outcomes. 27 of 36 = 3/4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella lists the outcomes for two coins as HH, HT and TT. She says the probability of HH is 1/3. What is the correct probability?",
+      "latex": "\\text{Ella lists the outcomes for two coins as HH, HT}\\\\ \\text{and TT. She says the probability of HH is } \\dfrac{1}{3}\\text{.}\\\\ \\text{What is the correct probability?}",
+      "options": [
+        "\\text{It is }\\dfrac{1}{2}",
+        "\\text{It is }\\dfrac{2}{3}",
+        "\\text{She missed TH, so it is }\\dfrac{1}{4}",
+        "\\text{She is correct}"
+      ],
+      "correctIndex": 2,
+      "explanation": "HT and TH are different outcomes, so there are 4 outcomes and P(HH) = 1/4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. What is the probability that the total is 8 and both numbers are odd?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is 8 and}\\\\ \\text{both numbers are odd?}",
+      "options": [
+        "\\dfrac{1}{9}",
+        "\\dfrac{5}{36}",
+        "\\dfrac{1}{18}",
+        "\\dfrac{1}{36}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(3, 5) and (5, 3): 2 of 36 = 1/18.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tep8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Spinner A shows red, blue or green. Spinner B shows red or blue. Both are fair and are spun. Type the probability that both show the same colour. Type a fraction in simplest form.",
+      "latex": "\\text{Spinner A shows red, blue or green.}\\\\ \\text{Spinner B shows red or blue.}\\\\ \\text{Both are fair and are spun.}\\\\ \\text{Type the probability that both show the same}\\\\ \\text{colour. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Red–red and blue–blue: 2 of 6 = 1/3.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

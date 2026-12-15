@@ -93,6 +93,16 @@ def wrap_para(tokens):
     n = len(tokens)
     if n == 0: return []
     ends = sentence_ends(tokens)
+    # Sentence spans and widths (Claude, 15 Dec 2026, from Muse's stage 4 test:
+    # a sentence that fits on one line should not be split over two).
+    tw = [max(1, len(re.sub(r'\\[a-zA-Z]+', '°', t[2]).replace('{','').replace('}',''))) for t in tokens]
+    sid, cur = [], 0
+    for idx in range(n):
+        sid.append(cur)
+        if idx in ends: cur += 1
+    swidth = {}
+    for idx in range(n):
+        swidth[sid[idx]] = swidth.get(sid[idx], -1) + tw[idx] + 1
     INF = float('inf')
     dp = [INF]*(n+1); nxt = [None]*(n+1); dp[n] = 0
     for i in range(n-1, -1, -1):
@@ -112,6 +122,8 @@ def wrap_para(tokens):
                     # does that sentence finish within this line?
                     if not any(b2 in ends for b2 in range(b+1, j+1)) and not last:
                         cost += 30000
+            if not last and sid[j] == sid[j+1] and swidth[sid[j]] <= MAXW:
+                cost += 25000                      # splits a sentence that fits on one line
             if not last:
                 endvis = tokens[j][2].rstrip('.,')
                 nextvis = tokens[j+1][2].strip('.,?!')

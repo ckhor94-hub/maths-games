@@ -476,8 +476,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bike wheel has a radius of 35 cm. How far does it travel in 10 full turns, in metres? Round to 1 decimal place.",
-      "latex": "\\text{A bike wheel has a radius of 35 cm.}\\\\ \\text{How far does it travel in 10 full turns, in}\\\\ \\text{metres? Round to 1 decimal place.}",
+      "prompt": "A bike wheel has a radius of 35 cm. How many metres does it travel in 10 full turns? Round to 1 decimal place.",
+      "latex": "\\text{A bike wheel has a radius of 35 cm.}\\\\ \\text{How many metres does it travel in 10 full turns?}\\\\ \\text{Round to 1 decimal place.}",
       "options": [
         "2.2\\text{ m}",
         "3.8\\text{ m}",
@@ -971,7 +971,7 @@
         "31\\text{ cm}"
       ],
       "correctIndex": 1,
-      "explanation": "d = C ÷ π = 31.4 ÷ π ≈ 10 cm.",
+      "explanation": "d = C/π = 31.4/π ≈ 10 cm.",
       "estimatedSeconds": 60
     },
     {
@@ -987,7 +987,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "r² = 78.5 ÷ π ≈ 25, so r ≈ 5 cm.",
+      "explanation": "r² = 78.5/π ≈ 25, so r ≈ 5 cm.",
       "estimatedSeconds": 60
     },
     {
@@ -1023,7 +1023,7 @@
         "3.7\\text{ cm}"
       ],
       "correctIndex": 0,
-      "explanation": "r = C ÷ 2π = 44 ÷ 2π ≈ 7.0 cm.",
+      "explanation": "r = C/(2π) = 44/(2π) ≈ 7.0 cm.",
       "estimatedSeconds": 60
     },
     {
@@ -1091,7 +1091,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "r² = 154 ÷ π ≈ 49, so r ≈ 7 cm and d ≈ 14 cm.",
+      "explanation": "r² = 154/π ≈ 49, so r ≈ 7 cm and d ≈ 14 cm.",
       "estimatedSeconds": 60
     },
     {
@@ -1143,7 +1143,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "r = 62.8 ÷ 2π ≈ 10 m.",
+      "explanation": "r = 62.8/(2π) ≈ 10 m.",
       "estimatedSeconds": 60
     },
     {
@@ -1405,7 +1405,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Whole cake: π × 12² ≈ 452.4 cm². 452.4 ÷ 8 ≈ 57 cm².",
+      "explanation": "Whole cake: π × 12² ≈ 452.4 cm². 452.4/8 ≈ 57 cm².",
       "estimatedSeconds": 70
     },
     {
@@ -1457,7 +1457,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "One turn = 2 × π × 30 ≈ 188.5 cm. 10 000 ÷ 188.5 ≈ 53.05, so 53 full turns.",
+      "explanation": "One turn = 2 × π × 30 ≈ 188.5 cm. 10 000/188.5 ≈ 53.05, so 53 full turns.",
       "estimatedSeconds": 70
     },
     {
@@ -1562,7 +1562,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "r² = 200 ÷ π ≈ 63.7, so r ≈ 8.0 cm.",
+      "explanation": "r² = 200/π ≈ 63.7, so r ≈ 8.0 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1580,7 +1580,7 @@
         "12.57\\text{ m}^{2}"
       ],
       "correctIndex": 0,
-      "explanation": "r = 6.28 ÷ 2π ≈ 1 m. A = π × 1² ≈ 3.14 m².",
+      "explanation": "r = 6.28/(2π) ≈ 1 m. A = π × 1² ≈ 3.14 m².",
       "estimatedSeconds": 70
     },
     {
@@ -1598,7 +1598,7 @@
         "63\\text{ cm}^{2}"
       ],
       "correctIndex": 0,
-      "explanation": "r = 50 ÷ 2π ≈ 7.96 cm. A = π × 7.96² ≈ 199 cm².",
+      "explanation": "r = 50/(2π) ≈ 7.96 cm. A = π × 7.96² ≈ 199 cm².",
       "estimatedSeconds": 85
     },
     {
@@ -1650,7 +1650,7 @@
         "250\\text{ cm}"
       ],
       "correctIndex": 0,
-      "explanation": "One turn = 1000 ÷ 400 = 2.5 m = 250 cm. d = 250 ÷ π ≈ 80 cm.",
+      "explanation": "One turn = 1000/400 = 2.5 m = 250 cm. d = 250/π ≈ 80 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1684,7 +1684,7 @@
         "\\text{The circle, by about 7 cm²}"
       ],
       "correctIndex": 2,
-      "explanation": "Square: 10 × 10 = 100 cm². Circle: r = 40 ÷ 2π ≈ 6.37 cm, A ≈ 127.3 cm².",
+      "explanation": "Square: 10 × 10 = 100 cm². Circle: r = 40/(2π) ≈ 6.37 cm, A ≈ 127.3 cm².",
       "estimatedSeconds": 85
     },
     {
@@ -1719,7 +1719,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(30 ÷ 20)² = 1.5² = 2.25.",
+      "explanation": "(30/20)² = 1.5² = 2.25.",
       "estimatedSeconds": 85
     },
     {
@@ -1755,7 +1755,7 @@
         "8.0\\text{ m}"
       ],
       "correctIndex": 1,
-      "explanation": "r² = 50 ÷ π ≈ 15.9, so r ≈ 4.0 m.",
+      "explanation": "r² = 50/π ≈ 15.9, so r ≈ 4.0 m.",
       "estimatedSeconds": 85
     },
     {
@@ -1772,7 +1772,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "πr + 2r = 36, so r = 36 ÷ (π + 2) ≈ 7.0 cm.",
+      "explanation": "πr + 2r = 36, so r = 36/(π + 2) ≈ 7.0 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1808,7 +1808,7 @@
         "\\$1508"
       ],
       "correctIndex": 2,
-      "explanation": "r² = 314 ÷ π ≈ 100, so r ≈ 10 m. C ≈ 62.8 m. 62.8 × 12 ≈ $754.",
+      "explanation": "r² = 314/π ≈ 100, so r ≈ 10 m. C ≈ 62.8 m. 62.8 × 12 ≈ $754.",
       "estimatedSeconds": 85
     },
     {

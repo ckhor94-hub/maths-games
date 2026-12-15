@@ -1,0 +1,1908 @@
+{
+  "slug": "two-way-tables-venn-year8",
+  "title": "Two-Way Tables and Venn Diagrams",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "twv8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The two-way table shows pets owned by students. Two-way table with columns Dog, No dog, Total. Cat: 4, 6, 10. No cat: 9, 11, 20. Total: 13, 17, 30. How many students have a cat and a dog?",
+      "latex": "\\text{The two-way table shows pets owned by students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Dog} & \\text{No dog} & \\text{Total}\\\\ \\hline \\text{Cat} & 4 & 6 & 10\\\\ \\text{No cat} & 9 & 11 & 20\\\\ \\text{Total} & 13 & 17 & 30 \\end{array}\\\\ \\text{How many students have a cat and a dog?}",
+      "options": [
+        "9",
+        "4",
+        "6",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Row Cat, column Dog: 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The two-way table shows pets owned by students. Two-way table with columns Dog, No dog, Total. Cat: 4, 6, 10. No cat: 9, 11, 20. Total: 13, 17, 30. Type how many students were surveyed.",
+      "latex": "\\text{The two-way table shows pets owned by students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Dog} & \\text{No dog} & \\text{Total}\\\\ \\hline \\text{Cat} & 4 & 6 & 10\\\\ \\text{No cat} & 9 & 11 & 20\\\\ \\text{Total} & 13 & 17 & 30 \\end{array}\\\\ \\text{Type how many students were surveyed.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The grand total is 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The two-way table shows pets owned by students. Two-way table with columns Dog, No dog, Total. Cat: 4, 6, 10. No cat: 9, 11, 20. Total: 13, 17, 30. How many students have no cat?",
+      "latex": "\\text{The two-way table shows pets owned by students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Dog} & \\text{No dog} & \\text{Total}\\\\ \\hline \\text{Cat} & 4 & 6 & 10\\\\ \\text{No cat} & 9 & 11 & 20\\\\ \\text{Total} & 13 & 17 & 30 \\end{array}\\\\ \\text{How many students have no cat?}",
+      "options": [
+        "20",
+        "9",
+        "11",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Row No cat total: 9 + 11 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The two-way table shows pets owned by students. Two-way table with columns Dog, No dog, Total. Cat: 4, 6, 10. No cat: 9, 11, 20. Total: 13, 17, 30. What is the probability that a student has a cat and no dog?",
+      "latex": "\\text{The two-way table shows pets owned by students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Dog} & \\text{No dog} & \\text{Total}\\\\ \\hline \\text{Cat} & 4 & 6 & 10\\\\ \\text{No cat} & 9 & 11 & 20\\\\ \\text{Total} & 13 & 17 & 30 \\end{array}\\\\ \\text{What is the probability that a student has a}\\\\ \\text{cat and no dog?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{15}",
+        "\\dfrac{6}{10}",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 of 30 = 1/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows how students get to school. One number is missing. Two-way table with columns Junior, Senior, Total. Walk: 12, ?, 20. Bus: 15, 5, 20. Total: 27, 13, 40. Type the missing number.",
+      "latex": "\\text{The table shows how students get to school.}\\\\ \\text{One number is missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Junior} & \\text{Senior} & \\text{Total}\\\\ \\hline \\text{Walk} & 12 & ? & 20\\\\ \\text{Bus} & 15 & 5 & 20\\\\ \\text{Total} & 27 & 13 & 40 \\end{array}\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Walk total 20. 20 − 12 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows how students get to school. One number is missing. Two-way table with columns Junior, Senior, Total. Walk: 12, ?, 20. Bus: 15, 5, 20. Total: 27, 13, 40. How many juniors are there?",
+      "latex": "\\text{The table shows how students get to school.}\\\\ \\text{One number is missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Junior} & \\text{Senior} & \\text{Total}\\\\ \\hline \\text{Walk} & 12 & ? & 20\\\\ \\text{Bus} & 15 & 5 & 20\\\\ \\text{Total} & 27 & 13 & 40 \\end{array}\\\\ \\text{How many juniors are there?}",
+      "options": [
+        "15",
+        "27",
+        "20",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 + 15 = 27.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a Venn diagram, where do you write people who are in both groups?",
+      "latex": "\\text{In a Venn diagram, where do you write people who}\\\\ \\text{are in both groups?}",
+      "options": [
+        "\\text{In the overlap of the circles}",
+        "\\text{In the box title}",
+        "\\text{Outside both circles}",
+        "\\text{In the left circle only}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The overlap holds the people in both groups.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows students: 7 only soccer, 5 only tennis, 3 both and 5 neither. How many students play soccer?",
+      "latex": "\\text{A Venn diagram shows students: 7 only}\\\\ \\text{soccer, 5 only tennis, 3 both and 5 neither.}\\\\ \\text{How many students play soccer?}",
+      "options": [
+        "15",
+        "3",
+        "10",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "7 only + 3 both = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram shows students: 7 only soccer, 5 only tennis, 3 both and 5 neither. Type how many students there are.",
+      "latex": "\\text{A Venn diagram shows students: 7 only}\\\\ \\text{soccer, 5 only tennis, 3 both and 5 neither.}\\\\ \\text{Type how many students there are.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 + 3 + 5 + 5 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows students: 7 only soccer, 5 only tennis, 3 both and 5 neither. How many play neither sport?",
+      "latex": "\\text{A Venn diagram shows students: 7 only}\\\\ \\text{soccer, 5 only tennis, 3 both and 5 neither.}\\\\ \\text{How many play neither sport?}",
+      "options": [
+        "15",
+        "5",
+        "20",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "The number outside both circles is 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two events cannot happen at the same time. What are they called?",
+      "latex": "\\text{Two events cannot happen at the same time.}\\\\ \\text{What are they called?}",
+      "options": [
+        "\\text{Equally likely}",
+        "\\text{Certain}",
+        "\\text{Mutually exclusive}",
+        "\\text{Complementary}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mutually exclusive events have no outcomes in common.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is rolled. Which two events are mutually exclusive?",
+      "latex": "\\text{A die is rolled.}\\\\ \\text{Which two events are mutually exclusive?}",
+      "options": [
+        "\\text{Rolling a 1 and rolling an even number}",
+        "\\text{Rolling a 2 and rolling an even number}",
+        "\\text{Rolling a 6 and rolling more than 3}",
+        "\\text{Rolling less than 4 and rolling an odd number}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 is odd, so it can never be even at the same time.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows if students like sport. Two-way table with columns Yes, No, Total. Year 7: 14, 6, 20. Year 8: 10, 10, 20. Total: 24, 16, 40. Type how many students said yes.",
+      "latex": "\\text{The table shows if students like sport.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 7} & 14 & 6 & 20\\\\ \\text{Year 8} & 10 & 10 & 20\\\\ \\text{Total} & 24 & 16 & 40 \\end{array}\\\\ \\text{Type how many students said yes.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 + 10 = 24.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows if students like sport. Two-way table with columns Yes, No, Total. Year 7: 14, 6, 20. Year 8: 10, 10, 20. Total: 24, 16, 40. What is the probability that a student chosen at random is in Year 8 and said no?",
+      "latex": "\\text{The table shows if students like sport.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 7} & 14 & 6 & 20\\\\ \\text{Year 8} & 10 & 10 & 20\\\\ \\text{Total} & 24 & 16 & 40 \\end{array}\\\\ \\text{What is the probability that a student chosen at}\\\\ \\text{random is in Year 8 and said no?}",
+      "options": [
+        "\\dfrac{5}{12}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10 of 40 = 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows if students like sport. Two-way table with columns Yes, No, Total. Year 7: 14, 6, 20. Year 8: 10, 10, 20. Total: 24, 16, 40. What is the probability that a student chosen at random said yes?",
+      "latex": "\\text{The table shows if students like sport.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 7} & 14 & 6 & 20\\\\ \\text{Year 8} & 10 & 10 & 20\\\\ \\text{Total} & 24 & 16 & 40 \\end{array}\\\\ \\text{What is the probability that a student chosen at}\\\\ \\text{random said yes?}",
+      "options": [
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{7}{20}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "24 of 40 = 3/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows if students like sport. Two-way table with columns Yes, No, Total. Year 7: 14, 6, 20. Year 8: 10, 10, 20. Total: 24, 16, 40. Type how many Year 7 students were surveyed.",
+      "latex": "\\text{The table shows if students like sport.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 7} & 14 & 6 & 20\\\\ \\text{Year 8} & 10 & 10 & 20\\\\ \\text{Total} & 24 & 16 & 40 \\end{array}\\\\ \\text{Type how many Year 7 students were surveyed.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 + 6 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a Venn diagram, what does the region outside both circles show?",
+      "latex": "\\text{In a Venn diagram, what does the region outside}\\\\ \\text{both circles show?}",
+      "options": [
+        "\\text{Only the first group}",
+        "\\text{Both groups}",
+        "\\text{Neither group}",
+        "\\text{Everyone}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Outside both circles means in neither group.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram shows students: 6 only maths club, 4 only chess club, 2 both and 8 neither. Type how many students are in chess club.",
+      "latex": "\\text{A Venn diagram shows students: 6 only maths}\\\\ \\text{club, 4 only chess club, 2 both and 8 neither.}\\\\ \\text{Type how many students are in chess club.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 both + 4 only chess = 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "twv8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows 40 people. Two-way table with columns Glasses, No glasses, Total. Left-handed: 3, 5, 8. Right-handed: 9, 23, 32. Total: 12, 28, 40. What is the probability that a person is left-handed?",
+      "latex": "\\text{The table shows 40 people.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Glasses} & \\text{No glasses} & \\text{Total}\\\\ \\hline \\text{Left-handed} & 3 & 5 & 8\\\\ \\text{Right-handed} & 9 & 23 & 32\\\\ \\text{Total} & 12 & 28 & 40 \\end{array}\\\\ \\text{What is the probability that a person}\\\\ \\text{is left-handed?}",
+      "options": [
+        "\\dfrac{3}{40}",
+        "\\dfrac{3}{8}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 of 40 = 1/5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows 40 people. Two-way table with columns Glasses, No glasses, Total. Left-handed: 3, 5, 8. Right-handed: 9, 23, 32. Total: 12, 28, 40. Type the probability that a person wears glasses. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows 40 people.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Glasses} & \\text{No glasses} & \\text{Total}\\\\ \\hline \\text{Left-handed} & 3 & 5 & 8\\\\ \\text{Right-handed} & 9 & 23 & 32\\\\ \\text{Total} & 12 & 28 & 40 \\end{array}\\\\ \\text{Type the probability that a person wears glasses.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/10",
+        "0.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 of 40 = 3/10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows 40 people. Two-way table with columns Glasses, No glasses, Total. Left-handed: 3, 5, 8. Right-handed: 9, 23, 32. Total: 12, 28, 40. What is the probability that a person is right-handed with no glasses?",
+      "latex": "\\text{The table shows 40 people.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Glasses} & \\text{No glasses} & \\text{Total}\\\\ \\hline \\text{Left-handed} & 3 & 5 & 8\\\\ \\text{Right-handed} & 9 & 23 & 32\\\\ \\text{Total} & 12 & 28 & 40 \\end{array}\\\\ \\text{What is the probability that a person is}\\\\ \\text{right-handed with no glasses?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{23}{32}",
+        "\\dfrac{23}{40}",
+        "\\dfrac{9}{40}"
+      ],
+      "correctIndex": 2,
+      "explanation": "23 of 40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Complete the table. Two-way table with columns Bus, Car, Total. Boys: 9, ?, 16. Girls: ?, 6, ?. Total: 17, ?, 30. How many boys travel by car?",
+      "latex": "\\text{Complete the table.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Bus} & \\text{Car} & \\text{Total}\\\\ \\hline \\text{Boys} & 9 & ? & 16\\\\ \\text{Girls} & ? & 6 & ?\\\\ \\text{Total} & 17 & ? & 30 \\end{array}\\\\ \\text{How many boys travel by car?}",
+      "options": [
+        "6",
+        "7",
+        "16",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "16 − 9 = 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Complete the table. Two-way table with columns Bus, Car, Total. Boys: 9, ?, 16. Girls: ?, 6, ?. Total: 17, ?, 30. Type how many girls travel by bus.",
+      "latex": "\\text{Complete the table.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Bus} & \\text{Car} & \\text{Total}\\\\ \\hline \\text{Boys} & 9 & ? & 16\\\\ \\text{Girls} & ? & 6 & ?\\\\ \\text{Total} & 17 & ? & 30 \\end{array}\\\\ \\text{Type how many girls travel by bus.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "17 − 9 = 8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Complete the table. Two-way table with columns Bus, Car, Total. Boys: 9, ?, 16. Girls: ?, 6, ?. Total: 17, ?, 30. How many girls are there?",
+      "latex": "\\text{Complete the table.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Bus} & \\text{Car} & \\text{Total}\\\\ \\hline \\text{Boys} & 9 & ? & 16\\\\ \\text{Girls} & ? & 6 & ?\\\\ \\text{Total} & 17 & ? & 30 \\end{array}\\\\ \\text{How many girls are there?}",
+      "options": [
+        "8",
+        "14",
+        "6",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Girls by bus: 17 − 9 = 8. 8 + 6 = 14.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows people: 9 only swim, 11 only run, 6 both and 4 neither. What is the probability that a person does both?",
+      "latex": "\\text{A Venn diagram shows people: 9 only}\\\\ \\text{swim, 11 only run, 6 both and 4 neither.}\\\\ \\text{What is the probability that a person does both?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{6}{26}",
+        "\\dfrac{1}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 of 30 = 1/5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram shows people: 9 only swim, 11 only run, 6 both and 4 neither. Type the probability that a person runs. Type a fraction in simplest form.",
+      "latex": "\\text{A Venn diagram shows people: 9 only}\\\\ \\text{swim, 11 only run, 6 both and 4 neither.}\\\\ \\text{Type the probability that a person runs.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "17/30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 + 11 = 17 of 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows people: 9 only swim, 11 only run, 6 both and 4 neither. What is the probability that a person swims but does not run?",
+      "latex": "\\text{A Venn diagram shows people: 9 only}\\\\ \\text{swim, 11 only run, 6 both and 4 neither.}\\\\ \\text{What is the probability that a person swims}\\\\ \\text{but does not run?}",
+      "options": [
+        "\\dfrac{3}{10}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{9}{26}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "9 of 30 = 3/10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey asked 30 people if they swim or run. Two-way table with columns Run, Not run, Total. Swim: ?, ?, 15. Not swim: ?, ?, 15. Total: 17, 13, 30. 9 swim only, 6 do both, 11 run only and 4 do neither. Which number goes in the Swim and Not run cell?",
+      "latex": "\\text{A survey asked 30 people if they swim or run.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Run} & \\text{Not run} & \\text{Total}\\\\ \\hline \\text{Swim} & ? & ? & 15\\\\ \\text{Not swim} & ? & ? & 15\\\\ \\text{Total} & 17 & 13 & 30 \\end{array}\\\\ \\text{9 swim only, 6 do both, 11}\\\\ \\text{run only and 4 do neither.}\\\\ \\text{Which number goes in the Swim and Not run cell?}",
+      "options": [
+        "9",
+        "11",
+        "6",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Swim and not run is swim only: 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of events is mutually exclusive when a card is picked from cards numbered 1 to 10?",
+      "latex": "\\text{Which pair of events is mutually exclusive when a}\\\\ \\text{card is picked from cards numbered 1 to 10?}",
+      "options": [
+        "\\text{A multiple of 5 and an even number}",
+        "\\text{A number less than 4 and a number more than 7}",
+        "\\text{A number less than 5 and an odd number}",
+        "\\text{An even number and a multiple of 3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "No number is both less than 4 and more than 7.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram shows people: 10 only pizza, 12 only pasta, 0 both and 3 neither. Type how many people like both.",
+      "latex": "\\text{A Venn diagram shows people: 10 only}\\\\ \\text{pizza, 12 only pasta, 0 both and 3 neither.}\\\\ \\text{Type how many people like both.}",
+      "acceptedAnswers": [
+        "0"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The overlap shows 0.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows people: 10 only pizza, 12 only pasta, 0 both and 3 neither. What can you say about liking pizza and liking pasta in this group?",
+      "latex": "\\text{A Venn diagram shows people: 10 only}\\\\ \\text{pizza, 12 only pasta, 0 both and 3 neither.}\\\\ \\text{What can you say about liking pizza and liking}\\\\ \\text{pasta in this group?}",
+      "options": [
+        "\\text{Everyone likes both}",
+        "\\text{No one likes pizza}",
+        "\\text{They are complementary}",
+        "\\text{They are mutually exclusive}"
+      ],
+      "correctIndex": 3,
+      "explanation": "No one is in both, so the events are mutually exclusive. They are not complementary because 3 people like neither.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows drink orders. Two-way table with columns Hot, Cold, Total. Tea: 18, 4, 22. Coffee: 21, 7, 28. Total: 39, 11, 50. What fraction of orders were cold?",
+      "latex": "\\text{The table shows drink orders.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Hot} & \\text{Cold} & \\text{Total}\\\\ \\hline \\text{Tea} & 18 & 4 & 22\\\\ \\text{Coffee} & 21 & 7 & 28\\\\ \\text{Total} & 39 & 11 & 50 \\end{array}\\\\ \\text{What fraction of orders were cold?}",
+      "options": [
+        "\\dfrac{7}{50}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{11}{50}",
+        "\\dfrac{4}{22}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 + 7 = 11 of 50.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows drink orders. Two-way table with columns Hot, Cold, Total. Tea: 18, 4, 22. Coffee: 21, 7, 28. Total: 39, 11, 50. Type how many orders were tea.",
+      "latex": "\\text{The table shows drink orders.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Hot} & \\text{Cold} & \\text{Total}\\\\ \\hline \\text{Tea} & 18 & 4 & 22\\\\ \\text{Coffee} & 21 & 7 & 28\\\\ \\text{Total} & 39 & 11 & 50 \\end{array}\\\\ \\text{Type how many orders were tea.}",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 + 4 = 22.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows drink orders. Two-way table with columns Hot, Cold, Total. Tea: 18, 4, 22. Coffee: 21, 7, 28. Total: 39, 11, 50. What fraction of the hot drink orders are coffee?",
+      "latex": "\\text{The table shows drink orders.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Hot} & \\text{Cold} & \\text{Total}\\\\ \\hline \\text{Tea} & 18 & 4 & 22\\\\ \\text{Coffee} & 21 & 7 & 28\\\\ \\text{Total} & 39 & 11 & 50 \\end{array}\\\\ \\text{What fraction of the hot drink orders are coffee?}",
+      "options": [
+        "\\dfrac{7}{13}",
+        "\\dfrac{7}{25}",
+        "\\dfrac{21}{50}",
+        "\\dfrac{6}{13}"
+      ],
+      "correctIndex": 0,
+      "explanation": "39 hot orders; 21 are coffee. 21/39 = 7/13.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows drink orders. Two-way table with columns Hot, Cold, Total. Tea: 18, 4, 22. Coffee: 21, 7, 28. Total: 39, 11, 50. Type the probability that an order is hot coffee. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows drink orders.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Hot} & \\text{Cold} & \\text{Total}\\\\ \\hline \\text{Tea} & 18 & 4 & 22\\\\ \\text{Coffee} & 21 & 7 & 28\\\\ \\text{Total} & 39 & 11 & 50 \\end{array}\\\\ \\text{Type the probability that an order is hot coffee.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "21/50",
+        "0.42"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "21 of 50.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A two-way table has 4 inside cells. What must they add to?",
+      "latex": "\\text{A two-way table has 4 inside cells.}\\\\ \\text{What must they add to?}",
+      "options": [
+        "\\text{The first column total}",
+        "\\text{Zero}",
+        "\\text{The first row total}",
+        "\\text{The grand total}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Every person is in exactly one inside cell.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "twv8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows test results. Two-way table with columns Pass, Fail, Total. Studied: 42, 3, 45. Did not study: 15, 10, 25. Total: 57, 13, 70. What is the probability that a student passed?",
+      "latex": "\\text{The table shows test results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Pass} & \\text{Fail} & \\text{Total}\\\\ \\hline \\text{Studied} & 42 & 3 & 45\\\\ \\text{Did not study} & 15 & 10 & 25\\\\ \\text{Total} & 57 & 13 & 70 \\end{array}\\\\ \\text{What is the probability that a student passed?}",
+      "options": [
+        "\\dfrac{57}{70}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{13}{70}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "42 + 15 = 57 of 70.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows test results. Two-way table with columns Pass, Fail, Total. Studied: 42, 3, 45. Did not study: 15, 10, 25. Total: 57, 13, 70. What fraction of the students who studied passed?",
+      "latex": "\\text{The table shows test results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Pass} & \\text{Fail} & \\text{Total}\\\\ \\hline \\text{Studied} & 42 & 3 & 45\\\\ \\text{Did not study} & 15 & 10 & 25\\\\ \\text{Total} & 57 & 13 & 70 \\end{array}\\\\ \\text{What fraction of the students who studied passed?}",
+      "options": [
+        "\\dfrac{42}{57}",
+        "\\dfrac{1}{15}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{14}{15}"
+      ],
+      "correctIndex": 3,
+      "explanation": "45 studied; 42 passed. 42/45 = 14/15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows test results. Two-way table with columns Pass, Fail, Total. Studied: 42, 3, 45. Did not study: 15, 10, 25. Total: 57, 13, 70. Type how many students failed.",
+      "latex": "\\text{The table shows test results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Pass} & \\text{Fail} & \\text{Total}\\\\ \\hline \\text{Studied} & 42 & 3 & 45\\\\ \\text{Did not study} & 15 & 10 & 25\\\\ \\text{Total} & 57 & 13 & 70 \\end{array}\\\\ \\text{Type how many students failed.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 + 10 = 13.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows test results. Two-way table with columns Pass, Fail, Total. Studied: 42, 3, 45. Did not study: 15, 10, 25. Total: 57, 13, 70. Which group had more fails?",
+      "latex": "\\text{The table shows test results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Pass} & \\text{Fail} & \\text{Total}\\\\ \\hline \\text{Studied} & 42 & 3 & 45\\\\ \\text{Did not study} & 15 & 10 & 25\\\\ \\text{Total} & 57 & 13 & 70 \\end{array}\\\\ \\text{Which group had more fails?}",
+      "options": [
+        "\\text{Studied}",
+        "\\text{You can’t tell}",
+        "\\text{Did not study}",
+        "\\text{The same}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 against 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows households: 14 only Netflix, 5 only Stan, 8 both and 3 neither. What is the probability that a household has Netflix or Stan or both?",
+      "latex": "\\text{A Venn diagram shows households: 14 only}\\\\ \\text{Netflix, 5 only Stan, 8 both and 3 neither.}\\\\ \\text{What is the probability that a household has}\\\\ \\text{Netflix or Stan or both?}",
+      "options": [
+        "\\dfrac{1}{10}",
+        "\\dfrac{4}{5}",
+        "\\dfrac{11}{15}",
+        "\\dfrac{9}{10}"
+      ],
+      "correctIndex": 3,
+      "explanation": "14 + 8 + 5 = 27 of 30 = 9/10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram shows households: 14 only Netflix, 5 only Stan, 8 both and 3 neither. Type the probability that a household has exactly one of them. Type a fraction in simplest form.",
+      "latex": "\\text{A Venn diagram shows households: 14 only}\\\\ \\text{Netflix, 5 only Stan, 8 both and 3 neither.}\\\\ \\text{Type the probability that a household has exactly}\\\\ \\text{one of them. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "19/30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 + 5 = 19 of 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram shows households: 14 only Netflix, 5 only Stan, 8 both and 3 neither. How many have Netflix?",
+      "latex": "\\text{A Venn diagram shows households: 14 only}\\\\ \\text{Netflix, 5 only Stan, 8 both and 3 neither.}\\\\ \\text{How many have Netflix?}",
+      "options": [
+        "8",
+        "14",
+        "22",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "14 + 8 = 22.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows if students own a bike. Some numbers are missing. Two-way table with columns Yes, No, Total. Year 8: ?, ?, 50. Year 9: 20, ?, 45. Total: 48, ?, 95. How many Year 8 students own a bike?",
+      "latex": "\\text{The table shows if students own a bike.}\\\\ \\text{Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 8} & ? & ? & 50\\\\ \\text{Year 9} & 20 & ? & 45\\\\ \\text{Total} & 48 & ? & 95 \\end{array}\\\\ \\text{How many Year 8 students own a bike?}",
+      "options": [
+        "20",
+        "48",
+        "22",
+        "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "48 − 20 = 28.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows if students own a bike. Some numbers are missing. Two-way table with columns Yes, No, Total. Year 8: ?, ?, 50. Year 9: 20, ?, 45. Total: 48, ?, 95. Type how many Year 8 students do not own a bike.",
+      "latex": "\\text{The table shows if students own a bike.}\\\\ \\text{Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 8} & ? & ? & 50\\\\ \\text{Year 9} & 20 & ? & 45\\\\ \\text{Total} & 48 & ? & 95 \\end{array}\\\\ \\text{Type how many Year 8 students do not own a bike.}",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Yes: 28. 50 − 28 = 22.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows if students own a bike. Some numbers are missing. Two-way table with columns Yes, No, Total. Year 8: ?, ?, 50. Year 9: 20, ?, 45. Total: 48, ?, 95. How many students do not own a bike?",
+      "latex": "\\text{The table shows if students own a bike.}\\\\ \\text{Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Year 8} & ? & ? & 50\\\\ \\text{Year 9} & 20 & ? & 45\\\\ \\text{Total} & 48 & ? & 95 \\end{array}\\\\ \\text{How many students do not own a bike?}",
+      "options": [
+        "47",
+        "48",
+        "25",
+        "22"
+      ],
+      "correctIndex": 0,
+      "explanation": "95 − 48 = 47.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey of 50 people: 30 like apples, 25 like bananas and 10 like both. How many like neither?",
+      "latex": "\\text{A survey of 50 people: 30 like apples, 25 like}\\\\ \\text{bananas and 10 like both. How many like neither?}",
+      "options": [
+        "15",
+        "5",
+        "20",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apples or bananas: 30 + 25 − 10 = 45. 50 − 45 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey of 50 people: 30 like apples, 25 like bananas and 10 like both. How many like apples only?",
+      "latex": "\\text{A survey of 50 people: 30 like apples,}\\\\ \\text{25 like bananas and 10 like both.}\\\\ \\text{How many like apples only?}",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "30 − 10 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a group of 40, 22 play an instrument, 15 sing and 6 do both. Type how many do neither.",
+      "latex": "\\text{In a group of 40, 22 play an instrument, 15 sing}\\\\ \\text{and 6 do both. Type how many do neither.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "22 + 15 − 6 = 31. 40 − 31 = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A die is rolled. Are \"rolling an even number\" and \"rolling a prime number\" mutually exclusive?",
+      "latex": "\\text{A die is rolled.}\\\\ \\text{Are \"rolling an even number\" and \"rolling a prime}\\\\ \\text{number\" mutually exclusive?}",
+      "options": [
+        "\\text{No, 3 is both}",
+        "\\text{No, 2 is both}",
+        "\\text{Yes, they are complementary}",
+        "\\text{Yes, no number is both}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 is even and prime.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of events about one student is mutually exclusive?",
+      "latex": "\\text{Which pair of events about one student is}\\\\ \\text{mutually exclusive?}",
+      "options": [
+        "\\text{Wearing glasses and being tall}",
+        "\\text{Being in Year 7 and being in Year 8}",
+        "\\text{Liking cats and liking dogs}",
+        "\\text{Playing sport and playing music}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A student cannot be in two year groups at once.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A survey asked if people had seen a film. Two-way table with columns Yes, No, Total. Adults: 36, 4, 40. Children: 18, 22, 40. Total: 54, 26, 80. Type the fraction of the children who have seen it. Type a fraction in simplest form.",
+      "latex": "\\text{A survey asked if people had seen a film.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Adults} & 36 & 4 & 40\\\\ \\text{Children} & 18 & 22 & 40\\\\ \\text{Total} & 54 & 26 & 80 \\end{array}\\\\ \\text{Type the fraction of the children who have seen}\\\\ \\text{it. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "9/20",
+        "0.45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40 children; 18 have seen it. 18/40 = 9/20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey asked if people had seen a film. Two-way table with columns Yes, No, Total. Adults: 36, 4, 40. Children: 18, 22, 40. Total: 54, 26, 80. What is the probability that a person chosen at random has seen it?",
+      "latex": "\\text{A survey asked if people had seen a film.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Adults} & 36 & 4 & 40\\\\ \\text{Children} & 18 & 22 & 40\\\\ \\text{Total} & 54 & 26 & 80 \\end{array}\\\\ \\text{What is the probability that a person chosen at}\\\\ \\text{random has seen it?}",
+      "options": [
+        "\\dfrac{27}{40}",
+        "\\dfrac{9}{10}",
+        "\\dfrac{9}{20}",
+        "\\dfrac{3}{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "36 + 18 = 54 of 80 = 27/40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A survey asked if people had seen a film. Two-way table with columns Yes, No, Total. Adults: 36, 4, 40. Children: 18, 22, 40. Total: 54, 26, 80. Type how many people were surveyed.",
+      "latex": "\\text{A survey asked if people had seen a film.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Adults} & 36 & 4 & 40\\\\ \\text{Children} & 18 & 22 & 40\\\\ \\text{Total} & 54 & 26 & 80 \\end{array}\\\\ \\text{Type how many people were surveyed.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40 adults + 40 children = 80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 60 students, 35 study French, 20 study Japanese and 8 study both. In a Venn diagram, what number goes in the French-only region?",
+      "latex": "\\text{Of 60 students, 35 study French,}\\\\ \\text{20 study Japanese and 8 study both.}\\\\ \\text{In a Venn diagram, what number goes in the}\\\\ \\text{French-only region?}",
+      "options": [
+        "12",
+        "8",
+        "27",
+        "35"
+      ],
+      "correctIndex": 2,
+      "explanation": "35 − 8 = 27.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 60 students, 35 study French, 20 study Japanese and 8 study both. Type how many study neither.",
+      "latex": "\\text{Of 60 students, 35 study French, 20 study Japanese}\\\\ \\text{and 8 study both. Type how many study neither.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "35 + 20 − 8 = 47. 60 − 47 = 13.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 60 students, 35 study French, 20 study Japanese and 8 study both. What is the probability that a student studies Japanese only?",
+      "latex": "\\text{Of 60 students, 35 study French,}\\\\ \\text{20 study Japanese and 8 study both.}\\\\ \\text{What is the probability that a student studies}\\\\ \\text{Japanese only?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{15}",
+        "\\dfrac{13}{60}"
+      ],
+      "correctIndex": 0,
+      "explanation": "20 − 8 = 12 of 60 = 1/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A two-way table shows the languages 60 students study. Two-way table with columns Japanese, No Japanese, Total. French: 8, ?, 35. No French: 12, ?, 25. Total: 20, 40, 60. Which numbers go in the No Japanese column, from top to bottom?",
+      "latex": "\\text{A two-way table shows the languages}\\\\ \\text{60 students study.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Japanese} & \\text{No Japanese} & \\text{Total}\\\\ \\hline \\text{French} & 8 & ? & 35\\\\ \\text{No French} & 12 & ? & 25\\\\ \\text{Total} & 20 & 40 & 60 \\end{array}\\\\ \\text{Which numbers go in the No Japanese column, from}\\\\ \\text{top to bottom?}",
+      "options": [
+        "27\\text{ and }25",
+        "35\\text{ and }25",
+        "28\\text{ and }12",
+        "27\\text{ and }13"
+      ],
+      "correctIndex": 3,
+      "explanation": "French and no Japanese: 35 − 8 = 27. No French and no Japanese: 25 − 12 = 13.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a group, P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.1. What is P(A or B)?",
+      "latex": "\\text{In a group, P(A) = 0.5, P(B) = 0.4 and P(A and B)}\\\\ \\text{= 0.1. What is P(A or B)?}",
+      "options": [
+        "0.8",
+        "1",
+        "0.2",
+        "0.9"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.5 + 0.4 − 0.1 = 0.8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(A) = 0.3 and P(B) = 0.45. A and B are mutually exclusive. Type P(A or B).",
+      "latex": "\\text{P(A) = 0.3 and P(B) = 0.45.}\\\\ \\text{A and B are mutually exclusive. Type P(A or B).}",
+      "acceptedAnswers": [
+        "0.75",
+        "3/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "No overlap, so add: 0.3 + 0.45 = 0.75.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the books 60 students are reading. Two-way table with columns Fiction, Non-fiction, Total. Library: 24, 16, 40. Bought: 12, 8, 20. Total: 36, 24, 60. What fraction of the fiction books came from the library?",
+      "latex": "\\text{The table shows the books 60 students are reading.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Fiction} & \\text{Non-fiction} & \\text{Total}\\\\ \\hline \\text{Library} & 24 & 16 & 40\\\\ \\text{Bought} & 12 & 8 & 20\\\\ \\text{Total} & 36 & 24 & 60 \\end{array}\\\\ \\text{What fraction of the fiction books came}\\\\ \\text{from the library?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "36 fiction; 24 from the library. 24/36 = 2/3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the books 60 students are reading. Two-way table with columns Fiction, Non-fiction, Total. Library: 24, 16, 40. Bought: 12, 8, 20. Total: 36, 24, 60. Type the probability that a book is fiction or bought, or both. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows the books 60 students are reading.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Fiction} & \\text{Non-fiction} & \\text{Total}\\\\ \\hline \\text{Library} & 24 & 16 & 40\\\\ \\text{Bought} & 12 & 8 & 20\\\\ \\text{Total} & 36 & 24 & 60 \\end{array}\\\\ \\text{Type the probability that a book is fiction or}\\\\ \\text{bought, or both. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "11/15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Fiction 36 + bought non-fiction 8 = 44 of 60 = 11/15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the books 60 students are reading. Two-way table with columns Fiction, Non-fiction, Total. Library: 24, 16, 40. Bought: 12, 8, 20. Total: 36, 24, 60. What is the probability that a book is non-fiction and from the library?",
+      "latex": "\\text{The table shows the books 60 students are reading.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Fiction} & \\text{Non-fiction} & \\text{Total}\\\\ \\hline \\text{Library} & 24 & 16 & 40\\\\ \\text{Bought} & 12 & 8 & 20\\\\ \\text{Total} & 36 & 24 & 60 \\end{array}\\\\ \\text{What is the probability that a book is non-fiction}\\\\ \\text{and from the library?}",
+      "options": [
+        "\\dfrac{2}{5}",
+        "\\dfrac{16}{24}",
+        "\\dfrac{4}{15}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "16 of 60 = 4/15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Events A and B are mutually exclusive. What is P(A and B)?",
+      "latex": "\\text{Events A and B are mutually exclusive.}\\\\ \\text{What is P(A and B)?}",
+      "options": [
+        "0.5",
+        "0",
+        "1",
+        "−1"
+      ],
+      "correctIndex": 1,
+      "explanation": "They cannot happen together.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A card is drawn from cards numbered 1 to 20. A = even, B = multiple of 5. How many numbers are in A and B?",
+      "latex": "\\text{A card is drawn from cards numbered 1 to 20.}\\\\ \\text{A = even, B = multiple of 5.}\\\\ \\text{How many numbers are in A and B?}",
+      "options": [
+        "10",
+        "4",
+        "2",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 and 20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A card is drawn from cards numbered 1 to 20. A = even, B = multiple of 5. Type P(A or B). Type a fraction in simplest form.",
+      "latex": "\\text{A card is drawn from cards numbered 1 to 20.}\\\\ \\text{A = even, B = multiple of 5. Type P(A or B).}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/5",
+        "0.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 even + 4 multiples of 5 − 2 both = 12 of 20 = 3/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey of 50 adults. Some numbers are missing. Two-way table with columns Car, No car, Total. Licence: ?, 6, ?. No licence: 4, ?, ?. Total: 30, ?, 50. How many adults have a licence and a car?",
+      "latex": "\\text{A survey of 50 adults. Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Car} & \\text{No car} & \\text{Total}\\\\ \\hline \\text{Licence} & ? & 6 & ?\\\\ \\text{No licence} & 4 & ? & ?\\\\ \\text{Total} & 30 & ? & 50 \\end{array}\\\\ \\text{How many adults have a licence and a car?}",
+      "options": [
+        "20",
+        "26",
+        "24",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "30 − 4 = 26.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey of 50 adults. Some numbers are missing. Two-way table with columns Car, No car, Total. Licence: ?, 6, ?. No licence: 4, ?, ?. Total: 30, ?, 50. How many adults have no licence and no car?",
+      "latex": "\\text{A survey of 50 adults. Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Car} & \\text{No car} & \\text{Total}\\\\ \\hline \\text{Licence} & ? & 6 & ?\\\\ \\text{No licence} & 4 & ? & ?\\\\ \\text{Total} & 30 & ? & 50 \\end{array}\\\\ \\text{How many adults have no licence and no car?}",
+      "options": [
+        "14",
+        "16",
+        "20",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "No car total: 50 − 30 = 20. 20 − 6 = 14.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A survey of 50 adults. Some numbers are missing. Two-way table with columns Car, No car, Total. Licence: ?, 6, ?. No licence: 4, ?, ?. Total: 30, ?, 50. Type the probability that an adult has a licence. Type a fraction in simplest form.",
+      "latex": "\\text{A survey of 50 adults. Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Car} & \\text{No car} & \\text{Total}\\\\ \\hline \\text{Licence} & ? & 6 & ?\\\\ \\text{No licence} & 4 & ? & ?\\\\ \\text{Total} & 30 & ? & 50 \\end{array}\\\\ \\text{Type the probability that an adult has a licence.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "16/25",
+        "0.64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "26 + 6 = 32 of 50 = 16/25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which Venn diagram shows mutually exclusive events?",
+      "latex": "\\text{Which Venn diagram shows mutually}\\\\ \\text{exclusive events?}",
+      "options": [
+        "\\text{Two circles that cover the whole box}",
+        "\\text{Two circles that do not overlap}",
+        "\\text{One circle inside the other}",
+        "\\text{Two circles that overlap}"
+      ],
+      "correctIndex": 1,
+      "explanation": "No overlap means no outcomes in both.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A) = 0.6, P(B) = 0.5 and P(A or B) = 0.8. What is P(A and B)?",
+      "latex": "\\text{P(A) = 0.6, P(B) = 0.5 and}\\\\ \\text{P(A or B) = 0.8.}\\\\ \\text{What is P(A and B)?}",
+      "options": [
+        "1.1",
+        "0.2",
+        "0.1",
+        "0.3"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.6 + 0.5 − 0.8 = 0.3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a class of 30, 18 have a sister, 12 have a brother and 5 have both. Type the probability that a student has a sister but no brother. Type a fraction in simplest form.",
+      "latex": "\\text{In a class of 30, 18 have a sister,}\\\\ \\text{12 have a brother and 5 have both.}\\\\ \\text{Type the probability that a student has a sister}\\\\ \\text{but no brother. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "13/30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 − 5 = 13 of 30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. How many drink both?",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. How many drink both?}",
+      "options": [
+        "3",
+        "7",
+        "15",
+        "23"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tea or coffee = 80 − 12 = 68. 45 + 38 − 68 = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. How many drink coffee only?",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. How many drink coffee only?}",
+      "options": [
+        "38",
+        "30",
+        "23",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both = 15. 38 − 15 = 23.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. What is P(tea only)?",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. What is P(tea only)?}",
+      "options": [
+        "\\dfrac{9}{16}",
+        "\\dfrac{3}{8}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{5}{16}"
+      ],
+      "correctIndex": 1,
+      "explanation": "45 − 15 = 30 of 80 = 3/8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows a team’s results. Two-way table with columns Win, Not win, Total. Home: 14, 6, 20. Away: 8, 12, 20. Total: 22, 18, 40. What fraction of the games won were at home?",
+      "latex": "\\text{The table shows a team’s results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Win} & \\text{Not win} & \\text{Total}\\\\ \\hline \\text{Home} & 14 & 6 & 20\\\\ \\text{Away} & 8 & 12 & 20\\\\ \\text{Total} & 22 & 18 & 40 \\end{array}\\\\ \\text{What fraction of the games won were at home?}",
+      "options": [
+        "\\dfrac{7}{20}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{7}{10}",
+        "\\dfrac{7}{11}"
+      ],
+      "correctIndex": 3,
+      "explanation": "22 wins; 14 at home. 14/22 = 7/11.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows a team’s results. Two-way table with columns Win, Not win, Total. Home: 14, 6, 20. Away: 8, 12, 20. Total: 22, 18, 40. Type the fraction of the away games that were won. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows a team’s results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Win} & \\text{Not win} & \\text{Total}\\\\ \\hline \\text{Home} & 14 & 6 & 20\\\\ \\text{Away} & 8 & 12 & 20\\\\ \\text{Total} & 22 & 18 & 40 \\end{array}\\\\ \\text{Type the fraction of the away games that were won.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/5",
+        "0.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20 away games; 8 won. 8/20 = 2/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows a team’s results. Two-way table with columns Win, Not win, Total. Home: 14, 6, 20. Away: 8, 12, 20. Total: 22, 18, 40. Which statement is true?",
+      "latex": "\\text{The table shows a team’s results.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Win} & \\text{Not win} & \\text{Total}\\\\ \\hline \\text{Home} & 14 & 6 & 20\\\\ \\text{Away} & 8 & 12 & 20\\\\ \\text{Total} & 22 & 18 & 40 \\end{array}\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{The team won most of its away games}",
+        "\\text{The team wins more often at home}",
+        "\\text{The team wins more often away}",
+        "\\text{Home and away win rates are equal}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Home: 14 of 20 won. Away: 8 of 20 won.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. What is P(not A)?",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5 in both, 9 in B}\\\\ \\text{only and 4 outside. What is P(not A)?}",
+      "options": [
+        "\\dfrac{13}{30}",
+        "\\dfrac{17}{30}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{2}{15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Not A: 9 + 4 = 13 of 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. Type P(A or B but not both). Type a fraction in simplest form.",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5 in both, 9 in}\\\\ \\text{B only and 4 outside. Type P(A or B but not both).}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "7/10",
+        "0.7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 + 9 = 21 of 30 = 7/10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. How many are in the two-way table cell \"not A and B\"?",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5}\\\\ \\text{in both, 9 in B only and 4 outside.}\\\\ \\text{How many are in the two-way table cell}\\\\ \\text{\"not A and B\"?}",
+      "options": [
+        "4",
+        "14",
+        "9",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Not A and B is B only: 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 100 students, 55 are in Year 8 and 20 are vegetarian. 12 Year 8 students are vegetarian. How many Year 7 students are not vegetarian?",
+      "latex": "\\text{Of 100 students, 55 are in Year 8 and 20 are}\\\\ \\text{vegetarian. 12 Year 8 students are vegetarian.}\\\\ \\text{How many Year 7 students are not vegetarian?}",
+      "options": [
+        "37",
+        "45",
+        "43",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Year 7: 45. Year 7 vegetarian: 20 − 12 = 8. 45 − 8 = 37.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 100 students, 55 are in Year 8 and 20 are vegetarian. 12 Year 8 students are vegetarian. Type the fraction of the vegetarians who are in Year 7. Type a fraction in simplest form.",
+      "latex": "\\text{Of 100 students, 55 are in Year 8 and 20 are}\\\\ \\text{vegetarian. 12 Year 8 students are vegetarian.}\\\\ \\text{Type the fraction of the vegetarians who are in}\\\\ \\text{Year 7. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/5",
+        "0.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 of the 20 vegetarians: 8/20 = 2/5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two events A and B have P(A) = 0.35 and P(B) = 0.4, and P(A or B) = 0.75. Which is true?",
+      "latex": "\\text{Two events A and B have P(A) = 0.35 and P(B)}\\\\ \\text{= 0.4, and P(A}\\\\ \\text{or B) = 0.75.}\\\\ \\text{Which is true?}",
+      "options": [
+        "\\text{A and B always happen together}",
+        "\\text{P(A and B) = 0.14}",
+        "\\text{P(A and B) = 0.05}",
+        "\\text{A and B are mutually exclusive}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.35 + 0.4 = 0.75, so P(A and B) = 0, which means they are mutually exclusive.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. What is the probability that a student has at least one of the two devices?",
+      "latex": "\\text{The table shows the devices 50 students have.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Laptop} & \\text{No laptop} & \\text{Total}\\\\ \\hline \\text{Tablet} & 9 & 11 & 20\\\\ \\text{No tablet} & 21 & 9 & 30\\\\ \\text{Total} & 30 & 20 & 50 \\end{array}\\\\ \\text{What is the probability that a student has at}\\\\ \\text{least one of the two devices?}",
+      "options": [
+        "\\dfrac{41}{50}",
+        "\\dfrac{9}{50}",
+        "\\dfrac{21}{25}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "50 − 9 neither = 41.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. Type how many students have exactly one of the two devices.",
+      "latex": "\\text{The table shows the devices 50 students have.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Laptop} & \\text{No laptop} & \\text{Total}\\\\ \\hline \\text{Tablet} & 9 & 11 & 20\\\\ \\text{No tablet} & 21 & 9 & 30\\\\ \\text{Total} & 30 & 20 & 50 \\end{array}\\\\ \\text{Type how many students have exactly one of}\\\\ \\text{the two devices.}",
+      "acceptedAnswers": [
+        "32"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11 + 21 = 32.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. In a Venn diagram for this table, what number goes in the overlap?",
+      "latex": "\\text{The table shows the devices 50 students have.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Laptop} & \\text{No laptop} & \\text{Total}\\\\ \\hline \\text{Tablet} & 9 & 11 & 20\\\\ \\text{No tablet} & 21 & 9 & 30\\\\ \\text{Total} & 30 & 20 & 50 \\end{array}\\\\ \\text{In a Venn diagram for this table, what number goes}\\\\ \\text{in the overlap?}",
+      "options": [
+        "21",
+        "11",
+        "30",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tablet and laptop: 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. Type the fraction of the students with a laptop who also have a tablet. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows the devices 50 students have.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Laptop} & \\text{No laptop} & \\text{Total}\\\\ \\hline \\text{Tablet} & 9 & 11 & 20\\\\ \\text{No tablet} & 21 & 9 & 30\\\\ \\text{Total} & 30 & 20 & 50 \\end{array}\\\\ \\text{Type the fraction of the students}\\\\ \\text{with a laptop who also have a tablet.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/10",
+        "0.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "30 have a laptop; 9 of them have a tablet. 9/30 = 3/10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A and B) = 0.15. What is P(neither A nor B)?",
+      "latex": "\\text{P(A) = 0.45, P(B) = 0.3 and}\\\\ \\text{P(A and B) = 0.15.}\\\\ \\text{What is P(neither A nor B)?}",
+      "options": [
+        "0.25",
+        "0.4",
+        "0.6",
+        "0.1"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(A or B) = 0.45 + 0.3 − 0.15 = 0.6. 1 − 0.6 = 0.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A and B) = 0.15. Type P(A only).",
+      "latex": "\\text{P(A) = 0.45, P(B) = 0.3 and}\\\\ \\text{P(A and B) = 0.15.}\\\\ \\text{Type P(A only).}",
+      "acceptedAnswers": [
+        "0.3",
+        "3/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.45 − 0.15 = 0.3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a group of 120, twice as many play netball as hockey. 10 play both and 25 play neither. How many play hockey?",
+      "latex": "\\text{In a group of 120, twice as many play netball}\\\\ \\text{as hockey. 10 play both and 25 play neither.}\\\\ \\text{How many play hockey?}",
+      "options": [
+        "45",
+        "25",
+        "35",
+        "70"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let hockey = h. 2h + h − 10 = 95, so 3h = 105 and h = 35.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a group of 120, twice as many play netball as hockey. 10 play both and 25 play neither. Type how many play netball only.",
+      "latex": "\\text{In a group of 120, twice as many play netball}\\\\ \\text{as hockey. 10 play both and 25 play neither.}\\\\ \\text{Type how many play netball only.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Netball = 70. 70 − 10 = 60.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the courses chosen by 90 students. Two-way table with columns Science, Arts, Total. Male: ?, 18, ?. Female: 27, ?, ?. Total: 45, ?, 90. What is the probability that a student is female?",
+      "latex": "\\text{The table shows the courses chosen by 90 students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Science} & \\text{Arts} & \\text{Total}\\\\ \\hline \\text{Male} & ? & 18 & ?\\\\ \\text{Female} & 27 & ? & ?\\\\ \\text{Total} & 45 & ? & 90 \\end{array}\\\\ \\text{What is the probability that a student is female?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Arts total = 45. Female arts = 45 − 18 = 27. Female = 27 + 27 = 54. 54/90 = 3/5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the courses chosen by 90 students. Two-way table with columns Science, Arts, Total. Male: ?, 18, ?. Female: 27, ?, ?. Total: 45, ?, 90. Type how many male students chose science.",
+      "latex": "\\text{The table shows the courses chosen by 90 students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Science} & \\text{Arts} & \\text{Total}\\\\ \\hline \\text{Male} & ? & 18 & ?\\\\ \\text{Female} & 27 & ? & ?\\\\ \\text{Total} & 45 & ? & 90 \\end{array}\\\\ \\text{Type how many male students chose science.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45 − 27 = 18.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the courses chosen by 90 students. Two-way table with columns Science, Arts, Total. Male: ?, 18, ?. Female: 27, ?, ?. Total: 45, ?, 90. What fraction of the male students chose science?",
+      "latex": "\\text{The table shows the courses chosen by 90 students.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Science} & \\text{Arts} & \\text{Total}\\\\ \\hline \\text{Male} & ? & 18 & ?\\\\ \\text{Female} & 27 & ? & ?\\\\ \\text{Total} & 45 & ? & 90 \\end{array}\\\\ \\text{What fraction of the male students chose science?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Males: 18 + 18 = 36. 18/36 = 1/2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A) = 0.5 and P(B) = 0.3. A and B are mutually exclusive. What is P(neither A nor B)?",
+      "latex": "\\text{P(A) = 0.5 and P(B) = 0.3.}\\\\ \\text{A and B are mutually exclusive.}\\\\ \\text{What is P(neither A nor B)?}",
+      "options": [
+        "0.8",
+        "0.35",
+        "0.15",
+        "0.2"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(A or B) = 0.8. 1 − 0.8 = 0.2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Of 75 people, 40 like jazz, 30 like rock and 20 like neither. Type how many like both.",
+      "latex": "\\text{Of 75 people, 40 like jazz, 30 like rock and 20}\\\\ \\text{like neither. Type how many like both.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Jazz or rock = 55. 40 + 30 − 55 = 15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 75 people, 40 like jazz, 30 like rock and 20 like neither. What fraction of the rock fans also like jazz?",
+      "latex": "\\text{Of 75 people, 40 like jazz, 30}\\\\ \\text{like rock and 20 like neither.}\\\\ \\text{What fraction of the rock fans also like jazz?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{8}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both = 15. 15/30 = 1/2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A teacher says P(A) = 0.7 and P(B) = 0.6, and A and B are mutually exclusive. Why is this impossible?",
+      "latex": "\\text{A teacher says P(A) = 0.7 and P(B) =}\\\\ \\text{0.6, and A and B are mutually exclusive.}\\\\ \\text{Why is this impossible?}",
+      "options": [
+        "\\text{P(A or B) would be 1.3, more than 1}",
+        "\\text{0.7 is too large}",
+        "\\text{It is possible}",
+        "\\text{Mutually exclusive events must be equal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "For mutually exclusive events P(A or B) = P(A) + P(B) = 1.3, which is more than 1.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows 60 days of weather. Two-way table with columns Rain, No rain, Total. Cold: 18, 12, 30. Warm: 9, 21, 30. Total: 27, 33, 60. What is the probability that a day was cold or rainy, or both?",
+      "latex": "\\text{The table shows 60 days of weather.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Rain} & \\text{No rain} & \\text{Total}\\\\ \\hline \\text{Cold} & 18 & 12 & 30\\\\ \\text{Warm} & 9 & 21 & 30\\\\ \\text{Total} & 27 & 33 & 60 \\end{array}\\\\ \\text{What is the probability that a day was cold or}\\\\ \\text{rainy, or both?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{9}{20}",
+        "\\dfrac{13}{20}",
+        "\\dfrac{3}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 + 12 + 9 = 39 of 60 = 13/20.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows 60 days of weather. Two-way table with columns Rain, No rain, Total. Cold: 18, 12, 30. Warm: 9, 21, 30. Total: 27, 33, 60. Type the fraction of the rainy days that were warm. Type a fraction in simplest form.",
+      "latex": "\\text{The table shows 60 days of weather.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Rain} & \\text{No rain} & \\text{Total}\\\\ \\hline \\text{Cold} & 18 & 12 & 30\\\\ \\text{Warm} & 9 & 21 & 30\\\\ \\text{Total} & 27 & 33 & 60 \\end{array}\\\\ \\text{Type the fraction of the rainy days that were}\\\\ \\text{warm. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "27 rainy days; 9 warm. 9/27 = 1/3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows 60 days of weather. Two-way table with columns Rain, No rain, Total. Cold: 18, 12, 30. Warm: 9, 21, 30. Total: 27, 33, 60. Are \"cold\" and \"rain\" mutually exclusive?",
+      "latex": "\\text{The table shows 60 days of weather.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Rain} & \\text{No rain} & \\text{Total}\\\\ \\hline \\text{Cold} & 18 & 12 & 30\\\\ \\text{Warm} & 9 & 21 & 30\\\\ \\text{Total} & 27 & 33 & 60 \\end{array}\\\\ \\text{Are \"cold\" and \"rain\" mutually exclusive?}",
+      "options": [
+        "\\text{No, 21 days were both}",
+        "\\text{Yes, they are complementary}",
+        "\\text{No, 18 days were both}",
+        "\\text{Yes, they never happen together}"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 days were cold and rainy.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a Venn diagram, A only = 3x, both = x, B only = 2x and neither = 8. The total is 32. What is x?",
+      "latex": "\\text{In a Venn diagram, A only = 3x, both = x, B only =}\\\\ \\text{2x and neither = 8. The total is 32. What is x?}",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "6x + 8 = 32, so 6x = 24 and x = 4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A survey of 200 people found 64% own a car and 30% own a bike. 18% own both. Type how many own neither.",
+      "latex": "\\text{A survey of 200 people found 64\\% own a}\\\\ \\text{car and 30\\% own a bike. 18\\% own both.}\\\\ \\text{Type how many own neither.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Car or bike: 64 + 30 − 18 = 76%. Neither: 24% of 200 = 48.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A survey of 200 people found 64% own a car and 30% own a bike. 18% own both. What fraction of the bike owners own a car?",
+      "latex": "\\text{A survey of 200 people found 64\\% own a}\\\\ \\text{car and 30\\% own a bike. 18\\% own both.}\\\\ \\text{What fraction of the bike owners own a car?}",
+      "options": [
+        "\\dfrac{3}{5}",
+        "\\dfrac{9}{32}",
+        "\\dfrac{9}{50}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "18% of 30%: 18/30 = 3/5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "P(A) = 0.6, P(B) = 0.25 and P(A and B) = 0.1. Type P(B but not A).",
+      "latex": "\\text{P(A) = 0.6, P(B) = 0.25 and}\\\\ \\text{P(A and B) = 0.1.}\\\\ \\text{Type P(B but not A).}",
+      "acceptedAnswers": [
+        "0.15",
+        "3/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.25 − 0.1 = 0.15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Of 40 people in a Venn diagram, 15 are in A only and half of the 40 are in A. How many are in both A and B?",
+      "latex": "\\text{Of 40 people in a Venn diagram, 15 are}\\\\ \\text{in A only and half of the 40 are in A.}\\\\ \\text{How many are in both A and B?}",
+      "options": [
+        "10",
+        "5",
+        "20",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "A has 20 people. 20 − 15 = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "twv8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram has 8 in A only, 4 in both, 6 in B only and 2 outside. Which two-way table row for A is correct?",
+      "latex": "\\text{A Venn diagram has 8 in A only, 4}\\\\ \\text{in both, 6 in B only and 2 outside.}\\\\ \\text{Which two-way table row for A is correct?}",
+      "options": [
+        "\\text{A: 12 with B, 8 without B, total 20}",
+        "\\text{A: 4 with B, 6 without B, total 10}",
+        "\\text{A: 8 with B, 4 without B, total 12}",
+        "\\text{A: 4 with B, 8 without B, total 12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A and B = 4, A not B = 8, total A = 12.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

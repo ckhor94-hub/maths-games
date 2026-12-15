@@ -590,7 +590,7 @@
         "25"
       ],
       "correctIndex": 0,
-      "explanation": "Area = ½ × 20 × 5 = 50 m². 50 ÷ 10 = 5 bags.",
+      "explanation": "Area = ½ × 20 × 5 = 50 m². 50/10 = 5 bags.",
       "estimatedSeconds": 55
     },
     {
@@ -660,7 +660,7 @@
         "40\\text{ cm}"
       ],
       "correctIndex": 1,
-      "explanation": "h = A ÷ b = 48 ÷ 8 = 6 cm.",
+      "explanation": "h = A/b = 48/8 = 6 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -780,7 +780,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "b = 72 ÷ 9 = 8 m.",
+      "explanation": "b = 72/9 = 8 m.",
       "estimatedSeconds": 70
     },
     {
@@ -1007,7 +1007,7 @@
         "4.5\\text{ m}^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Divide by 10 000: 45 000 ÷ 10 000 = 4.5 m².",
+      "explanation": "Divide by 10 000: 45 000/10 000 = 4.5 m².",
       "estimatedSeconds": 60
     },
     {
@@ -1060,7 +1060,7 @@
         "0.25\\text{ cm}^{2}"
       ],
       "correctIndex": 2,
-      "explanation": "1 cm² = 100 mm², so 250 ÷ 100 = 2.5 cm².",
+      "explanation": "1 cm² = 100 mm², so 250/100 = 2.5 cm².",
       "estimatedSeconds": 60
     },
     {
@@ -1216,7 +1216,7 @@
         "3\\text{ cm}"
       ],
       "correctIndex": 3,
-      "explanation": "h = 18.6 ÷ 6.2 = 3 cm.",
+      "explanation": "h = 18.6/6.2 = 3 cm.",
       "estimatedSeconds": 60
     },
     {
@@ -1303,7 +1303,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "h = 7.2 ÷ 2.4 = 3 m.",
+      "explanation": "h = 7.2/2.4 = 3 m.",
       "estimatedSeconds": 70
     },
     {
@@ -1443,7 +1443,7 @@
         "8\\text{ cm}"
       ],
       "correctIndex": 0,
-      "explanation": "Area = 10 × 6 = 60 cm². Height to the 8 cm side = 60 ÷ 8 = 7.5 cm.",
+      "explanation": "Area = 10 × 6 = 60 cm². Height to the 8 cm side = 60/8 = 7.5 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1495,7 +1495,7 @@
         "6\\text{ cm}"
       ],
       "correctIndex": 0,
-      "explanation": "Area = 60 cm². 60 ÷ 8 = 7.5 cm.",
+      "explanation": "Area = 60 cm². 60/8 = 7.5 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1564,7 +1564,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "b = 13.5 ÷ 3 = 4.5 cm.",
+      "explanation": "b = 13.5/3 = 4.5 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1582,7 +1582,7 @@
         "24\\text{ cm}"
       ],
       "correctIndex": 2,
-      "explanation": "A rhombus is a parallelogram, so area = side × height. 30 ÷ 6 = 5 cm.",
+      "explanation": "A rhombus is a parallelogram, so area = side × height. 30/6 = 5 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1686,7 +1686,7 @@
         "24"
       ],
       "correctIndex": 3,
-      "explanation": "Area = 36 m². 36 ÷ 1.5 = 24 rolls.",
+      "explanation": "Area = 36 m². 36/1.5 = 24 rolls.",
       "estimatedSeconds": 85
     },
     {
@@ -1773,7 +1773,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Trapezium = ½ × 20 × 5 = 50 cm². 50 ÷ 10 = 5 cm.",
+      "explanation": "Trapezium = ½ × 20 × 5 = 50 cm². 50/10 = 5 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1809,7 +1809,7 @@
         "120\\text{ cm}"
       ],
       "correctIndex": 1,
-      "explanation": "Area = ½ × 10 × 24 = 120 cm². 120 ÷ 13 = 9.23… ≈ 9.2 cm.",
+      "explanation": "Area = ½ × 10 × 24 = 120 cm². 120/13 = 9.23… ≈ 9.2 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1870,8 +1870,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A logo is made of two trapeziums and two triangles. Each trapezium has parallel sides of 12 cm and 8 cm and a height of 5 cm. Each triangle has a base of 6 cm and a height of 5 cm. Type the total area in cm².",
-      "latex": "\\text{A logo is made of two}\\\\ \\text{trapeziums and two triangles.}\\\\ \\text{Each trapezium has parallel sides of}\\\\ \\text{12 cm and 8 cm and a height of 5 cm.}\\\\ \\text{Each triangle has a base of 6 cm and a height of}\\\\ \\text{5 cm. Type the total area in cm².}",
+      "prompt": "A logo has two trapeziums and two triangles. Each trapezium has parallel sides 12 cm and 8 cm. Each trapezium is 5 cm high, and each triangle has base 6 cm and height 5 cm. Type the total area in cm².",
+      "latex": "\\text{A logo has two trapeziums and two triangles.}\\\\ \\text{Each trapezium has parallel sides 12 cm and 8 cm.}\\\\ \\text{Each trapezium is 5 cm high, and each}\\\\ \\text{triangle has base 6 cm and height 5 cm.}\\\\ \\text{Type the total area in cm².}",
       "acceptedAnswers": [
         "130"
       ],

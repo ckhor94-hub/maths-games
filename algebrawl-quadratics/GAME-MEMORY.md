@@ -255,6 +255,15 @@ and scrolls. Enemy-select boss names reserve two-line height
   same beta topics folder, strand `Measurement and Geometry`. Units are
   written `5\text{ cm}^{2}`; rounded typed answers accept only the value
   that both the π key and 3.14 give.
+- 15 Dec 2026 beta: Year 8 stage 5 (Y8-20, 21, 23, 24, statistics) in the
+  same beta topics folder, strand `Statistics and Probability`. Tables are
+  KaTeX arrays; stem-and-leaf plots show empty stems and a key line. The
+  game draws no graphs, so data is given as a table, never "a column graph
+  shows". Typed percentages: the checker strips %, so 55 and 55% both pass.
+- `algebrawl-quadratics/testing/rewrap-questions.py` (15 Dec, Claude):
+  splitting a sentence that fits on one line (50 characters or less) now
+  costs extra, so such a sentence starts on a new line instead of wrapping.
+  Only stage 5 files were rewrapped with it so far.
 - 15 Dec 2026 beta: reworded copies of the 10 live Year 8 stage 2–3
   topics sit in the beta topics folder (66 wording fixes, no ÷ in
   explanations). Live copies unchanged until Calvin approves. The game

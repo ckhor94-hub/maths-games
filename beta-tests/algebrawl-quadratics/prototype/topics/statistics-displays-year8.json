@@ -1,0 +1,1906 @@
+{
+  "slug": "statistics-displays-year8",
+  "title": "Statistics from Displays",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "sdis8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the ages of people at a party. Stem-and-leaf plot: 1 | 2 5 8; 2 | 0 3 3 7; 3 | 1 4. Key: 1 | 2 = 12. What is the range of the ages?",
+      "latex": "\\text{The plot shows the ages of people at a party.}\\\\ \\begin{array}{r|l} 1 & 2\\;5\\;8\\\\ 2 & 0\\;3\\;3\\;7\\\\ 3 & 1\\;4 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{What is the range of the ages?}",
+      "options": [
+        "3",
+        "34",
+        "22",
+        "23"
+      ],
+      "correctIndex": 2,
+      "explanation": "Range = 34 − 12 = 22.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the ages of people at a party. Stem-and-leaf plot: 1 | 2 5 8; 2 | 0 3 3 7; 3 | 1 4. Key: 1 | 2 = 12. Type the mode.",
+      "latex": "\\text{The plot shows the ages of people at a party.}\\\\ \\begin{array}{r|l} 1 & 2\\;5\\;8\\\\ 2 & 0\\;3\\;3\\;7\\\\ 3 & 1\\;4 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{Type the mode.}",
+      "acceptedAnswers": [
+        "23"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "23 appears twice.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows test marks out of 70. Stem-and-leaf plot: 4 | 1 6; 5 | 0 2 2 8; 6 | 3 5 9. Key: 4 | 1 = 41. What is the median mark?",
+      "latex": "\\text{The plot shows test marks out of 70.}\\\\ \\begin{array}{r|l} 4 & 1\\;6\\\\ 5 & 0\\;2\\;2\\;8\\\\ 6 & 3\\;5\\;9 \\end{array}\\\\ \\text{Key: }4\\,|\\,1=41\\\\ \\text{What is the median mark?}",
+      "options": [
+        "52.5",
+        "50",
+        "58",
+        "52"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 marks in order; the 5th is 52.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of siblings of students in a class. Table: Siblings: 0, 1, 2, 3, 4. Frequency: 3, 5, 6, 4, 2. What is the mode?",
+      "latex": "\\text{The table shows the number of siblings of}\\\\ \\text{students in a class.}\\\\ \\begin{array}{l|ccccc} \\text{Siblings} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 3 & 5 & 6 & 4 & 2 \\end{array}\\\\ \\text{What is the mode?}",
+      "options": [
+        "4",
+        "20",
+        "6",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 siblings has the highest frequency, 6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of siblings of students in a class. Table: Siblings: 0, 1, 2, 3, 4. Frequency: 3, 5, 6, 4, 2. Type how many students are in the class.",
+      "latex": "\\text{The table shows the number of siblings of}\\\\ \\text{students in a class.}\\\\ \\begin{array}{l|ccccc} \\text{Siblings} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 3 & 5 & 6 & 4 & 2 \\end{array}\\\\ \\text{Type how many students are in the class.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 + 5 + 6 + 4 + 2 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of siblings of students in a class. Table: Siblings: 0, 1, 2, 3, 4. Frequency: 3, 5, 6, 4, 2. What is the range?",
+      "latex": "\\text{The table shows the number of siblings of}\\\\ \\text{students in a class.}\\\\ \\begin{array}{l|ccccc} \\text{Siblings} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 3 & 5 & 6 & 4 & 2 \\end{array}\\\\ \\text{What is the range?}",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Range = 4 − 0 = 4 siblings.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of cars in a car park each day. Table: Day: Mon, Tue, Wed, Thu, Fri. Cars: 12, 18, 9, 15, 21. What is the mean number of cars?",
+      "latex": "\\text{The table shows the number of cars in a car}\\\\ \\text{park each day.}\\\\ \\begin{array}{l|ccccc} \\text{Day} & \\text{Mon} & \\text{Tue} & \\text{Wed} & \\text{Thu} & \\text{Fri}\\\\ \\hline \\text{Cars} & 12 & 18 & 9 & 15 & 21 \\end{array}\\\\ \\text{What is the mean number of cars?}",
+      "options": [
+        "9",
+        "15.5",
+        "15",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 75. 75/5 = 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of cars in a car park each day. Table: Day: Mon, Tue, Wed, Thu, Fri. Cars: 12, 18, 9, 15, 21. Type the median number of cars.",
+      "latex": "\\text{The table shows the number of cars in a car}\\\\ \\text{park each day.}\\\\ \\begin{array}{l|ccccc} \\text{Day} & \\text{Mon} & \\text{Tue} & \\text{Wed} & \\text{Thu} & \\text{Fri}\\\\ \\hline \\text{Cars} & 12 & 18 & 9 & 15 & 21 \\end{array}\\\\ \\text{Type the median number of cars.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 9, 12, 15, 18, 21. The middle is 15.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 4, 5, 5, 6, 7 and 31. Which value is an outlier?",
+      "latex": "\\text{The data are 4, 5, 5, 6, 7 and 31.}\\\\ \\text{Which value is an outlier?}",
+      "options": [
+        "5",
+        "4",
+        "31",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "31 is far from the rest of the data.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the number of push-ups done by 7 students. Stem-and-leaf plot: 2 | 4 4 6; 3 | 0 5 7; 4 | 8. Key: 2 | 4 = 24. What is the mean?",
+      "latex": "\\text{The plot shows the number of push-ups done}\\\\ \\text{by 7 students.}\\\\ \\begin{array}{r|l} 2 & 4\\;4\\;6\\\\ 3 & 0\\;5\\;7\\\\ 4 & 8 \\end{array}\\\\ \\text{Key: }2\\,|\\,4=24\\\\ \\text{What is the mean?}",
+      "options": [
+        "24",
+        "30",
+        "33",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 224. 224/7 = 32.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the number of push-ups done by 7 students. Stem-and-leaf plot: 2 | 4 4 6; 3 | 0 5 7; 4 | 8. Key: 2 | 4 = 24. Type the median.",
+      "latex": "\\text{The plot shows the number of push-ups done}\\\\ \\text{by 7 students.}\\\\ \\begin{array}{r|l} 2 & 4\\;4\\;6\\\\ 3 & 0\\;5\\;7\\\\ 4 & 8 \\end{array}\\\\ \\text{Key: }2\\,|\\,4=24\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order, the 4th value is 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows goals scored in 10 games. Table: Goals: 0, 1, 2, 3. Frequency: 2, 4, 3, 1. In how many games were at least 2 goals scored?",
+      "latex": "\\text{The table shows goals scored in 10 games.}\\\\ \\begin{array}{l|cccc} \\text{Goals} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 2 & 4 & 3 & 1 \\end{array}\\\\ \\text{In how many games were at least 2 goals scored?}",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 + 1 = 4 games.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The data are 3, 8, 8, 9 and 12. Type the mean.",
+      "latex": "\\text{The data are 3, 8, 8, 9 and 12. Type the mean.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 40. 40/5 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of books read in a month. Table: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. What is the range?",
+      "latex": "\\text{The table shows the number of books}\\\\ \\text{read in a month.}\\\\ \\begin{array}{l|cccc} \\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee}\\\\ \\hline \\text{Books} & 3 & 7 & 2 & 4 \\end{array}\\\\ \\text{What is the range?}",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 − 2 = 5 books.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of books read in a month. Table: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. Type the mean number of books.",
+      "latex": "\\text{The table shows the number of books}\\\\ \\text{read in a month.}\\\\ \\begin{array}{l|cccc} \\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee}\\\\ \\hline \\text{Books} & 3 & 7 & 2 & 4 \\end{array}\\\\ \\text{Type the mean number of books.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 16. 16/4 = 4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the minutes students spent on homework. Stem-and-leaf plot: 0 | 5 8; 1 | 1 1 4 6; 2 | 0 3. Key: 1 | 1 = 11. How many students are shown?",
+      "latex": "\\text{The plot shows the minutes students}\\\\ \\text{spent on homework.}\\\\ \\begin{array}{r|l} 0 & 5\\;8\\\\ 1 & 1\\;1\\;4\\;6\\\\ 2 & 0\\;3 \\end{array}\\\\ \\text{Key: }1\\,|\\,1=11\\\\ \\text{How many students are shown?}",
+      "options": [
+        "3",
+        "8",
+        "10",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Count the leaves: 2 + 4 + 2 = 8.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the median of 2, 9, 4, 7, 5 and 6?",
+      "latex": "\\text{What is the median of 2, 9, 4, 7, 5 and 6?}",
+      "options": [
+        "5.5",
+        "4.5",
+        "5",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "In order: 2, 4, 5, 6, 7, 9. Middle two: 5 and 6. Median = 5.5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which display shows every data value?",
+      "latex": "\\text{Which display shows every data value?}",
+      "options": [
+        "\\text{A pie chart}",
+        "\\text{A stem-and-leaf plot}",
+        "\\text{A column graph of totals}",
+        "\\text{A frequency table of groups}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each leaf is one data value, so a stem-and-leaf plot keeps every value.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "sdis8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows ratings out of 5 given to a movie. Table: Rating: 1, 2, 3, 4, 5. Frequency: 2, 3, 7, 5, 3. What is the median rating?",
+      "latex": "\\text{The table shows ratings out of 5 given to a movie.}\\\\ \\begin{array}{l|ccccc} \\text{Rating} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 7 & 5 & 3 \\end{array}\\\\ \\text{What is the median rating?}",
+      "options": [
+        "2.5",
+        "4",
+        "3.5",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "20 ratings; the 10th and 11th are both 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows ratings out of 5 given to a movie. Table: Rating: 1, 2, 3, 4, 5. Frequency: 2, 3, 7, 5, 3. Type the mean rating.",
+      "latex": "\\text{The table shows ratings out of 5 given to a movie.}\\\\ \\begin{array}{l|ccccc} \\text{Rating} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 7 & 5 & 3 \\end{array}\\\\ \\text{Type the mean rating.}",
+      "acceptedAnswers": [
+        "3.2",
+        "16/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 2 + 6 + 21 + 20 + 15 = 64. 64/20 = 3.2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the heights of plants in cm. Stem-and-leaf plot: 5 | 2 4; 6 | 0 1 1 7 9; 7 | 3 9. Key: 5 | 2 = 52. What is the mean height?",
+      "latex": "\\text{The plot shows the heights of plants in cm.}\\\\ \\begin{array}{r|l} 5 & 2\\;4\\\\ 6 & 0\\;1\\;1\\;7\\;9\\\\ 7 & 3\\;9 \\end{array}\\\\ \\text{Key: }5\\,|\\,2=52\\\\ \\text{What is the mean height?}",
+      "options": [
+        "64",
+        "66",
+        "69",
+        "61"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 576. 576/9 = 64 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the heights of plants in cm. Stem-and-leaf plot: 5 | 2 4; 6 | 0 1 1 7 9; 7 | 3 9. Key: 5 | 2 = 52. Type the range in cm.",
+      "latex": "\\text{The plot shows the heights of plants in cm.}\\\\ \\begin{array}{r|l} 5 & 2\\;4\\\\ 6 & 0\\;1\\;1\\;7\\;9\\\\ 7 & 3\\;9 \\end{array}\\\\ \\text{Key: }5\\,|\\,2=52\\\\ \\text{Type the range in cm.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "79 − 52 = 27 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 12, 14, 15, 15 and 60. Which is the best measure of a typical value?",
+      "latex": "\\text{The data are 12, 14, 15, 15 and 60.}\\\\ \\text{Which is the best measure of a typical value?}",
+      "options": [
+        "\\text{The mean, 23.2}",
+        "\\text{The range, 48}",
+        "\\text{The median, 15}",
+        "\\text{The highest value, 60}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The outlier 60 pulls the mean up, so the median shows a typical value better.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows rainfall in mm. Table: Month: Jun, Jul, Aug, Sep. Rain (mm): 150, 170, 130, 70. What is the mean monthly rainfall?",
+      "latex": "\\text{The table shows rainfall in mm.}\\\\ \\begin{array}{l|cccc} \\text{Month} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep}\\\\ \\hline \\text{Rain (mm)} & 150 & 170 & 130 & 70 \\end{array}\\\\ \\text{What is the mean monthly rainfall?}",
+      "options": [
+        "130",
+        "100",
+        "150",
+        "140"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 520. 520/4 = 130 mm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 7, 8, 8, 9 and 10. What happens to the mean if the value 40 is added to the data?",
+      "latex": "\\text{The data are 7, 8, 8, 9 and 10.}\\\\ \\text{What happens to the mean if the value 40 is}\\\\ \\text{added to the data?}",
+      "options": [
+        "\\text{It goes down}",
+        "\\text{It stays the same}",
+        "\\text{It goes up by 1}",
+        "\\text{It goes up by about 5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The mean goes from 8.4 to 13.7. An outlier pulls the mean towards it.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows rainfall in mm. Table: Month: Jun, Jul, Aug, Sep. Rain (mm): 150, 170, 130, 70. Type the median rainfall in mm.",
+      "latex": "\\text{The table shows rainfall in mm.}\\\\ \\begin{array}{l|cccc} \\text{Month} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep}\\\\ \\hline \\text{Rain (mm)} & 150 & 170 & 130 & 70 \\end{array}\\\\ \\text{Type the median rainfall in mm.}",
+      "acceptedAnswers": [
+        "140"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 70, 130, 150, 170. Median = (130 + 150)/2 = 140.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the ages of players in a junior club. Table: Age: 10, 11, 12, 13. Frequency: 4, 6, 8, 2. What is the mean age?",
+      "latex": "\\text{The table shows the ages of players in}\\\\ \\text{a junior club.}\\\\ \\begin{array}{l|cccc} \\text{Age} & 10 & 11 & 12 & 13\\\\ \\hline \\text{Frequency} & 4 & 6 & 8 & 2 \\end{array}\\\\ \\text{What is the mean age?}",
+      "options": [
+        "12",
+        "11",
+        "11.4",
+        "11.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 40 + 66 + 96 + 26 = 228. 228/20 = 11.4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the ages of players in a junior club. Table: Age: 10, 11, 12, 13. Frequency: 4, 6, 8, 2. What is the median age?",
+      "latex": "\\text{The table shows the ages of players in}\\\\ \\text{a junior club.}\\\\ \\begin{array}{l|cccc} \\text{Age} & 10 & 11 & 12 & 13\\\\ \\hline \\text{Frequency} & 4 & 6 & 8 & 2 \\end{array}\\\\ \\text{What is the median age?}",
+      "options": [
+        "12",
+        "11.5",
+        "12.5",
+        "11.4"
+      ],
+      "correctIndex": 1,
+      "explanation": "20 ages; the 10th is 11 and the 11th is 12. Median = 11.5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the scores in a game. Stem-and-leaf plot: 3 | 5 6 8; 4 | 0 2 2 2 9; 5 | 1. Key: 3 | 5 = 35. Type the mode.",
+      "latex": "\\text{The plot shows the scores in a game.}\\\\ \\begin{array}{r|l} 3 & 5\\;6\\;8\\\\ 4 & 0\\;2\\;2\\;2\\;9\\\\ 5 & 1 \\end{array}\\\\ \\text{Key: }3\\,|\\,5=35\\\\ \\text{Type the mode.}",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "42 appears three times.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the scores in a game. Stem-and-leaf plot: 3 | 5 6 8; 4 | 0 2 2 2 9; 5 | 1. Key: 3 | 5 = 35. What is the median?",
+      "latex": "\\text{The plot shows the scores in a game.}\\\\ \\begin{array}{r|l} 3 & 5\\;6\\;8\\\\ 4 & 0\\;2\\;2\\;2\\;9\\\\ 5 & 1 \\end{array}\\\\ \\text{Key: }3\\,|\\,5=35\\\\ \\text{What is the median?}",
+      "options": [
+        "43",
+        "42",
+        "38",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "9 values; the 5th is 42.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 2, 3, 3, 4, 5, 6 and 47. Which measure changes most if 47 is removed?",
+      "latex": "\\text{The data are 2, 3, 3, 4, 5, 6 and 47.}\\\\ \\text{Which measure changes most if 47 is removed?}",
+      "options": [
+        "\\text{The mean}",
+        "\\text{None of them}",
+        "\\text{The median}",
+        "\\text{The mode}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mean drops from 10 to 3.8. Median goes from 4 to 3.5 and the mode stays 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The data are 5, 9, 9, 11 and 16. Type the mean.",
+      "latex": "\\text{The data are 5, 9, 9, 11 and 16. Type the mean.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 50. 50/5 = 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the outlier in 0.5, 0.6, 0.6, 0.7, 2.9 and 0.8?",
+      "latex": "\\text{Which is the outlier}\\\\ \\text{in 0.5, 0.6, 0.6,}\\\\ \\text{0.7, 2.9 and 0.8?}",
+      "options": [
+        "0.8",
+        "2.9",
+        "0.5",
+        "0.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "2.9 is far from the other values.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of pets owned by 25 students. Table: Pets: 0, 1, 2, 3. Frequency: 6, 10, 7, 2. Type the mean. Round to 1 decimal place.",
+      "latex": "\\text{The table shows the number of pets owned}\\\\ \\text{by 25 students.}\\\\ \\begin{array}{l|cccc} \\text{Pets} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 6 & 10 & 7 & 2 \\end{array}\\\\ \\text{Type the mean. Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "1.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 0 + 10 + 14 + 6 = 30. 30/25 = 1.2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 4 numbers is 6. What is their total?",
+      "latex": "\\text{The mean of 4 numbers is 6. What is their total?}",
+      "options": [
+        "1.5",
+        "10",
+        "24",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = mean × count = 6 × 4 = 24.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of emails each day. Table: Day: Mon, Tue, Wed, Thu, Fri, Sat. Emails: 8, 11, 8, 14, 8, 17. What are the mode and median?",
+      "latex": "\\text{The table shows the number of emails each day.}\\\\ \\begin{array}{l|cccccc} \\text{Day} & \\text{Mon} & \\text{Tue} & \\text{Wed} & \\text{Thu} & \\text{Fri} & \\text{Sat}\\\\ \\hline \\text{Emails} & 8 & 11 & 8 & 14 & 8 & 17 \\end{array}\\\\ \\text{What are the mode and median?}",
+      "options": [
+        "11\\text{ and }9.5",
+        "8\\text{ and }11",
+        "8\\text{ and }8",
+        "8\\text{ and }9.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mode = 8. In order: 8, 8, 8, 11, 14, 17. Median = (8 + 11)/2 = 9.5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "sdis8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the times in minutes that students took to get to school. Stem-and-leaf plot: 1 | 5 7 9; 2 | 2 4 4 6 8; 3 | 0 3; 4 |; 5 | 8. Key: 1 | 5 = 15. Which value is an outlier?",
+      "latex": "\\text{The plot shows the times in minutes that students}\\\\ \\text{took to get to school.}\\\\ \\begin{array}{r|l} 1 & 5\\;7\\;9\\\\ 2 & 2\\;4\\;4\\;6\\;8\\\\ 3 & 0\\;3\\\\ 4 & \\\\ 5 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,5=15\\\\ \\text{Which value is an outlier?}",
+      "options": [
+        "15",
+        "24",
+        "58",
+        "33"
+      ],
+      "correctIndex": 2,
+      "explanation": "58 is far from the rest.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the times in minutes that students took to get to school. Stem-and-leaf plot: 1 | 5 7 9; 2 | 2 4 4 6 8; 3 | 0 3; 4 |; 5 | 8. Key: 1 | 5 = 15. Type the median time.",
+      "latex": "\\text{The plot shows the times in minutes that students}\\\\ \\text{took to get to school.}\\\\ \\begin{array}{r|l} 1 & 5\\;7\\;9\\\\ 2 & 2\\;4\\;4\\;6\\;8\\\\ 3 & 0\\;3\\\\ 4 & \\\\ 5 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,5=15\\\\ \\text{Type the median time.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11 times; the 6th is 24.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the times in minutes that students took to get to school. Stem-and-leaf plot: 1 | 5 7 9; 2 | 2 4 4 6 8; 3 | 0 3; 4 |; 5 | 8. Key: 1 | 5 = 15. Which best describes a typical time?",
+      "latex": "\\text{The plot shows the times in minutes that students}\\\\ \\text{took to get to school.}\\\\ \\begin{array}{r|l} 1 & 5\\;7\\;9\\\\ 2 & 2\\;4\\;4\\;6\\;8\\\\ 3 & 0\\;3\\\\ 4 & \\\\ 5 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,5=15\\\\ \\text{Which best describes a typical time?}",
+      "options": [
+        "\\text{The median}",
+        "\\text{The outlier}",
+        "\\text{The mean}",
+        "\\text{The range}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The outlier 58 pulls the mean up, so the median is better.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five friends have a mean height of 150 cm. A sixth friend is 162 cm. What is the new mean?",
+      "latex": "\\text{Five friends have a mean height of 150 cm.}\\\\ \\text{A sixth friend is 162 cm. What is the new mean?}",
+      "options": [
+        "151\\text{ cm}",
+        "154\\text{ cm}",
+        "152\\text{ cm}",
+        "156\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 750 + 162 = 912. 912/6 = 152 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the scores of 30 students in a quiz out of 4. Table: Score: 0, 1, 2, 3, 4. Frequency: 1, 4, 9, 10, 6. Type the mode.",
+      "latex": "\\text{The table shows the scores of 30 students in a}\\\\ \\text{quiz out of 4.}\\\\ \\begin{array}{l|ccccc} \\text{Score} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 1 & 4 & 9 & 10 & 6 \\end{array}\\\\ \\text{Type the mode.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Score 3 has the highest frequency, 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the scores of 30 students in a quiz out of 4. Table: Score: 0, 1, 2, 3, 4. Frequency: 1, 4, 9, 10, 6. What is the median?",
+      "latex": "\\text{The table shows the scores of 30 students in a}\\\\ \\text{quiz out of 4.}\\\\ \\begin{array}{l|ccccc} \\text{Score} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 1 & 4 & 9 & 10 & 6 \\end{array}\\\\ \\text{What is the median?}",
+      "options": [
+        "2.5",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "30 scores; the 15th and 16th are both 3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of visitors to a museum. Table: Week: 1, 2, 3, 4, 5. Visitors: 230, 260, 250, 240, 520. In which week is the value an outlier?",
+      "latex": "\\text{The table shows the number of}\\\\ \\text{visitors to a museum.}\\\\ \\begin{array}{l|ccccc} \\text{Week} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Visitors} & 230 & 260 & 250 & 240 & 520 \\end{array}\\\\ \\text{In which week is the value an outlier?}",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "520 is far above the others.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of visitors to a museum. Table: Week: 1, 2, 3, 4, 5. Visitors: 230, 260, 250, 240, 520. Type the median number of visitors.",
+      "latex": "\\text{The table shows the number of}\\\\ \\text{visitors to a museum.}\\\\ \\begin{array}{l|ccccc} \\text{Week} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Visitors} & 230 & 260 & 250 & 240 & 520 \\end{array}\\\\ \\text{Type the median number of visitors.}",
+      "acceptedAnswers": [
+        "250"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In order: 230, 240, 250, 260, 520. Median = 250.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of visitors to a museum. Table: Week: 1, 2, 3, 4, 5. Visitors: 230, 260, 250, 240, 520. What is the mean?",
+      "latex": "\\text{The table shows the number of}\\\\ \\text{visitors to a museum.}\\\\ \\begin{array}{l|ccccc} \\text{Week} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Visitors} & 230 & 260 & 250 & 240 & 520 \\end{array}\\\\ \\text{What is the mean?}",
+      "options": [
+        "260",
+        "300",
+        "290",
+        "250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total = 1500. 1500/5 = 300.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai’s test marks are 60, 70 and 80. What mark does he need on a 4th test for a mean of 75?",
+      "latex": "\\text{Kai’s test marks are 60, 70 and 80.}\\\\ \\text{What mark does he need on a 4th test}\\\\ \\text{for a mean of 75?}",
+      "options": [
+        "75",
+        "90",
+        "85",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total needed = 300. 300 − 210 = 90.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 6 numbers is 8. Five of them are 5, 7, 8, 10 and 11. Type the sixth number.",
+      "latex": "\\text{The mean of 6 numbers is 8.}\\\\ \\text{Five of them are 5, 7, 8, 10 and 11.}\\\\ \\text{Type the sixth number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 48. 48 − 41 = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop records shoe sizes sold. Which measure is most useful for ordering stock?",
+      "latex": "\\text{A shop records shoe sizes sold.}\\\\ \\text{Which measure is most useful for ordering stock?}",
+      "options": [
+        "\\text{The mode}",
+        "\\text{The median}",
+        "\\text{The range}",
+        "\\text{The mean}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The mode is the size sold most often.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the heart rates of 9 people, in beats per minute. Stem-and-leaf plot: 6 | 4 8; 7 | 1 1 5 5; 8 | 0 2 9. Key: 6 | 4 = 64. Type the mean.",
+      "latex": "\\text{The plot shows the heart rates of 9 people, in}\\\\ \\text{beats per minute.}\\\\ \\begin{array}{r|l} 6 & 4\\;8\\\\ 7 & 1\\;1\\;5\\;5\\\\ 8 & 0\\;2\\;9 \\end{array}\\\\ \\text{Key: }6\\,|\\,4=64\\\\ \\text{Type the mean.}",
+      "acceptedAnswers": [
+        "75"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 675. 675/9 = 75.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the heart rates of 9 people, in beats per minute. Stem-and-leaf plot: 6 | 4 8; 7 | 1 1 5 5; 8 | 0 2 9. Key: 6 | 4 = 64. What is the range?",
+      "latex": "\\text{The plot shows the heart rates of 9 people, in}\\\\ \\text{beats per minute.}\\\\ \\begin{array}{r|l} 6 & 4\\;8\\\\ 7 & 1\\;1\\;5\\;5\\\\ 8 & 0\\;2\\;9 \\end{array}\\\\ \\text{Key: }6\\,|\\,4=64\\\\ \\text{What is the range?}",
+      "options": [
+        "64",
+        "89",
+        "20",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "89 − 64 = 25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 10, 12, 13, 14 and 51. The 51 is removed. What happens to the median?",
+      "latex": "\\text{The data are 10, 12, 13, 14 and 51.}\\\\ \\text{The 51 is removed. What happens to the median?}",
+      "options": [
+        "\\text{It stays the same}",
+        "\\text{It goes down by 1}",
+        "\\text{It goes down by 0.5}",
+        "\\text{It goes up}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Before: 13. After: 10, 12, 13, 14, median 12.5. It drops by 0.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the money raised by four classes. Table: Class: 8A, 8B, 8C, 8D. Dollars: 120, 95, 140, 105. What is the mean in dollars?",
+      "latex": "\\text{The table shows the money raised by four classes.}\\\\ \\begin{array}{l|cccc} \\text{Class} & \\text{8A} & \\text{8B} & \\text{8C} & \\text{8D}\\\\ \\hline \\text{Dollars} & 120 & 95 & 140 & 105 \\end{array}\\\\ \\text{What is the mean in dollars?}",
+      "options": [
+        "115",
+        "105",
+        "112.5",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 460. 460/4 = 115.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which data set has a mean of 5 and a median of 4?",
+      "latex": "\\text{Which data set has a mean of 5 and a median of 4?}",
+      "options": [
+        "\\text{4, 4, 5, 5, 7}",
+        "\\text{2, 4, 4, 5, 10}",
+        "\\text{1, 4, 6, 7, 7}",
+        "\\text{3, 4, 5, 6, 7}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 + 4 + 4 + 5 + 10 = 25, mean 5. The middle value is 4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows how many times 20 students went to the gym in a week. Table: Visits: 0, 1, 2, 3. Frequency: 5, 8, 4, 3. Type the mean.",
+      "latex": "\\text{The table shows how many times 20 students went to}\\\\ \\text{the gym in a week.}\\\\ \\begin{array}{l|cccc} \\text{Visits} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 5 & 8 & 4 & 3 \\end{array}\\\\ \\text{Type the mean.}",
+      "acceptedAnswers": [
+        "1.25",
+        "5/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 0 + 8 + 8 + 9 = 25. 25/20 = 1.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of people in some households. Table: People: 2, 3, 4, 5, 6. Frequency: 3, 7, 5, 4, 1. What is the mean?",
+      "latex": "\\text{The table shows the number of people in}\\\\ \\text{some households.}\\\\ \\begin{array}{l|ccccc} \\text{People} & 2 & 3 & 4 & 5 & 6\\\\ \\hline \\text{Frequency} & 3 & 7 & 5 & 4 & 1 \\end{array}\\\\ \\text{What is the mean?}",
+      "options": [
+        "3.65",
+        "3.5",
+        "20",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 6 + 21 + 20 + 20 + 6 = 73. 73/20 = 3.65.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of people in some households. Table: People: 2, 3, 4, 5, 6. Frequency: 3, 7, 5, 4, 1. Type the median.",
+      "latex": "\\text{The table shows the number of people in}\\\\ \\text{some households.}\\\\ \\begin{array}{l|ccccc} \\text{People} & 2 & 3 & 4 & 5 & 6\\\\ \\hline \\text{Frequency} & 3 & 7 & 5 & 4 & 1 \\end{array}\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "3.5",
+        "7/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20 values; the 10th is 3 and the 11th is 4. Median = 3.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about outliers is true?",
+      "latex": "\\text{Which statement about outliers is true?}",
+      "options": [
+        "\\text{They never change the range}",
+        "\\text{They affect the median more than the mean}",
+        "\\text{They always change the mode}",
+        "\\text{They affect the mean more than the median}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The mean uses every value, so one extreme value moves it a lot. The median only depends on the middle.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the daily maximum temperatures in °C for 10 days. Stem-and-leaf plot: 1 | 8 9; 2 | 1 3 5 5 7; 3 | 0 2 6. Key: 1 | 8 = 18. What is the mean? Round to 1 decimal place.",
+      "latex": "\\text{The plot shows the daily maximum temperatures}\\\\ \\text{in \\text{\\textdegree}C for 10 days.}\\\\ \\begin{array}{r|l} 1 & 8\\;9\\\\ 2 & 1\\;3\\;5\\;5\\;7\\\\ 3 & 0\\;2\\;6 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{What is the mean? Round to 1 decimal place.}",
+      "options": [
+        "25.6",
+        "25.5",
+        "25",
+        "26"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 256. 256/10 = 25.6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the daily maximum temperatures in °C for 10 days. Stem-and-leaf plot: 1 | 8 9; 2 | 1 3 5 5 7; 3 | 0 2 6. Key: 1 | 8 = 18. Type the median.",
+      "latex": "\\text{The plot shows the daily maximum temperatures}\\\\ \\text{in \\text{\\textdegree}C for 10 days.}\\\\ \\begin{array}{r|l} 1 & 8\\;9\\\\ 2 & 1\\;3\\;5\\;5\\;7\\\\ 3 & 0\\;2\\;6 \\end{array}\\\\ \\text{Key: }1\\,|\\,8=18\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 5th and 6th values are 25 and 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 3, 5, 6, 6, 8 and 50. What is the mean without the outlier?",
+      "latex": "\\text{The data are 3, 5, 6, 6, 8 and 50.}\\\\ \\text{What is the mean without the outlier?}",
+      "options": [
+        "13",
+        "5.6",
+        "6",
+        "7.8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Without 50: total 28, 28/5 = 5.6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows ratings from 20 people. Table: Rating: 1, 2, 3, 4. Frequency: 5, 0, 0, 15. What is the mean rating?",
+      "latex": "\\text{The table shows ratings from 20 people.}\\\\ \\begin{array}{l|cccc} \\text{Rating} & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 5 & 0 & 0 & 15 \\end{array}\\\\ \\text{What is the mean rating?}",
+      "options": [
+        "4",
+        "3.5",
+        "2.5",
+        "3.25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 5 + 60 = 65. 65/20 = 3.25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 5 numbers is 12. One number, 32, is removed. Type the new mean.",
+      "latex": "\\text{The mean of 5 numbers is 12.}\\\\ \\text{One number, 32, is removed. Type the new mean.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 60. 60 − 32 = 28. 28/4 = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Adding a very large value to a data set will usually",
+      "latex": "\\text{Adding a very large value to a data}\\\\ \\text{set will usually}",
+      "options": [
+        "\\text{decrease the range}",
+        "\\text{increase the median more than the mean}",
+        "\\text{increase the mean more than the median}",
+        "\\text{change only the mode}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The mean is pulled towards the large value. The median moves at most one place.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of goals scored in five games. Table: Game: 1, 2, 3, 4, 5. Goals: 2, 3, 1, 2, x. The mean is 3. What is x?",
+      "latex": "\\text{The table shows the number of goals scored}\\\\ \\text{in five games.}\\\\ \\begin{array}{l|ccccc} \\text{Game} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Goals} & 2 & 3 & 1 & 2 & x \\end{array}\\\\ \\text{The mean is 3. What is x?}",
+      "options": [
+        "2",
+        "3",
+        "7",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 15. 15 − 8 = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of goals scored in five games. Table: Game: 1, 2, 3, 4, 5. Goals: 2, 4, 1, 3, x. The mean is 2.8. Type x.",
+      "latex": "\\text{The table shows the number of goals scored}\\\\ \\text{in five games.}\\\\ \\begin{array}{l|ccccc} \\text{Game} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Goals} & 2 & 4 & 1 & 3 & x \\end{array}\\\\ \\text{The mean is 2.8. Type x.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 14. 14 − 10 = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The data are 4, 4, 5, 7 and 10. A value is added and the median becomes 6. What value could it be?",
+      "latex": "\\text{The data are 4, 4, 5, 7 and 10.}\\\\ \\text{A value is added and the median becomes 6.}\\\\ \\text{What value could it be?}",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "With 8: 4, 4, 5, 7, 8, 10. Median = (5 + 7)/2 = 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of days 20 students were absent this term. Table: Days: 0, 1, 2, 3, 4, 5. Frequency: 2, 3, 5, 6, 3, 1. What are the median and the mode?",
+      "latex": "\\text{The table shows the number of days 20 students}\\\\ \\text{were absent this term.}\\\\ \\begin{array}{l|cccccc} \\text{Days} & 0 & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 6 & 3 & 1 \\end{array}\\\\ \\text{What are the median and the mode?}",
+      "options": [
+        "3\\text{ and }2.5",
+        "2\\text{ and }3",
+        "2.5\\text{ and }3",
+        "2.5\\text{ and }6"
+      ],
+      "correctIndex": 2,
+      "explanation": "10th value is 2 and 11th is 3, so median 2.5. Mode is 3, with frequency 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of days 20 students were absent this term. Table: Days: 0, 1, 2, 3, 4, 5. Frequency: 2, 3, 5, 6, 3, 1. Type the mean.",
+      "latex": "\\text{The table shows the number of days 20 students}\\\\ \\text{were absent this term.}\\\\ \\begin{array}{l|cccccc} \\text{Days} & 0 & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 6 & 3 & 1 \\end{array}\\\\ \\text{Type the mean.}",
+      "acceptedAnswers": [
+        "2.4",
+        "12/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 0 + 3 + 10 + 18 + 12 + 5 = 48. 48/20 = 2.4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 10 values is 20. One value is changed from 15 to 45. What is the new mean?",
+      "latex": "\\text{The mean of 10 values is 20.}\\\\ \\text{One value is changed from 15 to 45.}\\\\ \\text{What is the new mean?}",
+      "options": [
+        "50",
+        "23",
+        "21.5",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total rises by 30, to 230. 230/10 = 23.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the masses of 9 dogs in kg. Stem-and-leaf plot: 4 | 5 7; 5 | 0 1 3 3 3 8; 6 | 2. Key: 4 | 5 = 45. Which statement is true?",
+      "latex": "\\text{The plot shows the masses of 9 dogs in kg.}\\\\ \\begin{array}{r|l} 4 & 5\\;7\\\\ 5 & 0\\;1\\;3\\;3\\;3\\;8\\\\ 6 & 2 \\end{array}\\\\ \\text{Key: }4\\,|\\,5=45\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{The mode is greater than the mean}",
+        "\\text{The mean is greater than the mode}",
+        "\\text{The range is 15}",
+        "\\text{The mean and mode are equal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mode = 53. Mean = 462/9 ≈ 51.3. Range = 17.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the masses of 9 dogs in kg. Stem-and-leaf plot: 4 | 5 7; 5 | 0 1 3 3 3 8; 6 | 2. Key: 4 | 5 = 45. Type the median.",
+      "latex": "\\text{The plot shows the masses of 9 dogs in kg.}\\\\ \\begin{array}{r|l} 4 & 5\\;7\\\\ 5 & 0\\;1\\;3\\;3\\;3\\;8\\\\ 6 & 2 \\end{array}\\\\ \\text{Key: }4\\,|\\,5=45\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "53"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 5th value is 53.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A data set has a range of 12. Its smallest value is 7. What is its largest value?",
+      "latex": "\\text{A data set has a range of 12.}\\\\ \\text{Its smallest value is 7.}\\\\ \\text{What is its largest value?}",
+      "options": [
+        "84",
+        "19",
+        "5",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 + 12 = 19.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sdis8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the marks out of 10 for 20 students. Table: Mark: 5, 6, 7, 8, 9, 10. Frequency: 1, 2, 4, 6, 5, 2. What is the mean mark?",
+      "latex": "\\text{The table shows the marks out of 10}\\\\ \\text{for 20 students.}\\\\ \\begin{array}{l|cccccc} \\text{Mark} & 5 & 6 & 7 & 8 & 9 & 10\\\\ \\hline \\text{Frequency} & 1 & 2 & 4 & 6 & 5 & 2 \\end{array}\\\\ \\text{What is the mean mark?}",
+      "options": [
+        "7.9",
+        "8",
+        "7.7",
+        "7.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 5 + 12 + 28 + 48 + 45 + 20 = 158. 158/20 = 7.9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the marks out of 10 for 20 students. Table: Mark: 5, 6, 7, 8, 9, 10. Frequency: 1, 2, 4, 6, 5, 2. Type the median.",
+      "latex": "\\text{The table shows the marks out of 10}\\\\ \\text{for 20 students.}\\\\ \\begin{array}{l|cccccc} \\text{Mark} & 5 & 6 & 7 & 8 & 9 & 10\\\\ \\hline \\text{Frequency} & 1 & 2 & 4 & 6 & 5 & 2 \\end{array}\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 10th and 11th marks are both 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lee scores 70, 75, 80 and 95 on tests. What must he score on the 5th test for a mean of 80?",
+      "latex": "\\text{Lee scores 70, 75, 80 and 95 on tests.}\\\\ \\text{What must he score on the 5th test}\\\\ \\text{for a mean of 80?}",
+      "options": [
+        "90",
+        "85",
+        "80",
+        "75"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total needed = 400. 400 − 320 = 80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 |; 5 | 9. Key: 1 | 2 = 12. By how much does the mean drop if the outlier is removed? Round to 1 decimal place.",
+      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & \\\\ 5 & 9 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{By how much does the mean drop if the outlier is}\\\\ \\text{removed? Round to 1 decimal place.}",
+      "options": [
+        "0.5",
+        "4.1",
+        "2.4",
+        "4.6"
+      ],
+      "correctIndex": 3,
+      "explanation": "With 59: mean = 198/9 = 22. Without: 139/8 ≈ 17.4. Drop ≈ 4.6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 |; 5 | 9. Key: 1 | 2 = 12. Type the median age.",
+      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & \\\\ 5 & 9 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{Type the median age.}",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9 ages; the 5th is 19.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two classes sit a test. Class A has mean 65 and range 40. Class B has mean 65 and range 12. Which is true?",
+      "latex": "\\text{Two classes sit a test.}\\\\ \\text{Class A has mean 65 and range 40.}\\\\ \\text{Class B has mean 65 and range 12. Which is true?}",
+      "options": [
+        "\\text{Class A’s marks are more consistent}",
+        "\\text{Class B did better}",
+        "\\text{Class B’s marks are more consistent}",
+        "\\text{Class A did better}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Same mean, but B has a smaller range, so B’s marks are closer together.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the hours of sleep for 6 students. Table: Student: A, B, C, D, E, F. Hours: 8, 7, 9, 8, 3, 7. What is the median?",
+      "latex": "\\text{The table shows the hours of sleep for 6 students.}\\\\ \\begin{array}{l|cccccc} \\text{Student} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} & \\text{F}\\\\ \\hline \\text{Hours} & 8 & 7 & 9 & 8 & 3 & 7 \\end{array}\\\\ \\text{What is the median?}",
+      "options": [
+        "8",
+        "7",
+        "5.5",
+        "7.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "In order: 3, 7, 7, 8, 8, 9. Median = (7 + 8)/2 = 7.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the hours of sleep for 6 students. Table: Student: A, B, C, D, E, F. Hours: 8, 7, 9, 8, 3, 7. Type the mean without student E.",
+      "latex": "\\text{The table shows the hours of sleep for 6 students.}\\\\ \\begin{array}{l|cccccc} \\text{Student} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} & \\text{F}\\\\ \\hline \\text{Hours} & 8 & 7 & 9 & 8 & 3 & 7 \\end{array}\\\\ \\text{Type the mean without student E.}",
+      "acceptedAnswers": [
+        "7.8",
+        "39/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Without 3: total 39. 39/5 = 7.8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 8 numbers is 15. Two numbers, 4 and 6, are added. What is the new mean?",
+      "latex": "\\text{The mean of 8 numbers is 15.}\\\\ \\text{Two numbers, 4 and 6, are added.}\\\\ \\text{What is the new mean?}",
+      "options": [
+        "13",
+        "14",
+        "12.5",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 120 + 10 = 130. 130/10 = 13.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of rooms cleaned by cleaners in an hour. There are 20 cleaners. Table: Rooms: 1, 2, 3, 4, 5. Frequency: 4, x, 6, 5, 3. What is x?",
+      "latex": "\\text{The table shows the number of rooms cleaned by}\\\\ \\text{cleaners in an hour. There are 20 cleaners.}\\\\ \\begin{array}{l|ccccc} \\text{Rooms} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 4 & x & 6 & 5 & 3 \\end{array}\\\\ \\text{What is x?}",
+      "options": [
+        "4",
+        "18",
+        "20",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 + 6 + 5 + 3 = 18. 20 − 18 = 2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of rooms cleaned by cleaners in an hour. There are 20 cleaners. Table: Rooms: 1, 2, 3, 4, 5. Frequency: 4, x, 6, 5, 3. Type the mean.",
+      "latex": "\\text{The table shows the number of rooms cleaned by}\\\\ \\text{cleaners in an hour. There are 20 cleaners.}\\\\ \\begin{array}{l|ccccc} \\text{Rooms} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 4 & x & 6 & 5 & 3 \\end{array}\\\\ \\text{Type the mean.}",
+      "acceptedAnswers": [
+        "3.05",
+        "61/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x = 2. Total = 4 + 4 + 18 + 20 + 15 = 61. 61/20 = 3.05.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A set of 7 values has a median of 10. The largest value is doubled. What is the new median?",
+      "latex": "\\text{A set of 7 values has a median of 10.}\\\\ \\text{The largest value is doubled.}\\\\ \\text{What is the new median?}",
+      "options": [
+        "20",
+        "10",
+        "5",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "The middle value does not change.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the reaction times of 10 people in hundredths of a second. Stem-and-leaf plot: 2 | 2 5 8; 3 | 0 1 4 4 6; 4 | 3 7. Key: 2 | 2 = 22. What is the mean?",
+      "latex": "\\text{The plot shows the reaction times of 10 people in}\\\\ \\text{hundredths of a second.}\\\\ \\begin{array}{r|l} 2 & 2\\;5\\;8\\\\ 3 & 0\\;1\\;4\\;4\\;6\\\\ 4 & 3\\;7 \\end{array}\\\\ \\text{Key: }2\\,|\\,2=22\\\\ \\text{What is the mean?}",
+      "options": [
+        "35",
+        "32.5",
+        "33",
+        "34"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total = 330. 330/10 = 33.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the reaction times of 10 people in hundredths of a second. Stem-and-leaf plot: 2 | 2 5 8; 3 | 0 1 4 4 6; 4 | 3 7. Key: 2 | 2 = 22. Type the median.",
+      "latex": "\\text{The plot shows the reaction times of 10 people in}\\\\ \\text{hundredths of a second.}\\\\ \\begin{array}{r|l} 2 & 2\\;5\\;8\\\\ 3 & 0\\;1\\;4\\;4\\;6\\\\ 4 & 3\\;7 \\end{array}\\\\ \\text{Key: }2\\,|\\,2=22\\\\ \\text{Type the median.}",
+      "acceptedAnswers": [
+        "32.5",
+        "65/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The 5th and 6th values are 31 and 34. Median = 32.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which change to 2, 5, 6, 7, 10 increases the mean but not the median?",
+      "latex": "\\text{Which change to 2, 5, 6, 7, 10 increases the mean}\\\\ \\text{but not the median?}",
+      "options": [
+        "\\text{Change 10 to 20}",
+        "\\text{Change 2 to 1}",
+        "\\text{Change 6 to 8}",
+        "\\text{Remove 10}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Making the largest value bigger raises the total but the middle value stays 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean of 4 numbers is 9. When a fifth number is added, the mean becomes 10. What is the fifth number?",
+      "latex": "\\text{The mean of 4 numbers is 9.}\\\\ \\text{When a fifth number is added, the mean becomes 10.}\\\\ \\text{What is the fifth number?}",
+      "options": [
+        "9",
+        "14",
+        "10",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 10 − 4 × 9 = 50 − 36 = 14.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A data set is 6, 7, 7, 8 and 32. Which measure changes LEAST if 32 is removed?",
+      "latex": "\\text{A data set is 6, 7, 7, 8 and 32.}\\\\ \\text{Which measure changes LEAST if 32 is removed?}",
+      "options": [
+        "\\text{All change the same}",
+        "\\text{The mode}",
+        "\\text{The range}",
+        "\\text{The mean}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mode stays 7. Mean goes from 12 to 7. Range goes from 26 to 2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows the number of pets of 25 students. Table: Pets: 0, 1, 2, 3, 8. Frequency: 4, 8, 8, 4, 1. Type the mean without the student who has 8 pets.",
+      "latex": "\\text{The table shows the number of pets of 25 students.}\\\\ \\begin{array}{l|ccccc} \\text{Pets} & 0 & 1 & 2 & 3 & 8\\\\ \\hline \\text{Frequency} & 4 & 8 & 8 & 4 & 1 \\end{array}\\\\ \\text{Type the mean without the student who has 8 pets.}",
+      "acceptedAnswers": [
+        "1.5",
+        "3/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Without the 8: 24 students, total 8 + 16 + 12 = 36. 36/24 = 1.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sdis8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The mean age of 4 children is 9. When their mother joins, the mean age of the 5 people is 14. How old is the mother?",
+      "latex": "\\text{The mean age of 4 children is 9.}\\\\ \\text{When their mother joins, the mean age of the}\\\\ \\text{5 people is 14. How old is the mother?}",
+      "options": [
+        "23",
+        "34",
+        "45",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 14 − 4 × 9 = 70 − 36 = 34.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A class of 24 has a mean mark of 70. A new student scores 95. Type the new mean.",
+      "latex": "\\text{A class of 24 has a mean mark of 70.}\\\\ \\text{A new student scores 95. Type the new mean.}",
+      "acceptedAnswers": [
+        "71"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 1680 + 95 = 1775. 1775/25 = 71.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. Which measure would a company use to make the calls seem longest?",
+      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Which measure would a company use to make the}\\\\ \\text{calls seem longest?}",
+      "options": [
+        "\\text{The median}",
+        "\\text{The mode}",
+        "\\text{The lowest value}",
+        "\\text{The mean}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mean = 218/9 ≈ 24.2, median = 22, mode = 22. The outlier makes the mean largest.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. Type the mean without the outlier.",
+      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Type the mean without the outlier.}",
+      "acceptedAnswers": [
+        "19.75",
+        "79/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Without 60: total 158, 158/8 = 19.75.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. What is the range without the outlier?",
+      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{What is the range without the outlier?}",
+      "options": [
+        "20",
+        "50",
+        "21",
+        "31"
+      ],
+      "correctIndex": 2,
+      "explanation": "31 − 10 = 21.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five numbers have a mean of 6, a median of 5 and a mode of 4. The largest is 11. What are the numbers?",
+      "latex": "\\text{Five numbers have a mean of 6, a median}\\\\ \\text{of 5 and a mode of 4. The largest is 11.}\\\\ \\text{What are the numbers?}",
+      "options": [
+        "\\text{4, 4, 5, 6, 11}",
+        "\\text{4, 4, 6, 7, 11}",
+        "\\text{3, 4, 5, 6, 11}",
+        "\\text{4, 4, 5, 7, 11}"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 + 4 + 5 + 6 + 11 = 30, so mean 6. Median 5, mode 4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows the number of cars owned by some families. The mean is 1.2 cars. Table: Cars: 0, 1, 2, 3. Frequency: 7, x, 5, 3. What is x?",
+      "latex": "\\text{The table shows the number of cars owned by some}\\\\ \\text{families. The mean is 1.2 cars.}\\\\ \\begin{array}{l|cccc} \\text{Cars} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 7 & x & 5 & 3 \\end{array}\\\\ \\text{What is x?}",
+      "options": [
+        "10",
+        "20",
+        "5",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Families = 15 + x. Cars = x + 19. x + 19 = 1.2(15 + x), so x + 19 = 18 + 1.2x, 1 = 0.2x, x = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Test scores for a class are shown. Table: Score: 6, 7, 8, 9, 10. Frequency: 2, 5, 8, 3, 2. Type the mean.",
+      "latex": "\\text{Test scores for a class are shown.}\\\\ \\begin{array}{l|ccccc} \\text{Score} & 6 & 7 & 8 & 9 & 10\\\\ \\hline \\text{Frequency} & 2 & 5 & 8 & 3 & 2 \\end{array}\\\\ \\text{Type the mean.}",
+      "acceptedAnswers": [
+        "7.9",
+        "79/10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "There are 20 students. Total = 12 + 35 + 64 + 27 + 20 = 158. 158/20 = 7.9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A data set of 10 values has mean 8. The value 26 is found to be an error and should be 6. What is the correct mean?",
+      "latex": "\\text{A data set of 10 values has mean 8.}\\\\ \\text{The value 26 is found to be an error and should be}\\\\ \\text{6. What is the correct mean?}",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total = 80 − 20 = 60. 60/10 = 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Team A scores 40, 42, 43, 45, 45. Team B scores 20, 41, 44, 50, 60. Which is true?",
+      "latex": "\\text{Team A scores 40, 42, 43, 45, 45.}\\\\ \\text{Team B scores 20, 41, 44, 50, 60. Which is true?}",
+      "options": [
+        "\\text{A is more consistent and both means are 43}",
+        "\\text{A has the higher mean}",
+        "\\text{B is more consistent}",
+        "\\text{B has the smaller range}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A: mean 43, range 5. B: mean 43, range 40.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The mean of 6 values is 12. When one value is removed, the mean of the other 5 is 11. Type the value removed.",
+      "latex": "\\text{The mean of 6 values is 12.}\\\\ \\text{When one value is removed, the mean of the other 5}\\\\ \\text{is 11. Type the value removed.}",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "72 − 55 = 17.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The table shows monthly sales in thousands of dollars. Table: Month: Jan, Feb, Mar, Apr, May. Sales: 42, 45, 41, 12, 45. Which describes the effect of April?",
+      "latex": "\\text{The table shows monthly sales in}\\\\ \\text{thousands of dollars.}\\\\ \\begin{array}{l|ccccc} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May}\\\\ \\hline \\text{Sales} & 42 & 45 & 41 & 12 & 45 \\end{array}\\\\ \\text{Which describes the effect of April?}",
+      "options": [
+        "\\text{It has no effect}",
+        "\\text{It pulls the mean down but barely changes the median}",
+        "\\text{It pulls the median down a lot}",
+        "\\text{It raises the mean}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mean with April = 37, without = 43.25. Median with April = 42, without = 43.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The table shows monthly sales in thousands of dollars. Table: Month: Jan, Feb, Mar, Apr, May. Sales: 42, 45, 41, 12, 45. Type the mean, in thousands of dollars.",
+      "latex": "\\text{The table shows monthly sales in}\\\\ \\text{thousands of dollars.}\\\\ \\begin{array}{l|ccccc} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May}\\\\ \\hline \\text{Sales} & 42 & 45 & 41 & 12 & 45 \\end{array}\\\\ \\text{Type the mean, in thousands of dollars.}",
+      "acceptedAnswers": [
+        "37"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 185. 185/5 = 37.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three numbers have a mean of 10 and a range of 6. The median is 9. What is the largest number?",
+      "latex": "\\text{Three numbers have a mean of 10 and a range of 6.}\\\\ \\text{The median is 9. What is the largest number?}",
+      "options": [
+        "13",
+        "12",
+        "13.5",
+        "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the smallest be a. Then a + 9 + (a + 6) = 30, so a = 7.5 and the largest is 13.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The plot shows the lengths of 9 fish in cm. Stem-and-leaf plot: 4 | 0 5 8; 5 | 2 2 6 9; 6 | 1 4. Key: 4 | 0 = 40. A fish of 98 cm is added. Type how much the median goes up.",
+      "latex": "\\text{The plot shows the lengths of 9 fish in cm.}\\\\ \\begin{array}{r|l} 4 & 0\\;5\\;8\\\\ 5 & 2\\;2\\;6\\;9\\\\ 6 & 1\\;4 \\end{array}\\\\ \\text{Key: }4\\,|\\,0=40\\\\ \\text{A fish of 98 cm is added.}\\\\ \\text{Type how much the median goes up.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Before: 5th value 52. After 10 values: (52 + 56)/2 = 54. Up 2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The plot shows the lengths of 9 fish in cm. Stem-and-leaf plot: 4 | 0 5 8; 5 | 2 2 6 9; 6 | 1 4. Key: 4 | 0 = 40. What is the mean?",
+      "latex": "\\text{The plot shows the lengths of 9 fish in cm.}\\\\ \\begin{array}{r|l} 4 & 0\\;5\\;8\\\\ 5 & 2\\;2\\;6\\;9\\\\ 6 & 1\\;4 \\end{array}\\\\ \\text{Key: }4\\,|\\,0=40\\\\ \\text{What is the mean?}",
+      "options": [
+        "55",
+        "54",
+        "52",
+        "53"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 477. 477/9 = 53.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A set of numbers has mean 20 and median 20. Each number is increased by 5. Which is true?",
+      "latex": "\\text{A set of numbers has mean 20 and median 20.}\\\\ \\text{Each number is increased by 5. Which is true?}",
+      "options": [
+        "\\text{Only the mean changes}",
+        "\\text{Mean and median both become 25}",
+        "\\text{The range increases by 5}",
+        "\\text{Only the median changes}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adding 5 to every value shifts every measure of centre by 5 and keeps the range.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sdis8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Seven numbers have a mean of 9. Three of them have a mean of 5. What is the mean of the other four?",
+      "latex": "\\text{Seven numbers have a mean of 9.}\\\\ \\text{Three of them have a mean of 5.}\\\\ \\text{What is the mean of the other four?}",
+      "options": [
+        "9",
+        "7",
+        "16",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "63 − 15 = 48. 48/4 = 12.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

@@ -1192,6 +1192,90 @@
    "topicFile": "../algebrawl-quadratics/prototype/topics/volume-capacity-prisms-year8.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "two-event-probability-year8",
+   "topicGroup": "two-event-probability-y8",
+   "title": "Two-Event Probability",
+   "yearLevel": 8,
+   "strand": "Statistics and Probability",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/two-event-probability-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "complementary-events-year8",
+   "topicGroup": "complementary-events-y8",
+   "title": "Complementary Events",
+   "yearLevel": 8,
+   "strand": "Statistics and Probability",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/complementary-events-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "statistics-displays-year8",
+   "topicGroup": "statistics-displays-y8",
+   "title": "Statistics from Displays",
+   "yearLevel": 8,
+   "strand": "Statistics and Probability",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/statistics-displays-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "two-way-tables-venn-year8",
+   "topicGroup": "two-way-tables-venn-y8",
+   "title": "Two-Way Tables and Venn Diagrams",
+   "yearLevel": 8,
+   "strand": "Statistics and Probability",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/two-way-tables-venn-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
   }
  ]
 }

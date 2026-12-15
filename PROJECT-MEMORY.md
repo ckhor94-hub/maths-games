@@ -444,8 +444,13 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   Y8-13 Circles, Y8-14 Pythagoras' theorem, Y8-18 Volume and capacity of
   prisms, in `beta-tests/algebrawl-quadratics/prototype/topics/` under the
   Measurement and Geometry strand. Circle answers round the same with the
-  π key or 3.14. Remaining stages (statistics, medium-fit topics) not
-  started.
+  π key or 3.14. Muse's clipping test passed; 3 line breaks reworded.
+- Stage 5 (statistics) in beta, none live: Y8-20 Two-event probability,
+  Y8-21 Complementary events, Y8-23 Statistics from displays, Y8-24
+  Two-way tables and Venn diagrams (strand Statistics and Probability).
+  Keys blind-solved and wording checked from the files; Muse handover
+  `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE5-BETA-TEST.md` for
+  clipping and line breaks. Remaining stage (medium-fit topics) not started.
 - Muse handover: browser-check the 28 live Year 7 topics for clipping and
   awkward line breaks, results to
   `algebrawl-quadratics/testing/Y7-CLIPPING-RESULTS.md`; Claude then fixes

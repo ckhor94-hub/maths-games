@@ -312,7 +312,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "4500 ÷ 1000 = 4.5 L.",
+      "explanation": "4500/1000 = 4.5 L.",
       "estimatedSeconds": 45
     },
     {
@@ -608,7 +608,7 @@
         "5"
       ],
       "correctIndex": 3,
-      "explanation": "3 L = 3000 mL. 3000 ÷ 600 = 5.",
+      "explanation": "3 L = 3000 mL. 3000/600 = 5.",
       "estimatedSeconds": 55
     },
     {
@@ -677,7 +677,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "l = 96 ÷ 12 = 8 cm.",
+      "explanation": "l = 96/12 = 8 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -747,7 +747,7 @@
         "400\\text{ cm}"
       ],
       "correctIndex": 0,
-      "explanation": "48 L = 48 000 cm³. 48 000 ÷ (40 × 30) = 40 cm.",
+      "explanation": "48 L = 48 000 cm³. 48 000/(40 × 30) = 40 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -781,7 +781,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A = 150 ÷ 10 = 15 cm².",
+      "explanation": "A = 150/10 = 15 cm².",
       "estimatedSeconds": 70
     },
     {
@@ -799,7 +799,7 @@
         "80"
       ],
       "correctIndex": 1,
-      "explanation": "2 L = 2000 mL. 2000 ÷ 250 = 8.",
+      "explanation": "2 L = 2000 mL. 2000/250 = 8.",
       "estimatedSeconds": 70
     },
     {
@@ -937,7 +937,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "1 L = 1000 cm³. 1000 ÷ (10 × 5) = 20 cm.",
+      "explanation": "1 L = 1000 cm³. 1000/(10 × 5) = 20 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1042,7 +1042,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "350 000 ÷ 1 000 000 = 0.35 m³.",
+      "explanation": "350 000/1 000 000 = 0.35 m³.",
       "estimatedSeconds": 60
     },
     {
@@ -1444,7 +1444,7 @@
         "8\\text{ cm}"
       ],
       "correctIndex": 3,
-      "explanation": "Triangle area = 240 ÷ 12 = 20 cm². ½ × 5 × h = 20, so h = 8 cm.",
+      "explanation": "Triangle area = 240/12 = 20 cm². ½ × 5 × h = 20, so h = 8 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1496,7 +1496,7 @@
         "6\\text{ cm}"
       ],
       "correctIndex": 2,
-      "explanation": "l = 540 ÷ 45 = 12 cm.",
+      "explanation": "l = 540/45 = 12 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1564,7 +1564,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Area = 900 ÷ 15 = 60 cm². ½ × 12 × h = 60, so h = 10 cm.",
+      "explanation": "Area = 900/15 = 60 cm². ½ × 12 × h = 60, so h = 10 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -1600,7 +1600,7 @@
         "\\text{200 minutes}"
       ],
       "correctIndex": 1,
-      "explanation": "50 kL = 50 000 L. 50 000 ÷ 25 = 2000 minutes.",
+      "explanation": "50 kL = 50 000 L. 50 000/25 = 2000 minutes.",
       "estimatedSeconds": 85
     },
     {
@@ -1686,7 +1686,7 @@
         "12"
       ],
       "correctIndex": 3,
-      "explanation": "A = ½ × 60 × 30 = 900 cm². V = 900 × 200 = 180 000 cm³ = 180 L. 180 ÷ 15 = 12 days.",
+      "explanation": "A = ½ × 60 × 30 = 900 cm². V = 900 × 200 = 180 000 cm³ = 180 L. 180/15 = 12 days.",
       "estimatedSeconds": 85
     },
     {
@@ -1738,7 +1738,7 @@
         "15\\text{ cm}"
       ],
       "correctIndex": 3,
-      "explanation": "A = ½ × 6 × 8 = 24 cm². l = 360 ÷ 24 = 15 cm.",
+      "explanation": "A = ½ × 6 × 8 = 24 cm². l = 360/24 = 15 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1808,7 +1808,7 @@
         "9"
       ],
       "correctIndex": 0,
-      "explanation": "(6 ÷ 2)³ = 3³ = 27.",
+      "explanation": "(6/2)³ = 3³ = 27.",
       "estimatedSeconds": 85
     },
     {
@@ -1824,7 +1824,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "90 L = 90 000 cm³. 90 000 ÷ (60 × 30) = 50 cm.",
+      "explanation": "90 L = 90 000 cm³. 90 000/(60 × 30) = 50 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1833,13 +1833,13 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A trapezoidal prism has parallel sides of 3 cm and 5 cm and a height of 2 cm. A rectangular prism is 4 cm by 2 cm. Both have the same length. Compare their volumes.",
-      "latex": "\\text{A trapezoidal prism has parallel sides}\\\\ \\text{of 3 cm and 5 cm and a height of 2 cm.}\\\\ \\text{A rectangular prism is 4 cm by 2 cm.}\\\\ \\text{Both have the same length. Compare their volumes.}",
+      "prompt": "Prism A has a trapezium cross-section. The parallel sides are 3 cm and 5 cm, and the height is 2 cm. Prism B has a rectangle cross-section, 4 cm by 2 cm. Both prisms are the same length, so compare their volumes.",
+      "latex": "\\text{Prism A has a trapezium cross-section.}\\\\ \\text{The parallel sides are 3 cm and}\\\\ \\text{5 cm, and the height is 2 cm.}\\\\ \\text{Prism B has a rectangle}\\\\ \\text{cross-section, 4 cm by 2 cm.}\\\\ \\text{Both prisms are the same length, so compare}\\\\ \\text{their volumes.}",
       "options": [
         "\\text{They are equal}",
         "\\text{You can’t tell}",
-        "\\text{The rectangular prism is bigger}",
-        "\\text{The trapezoidal prism is bigger}"
+        "\\text{Prism B is bigger}",
+        "\\text{Prism A is bigger}"
       ],
       "correctIndex": 0,
       "explanation": "Trapezium area = ½ × 8 × 2 = 8 cm². Rectangle area = 8 cm². Same length, so equal volumes.",
@@ -1860,7 +1860,7 @@
         "3"
       ],
       "correctIndex": 0,
-      "explanation": "4.5 kL = 4500 L. 4500 ÷ 150 = 30 days.",
+      "explanation": "4.5 kL = 4500 L. 4500/150 = 30 days.",
       "estimatedSeconds": 85
     },
     {

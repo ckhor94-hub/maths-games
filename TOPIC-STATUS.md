@@ -76,19 +76,24 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y8-12 | Area of quadrilaterals | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`area-quadrilaterals-year8`) | Claude | – | 2026-12-15 | Stage 4. Parallelograms, trapeziums, rhombuses and kites; composite shapes and costs. |
 | Y8-13 | Circles | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`circles-year8`) | Claude | – | 2026-12-15 | Stage 4. Circumference and area, working backwards, semicircles and composite shapes. Answers round the same with the π key or 3.14. |
 | Y8-14 | Pythagoras' theorem | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`pythagoras-year8`) | Claude | – | 2026-12-15 | Stage 4. Hypotenuse, shorter side, testing for a right angle, simple 2D problems. |
-| Y8-18 | Volume and capacity of prisms | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`volume-capacity-prisms-year8`) | Claude | – | 2026-12-15 | Stage 4. Rectangular, triangular and trapezoidal prisms; unit and capacity conversions. |
+| Y8-18 | Volume and capacity of prisms | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`volume-capacity-prisms-year8`) | Claude | – | 2026-12-15 | Stage 4. Rectangular, triangular and trapezoidal prisms; unit and capacity conversions. Muse clipping test 15 Dec: no clipping; 3 line breaks in stage 4 reworded in beta. |
+| Y8-20 | Two-event probability | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`two-event-probability-year8`) | Claude | – | 2026-12-15 | Stage 5. Two coins, dice, spinners and bags by listing and tables; "at least" and inclusive or exclusive "or"; expected counts. Spinners say "fair". |
+| Y8-21 | Complementary events | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`complementary-events-year8`) | Claude | – | 2026-12-15 | Stage 5. P(not A), probabilities summing to 1, "at least one" via the complement, expected counts. Percentage answers typed with or without %. |
+| Y8-23 | Statistics from displays | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`statistics-displays-year8`) | Claude | – | 2026-12-15 | Stage 5. Mean, median, mode and range from stem-and-leaf plots (empty stems shown) and frequency tables; outliers, missing values, comparing data sets. Builds on Y7-24/25 without repeating them. |
+| Y8-24 | Two-way tables and Venn diagrams | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`two-way-tables-venn-year8`) | Claude | – | 2026-12-15 | Stage 5. Completing tables, Venn diagrams in words, probabilities from both. "Of those who..." questions ask "what fraction of", not "given" (Y10 language). |
 
 ## Coverage summary
 
 Update this section whenever a row reaches `live`.
 
 - Year 7: 28 of 28 topics live in the SCSA format (Algebrawl, 13 Dec).
-- Year 8: 10 of 26 topics live in the SCSA format (Algebrawl, stages 2 and 3, 15 Dec). 4 Algebrawl topics in beta (stage 4, measurement).
+- Year 8: 10 of 26 topics live in the SCSA format (Algebrawl, stages 2 and 3, 15 Dec). 8 Algebrawl topics in beta (stage 4 measurement, stage 5 statistics).
 
 ## Audit log
 
 Newest first. One line per Claude audit: date, topic and game, score, result.
 
+- 2026-12-15: Y8 stage 5 Algebrawl (beta): Two-event probability, Complementary events, Statistics from displays, Two-way tables. Blind solve 432 questions: 4 wrong keys, 1 table whose totals didn't add up and 1 question with two right options, all fixed; about 70 wording fixes. KaTeX 1584 strings, 0 errors. No browser test (Muse checks clipping).
 - 2026-12-15: Y8 stage 3 Algebrawl (beta): Rational 9, Integers 9, Ratios 8.5, Percentage 8.5, Linear relationships 8. Blind solve 539/540 (1 key fixed). Line-break fixes applied to all 10 Y8 topics; every question renders in KaTeX.
 - 2026-12-14: Y8 stage 2 Algebrawl (beta): Index laws 9, Linear equations 9, Quadratics 8.5, Expanding 8, Simplifying 7. Fixes applied.
 

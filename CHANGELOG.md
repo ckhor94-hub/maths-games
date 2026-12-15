@@ -3,6 +3,24 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl beta: Year 8 stage 5 statistics topics — Claude
+
+- 4 new beta topics, 108 questions each, none live: Two-event probability
+  (Y8-20), Complementary events (Y8-21), Statistics from displays (Y8-23),
+  Two-way tables and Venn diagrams (Y8-24). Added to the beta teacher
+  manifest and its embedded copy under Statistics and Probability.
+- Every key blind-solved. Fixed 4 wrong keys, a two-way table whose totals
+  didn't add up, and a question with two right options; about 70 wording
+  fixes (fair spinners, one raffle ticket drawn, "what fraction of" in
+  place of "given" wording, data given as tables not "a column graph").
+  KaTeX check 1584 strings, 0 errors; no ÷.
+- Stage 4 beta: Muse's 3 line-break flags reworded (aq8-e-fib-17,
+  cir8-g-newton-09, vol8-e-fib-15) and ÷ removed from stage 4 explanations.
+- `rewrap-questions.py`: a sentence of 50 characters or less is no longer
+  split across lines when it could start on its own line.
+- Muse handover for the clipping and line-break check:
+  `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE5-BETA-TEST.md`.
+
 ## 2026-12-15 — Year 8 stage 4 beta test results written — Muse
 
 ## 2026-12-15 — Algebrawl beta: wording fixes for 10 live Year 8 topics — Claude
