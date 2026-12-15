@@ -3,6 +3,8 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Year 8 stage 4 beta test results written — Muse
+
 ## 2026-12-15 — Algebrawl beta: wording fixes for 10 live Year 8 topics — Claude
 
 - Calvin asked for every flag from the wording check (no browser) on the
