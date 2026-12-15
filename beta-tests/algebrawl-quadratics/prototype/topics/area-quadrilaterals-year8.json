@@ -513,8 +513,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A deck is a trapezium. Its parallel sides are 6 m and 4 m, and it is 3 m wide. Type its area in m².",
-      "latex": "\\text{A deck is a trapezium.}\\\\ \\text{Its parallel sides are 6 m and 4 m, and it is 3 m}\\\\ \\text{wide. Type its area in m².}",
+      "prompt": "A deck is a trapezium. Its parallel sides are 6 m and 4 m, and they are 3 m apart. Type its area in m².",
+      "latex": "\\text{A deck is a trapezium.}\\\\ \\text{Its parallel sides are 6 m and 4 m, and they are}\\\\ \\text{3 m apart. Type its area in m².}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1870,14 +1870,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A roof has two trapezium faces and two triangle ends. Each trapezium has parallel sides of 12 m and 8 m and a height of 5 m. Each triangle has a base of 6 m and a height of 5 m. Type the total roof area in m².",
-      "latex": "\\text{A roof has two trapezium}\\\\ \\text{faces and two triangle ends.}\\\\ \\text{Each trapezium has parallel sides}\\\\ \\text{of 12 m and 8 m and a height of 5 m.}\\\\ \\text{Each triangle has a base of 6 m and a height of}\\\\ \\text{5 m. Type the total roof area in m².}",
+      "prompt": "A logo is made of two trapeziums and two triangles. Each trapezium has parallel sides of 12 cm and 8 cm and a height of 5 cm. Each triangle has a base of 6 cm and a height of 5 cm. Type the total area in cm².",
+      "latex": "\\text{A logo is made of two}\\\\ \\text{trapeziums and two triangles.}\\\\ \\text{Each trapezium has parallel sides of}\\\\ \\text{12 cm and 8 cm and a height of 5 cm.}\\\\ \\text{Each triangle has a base of 6 cm and a height of}\\\\ \\text{5 cm. Type the total area in cm².}",
       "acceptedAnswers": [
         "130"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Trapeziums: 2 × 50 = 100 m². Triangles: 2 × 15 = 30 m². Total 130 m².",
+      "explanation": "Trapeziums: 2 × 50 = 100 cm². Triangles: 2 × 15 = 30 cm². Total 130 cm².",
       "estimatedSeconds": 85
     },
     {

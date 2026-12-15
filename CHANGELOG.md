@@ -3,6 +3,13 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl beta: 6 Year 8 measurement questions reworded — Claude
+
+- Wording fixes from the blind solve, asked for by Calvin: aq8-g-newton-11,
+  aq8-e-fib-17, cir8-g-newton-09, pyt8-e-fib-06, pyt8-e-fib-10,
+  pyt8-e-fib-15. Answers unchanged. Muse handover now asks for these 6 to
+  be checked. Beta only.
+
 ## 2026-12-15 — Handover: Year 8 stage 4 beta test — Claude
 
 - `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE4-BETA-TEST.md` for Muse

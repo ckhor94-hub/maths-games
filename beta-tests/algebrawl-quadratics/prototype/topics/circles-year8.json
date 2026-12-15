@@ -476,8 +476,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bike wheel has a radius of 35 cm. How far does it travel in 10 full turns? Round to 1 decimal place.",
-      "latex": "\\text{A bike wheel has a radius of 35 cm.}\\\\ \\text{How far does it travel in 10 full turns?}\\\\ \\text{Round to 1 decimal place.}",
+      "prompt": "A bike wheel has a radius of 35 cm. How far does it travel in 10 full turns, in metres? Round to 1 decimal place.",
+      "latex": "\\text{A bike wheel has a radius of 35 cm.}\\\\ \\text{How far does it travel in 10 full turns, in}\\\\ \\text{metres? Round to 1 decimal place.}",
       "options": [
         "2.2\\text{ m}",
         "3.8\\text{ m}",

@@ -1674,8 +1674,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A rectangle is 3 cm by 4 cm. A second rectangle has a diagonal twice as long. If it is the same shape, how long is its diagonal?",
-      "latex": "\\text{A rectangle is 3 cm by 4 cm.}\\\\ \\text{A second rectangle has a diagonal twice as long.}\\\\ \\text{If it is the same shape, how long is its diagonal?}",
+      "prompt": "A rectangle is 3 cm by 4 cm. A second rectangle is 6 cm by 8 cm. How long is the diagonal of the second rectangle?",
+      "latex": "\\text{A rectangle is 3 cm by 4 cm.}\\\\ \\text{A second rectangle is 6 cm by 8 cm.}\\\\ \\text{How long is the diagonal of the second rectangle?}",
       "options": [
         "14\\text{ cm}",
         "20\\text{ cm}",
@@ -1683,7 +1683,7 @@
         "10\\text{ cm}"
       ],
       "correctIndex": 3,
-      "explanation": "The first diagonal is 5 cm. Twice that is 10 cm.",
+      "explanation": "d² = 36 + 64 = 100, so d = 10 cm. Both sides doubled, so the 5 cm diagonal doubled too.",
       "estimatedSeconds": 85
     },
     {
@@ -1744,8 +1744,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A kite (the shape) has diagonals that cross at right angles. One half of the short diagonal is 5 cm. The long diagonal is split into 12 cm and 20 cm. What is the perimeter?",
-      "latex": "\\text{A kite (the shape) has diagonals}\\\\ \\text{that cross at right angles.}\\\\ \\text{One half of the short diagonal is 5 cm.}\\\\ \\text{The long diagonal is split into 12 cm and 20 cm.}\\\\ \\text{What is the perimeter?}",
+      "prompt": "A kite (the shape) has diagonals that cross at right angles. One half of the short diagonal is 5 cm. The long diagonal is split into 12 cm and 20 cm. What is the perimeter? Round to 1 decimal place.",
+      "latex": "\\text{A kite (the shape) has diagonals}\\\\ \\text{that cross at right angles.}\\\\ \\text{One half of the short diagonal is 5 cm.}\\\\ \\text{The long diagonal is split into 12 cm and 20 cm.}\\\\ \\text{What is the perimeter? Round to 1 decimal place.}",
       "options": [
         "33.6\\text{ cm}",
         "64.0\\text{ cm}",
@@ -1830,8 +1830,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right-angled triangle has a hypotenuse of 15 cm. One shorter side is 3 cm longer than the other. What is the shorter side?",
-      "latex": "\\text{A right-angled triangle has a hypotenuse of 15 cm.}\\\\ \\text{One shorter side is 3 cm longer than the other.}\\\\ \\text{What is the shorter side?}",
+      "prompt": "A right-angled triangle has a hypotenuse of 15 cm. One shorter side is 3 cm longer than the other. Test each option. Which is the shorter side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse of 15 cm.}\\\\ \\text{One shorter side is 3 cm longer than the other.}\\\\ \\text{Test each option. Which is the shorter side?}",
       "options": [
         "12\\text{ cm}",
         "9\\text{ cm}",

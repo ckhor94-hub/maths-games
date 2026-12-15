@@ -37,14 +37,15 @@ Links:
   is correct. You don't need to blind-solve again.
 - **Rendering:** every question and option renders in KaTeX with no errors.
 - **Line breaks:** set with `algebrawl-quadratics/testing/rewrap-questions.py`.
-- **Six known wording points** (Claude fixes these after your test, so don't
-  re-report them):
-  - `aq8-g-newton-11` deck "is 3 m wide" should say the parallel sides are 3 m apart
-  - `aq8-e-fib-17` roof measurements can't all be true at once
-  - `cir8-g-newton-09` should say to give the distance in metres
-  - `pyt8-e-fib-06` rectangle diagonal question gives its answer away
-  - `pyt8-e-fib-10` kite perimeter needs "Round to 1 decimal place."
-  - `pyt8-e-fib-15` needs a quadratic unless students test the options
+- **Six reworded questions** (Calvin asked for these fixes on 15 Dec, after the
+  blind solve). Please check each one in Preview and in the game if it comes
+  up, against the rules below, and report any problem:
+  - `aq8-g-newton-11` deck: now "its parallel sides are 6 m and 4 m, and they are 3 m apart"
+  - `aq8-e-fib-17` now a logo made of two trapeziums and two triangles, in cm (answer 130)
+  - `cir8-g-newton-09` bike wheel: now asks for the distance "in metres"
+  - `pyt8-e-fib-06` now gives the second rectangle as 6 cm by 8 cm (answer 10 cm)
+  - `pyt8-e-fib-10` kite perimeter: now ends "Round to 1 decimal place." (answer 67.2 cm)
+  - `pyt8-e-fib-15` now says "Test each option. Which is the shorter side?" (answer 9 cm)
 
 ## Calvin's rules to check
 
