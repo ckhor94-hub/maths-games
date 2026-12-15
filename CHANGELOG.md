@@ -3,6 +3,12 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Linear Equations merged under one topic — Muse
+
+- The Algebrawl Year 8 Linear Equations entry now shares the
+  `linear-equations` topic group with LLL Algebra, so both games appear
+  under one Linear Equations topic on the teacher page.
+
 ## 2026-12-15 — Old Linear Equations placeholder removed — Muse
 
 - Removed the old Algebrawl Linear Equations placeholder (12 General /
