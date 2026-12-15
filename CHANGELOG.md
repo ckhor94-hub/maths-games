@@ -3,6 +3,12 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Mathematician reaction faces, feedback 3.5s — Muse
+
+- Default Algebrawl bosses now laugh on incorrect answers and look
+  sad on correct answers, matching the teacher bosses. Feedback
+  messages stay on screen 3.5 seconds (was 3).
+
 ## 2026-12-15 — Teacher bosses as a link option, v29 — Muse
 
 - Algebrawl student links now accept `&bosses=teachers`: Mr Khor,
