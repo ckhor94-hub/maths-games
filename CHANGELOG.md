@@ -3,6 +3,14 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl beta: Year 8 stage 4 (measurement) — Claude
+
+- Four new beta topics, 108 questions each (54 general, 54 extension,
+  18 per boss): Area of Quadrilaterals, Circles, Pythagoras' Theorem,
+  Volume and Capacity of Prisms. Added to the beta teacher page under
+  Measurement and Geometry. Line breaks set with `rewrap-questions.py`;
+  every question renders in KaTeX. Nothing live.
+
 ## 2026-12-15 — Boss board ranks by who got there first — Muse
 
 - Tracker now records when each boss was first defeated. The teacher

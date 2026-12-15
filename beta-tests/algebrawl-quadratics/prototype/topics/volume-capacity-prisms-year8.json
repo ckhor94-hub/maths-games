@@ -1,0 +1,1901 @@
+{
+  "slug": "volume-capacity-prisms-year8",
+  "title": "Volume and Capacity of Prisms",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "vol8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a cross-section area of 12 cm² and a length of 5 cm. What is its volume?",
+      "latex": "\\text{A prism has a cross-section area of 12 cm² and a}\\\\ \\text{length of 5 cm. What is its volume?}",
+      "options": [
+        "30\\text{ cm}^{3}",
+        "120\\text{ cm}^{3}",
+        "17\\text{ cm}^{3}",
+        "60\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "V = A × l = 12 × 5 = 60 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A prism has a cross-section area of 20 cm² and a length of 8 cm. Type its volume in cm³.",
+      "latex": "\\text{A prism has a cross-section area of 20 cm² and a}\\\\ \\text{length of 8 cm. Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "160"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 20 × 8 = 160 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which formula gives the volume of any prism?",
+      "latex": "\\text{Which formula gives the volume of any prism?}",
+      "options": [
+        "\\text{Perimeter × length}",
+        "\\text{Length × width}",
+        "\\text{Cross-section area × length}",
+        "\\text{½ × base × height}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A prism has the same cross-section all along, so V = A × l.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 6 cm long, 4 cm wide and 3 cm high. What is its volume?",
+      "latex": "\\text{A rectangular prism is 6 cm long, 4 cm wide and}\\\\ \\text{3 cm high. What is its volume?}",
+      "options": [
+        "144\\text{ cm}^{3}",
+        "72\\text{ cm}^{3}",
+        "24\\text{ cm}^{3}",
+        "13\\text{ cm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 6 × 4 × 3 = 72 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has a triangle face with base 6 cm and height 4 cm. The prism is 10 cm long. Type its volume in cm³.",
+      "latex": "\\text{A triangular prism has a triangle face with base}\\\\ \\text{6 cm and height 4 cm. The prism is 10 cm long.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 6 × 4 = 12 cm². V = 12 × 10 = 120 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many millilitres does 1 cm³ hold?",
+      "latex": "\\text{How many millilitres does 1 cm³ hold?}",
+      "options": [
+        "1000\\text{ mL}",
+        "100\\text{ mL}",
+        "10\\text{ mL}",
+        "1\\text{ mL}"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 cm³ holds exactly 1 mL.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular prism has a triangle face with base 5 cm and height 8 cm. It is 6 cm long. What is its volume?",
+      "latex": "\\text{A triangular prism has a triangle face with}\\\\ \\text{base 5 cm and height 8 cm. It is 6 cm long.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "240\\text{ cm}^{3}",
+        "120\\text{ cm}^{3}",
+        "19\\text{ cm}^{3}",
+        "20\\text{ cm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 5 × 8 = 20 cm². V = 20 × 6 = 120 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A container holds 750 cm³. Type its capacity in mL.",
+      "latex": "\\text{A container holds 750 cm³.}\\\\ \\text{Type its capacity in mL.}",
+      "acceptedAnswers": [
+        "750"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 cm³ = 1 mL, so 750 mL.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many cm³ are in 1 L?",
+      "latex": "\\text{How many cm³ are in 1 L?}",
+      "options": [
+        "10",
+        "1000",
+        "100",
+        "1\\,000\\,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 L = 1000 mL = 1000 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a cross-section area of 7.5 cm² and a length of 4 cm. What is its volume?",
+      "latex": "\\text{A prism has a cross-section area of 7.5 cm² and a}\\\\ \\text{length of 4 cm. What is its volume?}",
+      "options": [
+        "11.5\\text{ cm}^{3}",
+        "60\\text{ cm}^{3}",
+        "30\\text{ cm}^{3}",
+        "15\\text{ cm}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = 7.5 × 4 = 30 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has edges of 5 cm. Type its volume in cm³.",
+      "latex": "\\text{A cube has edges of 5 cm. Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "125"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 5 × 5 × 5 = 125 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A box holds 2000 cm³. What is its capacity in litres?",
+      "latex": "\\text{A box holds 2000 cm³.}\\\\ \\text{What is its capacity in litres?}",
+      "options": [
+        "2\\text{ L}",
+        "0.2\\text{ L}",
+        "20\\text{ L}",
+        "200\\text{ L}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1000 cm³ = 1 L, so 2000 cm³ = 2 L.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a cross-section area of 15 m² and a length of 3 m. What is its volume?",
+      "latex": "\\text{A prism has a cross-section area of 15 m² and a}\\\\ \\text{length of 3 m. What is its volume?}",
+      "options": [
+        "45\\text{ m}^{3}",
+        "5\\text{ m}^{3}",
+        "90\\text{ m}^{3}",
+        "18\\text{ m}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 15 × 3 = 45 m³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has a triangle face with base 10 cm and height 3 cm. It is 7 cm long. Type its volume in cm³.",
+      "latex": "\\text{A triangular prism has a triangle face with}\\\\ \\text{base 10 cm and height 3 cm. It is 7 cm long.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "105"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 10 × 3 = 15 cm². V = 15 × 7 = 105 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 3.5 L to mL.",
+      "latex": "\\text{Convert 3.5 L to mL.}",
+      "options": [
+        "3500\\text{ mL}",
+        "35\\text{ mL}",
+        "35\\,000\\text{ mL}",
+        "350\\text{ mL}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 L = 1000 mL, so 3.5 L = 3500 mL.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 10 cm long, 2.5 cm wide and 4 cm high. What is its volume?",
+      "latex": "\\text{A rectangular prism is 10 cm long, 2.5 cm wide and}\\\\ \\text{4 cm high. What is its volume?}",
+      "options": [
+        "25\\text{ cm}^{3}",
+        "16.5\\text{ cm}^{3}",
+        "100\\text{ cm}^{3}",
+        "50\\text{ cm}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = 10 × 2.5 × 4 = 100 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 4500 mL to litres.",
+      "latex": "\\text{Convert 4500 mL to litres.}",
+      "acceptedAnswers": [
+        "4.5",
+        "9/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4500 ÷ 1000 = 4.5 L.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism is 9 cm long and its cross-section is a 3 cm by 2 cm rectangle. What is its volume?",
+      "latex": "\\text{A prism is 9 cm long and its cross-section is a}\\\\ \\text{3 cm by 2 cm rectangle. What is its volume?}",
+      "options": [
+        "108\\text{ cm}^{3}",
+        "14\\text{ cm}^{3}",
+        "27\\text{ cm}^{3}",
+        "54\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = 3 × 2 = 6 cm². V = 6 × 9 = 54 cm³.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "vol8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fish tank is 60 cm long, 30 cm wide and 40 cm high. How many litres does it hold when full?",
+      "latex": "\\text{A fish tank is 60 cm long, 30 cm wide and 40 cm}\\\\ \\text{high. How many litres does it hold when full?}",
+      "options": [
+        "72\\text{ L}",
+        "7.2\\text{ L}",
+        "720\\text{ L}",
+        "72\\,000\\text{ L}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 60 × 30 × 40 = 72 000 cm³ = 72 L.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A juice box is 4 cm by 6 cm by 10 cm. Type how many mL it holds.",
+      "latex": "\\text{A juice box is 4 cm by 6 cm by 10 cm.}\\\\ \\text{Type how many mL it holds.}",
+      "acceptedAnswers": [
+        "240"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 4 × 6 × 10 = 240 cm³ = 240 mL.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A chocolate box is a triangular prism. The triangle has base 4 cm and height 3.5 cm. The box is 20 cm long. What is its volume?",
+      "latex": "\\text{A chocolate box is a triangular prism.}\\\\ \\text{The triangle has base 4 cm and height 3.5 cm.}\\\\ \\text{The box is 20 cm long. What is its volume?}",
+      "options": [
+        "70\\text{ cm}^{3}",
+        "140\\text{ cm}^{3}",
+        "27.5\\text{ cm}^{3}",
+        "280\\text{ cm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 4 × 3.5 = 7 cm². V = 7 × 20 = 140 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A water trough is a prism with a cross-section area of 0.2 m² and a length of 3 m. What is its volume?",
+      "latex": "\\text{A water trough is a prism with a cross-section}\\\\ \\text{area of 0.2 m² and a length of 3 m.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "3.2\\text{ m}^{3}",
+        "0.06\\text{ m}^{3}",
+        "0.6\\text{ m}^{3}",
+        "6\\text{ m}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = 0.2 × 3 = 0.6 m³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A carton of milk is 7 cm by 7 cm by 20 cm. Type its capacity in mL.",
+      "latex": "\\text{A carton of milk is 7 cm by 7 cm by 20 cm.}\\\\ \\text{Type its capacity in mL.}",
+      "acceptedAnswers": [
+        "980"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 7 × 7 × 20 = 980 cm³ = 980 mL.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sandpit is 2 m long, 1.5 m wide and 0.3 m deep. How much sand fills it?",
+      "latex": "\\text{A sandpit is 2 m long, 1.5 m wide and 0.3 m deep.}\\\\ \\text{How much sand fills it?}",
+      "options": [
+        "0.9\\text{ m}^{3}",
+        "0.45\\text{ m}^{3}",
+        "3.8\\text{ m}^{3}",
+        "9\\text{ m}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 2 × 1.5 × 0.3 = 0.9 m³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tent is a triangular prism. The triangle has base 2 m and height 1.5 m. The tent is 3 m long. How much air is inside?",
+      "latex": "\\text{A tent is a triangular prism.}\\\\ \\text{The triangle has base 2 m and height 1.5 m.}\\\\ \\text{The tent is 3 m long. How much air is inside?}",
+      "options": [
+        "2.25\\text{ m}^{3}",
+        "6.5\\text{ m}^{3}",
+        "4.5\\text{ m}^{3}",
+        "9\\text{ m}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = ½ × 2 × 1.5 = 1.5 m². V = 1.5 × 3 = 4.5 m³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lunchbox holds 1.2 L. Type its capacity in cm³.",
+      "latex": "\\text{A lunchbox holds 1.2 L. Type its capacity in cm³.}",
+      "acceptedAnswers": [
+        "1200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 L = 1000 cm³, so 1.2 L = 1200 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pool is 10 m long, 5 m wide and 1.2 m deep. What is its capacity? (1 m³ holds 1 kL.)",
+      "latex": "\\text{A pool is 10 m long, 5 m wide and 1.2 m deep.}\\\\ \\text{What is its capacity? (1 m³ holds 1 kL.)}",
+      "options": [
+        "6\\text{ kL}",
+        "16.2\\text{ kL}",
+        "600\\text{ kL}",
+        "60\\text{ kL}"
+      ],
+      "correctIndex": 3,
+      "explanation": "V = 10 × 5 × 1.2 = 60 m³ = 60 kL.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rain tank is a prism with a base area of 1.5 m² and a height of 2 m. How many kilolitres does it hold?",
+      "latex": "\\text{A rain tank is a prism with a base}\\\\ \\text{area of 1.5 m² and a height of 2 m.}\\\\ \\text{How many kilolitres does it hold?}",
+      "options": [
+        "3.5\\text{ kL}",
+        "3\\text{ kL}",
+        "0.75\\text{ kL}",
+        "30\\text{ kL}"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 1.5 × 2 = 3 m³ = 3 kL.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A brick is 20 cm long, 10 cm wide and 7 cm high. Type its volume in cm³.",
+      "latex": "\\text{A brick is 20 cm long, 10 cm wide and 7 cm high.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "1400"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 20 × 10 × 7 = 1400 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shipping container is 6 m long, 2.4 m wide and 2.5 m high. What is its volume?",
+      "latex": "\\text{A shipping container is 6 m long, 2.4 m wide and}\\\\ \\text{2.5 m high. What is its volume?}",
+      "options": [
+        "72\\text{ m}^{3}",
+        "14.4\\text{ m}^{3}",
+        "36\\text{ m}^{3}",
+        "10.9\\text{ m}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = 6 × 2.4 × 2.5 = 36 m³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A gift box is a cube with 12 cm edges. What is its volume?",
+      "latex": "\\text{A gift box is a cube with 12 cm edges.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "1728\\text{ cm}^{3}",
+        "144\\text{ cm}^{3}",
+        "36\\text{ cm}^{3}",
+        "864\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 12 × 12 × 12 = 1728 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tissue box is 24 cm by 12 cm by 9 cm. Type its volume in cm³.",
+      "latex": "\\text{A tissue box is 24 cm by 12 cm by 9 cm.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "2592"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 24 × 12 × 9 = 2592 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A doorstop is a triangular prism. The triangle has base 8 cm and height 5 cm. It is 4 cm wide. What is its volume?",
+      "latex": "\\text{A doorstop is a triangular prism.}\\\\ \\text{The triangle has base 8 cm and height 5 cm.}\\\\ \\text{It is 4 cm wide. What is its volume?}",
+      "options": [
+        "160\\text{ cm}^{3}",
+        "40\\text{ cm}^{3}",
+        "17\\text{ cm}^{3}",
+        "80\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 8 × 5 = 20 cm². V = 20 × 4 = 80 cm³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bottle holds 600 mL. How many bottles fill a 3 L jug?",
+      "latex": "\\text{A bottle holds 600 mL.}\\\\ \\text{How many bottles fill a 3 L jug?}",
+      "options": [
+        "18",
+        "50",
+        "2",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 L = 3000 mL. 3000 ÷ 600 = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A garden bed is 3 m long, 1 m wide and 0.4 m deep. Type the volume of soil it holds in m³.",
+      "latex": "\\text{A garden bed is 3 m long, 1 m wide and 0.4 m deep.}\\\\ \\text{Type the volume of soil it holds in m³.}",
+      "acceptedAnswers": [
+        "1.2",
+        "6/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 3 × 1 × 0.4 = 1.2 m³.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A vase is a prism with a base area of 50 cm² and a height of 30 cm. How much water does it hold?",
+      "latex": "\\text{A vase is a prism with a base area of 50 cm² and a}\\\\ \\text{height of 30 cm. How much water does it hold?}",
+      "options": [
+        "150\\text{ L}",
+        "1.5\\text{ L}",
+        "15\\text{ L}",
+        "0.15\\text{ L}"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 50 × 30 = 1500 cm³ = 1.5 L.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "vol8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism has a volume of 60 cm³. It is 5 cm long and 4 cm wide. How high is it?",
+      "latex": "\\text{A rectangular prism has a volume of 60 cm³.}\\\\ \\text{It is 5 cm long and 4 cm wide. How high is it?}",
+      "options": [
+        "12\\text{ cm}",
+        "51\\text{ cm}",
+        "3\\text{ cm}",
+        "15\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 × 4 × h = 60, so 20h = 60 and h = 3 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A prism has a volume of 96 cm³ and a cross-section area of 12 cm². Type its length in cm.",
+      "latex": "\\text{A prism has a volume of 96 cm³ and a cross-section}\\\\ \\text{area of 12 cm². Type its length in cm.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "l = 96 ÷ 12 = 8 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Box A is 10 cm by 5 cm by 4 cm. Box B is 8 cm by 6 cm by 4 cm. Which holds more?",
+      "latex": "\\text{Box A is 10 cm by 5 cm by 4 cm.}\\\\ \\text{Box B is 8 cm by 6 cm by 4 cm. Which holds more?}",
+      "options": [
+        "\\text{B, by 8 cm³}",
+        "\\text{B, by 2 cm³}",
+        "\\text{They hold the same}",
+        "\\text{A, by 8 cm³}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = 10 × 5 × 4 = 200 cm³ and B = 8 × 6 × 4 = 192 cm³, so A holds 8 cm³ more.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai says a triangular prism with triangle base 6 cm, height 4 cm and length 10 cm has a volume of 240 cm³. What did he do wrong?",
+      "latex": "\\text{Kai says a triangular prism with triangle base}\\\\ \\text{6 cm, height 4 cm and length 10 cm has a volume of}\\\\ \\text{240 cm³. What did he do wrong?}",
+      "options": [
+        "\\text{Nothing, he is right}",
+        "\\text{He used the wrong length}",
+        "\\text{He forgot to halve for the triangle}",
+        "\\text{He added instead of multiplied}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The triangle is ½ × 6 × 4 = 12 cm², so V = 120 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a volume of 64 cm³. Type the length of each edge in cm.",
+      "latex": "\\text{A cube has a volume of 64 cm³.}\\\\ \\text{Type the length of each edge in cm.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 4 × 4 = 64, so each edge is 4 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fish tank holds 48 L. It is 40 cm long and 30 cm wide. How deep is the water when full?",
+      "latex": "\\text{A fish tank holds 48 L.}\\\\ \\text{It is 40 cm long and 30 cm wide.}\\\\ \\text{How deep is the water when full?}",
+      "options": [
+        "40\\text{ cm}",
+        "0.4\\text{ cm}",
+        "4\\text{ cm}",
+        "400\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "48 L = 48 000 cm³. 48 000 ÷ (40 × 30) = 40 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each edge of a cube is doubled. What happens to the volume?",
+      "latex": "\\text{Each edge of a cube is doubled.}\\\\ \\text{What happens to the volume?}",
+      "options": [
+        "\\text{It is 6 times as big}",
+        "\\text{It doubles}",
+        "\\text{It is 4 times as big}",
+        "\\text{It is 8 times as big}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × 2 × 2 = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has a volume of 150 cm³ and is 10 cm long. Type the area of its triangle face in cm².",
+      "latex": "\\text{A triangular prism has a volume}\\\\ \\text{of 150 cm³ and is 10 cm long.}\\\\ \\text{Type the area of its triangle face in cm².}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = 150 ÷ 10 = 15 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A jug holds 2 L. How many 250 mL cups can it fill?",
+      "latex": "\\text{A jug holds 2 L. How many 250 mL cups can it fill?}",
+      "options": [
+        "5",
+        "8",
+        "125",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 L = 2000 mL. 2000 ÷ 250 = 8.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A container is 20 cm by 10 cm by 10 cm. How many litres does it hold?",
+      "latex": "\\text{A container is 20 cm by 10 cm by 10 cm.}\\\\ \\text{How many litres does it hold?}",
+      "options": [
+        "2\\text{ L}",
+        "0.2\\text{ L}",
+        "20\\text{ L}",
+        "200\\text{ L}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 2000 cm³ = 2 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular prism is 8 cm long and 5 cm wide, with a volume of 200 cm³. Type its height in cm.",
+      "latex": "\\text{A rectangular prism is 8 cm long and 5 cm wide,}\\\\ \\text{with a volume of 200 cm³. Type its height in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 × 5 × h = 200, so 40h = 200 and h = 5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Box A holds 3 L. Box B holds 2800 cm³. Which holds more?",
+      "latex": "\\text{Box A holds 3 L. Box B holds 2800 cm³.}\\\\ \\text{Which holds more?}",
+      "options": [
+        "\\text{They hold the same}",
+        "\\text{B, by 2797 mL}",
+        "\\text{B, by 200 mL}",
+        "\\text{A, by 200 mL}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 L = 3000 mL and 2800 cm³ = 2800 mL.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a cross-section area of 18 cm². Its length is doubled. What happens to its volume?",
+      "latex": "\\text{A prism has a cross-section area of 18 cm².}\\\\ \\text{Its length is doubled. What happens to its volume?}",
+      "options": [
+        "\\text{It is 4 times as big}",
+        "\\text{It doubles}",
+        "\\text{It goes up by 18 cm³}",
+        "\\text{It stays the same}"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = A × l, so doubling l doubles V.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank holds 1.5 kL. Type its capacity in litres.",
+      "latex": "\\text{A tank holds 1.5 kL. Type its capacity in litres.}",
+      "acceptedAnswers": [
+        "1500"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 kL = 1000 L, so 1.5 kL = 1500 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two cubes with 3 cm edges are stuck together. What is the total volume?",
+      "latex": "\\text{Two cubes with 3 cm edges are stuck together.}\\\\ \\text{What is the total volume?}",
+      "options": [
+        "18\\text{ cm}^{3}",
+        "108\\text{ cm}^{3}",
+        "54\\text{ cm}^{3}",
+        "27\\text{ cm}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each cube is 27 cm³, so 54 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is a 4 cm by 4 cm by 4 cm cube on top of a 6 cm by 4 cm by 2 cm block. What is the total volume?",
+      "latex": "\\text{A shape is a 4 cm by 4 cm by 4 cm cube}\\\\ \\text{on top of a 6 cm by 4 cm by 2 cm block.}\\\\ \\text{What is the total volume?}",
+      "options": [
+        "112\\text{ cm}^{3}",
+        "64\\text{ cm}^{3}",
+        "96\\text{ cm}^{3}",
+        "48\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "64 + 48 = 112 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A carton holds 1 L and is 10 cm long and 5 cm wide. Type its height in cm.",
+      "latex": "\\text{A carton holds 1 L and is 10 cm long and 5 cm}\\\\ \\text{wide. Type its height in cm.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 L = 1000 cm³. 1000 ÷ (10 × 5) = 20 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular prism and a rectangular prism are both 10 cm long. The triangle has base 6 cm and height 4 cm. The rectangle is 3 cm by 4 cm. Compare their volumes.",
+      "latex": "\\text{A triangular prism and a rectangular}\\\\ \\text{prism are both 10 cm long.}\\\\ \\text{The triangle has base 6 cm and height}\\\\ \\text{4 cm. The rectangle is 3 cm by 4 cm.}\\\\ \\text{Compare their volumes.}",
+      "options": [
+        "\\text{The rectangular prism is bigger}",
+        "\\text{They are equal}",
+        "\\text{The triangular prism is bigger}",
+        "\\text{You can’t tell}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Triangle area = 12 cm² and rectangle area = 12 cm², so both volumes are 120 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many cm³ are in 1 m³?",
+      "latex": "\\text{How many cm³ are in 1 m³?}",
+      "options": [
+        "100",
+        "1000",
+        "10\\,000",
+        "1\\,000\\,000"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 m³ = 100 × 100 × 100 = 1 000 000 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 5000 mm³ to cm³.",
+      "latex": "\\text{Convert 5000 mm³ to cm³.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 cm³ = 10 × 10 × 10 = 1000 mm³, so 5000 mm³ = 5 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 2.5 m³ to litres.",
+      "latex": "\\text{Convert 2.5 m³ to litres.}",
+      "options": [
+        "25\\,000\\text{ L}",
+        "2.5\\text{ L}",
+        "2500\\text{ L}",
+        "250\\text{ L}"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 m³ = 1000 L, so 2.5 m³ = 2500 L.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 0.4 cm³ to mm³.",
+      "latex": "\\text{Convert 0.4 cm³ to mm³.}",
+      "options": [
+        "4\\text{ mm}^{3}",
+        "400\\text{ mm}^{3}",
+        "40\\text{ mm}^{3}",
+        "0.0004\\text{ mm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.4 × 1000 = 400 mm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 350 000 cm³ to m³.",
+      "latex": "\\text{Convert 350 000 cm³ to m³.}",
+      "acceptedAnswers": [
+        "0.35",
+        "7/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "350 000 ÷ 1 000 000 = 0.35 m³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 2 m by 50 cm by 30 cm. What is its volume in m³?",
+      "latex": "\\text{A rectangular prism is 2 m by 50 cm by 30 cm.}\\\\ \\text{What is its volume in m³?}",
+      "options": [
+        "0.03\\text{ m}^{3}",
+        "3000\\text{ m}^{3}",
+        "30\\text{ m}^{3}",
+        "0.3\\text{ m}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "In metres: 2 × 0.5 × 0.3 = 0.3 m³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which capacity is the largest?",
+      "latex": "\\text{Which capacity is the largest?}",
+      "options": [
+        "2\\text{ m}^{3}",
+        "2000\\text{ L}",
+        "1\\,900\\,000\\text{ mL}",
+        "2.1\\text{ kL}"
+      ],
+      "correctIndex": 3,
+      "explanation": "In litres: 2100, 2000, 1900 and 2000. So 2.1 kL is largest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank holds 3.6 m³. Type its capacity in litres.",
+      "latex": "\\text{A tank holds 3.6 m³. Type its capacity in litres.}",
+      "acceptedAnswers": [
+        "3600"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 m³ = 1000 L, so 3.6 m³ = 3600 L.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a cross-section area of 0.5 m² and a length of 120 cm. What is its volume?",
+      "latex": "\\text{A prism has a cross-section area of 0.5 m² and a}\\\\ \\text{length of 120 cm. What is its volume?}",
+      "options": [
+        "6\\text{ m}^{3}",
+        "0.6\\text{ m}^{3}",
+        "1.7\\text{ m}^{3}",
+        "60\\text{ m}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "120 cm = 1.2 m. V = 0.5 × 1.2 = 0.6 m³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 45 mL to cm³.",
+      "latex": "\\text{Convert 45 mL to cm³.}",
+      "options": [
+        "4.5\\text{ cm}^{3}",
+        "45\\text{ cm}^{3}",
+        "0.045\\text{ cm}^{3}",
+        "450\\text{ cm}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 mL = 1 cm³, so 45 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has edges of 1.5 m. Type its volume in m³.",
+      "latex": "\\text{A cube has edges of 1.5 m. Type its volume in m³.}",
+      "acceptedAnswers": [
+        "3.375",
+        "27/8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 1.5 × 1.5 × 1.5 = 3.375 m³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A box is 25 cm by 20 cm by 12 cm. What is its capacity in litres?",
+      "latex": "\\text{A box is 25 cm by 20 cm by 12 cm.}\\\\ \\text{What is its capacity in litres?}",
+      "options": [
+        "6\\text{ L}",
+        "0.6\\text{ L}",
+        "60\\text{ L}",
+        "600\\text{ L}"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = 6000 cm³ = 6 L.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 0.075 m³ to cm³.",
+      "latex": "\\text{Convert 0.075 m³ to cm³.}",
+      "options": [
+        "75\\,000\\text{ cm}^{3}",
+        "750\\,000\\text{ cm}^{3}",
+        "750\\text{ cm}^{3}",
+        "7500\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.075 × 1 000 000 = 75 000 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pond holds 12 000 L. Type its volume in m³.",
+      "latex": "\\text{A pond holds 12 000 L. Type its volume in m³.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1000 L = 1 m³, so 12 m³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A block of wood is 40 mm by 30 mm by 20 mm. What is its volume in cm³?",
+      "latex": "\\text{A block of wood is 40 mm by 30 mm by 20 mm.}\\\\ \\text{What is its volume in cm³?}",
+      "options": [
+        "24\\text{ cm}^{3}",
+        "2400\\text{ cm}^{3}",
+        "240\\text{ cm}^{3}",
+        "24\\,000\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In cm: 4 × 3 × 2 = 24 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why is 1 m³ not 100 cm³?",
+      "latex": "\\text{Why is 1 m³ not 100 cm³?}",
+      "options": [
+        "\\text{1 m is 1000 cm}",
+        "\\text{It is 100 cm³}",
+        "\\text{Each of the 3 lengths is 100 times bigger}",
+        "\\text{Volume uses squares, not cubes}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 1 m cube is 100 cm × 100 cm × 100 cm = 1 000 000 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 0.8 L to cm³.",
+      "latex": "\\text{Convert 0.8 L to cm³.}",
+      "acceptedAnswers": [
+        "800"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 L = 1000 cm³, so 0.8 L = 800 cm³.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trough holds 0.45 m³ of water. How many litres is that?",
+      "latex": "\\text{A trough holds 0.45 m³ of water.}\\\\ \\text{How many litres is that?}",
+      "options": [
+        "0.45\\text{ L}",
+        "4500\\text{ L}",
+        "450\\text{ L}",
+        "45\\text{ L}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.45 × 1000 = 450 L.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "vol8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezoidal prism has parallel sides of 4 cm and 8 cm, a height of 5 cm, and a length of 10 cm. What is its volume?",
+      "latex": "\\text{A trapezoidal prism has parallel sides of 4 cm}\\\\ \\text{and 8 cm, a height of 5 cm, and a length of 10 cm.}\\\\ \\text{What is its volume?}",
+      "options": [
+        "300\\text{ cm}^{3}",
+        "27\\text{ cm}^{3}",
+        "160\\text{ cm}^{3}",
+        "600\\text{ cm}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½ × 12 × 5 = 30 cm². V = 30 × 10 = 300 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has a right-angled triangle face with shorter sides of 6 cm and 8 cm. It is 15 cm long. Type its volume in cm³.",
+      "latex": "\\text{A triangular prism has a right-angled triangle}\\\\ \\text{face with shorter sides of 6 cm and 8 cm.}\\\\ \\text{It is 15 cm long. Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "360"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 6 × 8 = 24 cm². V = 24 × 15 = 360 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A swimming pool is a trapezoidal prism. The side view is a trapezium with parallel sides 1 m and 2 m (the depths) and a length of 20 m. The pool is 8 m wide. What is its volume?",
+      "latex": "\\text{A swimming pool is a trapezoidal prism.}\\\\ \\text{The side view is a trapezium with parallel sides}\\\\ \\text{1 m and 2 m (the depths) and a length of 20 m.}\\\\ \\text{The pool is 8 m wide. What is its volume?}",
+      "options": [
+        "240\\text{ m}^{3}",
+        "320\\text{ m}^{3}",
+        "160\\text{ m}^{3}",
+        "480\\text{ m}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Side area = ½ × (1 + 2) × 20 = 30 m². V = 30 × 8 = 240 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ramp is a triangular prism. The triangle has base 3 m and height 0.5 m. The ramp is 1.2 m wide. What is its volume?",
+      "latex": "\\text{A ramp is a triangular prism.}\\\\ \\text{The triangle has base 3 m and height 0.5 m.}\\\\ \\text{The ramp is 1.2 m wide. What is its volume?}",
+      "options": [
+        "0.9\\text{ m}^{3}",
+        "0.45\\text{ m}^{3}",
+        "1.8\\text{ m}^{3}",
+        "4.7\\text{ m}^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½ × 3 × 0.5 = 0.75 m². V = 0.75 × 1.2 = 0.9 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezoidal prism has parallel sides of 6 cm and 10 cm, a height of 4 cm and a length of 12 cm. Type its volume in cm³.",
+      "latex": "\\text{A trapezoidal prism has parallel sides of 6 cm}\\\\ \\text{and 10 cm, a height of 4 cm and a length of 12 cm.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "384"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 16 × 4 = 32 cm². V = 32 × 12 = 384 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A roof space is a triangular prism. The triangle has base 8 m and height 3 m. The house is 15 m long. What is the volume of the roof space?",
+      "latex": "\\text{A roof space is a triangular prism.}\\\\ \\text{The triangle has base 8 m and}\\\\ \\text{height 3 m. The house is 15 m long.}\\\\ \\text{What is the volume of the roof space?}",
+      "options": [
+        "360\\text{ m}^{3}",
+        "120\\text{ m}^{3}",
+        "26\\text{ m}^{3}",
+        "180\\text{ m}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 8 × 3 = 12 m². V = 12 × 15 = 180 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A gutter has a trapezium cross-section with parallel sides of 12 cm and 8 cm and a depth of 6 cm. It is 5 m long. How many litres does it hold?",
+      "latex": "\\text{A gutter has a trapezium cross-section}\\\\ \\text{with parallel sides of 12 cm and 8 cm}\\\\ \\text{and a depth of 6 cm. It is 5 m long.}\\\\ \\text{How many litres does it hold?}",
+      "options": [
+        "300\\text{ L}",
+        "30\\text{ L}",
+        "3\\text{ L}",
+        "60\\text{ L}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 20 × 6 = 60 cm². 5 m = 500 cm. V = 60 × 500 = 30 000 cm³ = 30 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tent is a triangular prism. The triangle has base 2.4 m and height 1.5 m. The tent is 2 m long. Type its volume in m³.",
+      "latex": "\\text{A tent is a triangular prism.}\\\\ \\text{The triangle has base 2.4 m and height 1.5 m.}\\\\ \\text{The tent is 2 m long. Type its volume in m³.}",
+      "acceptedAnswers": [
+        "3.6",
+        "18/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 2.4 × 1.5 = 1.8 m². V = 1.8 × 2 = 3.6 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A dam wall is a trapezoidal prism with parallel sides of 2 m and 6 m, a height of 5 m and a length of 40 m. What is its volume?",
+      "latex": "\\text{A dam wall is a trapezoidal prism with parallel}\\\\ \\text{sides of 2 m and 6 m, a height of 5 m and a length}\\\\ \\text{of 40 m. What is its volume?}",
+      "options": [
+        "1600\\text{ m}^{3}",
+        "800\\text{ m}^{3}",
+        "400\\text{ m}^{3}",
+        "480\\text{ m}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 8 × 5 = 20 m². V = 20 × 40 = 800 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular prism has a volume of 240 cm³ and a length of 12 cm. The triangle has a base of 5 cm. What is the height of the triangle?",
+      "latex": "\\text{A triangular prism has a volume of 240 cm³ and a}\\\\ \\text{length of 12 cm. The triangle has a base of 5 cm.}\\\\ \\text{What is the height of the triangle?}",
+      "options": [
+        "4\\text{ cm}",
+        "20\\text{ cm}",
+        "40\\text{ cm}",
+        "8\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Triangle area = 240 ÷ 12 = 20 cm². ½ × 5 × h = 20, so h = 8 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trough is a trapezoidal prism with parallel sides of 40 cm and 20 cm, a depth of 25 cm and a length of 2 m. Type its capacity in litres.",
+      "latex": "\\text{A trough is a trapezoidal prism with parallel}\\\\ \\text{sides of 40 cm and 20 cm, a depth of 25 cm and a}\\\\ \\text{length of 2 m. Type its capacity in litres.}",
+      "acceptedAnswers": [
+        "150"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 60 × 25 = 750 cm². 2 m = 200 cm. V = 150 000 cm³ = 150 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A wedge of cheese is a triangular prism. The triangle has base 6 cm and height 9 cm. The wedge is 5 cm thick. What is its volume?",
+      "latex": "\\text{A wedge of cheese is a triangular prism.}\\\\ \\text{The triangle has base 6 cm and height 9 cm.}\\\\ \\text{The wedge is 5 cm thick. What is its volume?}",
+      "options": [
+        "270\\text{ cm}^{3}",
+        "20\\text{ cm}^{3}",
+        "54\\text{ cm}^{3}",
+        "135\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 6 × 9 = 27 cm². V = 27 × 5 = 135 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a trapezium cross-section with area 45 cm². Its volume is 540 cm³. How long is it?",
+      "latex": "\\text{A prism has a trapezium cross-section with area 45}\\\\ \\text{cm². Its volume is 540 cm³. How long is it?}",
+      "options": [
+        "495\\text{ cm}",
+        "24\\text{ cm}",
+        "12\\text{ cm}",
+        "6\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "l = 540 ÷ 45 = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has a triangle face with base 10 cm and height 8.7 cm. It is 20 cm long. Type its volume in cm³.",
+      "latex": "\\text{A triangular prism has a triangle face with}\\\\ \\text{base 10 cm and height 8.7 cm. It is 20 cm long.}\\\\ \\text{Type its volume in cm³.}",
+      "acceptedAnswers": [
+        "870"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 10 × 8.7 = 43.5 cm². V = 43.5 × 20 = 870 cm³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trench has a trapezium cross-section with a top width of 1.2 m, a bottom width of 0.8 m and a depth of 1 m. It is 15 m long. How much soil was dug out?",
+      "latex": "\\text{A trench has a trapezium cross-section with}\\\\ \\text{a top width of 1.2 m, a bottom width of}\\\\ \\text{0.8 m and a depth of 1 m. It is 15 m long.}\\\\ \\text{How much soil was dug out?}",
+      "options": [
+        "12\\text{ m}^{3}",
+        "15\\text{ m}^{3}",
+        "18\\text{ m}^{3}",
+        "30\\text{ m}^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 2 × 1 = 1 m². V = 1 × 15 = 15 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shed roof is a triangular prism with triangle base 4 m and height 1.2 m. The shed is 5 m long. A second shed has a roof twice as long. What is the second roof’s volume?",
+      "latex": "\\text{A shed roof is a triangular prism with triangle}\\\\ \\text{base 4 m and height 1.2 m. The shed is 5 m long.}\\\\ \\text{A second shed has a roof twice as long.}\\\\ \\text{What is the second roof’s volume?}",
+      "options": [
+        "12\\text{ m}^{3}",
+        "48\\text{ m}^{3}",
+        "24\\text{ m}^{3}",
+        "96\\text{ m}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "First roof: ½ × 4 × 1.2 × 5 = 12 m³. Twice as long: 24 m³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezoidal prism has a volume of 900 cm³ and a length of 15 cm. Its parallel sides are 5 cm and 7 cm. Type the height of the trapezium in cm.",
+      "latex": "\\text{A trapezoidal prism has a volume}\\\\ \\text{of 900 cm³ and a length of 15 cm.}\\\\ \\text{Its parallel sides are 5 cm and 7 cm.}\\\\ \\text{Type the height of the trapezium in cm.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area = 900 ÷ 15 = 60 cm². ½ × 12 × h = 60, so h = 10 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A skate ramp is a triangular prism. The triangle has base 2 m and height 0.8 m, and the ramp is 1.5 m wide. Concrete costs $150 per m³. What does the concrete cost?",
+      "latex": "\\text{A skate ramp is a triangular prism.}\\\\ \\text{The triangle has base 2 m and}\\\\ \\text{height 0.8 m, and the ramp is 1.5 m}\\\\ \\text{wide. Concrete costs \\$150 per m³.}\\\\ \\text{What does the concrete cost?}",
+      "options": [
+        "\\$540",
+        "\\$120",
+        "\\$180",
+        "\\$360"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = ½ × 2 × 0.8 × 1.5 = 1.2 m³. 1.2 × 150 = $180.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "vol8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pool holds 50 kL. A hose fills it at 25 L per minute. How long does it take to fill?",
+      "latex": "\\text{A pool holds 50 kL.}\\\\ \\text{A hose fills it at 25 L per minute.}\\\\ \\text{How long does it take to fill?}",
+      "options": [
+        "\\text{1250 minutes}",
+        "\\text{2000 minutes}",
+        "\\text{2 minutes}",
+        "\\text{200 minutes}"
+      ],
+      "correctIndex": 1,
+      "explanation": "50 kL = 50 000 L. 50 000 ÷ 25 = 2000 minutes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank is 2 m long, 1.5 m wide and 1 m high. It is half full. Type how many litres of water are in it.",
+      "latex": "\\text{A tank is 2 m long, 1.5 m wide}\\\\ \\text{and 1 m high. It is half full.}\\\\ \\text{Type how many litres of water are in it.}",
+      "acceptedAnswers": [
+        "1500"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Full: 2 × 1.5 × 1 = 3 m³ = 3000 L. Half full: 1500 L.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular tank 50 cm long and 40 cm wide has water in it. A rock is dropped in and the water rises 3 cm. What is the volume of the rock?",
+      "latex": "\\text{A rectangular tank 50 cm long}\\\\ \\text{and 40 cm wide has water in it.}\\\\ \\text{A rock is dropped in and the water rises 3 cm.}\\\\ \\text{What is the volume of the rock?}",
+      "options": [
+        "2000\\text{ cm}^{3}",
+        "60\\text{ cm}^{3}",
+        "600\\text{ cm}^{3}",
+        "6000\\text{ cm}^{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rock pushes up a layer of water 50 × 40 × 3 = 6000 cm³.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube of side 10 cm has a 4 cm by 4 cm square hole cut right through it. What volume is left?",
+      "latex": "\\text{A cube of side 10 cm has a 4 cm by 4 cm square}\\\\ \\text{hole cut right through it. What volume is left?}",
+      "options": [
+        "960\\text{ cm}^{3}",
+        "1000\\text{ cm}^{3}",
+        "840\\text{ cm}^{3}",
+        "160\\text{ cm}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cube: 1000 cm³. Hole: 4 × 4 × 10 = 160 cm³. 1000 − 160 = 840 cm³.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A box is 30 cm by 20 cm by 10 cm. It is packed with 5 cm cubes. Type how many cubes fit.",
+      "latex": "\\text{A box is 30 cm by 20 cm by 10 cm.}\\\\ \\text{It is packed with 5 cm cubes.}\\\\ \\text{Type how many cubes fit.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 4 × 2 = 48 cubes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trough is a triangular prism with triangle base 60 cm and depth 30 cm. It is 2 m long. A cow drinks 15 L a day. How many days does a full trough last?",
+      "latex": "\\text{A trough is a triangular prism with}\\\\ \\text{triangle base 60 cm and depth 30 cm.}\\\\ \\text{It is 2 m long. A cow drinks 15 L a day.}\\\\ \\text{How many days does a full trough last?}",
+      "options": [
+        "24",
+        "120",
+        "6",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 60 × 30 = 900 cm². V = 900 × 200 = 180 000 cm³ = 180 L. 180 ÷ 15 = 12 days.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has a volume of 8 m³. What is its surface area?",
+      "latex": "\\text{A cube has a volume of 8 m³.}\\\\ \\text{What is its surface area?}",
+      "options": [
+        "8\\text{ m}^{2}",
+        "16\\text{ m}^{2}",
+        "24\\text{ m}^{2}",
+        "48\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Edge = 2 m. 6 faces × 4 m² = 24 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank has a 10 cm by 10 cm base. The water in it is 15 cm deep. Type how many mL of water are in it.",
+      "latex": "\\text{A tank has a 10 cm by 10 cm base.}\\\\ \\text{The water in it is 15 cm deep.}\\\\ \\text{Type how many mL of water are in it.}",
+      "acceptedAnswers": [
+        "1500"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 10 × 10 × 15 = 1500 cm³ = 1500 mL.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism has a volume of 360 cm³. Its cross-section is a right-angled triangle with shorter sides of 6 cm and 8 cm. How long is the prism?",
+      "latex": "\\text{A prism has a volume of 360 cm³.}\\\\ \\text{Its cross-section is a right-angled triangle}\\\\ \\text{with shorter sides of 6 cm and 8 cm.}\\\\ \\text{How long is the prism?}",
+      "options": [
+        "45\\text{ cm}",
+        "7.5\\text{ cm}",
+        "30\\text{ cm}",
+        "15\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 6 × 8 = 24 cm². l = 360 ÷ 24 = 15 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Concrete for a path costs $200 per m³. The path is 10 m long, 1 m wide and 10 cm thick. What does the concrete cost?",
+      "latex": "\\text{Concrete for a path costs \\$200 per m³.}\\\\ \\text{The path is 10 m long, 1 m wide and 10 cm thick.}\\\\ \\text{What does the concrete cost?}",
+      "options": [
+        "\\$20\\,000",
+        "\\$200",
+        "\\$20",
+        "\\$2000"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 10 × 1 × 0.1 = 1 m³. Cost = $200.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A container is 40 cm long, 25 cm wide and 30 cm high. Water fills it to a depth of 18 cm. Type how many litres of water it holds.",
+      "latex": "\\text{A container is 40 cm long, 25 cm wide and}\\\\ \\text{30 cm high. Water fills it to a depth of 18 cm.}\\\\ \\text{Type how many litres of water it holds.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "V = 40 × 25 × 18 = 18 000 cm³ = 18 L.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A swimming pool is 25 m long, 10 m wide and 1.6 m deep. Water costs $3 per kL. What does it cost to fill?",
+      "latex": "\\text{A swimming pool is 25 m long, 10 m wide}\\\\ \\text{and 1.6 m deep. Water costs \\$3 per kL.}\\\\ \\text{What does it cost to fill?}",
+      "options": [
+        "\\$120",
+        "\\$1200",
+        "\\$400",
+        "\\$12\\,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 25 × 10 × 1.6 = 400 m³ = 400 kL. 400 × 3 = $1200.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cube A has edges of 2 cm. Cube B has edges of 6 cm. How many times bigger is the volume of B?",
+      "latex": "\\text{Cube A has edges of 2 cm.}\\\\ \\text{Cube B has edges of 6 cm.}\\\\ \\text{How many times bigger is the volume of B?}",
+      "options": [
+        "27",
+        "216",
+        "3",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "(6 ÷ 2)³ = 3³ = 27.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fish tank holds 90 L. It is 60 cm long and 30 cm wide. Type its height in cm.",
+      "latex": "\\text{A fish tank holds 90 L.}\\\\ \\text{It is 60 cm long and 30 cm wide.}\\\\ \\text{Type its height in cm.}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "90 L = 90 000 cm³. 90 000 ÷ (60 × 30) = 50 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezoidal prism has parallel sides of 3 cm and 5 cm and a height of 2 cm. A rectangular prism is 4 cm by 2 cm. Both have the same length. Compare their volumes.",
+      "latex": "\\text{A trapezoidal prism has parallel sides}\\\\ \\text{of 3 cm and 5 cm and a height of 2 cm.}\\\\ \\text{A rectangular prism is 4 cm by 2 cm.}\\\\ \\text{Both have the same length. Compare their volumes.}",
+      "options": [
+        "\\text{They are equal}",
+        "\\text{You can’t tell}",
+        "\\text{The rectangular prism is bigger}",
+        "\\text{The trapezoidal prism is bigger}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trapezium area = ½ × 8 × 2 = 8 cm². Rectangle area = 8 cm². Same length, so equal volumes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A water tank holds 4.5 kL. It loses 150 L each day. How many days until it is empty?",
+      "latex": "\\text{A water tank holds 4.5 kL.}\\\\ \\text{It loses 150 L each day.}\\\\ \\text{How many days until it is empty?}",
+      "options": [
+        "30",
+        "675",
+        "300",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "4.5 kL = 4500 L. 4500 ÷ 150 = 30 days.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tray of ice is 20 cm by 15 cm by 3 cm. The water that froze had 90% of the ice’s volume. Type how many mL of water that was.",
+      "latex": "\\text{A tray of ice is 20 cm by 15 cm by 3 cm.}\\\\ \\text{The water that froze had 90\\% of the ice’s volume.}\\\\ \\text{Type how many mL of water that was.}",
+      "acceptedAnswers": [
+        "810"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Ice: 20 × 15 × 3 = 900 cm³. 90% of 900 = 810 mL.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "vol8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A hollow box has outer size 12 cm by 10 cm by 8 cm. Its walls are 1 cm thick on every side. What is the volume inside?",
+      "latex": "\\text{A hollow box has outer size 12 cm by 10 cm by}\\\\ \\text{8 cm. Its walls are 1 cm thick on every side.}\\\\ \\text{What is the volume inside?}",
+      "options": [
+        "600\\text{ cm}^{3}",
+        "720\\text{ cm}^{3}",
+        "480\\text{ cm}^{3}",
+        "960\\text{ cm}^{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inside: 10 × 8 × 6 = 480 cm³.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

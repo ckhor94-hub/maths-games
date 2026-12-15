@@ -434,12 +434,15 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
 
 ## Year 8 Algebrawl (beta, 15 Dec 2026)
 
-- Stages 1 to 3 of the Year 8 plan done: 10 topics (Y8-01 to Y8-10) in
-  `beta-tests/algebrawl-quadratics/prototype/topics/`, 108 questions each,
-  on the beta teacher page. All `tested`, waiting for Calvin; none live.
-  Scores and notes in `TOPIC-STATUS.md`; syllabus check in
-  `TOPIC-PLAN-Y8-CHECK.md`. Remaining stages (measurement, statistics,
-  medium-fit topics) not started.
+- Stages 1 to 3 of the Year 8 plan done: 10 topics (Y8-01 to Y8-10),
+  108 questions each, promoted live by Calvin on 15 Dec. Scores and notes
+  in `TOPIC-STATUS.md`; syllabus check in `TOPIC-PLAN-Y8-CHECK.md`.
+- Stage 4 (measurement) in beta, none live: Y8-12 Area of quadrilaterals,
+  Y8-13 Circles, Y8-14 Pythagoras' theorem, Y8-18 Volume and capacity of
+  prisms, in `beta-tests/algebrawl-quadratics/prototype/topics/` under the
+  Measurement and Geometry strand. Circle answers round the same with the
+  π key or 3.14. Remaining stages (statistics, medium-fit topics) not
+  started.
 - Muse handover: browser-check the 28 live Year 7 topics for clipping and
   awkward line breaks, results to
   `algebrawl-quadratics/testing/Y7-CLIPPING-RESULTS.md`; Claude then fixes

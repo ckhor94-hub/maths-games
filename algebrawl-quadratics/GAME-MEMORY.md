@@ -251,6 +251,10 @@ and scrolls. Enemy-select boss names reserve two-line height
   money as `\$` inside `\text{}`, degree sign as `\text{\textdegree}`
   (works in text and maths), recurring decimals with `\dot{}`, thousands
   as `10\,000`. Avoid `\div`; write division as `\dfrac`.
+- 15 Dec 2026 beta: Year 8 stage 4 (Y8-12, 13, 14, 18, measurement) in the
+  same beta topics folder, strand `Measurement and Geometry`. Units are
+  written `5\text{ cm}^{2}`; rounded typed answers accept only the value
+  that both the π key and 3.14 give.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE

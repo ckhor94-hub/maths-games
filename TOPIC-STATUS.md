@@ -73,13 +73,17 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y8-03 | Ratios, rates and proportion | 8 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`ratios-rates-year8`) | Claude | 8.5/10 | 2026-12-15 | Stage 3. Distance–time graphs given as points. Every key blind-solved; cloud browser test at 1280 and 700 wide. Promoted live by Calvin 15 Dec 2026 (Muse). |
 | Y8-04 | Percentage increase and decrease | 8 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`percentage-change-year8`) | Claude | 8.5/10 | 2026-12-15 | Stage 3. Multipliers, reverse percentages, successive changes. Every key blind-solved; cloud browser test at 1280 and 700 wide. Promoted live by Calvin 15 Dec 2026 (Muse). |
 | Y8-02 | Linear relationships and graphs | 8 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`linear-relationships-year8`) | Claude | 8/10 | 2026-12-15 | Stage 3. Extension has some "where do two lines meet" questions that need unknowns on both sides; kept as promoted. Every key blind-solved; cloud browser test at 1280 and 700 wide. Promoted live by Calvin 15 Dec 2026 (Muse). |
+| Y8-12 | Area of quadrilaterals | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`area-quadrilaterals-year8`) | Claude | – | 2026-12-15 | Stage 4. Parallelograms, trapeziums, rhombuses and kites; composite shapes and costs. |
+| Y8-13 | Circles | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`circles-year8`) | Claude | – | 2026-12-15 | Stage 4. Circumference and area, working backwards, semicircles and composite shapes. Answers round the same with the π key or 3.14. |
+| Y8-14 | Pythagoras' theorem | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`pythagoras-year8`) | Claude | – | 2026-12-15 | Stage 4. Hypotenuse, shorter side, testing for a right angle, simple 2D problems. |
+| Y8-18 | Volume and capacity of prisms | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`volume-capacity-prisms-year8`) | Claude | – | 2026-12-15 | Stage 4. Rectangular, triangular and trapezoidal prisms; unit and capacity conversions. |
 
 ## Coverage summary
 
 Update this section whenever a row reaches `live`.
 
 - Year 7: 28 of 28 topics live in the SCSA format (Algebrawl, 13 Dec).
-- Year 8: 0 of 26 topics live in the SCSA format. 10 Algebrawl topics in beta (stages 2 and 3), waiting for Calvin.
+- Year 8: 10 of 26 topics live in the SCSA format (Algebrawl, stages 2 and 3, 15 Dec). 4 Algebrawl topics in beta (stage 4, measurement).
 
 ## Audit log
 
