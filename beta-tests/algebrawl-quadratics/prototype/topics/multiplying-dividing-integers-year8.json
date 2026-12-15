@@ -87,7 +87,7 @@
         "-27"
       ],
       "correctIndex": 1,
-      "explanation": "Negative ÷ positive = negative: −36 ÷ 9 = −4.",
+      "explanation": "A negative divided by a positive = negative: −36/9 = −4.",
       "estimatedSeconds": 45
     },
     {
@@ -103,7 +103,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Negative ÷ negative = positive: 48 ÷ 6 = 8.",
+      "explanation": "A negative divided by a negative = positive: 48/6 = 8.",
       "estimatedSeconds": 45
     },
     {
@@ -121,7 +121,7 @@
         "48"
       ],
       "correctIndex": 2,
-      "explanation": "Positive ÷ negative = negative: 56 ÷ (−8) = −7.",
+      "explanation": "A positive divided by a negative = negative: 56/(−8) = −7.",
       "estimatedSeconds": 45
     },
     {
@@ -173,7 +173,7 @@
         "25"
       ],
       "correctIndex": 3,
-      "explanation": "Negative ÷ negative = positive: 100 ÷ 4 = 25.",
+      "explanation": "A negative divided by a negative = positive: 100/4 = 25.",
       "estimatedSeconds": 45
     },
     {
@@ -225,7 +225,7 @@
         "7"
       ],
       "correctIndex": 0,
-      "explanation": "Positive ÷ negative = negative: −7.",
+      "explanation": "A positive divided by a negative = negative: −7.",
       "estimatedSeconds": 45
     },
     {
@@ -259,7 +259,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Negative ÷ positive = negative: −9.",
+      "explanation": "A negative divided by a positive = negative: −9.",
       "estimatedSeconds": 45
     },
     {
@@ -311,7 +311,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Negative ÷ negative = positive: 12.",
+      "explanation": "A negative divided by a negative = positive: 12.",
       "estimatedSeconds": 45
     },
     {
@@ -381,7 +381,7 @@
         "-7"
       ],
       "correctIndex": 3,
-      "explanation": "Divide first: 20 ÷ (−5) = −4. Then −4 − 3 = −7.",
+      "explanation": "Divide first: 20/(−5) = −4. Then −4 − 3 = −7.",
       "estimatedSeconds": 55
     },
     {
@@ -451,7 +451,7 @@
         "-16"
       ],
       "correctIndex": 1,
-      "explanation": "(−3) × (−2) = 6. Then −24 ÷ 6 = −4.",
+      "explanation": "(−3) × (−2) = 6. Then −24/6 = −4.",
       "estimatedSeconds": 55
     },
     {
@@ -485,7 +485,7 @@
         "1"
       ],
       "correctIndex": 2,
-      "explanation": "−12 ÷ (−3) = 4. Then 4 + 5 = 9.",
+      "explanation": "−12/(−3) = 4. Then 4 + 5 = 9.",
       "estimatedSeconds": 55
     },
     {
@@ -537,7 +537,7 @@
         "10"
       ],
       "correctIndex": 3,
-      "explanation": "Work left to right: −30 ÷ 6 = −5, then −5 × (−2) = 10.",
+      "explanation": "Work left to right: −30/6 = −5, then −5 × (−2) = 10.",
       "estimatedSeconds": 55
     },
     {
@@ -589,7 +589,7 @@
         "11"
       ],
       "correctIndex": 0,
-      "explanation": "−40 ÷ 8 = −5. Then −5 − (−6) = −5 + 6 = 1.",
+      "explanation": "−40/8 = −5. Then −5 − (−6) = −5 + 6 = 1.",
       "estimatedSeconds": 55
     },
     {
@@ -623,7 +623,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "−6 × 4 = −24. Then −24 ÷ (−8) = 3.",
+      "explanation": "−6 × 4 = −24. Then −24/(−8) = 3.",
       "estimatedSeconds": 55
     },
     {
@@ -736,8 +736,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A diver goes down 6 m each minute. Where is the diver after 7 minutes, starting at the surface?",
-      "latex": "\\text{A diver goes down 6 m each minute.}\\\\ \\text{Where is the diver after 7 minutes, starting}\\\\ \\text{at the surface?}",
+      "prompt": "A diver goes down 6 m each minute. What is the diver’s position after 7 minutes, starting at the surface? Use negative numbers for below the surface.",
+      "latex": "\\text{A diver goes down 6 m each minute.}\\\\ \\text{What is the diver’s position after}\\\\ \\text{7 minutes, starting at the surface?}\\\\ \\text{Use negative numbers for below the surface.}",
       "options": [
         "-13\\text{ m}",
         "-42\\text{ m}",
@@ -763,7 +763,7 @@
         "-8"
       ],
       "correctIndex": 0,
-      "explanation": "−120 ÷ (−15) = 8 weeks.",
+      "explanation": "−120/(−15) = 8 weeks.",
       "estimatedSeconds": 70
     },
     {
@@ -779,7 +779,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total: −8 + (−4) + (−6) = −18. Then −18 ÷ 3 = −6.",
+      "explanation": "Total: −8 + (−4) + (−6) = −18. Then −18/3 = −6.",
       "estimatedSeconds": 70
     },
     {
@@ -797,7 +797,7 @@
         "45"
       ],
       "correctIndex": 3,
-      "explanation": "45 ÷ (−5) = −9.",
+      "explanation": "45/(−5) = −9.",
       "estimatedSeconds": 70
     },
     {
@@ -867,7 +867,7 @@
         "(-2)^{3}"
       ],
       "correctIndex": 0,
-      "explanation": "(−2)³ = −8, −2 × 5 = −10, (−3)² = 9, −20 ÷ 2 = −10. The greatest is 9.",
+      "explanation": "(−2)³ = −8, −2 × 5 = −10, (−3)² = 9, −20/2 = −10. The greatest is 9.",
       "estimatedSeconds": 70
     },
     {
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is the score for Sam?",
-      "latex": "\\text{In a quiz, a right answer scores 3 and a wrong}\\\\ \\text{answer scores } {-}2\\text{. Sam gets 4 right and 5 wrong.}\\\\ \\text{What is the score for Sam?}",
+      "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is Sam’s score?",
+      "latex": "\\text{In a quiz, a right answer scores 3 and a wrong}\\\\ \\text{answer scores } {-}2\\text{. Sam gets 4 right and 5 wrong.}\\\\ \\text{What is Sam’s score?}",
       "options": [
         "-2",
         "2",
@@ -1127,7 +1127,7 @@
         "-3"
       ],
       "correctIndex": 0,
-      "explanation": "(−6)² = 36. Then 36 ÷ (−4) = −9.",
+      "explanation": "(−6)² = 36. Then 36/(−4) = −9.",
       "estimatedSeconds": 60
     },
     {
@@ -1299,7 +1299,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "−3 − 2 = −5. Then −60 ÷ (−5) = 12.",
+      "explanation": "−3 − 2 = −5. Then −60/(−5) = 12.",
       "estimatedSeconds": 70
     },
     {
@@ -1351,7 +1351,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(−4)² = 16. Then 16 ÷ (−8) = −2.",
+      "explanation": "(−4)² = 16. Then 16/(−8) = −2.",
       "estimatedSeconds": 70
     },
     {
@@ -1369,7 +1369,7 @@
         "-3"
       ],
       "correctIndex": 1,
-      "explanation": "(−3) × (−8) = 24. 24 ÷ (−6) = −4. −4 − 1 = −5.",
+      "explanation": "(−3) × (−8) = 24. 24/(−6) = −4. −4 − 1 = −5.",
       "estimatedSeconds": 70
     },
     {
@@ -1421,7 +1421,7 @@
         "8"
       ],
       "correctIndex": 1,
-      "explanation": "(−2)³ = −8. Then −48 ÷ (−8) = 6.",
+      "explanation": "(−2)³ = −8. Then −48/(−8) = 6.",
       "estimatedSeconds": 70
     },
     {
@@ -1491,7 +1491,7 @@
         "-16"
       ],
       "correctIndex": 0,
-      "explanation": "m² = 16. Then 16 ÷ (−4) = −4.",
+      "explanation": "m² = 16. Then 16/(−4) = −4.",
       "estimatedSeconds": 70
     },
     {
@@ -1525,7 +1525,7 @@
         "4"
       ],
       "correctIndex": 3,
-      "explanation": "10 − (−2) = 12. 12 ÷ (−3) = −4. −4 × (−1) = 4.",
+      "explanation": "10 − (−2) = 12. 12/(−3) = −4. −4 × (−1) = 4.",
       "estimatedSeconds": 70
     },
     {
@@ -1663,7 +1663,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "−2 × 6 = −12. □ ÷ (−4) = −12, so □ = 48.",
+      "explanation": "−2 × 6 = −12. □/(−4) = −12, so □ = 48.",
       "estimatedSeconds": 85
     },
     {
@@ -1708,14 +1708,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Overnight the temperature in Perth fell from 9 °C to −3 °C over 6 hours at a steady rate. Type how many °C it fell each hour.",
-      "latex": "\\text{Overnight the temperature in Perth fell from}\\\\ \\text{9 \\text{\\textdegree}C to } {-}3\\text{ \\text{\\textdegree}C over 6 hours at a steady rate.}\\\\ \\text{Type how many \\text{\\textdegree}C it fell each hour.}",
+      "prompt": "Overnight the temperature in Canberra fell from 9 °C to −3 °C over 6 hours at a steady rate. Type how many degrees it fell each hour.",
+      "latex": "\\text{Overnight the temperature in Canberra fell from}\\\\ \\text{9 \\text{\\textdegree}C to } {-}3\\text{ \\text{\\textdegree}C over 6 hours at a steady rate.}\\\\ \\text{Type how many degrees it fell each hour.}",
       "acceptedAnswers": [
         "2"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total change: −3 − 9 = −12. Then −12 ÷ 6 = −2, so it fell 2 °C each hour.",
+      "explanation": "Total change: −3 − 9 = −12. Then −12/6 = −2, so it fell 2 °C each hour.",
       "estimatedSeconds": 85
     },
     {
@@ -1724,8 +1724,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which value of x makes −2x² = −50 true?",
-      "latex": "\\text{Which value of } x\\text{ makes}\\\\ {-}2x^{2}=-50\\text{ true?}",
+      "prompt": "Which values of x make −2x² = −50 true?",
+      "latex": "\\text{Which values of } x\\text{ make}\\\\ {-}2x^{2}=-50\\text{ true?}",
       "options": [
         "x=25",
         "x=-25",

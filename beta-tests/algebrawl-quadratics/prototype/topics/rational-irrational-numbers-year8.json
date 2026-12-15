@@ -173,7 +173,7 @@
         "0.\\dot{5}"
       ],
       "correctIndex": 2,
-      "explanation": "5 ÷ 6 = 0.8333… Only the 3 repeats, so it is 0.83 with a dot over the 3.",
+      "explanation": "5/6 = 0.8333… Only the 3 repeats, so it is 0.83 with a dot over the 3.",
       "estimatedSeconds": 45
     },
     {
@@ -243,7 +243,7 @@
         "0.36"
       ],
       "correctIndex": 1,
-      "explanation": "4 ÷ 11 = 0.363636… The pair 36 repeats.",
+      "explanation": "4/11 = 0.363636… The pair 36 repeats.",
       "estimatedSeconds": 45
     },
     {
@@ -277,7 +277,7 @@
         "0.16"
       ],
       "correctIndex": 2,
-      "explanation": "1 ÷ 6 = 0.1666… Only the 6 repeats.",
+      "explanation": "1/6 = 0.1666… Only the 6 repeats.",
       "estimatedSeconds": 45
     },
     {
@@ -632,8 +632,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In which decimal does the pattern of zeros keep growing, so it never repeats?",
-      "latex": "\\text{In which decimal does the pattern of zeros keep}\\\\ \\text{growing, so it never repeats?}",
+      "prompt": "Which decimal is irrational?",
+      "latex": "\\text{Which decimal is irrational?}",
       "options": [
         "0.1010",
         "0.\\dot{1}\\dot{0}",
@@ -863,7 +863,7 @@
       "prompt": "Which is larger, 0.4̇ or 4/9?",
       "latex": "\\text{Which is larger, } 0.\\dot{4}\\text{ or } \\dfrac{4}{9}\\text{?}",
       "options": [
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "\\dfrac{4}{9}",
         "\\text{They are equal}",
         "0.\\dot{4}"
@@ -1007,7 +1007,7 @@
         "\\dfrac{1}{16}"
       ],
       "correctIndex": 0,
-      "explanation": "0.1666… = 1/6, since 1 ÷ 6 = 0.1666…",
+      "explanation": "0.1666… = 1/6, since 1/6 = 0.1666…",
       "estimatedSeconds": 60
     },
     {
@@ -1181,7 +1181,7 @@
         "0.\\dot{2}8571\\dot{4}"
       ],
       "correctIndex": 3,
-      "explanation": "2 ÷ 7 = 0.285714285714… The six digits 285714 repeat.",
+      "explanation": "2/7 = 0.285714285714… The six digits 285714 repeat.",
       "estimatedSeconds": 60
     },
     {
@@ -1215,7 +1215,7 @@
         "0.4\\dot{1}"
       ],
       "correctIndex": 0,
-      "explanation": "5 ÷ 12 = 0.41666… Only the 6 repeats.",
+      "explanation": "5/12 = 0.41666… Only the 6 repeats.",
       "estimatedSeconds": 60
     },
     {
@@ -1366,12 +1366,12 @@
       "latex": "\\text{Which product is rational?}",
       "options": [
         "\\pi\\times2",
-        "\\sqrt{2}\\times\\sqrt{3}",
-        "\\sqrt{3}\\times\\sqrt{12}",
-        "\\sqrt{5}\\times\\sqrt{2}"
+        "\\sqrt{2}\\times3",
+        "\\sqrt{5}\\times\\sqrt{5}",
+        "\\sqrt{3}\\times10"
       ],
       "correctIndex": 2,
-      "explanation": "√3 × √12 = √36 = 6.",
+      "explanation": "√5 × √5 = 5, because √5 is the number that squares to 5.",
       "estimatedSeconds": 70
     },
     {
@@ -1489,11 +1489,11 @@
       "options": [
         "\\sqrt{0.04}",
         "\\sqrt{\\dfrac{9}{16}}",
-        "\\dfrac{\\sqrt{8}}{\\sqrt{2}}",
+        "\\sqrt{0.36}",
         "\\sqrt{\\dfrac{1}{2}}"
       ],
       "correctIndex": 3,
-      "explanation": "√(9/16) = 3/4, √0.04 = 0.2 and √8/√2 = √4 = 2. √(1/2) = 0.7071… is irrational.",
+      "explanation": "√(9/16) = 3/4, √0.04 = 0.2 and √0.36 = 0.6. √(1/2) = 0.7071… is irrational.",
       "estimatedSeconds": 70
     },
     {
@@ -1570,8 +1570,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A number squared equals 2. Which describes the number?",
-      "latex": "\\text{A number squared equals 2.}\\\\ \\text{Which describes the number?}",
+      "prompt": "A positive number squared equals 2. Which describes the number?",
+      "latex": "\\text{A positive number squared equals 2.}\\\\ \\text{Which describes the number?}",
       "options": [
         "\\text{Rational, exactly }\\dfrac{1}{2}",
         "\\text{Rational, exactly 1.4}",
@@ -1749,7 +1749,7 @@
       "options": [
         "5^{2}",
         "2^{5}",
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "\\text{They are equal}"
       ],
       "correctIndex": 1,

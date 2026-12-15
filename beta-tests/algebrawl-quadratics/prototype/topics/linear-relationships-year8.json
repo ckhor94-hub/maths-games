@@ -616,14 +616,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "y = 2x − 3 and y = x + 1 meet where x = □. Type the missing number.",
-      "latex": "y=2x-3\\text{ and } y=x+1\\text{ meet where } x=\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "The lines y = 2x − 3 and y = x + 1 meet where y = 5. Type the x value there.",
+      "latex": "\\text{The lines } y=2x-3\\text{ and } y=x+1\\text{ meet where } y=5\\text{.}\\\\ \\text{Type the } x\\text{ value there.}",
       "acceptedAnswers": [
         "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2x − 3 = x + 1 gives x = 4.",
+      "explanation": "x + 1 = 5, so x = 4. Check: 2(4) − 3 = 5.",
       "estimatedSeconds": 55
     },
     {
@@ -757,7 +757,7 @@
       "prompt": "A gym costs C = 3n + 10 dollars for n visits. What does the 10 mean?",
       "latex": "\\text{A gym costs } C=3n+10\\text{ dollars for } n\\text{ visits.}\\\\ \\text{What does the 10 mean?}",
       "options": [
-        "\\text{A fixed joining fee of \\$10}",
+        "\\text{A fixed fee of \\$10}",
         "\\text{\\$10 per visit}",
         "\\text{The total cost}",
         "\\text{10 visits}"
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A car has 50 L of fuel and uses 8 L per 100 km. Which rule gives the fuel F L after d hundred km?",
-      "latex": "\\text{A car has 50 L of fuel and uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel } F\\text{ L after } d\\text{ hundred km?}",
+      "prompt": "A car has 50 L of fuel and uses 8 L per 100 km. Which rule gives the fuel left, F litres, after travelling d hundred kilometres?",
+      "latex": "\\text{A car has 50 L of fuel and uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel left, } F\\text{ litres, after}\\\\ \\text{travelling } d\\text{ hundred kilometres?}",
       "options": [
         "F=8d+50",
         "F=42d",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Gym A costs $10 per visit. Gym B costs $30 plus $5 per visit. When do they cost the same?",
-      "latex": "\\text{Gym A costs \\$10 per visit.}\\\\ \\text{Gym B costs \\$30 plus \\$5 per visit.}\\\\ \\text{When do they cost the same?}",
+      "prompt": "Gym A costs $10 per visit. Gym B costs $30 plus $5 per visit. Test each option. When do they cost the same?",
+      "latex": "\\text{Gym A costs \\$10 per visit.}\\\\ \\text{Gym B costs \\$30 plus \\$5 per visit.}\\\\ \\text{Test each option. When do they cost the same?}",
       "options": [
         "\\text{At 30 visits}",
         "\\text{At 6 visits}",
@@ -901,7 +901,7 @@
         "\\text{At 5 visits}"
       ],
       "correctIndex": 1,
-      "explanation": "10n = 30 + 5n gives 5n = 30, so n = 6.",
+      "explanation": "At 6 visits, A costs 10 × 6 = $60 and B costs 30 + 5 × 6 = $60.",
       "estimatedSeconds": 70
     },
     {
@@ -1274,8 +1274,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Where do y = 2x + 1 and y = x + 4 meet?",
-      "latex": "\\text{Where do } y=2x+1\\text{ and } y=x+4\\text{ meet?}",
+      "prompt": "Test each point. Which point lies on both y = 2x + 1 and y = x + 4?",
+      "latex": "\\text{Test each point. Which point lies on both}\\\\ y=2x+1\\text{ and }y=x+4\\text{?}",
       "options": [
         "(3,7)",
         "(4,9)",
@@ -1283,7 +1283,7 @@
         "(7,3)"
       ],
       "correctIndex": 0,
-      "explanation": "2x + 1 = x + 4 gives x = 3, then y = 7.",
+      "explanation": "At x = 3: 2(3) + 1 = 7 and 3 + 4 = 7. So (3, 7) is on both lines.",
       "estimatedSeconds": 70
     },
     {
@@ -1292,14 +1292,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "y = 5x − 3 and y = 2x + 9 meet. Type the x coordinate.",
-      "latex": "y=5x-3\\text{ and } y=2x+9\\text{ meet. Type the } x\\text{ coordinate.}",
+      "prompt": "The lines y = 5x − 3 and y = 2x + 9 meet where y = 17. Type the x coordinate.",
+      "latex": "\\text{The lines } y=5x-3\\text{ and } y=2x+9\\text{ meet where } y=17\\text{.}\\\\ \\text{Type the } x\\text{ coordinate.}",
       "acceptedAnswers": [
         "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "5x − 3 = 2x + 9 gives 3x = 12, so x = 4.",
+      "explanation": "5x − 3 = 17 gives 5x = 20, so x = 4. Check: 2(4) + 9 = 17.",
       "estimatedSeconds": 70
     },
     {
@@ -1396,14 +1396,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "y = x + 2 and y = −x + 10 cross. Type the y coordinate.",
-      "latex": "y=x+2\\text{ and } y=-x+10\\text{ cross. Type the } y\\text{ coordinate.}",
+      "prompt": "The lines y = x + 2 and y = −x + 10 cross where x = 4. Type the y coordinate.",
+      "latex": "\\text{The lines } y=x+2\\text{ and } y=-x+10\\text{ cross where } x=4\\text{.}\\\\ \\text{Type the } y\\text{ coordinate.}",
       "acceptedAnswers": [
         "6"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "x + 2 = −x + 10 gives x = 4, so y = 6.",
+      "explanation": "y = 4 + 2 = 6. Check: −4 + 10 = 6.",
       "estimatedSeconds": 70
     },
     {
@@ -1412,8 +1412,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Plan A costs C = 5n + 20 and plan B costs C = 9n. For how many items n do they cost the same?",
-      "latex": "\\text{Plan A costs } C=5n+20\\text{ and plan B costs } C=9n\\text{.}\\\\ \\text{For how many items } n\\text{ do they cost the same?}",
+      "prompt": "Plan A costs C = 5n + 20 and plan B costs C = 9n. Test each option. For how many items n do they cost the same?",
+      "latex": "\\text{Plan A costs } C=5n+20\\text{ and plan B}\\\\ \\text{costs } C=9n\\text{. Test each option.}\\\\ \\text{For how many items } n\\text{ do they cost the same?}",
       "options": [
         "4",
         "2.2",
@@ -1421,7 +1421,7 @@
         "20"
       ],
       "correctIndex": 2,
-      "explanation": "5n + 20 = 9n gives 4n = 20, so n = 5.",
+      "explanation": "At n = 5: 5(5) + 20 = 45 and 9(5) = 45.",
       "estimatedSeconds": 70
     },
     {
@@ -1500,14 +1500,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "y = 2x and y = 12 − x meet. Type the x coordinate.",
-      "latex": "y=2x\\text{ and } y=12-x\\text{ meet. Type the } x\\text{ coordinate.}",
+      "prompt": "The lines y = 2x and y = 12 − x meet where y = 8. Type the x coordinate.",
+      "latex": "\\text{The lines } y=2x\\text{ and } y=12-x\\text{ meet where } y=8\\text{.}\\\\ \\text{Type the } x\\text{ coordinate.}",
       "acceptedAnswers": [
         "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2x = 12 − x gives 3x = 12, so x = 4.",
+      "explanation": "2x = 8, so x = 4. Check: 12 − 4 = 8.",
       "estimatedSeconds": 70
     },
     {
@@ -1516,8 +1516,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "For x greater than 3, which gives the larger y value?",
-      "latex": "\\text{For } x\\text{ greater than 3, which gives the}\\\\ \\text{larger } y\\text{ value?}",
+      "prompt": "The lines y = 2x + 1 and y = x + 4 meet at x = 3. For x greater than 3, which gives the larger y value?",
+      "latex": "\\text{The lines } y=2x+1\\text{ and } y=x+4\\text{ meet at } x=3\\text{.}\\\\ \\text{For } x\\text{ greater than 3, which gives the}\\\\ \\text{larger } y\\text{ value?}",
       "options": [
         "y=2x+1",
         "\\text{They are always equal}",
@@ -1638,8 +1638,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Taxi A charges $5 plus $2 per km. Taxi B charges $2 plus $2.50 per km. For which trips is A cheaper?",
-      "latex": "\\text{Taxi A charges \\$5 plus \\$2 per km.}\\\\ \\text{Taxi B charges \\$2 plus \\$2.50 per km.}\\\\ \\text{For which trips is A cheaper?}",
+      "prompt": "Taxi A charges $5 plus $2 per km. Taxi B charges $2 plus $2.50 per km. Both cost $17 for a 6 km trip. For which trips is A cheaper?",
+      "latex": "\\text{Taxi A charges \\$5 plus \\$2 per km.}\\\\ \\text{Taxi B charges \\$2 plus \\$2.50 per}\\\\ \\text{km. Both cost \\$17 for a 6 km trip.}\\\\ \\text{For which trips is A cheaper?}",
       "options": [
         "\\text{Exactly 6 km}",
         "\\text{Never}",
@@ -1760,14 +1760,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Club: $40 a year plus $8 per movie. No club: $13 per movie. Type how many movies make both cost the same.",
-      "latex": "\\text{Club: \\$40 a year plus \\$8 per}\\\\ \\text{movie. No club: \\$13 per movie.}\\\\ \\text{Type how many movies make both cost the same.}",
+      "prompt": "Club: $40 a year plus $8 per movie. No club: $13 per movie. Both cost the same for 8 movies. Type that cost in dollars.",
+      "latex": "\\text{Club: \\$40 a year plus \\$8 per}\\\\ \\text{movie. No club: \\$13 per movie.}\\\\ \\text{Both cost the same for 8 movies.}\\\\ \\text{Type that cost in dollars.}",
       "acceptedAnswers": [
-        "8"
+        "104"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "40 + 8n = 13n gives 5n = 40, so n = 8.",
+      "explanation": "Club: 40 + 8 × 8 = $104. No club: 13 × 8 = $104.",
       "estimatedSeconds": 85
     },
     {
@@ -1794,8 +1794,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A cost graph passes through (10,50) and (30,90), items against dollars. What is the cost per item?",
-      "latex": "\\text{A cost graph passes through } (10,50)\\text{ and } (30,90)\\text{,}\\\\ \\text{items against dollars. What is the cost per item?}",
+      "prompt": "A cost graph passes through (10,50) and (30,90), with items on the horizontal axis and cost in dollars on the vertical axis. What is the cost per item?",
+      "latex": "\\text{A cost graph passes through } (10,50)\\text{ and}\\\\ (30,90)\\text{, with items on the horizontal axis}\\\\ \\text{and cost in dollars on the vertical axis.}\\\\ \\text{What is the cost per item?}",
       "options": [
         "\\text{\\$4}",
         "\\text{\\$2}",
@@ -1812,8 +1812,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A cost graph passes through (10,50) and (30,90), items against dollars. Type the cost in dollars for 0 items.",
-      "latex": "\\text{A cost graph passes through } (10,50)\\\\ \\text{and } (30,90)\\text{, items against dollars.}\\\\ \\text{Type the cost in dollars for 0 items.}",
+      "prompt": "A cost graph passes through (10,50) and (30,90), with items on the horizontal axis and cost in dollars on the vertical axis. Type the cost in dollars for 0 items.",
+      "latex": "\\text{A cost graph passes through } (10,50)\\text{ and}\\\\ (30,90)\\text{, with items on the horizontal axis}\\\\ \\text{and cost in dollars on the vertical axis.}\\\\ \\text{Type the cost in dollars for 0 items.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -1828,8 +1828,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "After 0 hours there are 120 km to go. After 2 hours there are 40 km to go. Which rule fits?",
-      "latex": "\\text{After 0 hours there are 120 km to go.}\\\\ \\text{After 2 hours there are 40 km to go.}\\\\ \\text{Which rule fits?}",
+      "prompt": "D is the distance to go in km after t hours. After 0 hours, D = 120. After 2 hours, D = 40. Which rule fits?",
+      "latex": "D\\text{ is the distance to go in km after } t\\text{ hours.}\\\\ \\text{After 0 hours, } D=120\\text{. After 2 hours, } D=40\\text{.}\\\\ \\text{Which rule fits?}",
       "options": [
         "D=120-80t",
         "D=120-40t",
@@ -1864,14 +1864,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Candle A is 20 cm and burns 2 cm per hour. Candle B is 14 cm and burns 0.5 cm per hour. Type the hours until they match.",
-      "latex": "\\text{Candle A is 20 cm and burns 2 cm per hour.}\\\\ \\text{Candle B is 14 cm and burns 0.5 cm per hour.}\\\\ \\text{Type the hours until they match.}",
+      "prompt": "Candle A is 20 cm and burns 2 cm per hour. Candle B is 14 cm and burns 0.5 cm per hour. Make a table of their heights for 0, 1, 2, 3 and 4 hours. Type the hours until they are the same height.",
+      "latex": "\\text{Candle A is 20 cm and burns 2 cm per hour.}\\\\ \\text{Candle B is 14 cm and burns 0.5 cm per hour.}\\\\ \\text{Make a table of their heights}\\\\ \\text{for 0, 1, 2, 3 and 4 hours.}\\\\ \\text{Type the hours until they are the same height.}",
       "acceptedAnswers": [
         "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "20 − 2t = 14 − 0.5t gives 6 = 1.5t, so t = 4.",
+      "explanation": "After 4 hours, A is 20 − 8 = 12 cm and B is 14 − 2 = 12 cm.",
       "estimatedSeconds": 85
     },
     {

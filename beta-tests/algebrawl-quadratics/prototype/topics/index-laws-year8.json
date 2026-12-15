@@ -347,7 +347,7 @@
         "5^{10}"
       ],
       "correctIndex": 0,
-      "explanation": "Same base, so subtract the indices: 7 − 3 = 4. So 5⁷ ÷ 5³ = 5⁴.",
+      "explanation": "Same base, so subtract the indices: 7 − 3 = 4. So 5⁷/5³ = 5⁴.",
       "estimatedSeconds": 55
     },
     {
@@ -433,7 +433,7 @@
         "10^{4}"
       ],
       "correctIndex": 3,
-      "explanation": "Subtract the indices: 6 − 2 = 4. So 10⁶ ÷ 10² = 10⁴, which is 10 000.",
+      "explanation": "Subtract the indices: 6 − 2 = 4. So 10⁶/10² = 10⁴, which is 10 000.",
       "estimatedSeconds": 55
     },
     {
@@ -589,7 +589,7 @@
         "8^{30}"
       ],
       "correctIndex": 1,
-      "explanation": "Subtract the indices: 6 − 5 = 1. So 8⁶ ÷ 8⁵ = 8¹, which is just 8.",
+      "explanation": "Subtract the indices: 6 − 5 = 1. So 8⁶/8⁵ = 8¹, which is just 8.",
       "estimatedSeconds": 55
     },
     {
@@ -623,7 +623,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "5⁸ ÷ 5⁶ = 5², and 5² = 25.",
+      "explanation": "5⁸/5⁶ = 5², and 5² = 25.",
       "estimatedSeconds": 55
     },
     {
@@ -849,7 +849,7 @@
         "2^{6}"
       ],
       "correctIndex": 1,
-      "explanation": "Top: 2⁵ × 2⁴ = 2⁹. Then divide: 2⁹ ÷ 2⁶ = 2³.",
+      "explanation": "Top: 2⁵ × 2⁴ = 2⁹. Then divide: 2⁹/2⁶ = 2³.",
       "estimatedSeconds": 70
     },
     {
@@ -883,7 +883,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(10²)³ = 10⁶. Then 10⁶ ÷ 10⁴ = 10² = 100.",
+      "explanation": "(10²)³ = 10⁶. Then 10⁶/10⁴ = 10² = 100.",
       "estimatedSeconds": 70
     },
     {
@@ -953,7 +953,7 @@
         "(2^{2})^{3}"
       ],
       "correctIndex": 1,
-      "explanation": "Write each as a power of 2: 2⁵, 2⁶, 2⁷ and 2⁴. The largest is 2⁹ ÷ 2² = 2⁷.",
+      "explanation": "Write each as a power of 2: 2⁵, 2⁶, 2⁷ and 2⁴. The largest is 2⁹/2² = 2⁷.",
       "estimatedSeconds": 70
     },
     {
@@ -971,7 +971,7 @@
         "2^{2}"
       ],
       "correctIndex": 2,
-      "explanation": "(2³)⁴ = 2¹². Then 2¹² × 2⁵ = 2¹⁷. Then 2¹⁷ ÷ 2¹⁰ = 2⁷.",
+      "explanation": "(2³)⁴ = 2¹². Then 2¹² × 2⁵ = 2¹⁷. Then 2¹⁷/2¹⁰ = 2⁷.",
       "estimatedSeconds": 60
     },
     {
@@ -987,7 +987,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(3²)⁴ = 3⁸. Then 3⁸ ÷ 3⁵ = 3³ = 27.",
+      "explanation": "(3²)⁴ = 3⁸. Then 3⁸/3⁵ = 3³ = 27.",
       "estimatedSeconds": 60
     },
     {
@@ -1023,7 +1023,7 @@
         "7^{3}"
       ],
       "correctIndex": 3,
-      "explanation": "Top: 7⁶ × 7³ = 7⁹. Bottom: 7² × 7⁴ = 7⁶. Then 7⁹ ÷ 7⁶ = 7³.",
+      "explanation": "Top: 7⁶ × 7³ = 7⁹. Bottom: 7² × 7⁴ = 7⁶. Then 7⁹/7⁶ = 7³.",
       "estimatedSeconds": 60
     },
     {
@@ -1039,7 +1039,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Top: 10⁸. Then 10⁸ ÷ 10⁶ = 10² = 100.",
+      "explanation": "Top: 10⁸. Then 10⁸/10⁶ = 10² = 100.",
       "estimatedSeconds": 60
     },
     {
@@ -1057,7 +1057,7 @@
         "2^{2}"
       ],
       "correctIndex": 1,
-      "explanation": "(2⁵)² = 2¹⁰ and (2³)² = 2⁶. Then 2¹⁰ ÷ 2⁶ = 2⁴.",
+      "explanation": "(2⁵)² = 2¹⁰ and (2³)² = 2⁶. Then 2¹⁰/2⁶ = 2⁴.",
       "estimatedSeconds": 60
     },
     {
@@ -1075,7 +1075,7 @@
         "6^{0}"
       ],
       "correctIndex": 0,
-      "explanation": "Top: (6⁴)³ = 6¹². Bottom: 6⁵ × 6² = 6⁷. Then 6¹² ÷ 6⁷ = 6⁵.",
+      "explanation": "Top: (6⁴)³ = 6¹². Bottom: 6⁵ × 6² = 6⁷. Then 6¹²/6⁷ = 6⁵.",
       "estimatedSeconds": 60
     },
     {
@@ -1109,7 +1109,7 @@
         "3^{15}"
       ],
       "correctIndex": 0,
-      "explanation": "3⁴ × 3⁵ = 3⁹ and (3²)³ = 3⁶. Then 3⁹ ÷ 3⁶ = 3³.",
+      "explanation": "3⁴ × 3⁵ = 3⁹ and (3²)³ = 3⁶. Then 3⁹/3⁶ = 3³.",
       "estimatedSeconds": 60
     },
     {
@@ -1127,7 +1127,7 @@
         "9^{12}"
       ],
       "correctIndex": 1,
-      "explanation": "Bottom: 9² × 9⁶ = 9⁸. Then 9⁸ ÷ 9⁸ = 9⁰ = 1.",
+      "explanation": "Bottom: 9² × 9⁶ = 9⁸. Then 9⁸/9⁸ = 9⁰ = 1.",
       "estimatedSeconds": 60
     },
     {
@@ -1179,7 +1179,7 @@
         "8^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Top: 8⁷ × 8¹ = 8⁸. Bottom: (8²)³ = 8⁶. Then 8⁸ ÷ 8⁶ = 8².",
+      "explanation": "Top: 8⁷ × 8¹ = 8⁸. Bottom: (8²)³ = 8⁶. Then 8⁸/8⁶ = 8².",
       "estimatedSeconds": 60
     },
     {
@@ -1195,7 +1195,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(3³)² = 3⁶. Then 3⁶ ÷ 3⁴ = 3² = 9.",
+      "explanation": "(3³)² = 3⁶. Then 3⁶/3⁴ = 3² = 9.",
       "estimatedSeconds": 60
     },
     {
@@ -1213,7 +1213,7 @@
         "2^{1}\\times2^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Bottom: 2⁴ × 2³ = 2⁷, so the fraction is 2¹⁰ ÷ 2⁷ = 2³. And 2¹ × 2² = 2³ too.",
+      "explanation": "Bottom: 2⁴ × 2³ = 2⁷, so the fraction is 2¹⁰/2⁷ = 2³. And 2¹ × 2² = 2³ too.",
       "estimatedSeconds": 60
     },
     {
@@ -1247,7 +1247,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Top: 5⁸. Bottom: 5⁶. Then 5⁸ ÷ 5⁶ = 5² = 25.",
+      "explanation": "Top: 5⁸. Bottom: 5⁶. Then 5⁸/5⁶ = 5² = 25.",
       "estimatedSeconds": 60
     },
     {
@@ -1265,7 +1265,7 @@
         "7^{6}"
       ],
       "correctIndex": 1,
-      "explanation": "Top: (7²)⁵ = 7¹⁰. Bottom: 7³ × 7³ = 7⁶. Then 7¹⁰ ÷ 7⁶ = 7⁴.",
+      "explanation": "Top: (7²)⁵ = 7¹⁰. Bottom: 7³ × 7³ = 7⁶. Then 7¹⁰/7⁶ = 7⁴.",
       "estimatedSeconds": 60
     },
     {
@@ -1403,7 +1403,7 @@
         "6^{12}"
       ],
       "correctIndex": 1,
-      "explanation": "Bottom: 6⁴ × 6³ = 6⁷. Then 6⁹ ÷ 6⁷ = 6².",
+      "explanation": "Bottom: 6⁴ × 6³ = 6⁷. Then 6⁹/6⁷ = 6².",
       "estimatedSeconds": 70
     },
     {
@@ -1507,7 +1507,7 @@
         "3^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Top: 3¹². Bottom: 3¹⁰. Then 3¹² ÷ 3¹⁰ = 3².",
+      "explanation": "Top: 3¹². Bottom: 3¹⁰. Then 3¹²/3¹⁰ = 3².",
       "estimatedSeconds": 70
     },
     {
@@ -1629,7 +1629,7 @@
         "\\text{The indices were added}"
       ],
       "correctIndex": 2,
-      "explanation": "When dividing powers with the same base, subtract the indices: 6⁸ ÷ 6² = 6⁶, not 6⁴.",
+      "explanation": "When dividing powers with the same base, subtract the indices: 6⁸/6² = 6⁶, not 6⁴.",
       "estimatedSeconds": 85
     },
     {
@@ -1656,8 +1656,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Bacteria double every hour. Over 3 hours and then 5 more hours they grow 2³ × 2⁵ times. Write this as one power of 2 and type the index.",
-      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more}\\\\ \\text{hours they grow } 2^{3}\\times2^{5}\\text{ times.}\\\\ \\text{Write this as one power of 2 and type the index.}",
+      "prompt": "Bacteria double every hour. Over 3 hours and then 5 more hours the colony becomes 2³ × 2⁵ times as big. Write this as one power of 2 and type the index.",
+      "latex": "\\text{Bacteria double every hour.}\\\\ \\text{Over 3 hours and then 5 more hours the}\\\\ \\text{colony becomes } 2^{3}\\times2^{5}\\text{ times as big.}\\\\ \\text{Write this as one power of 2 and type the index.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1699,7 +1699,7 @@
         "4^{2}"
       ],
       "correctIndex": 0,
-      "explanation": "4³ = (2²)³ = 2⁶. Top: 2⁶ × 2⁴ = 2¹⁰. Then 2¹⁰ ÷ 2⁵ = 2⁵.",
+      "explanation": "4³ = (2²)³ = 2⁶. Top: 2⁶ × 2⁴ = 2¹⁰. Then 2¹⁰/2⁵ = 2⁵.",
       "estimatedSeconds": 85
     },
     {
@@ -1715,7 +1715,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(2 × 3)⁴ = 6⁴. Then 6⁴ ÷ 6² = 6² = 36.",
+      "explanation": "(2 × 3)⁴ = 6⁴. Then 6⁴/6² = 6² = 36.",
       "estimatedSeconds": 85
     },
     {
@@ -1751,7 +1751,7 @@
         "2^{2}\\times2^{3},\\ \\dfrac{2^{7}}{2^{3}},\\ (2^{3})^{2}"
       ],
       "correctIndex": 1,
-      "explanation": "As powers of 2 they are 2⁴, 2⁵ and 2⁶. So the order is 2⁷ ÷ 2³, then 2² × 2³, then (2³)².",
+      "explanation": "As powers of 2 they are 2⁴, 2⁵ and 2⁶. So the order is 2⁷/2³, then 2² × 2³, then (2³)².",
       "estimatedSeconds": 85
     },
     {
@@ -1785,7 +1785,7 @@
         "1000"
       ],
       "correctIndex": 0,
-      "explanation": "10³ × 10⁴ ÷ 10⁵ = 10² = 100. Then 100 + 10⁰ = 100 + 1 = 101.",
+      "explanation": "10³ × 10⁴/10⁵ = 10² = 100. Then 100 + 10⁰ = 100 + 1 = 101.",
       "estimatedSeconds": 85
     },
     {
@@ -1837,7 +1837,7 @@
         "3^{3}"
       ],
       "correctIndex": 2,
-      "explanation": "9⁴ = (3²)⁴ = 3⁸. Then 3⁸ ÷ 3² = 3⁶.",
+      "explanation": "9⁴ = (3²)⁴ = 3⁸. Then 3⁸/3² = 3⁶.",
       "estimatedSeconds": 85
     },
     {

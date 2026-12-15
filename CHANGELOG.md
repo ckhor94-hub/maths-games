@@ -3,6 +3,25 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Algebrawl beta: wording fixes for 10 live Year 8 topics — Claude
+
+- Calvin asked for every flag from the wording check (no browser) on the
+  stage 2 and 3 topics (Y8-01 to Y8-10) to be fixed in beta. 66 questions
+  reworded in the beta copies only; the live files are unchanged until
+  Calvin approves.
+- Main changes: Linear relationships Extension no longer needs unknowns on
+  both sides (meeting points given or tested from options; club question
+  now asks for the cost, answer 104). Quadratics say "right-angled
+  triangle" and ask for an improper fraction where the answer is not whole.
+  Integers temperature question asks how many degrees it fell. Ratios and
+  percentages explanations name each option. Other items are clearer
+  setups and fairer options.
+- The ÷ sign is gone from all 10 topics' explanations (151 strings), now
+  written with / or in words. Answers otherwise unchanged; KaTeX check
+  3960 strings, 0 errors.
+- Typed answers: the game reads "1 1/2" as 11/2, so mixed numbers would
+  need a game code change; the questions ask for improper fractions instead.
+
 ## 2026-12-15 — Algebrawl beta: 6 Year 8 measurement questions reworded — Claude
 
 - Wording fixes from the blind solve, asked for by Calvin: aq8-g-newton-11,

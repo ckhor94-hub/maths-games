@@ -255,6 +255,10 @@ and scrolls. Enemy-select boss names reserve two-line height
   same beta topics folder, strand `Measurement and Geometry`. Units are
   written `5\text{ cm}^{2}`; rounded typed answers accept only the value
   that both the π key and 3.14 give.
+- 15 Dec 2026 beta: reworded copies of the 10 live Year 8 stage 2–3
+  topics sit in the beta topics folder (66 wording fixes, no ÷ in
+  explanations). Live copies unchanged until Calvin approves. The game
+  reads a typed mixed number "1 1/2" as 11/2, so ask for improper fractions.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE

@@ -797,7 +797,7 @@
         "\\text{\\$100 to \\$120}"
       ],
       "correctIndex": 2,
-      "explanation": "The increases are 50%, 20%, 20% and 25%.",
+      "explanation": "$10 to $15 is 50%, $100 to $120 is 20%, $50 to $60 is 20% and $200 to $250 is 25%.",
       "estimatedSeconds": 70
     },
     {
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A jug holds 2 L, and a new jug holds 1.5 L. What is the percentage decrease?",
-      "latex": "\\text{A jug holds 2 L, and a new jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease?}",
+      "prompt": "A jug holds 2 L, and a new jug holds 1.5 L. What is the percentage decrease in capacity?",
+      "latex": "\\text{A jug holds 2 L, and a new jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease in capacity?}",
       "options": [
         "50\\%",
         "25\\%",
@@ -1735,7 +1735,7 @@
         "\\text{50\\% up, then 20\\% down}"
       ],
       "correctIndex": 2,
-      "explanation": "The final amounts are $130, $120, $121 and $108.",
+      "explanation": "30% up gives $130, 10% up twice gives $121, 50% up then 20% down gives $120, and 20% up then 10% down gives $108.",
       "estimatedSeconds": 85
     },
     {

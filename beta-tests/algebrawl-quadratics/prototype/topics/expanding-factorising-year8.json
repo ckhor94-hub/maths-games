@@ -363,7 +363,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "12 ÷ 4 = 3, so 4a + 12 = 4(a + 3).",
+      "explanation": "12/4 = 3, so 4a + 12 = 4(a + 3).",
       "estimatedSeconds": 55
     },
     {
@@ -381,7 +381,7 @@
         "3(y-12)"
       ],
       "correctIndex": 0,
-      "explanation": "The common factor is 3: 3y ÷ 3 = y and 12 ÷ 3 = 4. So 3y − 12 = 3(y − 4).",
+      "explanation": "The common factor is 3: 3y/3 = y and 12/3 = 4. So 3y − 12 = 3(y − 4).",
       "estimatedSeconds": 55
     },
     {
@@ -399,7 +399,7 @@
         "6"
       ],
       "correctIndex": 3,
-      "explanation": "6 divides both 6 and 18, and no larger number divides 6. So the HCF is 6.",
+      "explanation": "6 divides both 6m and 18, and no larger number divides 6. So the HCF is 6.",
       "estimatedSeconds": 55
     },
     {
@@ -433,7 +433,7 @@
         "x(2+8)"
       ],
       "correctIndex": 2,
-      "explanation": "The common factor is 2: 8 ÷ 2 = 4. So 2x + 8 = 2(x + 4).",
+      "explanation": "The common factor is 2: 8/2 = 4. So 2x + 8 = 2(x + 4).",
       "estimatedSeconds": 55
     },
     {
@@ -451,7 +451,7 @@
         "5(2n)"
       ],
       "correctIndex": 1,
-      "explanation": "The common factor is 5: 10n ÷ 5 = 2n and 5 ÷ 5 = 1. So 10n + 5 = 5(2n + 1).",
+      "explanation": "The common factor is 5: 10n/5 = 2n and 5/5 = 1. So 10n + 5 = 5(2n + 1).",
       "estimatedSeconds": 55
     },
     {
@@ -467,7 +467,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "27 ÷ 9 = 3, so 9x − 27 = 9(x − 3).",
+      "explanation": "27/9 = 3, so 9x − 27 = 9(x − 3).",
       "estimatedSeconds": 55
     },
     {
@@ -519,7 +519,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "20 ÷ 4 = 5, so 8y + 20 = 4(2y + 5).",
+      "explanation": "20/4 = 5, so 8y + 20 = 4(2y + 5).",
       "estimatedSeconds": 55
     },
     {
@@ -537,7 +537,7 @@
         "3(4-x)"
       ],
       "correctIndex": 3,
-      "explanation": "The common factor is 3: 12 ÷ 3 = 4 and 3x ÷ 3 = x. So 12 − 3x = 3(4 − x).",
+      "explanation": "The common factor is 3: 12/3 = 4 and 3x/3 = x. So 12 − 3x = 3(4 − x).",
       "estimatedSeconds": 55
     },
     {
@@ -571,7 +571,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "35 ÷ 5 = 7, so 5a − 35 = 5(a − 7).",
+      "explanation": "35/5 = 7, so 5a − 35 = 5(a − 7).",
       "estimatedSeconds": 55
     },
     {
@@ -623,7 +623,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "30 ÷ 10 = 3, so 10b + 30 = 10(b + 3).",
+      "explanation": "30/10 = 3, so 10b + 30 = 10(b + 3).",
       "estimatedSeconds": 55
     },
     {
@@ -772,8 +772,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A garden bed is 3 m wide and (x + 5) m long. Expand its area. The answer is 3x + □. Type the missing number.",
-      "latex": "\\text{A garden bed is 3 m wide and } (x+5)\\text{ m}\\\\ \\text{long. Expand its area. The answer is } 3x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "A garden bed is 3 m wide and (x + 5) m long, so its area is 3(x + 5). Expanded, this is 3x + □. Type the missing number.",
+      "latex": "\\text{A garden bed is 3 m wide and } (x+5)\\text{ m long, so}\\\\ \\text{its area is } 3(x+5)\\text{. Expanded, this is } 3x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1351,7 +1351,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "24m ÷ 12 = 2m, so the missing number is 2.",
+      "explanation": "24m/12 = 2m, so the missing number is 2.",
       "estimatedSeconds": 70
     },
     {
@@ -1421,7 +1421,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "The HCF is 9: 27 ÷ 9 = 3, so 18n + 27 = 9(2n + 3).",
+      "explanation": "The HCF is 9: 27/9 = 3, so 18n + 27 = 9(2n + 3).",
       "estimatedSeconds": 70
     },
     {
@@ -1525,7 +1525,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "The HCF of 32 and 48 is 16: 48y ÷ 16 = 3y, so the answer is 16(2x − 3y).",
+      "explanation": "The HCF of 32 and 48 is 16: 48y/16 = 3y, so the answer is 16(2x − 3y).",
       "estimatedSeconds": 70
     },
     {
@@ -1534,8 +1534,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is NOT a correct factorisation of 12x + 24?",
-      "latex": "\\text{Which is NOT a correct factorisation of } 12x+24\\text{?}",
+      "prompt": "Which is NOT equal to 12x + 24?",
+      "latex": "\\text{Which is NOT equal to } 12x+24\\text{?}",
       "options": [
         "4(3x+6)",
         "12(x+2)",
@@ -1543,7 +1543,7 @@
         "12(x+12)"
       ],
       "correctIndex": 3,
-      "explanation": "12(x + 12) = 12x + 144. The others all expand to 12x + 24, but only 12(x + 2) is fully factorised.",
+      "explanation": "12(x + 12) = 12x + 144. The others all expand to 12x + 24.",
       "estimatedSeconds": 70
     },
     {
@@ -1577,7 +1577,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "45 ÷ 3 = 15 and 60 ÷ 4 = 15, so the factor is 15.",
+      "explanation": "45/3 = 15 and 60/4 = 15, so the factor is 15.",
       "estimatedSeconds": 70
     },
     {
@@ -1681,7 +1681,7 @@
         "3\\text{ and }5"
       ],
       "correctIndex": 0,
-      "explanation": "12a ÷ 3a = 4, so the factor is 4. Then 20 ÷ 4 = 5. So 4(3a − 5) = 12a − 20.",
+      "explanation": "12a/3a = 4, so the factor is 4. Then 20/4 = 5. So 4(3a − 5) = 12a − 20.",
       "estimatedSeconds": 85
     },
     {
@@ -1889,7 +1889,7 @@
         "\\text{The 9 should stay}"
       ],
       "correctIndex": 1,
-      "explanation": "Each term must be divided by 3: 12 ÷ 3 = 4, so 9x − 12 = 3(3x − 4).",
+      "explanation": "Each term must be divided by 3: 12/3 = 4, so 9x − 12 = 3(3x − 4).",
       "estimatedSeconds": 85
     }
   ]

@@ -69,7 +69,7 @@
         "27"
       ],
       "correctIndex": 0,
-      "explanation": "24 ÷ 3 = 8, so divide 9 by 3 too: x = 3.",
+      "explanation": "24/3 = 8, so divide 9 by 3 too: x = 3.",
       "estimatedSeconds": 45
     },
     {
@@ -243,7 +243,7 @@
         "4"
       ],
       "correctIndex": 3,
-      "explanation": "21 ÷ 3 = 7, so 12 ÷ 3 = 4.",
+      "explanation": "21/3 = 7, so 12/3 = 4.",
       "estimatedSeconds": 45
     },
     {
@@ -347,7 +347,7 @@
         "\\text{60 km/h}"
       ],
       "correctIndex": 0,
-      "explanation": "Speed = distance ÷ time = 240 ÷ 3 = 80 km/h.",
+      "explanation": "Speed = distance divided by time = 240/3 = 80 km/h.",
       "estimatedSeconds": 55
     },
     {
@@ -363,7 +363,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "45 ÷ 5 = 9 L per minute.",
+      "explanation": "45/5 = 9 L per minute.",
       "estimatedSeconds": 55
     },
     {
@@ -399,7 +399,7 @@
         "480"
       ],
       "correctIndex": 2,
-      "explanation": "120 ÷ 4 = 30 pages per minute. 30 × 10 = 300.",
+      "explanation": "120/4 = 30 pages per minute. 30 × 10 = 300.",
       "estimatedSeconds": 55
     },
     {
@@ -415,7 +415,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "84 ÷ 6 = 14 dollars per hour.",
+      "explanation": "84/6 = 14 dollars per hour.",
       "estimatedSeconds": 55
     },
     {
@@ -485,7 +485,7 @@
         "\\text{2 hours}"
       ],
       "correctIndex": 0,
-      "explanation": "Time = distance ÷ speed = 45 ÷ 18 = 2.5 hours.",
+      "explanation": "Time = distance divided by speed = 45/18 = 2.5 hours.",
       "estimatedSeconds": 55
     },
     {
@@ -503,7 +503,7 @@
         "\\text{33 hours}"
       ],
       "correctIndex": 2,
-      "explanation": "36 ÷ 3 = 12 hours.",
+      "explanation": "36/3 = 12 hours.",
       "estimatedSeconds": 55
     },
     {
@@ -537,7 +537,7 @@
         "\\text{0.2 m/s}"
       ],
       "correctIndex": 2,
-      "explanation": "400 ÷ 80 = 5 m/s.",
+      "explanation": "400/80 = 5 m/s.",
       "estimatedSeconds": 55
     },
     {
@@ -546,8 +546,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A phone plan charges 25 cents per minute. What does a 12 minute call cost?",
-      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
+      "prompt": "A phone plan charges 25 cents per minute. What does a 12-minute call cost?",
+      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12-minute call cost?}",
       "options": [
         "\\text{\\$30.00}",
         "\\text{\\$3.00}",
@@ -571,7 +571,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "150 ÷ 6 = 25.",
+      "explanation": "150/6 = 25.",
       "estimatedSeconds": 55
     },
     {
@@ -641,7 +641,7 @@
         "\\text{20 m/s}"
       ],
       "correctIndex": 3,
-      "explanation": "72 km = 72 000 m and 1 hour = 3600 s. 72 000 ÷ 3600 = 20 m/s.",
+      "explanation": "72 km = 72 000 m and 1 hour = 3600 s. 72 000/3600 = 20 m/s.",
       "estimatedSeconds": 55
     },
     {
@@ -659,7 +659,7 @@
         "\\text{200 g for \\$3}"
       ],
       "correctIndex": 0,
-      "explanation": "Cost per 100 g: $1.50, $1.40, $1.30 and $1.40. 1 kg for $13 is cheapest.",
+      "explanation": "Cost per 100 g: 200 g is $1.50, 500 g is $1.40, 1 kg is $1.30 and 250 g is $1.40. 1 kg for $13 is cheapest.",
       "estimatedSeconds": 70
     },
     {
@@ -676,7 +676,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3.60 ÷ 2 = 1.80 dollars.",
+      "explanation": "3.60/2 = 1.80 dollars.",
       "estimatedSeconds": 70
     },
     {
@@ -694,7 +694,7 @@
         "\\text{You can’t tell}"
       ],
       "correctIndex": 1,
-      "explanation": "5 kg: 12.50 ÷ 5 = $2.50 per kg. 2 kg: 5.40 ÷ 2 = $2.70 per kg.",
+      "explanation": "5 kg: 12.50/5 = $2.50 per kg. 2 kg: 5.40/2 = $2.70 per kg.",
       "estimatedSeconds": 70
     },
     {
@@ -712,7 +712,7 @@
         "\\text{50 km/h}"
       ],
       "correctIndex": 3,
-      "explanation": "Speed = 200 ÷ 4 = 50 km/h.",
+      "explanation": "Speed = 200/4 = 50 km/h.",
       "estimatedSeconds": 70
     },
     {
@@ -729,7 +729,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "9 ÷ 6 = 1.50 dollars.",
+      "explanation": "9/6 = 1.50 dollars.",
       "estimatedSeconds": 70
     },
     {
@@ -782,7 +782,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "6 ÷ 4 = 1.50 and 8.40 ÷ 6 = 1.40. The lower price is 1.40 dollars.",
+      "explanation": "6/4 = 1.50 and 8.40/6 = 1.40. The lower price is 1.40 dollars.",
       "estimatedSeconds": 70
     },
     {
@@ -800,7 +800,7 @@
         "\\text{15 km}"
       ],
       "correctIndex": 2,
-      "explanation": "Speed = 10 ÷ 2 = 5 km/h. In 1.5 hours: 5 × 1.5 = 7.5 km.",
+      "explanation": "Speed = 10/2 = 5 km/h. In 1.5 hours: 5 × 1.5 = 7.5 km.",
       "estimatedSeconds": 70
     },
     {
@@ -818,7 +818,7 @@
         "\\text{They are the same}"
       ],
       "correctIndex": 0,
-      "explanation": "Brand A costs 4.50 ÷ 0.75 = $6.00 per litre. Brand B costs $5.80 per litre.",
+      "explanation": "Brand A costs 4.50/0.75 = $6.00 per litre. Brand B costs $5.80 per litre.",
       "estimatedSeconds": 70
     },
     {
@@ -834,7 +834,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "270 ÷ 3 = 90 km/h.",
+      "explanation": "270/3 = 90 km/h.",
       "estimatedSeconds": 70
     },
     {
@@ -870,7 +870,7 @@
         "\\text{\\$24.00}"
       ],
       "correctIndex": 2,
-      "explanation": "One pen costs 2.40 ÷ 3 = $0.80. Ten pens cost $8.00.",
+      "explanation": "One pen costs 2.40/3 = $0.80. Ten pens cost $8.00.",
       "estimatedSeconds": 70
     },
     {
@@ -886,7 +886,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "40 minutes is two thirds of an hour. 12 ÷ (2/3) = 18 km/h.",
+      "explanation": "40 minutes is two thirds of an hour. 12/(2/3) = 18 km/h.",
       "estimatedSeconds": 70
     },
     {
@@ -904,7 +904,7 @@
         "\\text{2.5 hours}"
       ],
       "correctIndex": 3,
-      "explanation": "1 hour + 0.5 hours + 1 hour = 2.5 hours. The flat part of the graph lasts 30 minutes.",
+      "explanation": "1 hour + 0.5 hours + 1 hour = 2.5 hours.",
       "estimatedSeconds": 70
     },
     {
@@ -922,7 +922,7 @@
         "\\text{\\$1.30}"
       ],
       "correctIndex": 3,
-      "explanation": "400 g is 4 lots of 100 g. 5.20 ÷ 4 = $1.30.",
+      "explanation": "400 g is 4 lots of 100 g. 5.20/4 = $1.30.",
       "estimatedSeconds": 70
     },
     {
@@ -938,7 +938,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Speed = 150 ÷ 2 = 75 km/h. 75 × 4 = 300 km.",
+      "explanation": "Speed = 150/2 = 75 km/h. 75 × 4 = 300 km.",
       "estimatedSeconds": 70
     },
     {
@@ -956,7 +956,7 @@
         "\\text{1 kg for \\$4.80}"
       ],
       "correctIndex": 1,
-      "explanation": "Cost per kg: $4.00, $4.50, $4.20 and $4.80. 3 kg for $12 is cheapest.",
+      "explanation": "Cost per kg: 3 kg is $4.00, 2 kg is $4.50, 5 kg is $4.20 and 1 kg is $4.80. 3 kg for $12 is cheapest.",
       "estimatedSeconds": 70
     },
     {
@@ -974,7 +974,7 @@
         "2.5"
       ],
       "correctIndex": 2,
-      "explanation": "y = 2.5x, since 10 ÷ 4 = 2.5. When x = 6, y = 15.",
+      "explanation": "y = 2.5x, since 10/4 = 2.5. When x = 6, y = 15.",
       "estimatedSeconds": 60
     },
     {
@@ -1008,7 +1008,7 @@
         "20"
       ],
       "correctIndex": 0,
-      "explanation": "One part is 40 ÷ 5 = 8. a = 16 and b = 24, so a + b = 40.",
+      "explanation": "One part is 40/5 = 8. a = 16 and b = 24, so a + b = 40.",
       "estimatedSeconds": 60
     },
     {
@@ -1060,7 +1060,7 @@
         "x:\\ 2,\\ 4,\\ 6;\\ \\ y:\\ 5,\\ 10,\\ 15"
       ],
       "correctIndex": 3,
-      "explanation": "In the first table y ÷ x is always 2.5, so y = 2.5x.",
+      "explanation": "In the table x: 2, 4, 6 and y: 5, 10, 15, y/x is always 2.5, so y = 2.5x.",
       "estimatedSeconds": 60
     },
     {
@@ -1112,7 +1112,7 @@
         "28"
       ],
       "correctIndex": 0,
-      "explanation": "Red = 3k and blue = 7k. 3k + 12 = 7k gives k = 3, so there are 21 blue counters.",
+      "explanation": "Blue is 7 parts and red is 3 parts. Adding 12 red fills the gap of 7 − 3 = 4 parts, so 1 part = 3 and blue = 7 × 3 = 21.",
       "estimatedSeconds": 60
     },
     {
@@ -1182,7 +1182,7 @@
         "\\text{4 hours}"
       ],
       "correctIndex": 3,
-      "explanation": "The job takes 8 × 6 = 48 pump-hours. 48 ÷ 12 = 4 hours.",
+      "explanation": "The job takes 8 × 6 = 48 pump-hours. 48/12 = 4 hours.",
       "estimatedSeconds": 60
     },
     {
@@ -1303,7 +1303,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "150 ÷ 60 = 2.5 hours and 100 ÷ 50 = 2 hours. Total 4.5 hours.",
+      "explanation": "150/60 = 2.5 hours and 100/50 = 2 hours. Total 4.5 hours.",
       "estimatedSeconds": 70
     },
     {
@@ -1321,7 +1321,7 @@
         "\\text{30 km/h}"
       ],
       "correctIndex": 0,
-      "explanation": "Total distance 300 km in 5 hours. 300 ÷ 5 = 60 km/h.",
+      "explanation": "Total distance 300 km in 5 hours. 300/5 = 60 km/h.",
       "estimatedSeconds": 70
     },
     {
@@ -1355,7 +1355,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "45 ÷ 18 = 2.5 minutes = 150 seconds.",
+      "explanation": "45/18 = 2.5 minutes = 150 seconds.",
       "estimatedSeconds": 70
     },
     {
@@ -1373,7 +1373,7 @@
         "\\text{600 minutes}"
       ],
       "correctIndex": 0,
-      "explanation": "1500 ÷ 2.5 = 600 seconds = 10 minutes.",
+      "explanation": "1500/2.5 = 600 seconds = 10 minutes.",
       "estimatedSeconds": 70
     },
     {
@@ -1407,7 +1407,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "90 000 m ÷ 3600 s = 25 m/s.",
+      "explanation": "90 000 m/3600 s = 25 m/s.",
       "estimatedSeconds": 70
     },
     {
@@ -1443,7 +1443,7 @@
         "\\text{800 km}"
       ],
       "correctIndex": 3,
-      "explanation": "60 ÷ 7.5 = 8 lots of 100 km = 800 km.",
+      "explanation": "60/7.5 = 8 lots of 100 km = 800 km.",
       "estimatedSeconds": 70
     },
     {
@@ -1459,7 +1459,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "100 ÷ 4 = 25 m/s. 25 × 3.6 = 90 km/h.",
+      "explanation": "100/4 = 25 m/s. 25 × 3.6 = 90 km/h.",
       "estimatedSeconds": 70
     },
     {
@@ -1477,7 +1477,7 @@
         "\\text{3.6 hours}"
       ],
       "correctIndex": 2,
-      "explanation": "12 ÷ 1.5 = 8 m² per hour. 40 ÷ 8 = 5 hours.",
+      "explanation": "12/1.5 = 8 m² per hour. 40/8 = 5 hours.",
       "estimatedSeconds": 70
     },
     {
@@ -1511,7 +1511,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "52 ÷ 0.65 = 80.",
+      "explanation": "52/0.65 = 80.",
       "estimatedSeconds": 70
     },
     {
@@ -1563,7 +1563,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "The hoses give 30 L and 10 L per minute. Together 40 L per minute: 240 ÷ 40 = 6 minutes.",
+      "explanation": "The hoses give 30 L and 10 L per minute. Together 40 L per minute: 240/40 = 6 minutes.",
       "estimatedSeconds": 70
     },
     {
@@ -1581,7 +1581,7 @@
         "27"
       ],
       "correctIndex": 0,
-      "explanation": "450 per hour = 7.5 per minute. 60 ÷ 7.5 = 8 minutes.",
+      "explanation": "450 per hour = 7.5 per minute. 60/7.5 = 8 minutes.",
       "estimatedSeconds": 70
     },
     {
@@ -1633,7 +1633,7 @@
         "\\text{600 mL for \\$1.32}"
       ],
       "correctIndex": 2,
-      "explanation": "Cost per litre: $1.90, $2.00, $2.20 and $2.10.",
+      "explanation": "Cost per litre: 2 L is $1.90, 1.25 L is $2.00, 600 mL is $2.20 and 3 L is $2.10. 2 L for $3.80 is best.",
       "estimatedSeconds": 85
     },
     {
@@ -1660,15 +1660,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Drinks cost $4.80 each, and you get 1 free when you buy 3. Type the cost per drink in dollars when you get 4.",
-      "latex": "\\text{Drinks cost \\$4.80 each, and}\\\\ \\text{you get 1 free when you buy 3.}\\\\ \\text{Type the cost per drink in dollars when you get 4.}",
+      "prompt": "Drinks cost $4.80 each. When you buy 3, you get 1 free. Type the average cost per drink, in dollars, for those 4 drinks.",
+      "latex": "\\text{Drinks cost \\$4.80 each.}\\\\ \\text{When you buy 3, you get 1 free.}\\\\ \\text{Type the average cost per drink, in dollars, for}\\\\ \\text{those 4 drinks.}",
       "acceptedAnswers": [
         "3.60",
         "3.6"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3 × 4.80 = 14.40 for 4 drinks. 14.40 ÷ 4 = 3.60 dollars.",
+      "explanation": "3 × 4.80 = 14.40 for 4 drinks. 14.40/4 = 3.60 dollars.",
       "estimatedSeconds": 85
     },
     {
@@ -1686,7 +1686,7 @@
         "\\text{B, by 50 km/h}"
       ],
       "correctIndex": 1,
-      "explanation": "A: 100 ÷ 4 = 25 km/h. B: 150 ÷ 5 = 30 km/h.",
+      "explanation": "A: 100/4 = 25 km/h. B: 150/5 = 30 km/h.",
       "estimatedSeconds": 85
     },
     {
@@ -1720,7 +1720,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "80t = 120(t − 1) gives 40t = 120, so t = 3 hours.",
+      "explanation": "At 10 am A is 80 km ahead. B gains 120 − 80 = 40 km each hour, so it takes 2 more hours: 3 hours after 9 am.",
       "estimatedSeconds": 85
     },
     {
@@ -1790,7 +1790,7 @@
         "\\text{They are the same}"
       ],
       "correctIndex": 0,
-      "explanation": "6.40 ÷ 5 = $1.28 and 9.15 ÷ 7.5 = $1.22 per 100 g.",
+      "explanation": "6.40/5 = $1.28 and 9.15/7.5 = $1.22 per 100 g.",
       "estimatedSeconds": 85
     },
     {
@@ -1860,7 +1860,7 @@
         "\\text{B, by \\$7.40 per kg}"
       ],
       "correctIndex": 1,
-      "explanation": "A: 3.60 ÷ 0.3 = $12 per kg. B: $11 per kg.",
+      "explanation": "A: 3.60/0.3 = $12 per kg. B: $11 per kg.",
       "estimatedSeconds": 85
     },
     {
@@ -1876,7 +1876,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "1800 m ÷ 1800 s = 1 m/s.",
+      "explanation": "1800 m/1800 s = 1 m/s.",
       "estimatedSeconds": 85
     },
     {
@@ -1894,7 +1894,7 @@
         "\\text{You can’t tell}"
       ],
       "correctIndex": 2,
-      "explanation": "Kim: 12 km/h. Lou: 8 ÷ 0.6 = 13.3 km/h.",
+      "explanation": "Kim: 12 km/h. Lou: 8/0.6 ≈ 13.3 km/h.",
       "estimatedSeconds": 85
     }
   ]

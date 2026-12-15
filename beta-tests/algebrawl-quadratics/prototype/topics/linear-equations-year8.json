@@ -69,7 +69,7 @@
         "x=5"
       ],
       "correctIndex": 0,
-      "explanation": "Divide both sides by −4: x = 20 ÷ (−4) = −5.",
+      "explanation": "Divide both sides by −4: x = 20/(−4) = −5.",
       "estimatedSeconds": 45
     },
     {
@@ -182,8 +182,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "What is the first step to solve −3x + 8 = −1?",
-      "latex": "\\text{What is the first step to solve } {-}3x+8=-1\\text{?}",
+      "prompt": "What is the best first step to solve −3x + 8 = −1?",
+      "latex": "\\text{What is the best first step to solve } {-}3x+8=-1\\text{?}",
       "options": [
         "\\text{Multiply both sides by }{-}3",
         "\\text{Divide both sides by 3}",
@@ -476,8 +476,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "To solve (x + 5)/3 = 4, what should you do first?",
-      "latex": "\\text{To solve } \\dfrac{x+5}{3}=4\\text{, what should you do first?}",
+      "prompt": "To solve (x + 5)/3 = 4, what is the best first step?",
+      "latex": "\\text{To solve } \\dfrac{x+5}{3}=4\\text{, what is the best first step?}",
       "options": [
         "\\text{Subtract 5}",
         "\\text{Multiply both sides by 3}",
@@ -589,7 +589,7 @@
         "\\text{Nothing, }x=0\\text{ is right}"
       ],
       "correctIndex": 1,
-      "explanation": "Multiply by 3: x + 2 = 18, so x = 16. Ben did 6 ÷ 3 = 2, so x + 2 = 2 and x = 0.",
+      "explanation": "Multiply by 3: x + 2 = 18, so x = 16. Ben did 6/3 = 2, so x + 2 = 2 and x = 0.",
       "estimatedSeconds": 55
     },
     {
@@ -708,7 +708,7 @@
         "\\text{No, because }5(-2)+13=-3",
         "\\text{Yes, because }5(-2)+13=3",
         "\\text{No, because }5(-2)+13=23",
-        "\\text{Yes, because }{-}10=13"
+        "\\text{No, a solution can’t be negative}"
       ],
       "correctIndex": 1,
       "explanation": "Substitute: 5 × (−2) + 13 = −10 + 13 = 3. Both sides are equal, so x = −2 is a solution.",
@@ -788,8 +788,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A phone costs 35 dollars a month plus a 90 dollar start fee. After m months the total paid is 405 dollars. Find m.",
-      "latex": "\\text{A phone costs 35 dollars a month}\\\\ \\text{plus a 90 dollar start fee.}\\\\ \\text{After } m\\text{ months the total paid is 405 dollars.}\\\\ \\text{Find }m\\text{.}",
+      "prompt": "A phone plan costs 35 dollars a month plus a 90 dollar start fee. After m months the total paid is 405 dollars. Find m.",
+      "latex": "\\text{A phone plan costs 35 dollars a}\\\\ \\text{month plus a 90 dollar start fee.}\\\\ \\text{After } m\\text{ months the total paid is 405 dollars.}\\\\ \\text{Find }m\\text{.}",
       "options": [
         "m=14",
         "m=12",
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A taxi charges 5 dollars plus 2 dollars per kilometre. A ride costs 31 dollars. Which equation is correct?",
-      "latex": "\\text{A taxi charges 5 dollars plus 2 dollars}\\\\ \\text{per kilometre. A ride costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
+      "prompt": "A taxi charges 5 dollars plus 2 dollars per kilometre. A ride of k kilometres costs 31 dollars. Which equation is correct?",
+      "latex": "\\text{A taxi charges 5 dollars}\\\\ \\text{plus 2 dollars per kilometre.}\\\\ \\text{A ride of } k\\text{ kilometres costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
       "options": [
         "5+2k=31",
         "2+5k=31",
@@ -858,8 +858,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve the equation from the taxi ride: 5 + 2k = 31.",
-      "latex": "\\text{Solve the equation from the taxi ride: } 5+2k=31\\text{.}",
+      "prompt": "A taxi ride of k km costs 31 dollars, so 5 + 2k = 31. Solve for k.",
+      "latex": "\\text{A taxi ride of } k\\text{ km costs 31 dollars, so}\\\\ 5+2k=31\\text{. Solve for } k\\text{.}",
       "options": [
         "k=26",
         "k=13",
@@ -1157,9 +1157,9 @@
       "prompt": "Which step is wrong? −5x + 3 = 18, so −5x = 15, so x = 3.",
       "latex": "\\text{Which step is wrong? } {-}5x+3=18\\text{, so}\\\\ {-}5x=15\\text{, so } x=3\\text{.}",
       "options": [
-        "\\text{The first step: }{-}5x=21",
+        "\\text{The first step. It should be }{-}5x=21",
         "\\text{Both steps}",
-        "\\text{The last step: }x=-3",
+        "\\text{The last step. It should be }x=-3",
         "\\text{No step is wrong}"
       ],
       "correctIndex": 2,
@@ -1649,7 +1649,7 @@
         "\\dfrac{x+7+11}{5}=3,\\; x=-3"
       ],
       "correctIndex": 0,
-      "explanation": "Mean = sum ÷ 3, so (x + 18)/3 = 5. Multiply by 3: x + 18 = 15. So x = −3.",
+      "explanation": "Mean = sum divided by 3, so (x + 18)/3 = 5. Multiply by 3: x + 18 = 15. So x = −3.",
       "estimatedSeconds": 85
     },
     {
@@ -1710,8 +1710,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Solve the age equation L + L + 4 = 30. Type Lily’s age.",
-      "latex": "\\text{Solve the age equation } L+L+4=30\\text{. Type Lily’s age.}",
+      "prompt": "Lily is L years old and Jack is 4 years older. Their ages add to 30, so L + L + 4 = 30. Type Lily’s age.",
+      "latex": "\\text{Lily is } L\\text{ years old and Jack is 4 years}\\\\ \\text{older. Their ages add to 30, so } L+L+4=30\\text{.}\\\\ \\text{Type Lily’s age.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1783,7 +1783,7 @@
       "options": [
         "\\text{She should subtract 4}",
         "\\text{No mistake}",
-        "\\text{She multiplied only }x\\text{ by 3, not the 4}",
+        "\\text{She didn’t multiply the 4 by 3}",
         "\\text{She should divide 2 by 3}"
       ],
       "correctIndex": 2,

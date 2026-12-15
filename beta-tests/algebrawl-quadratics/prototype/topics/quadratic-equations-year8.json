@@ -148,14 +148,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "m² = 100. Type the positive solution.",
-      "latex": "m^{2}=100\\text{.}\\\\ \\text{Type the positive solution.}",
+      "prompt": "p² = 100. Type the positive solution.",
+      "latex": "p^{2}=100\\text{.}\\\\ \\text{Type the positive solution.}",
       "acceptedAnswers": [
         "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "10² = 100, so m = 10 (or m = −10).",
+      "explanation": "10² = 100, so p = 10 (or p = −10).",
       "estimatedSeconds": 45
     },
     {
@@ -460,14 +460,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "m² − 50 = 50. Type the positive solution.",
-      "latex": "m^{2}-50=50\\text{.}\\\\ \\text{Type the positive solution.}",
+      "prompt": "p² − 50 = 50. Type the positive solution.",
+      "latex": "p^{2}-50=50\\text{.}\\\\ \\text{Type the positive solution.}",
       "acceptedAnswers": [
         "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Add 50: m² = 100. So m = 10 (or m = −10).",
+      "explanation": "Add 50: p² = 100. So p = 10 (or p = −10).",
       "estimatedSeconds": 55
     },
     {
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is a correct way to write the solution of x² = 36?",
-      "latex": "\\text{Which is a correct way to write the}\\\\ \\text{solution of } x^{2}=36\\text{?}",
+      "prompt": "Which is a correct way to write the solutions of x² = 36?",
+      "latex": "\\text{Which is a correct way to write the}\\\\ \\text{solutions of } x^{2}=36\\text{?}",
       "options": [
         "x=-6",
         "x=\\pm18",
@@ -1261,16 +1261,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve m² = 1/100.",
-      "latex": "\\text{Solve }m^{2}=\\dfrac{1}{100}\\text{.}",
+      "prompt": "Solve p² = 1/100.",
+      "latex": "\\text{Solve }p^{2}=\\dfrac{1}{100}\\text{.}",
       "options": [
-        "m=\\dfrac{1}{10}",
-        "m=\\pm10",
-        "m=\\pm\\dfrac{1}{10}",
-        "m=\\pm\\dfrac{1}{50}"
+        "p=\\dfrac{1}{10}",
+        "p=\\pm10",
+        "p=\\pm\\dfrac{1}{10}",
+        "p=\\pm\\dfrac{1}{50}"
       ],
       "correctIndex": 2,
-      "explanation": "(1/10)² = 1/100, so m = ±1/10.",
+      "explanation": "(1/10)² = 1/100, so p = ±1/10.",
       "estimatedSeconds": 60
     },
     {
@@ -1297,8 +1297,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "x² − 1/4 = 2. Type the positive solution as a fraction.",
-      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution as a fraction.}",
+      "prompt": "x² − 1/4 = 2. Type the positive solution as an improper fraction.",
+      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution as an}\\\\ \\text{improper fraction.}",
       "acceptedAnswers": [
         "3/2",
         "1.5"
@@ -1594,8 +1594,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
-      "latex": "\\text{A right triangle has shorter sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse } c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
+      "prompt": "A right-angled triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
+      "latex": "\\text{A right-angled triangle has shorter sides 6 cm and}\\\\ \\text{8 cm. The hypotenuse } c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
       "options": [
         "100\\text{ cm}",
         "14\\text{ cm}",
@@ -1612,8 +1612,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A right triangle has shorter sides 5 m and 12 m. Solve c² = 5² + 12² for the hypotenuse. Type the number of metres.",
-      "latex": "\\text{A right triangle has shorter sides 5 m and}\\\\ \\text{12 m. Solve } c^{2}=5^{2}+12^{2}\\text{ for the hypotenuse.}\\\\ \\text{Type the number of metres.}",
+      "prompt": "A right-angled triangle has shorter sides 5 m and 12 m. Solve c² = 5² + 12² for the hypotenuse. Type the number of metres.",
+      "latex": "\\text{A right-angled triangle has shorter sides 5 m}\\\\ \\text{and 12 m. Solve } c^{2}=5^{2}+12^{2}\\text{ for the hypotenuse.}\\\\ \\text{Type the number of metres.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1646,8 +1646,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
-      "latex": "\\text{A right triangle has hypotenuse 10 cm and one side}\\\\ \\text{6 cm. The other side } b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
+      "prompt": "A right-angled triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
+      "latex": "\\text{A right-angled triangle has hypotenuse 10 cm and}\\\\ \\text{one side 6 cm. The other side } b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
       "options": [
         "8\\text{ cm}",
         "\\sqrt{136}\\text{ cm}",
@@ -1680,8 +1680,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Two squares have areas x² and 16 cm². Together they cover 41 cm². Find x.",
-      "latex": "\\text{Two squares have areas } x^{2}\\text{ and 16 cm².}\\\\ \\text{Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
+      "prompt": "One square has side x cm and another has area 16 cm². Together they cover 41 cm². Find x.",
+      "latex": "\\text{One square has side } x\\text{ cm and another has area 16}\\\\ \\text{cm². Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
       "options": [
         "25\\text{ cm}",
         "5\\text{ cm}",
@@ -1716,8 +1716,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A right triangle has shorter sides 9 cm and 12 cm. Solve c² = 9² + 12². Type the hypotenuse in cm.",
-      "latex": "\\text{A right triangle has shorter sides 9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
+      "prompt": "A right-angled triangle has shorter sides 9 cm and 12 cm. Solve c² = 9² + 12². Type the hypotenuse in cm.",
+      "latex": "\\text{A right-angled triangle has shorter sides}\\\\ \\text{9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1741,7 +1741,7 @@
         "162\\text{ cm}^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Side = 36 ÷ 4 = 9 cm, so area = 81 cm². Double is 162 cm².",
+      "explanation": "Side = 36/4 = 9 cm, so area = 81 cm². Double is 162 cm².",
       "estimatedSeconds": 85
     },
     {
@@ -1785,8 +1785,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has legs 1 m and 2 m. Use c² = 1² + 2² to find the exact hypotenuse.",
-      "latex": "\\text{A right triangle has legs 1 m and 2 m.}\\\\ \\text{Use } c^{2}=1^{2}+2^{2}\\text{ to find the exact hypotenuse.}",
+      "prompt": "A right-angled triangle has shorter sides 1 m and 2 m. Use c² = 1² + 2² to find the exact hypotenuse.",
+      "latex": "\\text{A right-angled triangle has shorter sides 1 m and}\\\\ \\text{2 m. Use } c^{2}=1^{2}+2^{2}\\text{ to find the exact hypotenuse.}",
       "options": [
         "3\\text{ m}",
         "\\sqrt{5}\\text{ m}",
@@ -1803,8 +1803,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has shorter sides 8 cm and 15 cm. Use c² = 8² + 15² to find the hypotenuse.",
-      "latex": "\\text{A right triangle has shorter sides 8 cm and 15 cm.}\\\\ \\text{Use } c^{2}=8^{2}+15^{2}\\text{ to find the hypotenuse.}",
+      "prompt": "A right-angled triangle has shorter sides 8 cm and 15 cm. Use c² = 8² + 15² to find the hypotenuse.",
+      "latex": "\\text{A right-angled triangle has shorter sides 8 cm and}\\\\ \\text{15 cm. Use } c^{2}=8^{2}+15^{2}\\text{ to find the hypotenuse.}",
       "options": [
         "17\\text{ cm}",
         "289\\text{ cm}",

@@ -664,7 +664,7 @@
         "3x"
       ],
       "correctIndex": 3,
-      "explanation": "12 ÷ 4 = 3, so 12x ÷ 4 = 3x.",
+      "explanation": "12/4 = 3, so 12x/4 = 3x.",
       "estimatedSeconds": 70
     },
     {
@@ -680,7 +680,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "20 ÷ 5 = 4, so the answer is 4a.",
+      "explanation": "20/5 = 4, so the answer is 4a.",
       "estimatedSeconds": 70
     },
     {
@@ -698,7 +698,7 @@
         "3m"
       ],
       "correctIndex": 3,
-      "explanation": "18 ÷ 6 = 3, so 18m ÷ 6 = 3m.",
+      "explanation": "18/6 = 3, so 18m/6 = 3m.",
       "estimatedSeconds": 70
     },
     {
@@ -716,7 +716,7 @@
         "5x^{2}"
       ],
       "correctIndex": 1,
-      "explanation": "15 ÷ 3 = 5 and x ÷ x = 1. So 15x ÷ 3x = 5.",
+      "explanation": "15/3 = 5 and x/x = 1. So 15x/3x = 5.",
       "estimatedSeconds": 70
     },
     {
@@ -732,7 +732,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "14 ÷ 7 = 2 and y ÷ y = 1, so the answer is 2.",
+      "explanation": "14/7 = 2 and y/y = 1, so the answer is 2.",
       "estimatedSeconds": 70
     },
     {
@@ -750,7 +750,7 @@
         "3b"
       ],
       "correctIndex": 3,
-      "explanation": "12 ÷ 4 = 3, and the a cancels. The answer is 3b.",
+      "explanation": "12/4 = 3, and the a cancels. The answer is 3b.",
       "estimatedSeconds": 70
     },
     {
@@ -768,7 +768,7 @@
         "18p"
       ],
       "correctIndex": 2,
-      "explanation": "3p ÷ 6 = 3p/6, which simplifies to p/2.",
+      "explanation": "3p/6 = 3p/6, which simplifies to p/2.",
       "estimatedSeconds": 70
     },
     {
@@ -784,7 +784,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "24 ÷ 8 = 3, so the answer is 3k.",
+      "explanation": "24/8 = 3, so the answer is 3k.",
       "estimatedSeconds": 70
     },
     {
@@ -802,7 +802,7 @@
         "2xy"
       ],
       "correctIndex": 0,
-      "explanation": "10 ÷ 5 = 2, and the x cancels. The answer is 2y.",
+      "explanation": "10/5 = 2, and the x cancels. The answer is 2y.",
       "estimatedSeconds": 70
     },
     {
@@ -820,7 +820,7 @@
         "10a"
       ],
       "correctIndex": 1,
-      "explanation": "Divide first: 2a ÷ 2 = a. Then 8a + a = 9a.",
+      "explanation": "Divide first: 2a/2 = a. Then 8a + a = 9a.",
       "estimatedSeconds": 70
     },
     {
@@ -836,7 +836,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "30 ÷ 6 = 5, so the answer is 5n.",
+      "explanation": "30/6 = 5, so the answer is 5n.",
       "estimatedSeconds": 70
     },
     {
@@ -854,7 +854,7 @@
         "12x"
       ],
       "correctIndex": 2,
-      "explanation": "4x × 3 = 12x. Then 12x ÷ 6 = 2x.",
+      "explanation": "4x × 3 = 12x. Then 12x/6 = 2x.",
       "estimatedSeconds": 70
     },
     {
@@ -872,7 +872,7 @@
         "8ab"
       ],
       "correctIndex": 0,
-      "explanation": "Top: 6a × 2b = 12ab. Then 12ab ÷ 4 = 3ab.",
+      "explanation": "Top: 6a × 2b = 12ab. Then 12ab/4 = 3ab.",
       "estimatedSeconds": 70
     },
     {
@@ -906,7 +906,7 @@
         "48x"
       ],
       "correctIndex": 0,
-      "explanation": "Share means divide: 12x ÷ 4 = 3x.",
+      "explanation": "Share means divide: 12x/4 = 3x.",
       "estimatedSeconds": 70
     },
     {
@@ -924,7 +924,7 @@
         "4"
       ],
       "correctIndex": 2,
-      "explanation": "9m ÷ 3 = 3m. Then 3m + m = 4m.",
+      "explanation": "9m/3 = 3m. Then 3m + m = 4m.",
       "estimatedSeconds": 70
     },
     {
@@ -941,7 +941,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2x × 5 = 10x. Then 10x ÷ 10 = x.",
+      "explanation": "2x × 5 = 10x. Then 10x/10 = x.",
       "estimatedSeconds": 70
     },
     {
@@ -1345,7 +1345,7 @@
         "3m"
       ],
       "correctIndex": 0,
-      "explanation": "−18 ÷ 6 = −3, so the answer is −3m.",
+      "explanation": "−18/6 = −3, so the answer is −3m.",
       "estimatedSeconds": 70
     },
     {
@@ -1361,7 +1361,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A negative divided by a negative is positive: −20 ÷ (−4) = 5. The answer is 5k.",
+      "explanation": "A negative divided by a negative is positive: −20/(−4) = 5. The answer is 5k.",
       "estimatedSeconds": 70
     },
     {
@@ -1379,7 +1379,7 @@
         "5x"
       ],
       "correctIndex": 2,
-      "explanation": "15 ÷ (−3) = −5 and x ÷ x = 1. The answer is −5.",
+      "explanation": "15/(−3) = −5 and x/x = 1. The answer is −5.",
       "estimatedSeconds": 70
     },
     {
@@ -1413,7 +1413,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "−24 ÷ 8 = −3, and the x cancels. The answer is −3y.",
+      "explanation": "−24/8 = −3, and the x cancels. The answer is −3y.",
       "estimatedSeconds": 70
     },
     {
@@ -1431,7 +1431,7 @@
         "2"
       ],
       "correctIndex": 2,
-      "explanation": "3 ÷ 6 = ½ and p ÷ p = 1. The answer is ½.",
+      "explanation": "3/6 = ½ and p/p = 1. The answer is ½.",
       "estimatedSeconds": 70
     },
     {
@@ -1449,7 +1449,7 @@
         "4ab"
       ],
       "correctIndex": 1,
-      "explanation": "−12 ÷ (−3) = 4, and the b cancels. The answer is 4a.",
+      "explanation": "−12/(−3) = 4, and the b cancels. The answer is 4a.",
       "estimatedSeconds": 70
     },
     {
@@ -1484,7 +1484,7 @@
         "3xy"
       ],
       "correctIndex": 0,
-      "explanation": "Top: 4x × (−6y) = −24xy. Then −24xy ÷ 8 = −3xy.",
+      "explanation": "Top: 4x × (−6y) = −24xy. Then −24xy/8 = −3xy.",
       "estimatedSeconds": 70
     },
     {
@@ -1502,7 +1502,7 @@
         "2ab"
       ],
       "correctIndex": 1,
-      "explanation": "−7a × 4b = −28ab. Then −28ab ÷ 14 = −2ab.",
+      "explanation": "−7a × 4b = −28ab. Then −28ab/14 = −2ab.",
       "estimatedSeconds": 70
     },
     {
@@ -1659,7 +1659,7 @@
         "2x"
       ],
       "correctIndex": 1,
-      "explanation": "Multiply and divide first: 2x × 3 = 6x and 4x ÷ 2 = 2x. Then 6x − 2x = 4x.",
+      "explanation": "Multiply and divide first: 2x × 3 = 6x and 4x/2 = 2x. Then 6x − 2x = 4x.",
       "estimatedSeconds": 85
     },
     {
@@ -1675,7 +1675,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "12a ÷ 3 = 4a and 10a ÷ 5 = 2a. Then 4a − 2a = 2a.",
+      "explanation": "12a/3 = 4a and 10a/5 = 2a. Then 4a − 2a = 2a.",
       "estimatedSeconds": 85
     },
     {
@@ -1693,7 +1693,7 @@
         "\\text{Only when }a\\text{ and }b\\text{ are positive}"
       ],
       "correctIndex": 1,
-      "explanation": "Try a = 10 and b = 10. The left side is 20 ÷ 20 = 1, but the right side is 2 + 2 = 4. So it is false.",
+      "explanation": "Try a = 10 and b = 10. The left side is 20/20 = 1, but the right side is 2 + 2 = 4. So it is false.",
       "estimatedSeconds": 85
     },
     {
@@ -1746,7 +1746,7 @@
         "7b"
       ],
       "correctIndex": 3,
-      "explanation": "8ab ÷ 2a = 4b. Then 4b + 3b = 7b.",
+      "explanation": "8ab/2a = 4b. Then 4b + 3b = 7b.",
       "estimatedSeconds": 85
     },
     {
@@ -1755,16 +1755,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A square has side length 3m. Which shows its perimeter and its area?",
-      "latex": "\\text{A square has side length } 3m\\text{.}\\\\ \\text{Which shows its perimeter and its area?}",
+      "prompt": "A square has side length 3k. Which shows its perimeter and its area?",
+      "latex": "\\text{A square has side length } 3k\\text{.}\\\\ \\text{Which shows its perimeter and its area?}",
       "options": [
-        "9m\\text{ and }12m^{2}",
-        "6m\\text{ and }9m^{2}",
-        "12m\\text{ and }9m^{2}",
-        "12m\\text{ and }6m^{2}"
+        "9k\\text{ and }12k^{2}",
+        "6k\\text{ and }9k^{2}",
+        "12k\\text{ and }9k^{2}",
+        "12k\\text{ and }6k^{2}"
       ],
       "correctIndex": 2,
-      "explanation": "Perimeter = 4 × 3m = 12m. Area = 3m × 3m = 9m².",
+      "explanation": "Perimeter = 4 × 3k = 12k. Area = 3k × 3k = 9k².",
       "estimatedSeconds": 85
     },
     {
@@ -1799,7 +1799,7 @@
         "\\dfrac{3}{-m}"
       ],
       "correctIndex": 0,
-      "explanation": "5m ÷ (−15) = −m/3, which is the same as m ÷ (−3).",
+      "explanation": "5m/(−15) = −m/3, which is the same as m/(−3).",
       "estimatedSeconds": 85
     },
     {
@@ -1817,7 +1817,7 @@
         "3ab"
       ],
       "correctIndex": 0,
-      "explanation": "2a × 6b = 12ab. Then 12ab ÷ 4a = 3b.",
+      "explanation": "2a × 6b = 12ab. Then 12ab/4a = 3b.",
       "estimatedSeconds": 85
     },
     {
@@ -1885,7 +1885,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Top: −6x × (−2y) = 12xy. Then 12xy ÷ 3xy = 4.",
+      "explanation": "Top: −6x × (−2y) = 12xy. Then 12xy/3xy = 4.",
       "estimatedSeconds": 85
     },
     {
@@ -1894,16 +1894,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A rectangle is 4a long and 2b wide. Which expression is its area minus its perimeter?",
-      "latex": "\\text{A rectangle is } 4a\\text{ long and } 2b\\text{ wide.}\\\\ \\text{Which expression is its area minus its perimeter?}",
+      "prompt": "A rectangle is 4a long and 2b wide. Which shows its area and its perimeter?",
+      "latex": "\\text{A rectangle is } 4a\\text{ long and } 2b\\text{ wide.}\\\\ \\text{Which shows its area and its perimeter?}",
       "options": [
-        "2ab",
-        "8ab+8a+4b",
-        "8ab-8a-4b",
-        "8ab-4a-2b"
+        "6ab\\text{ and }8a+4b",
+        "8ab\\text{ and }6ab",
+        "8ab\\text{ and }8a+4b",
+        "8ab\\text{ and }4a+2b"
       ],
       "correctIndex": 2,
-      "explanation": "Area = 8ab. Perimeter = 4a + 2b + 4a + 2b = 8a + 4b. So area − perimeter = 8ab − 8a − 4b.",
+      "explanation": "Area = 4a × 2b = 8ab. Perimeter = 4a + 2b + 4a + 2b = 8a + 4b.",
       "estimatedSeconds": 85
     }
   ]
