@@ -14,6 +14,7 @@ th{color:#F2D2BD}
 .tick{color:#4ade80;font-weight:800;text-align:center}
 .cross{color:#777777;text-align:center}
 td.boss,th.boss{text-align:center}
+th.name,td.name{min-width:14ch;white-space:nowrap}
 .rank{color:#F2D2BD;font-weight:800}
 .coin{width:clamp(34px,4vw,52px);height:auto;image-rendering:pixelated;vertical-align:middle}
 .empty{font-size:clamp(1.1rem,3vw,1.6rem);overflow-wrap:anywhere;color:#cccccc}
@@ -58,13 +59,13 @@ function render(data){
   rows.sort(function(a,b){return b._count-a._count||a._reachedAt-b._reachedAt||String(a.name).localeCompare(String(b.name));});
   document.getElementById('sub').textContent='Session: '+session+' · '+rows.length+' student'+(rows.length===1?'':'s')+' · updates live';
   if(!rows.length){document.getElementById('app').innerHTML='<p class="empty">No students yet. Share the student link for session '+esc(session)+' and they will appear here.</p>';return;}
-  var h='<table><thead><tr><th>#</th><th>Name</th>'+BOSSES.map(function(b){return '<th class="boss">'+b.label+'</th>';}).join('')
-    +'<th>Got there</th><th>Fighting now</th><th>Last active</th></tr></thead><tbody>';
+  var h='<table><thead><tr><th>#</th><th class="name">Name</th>'+BOSSES.map(function(b){return '<th class="boss">'+b.label+'</th>';}).join('')
+    +'<th>Fighting now</th><th>Last active</th></tr></thead><tbody>';
   rows.forEach(function(r,i){
     var d=r._defeated||{};
-    h+='<tr><td class="rank">'+(i<3?'<img class="coin" alt="Rank '+(i+1)+'" src="'+COINS[i]+'">':(i+1))+'</td><td>'+esc(r.name)+(r._count===3?' 👑':'')+'</td>'
+    h+='<tr><td class="rank">'+(i<3&&r._count===3?'<img class="coin" alt="Rank '+(i+1)+'" src="'+COINS[i]+'">':(i+1))+'</td><td class="name">'+esc(r.name)+(r._count===3?' 👑':'')+'</td>'
       +BOSSES.map(function(b){return d[b.id]?'<td class="boss tick">✓</td>':'<td class="boss cross">—</td>';}).join('')
-      +'<td>'+(isFinite(r._reachedAt)?ago(r._reachedAt):'—')+'</td><td>'+esc(NAMES[r.currentBoss]||'—')+'</td><td>'+ago(r.updatedAt)+'</td></tr>';
+      +'<td>'+esc(NAMES[r.currentBoss]||'—')+'</td><td>'+ago(r.updatedAt)+'</td></tr>';
   });
   document.getElementById('app').innerHTML=h+'</tbody></table>';
 }
