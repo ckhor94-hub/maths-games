@@ -3,6 +3,12 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Handover: Year 8 stage 4 beta test — Claude
+
+- `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE4-BETA-TEST.md` for Muse
+  to browser-test the four measurement topics in beta. Answer keys already
+  blind-solved (all 432 correct). Test only; nothing live.
+
 ## 2026-12-15 — Algebrawl beta: Year 8 stage 4 (measurement) — Claude
 
 - Four new beta topics, 108 questions each (54 general, 54 extension,
