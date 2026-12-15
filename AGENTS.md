@@ -12,6 +12,11 @@ as any change. Also update `CHANGELOG.md` in the same push (newest first: date, 
 Rules live in one place only. Other files point to that place instead of
 repeating the rule.
 
+Question line breaks: run `algebrawl-quadratics/testing/rewrap-questions.py`
+on the topics folder whenever Algebrawl topics or questions are added or
+edited, so sentences start on a new line when they would wrap and no lone
+word is left on the last line.
+
 Beta tests: before trying a beta test, first copy the current `main` version
 of the files being tested into `beta-tests/` (update `beta-tests/` from `main`
 first, never test on a stale copy), then make the experimental changes there.

@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is equivalent to 4:6?",
-      "latex": "\\text{Which ratio is equivalent to }4:6\\text{?}",
+      "latex": "\\text{Which ratio is equivalent to } 4:6\\text{?}",
       "options": [
         "10:15",
         "6:4",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Paint is mixed blue to white in the ratio 2:5. Ana uses 6 L of blue. How much white does she need?",
-      "latex": "\\text{Paint is mixed blue to white}\\\\ \\text{in the ratio }2:5\\text{.}\\\\ \\text{Ana uses 6 L of blue.}\\\\ \\text{How much white does she need?}",
+      "latex": "\\text{Paint is mixed blue to white in the}\\\\ \\text{ratio } 2:5\\text{. Ana uses 6 L of blue.}\\\\ \\text{How much white does she need?}",
       "options": [
         "\\text{2.4 L}",
         "\\text{9 L}",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "x:12 = 5:3. Type the value of x.",
-      "latex": "x:12=5:3\\text{. Type the value of }x\\text{.}",
+      "latex": "x:12=5:3\\text{. Type the value of } x\\text{.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which value of k makes 6:k = 9:15 true?",
-      "latex": "\\text{Which value of }k\\text{ makes}\\\\ 6:k=9:15\\text{ true?}",
+      "latex": "\\text{Which value of } k\\text{ makes}\\\\ 6:k=9:15\\text{ true?}",
       "options": [
         "22.5",
         "10",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which ratio is not equivalent to 2:5?",
-      "latex": "\\text{Which ratio is not}\\\\ \\text{equivalent to }2:5\\text{?}",
+      "latex": "\\text{Which ratio is not equivalent to } 2:5\\text{?}",
       "options": [
         "6:15",
         "8:20",
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two numbers are in the ratio 4:9. The larger number is 54. What is the smaller number?",
-      "latex": "\\text{Two numbers are in the ratio }4:9\\text{.}\\\\ \\text{The larger number is 54.}\\\\ \\text{What is the smaller number?}",
+      "latex": "\\text{Two numbers are in the ratio}\\\\ 4:9\\text{. The larger number is 54.}\\\\ \\text{What is the smaller number?}",
       "options": [
         "24",
         "12",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A flag has width to length in the ratio 2:3. The length is 120 cm. Type the width in cm.",
-      "latex": "\\text{A flag has width to length}\\\\ \\text{in the ratio }2:3\\text{.}\\\\ \\text{The length is 120 cm.}\\\\ \\text{Type the width in cm.}",
+      "latex": "\\text{A flag has width to length in the ratio } 2:3\\text{.}\\\\ \\text{The length is 120 cm. Type the width in cm.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "a:b = 3:4 and b = 20. What is a?",
-      "latex": "a:b=3:4\\text{ and }b=20\\text{. What is }a\\text{?}",
+      "latex": "a:b=3:4\\text{ and } b=20\\text{. What is } a\\text{?}",
       "options": [
         "19",
         "15",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which pair of numbers is in the ratio 5:3?",
-      "latex": "\\text{Which pair of numbers}\\\\ \\text{is in the ratio }5:3\\text{?}",
+      "latex": "\\text{Which pair of numbers is in the ratio } 5:3\\text{?}",
       "options": [
         "15\\text{ and }25",
         "8\\text{ and }5",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "x:6 = 7:2. Type the value of x.",
-      "latex": "x:6=7:2\\text{. Type the value of }x\\text{.}",
+      "latex": "x:6=7:2\\text{. Type the value of } x\\text{.}",
       "acceptedAnswers": [
         "21"
       ],
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tap fills 45 L in 5 minutes. Type the rate in litres per minute.",
-      "latex": "\\text{A tap fills 45 L in 5 minutes.}\\\\ \\text{Type the rate in litres}\\\\ \\text{per minute.}",
+      "latex": "\\text{A tap fills 45 L in 5 minutes.}\\\\ \\text{Type the rate in litres per minute.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A printer prints 120 pages in 4 minutes. How many pages does it print in 10 minutes?",
-      "latex": "\\text{A printer prints}\\\\ \\text{120 pages in 4 minutes.}\\\\ \\text{How many pages does}\\\\ \\text{it print in 10 minutes?}",
+      "latex": "\\text{A printer prints 120 pages in 4 minutes.}\\\\ \\text{How many pages does it print in 10 minutes?}",
       "options": [
         "30",
         "1200",
@@ -425,7 +425,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A heart beats 72 times a minute. How many beats is that in 5 minutes?",
-      "latex": "\\text{A heart beats 72 times a minute.}\\\\ \\text{How many beats is that}\\\\ \\text{in 5 minutes?}",
+      "latex": "\\text{A heart beats 72 times a minute.}\\\\ \\text{How many beats is that in 5 minutes?}",
       "options": [
         "432",
         "14.4",
@@ -477,7 +477,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cyclist rides at 18 km/h. How long does it take to ride 45 km?",
-      "latex": "\\text{A cyclist rides at 18 km/h.}\\\\ \\text{How long does it take}\\\\ \\text{to ride 45 km?}",
+      "latex": "\\text{A cyclist rides at 18 km/h.}\\\\ \\text{How long does it take to ride 45 km?}",
       "options": [
         "\\text{2.5 hours}",
         "\\text{3 hours}",
@@ -495,7 +495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Water leaks at 3 L per hour. How long does it take to lose 36 L?",
-      "latex": "\\text{Water leaks at 3 L per hour.}\\\\ \\text{How long does it take}\\\\ \\text{to lose 36 L?}",
+      "latex": "\\text{Water leaks at 3 L per hour.}\\\\ \\text{How long does it take to lose 36 L?}",
       "options": [
         "\\text{39 hours}",
         "\\text{108 hours}",
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A plane flies at 800 km/h. Type how far it flies in 2.5 hours, in km.",
-      "latex": "\\text{A plane flies at 800 km/h.}\\\\ \\text{Type how far it flies}\\\\ \\text{in 2.5 hours, in km.}",
+      "latex": "\\text{A plane flies at 800 km/h.}\\\\ \\text{Type how far it flies in 2.5 hours, in km.}",
       "acceptedAnswers": [
         "2000"
       ],
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A runner covers 400 m in 80 seconds. What is the speed?",
-      "latex": "\\text{A runner covers 400 m}\\\\ \\text{in 80 seconds.}\\\\ \\text{What is the speed?}",
+      "latex": "\\text{A runner covers 400 m in 80 seconds.}\\\\ \\text{What is the speed?}",
       "options": [
         "\\text{320 m/s}",
         "\\text{480 m/s}",
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A phone plan charges 25 cents per minute. What does a 12 minute call cost?",
-      "latex": "\\text{A phone plan charges}\\\\ \\text{25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
+      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
       "options": [
         "\\text{\\$30.00}",
         "\\text{\\$3.00}",
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A factory makes 150 bottles in 6 minutes. Type how many bottles it makes per minute.",
-      "latex": "\\text{A factory makes}\\\\ \\text{150 bottles in 6 minutes.}\\\\ \\text{Type how many bottles}\\\\ \\text{it makes per minute.}",
+      "latex": "\\text{A factory makes 150 bottles in 6 minutes.}\\\\ \\text{Type how many bottles it makes per minute.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car uses 6 L of fuel per 100 km. How much fuel does it use for 350 km?",
-      "latex": "\\text{A car uses 6 L of fuel per 100 km.}\\\\ \\text{How much fuel does}\\\\ \\text{it use for 350 km?}",
+      "latex": "\\text{A car uses 6 L of fuel per 100 km.}\\\\ \\text{How much fuel does it use for 350 km?}",
       "options": [
         "\\text{6 L}",
         "\\text{21 L}",
@@ -599,7 +599,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which rate is the same as 30 km in 20 minutes?",
-      "latex": "\\text{Which rate is the same}\\\\ \\text{as 30 km in 20 minutes?}",
+      "latex": "\\text{Which rate is the same as 30 km in 20 minutes?}",
       "options": [
         "\\text{600 km/h}",
         "\\text{60 km/h}",
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A typist types 55 words per minute. Type how many words they type in 8 minutes.",
-      "latex": "\\text{A typist types 55 words}\\\\ \\text{per minute.}\\\\ \\text{Type how many words they}\\\\ \\text{type in 8 minutes.}",
+      "latex": "\\text{A typist types 55 words per minute.}\\\\ \\text{Type how many words they type in 8 minutes.}",
       "acceptedAnswers": [
         "440"
       ],
@@ -633,7 +633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Convert 72 km/h to metres per second.",
-      "latex": "\\text{Convert 72 km/h}\\\\ \\text{to metres per second.}",
+      "latex": "\\text{Convert 72 km/h to metres per second.}",
       "options": [
         "\\text{72 000 m/s}",
         "\\text{259.2 m/s}",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 2 L bottle of milk costs $3.60. Type the cost per litre in dollars.",
-      "latex": "\\text{A 2 L bottle of milk costs \\$3.60.}\\\\ \\text{Type the cost per litre}\\\\ \\text{in dollars.}",
+      "latex": "\\text{A 2 L bottle of milk costs \\$3.60.}\\\\ \\text{Type the cost per litre in dollars.}",
       "acceptedAnswers": [
         "1.80",
         "1.8"
@@ -686,7 +686,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Rice costs $12.50 for 5 kg or $5.40 for 2 kg. Which is cheaper per kg?",
-      "latex": "\\text{Rice costs \\$12.50 for 5 kg}\\\\ \\text{or \\$5.40 for 2 kg.}\\\\ \\text{Which is cheaper per kg?}",
+      "latex": "\\text{Rice costs \\$12.50 for 5 kg or \\$5.40 for 2 kg.}\\\\ \\text{Which is cheaper per kg?}",
       "options": [
         "\\text{The 2 kg bag}",
         "\\text{The 5 kg bag}",
@@ -704,7 +704,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph goes from (0,0) to (4,200), in hours and km. What is the speed?",
-      "latex": "\\text{A distance–time graph goes from}\\\\ (0,0)\\text{ to }(4,200)\\text{, in hours and km.}\\\\ \\text{What is the speed?}",
+      "latex": "\\text{A distance–time graph goes from } (0,0)\\text{ to } (4,200)\\text{,}\\\\ \\text{in hours and km. What is the speed?}",
       "options": [
         "\\text{800 km/h}",
         "\\text{4 km/h}",
@@ -722,7 +722,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pack of 6 muffins costs $9. Type the cost of one muffin in dollars.",
-      "latex": "\\text{A pack of 6 muffins costs \\$9.}\\\\ \\text{Type the cost of one}\\\\ \\text{muffin in dollars.}",
+      "latex": "\\text{A pack of 6 muffins costs \\$9.}\\\\ \\text{Type the cost of one muffin in dollars.}",
       "acceptedAnswers": [
         "1.50",
         "1.5"
@@ -739,7 +739,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a distance–time graph, what does a flat section show?",
-      "latex": "\\text{On a distance–time graph, what}\\\\ \\text{does a flat section show?}",
+      "latex": "\\text{On a distance–time graph, what does a}\\\\ \\text{flat section show?}",
       "options": [
         "\\text{Coming back}",
         "\\text{Speeding up}",
@@ -757,7 +757,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On a distance–time graph, which line shows the fastest speed?",
-      "latex": "\\text{On a distance–time graph, which}\\\\ \\text{line shows the fastest speed?}",
+      "latex": "\\text{On a distance–time graph, which line shows the}\\\\ \\text{fastest speed?}",
       "options": [
         "\\text{The steepest line}",
         "\\text{The flattest line}",
@@ -775,7 +775,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Tins cost $6 for 4 or $8.40 for 6. Type the lower price for one tin in dollars.",
-      "latex": "\\text{Tins cost \\$6 for 4 or \\$8.40 for 6.}\\\\ \\text{Type the lower price for}\\\\ \\text{one tin in dollars.}",
+      "latex": "\\text{Tins cost \\$6 for 4 or \\$8.40 for 6.}\\\\ \\text{Type the lower price for one tin in dollars.}",
       "acceptedAnswers": [
         "1.40",
         "1.4"
@@ -792,7 +792,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A walker’s distance–time graph goes from (0,0) to (2,10), in hours and km. How far does the walker go in 1.5 hours?",
-      "latex": "\\text{A walker’s distance–time graph}\\\\ \\text{goes from }(0,0)\\text{ to }(2,10)\\text{, in}\\\\ \\text{hours and km.}\\\\ \\text{How far does the walker}\\\\ \\text{go in 1.5 hours?}",
+      "latex": "\\text{A walker’s distance–time graph goes}\\\\ \\text{from } (0,0)\\text{ to } (2,10)\\text{, in hours and km.}\\\\ \\text{How far does the walker go in 1.5 hours?}",
       "options": [
         "\\text{5 km}",
         "\\text{3 km}",
@@ -828,7 +828,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car’s distance–time graph passes through (0,0) and (3,270), in hours and km. Type its speed in km/h.",
-      "latex": "\\text{A car’s distance–time graph}\\\\ \\text{passes through }(0,0)\\text{ and}\\\\ (3,270)\\text{, in hours and km.}\\\\ \\text{Type its speed in km/h.}",
+      "latex": "\\text{A car’s distance–time graph passes through}\\\\ (0,0)\\text{ and } (3,270)\\text{, in hours and km.}\\\\ \\text{Type its speed in km/h.}",
       "acceptedAnswers": [
         "90"
       ],
@@ -844,7 +844,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which distance–time graph shows a constant speed?",
-      "latex": "\\text{Which distance–time graph}\\\\ \\text{shows a constant speed?}",
+      "latex": "\\text{Which distance–time graph shows a constant speed?}",
       "options": [
         "\\text{A curve getting flatter}",
         "\\text{A straight sloping line}",
@@ -862,7 +862,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pens cost $2.40 for 3. How much do 10 pens cost?",
-      "latex": "\\text{Pens cost \\$2.40 for 3.}\\\\ \\text{How much do 10 pens cost?}",
+      "latex": "\\text{Pens cost \\$2.40 for 3. How much do 10 pens cost?}",
       "options": [
         "\\text{\\$0.80}",
         "\\text{\\$7.20}",
@@ -880,7 +880,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cyclist rides 12 km in 40 minutes. Type the speed in km/h.",
-      "latex": "\\text{A cyclist rides 12 km}\\\\ \\text{in 40 minutes.}\\\\ \\text{Type the speed in km/h.}",
+      "latex": "\\text{A cyclist rides 12 km in 40 minutes.}\\\\ \\text{Type the speed in km/h.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -896,7 +896,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ali walks 3 km in one hour, rests for 30 minutes, then walks 3 km in the next hour. How long does the whole walk take?",
-      "latex": "\\text{Ali walks 3 km in one hour, rests}\\\\ \\text{for 30 minutes, then walks 3 km}\\\\ \\text{in the next hour.}\\\\ \\text{How long does the whole walk take?}",
+      "latex": "\\text{Ali walks 3 km in one hour, rests for}\\\\ \\text{30 minutes, then walks 3 km in the next hour.}\\\\ \\text{How long does the whole walk take?}",
       "options": [
         "\\text{2 hours}",
         "\\text{3 hours}",
@@ -932,7 +932,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A train’s distance–time graph passes through (0,0) and (2,150), in hours and km. Type how far it travels in 4 hours at this speed, in km.",
-      "latex": "\\text{A train’s distance–time graph}\\\\ \\text{passes through }(0,0)\\text{ and}\\\\ (2,150)\\text{, in hours and km.}\\\\ \\text{Type how far it travels}\\\\ \\text{in 4 hours at this speed, in km.}",
+      "latex": "\\text{A train’s distance–time graph passes}\\\\ \\text{through } (0,0)\\text{ and } (2,150)\\text{, in hours and km.}\\\\ \\text{Type how far it travels in 4 hours at}\\\\ \\text{this speed, in km.}",
       "acceptedAnswers": [
         "300"
       ],
@@ -948,7 +948,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which washing powder is the best buy?",
-      "latex": "\\text{Which washing powder}\\\\ \\text{is the best buy?}",
+      "latex": "\\text{Which washing powder is the best buy?}",
       "options": [
         "\\text{5 kg for \\$21}",
         "\\text{3 kg for \\$12}",
@@ -966,7 +966,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "y is directly proportional to x. When x = 4, y = 10. Find y when x = 6.",
-      "latex": "y\\text{ is directly proportional to }x\\text{.}\\\\ \\text{When }x=4\\text{, }y=10\\text{. Find }y\\text{ when }x=6\\text{.}",
+      "latex": "y\\text{ is directly proportional to } x\\text{.}\\\\ \\text{When } x=4\\text{, } y=10\\text{. Find } y\\text{ when } x=6\\text{.}",
       "options": [
         "12",
         "24",
@@ -984,7 +984,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "(x + 1):4 = 3:2. Type the value of x.",
-      "latex": "(x+1):4=3:2\\text{. Type the value of }x\\text{.}",
+      "latex": "(x+1):4=3:2\\text{. Type the value of } x\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1000,7 +1000,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "a:b:c = 2:3:5 and c = 40. What is a + b?",
-      "latex": "a:b:c=2:3:5\\text{ and }c=40\\text{. What is }a+b\\text{?}",
+      "latex": "a:b:c=2:3:5\\text{ and } c=40\\text{. What is } a+b\\text{?}",
       "options": [
         "40",
         "16",
@@ -1036,7 +1036,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y is directly proportional to x, and y = 21 when x = 3. Type y when x = 8.",
-      "latex": "y\\text{ is directly proportional}\\\\ \\text{to }x\\text{, and }y=21\\text{ when }x=3\\text{.}\\\\ \\text{Type }y\\text{ when }x=8\\text{.}",
+      "latex": "y\\text{ is directly proportional to } x\\text{, and } y=21\\text{ when}\\\\ x=3\\text{. Type } y\\text{ when } x=8\\text{.}",
       "acceptedAnswers": [
         "56"
       ],
@@ -1052,7 +1052,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which table shows y directly proportional to x?",
-      "latex": "\\text{Which table shows }y\\text{ directly}\\\\ \\text{proportional to }x\\text{?}",
+      "latex": "\\text{Which table shows } y\\text{ directly proportional to } x\\text{?}",
       "options": [
         "x:\\ 2,\\ 3,\\ 4;\\ \\ y:\\ 4,\\ 9,\\ 16",
         "x:\\ 1,\\ 2,\\ 3;\\ \\ y:\\ 3,\\ 5,\\ 7",
@@ -1070,7 +1070,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "a:b = 5:3. What is a/b?",
-      "latex": "a:b=5:3\\text{. What is }\\dfrac{a}{b}\\text{?}",
+      "latex": "a:b=5:3\\text{. What is } \\dfrac{a}{b}\\text{?}",
       "options": [
         "\\dfrac{3}{8}",
         "\\dfrac{5}{8}",
@@ -1088,7 +1088,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "a:b = 7:2 and a − b = 35. Type the value of a.",
-      "latex": "a:b=7:2\\text{ and }a-b=35\\text{.}\\\\ \\text{Type the value of }a\\text{.}",
+      "latex": "a:b=7:2\\text{ and }a-b=35\\text{.}\\\\ \\text{Type the value of } a\\text{.}",
       "acceptedAnswers": [
         "49"
       ],
@@ -1104,7 +1104,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Red to blue counters are in the ratio 3:7. Then 12 red counters are added, and the ratio becomes 1:1. How many blue counters are there?",
-      "latex": "\\text{Red to blue counters are}\\\\ \\text{in the ratio }3:7\\text{.}\\\\ \\text{Then 12 red counters are added,}\\\\ \\text{and the ratio becomes }1:1\\text{.}\\\\ \\text{How many blue counters are there?}",
+      "latex": "\\text{Red to blue counters are in the ratio } 3:7\\text{.}\\\\ \\text{Then 12 red counters are added, and the ratio}\\\\ \\text{becomes } 1:1\\text{. How many blue counters are there?}",
       "options": [
         "21",
         "9",
@@ -1122,7 +1122,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "x:5 = 20:x and x is positive. Find x.",
-      "latex": "x:5=20:x\\text{ and }x\\text{ is positive.}\\\\ \\text{Find }x\\text{.}",
+      "latex": "x:5=20:x\\text{ and } x\\text{ is positive.}\\\\ \\text{Find }x\\text{.}",
       "options": [
         "4",
         "10",
@@ -1140,7 +1140,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The angles of a triangle are in the ratio 2:3:4. Type the largest angle in degrees.",
-      "latex": "\\text{The angles of a triangle are}\\\\ \\text{in the ratio }2:3:4\\text{.}\\\\ \\text{Type the largest angle in degrees.}",
+      "latex": "\\text{The angles of a triangle are in the ratio } 2:3:4\\text{.}\\\\ \\text{Type the largest angle in degrees.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -1156,7 +1156,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation shows y directly proportional to x?",
-      "latex": "\\text{Which equation shows }y\\\\ \\text{directly proportional to }x\\text{?}",
+      "latex": "\\text{Which equation shows } y\\text{ directly}\\\\ \\text{proportional to } x\\text{?}",
       "options": [
         "y=x+4",
         "y=\\dfrac{4}{x}",
@@ -1174,7 +1174,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "8 identical pumps empty a tank in 6 hours. How long would 12 pumps take?",
-      "latex": "\\text{8 identical pumps empty}\\\\ \\text{a tank in 6 hours.}\\\\ \\text{How long would 12 pumps take?}",
+      "latex": "\\text{8 identical pumps empty a tank in 6 hours.}\\\\ \\text{How long would 12 pumps take?}",
       "options": [
         "\\text{2 hours}",
         "\\text{9 hours}",
@@ -1192,7 +1192,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y is directly proportional to x, and y = 2 when x = 5. Type y when x = 12.5.",
-      "latex": "y\\text{ is directly proportional}\\\\ \\text{to }x\\text{, and }y=2\\text{ when }x=5\\text{.}\\\\ \\text{Type }y\\text{ when }x=12.5\\text{.}",
+      "latex": "y\\text{ is directly proportional to } x\\text{, and } y=2\\text{ when}\\\\ x=5\\text{. Type } y\\text{ when } x=12.5\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1208,7 +1208,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "a:b = 2:3 and b:c = 4:5. What is a:c?",
-      "latex": "a:b=2:3\\text{ and }b:c=4:5\\text{. What is }a:c\\text{?}",
+      "latex": "a:b=2:3\\text{ and } b:c=4:5\\text{. What is } a:c\\text{?}",
       "options": [
         "6:20",
         "8:15",
@@ -1226,7 +1226,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two numbers are in the ratio 4:7 and their sum is 77. What is their difference?",
-      "latex": "\\text{Two numbers are in the ratio }4:7\\\\ \\text{and their sum is 77.}\\\\ \\text{What is their difference?}",
+      "latex": "\\text{Two numbers are in the ratio } 4:7\\text{ and their sum is}\\\\ \\text{77. What is their difference?}",
       "options": [
         "21",
         "3",
@@ -1296,7 +1296,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car travels 150 km at 60 km/h, then 100 km at 50 km/h. Type the total time in hours.",
-      "latex": "\\text{A car travels 150 km at 60 km/h,}\\\\ \\text{then 100 km at 50 km/h.}\\\\ \\text{Type the total time in hours.}",
+      "latex": "\\text{A car travels 150 km at 60 km/h, then 100 km at 50}\\\\ \\text{km/h. Type the total time in hours.}",
       "acceptedAnswers": [
         "4.5",
         "9/2"
@@ -1313,7 +1313,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo drives 120 km in 2 hours, then 180 km in 3 hours. What is the average speed for the whole trip?",
-      "latex": "\\text{Jo drives 120 km in 2 hours,}\\\\ \\text{then 180 km in 3 hours.}\\\\ \\text{What is the average speed}\\\\ \\text{for the whole trip?}",
+      "latex": "\\text{Jo drives 120 km in 2 hours,}\\\\ \\text{then 180 km in 3 hours.}\\\\ \\text{What is the average speed for the whole trip?}",
       "options": [
         "\\text{60 km/h}",
         "\\text{120 km/h}",
@@ -1349,7 +1349,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A printer prints 18 pages per minute. Type how many seconds it takes to print 45 pages.",
-      "latex": "\\text{A printer prints}\\\\ \\text{18 pages per minute.}\\\\ \\text{Type how many seconds it takes}\\\\ \\text{to print 45 pages.}",
+      "latex": "\\text{A printer prints 18 pages per minute.}\\\\ \\text{Type how many seconds it takes to print 45 pages.}",
       "acceptedAnswers": [
         "150"
       ],
@@ -1365,7 +1365,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Water flows at 2.5 L per second. How long does it take to fill a 1500 L tank?",
-      "latex": "\\text{Water flows at 2.5 L per second.}\\\\ \\text{How long does it take}\\\\ \\text{to fill a 1500 L tank?}",
+      "latex": "\\text{Water flows at 2.5 L per second.}\\\\ \\text{How long does it take to fill a 1500 L tank?}",
       "options": [
         "\\text{10 minutes}",
         "\\text{60 minutes}",
@@ -1417,7 +1417,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A train travels at 120 km/h for 45 minutes. How far does it go?",
-      "latex": "\\text{A train travels at 120 km/h}\\\\ \\text{for 45 minutes.}\\\\ \\text{How far does it go?}",
+      "latex": "\\text{A train travels at 120 km/h for 45 minutes.}\\\\ \\text{How far does it go?}",
       "options": [
         "\\text{54 km}",
         "\\text{160 km}",
@@ -1435,7 +1435,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car uses 7.5 L per 100 km. Its tank holds 60 L. How far can it go on a full tank?",
-      "latex": "\\text{A car uses 7.5 L per 100 km.}\\\\ \\text{Its tank holds 60 L.}\\\\ \\text{How far can it go on a full tank?}",
+      "latex": "\\text{A car uses 7.5 L per 100 km. Its tank holds 60 L.}\\\\ \\text{How far can it go on a full tank?}",
       "options": [
         "\\text{1250 km}",
         "\\text{8 km}",
@@ -1469,7 +1469,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A painter paints 12 m² in 1.5 hours. How long will 40 m² take at the same rate?",
-      "latex": "\\text{A painter paints 12 m²}\\\\ \\text{in 1.5 hours.}\\\\ \\text{How long will 40 m² take}\\\\ \\text{at the same rate?}",
+      "latex": "\\text{A painter paints 12 m² in 1.5 hours.}\\\\ \\text{How long will 40 m² take at the same rate?}",
       "options": [
         "\\text{4 hours}",
         "\\text{7.5 hours}",
@@ -1487,7 +1487,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "One Australian dollar buys 0.65 US dollars. How many US dollars do 200 Australian dollars buy?",
-      "latex": "\\text{One Australian dollar buys}\\\\ \\text{0.65 US dollars.}\\\\ \\text{How many US dollars}\\\\ \\text{do 200 Australian dollars buy?}",
+      "latex": "\\text{One Australian dollar buys 0.65 US dollars.}\\\\ \\text{How many US dollars do 200 Australian dollars buy?}",
       "options": [
         "200.65",
         "307.69",
@@ -1505,7 +1505,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "One Australian dollar buys 0.65 US dollars. Type how many Australian dollars buy 52 US dollars.",
-      "latex": "\\text{One Australian dollar buys}\\\\ \\text{0.65 US dollars.}\\\\ \\text{Type how many Australian}\\\\ \\text{dollars buy 52 US dollars.}",
+      "latex": "\\text{One Australian dollar buys 0.65 US dollars.}\\\\ \\text{Type how many Australian dollars buy}\\\\ \\text{52 US dollars.}",
       "acceptedAnswers": [
         "80"
       ],
@@ -1539,7 +1539,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two cars leave together in the same direction at 80 km/h and 100 km/h. How far apart are they after 2.5 hours?",
-      "latex": "\\text{Two cars leave together}\\\\ \\text{in the same direction}\\\\ \\text{at 80 km/h and 100 km/h.}\\\\ \\text{How far apart are they}\\\\ \\text{after 2.5 hours?}",
+      "latex": "\\text{Two cars leave together in the same}\\\\ \\text{direction at 80 km/h and 100 km/h.}\\\\ \\text{How far apart are they after 2.5 hours?}",
       "options": [
         "\\text{250 km}",
         "\\text{50 km}",
@@ -1557,7 +1557,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Hose A fills a 240 L pool in 8 minutes. Hose B takes 24 minutes. Type how many minutes both hoses take together.",
-      "latex": "\\text{Hose A fills a 240 L pool}\\\\ \\text{in 8 minutes.}\\\\ \\text{Hose B takes 24 minutes.}\\\\ \\text{Type how many minutes both}\\\\ \\text{hoses take together.}",
+      "latex": "\\text{Hose A fills a 240 L pool in}\\\\ \\text{8 minutes. Hose B takes 24 minutes.}\\\\ \\text{Type how many minutes both hoses take together.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1573,7 +1573,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A machine fills 450 bottles per hour. How many minutes does it take to fill 60 bottles?",
-      "latex": "\\text{A machine fills}\\\\ \\text{450 bottles per hour.}\\\\ \\text{How many minutes does it take}\\\\ \\text{to fill 60 bottles?}",
+      "latex": "\\text{A machine fills 450 bottles per hour.}\\\\ \\text{How many minutes does it take to fill 60 bottles?}",
       "options": [
         "8",
         "7.5",
@@ -1591,7 +1591,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car’s distance from home goes from (0,0) to (2,120), stays flat until 3 hours, then reaches 0 km at 5 hours. What is its speed on the way home?",
-      "latex": "\\text{A car’s distance from home goes}\\\\ \\text{from }(0,0)\\text{ to }(2,120)\\text{, stays flat}\\\\ \\text{until 3 hours, then reaches 0 km}\\\\ \\text{at 5 hours.}\\\\ \\text{What is its speed on the way home?}",
+      "latex": "\\text{A car’s distance from home goes from}\\\\ (0,0)\\text{ to } (2,120)\\text{, stays flat until}\\\\ \\text{3 hours, then reaches 0 km at 5 hours.}\\\\ \\text{What is its speed on the way home?}",
       "options": [
         "\\text{120 km/h}",
         "\\text{24 km/h}",
@@ -1609,7 +1609,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car’s distance from home goes from (0,0) to (2,120), stays flat, then returns home. Type the total distance travelled in km.",
-      "latex": "\\text{A car’s distance from home goes}\\\\ \\text{from }(0,0)\\text{ to }(2,120)\\text{, stays flat,}\\\\ \\text{then returns home.}\\\\ \\text{Type the total distance}\\\\ \\text{travelled in km.}",
+      "latex": "\\text{A car’s distance from home goes from } (0,0)\\\\ \\text{to } (2,120)\\text{, stays flat, then returns home.}\\\\ \\text{Type the total distance travelled in km.}",
       "acceptedAnswers": [
         "240"
       ],
@@ -1643,7 +1643,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 3 kg bag costs $7.20 and a 5 kg bag costs $11.50. How much per kg does the better buy save?",
-      "latex": "\\text{A 3 kg bag costs \\$7.20 and}\\\\ \\text{a 5 kg bag costs \\$11.50.}\\\\ \\text{How much per kg does the}\\\\ \\text{better buy save?}",
+      "latex": "\\text{A 3 kg bag costs \\$7.20 and a 5 kg bag costs}\\\\ \\text{\\$11.50. How much per kg does the better buy save?}",
       "options": [
         "\\text{\\$4.30}",
         "\\text{\\$1.00}",
@@ -1661,7 +1661,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Drinks cost $4.80 each, and you get 1 free when you buy 3. Type the cost per drink in dollars when you get 4.",
-      "latex": "\\text{Drinks cost \\$4.80 each, and you}\\\\ \\text{get 1 free when you buy 3.}\\\\ \\text{Type the cost per drink}\\\\ \\text{in dollars when you get 4.}",
+      "latex": "\\text{Drinks cost \\$4.80 each, and}\\\\ \\text{you get 1 free when you buy 3.}\\\\ \\text{Type the cost per drink in dollars when you get 4.}",
       "acceptedAnswers": [
         "3.60",
         "3.6"
@@ -1678,7 +1678,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "On one distance–time graph, line A goes from (0,0) to (4,100) and line B from (0,0) to (5,150). Time is in hours and distance in km. Which is faster, and by how much?",
-      "latex": "\\text{On one distance–time graph, line}\\\\ \\text{A goes from }(0,0)\\text{ to }(4,100)\\text{ and}\\\\ \\text{line B from }(0,0)\\text{ to }(5,150)\\text{.}\\\\ \\text{Time is in hours and}\\\\ \\text{distance in km.}\\\\ \\text{Which is faster, and by how much?}",
+      "latex": "\\text{On one distance–time graph, line A goes from}\\\\ (0,0)\\text{ to } (4,100)\\text{ and line B from } (0,0)\\text{ to}\\\\ (5,150)\\text{. Time is in hours and distance in km.}\\\\ \\text{Which is faster, and by how much?}",
       "options": [
         "\\text{They are the same}",
         "\\text{B, by 5 km/h}",
@@ -1696,7 +1696,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph goes from (1,20) to (4,110), in hours and km. What is the speed?",
-      "latex": "\\text{A distance–time graph goes}\\\\ \\text{from }(1,20)\\text{ to }(4,110)\\text{, in}\\\\ \\text{hours and km.}\\\\ \\text{What is the speed?}",
+      "latex": "\\text{A distance–time graph goes from } (1,20)\\text{ to}\\\\ (4,110)\\text{, in hours and km. What is the speed?}",
       "options": [
         "\\text{30 km/h}",
         "\\text{90 km/h}",
@@ -1714,7 +1714,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Train A leaves at 9 am at 80 km/h. Train B follows it at 10 am at 120 km/h. Type how many hours after 9 am B catches A.",
-      "latex": "\\text{Train A leaves at 9 am at 80 km/h.}\\\\ \\text{Train B follows it at}\\\\ \\text{10 am at 120 km/h.}\\\\ \\text{Type how many hours after}\\\\ \\text{9 am B catches A.}",
+      "latex": "\\text{Train A leaves at 9 am at 80 km/h.}\\\\ \\text{Train B follows it at 10 am at 120 km/h.}\\\\ \\text{Type how many hours after 9 am B catches A.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1730,7 +1730,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the better buy, 4 for $5 or 10 for $12?",
-      "latex": "\\text{Which is the better buy,}\\\\ \\text{4 for \\$5 or 10 for \\$12?}",
+      "latex": "\\text{Which is the better buy, 4 for \\$5 or 10 for \\$12?}",
       "options": [
         "\\text{You can’t tell}",
         "\\text{They are the same}",
@@ -1748,7 +1748,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph is steeper in the first part than in the second. What does this show?",
-      "latex": "\\text{A distance–time graph}\\\\ \\text{is steeper in the first part}\\\\ \\text{than in the second.}\\\\ \\text{What does this show?}",
+      "latex": "\\text{A distance–time graph is steeper in the first part}\\\\ \\text{than in the second. What does this show?}",
       "options": [
         "\\text{It travels slower at first}",
         "\\text{It goes backwards later}",
@@ -1766,7 +1766,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Coffee beans cost $9 for 250 g or $32 for 1 kg. Type how many dollars per kg the better buy saves.",
-      "latex": "\\text{Coffee beans cost \\$9 for}\\\\ \\text{250 g or \\$32 for 1 kg.}\\\\ \\text{Type how many dollars per}\\\\ \\text{kg the better buy saves.}",
+      "latex": "\\text{Coffee beans cost \\$9 for 250 g or \\$32 for 1 kg.}\\\\ \\text{Type how many dollars per kg the better buy saves.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1782,7 +1782,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 500 g jar costs $6.40 and a 750 g jar costs $9.15. Which is better value?",
-      "latex": "\\text{A 500 g jar costs \\$6.40 and}\\\\ \\text{a 750 g jar costs \\$9.15.}\\\\ \\text{Which is better value?}",
+      "latex": "\\text{A 500 g jar costs \\$6.40 and a 750 g jar costs}\\\\ \\text{\\$9.15. Which is better value?}",
       "options": [
         "\\text{750 g, at \\$1.22 per 100 g}",
         "\\text{500 g, at \\$1.28 per 100 g}",
@@ -1800,7 +1800,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella walks to school at 5 km/h and takes 18 minutes. How far is it to school?",
-      "latex": "\\text{Ella walks to school at 5 km/h}\\\\ \\text{and takes 18 minutes.}\\\\ \\text{How far is it to school?}",
+      "latex": "\\text{Ella walks to school at 5 km/h and takes}\\\\ \\text{18 minutes. How far is it to school?}",
       "options": [
         "\\text{0.28 km}",
         "\\text{1.5 km}",
@@ -1818,7 +1818,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car averages 72 km/h for 2 hours 20 minutes. Type the distance in km.",
-      "latex": "\\text{A car averages 72 km/h for}\\\\ \\text{2 hours 20 minutes.}\\\\ \\text{Type the distance in km.}",
+      "latex": "\\text{A car averages 72 km/h for 2 hours 20 minutes.}\\\\ \\text{Type the distance in km.}",
       "acceptedAnswers": [
         "168"
       ],
@@ -1834,7 +1834,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A distance–time graph in hours and km goes from (0,0) to (1,5), is flat to (2,5), then reaches (2.5,0). Which trip matches it?",
-      "latex": "\\text{A distance–time graph in hours}\\\\ \\text{and km goes from }(0,0)\\\\ \\text{to }(1,5)\\text{, is flat}\\\\ \\text{to }(2,5)\\text{, then reaches }(2.5,0)\\text{.}\\\\ \\text{Which trip matches it?}",
+      "latex": "\\text{A distance–time graph in hours and km goes from}\\\\ (0,0)\\text{ to } (1,5)\\text{, is flat to } (2,5)\\text{, then reaches}\\\\ (2.5,0)\\text{. Which trip matches it?}",
       "options": [
         "\\text{Out, a stop, then back faster}",
         "\\text{Out, then keeps going}",
@@ -1852,7 +1852,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Shop A sells 300 g for $3.60. Shop B sells 1 kg for $11. Which is cheaper per kg, and by how much?",
-      "latex": "\\text{Shop A sells 300 g for \\$3.60.}\\\\ \\text{Shop B sells 1 kg for \\$11.}\\\\ \\text{Which is cheaper per kg,}\\\\ \\text{and by how much?}",
+      "latex": "\\text{Shop A sells 300 g for \\$3.60.}\\\\ \\text{Shop B sells 1 kg for \\$11.}\\\\ \\text{Which is cheaper per kg, and by how much?}",
       "options": [
         "\\text{They cost the same}",
         "\\text{B, by \\$1 per kg}",
@@ -1870,7 +1870,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A swimmer swims 1.8 km in 30 minutes. Type the speed in metres per second.",
-      "latex": "\\text{A swimmer swims 1.8 km}\\\\ \\text{in 30 minutes.}\\\\ \\text{Type the speed}\\\\ \\text{in metres per second.}",
+      "latex": "\\text{A swimmer swims 1.8 km in 30 minutes.}\\\\ \\text{Type the speed in metres per second.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -1886,7 +1886,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kim runs 5 km in 25 minutes. Lou runs 8 km in 36 minutes. Who is faster?",
-      "latex": "\\text{Kim runs 5 km in 25 minutes.}\\\\ \\text{Lou runs 8 km in 36 minutes.}\\\\ \\text{Who is faster?}",
+      "latex": "\\text{Kim runs 5 km in 25 minutes.}\\\\ \\text{Lou runs 8 km in 36 minutes. Who is faster?}",
       "options": [
         "\\text{They are equally fast}",
         "\\text{Kim}",

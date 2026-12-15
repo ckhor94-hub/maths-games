@@ -3,6 +3,17 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Re-wrap script saved; Year 8 beta line breaks — Muse
+
+- The question line-break re-wrap is now saved at
+  `algebrawl-quadratics/testing/rewrap-questions.py`, with a repo
+  `AGENTS.md` rule to run it whenever Algebrawl topics or questions are
+  added or edited.
+- Applied to the 10 Year 8 beta topics (672 of 1,080 questions changed,
+  one left untouched where its visible text would have changed).
+  Wording, options and correct answers unchanged. Beta only; Year 8 is
+  not live yet.
+
 ## 2026-12-15 — Year 7 Algebrawl line breaks re-wrapped — Muse
 
 - All 28 Year 7 topics: question prose re-wrapped by script so sentences

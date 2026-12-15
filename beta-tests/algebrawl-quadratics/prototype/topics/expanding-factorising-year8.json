@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 5(a + 2). The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand }5(a+2)\\text{. The answer is }5a+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand } 5(a+2)\\text{. The answer is } 5a+\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 6(k + 5). The answer is 6k + □. Type the missing number.",
-      "latex": "\\text{Expand }6(k+5)\\text{. The answer is }6k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand } 6(k+5)\\text{. The answer is } 6k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to 5(n + 1)?",
-      "latex": "\\text{Which is equal to }5(n+1)\\text{?}",
+      "latex": "\\text{Which is equal to } 5(n+1)\\text{?}",
       "options": [
         "6n",
         "5n+5",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 3(4x + 2). The answer is □ x + 6. Type the missing number.",
-      "latex": "\\text{Expand }3(4x+2)\\text{.}\\\\ \\text{The answer is }\\square x+6\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }3(4x+2)\\text{.}\\\\ \\text{The answer is } \\square x+6\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 8(x − 2). The answer is 8x − □. Type the missing number.",
-      "latex": "\\text{Expand }8(x-2)\\text{. The answer is }8x-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand } 8(x-2)\\text{. The answer is } 8x-\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "16"
       ],
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which law is used when you expand 3(x + 5) to get 3x + 15?",
-      "latex": "\\text{Which law is used when you}\\\\ \\text{expand }3(x+5)\\text{ to get }3x+15\\text{?}",
+      "latex": "\\text{Which law is used when you expand } 3(x+5)\\\\ \\text{to get } 3x+15\\text{?}",
       "options": [
         "\\text{The commutative law}",
         "\\text{The index laws}",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 4(3a − 5). The answer is 12a − □. Type the missing number.",
-      "latex": "\\text{Expand }4(3a-5)\\text{.}\\\\ \\text{The answer is }12a-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }4(3a-5)\\text{.}\\\\ \\text{The answer is } 12a-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is (x + 3) cm long and 4 cm wide. Which expression is its area?",
-      "latex": "\\text{A rectangle is }(x+3)\\text{ cm}\\\\ \\text{long and 4 cm wide.}\\\\ \\text{Which expression is its area?}",
+      "latex": "\\text{A rectangle is } (x+3)\\text{ cm long and 4 cm wide.}\\\\ \\text{Which expression is its area?}",
       "options": [
         "x+12",
         "4x+7",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand 5(2n − 1). The answer is □ n − 5. Type the missing number.",
-      "latex": "\\text{Expand }5(2n-1)\\text{.}\\\\ \\text{The answer is }\\square n-5\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }5(2n-1)\\text{.}\\\\ \\text{The answer is } \\square n-5\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the highest common factor of 6m and 18?",
-      "latex": "\\text{What is the highest common}\\\\ \\text{factor of }6m\\text{ and 18?}",
+      "latex": "\\text{What is the highest common factor of } 6m\\text{ and 18?}",
       "options": [
         "18",
         "6m",
@@ -495,7 +495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is 6p + 18 factorised?",
-      "latex": "\\text{Which expression}\\\\ \\text{is }6p+18\\text{ factorised?}",
+      "latex": "\\text{Which expression is } 6p+18\\text{ factorised?}",
       "options": [
         "6(p+3)",
         "18(p+1)",
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 8x + 12 fully.",
-      "latex": "\\text{Factorise }8x+12\\text{ fully.}",
+      "latex": "\\text{Factorise } 8x+12\\text{ fully.}",
       "options": [
         "8(x+4)",
         "4(2x+3)",
@@ -599,7 +599,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Check by expanding: which factorisation of 6n − 24 is correct?",
-      "latex": "\\text{Check by expanding: which}\\\\ \\text{factorisation of }6n-24\\text{ is correct?}",
+      "latex": "\\text{Check by expanding: which factorisation of}\\\\ 6n-24\\text{ is correct?}",
       "options": [
         "6(n-24)",
         "6(n+4)",
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 3(x + 2) + 5.",
-      "latex": "\\text{Expand and simplify }3(x+2)+5\\text{.}",
+      "latex": "\\text{Expand and simplify } 3(x+2)+5\\text{.}",
       "options": [
         "3x+10",
         "8x+6",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 2(a + 4) + 3a. The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify }2(a+4)+3a\\text{.}\\\\ \\text{The answer is }5a+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 2(a+4)+3a\\text{.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 4(m + 1) + 2m.",
-      "latex": "\\text{Expand and simplify }4(m+1)+2m\\text{.}",
+      "latex": "\\text{Expand and simplify } 4(m+1)+2m\\text{.}",
       "options": [
         "6m+4",
         "6m+1",
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 5(y − 2) + 4.",
-      "latex": "\\text{Expand and simplify }5(y-2)+4\\text{.}",
+      "latex": "\\text{Expand and simplify } 5(y-2)+4\\text{.}",
       "options": [
         "5y+2",
         "5y+6",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 2(3x + 1) + x. The answer is □ x + 2. Type the missing number.",
-      "latex": "\\text{Expand and simplify }2(3x+1)+x\\text{.}\\\\ \\text{The answer is }\\square x+2\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 2(3x+1)+x\\text{.}\\\\ \\text{The answer is } \\square x+2\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is NOT equal to 6x + 18?",
-      "latex": "\\text{Which is NOT equal to }6x+18\\text{?}",
+      "latex": "\\text{Which is NOT equal to } 6x+18\\text{?}",
       "options": [
         "6(x+18)",
         "3(2x+6)",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 3(2a + 5) − 6a.",
-      "latex": "\\text{Expand and simplify }3(2a+5)-6a\\text{.}",
+      "latex": "\\text{Expand and simplify } 3(2a+5)-6a\\text{.}",
       "options": [
         "6a+15",
         "12a+15",
@@ -773,7 +773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A garden bed is 3 m wide and (x + 5) m long. Expand its area. The answer is 3x + □. Type the missing number.",
-      "latex": "\\text{A garden bed is 3 m wide}\\\\ \\text{and }(x+5)\\text{ m long.}\\\\ \\text{Expand its area.}\\\\ \\text{The answer is }3x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{A garden bed is 3 m wide and } (x+5)\\text{ m}\\\\ \\text{long. Expand its area. The answer is } 3x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -789,7 +789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A student expands 4(x + 3) and gets 4x + 3. What is the mistake?",
-      "latex": "\\text{A student expands }4(x+3)\\\\ \\text{and gets }4x+3\\text{.}\\\\ \\text{What is the mistake?}",
+      "latex": "\\text{A student expands } 4(x+3)\\text{ and gets } 4x+3\\text{.}\\\\ \\text{What is the mistake?}",
       "options": [
         "\\text{There is no mistake}",
         "\\text{The }x\\text{ was not multiplied}",
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 2(n + 3) + 2(n + 1).",
-      "latex": "\\text{Expand and simplify }2(n+3)+2(n+1)\\text{.}",
+      "latex": "\\text{Expand and simplify } 2(n+3)+2(n+1)\\text{.}",
       "options": [
         "2n+8",
         "4n+6",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 5(k + 2) − 3. The answer is 5k + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify }5(k+2)-3\\text{.}\\\\ \\text{The answer is }5k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 5(k+2)-3\\text{. The answer is } 5k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -893,7 +893,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 6(p + 2) − 2p.",
-      "latex": "\\text{Expand and simplify }6(p+2)-2p\\text{.}",
+      "latex": "\\text{Expand and simplify } 6(p+2)-2p\\text{.}",
       "options": [
         "4p+2",
         "4p+12",
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 3(a + 4) + 2(a + 1). The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify }3(a+4)+2(a+1)\\text{.}\\\\ \\text{The answer is }5a+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 3(a+4)+2(a+1)\\text{.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five friends each pay (t + 4) dollars for a movie and a drink. Which expression is the total?",
-      "latex": "\\text{Five friends each pay}\\\\ (t+4)\\text{ dollars for a movie}\\\\ \\text{and a drink.}\\\\ \\text{Which expression is the total?}",
+      "latex": "\\text{Five friends each pay } (t+4)\\text{ dollars for a movie}\\\\ \\text{and a drink. Which expression is the total?}",
       "options": [
         "5t+9",
         "5t+20",
@@ -981,7 +981,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand −3(a + 4). The answer is −3a − □. Type the missing number.",
-      "latex": "\\text{Expand }{-}3(a+4)\\text{.}\\\\ \\text{The answer is }{-}3a-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand }{-}3(a+4)\\text{.}\\\\ \\text{The answer is } {-}3a-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -1015,7 +1015,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 3(x + 2) − 2(x − 4).",
-      "latex": "\\text{Expand and simplify }3(x+2)-2(x-4)\\text{.}",
+      "latex": "\\text{Expand and simplify } 3(x+2)-2(x-4)\\text{.}",
       "options": [
         "5x-2",
         "x-2",
@@ -1033,7 +1033,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 5(y − 1) − 2(y + 3). The answer is 3y − □. Type the missing number.",
-      "latex": "\\text{Expand and simplify }5(y-1)-2(y+3)\\text{.}\\\\ \\text{The answer is }3y-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify } 5(y-1)-2(y+3)\\text{.}\\\\ \\text{The answer is } 3y-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "11"
       ],
@@ -1067,7 +1067,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 4(2a − 1) − (a + 3).",
-      "latex": "\\text{Expand and simplify }4(2a-1)-(a+3)\\text{.}",
+      "latex": "\\text{Expand and simplify } 4(2a-1)-(a+3)\\text{.}",
       "options": [
         "7a-7",
         "7a-1",
@@ -1085,7 +1085,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 2(3n + 4) − 5(n − 2). The answer is n + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 2(3n+4)-5(n-2)\\text{.}\\\\ \\text{The answer is }n+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 2(3n+4)-5(n-2)\\text{.}\\\\ \\text{The answer is } n+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "18"
       ],
@@ -1137,7 +1137,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 7(x + 1) − 3(2x + 1). The answer is x + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 7(x+1)-3(2x+1)\\text{.}\\\\ \\text{The answer is }x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 7(x+1)-3(2x+1)\\text{.}\\\\ \\text{The answer is } x+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1153,7 +1153,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A student writes −3(x − 2) = −3x − 6. What is the mistake?",
-      "latex": "\\text{A student writes }{-}3(x-2)=-3x-6\\text{.}\\\\ \\text{What is the mistake?}",
+      "latex": "\\text{A student writes } {-}3(x-2)=-3x-6\\text{.}\\\\ \\text{What is the mistake?}",
       "options": [
         "\\text{The }x\\text{ should be }+3x",
         "\\text{The 2 should not be multiplied}",
@@ -1171,7 +1171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 10 − 2(p + 3).",
-      "latex": "\\text{Expand and simplify }10-2(p+3)\\text{.}",
+      "latex": "\\text{Expand and simplify } 10-2(p+3)\\text{.}",
       "options": [
         "10-2p+3",
         "4-2p",
@@ -1189,7 +1189,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 4(3k − 2) − 2(5k − 4). The answer is □ k. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 4(3k-2)-2(5k-4)\\text{.}\\\\ \\text{The answer is }\\square k\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 4(3k-2)-2(5k-4)\\text{.}\\\\ \\text{The answer is } \\square k\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -1205,7 +1205,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify 1/2(4x + 6) − x.",
-      "latex": "\\text{Expand and simplify }\\dfrac{1}{2}(4x+6)-x\\text{.}",
+      "latex": "\\text{Expand and simplify } \\dfrac{1}{2}(4x+6)-x\\text{.}",
       "options": [
         "3x+3",
         "x+6",
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 3(2x − 5) + 4(x + 4). The answer is 10x + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 3(2x-5)+4(x+4)\\text{.}\\\\ \\text{The answer is }10x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 3(2x-5)+4(x+4)\\text{.}\\\\ \\text{The answer is } 10x+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "1"
       ],
@@ -1257,7 +1257,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Expand and simplify −(2y − 7) − (y + 1).",
-      "latex": "\\text{Expand and simplify }{-}(2y-7)-(y+1)\\text{.}",
+      "latex": "\\text{Expand and simplify } {-}(2y-7)-(y+1)\\text{.}",
       "options": [
         "-3y+8",
         "-y+6",
@@ -1275,7 +1275,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 12a + 18 fully.",
-      "latex": "\\text{Factorise }12a+18\\text{ fully.}",
+      "latex": "\\text{Factorise } 12a+18\\text{ fully.}",
       "options": [
         "3(4a+6)",
         "12(a+6)",
@@ -1293,7 +1293,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Factorise 20x − 30 fully. The answer is □(2x − 3). Type the missing number.",
-      "latex": "\\text{Factorise }20x-30\\text{ fully.}\\\\ \\text{The answer is }\\square(2x-3)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Factorise } 20x-30\\text{ fully. The answer is } \\square(2x-3)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1309,7 +1309,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise −4x − 8 using a negative common factor.",
-      "latex": "\\text{Factorise }{-}4x-8\\text{ using}\\\\ \\text{a negative common factor.}",
+      "latex": "\\text{Factorise } {-}4x-8\\text{ using a negative common factor.}",
       "options": [
         "4(-x+2)",
         "-4(x+2)",
@@ -1327,7 +1327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 6a + 9b − 3 fully.",
-      "latex": "\\text{Factorise }6a+9b-3\\text{ fully.}",
+      "latex": "\\text{Factorise } 6a+9b-3\\text{ fully.}",
       "options": [
         "3(2a+3b)",
         "3(2a+3b-3)",
@@ -1361,7 +1361,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which shows 16y − 40 factorised fully?",
-      "latex": "\\text{Which shows }16y-40\\\\ \\text{factorised fully?}",
+      "latex": "\\text{Which shows } 16y-40\\text{ factorised fully?}",
       "options": [
         "8(2y-40)",
         "2(8y-20)",
@@ -1379,7 +1379,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise −10k + 15 using a negative common factor.",
-      "latex": "\\text{Factorise }{-}10k+15\\text{ using}\\\\ \\text{a negative common factor.}",
+      "latex": "\\text{Factorise } {-}10k+15\\text{ using a negative common factor.}",
       "options": [
         "-5(2k-3)",
         "-5(2k+3)",
@@ -1397,7 +1397,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is 4(3x + 6) fully factorised?",
-      "latex": "\\text{Is }4(3x+6)\\text{ fully factorised?}",
+      "latex": "\\text{Is } 4(3x+6)\\text{ fully factorised?}",
       "options": [
         "\\text{No, it is }12(x+2)",
         "\\text{Yes}",
@@ -1415,7 +1415,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Factorise 18n + 27 fully. The answer is 9(2n + □). Type the missing number.",
-      "latex": "\\text{Factorise }18n+27\\text{ fully.}\\\\ \\text{The answer is }9(2n+\\square)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Factorise } 18n+27\\text{ fully. The answer is } 9(2n+\\square)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1431,7 +1431,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 15x + 25y + 5 fully.",
-      "latex": "\\text{Factorise }15x+25y+5\\text{ fully.}",
+      "latex": "\\text{Factorise } 15x+25y+5\\text{ fully.}",
       "options": [
         "5(3x+25y+5)",
         "5(3x+5y+1)",
@@ -1449,7 +1449,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise −6p − 9q using a negative common factor.",
-      "latex": "\\text{Factorise }{-}6p-9q\\text{ using}\\\\ \\text{a negative common factor.}",
+      "latex": "\\text{Factorise } {-}6p-9q\\text{ using a negative common factor.}",
       "options": [
         "3(2p+3q)",
         "-3(2p+3q)",
@@ -1483,7 +1483,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the highest common factor of 30x, 45 and 60?",
-      "latex": "\\text{What is the highest common}\\\\ \\text{factor of }30x\\text{, 45 and 60?}",
+      "latex": "\\text{What is the highest common factor of}\\\\ 30x\\text{, 45 and 60?}",
       "options": [
         "15x",
         "30",
@@ -1501,7 +1501,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 36 − 24c fully.",
-      "latex": "\\text{Factorise }36-24c\\text{ fully.}",
+      "latex": "\\text{Factorise } 36-24c\\text{ fully.}",
       "options": [
         "12(3-2c)",
         "12(3-24c)",
@@ -1519,7 +1519,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Factorise 32x − 48y fully. The answer is 16(2x − □ y). Type the missing number.",
-      "latex": "\\text{Factorise }32x-48y\\text{ fully.}\\\\ \\text{The answer is }16(2x-\\square y)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Factorise } 32x-48y\\text{ fully. The answer is } 16(2x-\\square y)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1535,7 +1535,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is NOT a correct factorisation of 12x + 24?",
-      "latex": "\\text{Which is NOT a correct}\\\\ \\text{factorisation of }12x+24\\text{?}",
+      "latex": "\\text{Which is NOT a correct factorisation of } 12x+24\\text{?}",
       "options": [
         "4(3x+6)",
         "12(x+2)",
@@ -1553,7 +1553,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise −8a + 8 using a negative common factor.",
-      "latex": "\\text{Factorise }{-}8a+8\\text{ using}\\\\ \\text{a negative common factor.}",
+      "latex": "\\text{Factorise } {-}8a+8\\text{ using a negative common factor.}",
       "options": [
         "8(a-1)",
         "-8(a-8)",
@@ -1587,7 +1587,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is (3x + 5) cm long and 2 cm wide. Which expression is its area?",
-      "latex": "\\text{A rectangle is }(3x+5)\\text{ cm}\\\\ \\text{long and 2 cm wide.}\\\\ \\text{Which expression is its area?}",
+      "latex": "\\text{A rectangle is } (3x+5)\\text{ cm long and 2 cm wide.}\\\\ \\text{Which expression is its area?}",
       "options": [
         "5x+7",
         "6x+5",
@@ -1605,7 +1605,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 3(2a + b) − 2(a − b). The answer is 4a + □ b. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 3(2a+b)-2(a-b)\\text{.}\\\\ \\text{The answer is }4a+\\square b\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 3(2a+b)-2(a-b)\\text{.}\\\\ \\text{The answer is } 4a+\\square b\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -1621,7 +1621,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has area 8x + 12. Its width is 4. Which expression is its length?",
-      "latex": "\\text{A rectangle has area }8x+12\\text{.}\\\\ \\text{Its width is 4.}\\\\ \\text{Which expression is its length?}",
+      "latex": "\\text{A rectangle has area } 8x+12\\text{. Its width is 4.}\\\\ \\text{Which expression is its length?}",
       "options": [
         "4x+8",
         "2x+3",
@@ -1657,7 +1657,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Tickets cost (p + 6) dollars each. Four tickets are bought and a 10 dollar voucher is used. The total is 4p + □ dollars. Type the missing number.",
-      "latex": "\\text{Tickets cost }(p+6)\\text{ dollars each.}\\\\ \\text{Four tickets are bought and}\\\\ \\text{a 10 dollar voucher is used.}\\\\ \\text{The total is }4p+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Tickets cost } (p+6)\\text{ dollars each.}\\\\ \\text{Four tickets are bought and a 10 dollar}\\\\ \\text{voucher is used. The total is } 4p+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ava says 6(x + 4) − 6x = 4. Is she right?",
-      "latex": "\\text{Ava says }6(x+4)-6x=4\\text{.}\\\\ \\text{Is she right?}",
+      "latex": "\\text{Ava says } 6(x+4)-6x=4\\text{. Is she right?}",
       "options": [
         "\\text{Yes}",
         "\\text{No, it equals }6x+24",
@@ -1709,7 +1709,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "For all values of x, 3(2x + k) = 6x + 21. What is k? Type the number.",
-      "latex": "\\text{For all values}\\\\ \\text{of }x\\text{, }3(2x+k)=6x+21\\text{.}\\\\ \\text{What is }k\\text{? Type the number.}",
+      "latex": "\\text{For all values}\\\\ \\text{of }x\\text{, }3(2x+k)=6x+21\\text{.}\\\\ \\text{What is } k\\text{? Type the number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1725,7 +1725,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has side (m + 3) cm. Which expression is its perimeter?",
-      "latex": "\\text{A square has side }(m+3)\\text{ cm.}\\\\ \\text{Which expression is its perimeter?}",
+      "latex": "\\text{A square has side } (m+3)\\text{ cm.}\\\\ \\text{Which expression is its perimeter?}",
       "options": [
         "4m+7",
         "4m+3",
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which factorisation shows that 6n + 9 is always a multiple of 3 when n is a whole number?",
-      "latex": "\\text{Which factorisation shows that}\\\\ 6n+9\\text{ is always a multiple}\\\\ \\text{of 3 when }n\\text{ is a whole number?}",
+      "latex": "\\text{Which factorisation shows that } 6n+9\\text{ is always a}\\\\ \\text{multiple of 3 when } n\\text{ is a whole number?}",
       "options": [
         "3(2n+3)",
         "6(n+9)",
@@ -1761,7 +1761,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify −2(4 − x) + 3(x − 1). The answer is 5x − □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ {-}2(4-x)+3(x-1)\\text{.}\\\\ \\text{The answer is }5x-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ {-}2(4-x)+3(x-1)\\text{.}\\\\ \\text{The answer is } 5x-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "11"
       ],
@@ -1777,7 +1777,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Simplify 4(a + 3) + 2(a + 3), then factorise the result fully.",
-      "latex": "\\text{Simplify }4(a+3)+2(a+3)\\text{, then}\\\\ \\text{factorise the result fully.}",
+      "latex": "\\text{Simplify } 4(a+3)+2(a+3)\\text{, then factorise}\\\\ \\text{the result fully.}",
       "options": [
         "6(a+18)",
         "8(a+3)",
@@ -1795,7 +1795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is NOT equal to −3(x − 4)?",
-      "latex": "\\text{Which is NOT equal to }{-}3(x-4)\\text{?}",
+      "latex": "\\text{Which is NOT equal to } {-}3(x-4)\\text{?}",
       "options": [
         "12-3x",
         "-3x+12",
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A phone plan costs (c + 5) dollars a month. Three months cost 3c + □ dollars. Type the missing number.",
-      "latex": "\\text{A phone plan costs}\\\\ (c+5)\\text{ dollars a month.}\\\\ \\text{Three months cost }3c+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{A phone plan costs } (c+5)\\text{ dollars a}\\\\ \\text{month. Three months cost } 3c+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1829,7 +1829,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Factorise 20x + 30y − 10 fully.",
-      "latex": "\\text{Factorise }20x+30y-10\\text{ fully.}",
+      "latex": "\\text{Factorise } 20x+30y-10\\text{ fully.}",
       "options": [
         "10(2x+3y)",
         "5(4x+6y-2)",
@@ -1847,7 +1847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Use factorising to evaluate 7 × 23 + 7 × 77.",
-      "latex": "\\text{Use factorising}\\\\ \\text{to evaluate }7\\times23+7\\times77\\text{.}",
+      "latex": "\\text{Use factorising to evaluate } 7\\times23+7\\times77\\text{.}",
       "options": [
         "7000",
         "700",
@@ -1865,7 +1865,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Expand and simplify 5(2y − 3) − 4(2y − 5). The answer is 2y + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 5(2y-3)-4(2y-5)\\text{.}\\\\ \\text{The answer is }2y+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "\\text{Expand and simplify}\\\\ 5(2y-3)-4(2y-5)\\text{.}\\\\ \\text{The answer is } 2y+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "5"
       ],

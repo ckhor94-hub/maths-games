@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is equivalent to 6c + 4d − 2c?",
-      "latex": "\\text{Which expression}\\\\ \\text{is equivalent to }6c+4d-2c\\text{?}",
+      "latex": "\\text{Which expression is equivalent to } 6c+4d-2c\\text{?}",
       "options": [
         "8cd",
         "4c-4d",
@@ -498,7 +498,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to 7y × 2?",
-      "latex": "\\text{Which is equal to }7y\\times2\\text{?}",
+      "latex": "\\text{Which is equal to } 7y\\times2\\text{?}",
       "options": [
         "14+y",
         "7y+2",
@@ -569,7 +569,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A rectangle is 3x long and 2y wide. Simplify its area, 3x × 2y.",
-      "latex": "\\text{A rectangle is }3x\\text{ long}\\\\ \\text{and }2y\\text{ wide.}\\\\ \\text{Simplify its area, }3x\\times2y\\text{.}",
+      "latex": "\\text{A rectangle is } 3x\\text{ long and } 2y\\text{ wide.}\\\\ \\text{Simplify its area, } 3x\\times2y\\text{.}",
       "acceptedAnswers": [
         "6xy",
         "6yx"
@@ -638,7 +638,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression means 4 × n × p?",
-      "latex": "\\text{Which expression means }4\\times n\\times p\\text{?}",
+      "latex": "\\text{Which expression means } 4\\times n\\times p\\text{?}",
       "options": [
         "4np",
         "n^{4}p",
@@ -726,7 +726,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Simplify 14y/7y. Type the number.",
-      "latex": "\\text{Simplify }\\dfrac{14y}{7y}\\text{. Type the number.}",
+      "latex": "\\text{Simplify } \\dfrac{14y}{7y}\\text{. Type the number.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -898,7 +898,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A bag has 12x lollies. They are shared equally among 4 friends. How many does each friend get?",
-      "latex": "\\text{A bag has }12x\\text{ lollies.}\\\\ \\text{They are shared equally}\\\\ \\text{among 4 friends.}\\\\ \\text{How many does each friend get?}",
+      "latex": "\\text{A bag has } 12x\\text{ lollies.}\\\\ \\text{They are shared equally among 4 friends.}\\\\ \\text{How many does each friend get?}",
       "options": [
         "3x",
         "8x",
@@ -951,7 +951,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which of these simplifies to 6a?",
-      "latex": "\\text{Which of these simplifies to }6a\\text{?}",
+      "latex": "\\text{Which of these simplifies to } 6a\\text{?}",
       "options": [
         "3a+3",
         "3a\\times2",
@@ -1179,7 +1179,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A student simplifies 5x − 2x + x and gets 2x. What is the mistake?",
-      "latex": "\\text{A student simplifies}\\\\ 5x-2x+x\\text{ and gets }2x\\text{.}\\\\ \\text{What is the mistake?}",
+      "latex": "\\text{A student simplifies } 5x-2x+x\\text{ and gets } 2x\\text{.}\\\\ \\text{What is the mistake?}",
       "options": [
         "\\text{They added the }2x",
         "\\text{They should multiply}",
@@ -1232,7 +1232,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which expression is NOT equivalent to 4a − 2b?",
-      "latex": "\\text{Which expression is NOT}\\\\ \\text{equivalent to }4a-2b\\text{?}",
+      "latex": "\\text{Which expression is NOT equivalent to } 4a-2b\\text{?}",
       "options": [
         "a+3a-2b",
         "-2b+4a",
@@ -1546,7 +1546,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to a/6b?",
-      "latex": "\\text{Which is equal to }\\dfrac{a}{6b}\\text{?}",
+      "latex": "\\text{Which is equal to } \\dfrac{a}{6b}\\text{?}",
       "options": [
         "a\\times\\dfrac{1}{6b}",
         "a\\times6b",
@@ -1598,7 +1598,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has length 5x and width 3. Which expression is its perimeter?",
-      "latex": "\\text{A rectangle has length}\\\\ 5x\\text{ and width 3.}\\\\ \\text{Which expression is its perimeter?}",
+      "latex": "\\text{A rectangle has length } 5x\\text{ and width 3.}\\\\ \\text{Which expression is its perimeter?}",
       "options": [
         "10x+6",
         "5x+3",
@@ -1616,7 +1616,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Sam is a years old. Mia is 3 years younger than twice Sam\\'s age. Write Mia\\'s age.",
-      "latex": "\\text{Sam is }a\\text{ years old.}\\\\ \\text{Mia is 3 years younger than}\\\\ \\text{twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
+      "latex": "\\text{Sam is } a\\text{ years old.}\\\\ \\text{Mia is 3 years younger than twice Sam\\'s age.}\\\\ \\text{Write Mia\\'s age.}",
       "acceptedAnswers": [
         "2a-3",
         "-3+2a"
@@ -1633,7 +1633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A pack holds n pens. Lee buys 4 packs and gives away 6 pens. How many pens does Lee have left?",
-      "latex": "\\text{A pack holds }n\\text{ pens.}\\\\ \\text{Lee buys 4 packs and}\\\\ \\text{gives away 6 pens.}\\\\ \\text{How many pens does Lee have left?}",
+      "latex": "\\text{A pack holds } n\\text{ pens.}\\\\ \\text{Lee buys 4 packs and gives away 6 pens.}\\\\ \\text{How many pens does Lee have left?}",
       "options": [
         "6-4n",
         "4n-24",
@@ -1685,7 +1685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is 20/(a + b) = 20/a + 20/b true?",
-      "latex": "\\text{Is }\\dfrac{20}{a+b}=\\dfrac{20}{a}+\\dfrac{20}{b}\\text{ true?}",
+      "latex": "\\text{Is } \\dfrac{20}{a+b}=\\dfrac{20}{a}+\\dfrac{20}{b}\\text{ true?}",
       "options": [
         "\\text{Yes, always}",
         "\\text{No}",
@@ -1703,7 +1703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to −12h × 10a?",
-      "latex": "\\text{Which is equal to }{-}12h\\times10a\\text{?}",
+      "latex": "\\text{Which is equal to } {-}12h\\times10a\\text{?}",
       "options": [
         "-12h\\times(-10a)",
         "-22ah",
@@ -1756,7 +1756,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has side length 3m. Which shows its perimeter and its area?",
-      "latex": "\\text{A square has side length }3m\\text{.}\\\\ \\text{Which shows its perimeter}\\\\ \\text{and its area?}",
+      "latex": "\\text{A square has side length } 3m\\text{.}\\\\ \\text{Which shows its perimeter and its area?}",
       "options": [
         "9m\\text{ and }12m^{2}",
         "6m\\text{ and }9m^{2}",
@@ -1774,7 +1774,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Adult tickets cost x dollars and child tickets cost y dollars. Write a simplified expression for 3 adult tickets, 2 child tickets and 1 more adult ticket.",
-      "latex": "\\text{Adult tickets cost }x\\text{ dollars and}\\\\ \\text{child tickets cost }y\\text{ dollars.}\\\\ \\text{Write a simplified expression for}\\\\ \\text{3 adult tickets, 2 child tickets}\\\\ \\text{and 1 more adult ticket.}",
+      "latex": "\\text{Adult tickets cost } x\\text{ dollars and}\\\\ \\text{child tickets cost } y\\text{ dollars.}\\\\ \\text{Write a simplified expression for 3 adult tickets,}\\\\ \\text{2 child tickets and 1 more adult ticket.}",
       "acceptedAnswers": [
         "4x+2y",
         "2y+4x"
@@ -1791,7 +1791,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is equal to m/(−3)?",
-      "latex": "\\text{Which is equal to }\\dfrac{m}{-3}\\text{?}",
+      "latex": "\\text{Which is equal to } \\dfrac{m}{-3}\\text{?}",
       "options": [
         "\\dfrac{5m}{-15}",
         "\\dfrac{m}{3}",
@@ -1843,7 +1843,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Leo has p dollars. He spends half, then earns 10 dollars. Which expression shows how much he has now?",
-      "latex": "\\text{Leo has }p\\text{ dollars.}\\\\ \\text{He spends half, then}\\\\ \\text{earns 10 dollars.}\\\\ \\text{Which expression shows how}\\\\ \\text{much he has now?}",
+      "latex": "\\text{Leo has } p\\text{ dollars.}\\\\ \\text{He spends half, then earns 10 dollars.}\\\\ \\text{Which expression shows how much he has now?}",
       "options": [
         "2p+10",
         "p-2+10",
@@ -1861,7 +1861,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is 3a × (−5b) × 2g = 5a × (−2b) × 3g true?",
-      "latex": "\\text{Is }3a\\times(-5b)\\times2g=5a\\times(-2b)\\times3g\\text{ true?}",
+      "latex": "\\text{Is } 3a\\times(-5b)\\times2g=5a\\times(-2b)\\times3g\\text{ true?}",
       "options": [
         "\\text{Only when }a=b",
         "\\text{Yes}",
@@ -1895,7 +1895,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle is 4a long and 2b wide. Which expression is its area minus its perimeter?",
-      "latex": "\\text{A rectangle is }4a\\text{ long}\\\\ \\text{and }2b\\text{ wide.}\\\\ \\text{Which expression is its area}\\\\ \\text{minus its perimeter?}",
+      "latex": "\\text{A rectangle is } 4a\\text{ long and } 2b\\text{ wide.}\\\\ \\text{Which expression is its area minus its perimeter?}",
       "options": [
         "2ab",
         "8ab+8a+4b",

@@ -27,7 +27,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "y = 2x + 1. What is y when x = 3?",
-      "latex": "y=2x+1\\text{. What is }y\\text{ when }x=3\\text{?}",
+      "latex": "y=2x+1\\text{. What is } y\\text{ when } x=3\\text{?}",
       "options": [
         "7",
         "6",
@@ -45,7 +45,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 3x − 2. Type y when x = 4.",
-      "latex": "y=3x-2\\text{. Type }y\\text{ when }x=4\\text{.}",
+      "latex": "y=3x-2\\text{. Type } y\\text{ when } x=4\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "y = 5 − x. What is y when x = 7?",
-      "latex": "y=5-x\\text{. What is }y\\text{ when }x=7\\text{?}",
+      "latex": "y=5-x\\text{. What is } y\\text{ when } x=7\\text{?}",
       "options": [
         "-12",
         "12",
@@ -97,7 +97,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 0, 1, 2, 3 and y is 4, 7, 10, □. Type the missing y value.",
-      "latex": "\\text{In a table, }x\\text{ is 0, 1, 2, 3 and}\\\\ y\\text{ is 4, 7, 10, }\\square\\text{.}\\\\ \\text{Type the missing }y\\text{ value.}",
+      "latex": "\\text{In a table, } x\\text{ is 0, 1, 2, 3 and}\\\\ y\\text{ is 4, 7, 10, }\\square\\text{.}\\\\ \\text{Type the missing } y\\text{ value.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -113,7 +113,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "y = −2x + 3. What is y when x = −1?",
-      "latex": "y=-2x+3\\text{. What is }y\\text{ when }x=-1\\text{?}",
+      "latex": "y=-2x+3\\text{. What is } y\\text{ when } x=-1\\text{?}",
       "options": [
         "5",
         "6",
@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which table matches y = 2x?",
-      "latex": "\\text{Which table matches }y=2x\\text{?}",
+      "latex": "\\text{Which table matches } y=2x\\text{?}",
       "options": [
         "x:\\ 1,\\ 2,\\ 3;\\ \\ y:\\ 1,\\ 4,\\ 9",
         "x:\\ 1,\\ 2,\\ 3;\\ \\ y:\\ 2,\\ 3,\\ 4",
@@ -149,7 +149,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 4x + 1. Type x when y = 21.",
-      "latex": "y=4x+1\\text{. Type }x\\text{ when }y=21\\text{.}",
+      "latex": "y=4x+1\\text{. Type } x\\text{ when } y=21\\text{.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -165,7 +165,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The point (3,k) lies on y = 2x − 1. What is k?",
-      "latex": "\\text{The point }(3,k)\\text{ lies on }y=2x-1\\text{.}\\\\ \\text{What is }k\\text{?}",
+      "latex": "\\text{The point } (3,k)\\text{ lies on } y=2x-1\\text{. What is } k\\text{?}",
       "options": [
         "7",
         "2",
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 6 − 2x. Type y when x = 5.",
-      "latex": "y=6-2x\\text{. Type }y\\text{ when }x=5\\text{.}",
+      "latex": "y=6-2x\\text{. Type } y\\text{ when } x=5\\text{.}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -217,7 +217,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is y when x = 0 on the line y = 3x − 5?",
-      "latex": "\\text{What is }y\\text{ when }x=0\\\\ \\text{on the line }y=3x-5\\text{?}",
+      "latex": "\\text{What is } y\\text{ when } x=0\\text{ on the line } y=3x-5\\text{?}",
       "options": [
         "-5",
         "5",
@@ -235,7 +235,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which point is not on the line y = 2x + 2?",
-      "latex": "\\text{Which point is not}\\\\ \\text{on the line }y=2x+2\\text{?}",
+      "latex": "\\text{Which point is not on the line } y=2x+2\\text{?}",
       "options": [
         "(2,6)",
         "(1,5)",
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 1, 2, 3, 4 and y is 5, 9, 13, 17. Type y when x = 6.",
-      "latex": "\\text{In a table, }x\\text{ is 1, 2, 3, 4 and}\\\\ y\\text{ is 5, 9, 13, 17.}\\\\ \\text{Type }y\\text{ when }x=6\\text{.}",
+      "latex": "\\text{In a table, } x\\text{ is 1, 2, 3, 4 and}\\\\ y\\text{ is 5, 9, 13, 17.}\\\\ \\text{Type } y\\text{ when } x=6\\text{.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "y = x/2 + 1. What is y when x = 8?",
-      "latex": "y=\\dfrac{x}{2}+1\\text{. What is }y\\text{ when }x=8\\text{?}",
+      "latex": "y=\\dfrac{x}{2}+1\\text{. What is } y\\text{ when } x=8\\text{?}",
       "options": [
         "4",
         "3",
@@ -305,7 +305,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 8 − x. Type x when y = 0.",
-      "latex": "y=8-x\\text{. Type }x\\text{ when }y=0\\text{.}",
+      "latex": "y=8-x\\text{. Type } x\\text{ when } y=0\\text{.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -321,7 +321,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For y = 4x − 3, how does y change when x goes up by 1?",
-      "latex": "\\text{For }y=4x-3\\text{, how does }y\\text{ change}\\\\ \\text{when }x\\text{ goes up by 1?}",
+      "latex": "\\text{For } y=4x-3\\text{, how does } y\\text{ change when}\\\\ x\\text{ goes up by 1?}",
       "options": [
         "\\text{It goes down by 3}",
         "\\text{It goes up by 1}",
@@ -339,7 +339,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Where does y = 2x + 6 cross the y-axis?",
-      "latex": "\\text{Where does }y=2x+6\\text{ cross}\\\\ \\text{the }y\\text{-axis?}",
+      "latex": "\\text{Where does } y=2x+6\\text{ cross the } y\\text{ -axis?}",
       "options": [
         "(6,0)",
         "(-3,0)",
@@ -357,7 +357,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 3x + 6 crosses the x-axis at (□,0). Type the missing number.",
-      "latex": "y=3x+6\\text{ crosses the}\\\\ x\\text{-axis at }(\\square,0)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "y=3x+6\\text{ crosses the } x\\text{-axis at } (\\square,0)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -391,7 +391,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which line passes through the origin?",
-      "latex": "\\text{Which line passes}\\\\ \\text{through the origin?}",
+      "latex": "\\text{Which line passes through the origin?}",
       "options": [
         "y=5-x",
         "y=x+5",
@@ -409,7 +409,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 7 − x crosses the y-axis at (0,□). Type the missing number.",
-      "latex": "y=7-x\\text{ crosses the }y\\text{-axis at }(0,\\square)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "y=7-x\\text{ crosses the } y\\text{-axis at } (0,\\square)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -425,7 +425,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which line goes up from left to right?",
-      "latex": "\\text{Which line goes up from}\\\\ \\text{left to right?}",
+      "latex": "\\text{Which line goes up from left to right?}",
       "options": [
         "y=2x-3",
         "y=3-x",
@@ -461,7 +461,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 4x − 8 crosses the x-axis at (□,0). Type the missing number.",
-      "latex": "y=4x-8\\text{ crosses the}\\\\ x\\text{-axis at }(\\square,0)\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "y=4x-8\\text{ crosses the } x\\text{-axis at } (\\square,0)\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "2"
       ],
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line goes through (0,−2) and (1,1). Type y when x = 3.",
-      "latex": "\\text{A line goes through}\\\\ (0,-2)\\text{ and }(1,1)\\text{.}\\\\ \\text{Type }y\\text{ when }x=3\\text{.}",
+      "latex": "\\text{A line goes through}\\\\ (0,-2)\\text{ and }(1,1)\\text{.}\\\\ \\text{Type } y\\text{ when } x=3\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Where does y = x + 5 cross the y-axis? Type the y value.",
-      "latex": "\\text{Where does }y=x+5\\text{ cross the }y\\text{-axis?}\\\\ \\text{Type the }y\\text{ value.}",
+      "latex": "\\text{Where does } y=x+5\\text{ cross the } y\\text{ -axis?}\\\\ \\text{Type the } y\\text{ value.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What do y = 3x + 2, y = 3x and y = 3x − 7 have in common?",
-      "latex": "\\text{What do }y=3x+2\\text{, }y=3x\\text{ and}\\\\ y=3x-7\\text{ have in common?}",
+      "latex": "\\text{What do } y=3x+2\\text{, } y=3x\\text{ and } y=3x-7\\text{ have in common?}",
       "options": [
         "\\text{All are horizontal}",
         "\\text{The same steepness}",
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 2x − 3 and y = x + 1 meet where x = □. Type the missing number.",
-      "latex": "y=2x-3\\text{ and }y=x+1\\text{ meet where }x=\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "latex": "y=2x-3\\text{ and } y=x+1\\text{ meet where } x=\\square\\text{.}\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -633,7 +633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A line crosses the y-axis at 4 and rises 2 for every 1 across. What is its rule?",
-      "latex": "\\text{A line crosses the }y\\text{-axis at 4 and}\\\\ \\text{rises 2 for every 1 across.}\\\\ \\text{What is its rule?}",
+      "latex": "\\text{A line crosses the } y\\text{-axis at 4 and rises 2 for}\\\\ \\text{every 1 across. What is its rule?}",
       "options": [
         "y=2x+4",
         "y=2x-4",
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A taxi charges $4 plus $2 per km. Which rule gives the cost C dollars for d km?",
-      "latex": "\\text{A taxi charges \\$4 plus \\$2 per km.}\\\\ \\text{Which rule gives the cost}\\\\ C\\text{ dollars for }d\\text{ km?}",
+      "latex": "\\text{A taxi charges \\$4 plus \\$2 per km.}\\\\ \\text{Which rule gives the cost } C\\text{ dollars for } d\\text{ km?}",
       "options": [
         "C=6d",
         "C=4d+2",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A plumber charges a $60 call-out fee plus $45 per hour. Type the cost in dollars for 3 hours.",
-      "latex": "\\text{A plumber charges a \\$60 call-out}\\\\ \\text{fee plus \\$45 per hour.}\\\\ \\text{Type the cost in dollars}\\\\ \\text{for 3 hours.}",
+      "latex": "\\text{A plumber charges a \\$60 call-out fee plus \\$45}\\\\ \\text{per hour. Type the cost in dollars for 3 hours.}",
       "acceptedAnswers": [
         "195"
       ],
@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 30 cm candle burns down 2 cm each hour. Which rule gives its height h cm after t hours?",
-      "latex": "\\text{A 30 cm candle burns down}\\\\ \\text{2 cm each hour.}\\\\ \\text{Which rule gives its height}\\\\ h\\text{ cm after }t\\text{ hours?}",
+      "latex": "\\text{A 30 cm candle burns down 2 cm each hour.}\\\\ \\text{Which rule gives its height } h\\text{ cm after } t\\text{ hours?}",
       "options": [
         "h=30t-2",
         "h=28t",
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A phone plan costs $20 a month plus $0.10 per text. How many texts give a $35 bill?",
-      "latex": "\\text{A phone plan costs \\$20 a month}\\\\ \\text{plus \\$0.10 per text.}\\\\ \\text{How many texts give a \\$35 bill?}",
+      "latex": "\\text{A phone plan costs \\$20 a month plus \\$0.10 per}\\\\ \\text{text. How many texts give a \\$35 bill?}",
       "options": [
         "350",
         "1500",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A tank holds 500 L and drains 25 L per minute. Type how many minutes until it is empty.",
-      "latex": "\\text{A tank holds 500 L and}\\\\ \\text{drains 25 L per minute.}\\\\ \\text{Type how many minutes}\\\\ \\text{until it is empty.}",
+      "latex": "\\text{A tank holds 500 L and drains 25 L per minute.}\\\\ \\text{Type how many minutes until it is empty.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jo has $40 and saves $15 each week. After how many weeks does Jo have $160?",
-      "latex": "\\text{Jo has \\$40 and saves}\\\\ \\text{\\$15 each week.}\\\\ \\text{After how many weeks does}\\\\ \\text{Jo have \\$160?}",
+      "latex": "\\text{Jo has \\$40 and saves \\$15 each week.}\\\\ \\text{After how many weeks does Jo have \\$160?}",
       "options": [
         "8",
         "7",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A gym costs C = 3n + 10 dollars for n visits. What does the 10 mean?",
-      "latex": "\\text{A gym costs }C=3n+10\\text{ dollars}\\\\ \\text{for }n\\text{ visits.}\\\\ \\text{What does the 10 mean?}",
+      "latex": "\\text{A gym costs } C=3n+10\\text{ dollars for } n\\text{ visits.}\\\\ \\text{What does the 10 mean?}",
       "options": [
         "\\text{A fixed joining fee of \\$10}",
         "\\text{\\$10 per visit}",
@@ -773,7 +773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Hire costs C = 25h + 40 dollars for h hours. Type the cost of 4 hours in dollars.",
-      "latex": "\\text{Hire costs }C=25h+40\\text{ dollars}\\\\ \\text{for }h\\text{ hours.}\\\\ \\text{Type the cost}\\\\ \\text{of 4 hours in dollars.}",
+      "latex": "\\text{Hire costs } C=25h+40\\text{ dollars for } h\\text{ hours.}\\\\ \\text{Type the cost of 4 hours in dollars.}",
       "acceptedAnswers": [
         "140"
       ],
@@ -789,7 +789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A plant is 5 cm tall and grows 3 cm each week. When is it 26 cm tall?",
-      "latex": "\\text{A plant is 5 cm tall and}\\\\ \\text{grows 3 cm each week.}\\\\ \\text{When is it 26 cm tall?}",
+      "latex": "\\text{A plant is 5 cm tall and grows 3 cm each week.}\\\\ \\text{When is it 26 cm tall?}",
       "options": [
         "\\text{After 8 weeks}",
         "\\text{After 21 weeks}",
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which table shows a taxi fare of $3 plus $2 per km?",
-      "latex": "\\text{Which table shows a taxi fare}\\\\ \\text{of \\$3 plus \\$2 per km?}",
+      "latex": "\\text{Which table shows a taxi fare of \\$3}\\\\ \\text{plus \\$2 per km?}",
       "options": [
         "d:\\ 1,\\ 2,\\ 3;\\ \\ C:\\ 2,\\ 4,\\ 6",
         "d:\\ 1,\\ 2,\\ 3;\\ \\ C:\\ 5,\\ 7,\\ 9",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "F = 1.8C + 32 changes °C to °F. Type the °F value for 25 °C.",
-      "latex": "F=1.8C+32\\text{ changes \\text{\\textdegree}C to \\text{\\textdegree}F.}\\\\ \\text{Type the \\text{\\textdegree}F value for 25 \\text{\\textdegree}C.}",
+      "latex": "F=1.8C+32\\text{ changes \\text{\\textdegree}C}\\\\ \\text{to \\text{\\textdegree}F.}\\\\ \\text{Type the \\text{\\textdegree}F value for}\\\\ \\text{25 \\text{\\textdegree}C.}",
       "acceptedAnswers": [
         "77"
       ],
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car has 50 L of fuel and uses 8 L per 100 km. Which rule gives the fuel F L after d hundred km?",
-      "latex": "\\text{A car has 50 L of fuel and}\\\\ \\text{uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel }F\\text{ L}\\\\ \\text{after }d\\text{ hundred km?}",
+      "latex": "\\text{A car has 50 L of fuel and uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel } F\\text{ L after } d\\text{ hundred km?}",
       "options": [
         "F=8d+50",
         "F=42d",
@@ -859,7 +859,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Power costs $1.20 a day plus $0.30 per kWh. What is the cost for a day with 10 kWh?",
-      "latex": "\\text{Power costs \\$1.20 a day}\\\\ \\text{plus \\$0.30 per kWh.}\\\\ \\text{What is the cost for}\\\\ \\text{a day with 10 kWh?}",
+      "latex": "\\text{Power costs \\$1.20 a day plus \\$0.30 per kWh.}\\\\ \\text{What is the cost for a day with 10 kWh?}",
       "options": [
         "\\text{\\$3.00}",
         "\\text{\\$15.00}",
@@ -877,7 +877,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A lift starts 40 m up and goes down 2.5 m each second. Type its height after 6 seconds, in metres.",
-      "latex": "\\text{A lift starts 40 m up and goes}\\\\ \\text{down 2.5 m each second.}\\\\ \\text{Type its height after}\\\\ \\text{6 seconds, in metres.}",
+      "latex": "\\text{A lift starts 40 m up and}\\\\ \\text{goes down 2.5 m each second.}\\\\ \\text{Type its height after 6 seconds, in metres.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What does the graph of cost against items look like for $5 per item and no fixed fee?",
-      "latex": "\\text{What does the graph of cost}\\\\ \\text{against items look like for \\$5 per}\\\\ \\text{item and no fixed fee?}",
+      "latex": "\\text{What does the graph of cost against items look}\\\\ \\text{like for \\$5 per item and no fixed fee?}",
       "options": [
         "\\text{A straight line starting at 5}",
         "\\text{A straight line through the origin}",
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A pool has 1200 L of water in it and fills at 150 L per minute. Type the minutes until it has 3000 L.",
-      "latex": "\\text{A pool has 1200 L of water in it}\\\\ \\text{and fills at 150 L per minute.}\\\\ \\text{Type the minutes until}\\\\ \\text{it has 3000 L.}",
+      "latex": "\\text{A pool has 1200 L of water in it}\\\\ \\text{and fills at 150 L per minute.}\\\\ \\text{Type the minutes until it has 3000 L.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Pay is $18 per hour plus a $50 bonus. Sam earns $230. How many hours did Sam work?",
-      "latex": "\\text{Pay is \\$18 per hour plus}\\\\ \\text{a \\$50 bonus.}\\\\ \\text{Sam earns \\$230.}\\\\ \\text{How many hours did Sam work?}",
+      "latex": "\\text{Pay is \\$18 per hour plus}\\\\ \\text{a \\$50 bonus.}\\\\ \\text{Sam earns \\$230. How many hours did Sam work?}",
       "options": [
         "10",
         "9",
@@ -963,7 +963,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In y = mx + c, what does m tell you?",
-      "latex": "\\text{In }y=mx+c\\text{, what does }m\\text{ tell you?}",
+      "latex": "\\text{In } y=mx+c\\text{, what does } m\\text{ tell you?}",
       "options": [
         "\\text{How steep the line is}",
         "\\text{How long the line is}",
@@ -981,7 +981,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line goes through (1,3) and (3,11). Type how much y increases when x increases by 1.",
-      "latex": "\\text{A line goes through}\\\\ (1,3)\\text{ and }(3,11)\\text{.}\\\\ \\text{Type how much }y\\text{ increases}\\\\ \\text{when }x\\text{ increases by 1.}",
+      "latex": "\\text{A line goes through}\\\\ (1,3)\\text{ and }(3,11)\\text{.}\\\\ \\text{Type how much } y\\text{ increases when } x\\text{ increases by 1.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -997,7 +997,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the gradient of the line through (0,2) and (4,10)?",
-      "latex": "\\text{What is the gradient of the line}\\\\ \\text{through }(0,2)\\text{ and }(4,10)\\text{?}",
+      "latex": "\\text{What is the gradient of the line through}\\\\ (0,2)\\text{ and } (4,10)\\text{?}",
       "options": [
         "2",
         "8",
@@ -1033,7 +1033,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line has gradient −2 and passes through (0,5). Type y when x = 4.",
-      "latex": "\\text{A line has gradient }{-}2\\text{ and}\\\\ \\text{passes through }(0,5)\\text{.}\\\\ \\text{Type }y\\text{ when }x=4\\text{.}",
+      "latex": "\\text{A line has gradient } {-}2\\text{ and passes through } (0,5)\\text{.}\\\\ \\text{Type } y\\text{ when } x=4\\text{.}",
       "acceptedAnswers": [
         "-3"
       ],
@@ -1049,7 +1049,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the gradient of y = 7 − 3x?",
-      "latex": "\\text{What is the gradient of }y=7-3x\\text{?}",
+      "latex": "\\text{What is the gradient of } y=7-3x\\text{?}",
       "options": [
         "-3",
         "3",
@@ -1101,7 +1101,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which line has a negative gradient?",
-      "latex": "\\text{Which line has}\\\\ \\text{a negative gradient?}",
+      "latex": "\\text{Which line has a negative gradient?}",
       "options": [
         "y=4",
         "y=2x-4",
@@ -1119,7 +1119,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which line has gradient 3 and passes through (0,−1)?",
-      "latex": "\\text{Which line has gradient 3 and}\\\\ \\text{passes through }(0,-1)\\text{?}",
+      "latex": "\\text{Which line has gradient 3 and passes}\\\\ \\text{through } (0,-1)\\text{?}",
       "options": [
         "y=-x+3",
         "y=3x-1",
@@ -1137,7 +1137,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The line y = mx + 2 passes through (3,14). Type the value of m.",
-      "latex": "\\text{The line }y=mx+2\\text{ passes}\\\\ \\text{through }(3,14)\\text{.}\\\\ \\text{Type the value of }m\\text{.}",
+      "latex": "\\text{The line } y=mx+2\\text{ passes}\\\\ \\text{through }(3,14)\\text{.}\\\\ \\text{Type the value of } m\\text{.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1171,7 +1171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which two points lie on a line with gradient 2?",
-      "latex": "\\text{Which two points lie on a}\\\\ \\text{line with gradient 2?}",
+      "latex": "\\text{Which two points lie on a line with gradient 2?}",
       "options": [
         "(1,3)\\text{ and }(3,4)",
         "(2,5)\\text{ and }(3,9)",
@@ -1189,7 +1189,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a table, x is 0, 2, 4, 6 and y is 10, 7, 4, 1. Type y when x = 8.",
-      "latex": "\\text{In a table, }x\\text{ is 0, 2, 4, 6 and}\\\\ y\\text{ is 10, 7, 4, 1.}\\\\ \\text{Type }y\\text{ when }x=8\\text{.}",
+      "latex": "\\text{In a table, } x\\text{ is 0, 2, 4, 6 and}\\\\ y\\text{ is 10, 7, 4, 1.}\\\\ \\text{Type } y\\text{ when } x=8\\text{.}",
       "acceptedAnswers": [
         "-2"
       ],
@@ -1223,7 +1223,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Where does y = −1/2x + 6 cross the x-axis?",
-      "latex": "\\text{Where does }y=-\\dfrac{1}{2}x+6\\\\ \\text{cross the }x\\text{-axis?}",
+      "latex": "\\text{Where does } y=-\\dfrac{1}{2}x+6\\text{ cross the } x\\text{ -axis?}",
       "options": [
         "(-12,0)",
         "(3,0)",
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A line through (0,3) has gradient 2/3. Type y when x = 9.",
-      "latex": "\\text{A line through }(0,3)\\text{ has}\\\\ \\text{gradient }\\dfrac{2}{3}\\text{.}\\\\ \\text{Type }y\\text{ when }x=9\\text{.}",
+      "latex": "\\text{A line through } (0,3)\\text{ has}\\\\ \\text{gradient }\\dfrac{2}{3}\\text{.}\\\\ \\text{Type } y\\text{ when } x=9\\text{.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -1257,7 +1257,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which describes the line y = −x?",
-      "latex": "\\text{Which describes the line }y=-x\\text{?}",
+      "latex": "\\text{Which describes the line } y=-x\\text{?}",
       "options": [
         "\\text{Through the origin, going up}",
         "\\text{Through the origin, going down}",
@@ -1275,7 +1275,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Where do y = 2x + 1 and y = x + 4 meet?",
-      "latex": "\\text{Where do }y=2x+1\\text{ and }y=x+4\\text{ meet?}",
+      "latex": "\\text{Where do } y=2x+1\\text{ and } y=x+4\\text{ meet?}",
       "options": [
         "(3,7)",
         "(4,9)",
@@ -1293,7 +1293,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 5x − 3 and y = 2x + 9 meet. Type the x coordinate.",
-      "latex": "y=5x-3\\text{ and }y=2x+9\\text{ meet.}\\\\ \\text{Type the }x\\text{ coordinate.}",
+      "latex": "y=5x-3\\text{ and } y=2x+9\\text{ meet. Type the } x\\text{ coordinate.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1327,7 +1327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The line y = 2x + c passes through (1,5). What is c?",
-      "latex": "\\text{The line }y=2x+c\\text{ passes}\\\\ \\text{through }(1,5)\\text{.}\\\\ \\text{What is }c\\text{?}",
+      "latex": "\\text{The line } y=2x+c\\text{ passes}\\\\ \\text{through }(1,5)\\text{.}\\\\ \\text{What is } c\\text{?}",
       "options": [
         "7",
         "2",
@@ -1345,7 +1345,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = ax + 4 is parallel to y = 6x − 1. Type the value of a.",
-      "latex": "y=ax+4\\text{ is parallel to }y=6x-1\\text{.}\\\\ \\text{Type the value of }a\\text{.}",
+      "latex": "y=ax+4\\text{ is parallel to } y=6x-1\\text{.}\\\\ \\text{Type the value of } a\\text{.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1361,7 +1361,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which line is parallel to y = −2x + 5 and passes through (0,1)?",
-      "latex": "\\text{Which line is parallel to }y=-2x+5\\\\ \\text{and passes through }(0,1)\\text{?}",
+      "latex": "\\text{Which line is parallel to } y=-2x+5\\text{ and passes}\\\\ \\text{through } (0,1)\\text{?}",
       "options": [
         "y=2x+1",
         "y=-2x+5",
@@ -1379,7 +1379,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Where do y = 4 and x = −3 meet?",
-      "latex": "\\text{Where do }y=4\\text{ and }x=-3\\text{ meet?}",
+      "latex": "\\text{Where do } y=4\\text{ and } x=-3\\text{ meet?}",
       "options": [
         "(-3,0)",
         "(-3,4)",
@@ -1397,7 +1397,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = x + 2 and y = −x + 10 cross. Type the y coordinate.",
-      "latex": "y=x+2\\text{ and }y=-x+10\\text{ cross.}\\\\ \\text{Type the }y\\text{ coordinate.}",
+      "latex": "y=x+2\\text{ and } y=-x+10\\text{ cross. Type the } y\\text{ coordinate.}",
       "acceptedAnswers": [
         "6"
       ],
@@ -1413,7 +1413,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Plan A costs C = 5n + 20 and plan B costs C = 9n. For how many items n do they cost the same?",
-      "latex": "\\text{Plan A costs }C=5n+20\\text{ and}\\\\ \\text{plan B costs }C=9n\\text{.}\\\\ \\text{For how many items }n\\\\ \\text{do they cost the same?}",
+      "latex": "\\text{Plan A costs } C=5n+20\\text{ and plan B costs } C=9n\\text{.}\\\\ \\text{For how many items } n\\text{ do they cost the same?}",
       "options": [
         "4",
         "2.2",
@@ -1449,7 +1449,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The line y = −3x + c passes through (2,1). Type the value of c.",
-      "latex": "\\text{The line }y=-3x+c\\text{ passes}\\\\ \\text{through }(2,1)\\text{.}\\\\ \\text{Type the value of }c\\text{.}",
+      "latex": "\\text{The line } y=-3x+c\\text{ passes}\\\\ \\text{through }(2,1)\\text{.}\\\\ \\text{Type the value of } c\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1483,7 +1483,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Where does y = 3x − 6 cross the x-axis?",
-      "latex": "\\text{Where does }y=3x-6\\text{ cross}\\\\ \\text{the }x\\text{-axis?}",
+      "latex": "\\text{Where does } y=3x-6\\text{ cross the } x\\text{ -axis?}",
       "options": [
         "(6,0)",
         "(-2,0)",
@@ -1501,7 +1501,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y = 2x and y = 12 − x meet. Type the x coordinate.",
-      "latex": "y=2x\\text{ and }y=12-x\\text{ meet.}\\\\ \\text{Type the }x\\text{ coordinate.}",
+      "latex": "y=2x\\text{ and } y=12-x\\text{ meet. Type the } x\\text{ coordinate.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -1517,7 +1517,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "For x greater than 3, which gives the larger y value?",
-      "latex": "\\text{For }x\\text{ greater than 3, which}\\\\ \\text{gives the larger }y\\text{ value?}",
+      "latex": "\\text{For } x\\text{ greater than 3, which gives the}\\\\ \\text{larger } y\\text{ value?}",
       "options": [
         "y=2x+1",
         "\\text{They are always equal}",
@@ -1535,7 +1535,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A line has gradient 0. Which could be its rule?",
-      "latex": "\\text{A line has gradient 0.}\\\\ \\text{Which could be its rule?}",
+      "latex": "\\text{A line has gradient 0. Which could be its rule?}",
       "options": [
         "x=5",
         "y=5x",
@@ -1553,7 +1553,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The line through (1,2) and (3,8) is y = mx + c. Type the value of c.",
-      "latex": "\\text{The line through }(1,2)\\text{ and}\\\\ (3,8)\\text{ is }y=mx+c\\text{.}\\\\ \\text{Type the value of }c\\text{.}",
+      "latex": "\\text{The line through } (1,2)\\text{ and}\\\\ (3,8)\\text{ is }y=mx+c\\text{.}\\\\ \\text{Type the value of } c\\text{.}",
       "acceptedAnswers": [
         "-1"
       ],
@@ -1569,7 +1569,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many points do y = 3x + 2 and 2y = 6x + 4 share?",
-      "latex": "\\text{How many points do }y=3x+2\\\\ \\text{and }2y=6x+4\\text{ share?}",
+      "latex": "\\text{How many points do } y=3x+2\\text{ and } 2y=6x+4\\text{ share?}",
       "options": [
         "\\text{Two}",
         "\\text{Infinitely many}",
@@ -1587,7 +1587,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $30 000 car loses $2500 of value each year. When is it worth $10 000?",
-      "latex": "\\text{A \\$30 000 car loses \\$2500 of}\\\\ \\text{value each year.}\\\\ \\text{When is it worth \\$10 000?}",
+      "latex": "\\text{A \\$30 000 car loses \\$2500 of value each year.}\\\\ \\text{When is it worth \\$10 000?}",
       "options": [
         "\\text{After 10 years}",
         "\\text{After 12 years}",
@@ -1605,7 +1605,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A spring is 12 cm long and stretches 1.5 cm for each kg hung on it. Type its length with 6 kg, in cm.",
-      "latex": "\\text{A spring is 12 cm long and}\\\\ \\text{stretches 1.5 cm for each}\\\\ \\text{kg hung on it.}\\\\ \\text{Type its length with 6 kg, in cm.}",
+      "latex": "\\text{A spring is 12 cm long and stretches}\\\\ \\text{1.5 cm for each kg hung on it.}\\\\ \\text{Type its length with 6 kg, in cm.}",
       "acceptedAnswers": [
         "21"
       ],
@@ -1621,7 +1621,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tank holds W = 800 − 40t litres after t minutes. What does the −40 mean?",
-      "latex": "\\text{A tank holds }W=800-40t\\text{ litres}\\\\ \\text{after }t\\text{ minutes.}\\\\ \\text{What does the }{-}40\\text{ mean?}",
+      "latex": "\\text{A tank holds } W=800-40t\\text{ litres after } t\\text{ minutes.}\\\\ \\text{What does the } {-}40\\text{ mean?}",
       "options": [
         "\\text{40 L drains out each minute}",
         "\\text{40 L is added each minute}",
@@ -1639,7 +1639,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Taxi A charges $5 plus $2 per km. Taxi B charges $2 plus $2.50 per km. For which trips is A cheaper?",
-      "latex": "\\text{Taxi A charges \\$5 plus \\$2 per km.}\\\\ \\text{Taxi B charges \\$2 plus}\\\\ \\text{\\$2.50 per km.}\\\\ \\text{For which trips is A cheaper?}",
+      "latex": "\\text{Taxi A charges \\$5 plus \\$2 per km.}\\\\ \\text{Taxi B charges \\$2 plus \\$2.50 per km.}\\\\ \\text{For which trips is A cheaper?}",
       "options": [
         "\\text{Exactly 6 km}",
         "\\text{Never}",
@@ -1657,7 +1657,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "F = 1.8C + 32. Type the Celsius temperature when F = 50.",
-      "latex": "F=1.8C+32\\text{.}\\\\ \\text{Type the Celsius}\\\\ \\text{temperature when }F=50\\text{.}",
+      "latex": "F=1.8C+32\\text{.}\\\\ \\text{Type the Celsius temperature when } F=50\\text{.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -1673,7 +1673,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A plan costs $25 for the first 1 GB, then $5 per extra GB. Which rule gives the cost C for g GB?",
-      "latex": "\\text{A plan costs \\$25 for the first}\\\\ \\text{1 GB, then \\$5 per extra GB.}\\\\ \\text{Which rule gives the}\\\\ \\text{cost }C\\text{ for }g\\text{ GB?}",
+      "latex": "\\text{A plan costs \\$25 for the first 1 GB, then \\$5 per}\\\\ \\text{extra GB. Which rule gives the cost } C\\text{ for } g\\text{ GB?}",
       "options": [
         "C=5g+25",
         "C=5g+20",
@@ -1691,7 +1691,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Hire costs $50 for 0 hours, $80 for 2 hours and $110 for 4 hours. What is the hourly rate?",
-      "latex": "\\text{Hire costs \\$50 for 0 hours,}\\\\ \\text{\\$80 for 2 hours and}\\\\ \\text{\\$110 for 4 hours.}\\\\ \\text{What is the hourly rate?}",
+      "latex": "\\text{Hire costs \\$50 for 0 hours, \\$80 for 2 hours and}\\\\ \\text{\\$110 for 4 hours. What is the hourly rate?}",
       "options": [
         "\\text{\\$25}",
         "\\text{\\$50}",
@@ -1709,7 +1709,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A runner is 400 m from the finish and runs 5 m each second. Type how many seconds until the runner is 150 m from the finish.",
-      "latex": "\\text{A runner is 400 m from the finish}\\\\ \\text{and runs 5 m each second.}\\\\ \\text{Type how many seconds until the}\\\\ \\text{runner is 150 m from the finish.}",
+      "latex": "\\text{A runner is 400 m from the}\\\\ \\text{finish and runs 5 m each second.}\\\\ \\text{Type how many seconds until the runner is 150 m}\\\\ \\text{from the finish.}",
       "acceptedAnswers": [
         "50"
       ],
@@ -1725,7 +1725,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "D = 80t gives a car’s distance in km after t hours. Which graph matches?",
-      "latex": "D=80t\\text{ gives a car’s distance}\\\\ \\text{in km after }t\\text{ hours.}\\\\ \\text{Which graph matches?}",
+      "latex": "D=80t\\text{ gives a car’s distance in km after } t\\text{ hours.}\\\\ \\text{Which graph matches?}",
       "options": [
         "\\text{Through the origin, up 80 per hour}",
         "\\text{Starts at 80, down 1 per hour}",
@@ -1743,7 +1743,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ice at −12 °C warms by 3 °C each minute. After how many minutes is it at 0 °C?",
-      "latex": "\\text{Ice at }{-}12\\text{ \\text{\\textdegree}C warms}\\\\ \\text{by 3 \\text{\\textdegree}C each minute.}\\\\ \\text{After how many minutes}\\\\ \\text{is it at 0 \\text{\\textdegree}C?}",
+      "latex": "\\text{Ice at } {-}12\\text{ \\text{\\textdegree}C warms}\\\\ \\text{by 3 \\text{\\textdegree}C each minute.}\\\\ \\text{After how many minutes is it at}\\\\ \\text{0 \\text{\\textdegree}C?}",
       "options": [
         "3",
         "9",
@@ -1761,7 +1761,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Club: $40 a year plus $8 per movie. No club: $13 per movie. Type how many movies make both cost the same.",
-      "latex": "\\text{Club: \\$40 a year plus}\\\\ \\text{\\$8 per movie.}\\\\ \\text{No club: \\$13 per movie.}\\\\ \\text{Type how many movies make}\\\\ \\text{both cost the same.}",
+      "latex": "\\text{Club: \\$40 a year plus \\$8 per}\\\\ \\text{movie. No club: \\$13 per movie.}\\\\ \\text{Type how many movies make both cost the same.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -1777,7 +1777,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A climber’s height is h = 150 − 0.5t metres after t seconds. How long until the climber reaches the ground?",
-      "latex": "\\text{A climber’s height}\\\\ \\text{is }h=150-0.5t\\text{ metres}\\\\ \\text{after }t\\text{ seconds.}\\\\ \\text{How long until the climber}\\\\ \\text{reaches the ground?}",
+      "latex": "\\text{A climber’s height is } h=150-0.5t\\\\ \\text{metres after } t\\text{ seconds.}\\\\ \\text{How long until the climber reaches the ground?}",
       "options": [
         "\\text{75 s}",
         "\\text{150 s}",
@@ -1795,7 +1795,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A cost graph passes through (10,50) and (30,90), items against dollars. What is the cost per item?",
-      "latex": "\\text{A cost graph passes through}\\\\ (10,50)\\text{ and }(30,90)\\text{, items}\\\\ \\text{against dollars.}\\\\ \\text{What is the cost per item?}",
+      "latex": "\\text{A cost graph passes through } (10,50)\\text{ and } (30,90)\\text{,}\\\\ \\text{items against dollars. What is the cost per item?}",
       "options": [
         "\\text{\\$4}",
         "\\text{\\$2}",
@@ -1813,7 +1813,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A cost graph passes through (10,50) and (30,90), items against dollars. Type the cost in dollars for 0 items.",
-      "latex": "\\text{A cost graph passes through}\\\\ (10,50)\\text{ and }(30,90)\\text{, items}\\\\ \\text{against dollars.}\\\\ \\text{Type the cost in dollars}\\\\ \\text{for 0 items.}",
+      "latex": "\\text{A cost graph passes through } (10,50)\\\\ \\text{and } (30,90)\\text{, items against dollars.}\\\\ \\text{Type the cost in dollars for 0 items.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -1829,7 +1829,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After 0 hours there are 120 km to go. After 2 hours there are 40 km to go. Which rule fits?",
-      "latex": "\\text{After 0 hours there are}\\\\ \\text{120 km to go.}\\\\ \\text{After 2 hours there are}\\\\ \\text{40 km to go.}\\\\ \\text{Which rule fits?}",
+      "latex": "\\text{After 0 hours there are 120 km to go.}\\\\ \\text{After 2 hours there are 40 km to go.}\\\\ \\text{Which rule fits?}",
       "options": [
         "D=120-80t",
         "D=120-40t",
@@ -1847,7 +1847,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A shop’s profit is P = 12n − 300 dollars for n items sold. How many items must it sell to break even?",
-      "latex": "\\text{A shop’s profit}\\\\ \\text{is }P=12n-300\\text{ dollars}\\\\ \\text{for }n\\text{ items sold.}\\\\ \\text{How many items must}\\\\ \\text{it sell to break even?}",
+      "latex": "\\text{A shop’s profit is } P=12n-300\\text{ dollars for } n\\text{ items}\\\\ \\text{sold. How many items must it sell to break even?}",
       "options": [
         "25",
         "36",
@@ -1865,7 +1865,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Candle A is 20 cm and burns 2 cm per hour. Candle B is 14 cm and burns 0.5 cm per hour. Type the hours until they match.",
-      "latex": "\\text{Candle A is 20 cm and}\\\\ \\text{burns 2 cm per hour.}\\\\ \\text{Candle B is 14 cm and burns}\\\\ \\text{0.5 cm per hour.}\\\\ \\text{Type the hours until they match.}",
+      "latex": "\\text{Candle A is 20 cm and burns 2 cm per hour.}\\\\ \\text{Candle B is 14 cm and burns 0.5 cm per hour.}\\\\ \\text{Type the hours until they match.}",
       "acceptedAnswers": [
         "4"
       ],

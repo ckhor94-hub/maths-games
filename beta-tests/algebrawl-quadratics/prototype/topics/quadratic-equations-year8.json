@@ -131,7 +131,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is a solution of x² = 64?",
-      "latex": "\\text{Which is a solution of }x^{2}=64\\text{?}",
+      "latex": "\\text{Which is a solution of } x^{2}=64\\text{?}",
       "options": [
         "x=-32",
         "x=-8",
@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Tom says the only solution of x² = 9 is x = 3. What has he missed?",
-      "latex": "\\text{Tom says the only solution}\\\\ \\text{of }x^{2}=9\\text{ is }x=3\\text{.}\\\\ \\text{What has he missed?}",
+      "latex": "\\text{Tom says the only solution of } x^{2}=9\\text{ is } x=3\\text{.}\\\\ \\text{What has he missed?}",
       "options": [
         "x=-9",
         "x=-3",
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has the solutions x = 7 and x = −7?",
-      "latex": "\\text{Which equation has the}\\\\ \\text{solutions }x=7\\text{ and }x=-7\\text{?}",
+      "latex": "\\text{Which equation has the solutions } x=7\\text{ and } x=-7\\text{?}",
       "options": [
         "x^{2}=14",
         "2x=14",
@@ -321,7 +321,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the first step to solve x² = 36?",
-      "latex": "\\text{What is the first step}\\\\ \\text{to solve }x^{2}=36\\text{?}",
+      "latex": "\\text{What is the first step to solve } x^{2}=36\\text{?}",
       "options": [
         "\\text{Subtract 36}",
         "\\text{Take the square root of both sides}",
@@ -425,7 +425,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the first step to solve x² + 7 = 56?",
-      "latex": "\\text{What is the first step}\\\\ \\text{to solve }x^{2}+7=56\\text{?}",
+      "latex": "\\text{What is the first step to solve } x^{2}+7=56\\text{?}",
       "options": [
         "\\text{Add 7 to both sides}",
         "\\text{Subtract 7 from both sides}",
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Lee solved x² + 4 = 20 and wrote x = ±√24. What was the mistake?",
-      "latex": "\\text{Lee solved }x^{2}+4=20\\text{ and}\\\\ \\text{wrote }x=\\pm\\sqrt{24}\\text{.}\\\\ \\text{What was the mistake?}",
+      "latex": "\\text{Lee solved } x^{2}+4=20\\text{ and}\\\\ \\text{wrote }x=\\pm\\sqrt{24}\\text{.}\\\\ \\text{What was the mistake?}",
       "options": [
         "\\text{No mistake}",
         "\\text{He added 4 instead of subtracting}",
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has area 49 cm². Which equation and side length are correct?",
-      "latex": "\\text{A square has area 49 cm².}\\\\ \\text{Which equation and side}\\\\ \\text{length are correct?}",
+      "latex": "\\text{A square has area 49 cm².}\\\\ \\text{Which equation and side length are correct?}",
       "options": [
         "s^{2}=49,\\; s=7\\text{ cm}",
         "2s=49,\\; s=24.5\\text{ cm}",
@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Why is s = −6 not a side length for a square of area 36 m²?",
-      "latex": "\\text{Why is }s=-6\\text{ not a side length for}\\\\ \\text{a square of area 36 m²?}",
+      "latex": "\\text{Why is } s=-6\\text{ not a side length for a square}\\\\ \\text{of area 36 m²?}",
       "options": [
         "\\text{A length cannot be negative}",
         "\\text{The area should be }{-}36",
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "I think of a number and square it. The answer is 64. What could my number be?",
-      "latex": "\\text{I think of a number and square it.}\\\\ \\text{The answer is 64.}\\\\ \\text{What could my number be?}",
+      "latex": "\\text{I think of a number and square it.}\\\\ \\text{The answer is 64. What could my number be?}",
       "options": [
         "8\\text{ only}",
         "8\\text{ or }{-}8",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square garden has area 100 m². Type the length of one side in metres.",
-      "latex": "\\text{A square garden has area 100 m².}\\\\ \\text{Type the length of one}\\\\ \\text{side in metres.}",
+      "latex": "\\text{A square garden has area 100 m².}\\\\ \\text{Type the length of one side in metres.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "I square a number and add 6. The answer is 31. What could my number be?",
-      "latex": "\\text{I square a number and add 6.}\\\\ \\text{The answer is 31.}\\\\ \\text{What could my number be?}",
+      "latex": "\\text{I square a number and add 6. The answer is 31.}\\\\ \\text{What could my number be?}",
       "options": [
         "5\\text{ only}",
         "25\\text{ or }{-}25",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has area 144 cm². What is its perimeter?",
-      "latex": "\\text{A square has area 144 cm².}\\\\ \\text{What is its perimeter?}",
+      "latex": "\\text{A square has area 144 cm². What is its perimeter?}",
       "options": [
         "576\\text{ cm}",
         "48\\text{ cm}",
@@ -789,7 +789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is x = −11 a solution of x² = 121?",
-      "latex": "\\text{Is }x=-11\\text{ a solution of }x^{2}=121\\text{?}",
+      "latex": "\\text{Is } x=-11\\text{ a solution of } x^{2}=121\\text{?}",
       "options": [
         "\\text{No, because }(-11)^{2}=-121",
         "\\text{No, a solution must be positive}",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I square a number and subtract 10. The answer is 39. Type the positive number.",
-      "latex": "\\text{I square a number and subtract 10.}\\\\ \\text{The answer is 39.}\\\\ \\text{Type the positive number.}",
+      "latex": "\\text{I square a number and subtract 10.}\\\\ \\text{The answer is 39. Type the positive number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is a correct way to write the solution of x² = 36?",
-      "latex": "\\text{Which is a correct way to write}\\\\ \\text{the solution of }x^{2}=36\\text{?}",
+      "latex": "\\text{Which is a correct way to write the}\\\\ \\text{solution of } x^{2}=36\\text{?}",
       "options": [
         "x=-6",
         "x=\\pm18",
@@ -859,7 +859,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square courtyard has area 400 m². How much fencing goes all the way round it?",
-      "latex": "\\text{A square courtyard has}\\\\ \\text{area 400 m².}\\\\ \\text{How much fencing goes all}\\\\ \\text{the way round it?}",
+      "latex": "\\text{A square courtyard has}\\\\ \\text{area 400 m².}\\\\ \\text{How much fencing goes all the way round it?}",
       "options": [
         "80\\text{ m}",
         "100\\text{ m}",
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ria says x² = 50 has solutions x = ±25. What should she write?",
-      "latex": "\\text{Ria says }x^{2}=50\\text{ has}\\\\ \\text{solutions }x=\\pm25\\text{.}\\\\ \\text{What should she write?}",
+      "latex": "\\text{Ria says } x^{2}=50\\text{ has}\\\\ \\text{solutions }x=\\pm25\\text{.}\\\\ \\text{What should she write?}",
       "options": [
         "x=\\pm5",
         "x=\\pm\\sqrt{50}",
@@ -981,7 +981,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "x² = 9/25. Type the positive solution as a fraction.",
-      "latex": "x^{2}=\\dfrac{9}{25}\\text{.}\\\\ \\text{Type the positive solution}\\\\ \\text{as a fraction.}",
+      "latex": "x^{2}=\\dfrac{9}{25}\\text{.}\\\\ \\text{Type the positive solution as a fraction.}",
       "acceptedAnswers": [
         "3/5",
         "0.6"
@@ -1051,7 +1051,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Between which two whole numbers is the positive solution of x² = 30?",
-      "latex": "\\text{Between which two whole numbers}\\\\ \\text{is the positive solution of }x^{2}=30\\text{?}",
+      "latex": "\\text{Between which two whole numbers is the positive}\\\\ \\text{solution of } x^{2}=30\\text{?}",
       "options": [
         "4\\text{ and }5",
         "15\\text{ and }16",
@@ -1122,7 +1122,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has exactly the solutions x = ±√11?",
-      "latex": "\\text{Which equation has exactly}\\\\ \\text{the solutions }x=\\pm\\sqrt{11}\\text{?}",
+      "latex": "\\text{Which equation has exactly the solutions } x=\\pm\\sqrt{11}\\text{?}",
       "options": [
         "2x=11",
         "x^{2}=\\sqrt{11}",
@@ -1140,7 +1140,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "x² = 81/100. Type the positive solution as a decimal.",
-      "latex": "x^{2}=\\dfrac{81}{100}\\text{.}\\\\ \\text{Type the positive}\\\\ \\text{solution as a decimal.}",
+      "latex": "x^{2}=\\dfrac{81}{100}\\text{.}\\\\ \\text{Type the positive solution as a decimal.}",
       "acceptedAnswers": [
         "0.9",
         "9/10"
@@ -1175,7 +1175,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which statement about x² = 20 is true?",
-      "latex": "\\text{Which statement about}\\\\ x^{2}=20\\text{ is true?}",
+      "latex": "\\text{Which statement about } x^{2}=20\\text{ is true?}",
       "options": [
         "\\text{It has one solution, }\\sqrt{20}",
         "\\text{It has no solutions}",
@@ -1193,7 +1193,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "y² = 4/9. Type the negative solution as a fraction.",
-      "latex": "y^{2}=\\dfrac{4}{9}\\text{.}\\\\ \\text{Type the negative solution}\\\\ \\text{as a fraction.}",
+      "latex": "y^{2}=\\dfrac{4}{9}\\text{.}\\\\ \\text{Type the negative solution as a fraction.}",
       "acceptedAnswers": [
         "-2/3"
       ],
@@ -1227,7 +1227,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The positive solution of x² = 55 is closest to which whole number?",
-      "latex": "\\text{The positive solution of }x^{2}=55\\\\ \\text{is closest to which whole number?}",
+      "latex": "\\text{The positive solution of } x^{2}=55\\text{ is closest to}\\\\ \\text{which whole number?}",
       "options": [
         "27",
         "7",
@@ -1298,7 +1298,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "x² − 1/4 = 2. Type the positive solution as a fraction.",
-      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution}\\\\ \\text{as a fraction.}",
+      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution as a fraction.}",
       "acceptedAnswers": [
         "3/2",
         "1.5"
@@ -1525,7 +1525,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ana solved x² − 8 = 1 and wrote x = 3. What is missing?",
-      "latex": "\\text{Ana solved }x^{2}-8=1\\text{ and wrote }x=3\\text{.}\\\\ \\text{What is missing?}",
+      "latex": "\\text{Ana solved } x^{2}-8=1\\text{ and wrote } x=3\\text{.}\\\\ \\text{What is missing?}",
       "options": [
         "\\text{The solution }x=9",
         "\\text{Nothing}",
@@ -1595,7 +1595,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
-      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse }c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
+      "latex": "\\text{A right triangle has shorter sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse } c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
       "options": [
         "100\\text{ cm}",
         "14\\text{ cm}",
@@ -1613,7 +1613,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A right triangle has shorter sides 5 m and 12 m. Solve c² = 5² + 12² for the hypotenuse. Type the number of metres.",
-      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 5 m and 12 m.}\\\\ \\text{Solve }c^{2}=5^{2}+12^{2}\\text{ for the}\\\\ \\text{hypotenuse.}\\\\ \\text{Type the number of metres.}",
+      "latex": "\\text{A right triangle has shorter sides 5 m and}\\\\ \\text{12 m. Solve } c^{2}=5^{2}+12^{2}\\text{ for the hypotenuse.}\\\\ \\text{Type the number of metres.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1647,7 +1647,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
-      "latex": "\\text{A right triangle has hypotenuse}\\\\ \\text{10 cm and one side 6 cm.}\\\\ \\text{The other side }b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
+      "latex": "\\text{A right triangle has hypotenuse 10 cm and one side}\\\\ \\text{6 cm. The other side } b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
       "options": [
         "8\\text{ cm}",
         "\\sqrt{136}\\text{ cm}",
@@ -1681,7 +1681,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Two squares have areas x² and 16 cm². Together they cover 41 cm². Find x.",
-      "latex": "\\text{Two squares have areas}\\\\ x^{2}\\text{ and 16 cm².}\\\\ \\text{Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
+      "latex": "\\text{Two squares have areas } x^{2}\\text{ and 16 cm².}\\\\ \\text{Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
       "options": [
         "25\\text{ cm}",
         "5\\text{ cm}",
@@ -1699,7 +1699,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The area of a square is 10 cm² more than 54 cm². How long is each side?",
-      "latex": "\\text{The area of a square}\\\\ \\text{is 10 cm² more than 54 cm².}\\\\ \\text{How long is each side?}",
+      "latex": "\\text{The area of a square is 10 cm² more than 54 cm².}\\\\ \\text{How long is each side?}",
       "options": [
         "\\sqrt{44}\\text{ cm}",
         "16\\text{ cm}",
@@ -1717,7 +1717,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A right triangle has shorter sides 9 cm and 12 cm. Solve c² = 9² + 12². Type the hypotenuse in cm.",
-      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
+      "latex": "\\text{A right triangle has shorter sides 9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1733,7 +1733,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has perimeter 36 cm. A second square has double the area. What is the area of the second square?",
-      "latex": "\\text{A square has perimeter 36 cm.}\\\\ \\text{A second square has}\\\\ \\text{double the area.}\\\\ \\text{What is the area of the}\\\\ \\text{second square?}",
+      "latex": "\\text{A square has perimeter 36 cm.}\\\\ \\text{A second square has double the area.}\\\\ \\text{What is the area of the second square?}",
       "options": [
         "72\\text{ cm}^{2}",
         "81\\text{ cm}^{2}",
@@ -1751,7 +1751,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has area 162 cm². Between which two whole numbers is its side length?",
-      "latex": "\\text{A square has area 162 cm².}\\\\ \\text{Between which two whole numbers}\\\\ \\text{is its side length?}",
+      "latex": "\\text{A square has area 162 cm².}\\\\ \\text{Between which two whole numbers is}\\\\ \\text{its side length?}",
       "options": [
         "12\\text{ and }13",
         "80\\text{ and }81",
@@ -1769,7 +1769,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square window has area 9/16 m². Type its side length in metres as a fraction.",
-      "latex": "\\text{A square window has area }\\dfrac{9}{16}\\text{ m².}\\\\ \\text{Type its side length}\\\\ \\text{in metres as a fraction.}",
+      "latex": "\\text{A square window has area } \\dfrac{9}{16}\\text{ m².}\\\\ \\text{Type its side length in metres as a fraction.}",
       "acceptedAnswers": [
         "3/4",
         "0.75"
@@ -1786,7 +1786,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has legs 1 m and 2 m. Use c² = 1² + 2² to find the exact hypotenuse.",
-      "latex": "\\text{A right triangle has}\\\\ \\text{legs 1 m and 2 m.}\\\\ \\text{Use }c^{2}=1^{2}+2^{2}\\text{ to find the}\\\\ \\text{exact hypotenuse.}",
+      "latex": "\\text{A right triangle has legs 1 m and 2 m.}\\\\ \\text{Use } c^{2}=1^{2}+2^{2}\\text{ to find the exact hypotenuse.}",
       "options": [
         "3\\text{ m}",
         "\\sqrt{5}\\text{ m}",
@@ -1804,7 +1804,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A right triangle has shorter sides 8 cm and 15 cm. Use c² = 8² + 15² to find the hypotenuse.",
-      "latex": "\\text{A right triangle has shorter}\\\\ \\text{sides 8 cm and 15 cm.}\\\\ \\text{Use }c^{2}=8^{2}+15^{2}\\text{ to find}\\\\ \\text{the hypotenuse.}",
+      "latex": "\\text{A right triangle has shorter sides 8 cm and 15 cm.}\\\\ \\text{Use } c^{2}=8^{2}+15^{2}\\text{ to find the hypotenuse.}",
       "options": [
         "17\\text{ cm}",
         "289\\text{ cm}",
@@ -1822,7 +1822,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has side s cm. When 11 cm² is added to its area the total is 60 cm². Solve s² + 11 = 60. Type s.",
-      "latex": "\\text{A square has side }s\\text{ cm.}\\\\ \\text{When 11 cm² is added to its area}\\\\ \\text{the total is 60 cm².}\\\\ \\text{Solve }s^{2}+11=60\\text{. Type }s\\text{.}",
+      "latex": "\\text{A square has side } s\\text{ cm.}\\\\ \\text{When 11 cm² is added to its area the total is 60}\\\\ \\text{cm². Solve } s^{2}+11=60\\text{. Type } s\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1838,7 +1838,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A ladder 5 m long leans on a wall. Its foot is 3 m from the wall. How high up the wall does it reach? Use h² + 3² = 5².",
-      "latex": "\\text{A ladder 5 m long leans on a wall.}\\\\ \\text{Its foot is 3 m from the wall.}\\\\ \\text{How high up the wall}\\\\ \\text{does it reach?}\\\\ \\text{Use }h^{2}+3^{2}=5^{2}\\text{.}",
+      "latex": "\\text{A ladder 5 m long leans on a wall.}\\\\ \\text{Its foot is 3 m from the wall.}\\\\ \\text{How high up the wall does it reach?}\\\\ \\text{Use }h^{2}+3^{2}=5^{2}\\text{.}",
       "options": [
         "\\sqrt{34}\\text{ m}",
         "2\\text{ m}",
@@ -1856,7 +1856,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has the same area as a 4 cm by 9 cm rectangle. What is the side length of the square?",
-      "latex": "\\text{A square has the same area as a}\\\\ \\text{4 cm by 9 cm rectangle.}\\\\ \\text{What is the side length}\\\\ \\text{of the square?}",
+      "latex": "\\text{A square has the same area as a 4 cm by 9 cm}\\\\ \\text{rectangle. What is the side length of the square?}",
       "options": [
         "36\\text{ cm}",
         "6\\text{ cm}",
@@ -1891,7 +1891,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has an area 3 cm² less than 52 cm². How long is each side?",
-      "latex": "\\text{A square has an area 3 cm²}\\\\ \\text{less than 52 cm².}\\\\ \\text{How long is each side?}",
+      "latex": "\\text{A square has an area 3 cm² less than 52 cm².}\\\\ \\text{How long is each side?}",
       "options": [
         "\\sqrt{55}\\text{ cm}",
         "13\\text{ cm}",

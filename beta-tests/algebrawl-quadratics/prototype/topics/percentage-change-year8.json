@@ -183,7 +183,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation increases $80 by 10%?",
-      "latex": "\\text{Which calculation}\\\\ \\text{increases \\$80 by 10\\%?}",
+      "latex": "\\text{Which calculation increases \\$80 by 10\\%?}",
       "options": [
         "80\\times1.01",
         "80\\times1.1",
@@ -201,7 +201,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A multiplier is 1.4. Type the percentage increase.",
-      "latex": "\\text{A multiplier is 1.4.}\\\\ \\text{Type the percentage increase.}",
+      "latex": "\\text{A multiplier is 1.4. Type the percentage increase.}",
       "acceptedAnswers": [
         "40"
       ],
@@ -253,7 +253,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Type the multiplier for an 8% decrease.",
-      "latex": "\\text{Type the multiplier for}\\\\ \\text{an 8\\% decrease.}",
+      "latex": "\\text{Type the multiplier for an 8\\% decrease.}",
       "acceptedAnswers": [
         "0.92"
       ],
@@ -269,7 +269,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which multiplier leaves an amount unchanged?",
-      "latex": "\\text{Which multiplier leaves}\\\\ \\text{an amount unchanged?}",
+      "latex": "\\text{Which multiplier leaves an amount unchanged?}",
       "options": [
         "0.1",
         "0",
@@ -287,7 +287,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What does a multiplier of 1.025 do?",
-      "latex": "\\text{What does a multiplier}\\\\ \\text{of 1.025 do?}",
+      "latex": "\\text{What does a multiplier of 1.025 do?}",
       "options": [
         "\\text{Decreases by 2.5\\%}",
         "\\text{Increases by 2.5\\%}",
@@ -409,7 +409,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Increase 80 kg by 12.5%. Type the new mass in kg.",
-      "latex": "\\text{Increase 80 kg by 12.5\\%.}\\\\ \\text{Type the new mass in kg.}",
+      "latex": "\\text{Increase 80 kg by 12.5\\%. Type the new mass in kg.}",
       "acceptedAnswers": [
         "90"
       ],
@@ -495,7 +495,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which calculation gives the price of a $90 item after 40% off?",
-      "latex": "\\text{Which calculation gives the price}\\\\ \\text{of a \\$90 item after 40\\% off?}",
+      "latex": "\\text{Which calculation gives the price of a \\$90 item}\\\\ \\text{after 40\\% off?}",
       "options": [
         "90\\times0.6",
         "90-40",
@@ -513,7 +513,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A 250 mL drink comes with 20% extra free. Type the new volume in mL.",
-      "latex": "\\text{A 250 mL drink comes with}\\\\ \\text{20\\% extra free.}\\\\ \\text{Type the new volume in mL.}",
+      "latex": "\\text{A 250 mL drink comes with 20\\% extra free.}\\\\ \\text{Type the new volume in mL.}",
       "acceptedAnswers": [
         "300"
       ],
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $35 meal has a 10% surcharge added. What is the total?",
-      "latex": "\\text{A \\$35 meal has}\\\\ \\text{a 10\\% surcharge added.}\\\\ \\text{What is the total?}",
+      "latex": "\\text{A \\$35 meal has a 10\\% surcharge added.}\\\\ \\text{What is the total?}",
       "options": [
         "\\text{\\$38.50}",
         "\\text{\\$35.10}",
@@ -547,7 +547,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A car worth $24 000 loses 15% of its value in a year. What is it worth after a year?",
-      "latex": "\\text{A car worth \\$24 000 loses 15\\% of}\\\\ \\text{its value in a year.}\\\\ \\text{What is it worth after a year?}",
+      "latex": "\\text{A car worth \\$24 000 loses 15\\% of its value in a}\\\\ \\text{year. What is it worth after a year?}",
       "options": [
         "\\text{\\$27 600}",
         "\\text{\\$20 400}",
@@ -565,7 +565,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Increase 64 by 75%. Type the answer.",
-      "latex": "\\text{Increase 64 by 75\\%.}\\\\ \\text{Type the answer.}",
+      "latex": "\\text{Increase 64 by 75\\%. Type the answer.}",
       "acceptedAnswers": [
         "112"
       ],
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school of 1200 students grows by 2.5%. How many students are there now?",
-      "latex": "\\text{A school of 1200 students}\\\\ \\text{grows by 2.5\\%.}\\\\ \\text{How many students are there now?}",
+      "latex": "\\text{A school of 1200 students grows by 2.5\\%.}\\\\ \\text{How many students are there now?}",
       "options": [
         "1500",
         "1230",
@@ -617,7 +617,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Decrease 72 by 12.5%. Type the answer.",
-      "latex": "\\text{Decrease 72 by 12.5\\%.}\\\\ \\text{Type the answer.}",
+      "latex": "\\text{Decrease 72 by 12.5\\%. Type the answer.}",
       "acceptedAnswers": [
         "63"
       ],
@@ -633,7 +633,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $2.50 coffee rises in price by 8%. What is the new price?",
-      "latex": "\\text{A \\$2.50 coffee rises}\\\\ \\text{in price by 8\\%.}\\\\ \\text{What is the new price?}",
+      "latex": "\\text{A \\$2.50 coffee rises in price by 8\\%.}\\\\ \\text{What is the new price?}",
       "options": [
         "\\text{\\$0.20}",
         "\\text{\\$3.30}",
@@ -703,7 +703,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How do you find a percentage change?",
-      "latex": "\\text{How do you find}\\\\ \\text{a percentage change?}",
+      "latex": "\\text{How do you find a percentage change?}",
       "options": [
         "\\dfrac{\\text{change}}{\\text{new}}\\times100",
         "\\text{change}\\times100",
@@ -755,7 +755,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school goes from 500 students to 450. What is the percentage change?",
-      "latex": "\\text{A school goes from}\\\\ \\text{500 students to 450.}\\\\ \\text{What is the percentage change?}",
+      "latex": "\\text{A school goes from 500 students to 450.}\\\\ \\text{What is the percentage change?}",
       "options": [
         "\\text{50\\% decrease}",
         "\\text{11.1\\% decrease}",
@@ -773,7 +773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A test score improves from 60 to 75. Type the percentage increase.",
-      "latex": "\\text{A test score improves}\\\\ \\text{from 60 to 75.}\\\\ \\text{Type the percentage increase.}",
+      "latex": "\\text{A test score improves from 60 to 75.}\\\\ \\text{Type the percentage increase.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -789,7 +789,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is the biggest percentage increase?",
-      "latex": "\\text{Which is the biggest}\\\\ \\text{percentage increase?}",
+      "latex": "\\text{Which is the biggest percentage increase?}",
       "options": [
         "\\text{\\$200 to \\$250}",
         "\\text{\\$50 to \\$60}",
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A shop buys an item for $40 and sells it for $52. What is the profit as a percentage of the cost?",
-      "latex": "\\text{A shop buys an item for}\\\\ \\text{\\$40 and sells it for \\$52.}\\\\ \\text{What is the profit as a}\\\\ \\text{percentage of the cost?}",
+      "latex": "\\text{A shop buys an item for}\\\\ \\text{\\$40 and sells it for \\$52.}\\\\ \\text{What is the profit as a percentage of the cost?}",
       "options": [
         "12\\%",
         "23\\%",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A town of 8000 people falls to 7600. Type the percentage decrease.",
-      "latex": "\\text{A town of 8000 people}\\\\ \\text{falls to 7600.}\\\\ \\text{Type the percentage decrease.}",
+      "latex": "\\text{A town of 8000 people falls to 7600.}\\\\ \\text{Type the percentage decrease.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A new price is 1.35 times the old price. What is the percentage increase?",
-      "latex": "\\text{A new price is 1.35 times}\\\\ \\text{the old price.}\\\\ \\text{What is the percentage increase?}",
+      "latex": "\\text{A new price is 1.35 times the old price.}\\\\ \\text{What is the percentage increase?}",
       "options": [
         "35\\%",
         "135\\%",
@@ -893,7 +893,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A jug holds 2 L, and a new jug holds 1.5 L. What is the percentage decrease?",
-      "latex": "\\text{A jug holds 2 L, and a new}\\\\ \\text{jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease?}",
+      "latex": "\\text{A jug holds 2 L, and a new jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease?}",
       "options": [
         "50\\%",
         "25\\%",
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A runner’s time drops from 50 s to 46 s. Type the percentage decrease.",
-      "latex": "\\text{A runner’s time drops}\\\\ \\text{from 50 s to 46 s.}\\\\ \\text{Type the percentage decrease.}",
+      "latex": "\\text{A runner’s time drops from 50 s to 46 s.}\\\\ \\text{Type the percentage decrease.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -963,7 +963,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 20% increase, a price is $96. What was the original price?",
-      "latex": "\\text{After a 20\\% increase,}\\\\ \\text{a price is \\$96.}\\\\ \\text{What was the original price?}",
+      "latex": "\\text{After a 20\\% increase, a price is \\$96.}\\\\ \\text{What was the original price?}",
       "options": [
         "\\text{\\$77}",
         "\\text{\\$115.20}",
@@ -981,7 +981,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "After a 25% discount, a shirt costs $45. Type the original price in dollars.",
-      "latex": "\\text{After a 25\\% discount,}\\\\ \\text{a shirt costs \\$45.}\\\\ \\text{Type the original price}\\\\ \\text{in dollars.}",
+      "latex": "\\text{After a 25\\% discount, a shirt costs \\$45.}\\\\ \\text{Type the original price in dollars.}",
       "acceptedAnswers": [
         "60"
       ],
@@ -1015,7 +1015,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 30% decrease, a value is 140. What was the original value?",
-      "latex": "\\text{After a 30\\% decrease,}\\\\ \\text{a value is 140.}\\\\ \\text{What was the original value?}",
+      "latex": "\\text{After a 30\\% decrease, a value is 140.}\\\\ \\text{What was the original value?}",
       "options": [
         "170",
         "182",
@@ -1033,7 +1033,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A population grew by 5% to 4200. Type the population before the growth.",
-      "latex": "\\text{A population grew by 5\\% to 4200.}\\\\ \\text{Type the population}\\\\ \\text{before the growth.}",
+      "latex": "\\text{A population grew by 5\\% to 4200.}\\\\ \\text{Type the population before the growth.}",
       "acceptedAnswers": [
         "4000"
       ],
@@ -1049,7 +1049,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "$84 is the price after a 40% increase. Which calculation gives the original price?",
-      "latex": "\\text{\\$84 is the price after}\\\\ \\text{a 40\\% increase.}\\\\ \\text{Which calculation gives the}\\\\ \\text{original price?}",
+      "latex": "\\text{\\$84 is the price after}\\\\ \\text{a 40\\% increase.}\\\\ \\text{Which calculation gives the original price?}",
       "options": [
         "84\\times0.6",
         "84\\times1.4",
@@ -1085,7 +1085,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A salary after a 4% rise is $62 400. Type the old salary in dollars.",
-      "latex": "\\text{A salary after}\\\\ \\text{a 4\\% rise is \\$62 400.}\\\\ \\text{Type the old salary in dollars.}",
+      "latex": "\\text{A salary after a 4\\% rise is \\$62 400.}\\\\ \\text{Type the old salary in dollars.}",
       "acceptedAnswers": [
         "60000"
       ],
@@ -1101,7 +1101,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A tree is 2.4 m tall after growing by 20%. How tall was it before?",
-      "latex": "\\text{A tree is 2.4 m tall after}\\\\ \\text{growing by 20\\%.}\\\\ \\text{How tall was it before?}",
+      "latex": "\\text{A tree is 2.4 m tall after growing by 20\\%.}\\\\ \\text{How tall was it before?}",
       "options": [
         "\\text{2 m}",
         "\\text{1.92 m}",
@@ -1119,7 +1119,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A price after 20% off is $80. Mia works out 80 × 1.2 = 96 for the original. What is the correct original?",
-      "latex": "\\text{A price after 20\\% off is \\$80.}\\\\ \\text{Mia works out 80 × 1.2 =}\\\\ \\text{96 for the original.}\\\\ \\text{What is the correct original?}",
+      "latex": "\\text{A price after 20\\% off is \\$80.}\\\\ \\text{Mia works out 80 × 1.2 = 96 for the original.}\\\\ \\text{What is the correct original?}",
       "options": [
         "\\text{\\$96}",
         "\\text{\\$100}",
@@ -1137,7 +1137,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car is worth $18 000 after losing 25% of its value. Type its original value in dollars.",
-      "latex": "\\text{A car is worth \\$18 000 after}\\\\ \\text{losing 25\\% of its value.}\\\\ \\text{Type its original value}\\\\ \\text{in dollars.}",
+      "latex": "\\text{A car is worth \\$18 000 after losing 25\\% of its}\\\\ \\text{value. Type its original value in dollars.}",
       "acceptedAnswers": [
         "24000"
       ],
@@ -1153,7 +1153,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A meal costs $57.50 including a 15% service charge. What did it cost before the charge?",
-      "latex": "\\text{A meal costs \\$57.50 including}\\\\ \\text{a 15\\% service charge.}\\\\ \\text{What did it cost before}\\\\ \\text{the charge?}",
+      "latex": "\\text{A meal costs \\$57.50 including a 15\\% service}\\\\ \\text{charge. What did it cost before the charge?}",
       "options": [
         "\\text{\\$66.13}",
         "\\text{\\$50}",
@@ -1171,7 +1171,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 50% increase, a number is 90. What was the number?",
-      "latex": "\\text{After a 50\\% increase,}\\\\ \\text{a number is 90.}\\\\ \\text{What was the number?}",
+      "latex": "\\text{After a 50\\% increase, a number is 90.}\\\\ \\text{What was the number?}",
       "options": [
         "60",
         "45",
@@ -1189,7 +1189,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "After a 12% decrease, a value is 440. Type the original value.",
-      "latex": "\\text{After a 12\\% decrease,}\\\\ \\text{a value is 440.}\\\\ \\text{Type the original value.}",
+      "latex": "\\text{After a 12\\% decrease, a value is 440.}\\\\ \\text{Type the original value.}",
       "acceptedAnswers": [
         "500"
       ],
@@ -1205,7 +1205,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A shop adds 60% to its cost price and sells an item for $48. What was the cost price?",
-      "latex": "\\text{A shop adds 60\\% to its cost price}\\\\ \\text{and sells an item for \\$48.}\\\\ \\text{What was the cost price?}",
+      "latex": "\\text{A shop adds 60\\% to its cost price and sells an}\\\\ \\text{item for \\$48. What was the cost price?}",
       "options": [
         "\\text{\\$19.20}",
         "\\text{\\$28.80}",
@@ -1223,7 +1223,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 60% decrease, a value is 80. What was the original value?",
-      "latex": "\\text{After a 60\\% decrease,}\\\\ \\text{a value is 80.}\\\\ \\text{What was the original value?}",
+      "latex": "\\text{After a 60\\% decrease, a value is 80.}\\\\ \\text{What was the original value?}",
       "options": [
         "200",
         "32",
@@ -1241,7 +1241,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A jacket costs $126 after a 10% discount. Type the original price in dollars.",
-      "latex": "\\text{A jacket costs \\$126 after}\\\\ \\text{a 10\\% discount.}\\\\ \\text{Type the original price}\\\\ \\text{in dollars.}",
+      "latex": "\\text{A jacket costs \\$126 after}\\\\ \\text{a 10\\% discount.}\\\\ \\text{Type the original price in dollars.}",
       "acceptedAnswers": [
         "140"
       ],
@@ -1257,7 +1257,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "After a 100% increase, a number is 36. What was the number?",
-      "latex": "\\text{After a 100\\% increase,}\\\\ \\text{a number is 36.}\\\\ \\text{What was the number?}",
+      "latex": "\\text{After a 100\\% increase, a number is 36.}\\\\ \\text{What was the number?}",
       "options": [
         "36",
         "0",
@@ -1275,7 +1275,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A $100 price rises by 10%, then falls by 10%. What is the final price?",
-      "latex": "\\text{A \\$100 price rises by 10\\%,}\\\\ \\text{then falls by 10\\%.}\\\\ \\text{What is the final price?}",
+      "latex": "\\text{A \\$100 price rises by 10\\%, then falls by 10\\%.}\\\\ \\text{What is the final price?}",
       "options": [
         "\\text{\\$101}",
         "\\text{\\$100}",
@@ -1293,7 +1293,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "$200 is increased by 20%, then by another 20%. Type the final amount in dollars.",
-      "latex": "\\text{\\$200 is increased by 20\\%,}\\\\ \\text{then by another 20\\%.}\\\\ \\text{Type the final amount in dollars.}",
+      "latex": "\\text{\\$200 is increased by 20\\%, then by another 20\\%.}\\\\ \\text{Type the final amount in dollars.}",
       "acceptedAnswers": [
         "288"
       ],
@@ -1309,7 +1309,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What single multiplier gives a 10% increase followed by a 20% increase?",
-      "latex": "\\text{What single multiplier gives}\\\\ \\text{a 10\\% increase followed by a}\\\\ \\text{20\\% increase?}",
+      "latex": "\\text{What single multiplier gives a 10\\%}\\\\ \\text{increase followed by a}\\\\ \\text{20\\% increase?}",
       "options": [
         "0.32",
         "1.3",
@@ -1327,7 +1327,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 20% increase is followed by a 20% decrease. What is the overall change?",
-      "latex": "\\text{A 20\\% increase is followed}\\\\ \\text{by a 20\\% decrease.}\\\\ \\text{What is the overall change?}",
+      "latex": "\\text{A 20\\% increase is followed by a 20\\% decrease.}\\\\ \\text{What is the overall change?}",
       "options": [
         "\\text{A 4\\% increase}",
         "\\text{A 4\\% decrease}",
@@ -1345,7 +1345,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A $500 item is reduced by 20%, then by a further 10%. Type the final price in dollars.",
-      "latex": "\\text{A \\$500 item is reduced by 20\\%,}\\\\ \\text{then by a further 10\\%.}\\\\ \\text{Type the final price in dollars.}",
+      "latex": "\\text{A \\$500 item is reduced by 20\\%, then by a further}\\\\ \\text{10\\%. Type the final price in dollars.}",
       "acceptedAnswers": [
         "360"
       ],
@@ -1361,7 +1361,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What single multiplier gives a 25% decrease followed by a 10% increase?",
-      "latex": "\\text{What single multiplier gives}\\\\ \\text{a 25\\% decrease followed by a}\\\\ \\text{10\\% increase?}",
+      "latex": "\\text{What single multiplier gives a 25\\%}\\\\ \\text{decrease followed by a}\\\\ \\text{10\\% increase?}",
       "options": [
         "0.85",
         "1.35",
@@ -1379,7 +1379,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A town of 10 000 people grows by 5% each year for 2 years. What is the population then?",
-      "latex": "\\text{A town of 10 000 people grows}\\\\ \\text{by 5\\% each year for 2 years.}\\\\ \\text{What is the population then?}",
+      "latex": "\\text{A town of 10 000 people grows by 5\\% each year for}\\\\ \\text{2 years. What is the population then?}",
       "options": [
         "11\\,050",
         "11\\,025",
@@ -1397,7 +1397,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A $1000 investment grows by 10% each year for 3 years. Type its value in dollars.",
-      "latex": "\\text{A \\$1000 investment grows}\\\\ \\text{by 10\\% each year for 3 years.}\\\\ \\text{Type its value in dollars.}",
+      "latex": "\\text{A \\$1000 investment grows by 10\\% each year for 3}\\\\ \\text{years. Type its value in dollars.}",
       "acceptedAnswers": [
         "1331"
       ],
@@ -1413,7 +1413,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 50% increase is followed by a 50% decrease. What is the overall change?",
-      "latex": "\\text{A 50\\% increase is followed}\\\\ \\text{by a 50\\% decrease.}\\\\ \\text{What is the overall change?}",
+      "latex": "\\text{A 50\\% increase is followed by a 50\\% decrease.}\\\\ \\text{What is the overall change?}",
       "options": [
         "\\text{A 50\\% decrease}",
         "\\text{A 25\\% increase}",
@@ -1431,7 +1431,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which single change equals a 10% decrease followed by another 10% decrease?",
-      "latex": "\\text{Which single change equals}\\\\ \\text{a 10\\% decrease followed}\\\\ \\text{by another 10\\% decrease?}",
+      "latex": "\\text{Which single change equals a 10\\% decrease}\\\\ \\text{followed by another 10\\% decrease?}",
       "options": [
         "\\text{A 19\\% decrease}",
         "\\text{A 21\\% decrease}",
@@ -1449,7 +1449,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A car cost $30 000 and loses 20% of its value each year. Type its value after 2 years in dollars.",
-      "latex": "\\text{A car cost \\$30 000 and loses}\\\\ \\text{20\\% of its value each year.}\\\\ \\text{Type its value after}\\\\ \\text{2 years in dollars.}",
+      "latex": "\\text{A car cost \\$30 000 and loses}\\\\ \\text{20\\% of its value each year.}\\\\ \\text{Type its value after 2 years in dollars.}",
       "acceptedAnswers": [
         "19200"
       ],
@@ -1465,7 +1465,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "An $80 shirt is reduced by 25%, then by 25% again. Is that the same as 50% off?",
-      "latex": "\\text{An \\$80 shirt is reduced}\\\\ \\text{by 25\\%, then by 25\\% again.}\\\\ \\text{Is that the same as 50\\% off?}",
+      "latex": "\\text{An \\$80 shirt is reduced by 25\\%, then by 25\\%}\\\\ \\text{again. Is that the same as 50\\% off?}",
       "options": [
         "\\text{No, it costs \\$60}",
         "\\text{No, it costs \\$45}",
@@ -1483,7 +1483,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which is better for a shopper: 30% off, or 20% off and then 10% off?",
-      "latex": "\\text{Which is better for}\\\\ \\text{a shopper: 30\\% off,}\\\\ \\text{or 20\\% off and then 10\\% off?}",
+      "latex": "\\text{Which is better for a shopper: 30\\% off, or 20\\%}\\\\ \\text{off and then 10\\% off?}",
       "options": [
         "\\text{They are the same}",
         "\\text{You can’t tell}",
@@ -1501,7 +1501,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A price rises by 25%, then falls by 20%. Type the overall percentage change.",
-      "latex": "\\text{A price rises by 25\\%,}\\\\ \\text{then falls by 20\\%.}\\\\ \\text{Type the overall}\\\\ \\text{percentage change.}",
+      "latex": "\\text{A price rises by 25\\%, then falls by 20\\%.}\\\\ \\text{Type the overall percentage change.}",
       "acceptedAnswers": [
         "0",
         "no change"
@@ -1518,7 +1518,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Bacteria increase by 50% every hour. There are 400 at the start. How many are there after 3 hours?",
-      "latex": "\\text{Bacteria increase}\\\\ \\text{by 50\\% every hour.}\\\\ \\text{There are 400 at the start.}\\\\ \\text{How many are there after 3 hours?}",
+      "latex": "\\text{Bacteria increase by 50\\% every}\\\\ \\text{hour. There are 400 at the start.}\\\\ \\text{How many are there after 3 hours?}",
       "options": [
         "1350",
         "600",
@@ -1536,7 +1536,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What single multiplier gives three 10% increases in a row?",
-      "latex": "\\text{What single multiplier gives three}\\\\ \\text{10\\% increases in a row?}",
+      "latex": "\\text{What single multiplier gives three 10\\%}\\\\ \\text{increases in a row?}",
       "options": [
         "1.3",
         "1.03",
@@ -1554,7 +1554,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A share price falls by 50%, then rises by 50%. Type the overall percentage decrease.",
-      "latex": "\\text{A share price falls by 50\\%,}\\\\ \\text{then rises by 50\\%.}\\\\ \\text{Type the overall}\\\\ \\text{percentage decrease.}",
+      "latex": "\\text{A share price falls by 50\\%, then rises by 50\\%.}\\\\ \\text{Type the overall percentage decrease.}",
       "acceptedAnswers": [
         "25"
       ],
@@ -1570,7 +1570,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A price rises by 10%, then by 10% again, to $121. What was the original price?",
-      "latex": "\\text{A price rises by 10\\%, then}\\\\ \\text{by 10\\% again, to \\$121.}\\\\ \\text{What was the original price?}",
+      "latex": "\\text{A price rises by 10\\%, then by 10\\% again, to}\\\\ \\text{\\$121. What was the original price?}",
       "options": [
         "\\text{\\$100}",
         "\\text{\\$101}",
@@ -1588,7 +1588,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A trader buys an item for $250 and sells it at a 40% profit. What is the selling price?",
-      "latex": "\\text{A trader buys an item for \\$250 and}\\\\ \\text{sells it at a 40\\% profit.}\\\\ \\text{What is the selling price?}",
+      "latex": "\\text{A trader buys an item for \\$250 and sells it at a}\\\\ \\text{40\\% profit. What is the selling price?}",
       "options": [
         "\\text{\\$290}",
         "\\text{\\$350}",
@@ -1622,7 +1622,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A store raises prices by 10%, then has a 10% off sale. Compared with the start, prices are:",
-      "latex": "\\text{A store raises prices by 10\\%,}\\\\ \\text{then has a 10\\% off sale.}\\\\ \\text{Compared with the}\\\\ \\text{start, prices are:}",
+      "latex": "\\text{A store raises prices by 10\\%, then has a 10\\% off}\\\\ \\text{sale. Compared with the start, prices are:}",
       "options": [
         "\\text{1\\% lower}",
         "\\text{10\\% lower}",
@@ -1640,7 +1640,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A team won 12 games last year and 15 games this year. What is the percentage increase in wins?",
-      "latex": "\\text{A team won 12 games last year}\\\\ \\text{and 15 games this year.}\\\\ \\text{What is the percentage}\\\\ \\text{increase in wins?}",
+      "latex": "\\text{A team won 12 games last year and 15 games this}\\\\ \\text{year. What is the percentage increase in wins?}",
       "options": [
         "15\\%",
         "20\\%",
@@ -1658,7 +1658,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "After a 15% pay rise, Ravi earns $920 a week. Type the weekly pay before the rise in dollars.",
-      "latex": "\\text{After a 15\\% pay rise, Ravi}\\\\ \\text{earns \\$920 a week.}\\\\ \\text{Type the weekly pay before}\\\\ \\text{the rise in dollars.}",
+      "latex": "\\text{After a 15\\% pay rise, Ravi earns \\$920 a week.}\\\\ \\text{Type the weekly pay before the rise in dollars.}",
       "acceptedAnswers": [
         "800"
       ],
@@ -1674,7 +1674,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A price is P dollars. Which expression gives the price after a 35% decrease?",
-      "latex": "\\text{A price is }P\\text{ dollars.}\\\\ \\text{Which expression gives the price}\\\\ \\text{after a 35\\% decrease?}",
+      "latex": "\\text{A price is } P\\text{ dollars.}\\\\ \\text{Which expression gives the price after a}\\\\ \\text{35\\% decrease?}",
       "options": [
         "1.35P",
         "0.35P",
@@ -1692,7 +1692,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Petrol rises from $1.80 to $2.07 per litre. What is the percentage increase?",
-      "latex": "\\text{Petrol rises from \\$1.80 to}\\\\ \\text{\\$2.07 per litre.}\\\\ \\text{What is the percentage increase?}",
+      "latex": "\\text{Petrol rises from \\$1.80 to \\$2.07 per litre.}\\\\ \\text{What is the percentage increase?}",
       "options": [
         "1.5\\%",
         "27\\%",
@@ -1710,7 +1710,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A $40 item has a 25% increase, then a 25% decrease. Type the final price in dollars.",
-      "latex": "\\text{A \\$40 item has a 25\\% increase,}\\\\ \\text{then a 25\\% decrease.}\\\\ \\text{Type the final price in dollars.}",
+      "latex": "\\text{A \\$40 item has a 25\\% increase, then a 25\\%}\\\\ \\text{decrease. Type the final price in dollars.}",
       "acceptedAnswers": [
         "37.50",
         "37.5"
@@ -1727,7 +1727,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Starting from $100, which gives the biggest final amount?",
-      "latex": "\\text{Starting from \\$100, which gives}\\\\ \\text{the biggest final amount?}",
+      "latex": "\\text{Starting from \\$100, which gives the}\\\\ \\text{biggest final amount?}",
       "options": [
         "\\text{10\\% up, twice}",
         "\\text{20\\% up, then 10\\% down}",
@@ -1745,7 +1745,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A school’s enrolment fell by 8% to 1104. What was it before?",
-      "latex": "\\text{A school’s enrolment fell}\\\\ \\text{by 8\\% to 1104.}\\\\ \\text{What was it before?}",
+      "latex": "\\text{A school’s enrolment fell by 8\\% to 1104.}\\\\ \\text{What was it before?}",
       "options": [
         "1200",
         "1017.6",
@@ -1763,7 +1763,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A $60 price rises by 15%, then 10% GST is added. Type the final price in dollars.",
-      "latex": "\\text{A \\$60 price rises by 15\\%,}\\\\ \\text{then 10\\% GST is added.}\\\\ \\text{Type the final price in dollars.}",
+      "latex": "\\text{A \\$60 price rises by 15\\%, then 10\\% GST is}\\\\ \\text{added. Type the final price in dollars.}",
       "acceptedAnswers": [
         "75.90",
         "75.9"
@@ -1780,7 +1780,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A 2 kg bag is replaced by a 1.7 kg bag at the same price. What is the percentage decrease in mass?",
-      "latex": "\\text{A 2 kg bag is replaced by a 1.7 kg}\\\\ \\text{bag at the same price.}\\\\ \\text{What is the percentage}\\\\ \\text{decrease in mass?}",
+      "latex": "\\text{A 2 kg bag is replaced by a 1.7 kg bag at the same}\\\\ \\text{price. What is the percentage decrease in mass?}",
       "options": [
         "17.6\\%",
         "30\\%",
@@ -1816,7 +1816,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "An item is marked up by 50% and sells for $90. Type the cost price in dollars.",
-      "latex": "\\text{An item is marked up by}\\\\ \\text{50\\% and sells for \\$90.}\\\\ \\text{Type the cost price in dollars.}",
+      "latex": "\\text{An item is marked up by 50\\% and sells for \\$90.}\\\\ \\text{Type the cost price in dollars.}",
       "acceptedAnswers": [
         "60"
       ],
@@ -1832,7 +1832,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A phone loses 30% of its value in year 1 and 20% in year 2. What is the overall percentage loss?",
-      "latex": "\\text{A phone loses 30\\% of its value}\\\\ \\text{in year 1 and 20\\% in year 2.}\\\\ \\text{What is the overall}\\\\ \\text{percentage loss?}",
+      "latex": "\\text{A phone loses 30\\% of its value in year 1 and 20\\%}\\\\ \\text{in year 2. What is the overall percentage loss?}",
       "options": [
         "56\\%",
         "44\\%",
@@ -1850,7 +1850,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A price rises by 10% each year. About how many years until it doubles?",
-      "latex": "\\text{A price rises by 10\\% each year.}\\\\ \\text{About how many years}\\\\ \\text{until it doubles?}",
+      "latex": "\\text{A price rises by 10\\% each year.}\\\\ \\text{About how many years until it doubles?}",
       "options": [
         "\\text{7 or 8 years}",
         "\\text{10 years}",
@@ -1884,7 +1884,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Kai’s wage rose from $24 to $25.20 an hour, then rose by the same percentage again. What is the new wage?",
-      "latex": "\\text{Kai’s wage rose from \\$24 to}\\\\ \\text{\\$25.20 an hour, then rose by the}\\\\ \\text{same percentage again.}\\\\ \\text{What is the new wage?}",
+      "latex": "\\text{Kai’s wage rose from \\$24 to \\$25.20 an}\\\\ \\text{hour, then rose by the same percentage again.}\\\\ \\text{What is the new wage?}",
       "options": [
         "\\text{\\$26.40}",
         "\\text{\\$26.46}",
