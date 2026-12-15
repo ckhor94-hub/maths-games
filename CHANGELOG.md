@@ -3,6 +3,16 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Teacher bosses as a link option, v29 — Muse
+
+- Algebrawl student links now accept `&bosses=teachers`: Mr Khor,
+  Mr Ameron and Principal Morgan replace the mathematicians, with
+  laughing faces on wrong answers and sad faces on correct answers.
+  Default links are unchanged. The teacher index Algebrawl cards gain
+  a "Copy link: teacher bosses" button. Also fixed Retry Boss (it did
+  not reset the fight) and added a 3.5 second pause before the defeat
+  screen so feedback can be read, in both bundles.
+
 ## 2026-12-15 — Teacher bosses beta — Muse
 
 - Beta only: Algebrawl bosses replaced with pixel-art teacher portraits

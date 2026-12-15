@@ -1323,9 +1323,12 @@ function render(){
     const board=(!isOriginal&&BOARD_URLS[e.game]&&validSession(SESSION_CODE))
       ?'<a class="board" target="_blank" rel="noopener" aria-label="Teacher board" title="Teacher board" href="'+esc(boardUrl(e.game))+'"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#444441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a>'
       :'';
+    const teacherBosses=(!isOriginal&&e.game==='algebrawl-quadratics'&&/prototype/.test(e.studentUrlTemplate||''))
+      ?'<button type="button" class="copy" data-url="'+esc(url+(url.includes('?')?'&':'?')+'bosses=teachers')+'">Copy link: teacher bosses</button>'
+      :'';
     return '<article class="card"><div class="cardTop"><h3>'+esc(e.gameName.replace(/ \(Math\)$/,''))+'</h3>'+tag+'</div>'
       +'<p class="meta">'+meta+'</p>'
-      +'<div class="actions"><button type="button" class="copy" data-url="'+esc(url)+'">Copy link</button>'+preview+board+'</div></article>';
+      +'<div class="actions"><button type="button" class="copy" data-url="'+esc(url)+'">Copy link</button>'+teacherBosses+preview+board+'</div></article>';
   }).join('');
   cards.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>copyLink(b.dataset.url,b)));
 }
