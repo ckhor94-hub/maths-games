@@ -3,6 +3,17 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Year 8 Algebrawl topics promoted live — Muse
+
+- Calvin promoted the 10 Year 8 Algebrawl topics from beta to live:
+  index laws, simplifying expressions, expanding and factorising,
+  linear equations, quadratic equations, rational and irrational
+  numbers, multiplying and dividing integers, ratios and rates,
+  percentage change, and linear relationships. Topic files copied to
+  the live prototype and `web/public` mirror; entries added to the live
+  teacher page and `manifest.json` as approved; `TOPIC-STATUS.md` rows
+  marked live. Beta copies kept.
+
 ## 2026-12-15 — Re-wrap degree-symbol width fix — Muse
 
 - `rewrap-questions.py` counted degree symbols as long words, so lines

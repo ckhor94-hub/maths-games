@@ -125,7 +125,7 @@ Full schema is in the merged topic guide below. Essentials:
   PLAY skips SELECT MODE, PlayMenu code dormant, funny About story
   with original credits kept below it, multiple-choice answer options
   shuffled on every load, Year 7 question line breaks re-wrapped
-  15 Dec 2026).
+  15 Dec 2026, 10 Year 8 topics live).
   Dated change history is in repo-root `CHANGELOG.md`.
 - Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
   approval.

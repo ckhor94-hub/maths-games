@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
  "entries": [
   {
@@ -917,6 +917,216 @@
     "extension": 54
    },
    "topicFile": "algebrawl-quadratics/prototype/topics/time-zones-year7.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "index-laws-year8",
+   "topicGroup": "index-laws-y8",
+   "title": "Index Laws",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/index-laws-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "simplifying-expressions-year8",
+   "topicGroup": "simplifying-expressions-y8",
+   "title": "Simplifying Algebraic Expressions",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/simplifying-expressions-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "expanding-factorising-year8",
+   "topicGroup": "expanding-factorising-y8",
+   "title": "Expanding and Factorising",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/expanding-factorising-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "linear-equations-year8",
+   "topicGroup": "linear-equations-y8",
+   "title": "Linear Equations",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/linear-equations-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "quadratic-equations-year8",
+   "topicGroup": "quadratic-equations-y8",
+   "title": "Simple Quadratic Equations",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/quadratic-equations-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "rational-irrational-numbers-year8",
+   "topicGroup": "rational-irrational-y8",
+   "title": "Rational and Irrational Numbers",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/rational-irrational-numbers-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "multiplying-dividing-integers-year8",
+   "topicGroup": "integers-y8",
+   "title": "Multiplying and Dividing Integers",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/multiplying-dividing-integers-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "ratios-rates-year8",
+   "topicGroup": "ratios-rates-y8",
+   "title": "Ratios, Rates and Proportion",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/ratios-rates-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "percentage-change-year8",
+   "topicGroup": "percentage-change-y8",
+   "title": "Percentage Increase and Decrease",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/percentage-change-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "approved"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Three bosses with separate Year 8 question sets",
+   "topic": "linear-relationships-year8",
+   "topicGroup": "linear-relationships-y8",
+   "title": "Linear Relationships and Graphs",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "algebrawl-quadratics/prototype/topics/linear-relationships-year8.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "approved"
   }
