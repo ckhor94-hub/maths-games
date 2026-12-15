@@ -18,7 +18,8 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
   function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   var nameKey='algebrawl_session_name_'+session, idKey='algebrawl_session_id_'+session,
       defKey='algebrawl_session_defeated_'+session, startKey='algebrawl_session_started_'+session,
-      byTopicKey='algebrawl_session_defeated_by_topic_'+session;
+      byTopicKey='algebrawl_session_defeated_by_topic_'+session,
+      atKey='algebrawl_session_defeated_at_'+session;
   var topic=((params.get('topic')||'default').trim()||'default').replace(/[^A-Za-z0-9_-]/g,'-');
   var started=Number(lsGet(startKey)||0);
   if(!started){started=Date.now();lsSet(startKey,String(started));}
@@ -40,6 +41,11 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
     });
   }
   mergeByTopic(byTopic);
+  var defeatedAt={};
+  try{var savedAt=JSON.parse(lsGet(atKey)||'{}');BOSSES.forEach(function(b){if(savedAt[b.id])defeatedAt[b.id]=Number(savedAt[b.id]);});}catch(e){}
+  function stamp(id){ if(!defeatedAt[id]) defeatedAt[id]=Date.now(); }
+  function mergeAt(src){ if(!src||typeof src!=='object')return;
+    BOSSES.forEach(function(b){ var t=Number(src[b.id]||0); if(t&&(!defeatedAt[b.id]||t<defeatedAt[b.id])) defeatedAt[b.id]=t; }); }
   var name=lsGet(nameKey)||'';
   var currentBoss=null, lastSent='', sending=false;
   function bossFromText(text){
@@ -59,12 +65,12 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
     var fb=fighting?bossFromText(fighting[1]):null;
     if(fb) currentBoss=fb;
     var hp=text.match(/Enemy HP:\s*(\d+)\/100/);
-    if(fb&&hp&&Number(hp[1])<=0) defeated[fb]=true;
+    if(fb&&hp&&Number(hp[1])<=0){defeated[fb]=true;stamp(fb);}
     // Game save, only if written after this session started (avoids crediting old defeats)
     try{
       var save=JSON.parse(lsGet(saveKey)||'null');
       if(save&&save.timestamp>=started&&Array.isArray(save.enemies)){
-        save.enemies.forEach(function(e){ if(e&&e.defeated&&defeated.hasOwnProperty(e.id)) defeated[e.id]=true; });
+        save.enemies.forEach(function(e){ if(e&&e.defeated&&defeated.hasOwnProperty(e.id)){defeated[e.id]=true;stamp(e.id);} });
       }
     }catch(e){}
     if(!currentBoss){
@@ -76,11 +82,13 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
     BOSSES.forEach(function(b){ if(defeated[b.id]) byTopic[topic][b.id]=true; });
     lsSet(defKey,JSON.stringify(defeated));
     lsSet(byTopicKey,JSON.stringify(byTopic));
+    lsSet(atKey,JSON.stringify(defeatedAt));
   }
   function payload(){
     return {name:name,currentBoss:currentBoss,
       bossesDefeated:{gauss:!!defeated.gauss,newton:!!defeated.newton,fibonacci:!!defeated.fibonacci},
       bossesByTopic:byTopic,
+      defeatedAt:defeatedAt,
       defeatedCount:BOSSES.filter(function(b){return defeated[b.id]}).length,
       topic:params.get('topic')||null,updatedAt:Date.now()};
   }
@@ -88,7 +96,7 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
     if(!name||sending) return;
     detect();
     var p=payload();
-    var sig=JSON.stringify([p.name,p.currentBoss,p.bossesDefeated,p.bossesByTopic,p.topic]);
+    var sig=JSON.stringify([p.name,p.currentBoss,p.bossesDefeated,p.bossesByTopic,p.defeatedAt,p.topic]);
     if(!force&&sig===lastSent) return;
     sending=true;
     var url=DB+'/algebrawl-sessions/'+encodeURIComponent(session)+'/'+encodeURIComponent(studentId)+'.json';
@@ -99,9 +107,9 @@ import { saveKey } from "./assets/topic-scope-v17.js?v=17";
       .then(function(r){ return r.ok?r.json():null; })
       .catch(function(){ return null; })
       .then(function(remote){
-        if(remote){ mergePeaks(remote.bossesDefeated); mergeByTopic(remote.bossesByTopic); detect(); }
+        if(remote){ mergePeaks(remote.bossesDefeated); mergeByTopic(remote.bossesByTopic); mergeAt(remote.defeatedAt); detect(); }
         var p2=payload();
-        var sig2=JSON.stringify([p2.name,p2.currentBoss,p2.bossesDefeated,p2.bossesByTopic,p2.topic]);
+        var sig2=JSON.stringify([p2.name,p2.currentBoss,p2.bossesDefeated,p2.bossesByTopic,p2.defeatedAt,p2.topic]);
         return fetch(url,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(p2)})
           .then(function(r){ if(r.ok) lastSent=sig2; });
       })
