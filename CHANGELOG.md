@@ -3,6 +3,15 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Boss board ranks by who got there first — Muse
+
+- Tracker now records when each boss was first defeated. The teacher
+  board ranks by bosses defeated, ties broken by who reached that
+  count first, with a "Got there" column showing when. Also: feedback
+  timer no longer cleared early by rapid answers, answering locks
+  when lives run out or the boss falls, and the defeat screen gains
+  a Choose Boss button that keeps defeated progress.
+
 ## 2026-12-15 — Mathematician reaction faces, feedback 3.5s — Muse
 
 - Default Algebrawl bosses now laugh on incorrect answers and look

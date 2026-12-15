@@ -47,17 +47,22 @@ function render(data){
     });
     r._defeated=d;
     r._count=BOSSES.filter(function(b){return d[b.id];}).length;
+    // When they reached their current count: latest defeat time among
+    // defeated bosses. Missing times (old records) rank last in a tie.
+    var times=BOSSES.filter(function(b){return d[b.id]&&r.defeatedAt&&r.defeatedAt[b.id];})
+      .map(function(b){return Number(r.defeatedAt[b.id]);});
+    r._reachedAt=(r._count&&times.length===r._count)?Math.max.apply(null,times):Infinity;
   });
-  rows.sort(function(a,b){return b._count-a._count||(b.updatedAt||0)-(a.updatedAt||0)||String(a.name).localeCompare(String(b.name));});
+  rows.sort(function(a,b){return b._count-a._count||a._reachedAt-b._reachedAt||String(a.name).localeCompare(String(b.name));});
   document.getElementById('sub').textContent='Session: '+session+' · '+rows.length+' student'+(rows.length===1?'':'s')+' · updates live';
   if(!rows.length){document.getElementById('app').innerHTML='<p class="empty">No students yet. Share the student link for session '+esc(session)+' and they will appear here.</p>';return;}
   var h='<table><thead><tr><th>#</th><th>Name</th>'+BOSSES.map(function(b){return '<th class="boss">'+b.label+'</th>';}).join('')
-    +'<th>Fighting now</th><th>Last active</th></tr></thead><tbody>';
+    +'<th>Got there</th><th>Fighting now</th><th>Last active</th></tr></thead><tbody>';
   rows.forEach(function(r,i){
     var d=r._defeated||{};
     h+='<tr><td class="rank">'+(i+1)+'</td><td>'+esc(r.name)+(r._count===3?' 👑':'')+'</td>'
       +BOSSES.map(function(b){return d[b.id]?'<td class="boss tick">✓</td>':'<td class="boss cross">—</td>';}).join('')
-      +'<td>'+esc(NAMES[r.currentBoss]||'—')+'</td><td>'+ago(r.updatedAt)+'</td></tr>';
+      +'<td>'+(isFinite(r._reachedAt)?ago(r._reachedAt):'—')+'</td><td>'+esc(NAMES[r.currentBoss]||'—')+'</td><td>'+ago(r.updatedAt)+'</td></tr>';
   });
   document.getElementById('app').innerHTML=h+'</tbody></table>';
 }

@@ -162,7 +162,7 @@ for "last active".
 
 | Game | Student tracking | Teacher board (add `?session=<code>`) |
 |---|---|---|
-| Algebrawl | Bosses defeated: Gauss / Newton / Fibonacci ticks + fighting now. No score/gold ranking (Calvin: score doesn't fit this game). | https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=7B2 |
+| Algebrawl | Bosses defeated: Gauss / Newton / Fibonacci ticks + fighting now. Board ranks by bosses defeated, ties by who reached that count first (defeat timestamps tracked since 15 Dec 2026). No score/gold ranking (Calvin: score doesn't fit this game). | https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/board/?session=7B2 |
 | Math Rush | Score (correct), answered, best streak, topic. Peaks kept so replaying never lowers board numbers. | https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/board/?session=7B2 |
 | Playgrounds | XP, missions done, badges, topic — **this session only** (baseline subtracted at session start, pre-session progress not credited). | https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/board/?session=7B2 |
 | LLL Algebra | Levels solved (total custom cleared; v4 tracker, per-topic totals+breakdown), correct/answered accuracy, topic. | https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=7B2 |
