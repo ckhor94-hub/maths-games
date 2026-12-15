@@ -3,6 +3,14 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-15 — Old Linear Equations placeholder removed — Muse
+
+- Removed the old Algebrawl Linear Equations placeholder (12 General /
+  6 Extension, sample awaiting approval) from the live teacher page and
+  `manifest.json`, now that the approved Year 8 topic
+  `linear-equations-year8` (54/54) is live. The separate LLL Algebra
+  Linear Equations entry is untouched.
+
 ## 2026-12-15 — Year 8 Algebrawl topics promoted live — Muse
 
 - Calvin promoted the 10 Year 8 Algebrawl topics from beta to live:

@@ -293,27 +293,6 @@
   {
    "game": "algebrawl-quadratics",
    "gameName": "Algebrawl Quadratics",
-   "note": "Real Algebrawl look, custom topic loaded from link",
-   "topic": "linear-equations",
-   "topicGroup": "linear-equations",
-   "title": "Linear Equations",
-   "yearLevel": 8,
-   "strand": "Number and Algebra",
-   "difficulties": [
-    "general",
-    "extension"
-   ],
-   "questionCounts": {
-    "general": 12,
-    "extension": 6
-   },
-   "topicFile": "algebrawl-quadratics/prototype/topics/linear-equations.json",
-   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-   "status": "sample-awaiting-teacher-approval"
-  },
-  {
-   "game": "algebrawl-quadratics",
-   "gameName": "Algebrawl Quadratics",
    "note": "Boss fight, custom topic loaded from link",
    "topic": "percentages",
    "topicGroup": "percentages",
