@@ -623,7 +623,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ana’s experiment gave a relative frequency of 0.3 for an event with probability 0.25. What is the most likely reason?",
-      "latex": "\\text{Ana’s experiment gave a relative frequency of 0.3}\\\\ \\text{for an event with}\\\\ \\text{probability 0.25.}\\\\ \\text{What is the most likely reason?}",
+      "latex": "\\text{Ana’s experiment gave a relative frequency}\\\\ \\text{of 0.3 for an event with probability 0.25.}\\\\ \\text{What is the most likely reason?}",
       "options": [
         "\\text{Natural variation from chance}",
         "\\text{A relative frequency cannot be 0.3}",
@@ -1512,8 +1512,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: Both red, Both blue, Both green, Different. Frequency: 15, 9, 6, 60. Type the relative frequency of different colours. Type a fraction in simplest form.",
-      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{Both green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Type the relative frequency of different colours.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. Type the relative frequency of different colours. Type a fraction in simplest form.",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Type the relative frequency of different colours.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "2/3"
       ],
@@ -1528,8 +1528,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: Both red, Both blue, Both green, Different. Frequency: 15, 9, 6, 60. Each double was expected 10 times. Which colour came up as a double more often than expected?",
-      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{Both green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Each double was expected 10 times.}\\\\ \\text{Which colour came up as a double more often}\\\\ \\text{than expected?}",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. Each double was expected 10 times. Which colour came up as a double more often than expected?",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Each double was expected 10 times.}\\\\ \\text{Which colour came up as a double more often}\\\\ \\text{than expected?}",
       "options": [
         "\\text{Blue}",
         "\\text{Green}",
@@ -1546,8 +1546,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: Both red, Both blue, Both green, Different. Frequency: 15, 9, 6, 60. What is the relative frequency of both green?",
-      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{Both green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{What is the relative frequency of both green?}",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. What is the relative frequency of both green?",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{What is the relative frequency of both green?}",
       "options": [
         "\\dfrac{1}{10}",
         "\\dfrac{1}{15}",

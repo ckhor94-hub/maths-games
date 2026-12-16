@@ -1728,8 +1728,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A flight leaves Perth (UTC+8) at 01:15 and lands in Singapore (UTC+8) at 06:20. It then leaves at 08:05 and lands in London (UTC+0) at 15:15 London time. Type the total time in the air, in hours, as a decimal.",
-      "latex": "\\text{A flight leaves Perth (UTC+8) at 01:15}\\\\ \\text{and lands in Singapore (UTC+8) at 06:20.}\\\\ \\text{It then leaves at 08:05 and lands in}\\\\ \\text{London (UTC+0) at 15:15 London time.}\\\\ \\text{Type the total time in the air, in}\\\\ \\text{hours, as a decimal.}",
+      "prompt": "A flight leaves Perth (UTC+8) at 01:15 and lands in Singapore (UTC+8) at 06:20. It then leaves at 08:05 and lands in London (UTC+0) at 15:15 London time. Type the time in the air in hours, as a decimal.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 01:15}\\\\ \\text{and lands in Singapore (UTC+8) at 06:20.}\\\\ \\text{It then leaves at 08:05 and lands in}\\\\ \\text{London (UTC+0) at 15:15 London time.}\\\\ \\text{Type the time in the air in hours, as a decimal.}",
       "acceptedAnswers": [
         "20.25",
         "81/4"

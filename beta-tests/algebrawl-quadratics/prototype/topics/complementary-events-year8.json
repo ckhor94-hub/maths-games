@@ -344,7 +344,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner lands on red with probability 0.3 and blue with probability 0.5. It can only land on red, blue or green. What is the probability of green?",
-      "latex": "\\text{A spinner lands on red with probability}\\\\ \\text{0.3 and blue with}\\\\ \\text{probability 0.5.}\\\\ \\text{It can only land on red, blue or green.}\\\\ \\text{What is the probability of green?}",
+      "latex": "\\text{A spinner lands on red with probability}\\\\ \\text{0.3 and blue with probability 0.5.}\\\\ \\text{It can only land on red, blue or green.}\\\\ \\text{What is the probability of green?}",
       "options": [
         "0.8",
         "0.2",

@@ -1330,16 +1330,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 |; 5 | 9. Key: 1 | 2 = 12. By how much does the mean drop if the outlier is removed? Round to 1 decimal place.",
-      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & \\\\ 5 & 9 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{By how much does the mean drop if the outlier is}\\\\ \\text{removed? Round to 1 decimal place.}",
+      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 | 8. Key: 1 | 2 = 12. Without the outlier, how much does the mean drop?",
+      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{Without the outlier, how much does the mean drop?}",
       "options": [
         "0.5",
         "4.1",
         "2.4",
-        "4.6"
+        "3.4"
       ],
       "correctIndex": 3,
-      "explanation": "With 59: mean = 198/9 = 22. Without: 139/8 ≈ 17.4. Drop ≈ 4.6.",
+      "explanation": "With 48: mean = 187/9 ≈ 20.8. Without: 139/8 ≈ 17.4. Drop ≈ 3.4, to 1 decimal place.",
       "estimatedSeconds": 70
     },
     {
@@ -1348,8 +1348,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 |; 5 | 9. Key: 1 | 2 = 12. Type the median age.",
-      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & \\\\ 5 & 9 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{Type the median age.}",
+      "prompt": "The plot shows the ages of people on a bus. Stem-and-leaf plot: 0 | 8; 1 | 2 5 5 9; 2 | 0 4 6; 3 |; 4 | 8. Key: 1 | 2 = 12. Type the median age.",
+      "latex": "\\text{The plot shows the ages of people on a bus.}\\\\ \\begin{array}{r|l} 0 & 8\\\\ 1 & 2\\;5\\;5\\;9\\\\ 2 & 0\\;4\\;6\\\\ 3 & \\\\ 4 & 8 \\end{array}\\\\ \\text{Key: }1\\,|\\,2=12\\\\ \\text{Type the median age.}",
       "acceptedAnswers": [
         "19"
       ],
@@ -1628,8 +1628,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. Which measure would a company use to make the calls seem longest?",
-      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Which measure would a company use to make the}\\\\ \\text{calls seem longest?}",
+      "prompt": "The plot shows 9 call times, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 | 0. Key: 1 | 0 = 10. Which measure would make the calls seem longest?",
+      "latex": "\\text{The plot shows 9 call times, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Which measure would make the calls seem longest?}",
       "options": [
         "\\text{The median}",
         "\\text{The mode}",
@@ -1637,7 +1637,7 @@
         "\\text{The mean}"
       ],
       "correctIndex": 3,
-      "explanation": "Mean = 218/9 ≈ 24.2, median = 22, mode = 22. The outlier makes the mean largest.",
+      "explanation": "Mean = 208/9 ≈ 23.1, median = 22, mode = 22. The outlier makes the mean largest.",
       "estimatedSeconds": 85
     },
     {
@@ -1646,15 +1646,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. Type the mean without the outlier.",
-      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Type the mean without the outlier.}",
+      "prompt": "The plot shows 9 call times, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 | 0. Key: 1 | 0 = 10. Type the mean without the outlier.",
+      "latex": "\\text{The plot shows 9 call times, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{Type the mean without the outlier.}",
       "acceptedAnswers": [
         "19.75",
         "79/4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Without 60: total 158, 158/8 = 19.75.",
+      "explanation": "Without 50: total 158, 158/8 = 19.75.",
       "estimatedSeconds": 85
     },
     {
@@ -1663,11 +1663,11 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The plot shows how long 9 calls lasted, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 |; 6 | 0. Key: 1 | 0 = 10. What is the range without the outlier?",
-      "latex": "\\text{The plot shows how long 9 calls}\\\\ \\text{lasted, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & \\\\ 6 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{What is the range without the outlier?}",
+      "prompt": "The plot shows 9 call times, in minutes. Stem-and-leaf plot: 1 | 0 4 6 8; 2 | 2 2 5; 3 | 1; 4 |; 5 | 0. Key: 1 | 0 = 10. What is the range without the outlier?",
+      "latex": "\\text{The plot shows 9 call times, in minutes.}\\\\ \\begin{array}{r|l} 1 & 0\\;4\\;6\\;8\\\\ 2 & 2\\;2\\;5\\\\ 3 & 1\\\\ 4 & \\\\ 5 & 0 \\end{array}\\\\ \\text{Key: }1\\,|\\,0=10\\\\ \\text{What is the range without the outlier?}",
       "options": [
         "20",
-        "50",
+        "40",
         "21",
         "31"
       ],

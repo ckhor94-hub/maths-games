@@ -7,6 +7,23 @@ status change: date, what changed, and the commit SHA if known.
 
 ## 2026-12-16 — Year 8 stage 5 beta test results written — Muse
 
+## 2026-12-16 — Algebrawl beta: fixes from Muse's Y8 stage 5 and 6 tests — Claude
+
+- Stage 5: Statistics from Displays stem-and-leaf questions shortened so
+  the options clear the Lives and Submit row at 700px (outliers 59 → 48
+  and 60 → 50, one empty stem, shorter wording; keys recalculated:
+  sdis8-e-newton-04, -05, sdis8-e-fib-03, -04, -05). comp8-g-newton-01
+  line breaks fixed. Only these questions changed in stage 5.
+- Stage 6: Two-Event Experiments table headings shortened ("2 red",
+  "2 blue", "2 green") so the table fits at 700px; tz8-e-fib-07 last
+  sentence shortened; con8-e-newton-03 reworded so no coordinate splits.
+- `rewrap-questions.py`: keeps a coordinate such as (3, 1) on one line,
+  and a line that carries on an unfinished sentence is treated as prose,
+  not a data line. Congruence, Time Zones and Two-Event Experiments were
+  rewrapped with it (9 more Congruence coordinate lines and
+  tex8-g-newton-17 tidied).
+- Muse's scores recorded in `TOPIC-STATUS.md`. Nothing live.
+
 ## 2026-12-16 — Algebrawl beta: Year 8 stage 6 topics — Claude
 
 - 5 new beta topics, 108 questions each, none live: Payments, interest and

@@ -271,6 +271,11 @@ and scrolls. Enemy-select boss names reserve two-line height
 - `rewrap-questions.py` (16 Dec, Claude): a line that continues a wrapped
   sentence now costs extra if a new sentence starts partway along it, so
   the new sentence starts its own line. Only stage 6 files rewrapped with it.
+- 16 Dec (Claude, from Muse's stage 5/6 tests): rewrap keeps a coordinate
+  like (3, 1) together, and a line carrying on an unfinished sentence is
+  prose, not a data line. At 700px a 5-column table with long headings
+  runs off the panel, and a question with a stem-and-leaf plot needs 7 or
+  fewer line breaks so the options clear the Lives and Submit row.
 - 15 Dec 2026 beta: reworded copies of the 10 live Year 8 stage 2–3
   topics sit in the beta topics folder (66 wording fixes, no ÷ in
   explanations). Live copies unchanged until Calvin approves. The game

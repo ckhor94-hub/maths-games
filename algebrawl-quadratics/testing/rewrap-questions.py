@@ -132,6 +132,7 @@ def wrap_para(tokens):
                 endvis = tokens[j][2].rstrip('.,')
                 nextvis = tokens[j+1][2].strip('.,?!')
                 if nextvis in UNITS and re.search(r'\d$', endvis): cost += 20000
+                if re.search(r'\([^)]*,$', tokens[j][2]): cost += 20000   # keeps a coordinate like (3, 1) together (16 Dec)
                 if tokens[j+1][2] in ('.', '?', '!', ',') or tokens[j+1][2].startswith('°') or 'textdegree' in tokens[j+1][1]: cost += 20000
             total = cost + dp[j+1]
             if total < dp[i]:
@@ -170,7 +171,10 @@ def rewrap(latex):
             para = []
     for seg in segs:
         toks = tokenise(seg)
-        if is_structural(seg, toks):
+        # a line that carries on a sentence left unfinished on the line before
+        # is prose, not a data line (Claude, 16 Dec 2026)
+        cont = para and r'\begin{' not in seg and not re.search(r'[.?!:]$', para[-1][2])
+        if is_structural(seg, toks) and not cont:
             flush(); out_lines.append(seg)
         else:
             para.extend(toks)
