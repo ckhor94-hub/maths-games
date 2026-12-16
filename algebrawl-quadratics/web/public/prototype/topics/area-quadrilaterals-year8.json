@@ -1,0 +1,1902 @@
+{
+  "slug": "area-quadrilaterals-year8",
+  "title": "Area of Quadrilaterals",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "aq8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 8 cm and a perpendicular height of 5 cm. What is its area?",
+      "latex": "\\text{A parallelogram has a base of 8 cm and a}\\\\ \\text{perpendicular height of 5 cm. What is its area?}",
+      "options": [
+        "26\\text{ cm}^{2}",
+        "40\\text{ cm}^{2}",
+        "20\\text{ cm}^{2}",
+        "13\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = bh = 8 × 5 = 40 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 12 m and a perpendicular height of 7 m. Type its area in m².",
+      "latex": "\\text{A parallelogram has a base of 12 m and a}\\\\ \\text{perpendicular height of 7 m. Type its area in m².}",
+      "acceptedAnswers": [
+        "84"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = bh = 12 × 7 = 84 m².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 6 cm and 10 cm and a height of 4 cm. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 6 cm and 10 cm}\\\\ \\text{and a height of 4 cm. What is its area?}",
+      "options": [
+        "32\\text{ cm}^{2}",
+        "20\\text{ cm}^{2}",
+        "40\\text{ cm}^{2}",
+        "64\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½(a + b)h = ½ × 16 × 4 = 32 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 8 cm and 6 cm. What is its area?",
+      "latex": "\\text{A rhombus has diagonals of 8 cm and 6 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "24\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}",
+        "14\\text{ cm}^{2}",
+        "28\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½xy = ½ × 8 × 6 = 24 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has diagonals of 10 cm and 7 cm. Type its area in cm².",
+      "latex": "\\text{A kite has diagonals of 10 cm and 7 cm.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½xy = ½ × 10 × 7 = 35 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides a and b and height h. Which formula gives its area?",
+      "latex": "\\text{A trapezium has parallel sides } a\\text{ and } b\\text{ and height}\\\\ h\\text{. Which formula gives its area?}",
+      "options": [
+        "A=2(a+b)h",
+        "A=\\dfrac{1}{2}abh",
+        "A=(a+b)h",
+        "A=\\dfrac{1}{2}(a+b)h"
+      ],
+      "correctIndex": 3,
+      "explanation": "Average the parallel sides, then multiply by the height.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 9.5 cm and a perpendicular height of 4 cm. What is its area?",
+      "latex": "\\text{A parallelogram has a base of 9.5 cm and a}\\\\ \\text{perpendicular height of 4 cm. What is its area?}",
+      "options": [
+        "27\\text{ cm}^{2}",
+        "38\\text{ cm}^{2}",
+        "19\\text{ cm}^{2}",
+        "13.5\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = bh = 9.5 × 4 = 38 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 5 m and 9 m and a height of 6 m. Type its area in m².",
+      "latex": "\\text{A trapezium has parallel sides of 5 m and 9 m and}\\\\ \\text{a height of 6 m. Type its area in m².}",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × (5 + 9) × 6 = 42 m².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals x and y. Which formula gives its area?",
+      "latex": "\\text{A rhombus has diagonals } x\\text{ and } y\\text{.}\\\\ \\text{Which formula gives its area?}",
+      "options": [
+        "A=xy",
+        "A=2(x+y)",
+        "A=\\dfrac{1}{2}(x+y)",
+        "A=\\dfrac{1}{2}xy"
+      ],
+      "correctIndex": 3,
+      "explanation": "A rhombus is half of the rectangle drawn around its diagonals.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 12 cm and 9 cm. What is its area?",
+      "latex": "\\text{A kite has diagonals of 12 cm and 9 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "21\\text{ cm}^{2}",
+        "42\\text{ cm}^{2}",
+        "54\\text{ cm}^{2}",
+        "108\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = ½ × 12 × 9 = 54 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 15 cm and a perpendicular height of 6 cm. Type its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 15 cm}\\\\ \\text{and a perpendicular height of 6 cm.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = 15 × 6 = 90 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 3 cm and 7 cm and a height of 5 cm. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 3 cm and 7 cm}\\\\ \\text{and a height of 5 cm. What is its area?}",
+      "options": [
+        "105\\text{ cm}^{2}",
+        "25\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "15\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 10 × 5 = 25 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has sides of 10 cm and 6 cm. The height to the 10 cm side is 5 cm. What is its area?",
+      "latex": "\\text{A parallelogram has sides of 10 cm and}\\\\ \\text{6 cm. The height to the 10 cm side is 5 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "30\\text{ cm}^{2}",
+        "60\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "32\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use the base and its perpendicular height: 10 × 5 = 50 cm². The 6 cm slant side is not the height.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has diagonals of 14 m and 10 m. Type its area in m².",
+      "latex": "\\text{A rhombus has diagonals of 14 m and 10 m.}\\\\ \\text{Type its area in m².}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 14 × 10 = 70 m².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 12 m and 8 m and a height of 3 m. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 12 m and 8 m and}\\\\ \\text{a height of 3 m. What is its area?}",
+      "options": [
+        "288\\text{ m}^{2}",
+        "60\\text{ m}^{2}",
+        "23\\text{ m}^{2}",
+        "30\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 20 × 3 = 30 m².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square is a rhombus. A square has diagonals of 6 cm. What is its area?",
+      "latex": "\\text{A square is a rhombus.}\\\\ \\text{A square has diagonals of 6 cm. What is its area?}",
+      "options": [
+        "18\\text{ cm}^{2}",
+        "12\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "36\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½ × 6 × 6 = 18 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has diagonals of 16 cm and 5 cm. Type its area in cm².",
+      "latex": "\\text{A kite has diagonals of 16 cm and 5 cm.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 16 × 5 = 40 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 7 cm and a perpendicular height of 3.5 cm. What is its area?",
+      "latex": "\\text{A parallelogram has a base of 7 cm and a}\\\\ \\text{perpendicular height of 3.5 cm. What is its area?}",
+      "options": [
+        "12.25\\text{ cm}^{2}",
+        "21\\text{ cm}^{2}",
+        "24.5\\text{ cm}^{2}",
+        "10.5\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = 7 × 3.5 = 24.5 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "aq8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A garden bed is a parallelogram with a base of 6 m and a height of 2.5 m. What is its area?",
+      "latex": "\\text{A garden bed is a parallelogram with a base of 6 m}\\\\ \\text{and a height of 2.5 m. What is its area?}",
+      "options": [
+        "15\\text{ m}^{2}",
+        "17\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "8.5\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = 6 × 2.5 = 15 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lawn is a trapezium. Its parallel sides are 20 m and 14 m, and they are 10 m apart. Type its area in m².",
+      "latex": "\\text{A lawn is a trapezium.}\\\\ \\text{Its parallel sides are 20 m and 14 m, and they are}\\\\ \\text{10 m apart. Type its area in m².}",
+      "acceptedAnswers": [
+        "170"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 34 × 10 = 170 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A paper kite has diagonals of 60 cm and 40 cm. How much paper covers it?",
+      "latex": "\\text{A paper kite has diagonals of 60 cm and 40 cm.}\\\\ \\text{How much paper covers it?}",
+      "options": [
+        "100\\text{ cm}^{2}",
+        "1200\\text{ cm}^{2}",
+        "200\\text{ cm}^{2}",
+        "2400\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 60 × 40 = 1200 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A floor tile is a rhombus with diagonals of 20 cm and 15 cm. What is its area?",
+      "latex": "\\text{A floor tile is a rhombus with diagonals of 20 cm}\\\\ \\text{and 15 cm. What is its area?}",
+      "options": [
+        "300\\text{ cm}^{2}",
+        "150\\text{ cm}^{2}",
+        "70\\text{ cm}^{2}",
+        "35\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 20 × 15 = 150 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A window is a trapezium. Its parallel sides are 1.2 m and 0.8 m, and its height is 1.5 m. Type its area in m².",
+      "latex": "\\text{A window is a trapezium.}\\\\ \\text{Its parallel sides are 1.2 m and 0.8 m, and its}\\\\ \\text{height is 1.5 m. Type its area in m².}",
+      "acceptedAnswers": [
+        "1.5",
+        "3/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 2 × 1.5 = 1.5 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parking bay is a parallelogram with a base of 5 m and a height of 2.4 m. What is its area?",
+      "latex": "\\text{A parking bay is a parallelogram with a base of}\\\\ \\text{5 m and a height of 2.4 m. What is its area?}",
+      "options": [
+        "14.8\\text{ m}^{2}",
+        "6\\text{ m}^{2}",
+        "7.4\\text{ m}^{2}",
+        "12\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = 5 × 2.4 = 12 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A paddock is a trapezium. Its parallel sides are 300 m and 200 m, and they are 100 m apart. What is its area?",
+      "latex": "\\text{A paddock is a trapezium.}\\\\ \\text{Its parallel sides are 300 m and 200 m, and they}\\\\ \\text{are 100 m apart. What is its area?}",
+      "options": [
+        "600\\text{ m}^{2}",
+        "6\\,000\\,000\\text{ m}^{2}",
+        "50\\,000\\text{ m}^{2}",
+        "25\\,000\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 500 × 100 = 25 000 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A badge is a rhombus with diagonals of 6 cm and 4 cm. Type its area in cm².",
+      "latex": "\\text{A badge is a rhombus with diagonals of 6 cm and}\\\\ \\text{4 cm. Type its area in cm².}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 6 × 4 = 12 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rug is a parallelogram with a base of 3 m and a height of 2 m. Cleaning costs $4 per m². What is the cost?",
+      "latex": "\\text{A rug is a parallelogram with a base of 3 m}\\\\ \\text{and a height of 2 m. Cleaning costs \\$4 per m².}\\\\ \\text{What is the cost?}",
+      "options": [
+        "\\$24",
+        "\\$6",
+        "\\$40",
+        "\\$20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = 3 × 2 = 6 m². 6 × 4 = $24.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sail is a kite with diagonals of 4 m and 3 m. What is its area?",
+      "latex": "\\text{A sail is a kite with diagonals of 4 m and 3 m.}\\\\ \\text{What is its area?}",
+      "options": [
+        "3.5\\text{ m}^{2}",
+        "6\\text{ m}^{2}",
+        "7\\text{ m}^{2}",
+        "12\\text{ m}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = ½ × 4 × 3 = 6 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A deck is a trapezium. Its parallel sides are 6 m and 4 m, and they are 3 m apart. Type its area in m².",
+      "latex": "\\text{A deck is a trapezium.}\\\\ \\text{Its parallel sides are 6 m and 4 m, and they are}\\\\ \\text{3 m apart. Type its area in m².}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 10 × 3 = 15 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "All lengths are in cm. Which shape has an area of 24 cm²?",
+      "latex": "\\text{All lengths are in cm.}\\\\ \\text{Which shape has an area of 24 cm²?}",
+      "options": [
+        "\\text{Rhombus: diagonals 6 and 4}",
+        "\\text{Parallelogram: base 8, height 4}",
+        "\\text{Kite: diagonals 8 and 6}",
+        "\\text{Trapezium: sides 4 and 6, height 2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kite: ½ × 8 × 6 = 24. The others give 12, 32 and 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A floor tile is a parallelogram with a base of 30 cm and a height of 20 cm. What is its area?",
+      "latex": "\\text{A floor tile is a parallelogram with a base of}\\\\ \\text{30 cm and a height of 20 cm. What is its area?}",
+      "options": [
+        "100\\text{ cm}^{2}",
+        "1200\\text{ cm}^{2}",
+        "600\\text{ cm}^{2}",
+        "300\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = 30 × 20 = 600 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A road sign is a rhombus. Both diagonals are 90 cm long. Type its area in cm².",
+      "latex": "\\text{A road sign is a rhombus.}\\\\ \\text{Both diagonals are 90 cm long.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "4050"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 90 × 90 = 4050 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A garden is a trapezium with parallel sides of 8 m and 12 m and a height of 5 m. One bag of mulch covers 10 m². How many bags are needed?",
+      "latex": "\\text{A garden is a trapezium with parallel}\\\\ \\text{sides of 8 m and 12 m and a height of}\\\\ \\text{5 m. One bag of mulch covers 10 m².}\\\\ \\text{How many bags are needed?}",
+      "options": [
+        "5",
+        "50",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = ½ × 20 × 5 = 50 m². 50/10 = 5 bags.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 30 cm and 50 cm. What is its area?",
+      "latex": "\\text{A kite has diagonals of 30 cm and 50 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "1500\\text{ cm}^{2}",
+        "80\\text{ cm}^{2}",
+        "160\\text{ cm}^{2}",
+        "750\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 30 × 50 = 750 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A block of land is a parallelogram with a base of 40 m and a height of 25 m. Type its area in m².",
+      "latex": "\\text{A block of land is a parallelogram with a base of}\\\\ \\text{40 m and a height of 25 m. Type its area in m².}",
+      "acceptedAnswers": [
+        "1000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = 40 × 25 = 1000 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A table top is a trapezium. Its parallel sides are 1.5 m and 0.9 m, and its height is 0.6 m. What is its area?",
+      "latex": "\\text{A table top is a trapezium.}\\\\ \\text{Its parallel sides are 1.5 m and 0.9 m, and its}\\\\ \\text{height is 0.6 m. What is its area?}",
+      "options": [
+        "0.81\\text{ m}^{2}",
+        "1.44\\text{ m}^{2}",
+        "0.72\\text{ m}^{2}",
+        "3\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = ½ × 2.4 × 0.6 = 0.72 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "aq8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has an area of 48 cm² and a base of 8 cm. What is its height?",
+      "latex": "\\text{A parallelogram has an area of 48 cm² and a base}\\\\ \\text{of 8 cm. What is its height?}",
+      "options": [
+        "384\\text{ cm}",
+        "6\\text{ cm}",
+        "12\\text{ cm}",
+        "40\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "h = A/b = 48/8 = 6 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has an area of 30 cm². One diagonal is 10 cm. Type the other diagonal in cm.",
+      "latex": "\\text{A rhombus has an area of 30}\\\\ \\text{cm². One diagonal is 10 cm.}\\\\ \\text{Type the other diagonal in cm.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½ × 10 × y = 30, so 5y = 30 and y = 6 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Shape A is a parallelogram with base 9 cm and height 4 cm. Shape B is a trapezium with parallel sides 6 cm and 10 cm and height 4 cm. Which is bigger?",
+      "latex": "\\text{Shape A is a parallelogram}\\\\ \\text{with base 9 cm and height 4 cm.}\\\\ \\text{Shape B is a trapezium with parallel sides 6 cm}\\\\ \\text{and 10 cm and height 4 cm. Which is bigger?}",
+      "options": [
+        "\\text{A, by 4 cm²}",
+        "\\text{They are equal}",
+        "\\text{A, by 2 cm²}",
+        "\\text{B, by 4 cm²}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = 36 cm². B = ½ × 16 × 4 = 32 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ana says a parallelogram with base 10 cm and slant side 6 cm has an area of 60 cm². What did she do wrong?",
+      "latex": "\\text{Ana says a parallelogram with base 10 cm}\\\\ \\text{and slant side 6 cm has an area of 60 cm².}\\\\ \\text{What did she do wrong?}",
+      "options": [
+        "\\text{Forgot to halve the answer}",
+        "\\text{Used the slant side, not the height}",
+        "\\text{Added instead of multiplied}",
+        "\\text{Nothing, she is right}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The area uses the perpendicular height, which is shorter than the slant side.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 7 cm and 11 cm and an area of 54 cm². Type its height in cm.",
+      "latex": "\\text{A trapezium has parallel sides of 7 cm and 11 cm}\\\\ \\text{and an area of 54 cm². Type its height in cm.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½ × 18 × h = 54, so 9h = 54 and h = 6 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has an area of 40 cm². One diagonal is 10 cm. What is the other diagonal?",
+      "latex": "\\text{A kite has an area of 40 cm².}\\\\ \\text{One diagonal is 10 cm. What is the other diagonal?}",
+      "options": [
+        "8\\text{ cm}",
+        "400\\text{ cm}",
+        "30\\text{ cm}",
+        "4\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "½ × 10 × y = 40, so y = 8 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two identical trapeziums each have parallel sides of 4 cm and 6 cm and a height of 3 cm. They join to make a parallelogram. What is its area?",
+      "latex": "\\text{Two identical trapeziums each have parallel}\\\\ \\text{sides of 4 cm and 6 cm and a height of}\\\\ \\text{3 cm. They join to make a parallelogram.}\\\\ \\text{What is its area?}",
+      "options": [
+        "72\\text{ cm}^{2}",
+        "15\\text{ cm}^{2}",
+        "30\\text{ cm}^{2}",
+        "60\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each trapezium is ½ × 10 × 3 = 15 cm², so the parallelogram is 30 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has an area of 72 m² and a height of 9 m. Type its base in m.",
+      "latex": "\\text{A parallelogram has an area of 72 m² and a height}\\\\ \\text{of 9 m. Type its base in m.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b = 72/9 = 8 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 10 cm and 24 cm. What is its area?",
+      "latex": "\\text{A rhombus has diagonals of 10 cm and 24 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "34\\text{ cm}^{2}",
+        "60\\text{ cm}^{2}",
+        "120\\text{ cm}^{2}",
+        "240\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = ½ × 10 × 24 = 120 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle and a parallelogram both have a base of 7 cm and a height of 5 cm. How do their areas compare?",
+      "latex": "\\text{A rectangle and a parallelogram both}\\\\ \\text{have a base of 7 cm and a height of 5 cm.}\\\\ \\text{How do their areas compare?}",
+      "options": [
+        "\\text{They are equal}",
+        "\\text{The rectangle is bigger}",
+        "\\text{The parallelogram is bigger}",
+        "\\text{You can’t tell}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both areas are base × height = 35 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has diagonals of 18 cm and 11 cm. Type its area in cm².",
+      "latex": "\\text{A kite has diagonals of 18 cm and 11 cm.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "99"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 18 × 11 = 99 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 10 m and 6 m and a height of 4 m. A 2 m by 2 m square is cut out of it. What area is left?",
+      "latex": "\\text{A trapezium has parallel sides of}\\\\ \\text{10 m and 6 m and a height of 4 m.}\\\\ \\text{A 2 m by 2 m square is cut out of it.}\\\\ \\text{What area is left?}",
+      "options": [
+        "30\\text{ m}^{2}",
+        "32\\text{ m}^{2}",
+        "28\\text{ m}^{2}",
+        "24\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trapezium: ½ × 16 × 4 = 32 m². 32 − 4 = 28 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is a parallelogram with base 6 cm and height 4 cm joined to a 6 cm by 2 cm rectangle. What is its total area?",
+      "latex": "\\text{A shape is a parallelogram with base 6 cm and}\\\\ \\text{height 4 cm joined to a 6 cm by 2 cm rectangle.}\\\\ \\text{What is its total area?}",
+      "options": [
+        "48\\text{ cm}^{2}",
+        "12\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "36\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "24 + 12 = 36 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 9 cm and 15 cm. Its height is half its longer side. Type its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 9 cm and}\\\\ \\text{15 cm. Its height is half its longer side.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Height = 7.5 cm. A = ½ × 24 × 7.5 = 90 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The base of a parallelogram stays the same and its height is doubled. What happens to the area?",
+      "latex": "\\text{The base of a parallelogram stays the same and its}\\\\ \\text{height is doubled. What happens to the area?}",
+      "options": [
+        "\\text{It is 4 times as big}",
+        "\\text{It doubles}",
+        "\\text{It stays the same}",
+        "\\text{It halves}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = bh, so doubling h doubles A.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has an area of 50 cm² and both its diagonals are the same length. How long is each diagonal?",
+      "latex": "\\text{A rhombus has an area of 50 cm² and}\\\\ \\text{both its diagonals are the same length.}\\\\ \\text{How long is each diagonal?}",
+      "options": [
+        "50\\text{ cm}",
+        "25\\text{ cm}",
+        "5\\text{ cm}",
+        "10\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "½ × d × d = 50, so d² = 100 and d = 10 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has an area of 35 m² and a height of 5 m. One parallel side is 6 m. Type the other parallel side in m.",
+      "latex": "\\text{A trapezium has an area of 35 m² and a}\\\\ \\text{height of 5 m. One parallel side is 6 m.}\\\\ \\text{Type the other parallel side in m.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½(6 + b) × 5 = 35, so 6 + b = 14 and b = 8 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which needs more paint: a kite with diagonals 8 m and 5 m, or a parallelogram with base 5 m and height 3 m?",
+      "latex": "\\text{Which needs more paint: a kite with diagonals 8 m}\\\\ \\text{and 5 m, or a parallelogram with base 5 m and}\\\\ \\text{height 3 m?}",
+      "options": [
+        "\\text{The parallelogram, by 5 m²}",
+        "\\text{The kite, by 25 m²}",
+        "\\text{They need the same}",
+        "\\text{The kite, by 5 m²}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kite: ½ × 8 × 5 = 20 m². Parallelogram: 15 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 3 m² to cm².",
+      "latex": "\\text{Convert 3 m² to cm².}",
+      "options": [
+        "3000\\text{ cm}^{2}",
+        "30\\,000\\text{ cm}^{2}",
+        "300\\text{ cm}^{2}",
+        "300\\,000\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 m² = 100 × 100 = 10 000 cm², so 3 m² = 30 000 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 2.4 m and a height of 150 cm. Type its area in m².",
+      "latex": "\\text{A parallelogram has a base of 2.4 m and a height}\\\\ \\text{of 150 cm. Type its area in m².}",
+      "acceptedAnswers": [
+        "3.6",
+        "18/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "150 cm = 1.5 m. A = 2.4 × 1.5 = 3.6 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 45 000 cm² to m².",
+      "latex": "\\text{Convert 45 000 cm² to m².}",
+      "options": [
+        "45\\text{ m}^{2}",
+        "0.45\\text{ m}^{2}",
+        "450\\text{ m}^{2}",
+        "4.5\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Divide by 10 000: 45 000/10 000 = 4.5 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 3.6 cm and 5.4 cm and a height of 2.5 cm. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 3.6 cm and}\\\\ \\text{5.4 cm and a height of 2.5 cm. What is its area?}",
+      "options": [
+        "11.25\\text{ cm}^{2}",
+        "48.6\\text{ cm}^{2}",
+        "22.5\\text{ cm}^{2}",
+        "9\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½ × 9 × 2.5 = 11.25 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has diagonals of 1.2 m and 80 cm. Type its area in m².",
+      "latex": "\\text{A rhombus has diagonals of 1.2 m and 80 cm.}\\\\ \\text{Type its area in m².}",
+      "acceptedAnswers": [
+        "0.48",
+        "12/25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "80 cm = 0.8 m. A = ½ × 1.2 × 0.8 = 0.48 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Convert 250 mm² to cm².",
+      "latex": "\\text{Convert 250 mm² to cm².}",
+      "options": [
+        "25\\,000\\text{ cm}^{2}",
+        "25\\text{ cm}^{2}",
+        "2.5\\text{ cm}^{2}",
+        "0.25\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 cm² = 100 mm², so 250/100 = 2.5 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 2.5 m and 1.6 m. What is its area?",
+      "latex": "\\text{A kite has diagonals of 2.5 m and 1.6 m.}\\\\ \\text{What is its area?}",
+      "options": [
+        "4.1\\text{ m}^{2}",
+        "4\\text{ m}^{2}",
+        "2\\text{ m}^{2}",
+        "2.05\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = ½ × 2.5 × 1.6 = 2 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A paddock is a parallelogram with a base of 400 m and a height of 250 m. Type its area in hectares.",
+      "latex": "\\text{A paddock is a parallelogram with a base of 400 m}\\\\ \\text{and a height of 250 m. Type its area in hectares.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "400 × 250 = 100 000 m². 1 ha = 10 000 m², so it is 10 ha.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 12 cm and 7.5 cm and a height of 6 cm. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 12 cm and 7.5 cm}\\\\ \\text{and a height of 6 cm. What is its area?}",
+      "options": [
+        "58.5\\text{ cm}^{2}",
+        "117\\text{ cm}^{2}",
+        "25.5\\text{ cm}^{2}",
+        "540\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ½ × 19.5 × 6 = 58.5 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many square centimetres are in 1 square metre?",
+      "latex": "\\text{How many square centimetres are in 1 square metre?}",
+      "options": [
+        "1000",
+        "10\\,000",
+        "1\\,000\\,000",
+        "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 m² is 100 cm by 100 cm, so 10 000 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 35 mm and a height of 2 cm. Type its area in mm².",
+      "latex": "\\text{A parallelogram has a base of 35 mm and a height}\\\\ \\text{of 2 cm. Type its area in mm².}",
+      "acceptedAnswers": [
+        "700"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 cm = 20 mm. A = 35 × 20 = 700 mm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 4.2 cm and 3 cm. What is its area?",
+      "latex": "\\text{A rhombus has diagonals of 4.2 cm and 3 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "12.6\\text{ cm}^{2}",
+        "7.2\\text{ cm}^{2}",
+        "3.6\\text{ cm}^{2}",
+        "6.3\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × 4.2 × 3 = 6.3 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 2 m and 350 cm and a height of 80 cm. What is its area?",
+      "latex": "\\text{A trapezium has parallel sides of 2 m and 350 cm}\\\\ \\text{and a height of 80 cm. What is its area?}",
+      "options": [
+        "22\\text{ m}^{2}",
+        "2.2\\text{ m}^{2}",
+        "4.4\\text{ m}^{2}",
+        "220\\text{ m}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "In metres: ½ × (2 + 3.5) × 0.8 = 2.2 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Convert 0.06 m² to cm².",
+      "latex": "\\text{Convert 0.06 m² to cm².}",
+      "acceptedAnswers": [
+        "600"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.06 × 10 000 = 600 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has an area of 18.6 cm² and a base of 6.2 cm. What is its height?",
+      "latex": "\\text{A parallelogram has an area of 18.6 cm² and a base}\\\\ \\text{of 6.2 cm. What is its height?}",
+      "options": [
+        "12.4\\text{ cm}",
+        "115.32\\text{ cm}",
+        "6\\text{ cm}",
+        "3\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "h = 18.6/6.2 = 3 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which area is the largest?",
+      "latex": "\\text{Which area is the largest?}",
+      "options": [
+        "2\\text{ m}^{2}",
+        "1\\,800\\,000\\text{ mm}^{2}",
+        "15\\,000\\text{ cm}^{2}",
+        "0.00019\\text{ ha}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In m²: 2, 1.5, 1.8 and 1.9. So 2 m² is largest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 4.5 m and 7.5 m and a height of 3.2 m. Type its area in m².",
+      "latex": "\\text{A trapezium has parallel sides of 4.5 m and 7.5 m}\\\\ \\text{and a height of 3.2 m. Type its area in m².}",
+      "acceptedAnswers": [
+        "19.2",
+        "96/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × 12 × 3.2 = 19.2 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 50 cm and 1.2 m. What is its area?",
+      "latex": "\\text{A rhombus has diagonals of 50 cm and 1.2 m.}\\\\ \\text{What is its area?}",
+      "options": [
+        "3000\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "0.3\\text{ m}^{2}",
+        "0.6\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "In metres: ½ × 0.5 × 1.2 = 0.3 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "aq8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has an area of 63 cm² and a height of 7 cm. One parallel side is 5 cm. How long is the other?",
+      "latex": "\\text{A trapezium has an area of 63 cm² and a}\\\\ \\text{height of 7 cm. One parallel side is 5 cm.}\\\\ \\text{How long is the other?}",
+      "options": [
+        "22\\text{ cm}",
+        "13\\text{ cm}",
+        "4\\text{ cm}",
+        "9\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "½(5 + b) × 7 = 63, so 5 + b = 18 and b = 13 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has an area of 7.2 m² and a base of 2.4 m. Type its height in m.",
+      "latex": "\\text{A parallelogram has an area of 7.2 m² and a base}\\\\ \\text{of 2.4 m. Type its height in m.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "h = 7.2/2.4 = 3 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has an area of 84 cm². One diagonal is 14 cm. How long is the other?",
+      "latex": "\\text{A kite has an area of 84 cm².}\\\\ \\text{One diagonal is 14 cm. How long is the other?}",
+      "options": [
+        "6\\text{ cm}",
+        "24\\text{ cm}",
+        "70\\text{ cm}",
+        "12\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "½ × 14 × y = 84, so 7y = 84 and y = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The diagonals of a rhombus are in the ratio 3:4. The shorter one is 9 cm. What is the area?",
+      "latex": "\\text{The diagonals of a rhombus are in the ratio } 3:4\\text{.}\\\\ \\text{The shorter one is 9 cm. What is the area?}",
+      "options": [
+        "54\\text{ cm}^{2}",
+        "27\\text{ cm}^{2}",
+        "108\\text{ cm}^{2}",
+        "21\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The longer diagonal is 12 cm. A = ½ × 9 × 12 = 54 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 8 cm and 12 cm and an area of 90 cm². Type its height in cm.",
+      "latex": "\\text{A trapezium has parallel sides of 8 cm and 12 cm}\\\\ \\text{and an area of 90 cm². Type its height in cm.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½ × 20 × h = 90, so 10h = 90 and h = 9 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The base of a parallelogram is twice its height. Its area is 50 cm². What is its height?",
+      "latex": "\\text{The base of a parallelogram is twice its height.}\\\\ \\text{Its area is 50 cm². What is its height?}",
+      "options": [
+        "25\\text{ cm}",
+        "5\\text{ cm}",
+        "10\\text{ cm}",
+        "12.5\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2h × h = 50, so h² = 25 and h = 5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has a height of 4 m. One parallel side is 3 m longer than the other. Its area is 34 m². How long is the shorter side?",
+      "latex": "\\text{A trapezium has a height of 4 m.}\\\\ \\text{One parallel side is 3 m longer than the other.}\\\\ \\text{Its area is 34 m². How long is the shorter side?}",
+      "options": [
+        "10\\text{ m}",
+        "8.5\\text{ m}",
+        "7\\text{ m}",
+        "5.5\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "½(a + a + 3) × 4 = 34, so 2a + 3 = 17 and a = 7 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has an area of 1 m². One diagonal is 50 cm. Type the other diagonal in m.",
+      "latex": "\\text{A kite has an area of 1 m². One diagonal is 50 cm.}\\\\ \\text{Type the other diagonal in m.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "50 cm = 0.5 m. ½ × 0.5 × y = 1, so y = 4 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has an area of 96 cm². One diagonal is 16 cm. How long is the other?",
+      "latex": "\\text{A rhombus has an area of 96 cm².}\\\\ \\text{One diagonal is 16 cm. How long is the other?}",
+      "options": [
+        "24\\text{ cm}",
+        "80\\text{ cm}",
+        "12\\text{ cm}",
+        "6\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "½ × 16 × y = 96, so y = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has sides of 10 cm and 8 cm. The height to the 10 cm side is 6 cm. What is the height to the 8 cm side?",
+      "latex": "\\text{A parallelogram has sides of 10 cm and}\\\\ \\text{8 cm. The height to the 10 cm side is 6 cm.}\\\\ \\text{What is the height to the 8 cm side?}",
+      "options": [
+        "7.5\\text{ cm}",
+        "6\\text{ cm}",
+        "4.8\\text{ cm}",
+        "8\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = 10 × 6 = 60 cm². Height to the 8 cm side = 60/8 = 7.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has an area of 2.4 m². Its parallel sides are 1.4 m and 1 m. Type its height in m.",
+      "latex": "\\text{A trapezium has an area of 2.4 m².}\\\\ \\text{Its parallel sides are}\\\\ \\text{1.4 m and 1 m.}\\\\ \\text{Type its height in m.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½ × 2.4 × h = 2.4, so h = 2 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 5 cm and 9 cm, height h cm and an area of 35 cm². Which equation finds h?",
+      "latex": "\\text{A trapezium has parallel sides of 5 cm and}\\\\ \\text{9 cm, height } h\\text{ cm and an area of 35 cm².}\\\\ \\text{Which equation finds } h\\text{?}",
+      "options": [
+        "14h=35",
+        "h+14=35",
+        "45h=35",
+        "7h=35"
+      ],
+      "correctIndex": 3,
+      "explanation": "½ × (5 + 9) × h = 7h, so 7h = 35.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Parallelogram A has base 12 cm and height 5 cm. Parallelogram B has the same area and a base of 8 cm. What is the height of B?",
+      "latex": "\\text{Parallelogram A has base 12 cm and height 5 cm.}\\\\ \\text{Parallelogram B has the same area and a base of}\\\\ \\text{8 cm. What is the height of B?}",
+      "options": [
+        "7.5\\text{ cm}",
+        "9\\text{ cm}",
+        "12\\text{ cm}",
+        "6\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Area = 60 cm². 60/8 = 7.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Both diagonals of a rhombus are the same length. Its area is 72 cm². Type the length of each diagonal in cm.",
+      "latex": "\\text{Both diagonals of a rhombus are the}\\\\ \\text{same length. Its area is 72 cm².}\\\\ \\text{Type the length of each diagonal in cm.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½d² = 72, so d² = 144 and d = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 6 cm and 8 cm. Both diagonals are doubled. What is the new area?",
+      "latex": "\\text{A kite has diagonals of 6 cm and 8 cm.}\\\\ \\text{Both diagonals are doubled. What is the new area?}",
+      "options": [
+        "192\\text{ cm}^{2}",
+        "96\\text{ cm}^{2}",
+        "28\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "New diagonals 12 and 16: ½ × 12 × 16 = 96 cm². That is 4 times the old 24 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has an area of 45 cm² and parallel sides of 4 cm and 6 cm. What is its height?",
+      "latex": "\\text{A trapezium has an area of 45 cm² and parallel}\\\\ \\text{sides of 4 cm and 6 cm. What is its height?}",
+      "options": [
+        "18\\text{ cm}",
+        "35\\text{ cm}",
+        "4.5\\text{ cm}",
+        "9\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "½ × 10 × h = 45, so h = 9 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has an area of 13.5 cm² and a height of 3 cm. Type its base in cm.",
+      "latex": "\\text{A parallelogram has an area of 13.5 cm² and a}\\\\ \\text{height of 3 cm. Type its base in cm.}",
+      "acceptedAnswers": [
+        "4.5",
+        "9/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b = 13.5/3 = 4.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has an area of 30 cm² and sides of 6 cm. What is the distance between two opposite sides?",
+      "latex": "\\text{A rhombus has an area of 30 cm² and sides of 6 cm.}\\\\ \\text{What is the distance between two opposite sides?}",
+      "options": [
+        "2.5\\text{ cm}",
+        "10\\text{ cm}",
+        "5\\text{ cm}",
+        "24\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A rhombus is a parallelogram, so area = side × height. 30/6 = 5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "aq8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A garden is a 10 m by 6 m rectangle with a trapezium on top. The trapezium has parallel sides of 10 m and 4 m and a height of 3 m. What is the total area?",
+      "latex": "\\text{A garden is a 10 m by 6 m}\\\\ \\text{rectangle with a trapezium on top.}\\\\ \\text{The trapezium has parallel sides of 10 m and 4 m}\\\\ \\text{and a height of 3 m. What is the total area?}",
+      "options": [
+        "81\\text{ m}^{2}",
+        "75\\text{ m}^{2}",
+        "102\\text{ m}^{2}",
+        "60\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "60 + ½ × 14 × 3 = 60 + 21 = 81 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite with diagonals of 40 cm and 30 cm is cut from a 40 cm by 30 cm card. Type the area of card left over in cm².",
+      "latex": "\\text{A kite with diagonals of 40 cm and}\\\\ \\text{30 cm is cut from a 40 cm by 30 cm card.}\\\\ \\text{Type the area of card left over in cm².}",
+      "acceptedAnswers": [
+        "600"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1200 − ½ × 40 × 30 = 1200 − 600 = 600 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Paving costs $45 per m². A courtyard is a trapezium with parallel sides of 6 m and 10 m and a height of 4 m. What does it cost to pave?",
+      "latex": "\\text{Paving costs \\$45 per m².}\\\\ \\text{A courtyard is a trapezium with parallel}\\\\ \\text{sides of 6 m and 10 m and a height of 4 m.}\\\\ \\text{What does it cost to pave?}",
+      "options": [
+        "\\$900",
+        "\\$1440",
+        "\\$720",
+        "\\$2880"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × 16 × 4 = 32 m². 32 × 45 = $1440.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus with diagonals of 6 cm and 4 cm is cut out of a parallelogram with base 12 cm and height 8 cm. What area is left?",
+      "latex": "\\text{A rhombus with diagonals of 6 cm and 4 cm is cut}\\\\ \\text{out of a parallelogram with base 12 cm and height}\\\\ \\text{8 cm. What area is left?}",
+      "options": [
+        "108\\text{ cm}^{2}",
+        "90\\text{ cm}^{2}",
+        "72\\text{ cm}^{2}",
+        "84\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "96 − ½ × 6 × 4 = 96 − 12 = 84 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A shape is made of two trapeziums. Each has parallel sides of 3 m and 5 m and a height of 2 m. Type the total area in m².",
+      "latex": "\\text{A shape is made of two trapeziums.}\\\\ \\text{Each has parallel sides of 3 m and 5 m and a}\\\\ \\text{height of 2 m. Type the total area in m².}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each is ½ × 8 × 2 = 8 m², so 16 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One roll of turf covers 1.5 m². A lawn is a parallelogram with base 9 m and height 4 m. How many rolls are needed?",
+      "latex": "\\text{One roll of turf covers 1.5 m².}\\\\ \\text{A lawn is a parallelogram with base 9 m and height}\\\\ \\text{4 m. How many rolls are needed?}",
+      "options": [
+        "54",
+        "6",
+        "36",
+        "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = 36 m². 36/1.5 = 24 rolls.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A hexagon is cut into two equal trapeziums. Each has parallel sides of 8 cm and 4 cm and a height of 3.5 cm. What is the area of the hexagon?",
+      "latex": "\\text{A hexagon is cut into two equal trapeziums.}\\\\ \\text{Each has parallel sides of 8 cm and 4 cm and a}\\\\ \\text{height of 3.5 cm. What is the area of the hexagon?}",
+      "options": [
+        "42\\text{ cm}^{2}",
+        "21\\text{ cm}^{2}",
+        "84\\text{ cm}^{2}",
+        "56\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each trapezium is ½ × 12 × 3.5 = 21 cm², so the hexagon is 42 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A field is a trapezium with parallel sides of 120 m and 80 m and a height of 50 m. Type its area in hectares.",
+      "latex": "\\text{A field is a trapezium with parallel sides}\\\\ \\text{of 120 m and 80 m and a height of 50 m.}\\\\ \\text{Type its area in hectares.}",
+      "acceptedAnswers": [
+        "0.5",
+        "1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½ × 200 × 50 = 5000 m² = 0.5 ha.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 1.2 m and 0.9 m. Fabric costs $15 per m². What does the fabric cost?",
+      "latex": "\\text{A kite has diagonals of 1.2 m and}\\\\ \\text{0.9 m. Fabric costs \\$15 per m².}\\\\ \\text{What does the fabric cost?}",
+      "options": [
+        "\\$31.50",
+        "\\$8.10",
+        "\\$4.05",
+        "\\$16.20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × 1.2 × 0.9 = 0.54 m². 0.54 × 15 = $8.10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which shape does not have an area of 1 m²?",
+      "latex": "\\text{Which shape does not have an area of 1 m²?}",
+      "options": [
+        "\\text{Kite: diagonals 1 m and 1 m}",
+        "\\text{Trapezium: sides 0.5 m and 1.5 m, height 1 m}",
+        "\\text{Rhombus: diagonals 2 m and 1 m}",
+        "\\text{Parallelogram: base 50 cm, height 2 m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The kite is ½ × 1 × 1 = 0.5 m². The other three are each 1 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 14 cm and 6 cm and a height of 5 cm. A parallelogram has the same area and a base of 10 cm. Type its height in cm.",
+      "latex": "\\text{A trapezium has parallel sides of}\\\\ \\text{14 cm and 6 cm and a height of 5 cm.}\\\\ \\text{A parallelogram has the same area and a base of}\\\\ \\text{10 cm. Type its height in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Trapezium = ½ × 20 × 5 = 50 cm². 50/10 = 5 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A room is an 8 m by 5 m rectangle. A corner shaped like a trapezium is cut off. The trapezium has parallel sides of 2 m and 3 m and a height of 2 m. What floor area is left?",
+      "latex": "\\text{A room is an 8 m by 5 m rectangle.}\\\\ \\text{A corner shaped like a trapezium is cut off.}\\\\ \\text{The trapezium has parallel sides of 2 m and 3 m}\\\\ \\text{and a height of 2 m. What floor area is left?}",
+      "options": [
+        "34\\text{ m}^{2}",
+        "30\\text{ m}^{2}",
+        "35\\text{ m}^{2}",
+        "45\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "40 − ½ × 5 × 2 = 40 − 5 = 35 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 10 cm and 24 cm and sides of 13 cm. What is the distance between two opposite sides, to 1 decimal place?",
+      "latex": "\\text{A rhombus has diagonals of 10 cm}\\\\ \\text{and 24 cm and sides of 13 cm.}\\\\ \\text{What is the distance between two opposite sides,}\\\\ \\text{to 1 decimal place?}",
+      "options": [
+        "4.6\\text{ cm}",
+        "9.2\\text{ cm}",
+        "13\\text{ cm}",
+        "120\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Area = ½ × 10 × 24 = 120 cm². 120/13 = 9.23… ≈ 9.2 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A window has three glass panes. Each is a rhombus with diagonals of 30 cm and 20 cm. Type the total glass area in cm².",
+      "latex": "\\text{A window has three glass panes.}\\\\ \\text{Each is a rhombus with diagonals of 30 cm and}\\\\ \\text{20 cm. Type the total glass area in cm².}",
+      "acceptedAnswers": [
+        "900"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each pane is ½ × 30 × 20 = 300 cm², so 900 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A garden bed is a kite with diagonals of 3 m and 2 m. Seed is sown at 25 g per m². How much seed is needed?",
+      "latex": "\\text{A garden bed is a kite with diagonals of}\\\\ \\text{3 m and 2 m. Seed is sown at 25 g per m².}\\\\ \\text{How much seed is needed?}",
+      "options": [
+        "150\\text{ g}",
+        "125\\text{ g}",
+        "37.5\\text{ g}",
+        "75\\text{ g}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area = ½ × 3 × 2 = 3 m². 3 × 25 = 75 g.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has an area of 24 cm². Its height and both parallel sides are doubled. What is the new area?",
+      "latex": "\\text{A trapezium has an area of 24 cm².}\\\\ \\text{Its height and both parallel sides are doubled.}\\\\ \\text{What is the new area?}",
+      "options": [
+        "192\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "96\\text{ cm}^{2}",
+        "48\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Every length doubles, so the area is 2 × 2 = 4 times as big: 96 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A logo has two trapeziums and two triangles. Each trapezium has parallel sides 12 cm and 8 cm. Each trapezium is 5 cm high, and each triangle has base 6 cm and height 5 cm. Type the total area in cm².",
+      "latex": "\\text{A logo has two trapeziums and two triangles.}\\\\ \\text{Each trapezium has parallel sides 12 cm and 8 cm.}\\\\ \\text{Each trapezium is 5 cm high, and each}\\\\ \\text{triangle has base 6 cm and height 5 cm.}\\\\ \\text{Type the total area in cm².}",
+      "acceptedAnswers": [
+        "130"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Trapeziums: 2 × 50 = 100 cm². Triangles: 2 × 15 = 30 cm². Total 130 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "aq8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram and a kite have the same area. The parallelogram has base 9 cm and height 4 cm. One diagonal of the kite is 12 cm. How long is the other?",
+      "latex": "\\text{A parallelogram and a kite have the same area.}\\\\ \\text{The parallelogram has base 9 cm and height}\\\\ \\text{4 cm. One diagonal of the kite is 12 cm.}\\\\ \\text{How long is the other?}",
+      "options": [
+        "12\\text{ cm}",
+        "24\\text{ cm}",
+        "6\\text{ cm}",
+        "3\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area = 36 cm². ½ × 12 × y = 36, so y = 6 cm.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "slug": "pythagoras-year8",
+  "title": "Pythagoras' Theorem",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pyt8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a right-angled triangle, which side is the hypotenuse?",
+      "latex": "\\text{In a right-angled triangle, which side is}\\\\ \\text{the hypotenuse?}",
+      "options": [
+        "\\text{The shortest side}",
+        "\\text{Either side next to the right angle}",
+        "\\text{The side opposite the right angle}",
+        "\\text{The side at the bottom}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The hypotenuse is opposite the right angle. It is always the longest side.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has shorter sides of 3 cm and 4 cm. Type the length of the hypotenuse in cm.",
+      "latex": "\\text{A right-angled triangle has shorter sides of 3 cm}\\\\ \\text{and 4 cm. Type the length of the hypotenuse in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 9 + 16 = 25, so c = 5 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which equation is Pythagoras’ theorem for a right-angled triangle with hypotenuse c?",
+      "latex": "\\text{Which equation is Pythagoras’ theorem for a}\\\\ \\text{right-angled triangle with hypotenuse } c\\text{?}",
+      "options": [
+        "a^{2}+b^{2}=c^{2}",
+        "2a+2b=c",
+        "a^{2}+c^{2}=b^{2}",
+        "a+b=c"
+      ],
+      "correctIndex": 0,
+      "explanation": "The square on the hypotenuse equals the sum of the squares on the other two sides.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 6 cm and 8 cm. How long is the hypotenuse?",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{6 cm and 8 cm. How long is the hypotenuse?}",
+      "options": [
+        "100\\text{ cm}",
+        "7\\text{ cm}",
+        "14\\text{ cm}",
+        "10\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = 36 + 64 = 100, so c = 10 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 5 m and 12 m. Type the length of the hypotenuse in m.",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{5 m and 12 m.}\\\\ \\text{Type the length of the hypotenuse in m.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 25 + 144 = 169, so c = 13 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has sides of 9 cm, 12 cm and 15 cm. Which side is the hypotenuse?",
+      "latex": "\\text{A right-angled triangle has sides of 9 cm, 12 cm}\\\\ \\text{and 15 cm. Which side is the hypotenuse?}",
+      "options": [
+        "12\\text{ cm}",
+        "15\\text{ cm}",
+        "9\\text{ cm}",
+        "21\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hypotenuse is the longest side: 15 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 8 cm and 15 cm. How long is the hypotenuse?",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{8 cm and 15 cm. How long is the hypotenuse?}",
+      "options": [
+        "23\\text{ cm}",
+        "289\\text{ cm}",
+        "17\\text{ cm}",
+        "13\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "c² = 64 + 225 = 289, so c = 17 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 9 cm and 12 cm. Type the length of the hypotenuse in cm.",
+      "latex": "\\text{The shorter sides of a right-angled}\\\\ \\text{triangle are 9 cm and 12 cm.}\\\\ \\text{Type the length of the hypotenuse in cm.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 81 + 144 = 225, so c = 15 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a right-angled triangle, a² = 16 and b² = 9. What is c²?",
+      "latex": "\\text{In a right-angled triangle,}\\\\ a^{2}=16\\text{ and }b^{2}=9\\text{.}\\\\ \\text{What is } c^{2}\\text{?}",
+      "options": [
+        "7",
+        "144",
+        "5",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = a² + b² = 16 + 9 = 25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has shorter sides of 2 cm and 3 cm. How long is the hypotenuse? Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has shorter sides of}\\\\ \\text{2 cm and 3 cm. How long is the hypotenuse?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "5\\text{ cm}",
+        "3.6\\text{ cm}",
+        "13\\text{ cm}",
+        "2.2\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "c² = 4 + 9 = 13, so c = √13 ≈ 3.6 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 7 cm and 24 cm. Type the length of the hypotenuse in cm.",
+      "latex": "\\text{The shorter sides of a right-angled}\\\\ \\text{triangle are 7 cm and 24 cm.}\\\\ \\text{Type the length of the hypotenuse in cm.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 49 + 576 = 625, so c = 25 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 20 m and 21 m. How long is the hypotenuse?",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{20 m and 21 m.}\\\\ \\text{How long is the hypotenuse?}",
+      "options": [
+        "29\\text{ m}",
+        "41\\text{ m}",
+        "841\\text{ m}",
+        "1\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "c² = 400 + 441 = 841, so c = 29 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 1 cm and 1 cm. How long is the hypotenuse? Round to 1 decimal place.",
+      "latex": "\\text{The shorter sides of a right-angled triangle}\\\\ \\text{are 1 cm and 1 cm. How long is the hypotenuse?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "0.7\\text{ cm}",
+        "1.0\\text{ cm}",
+        "1.4\\text{ cm}",
+        "2.0\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "c² = 1 + 1 = 2, so c = √2 ≈ 1.4 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 4 cm and 6 cm. Type the length of the hypotenuse in cm. Round to 1 decimal place.",
+      "latex": "\\text{The shorter sides of a right-angled}\\\\ \\text{triangle are 4 cm and 6 cm.}\\\\ \\text{Type the length of the hypotenuse in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "7.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 16 + 36 = 52, so c = √52 ≈ 7.2 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 12 cm and 16 cm. How long is the hypotenuse?",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{12 cm and 16 cm. How long is the hypotenuse?}",
+      "options": [
+        "14\\text{ cm}",
+        "28\\text{ cm}",
+        "400\\text{ cm}",
+        "20\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = 144 + 256 = 400, so c = 20 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 5 cm and 7 cm. How long is the hypotenuse? Round to 1 decimal place.",
+      "latex": "\\text{The shorter sides of a right-angled triangle}\\\\ \\text{are 5 cm and 7 cm. How long is the hypotenuse?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "74.0\\text{ cm}",
+        "8.6\\text{ cm}",
+        "12.0\\text{ cm}",
+        "4.9\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "c² = 25 + 49 = 74, so c ≈ 8.6 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 30 cm and 40 cm. Type the length of the hypotenuse in cm.",
+      "latex": "\\text{The shorter sides of a right-angled}\\\\ \\text{triangle are 30 cm and 40 cm.}\\\\ \\text{Type the length of the hypotenuse in cm.}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 900 + 1600 = 2500, so c = 50 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The shorter sides of a right-angled triangle are 2.5 cm and 6 cm. How long is the hypotenuse?",
+      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{2.5 cm and 6 cm. How long is the hypotenuse?}",
+      "options": [
+        "6.5\\text{ cm}",
+        "8.5\\text{ cm}",
+        "42.25\\text{ cm}",
+        "5.5\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "c² = 6.25 + 36 = 42.25, so c = 6.5 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pyt8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ladder leans against a wall. Its foot is 6 m from the wall and it reaches 8 m up the wall. How long is the ladder?",
+      "latex": "\\text{A ladder leans against a wall.}\\\\ \\text{Its foot is 6 m from the wall and it reaches 8 m}\\\\ \\text{up the wall. How long is the ladder?}",
+      "options": [
+        "2\\text{ m}",
+        "14\\text{ m}",
+        "10\\text{ m}",
+        "100\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "c² = 36 + 64 = 100, so the ladder is 10 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A TV screen is 48 cm tall and 64 cm wide. Type the length of its diagonal in cm.",
+      "latex": "\\text{A TV screen is 48 cm tall and 64 cm wide.}\\\\ \\text{Type the length of its diagonal in cm.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 2304 + 4096 = 6400, so c = 80 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam walks 5 km east and then 12 km north. How far is Sam from the start in a straight line?",
+      "latex": "\\text{Sam walks 5 km east and then 12 km north.}\\\\ \\text{How far is Sam from the start in a straight line?}",
+      "options": [
+        "13\\text{ km}",
+        "7\\text{ km}",
+        "169\\text{ km}",
+        "17\\text{ km}"
+      ],
+      "correctIndex": 0,
+      "explanation": "c² = 25 + 144 = 169, so 13 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 9 cm long and 12 cm wide. How long is its diagonal?",
+      "latex": "\\text{A rectangle is 9 cm long and 12 cm wide.}\\\\ \\text{How long is its diagonal?}",
+      "options": [
+        "225\\text{ cm}",
+        "21\\text{ cm}",
+        "15\\text{ cm}",
+        "3\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "c² = 81 + 144 = 225, so 15 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A ramp rises 1 m over a flat distance of 4 m. Type the length of the ramp in m. Round to 1 decimal place.",
+      "latex": "\\text{A ramp rises 1 m over a flat distance of}\\\\ \\text{4 m. Type the length of the ramp in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "4.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 1 + 16 = 17, so c ≈ 4.1 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite string goes from the ground to a kite 24 m up, and the kite is 18 m across from where it is held. How long is the string?",
+      "latex": "\\text{A kite string goes from the ground to a kite 24 m}\\\\ \\text{up, and the kite is 18 m across from where it is}\\\\ \\text{held. How long is the string?}",
+      "options": [
+        "900\\text{ m}",
+        "6\\text{ m}",
+        "42\\text{ m}",
+        "30\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = 576 + 324 = 900, so 30 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has sides of 10 cm. How long is its diagonal? Round to 1 decimal place.",
+      "latex": "\\text{A square has sides of 10 cm.}\\\\ \\text{How long is its diagonal?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "20.0\\text{ cm}",
+        "14.1\\text{ cm}",
+        "14.0\\text{ cm}",
+        "100.0\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "c² = 100 + 100 = 200, so c ≈ 14.1 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A boat sails 8 km south and then 15 km west. Type its straight-line distance from the start in km.",
+      "latex": "\\text{A boat sails 8 km south and then 15 km west.}\\\\ \\text{Type its straight-line distance from}\\\\ \\text{the start in km.}",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 64 + 225 = 289, so 17 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A gate is 1.2 m high and 1.6 m wide. A diagonal brace goes from corner to corner. How long is the brace?",
+      "latex": "\\text{A gate is 1.2 m high and 1.6 m wide.}\\\\ \\text{A diagonal brace goes from corner to corner.}\\\\ \\text{How long is the brace?}",
+      "options": [
+        "4\\text{ m}",
+        "2\\text{ m}",
+        "0.4\\text{ m}",
+        "2.8\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "c² = 1.44 + 2.56 = 4, so 2 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A phone screen is 7 cm wide and 15 cm tall. How long is its diagonal? Round to 1 decimal place.",
+      "latex": "\\text{A phone screen is 7 cm wide and}\\\\ \\text{15 cm tall. How long is its diagonal?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "16.6\\text{ cm}",
+        "274.0\\text{ cm}",
+        "22.0\\text{ cm}",
+        "13.3\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "c² = 49 + 225 = 274, so c ≈ 16.6 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A park is a rectangle 40 m by 30 m. Type the length of a path straight across it from corner to corner, in m.",
+      "latex": "\\text{A park is a rectangle}\\\\ \\text{40 m by 30 m.}\\\\ \\text{Type the length of a path straight across it from}\\\\ \\text{corner to corner, in m.}",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 1600 + 900 = 2500, so 50 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A tent pole is 1.5 m tall. A rope goes from its top to a peg 2 m from its base. How long is the rope?",
+      "latex": "\\text{A tent pole is 1.5 m tall.}\\\\ \\text{A rope goes from its top to a peg 2 m from its}\\\\ \\text{base. How long is the rope?}",
+      "options": [
+        "6.25\\text{ m}",
+        "0.5\\text{ m}",
+        "3.5\\text{ m}",
+        "2.5\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = 2.25 + 4 = 6.25, so 2.5 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A plane flies 120 km north and then 50 km east. How far is it from the start in a straight line?",
+      "latex": "\\text{A plane flies 120 km north and then 50 km east.}\\\\ \\text{How far is it from the start in a straight line?}",
+      "options": [
+        "109\\text{ km}",
+        "70\\text{ km}",
+        "170\\text{ km}",
+        "130\\text{ km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "c² = 14 400 + 2500 = 16 900, so 130 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A wheelchair ramp rises 0.5 m over a flat distance of 6 m. Type the length of the ramp in m. Round to 1 decimal place.",
+      "latex": "\\text{A wheelchair ramp rises 0.5 m over a flat}\\\\ \\text{distance of 6 m. Type the length of the ramp in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "6.0",
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 0.25 + 36 = 36.25, so c ≈ 6.0 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular door is 2 m tall and 0.8 m wide. How long is its diagonal? Round to 1 decimal place.",
+      "latex": "\\text{A rectangular door is 2 m tall and}\\\\ \\text{0.8 m wide. How long is its diagonal?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "2.2\\text{ m}",
+        "1.8\\text{ m}",
+        "4.6\\text{ m}",
+        "2.8\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "c² = 4 + 0.64 = 4.64, so c ≈ 2.2 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shortcut crosses a rectangular field that is 60 m by 80 m, from corner to corner. How much shorter is it than walking along two sides?",
+      "latex": "\\text{A shortcut crosses a rectangular field that}\\\\ \\text{is 60 m by 80 m, from corner to corner.}\\\\ \\text{How much shorter is it than walking}\\\\ \\text{along two sides?}",
+      "options": [
+        "140\\text{ m}",
+        "20\\text{ m}",
+        "40\\text{ m}",
+        "100\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two sides = 140 m. Diagonal: c² = 3600 + 6400 = 10 000, so 100 m. 140 − 100 = 40 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cable runs from the top of a 20 m mast to a point on the ground 15 m from its base. Type the length of the cable in m.",
+      "latex": "\\text{A cable runs from the top of a 20 m mast to}\\\\ \\text{a point on the ground 15 m from its base.}\\\\ \\text{Type the length of the cable in m.}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 400 + 225 = 625, so 25 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A picture frame is 50 cm wide and 120 cm tall. How long is its diagonal?",
+      "latex": "\\text{A picture frame is 50 cm wide and 120 cm tall.}\\\\ \\text{How long is its diagonal?}",
+      "options": [
+        "170\\text{ cm}",
+        "130\\text{ cm}",
+        "70\\text{ cm}",
+        "109\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "c² = 2500 + 14 400 = 16 900, so 130 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pyt8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is a triangle with sides 6 cm, 8 cm and 10 cm right-angled?",
+      "latex": "\\text{Is a triangle with sides 6 cm, 8 cm and}\\\\ \\text{10 cm right-angled?}",
+      "options": [
+        "\\text{Yes, because 36 + 64 = 100}",
+        "\\text{No, because 100 is not 64}",
+        "\\text{No, because 6 + 8 is not 10}",
+        "\\text{Yes, because 10 is the longest side}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6² + 8² = 100 = 10², so it is right-angled.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The squares on the two shorter sides of a right-angled triangle have areas of 9 cm² and 16 cm². Type the area of the square on the hypotenuse in cm².",
+      "latex": "\\text{The squares on the two shorter}\\\\ \\text{sides of a right-angled triangle}\\\\ \\text{have areas of 9 cm² and 16 cm².}\\\\ \\text{Type the area of the square on the}\\\\ \\text{hypotenuse in cm².}",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The areas add: 9 + 16 = 25 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which set of side lengths makes a right-angled triangle?",
+      "latex": "\\text{Which set of side lengths makes a}\\\\ \\text{right-angled triangle?}",
+      "options": [
+        "4,\\ 5,\\ 6",
+        "2,\\ 3,\\ 4",
+        "6,\\ 7,\\ 9",
+        "5,\\ 12,\\ 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "5² + 12² = 25 + 144 = 169 = 13².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Leo says the hypotenuse of a triangle with shorter sides 3 cm and 4 cm is 7 cm. What did he do wrong?",
+      "latex": "\\text{Leo says the hypotenuse of a triangle with shorter}\\\\ \\text{sides 3 cm and 4 cm is 7 cm. What did he do wrong?}",
+      "options": [
+        "\\text{He squared the wrong side}",
+        "\\text{He forgot to halve}",
+        "\\text{Nothing, he is right}",
+        "\\text{He added the sides, not their squares}"
+      ],
+      "correctIndex": 3,
+      "explanation": "He should square, add, then take the square root: √(9 + 16) = 5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The square on the hypotenuse has an area of 100 cm². The square on one shorter side has an area of 36 cm². Type the area of the square on the third side in cm².",
+      "latex": "\\text{The square on the hypotenuse}\\\\ \\text{has an area of 100 cm².}\\\\ \\text{The square on one shorter}\\\\ \\text{side has an area of 36 cm².}\\\\ \\text{Type the area of the square on the}\\\\ \\text{third side in cm².}",
+      "acceptedAnswers": [
+        "64"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "100 − 36 = 64 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is a triangle with sides 7 cm, 8 cm and 11 cm right-angled?",
+      "latex": "\\text{Is a triangle with sides 7 cm, 8 cm and}\\\\ \\text{11 cm right-angled?}",
+      "options": [
+        "\\text{Yes, because 7 + 8 > 11}",
+        "\\text{Yes, because 11 is the longest side}",
+        "\\text{No, because 49 + 64 is not 121}",
+        "\\text{No, because 7 + 8 is not 11}"
+      ],
+      "correctIndex": 2,
+      "explanation": "7² + 8² = 113, but 11² = 121, so it is not right-angled.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The squares on the shorter sides of a right-angled triangle have areas of 25 cm² and 144 cm². How long is the hypotenuse?",
+      "latex": "\\text{The squares on the shorter sides of a right-angled}\\\\ \\text{triangle have areas of 25 cm² and 144 cm².}\\\\ \\text{How long is the hypotenuse?}",
+      "options": [
+        "169\\text{ cm}",
+        "13\\text{ cm}",
+        "119\\text{ cm}",
+        "17\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Square on the hypotenuse = 169 cm², so the hypotenuse is √169 = 13 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has shorter sides of 3 cm and 4 cm. Type its perimeter in cm.",
+      "latex": "\\text{A right-angled triangle has shorter sides of 3 cm}\\\\ \\text{and 4 cm. Type its perimeter in cm.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The hypotenuse is 5 cm. 3 + 4 + 5 = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which set of side lengths does not make a right-angled triangle?",
+      "latex": "\\text{Which set of side lengths does not make a}\\\\ \\text{right-angled triangle?}",
+      "options": [
+        "8,\\ 15,\\ 17",
+        "6,\\ 8,\\ 10",
+        "3,\\ 4,\\ 5",
+        "4,\\ 6,\\ 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "4² + 6² = 52, but 8² = 64.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has shorter sides of 6 cm and 8 cm. What is its perimeter?",
+      "latex": "\\text{A right-angled triangle has shorter sides of 6 cm}\\\\ \\text{and 8 cm. What is its perimeter?}",
+      "options": [
+        "24\\text{ cm}",
+        "14\\text{ cm}",
+        "48\\text{ cm}",
+        "34\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The hypotenuse is 10 cm. 6 + 8 + 10 = 24 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Is a triangle with sides 9, 40 and 41 right-angled? Type yes or no.",
+      "latex": "\\text{Is a triangle with sides 9, 40 and 41}\\\\ \\text{right-angled? Type yes or no.}",
+      "acceptedAnswers": [
+        "yes"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type yes or no",
+      "explanation": "9² + 40² = 81 + 1600 = 1681 = 41², so yes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The sides 3, 4 and 5 make a right-angled triangle. Which of these does too?",
+      "latex": "\\text{The sides 3, 4 and 5 make a right-angled triangle.}\\\\ \\text{Which of these does too?}",
+      "options": [
+        "6,\\ 8,\\ 12",
+        "30,\\ 40,\\ 50",
+        "4,\\ 5,\\ 6",
+        "3,\\ 5,\\ 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying every side by 10 keeps the same shape, so 30, 40, 50 works.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 10 cm and one shorter side of 6 cm. What is the area of the square on the other shorter side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 10 cm and one shorter side of 6 cm.}\\\\ \\text{What is the area of the square on the}\\\\ \\text{other shorter side?}",
+      "options": [
+        "4\\text{ cm}^{2}",
+        "16\\text{ cm}^{2}",
+        "64\\text{ cm}^{2}",
+        "136\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10² − 6² = 100 − 36 = 64 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has shorter sides of 5 cm and 12 cm. Type its area in cm².",
+      "latex": "\\text{A right-angled triangle has shorter sides of 5 cm}\\\\ \\text{and 12 cm. Type its area in cm².}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The two shorter sides are the base and height: ½ × 5 × 12 = 30 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about the hypotenuse is always true?",
+      "latex": "\\text{Which statement about the hypotenuse}\\\\ \\text{is always true?}",
+      "options": [
+        "\\text{It is the bottom side}",
+        "\\text{It is the longest side}",
+        "\\text{It equals the other two added}",
+        "\\text{It is the shortest side}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hypotenuse is opposite the largest angle, the right angle, so it is the longest side.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is a triangle with sides 2.5 cm, 6 cm and 6.5 cm right-angled?",
+      "latex": "\\text{Is a triangle with sides 2.5 cm, 6 cm and}\\\\ \\text{6.5 cm right-angled?}",
+      "options": [
+        "\\text{Yes, because 6.25 + 36 = 42.25}",
+        "\\text{Yes, because 6.5 is the longest side}",
+        "\\text{No, because 2.5 + 6 is not 6.5}",
+        "\\text{No, decimals never work}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2.5² + 6² = 42.25 = 6.5², so it is right-angled.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two shorter sides of a right-angled triangle are 1.5 m and 2 m. Type the length of the hypotenuse in m.",
+      "latex": "\\text{Two shorter sides of a right-angled triangle are}\\\\ \\text{1.5 m and 2 m.}\\\\ \\text{Type the length of the hypotenuse in m.}",
+      "acceptedAnswers": [
+        "2.5",
+        "5/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "c² = 2.25 + 4 = 6.25, so c = 2.5 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which three side lengths could belong to a right-angled triangle?",
+      "latex": "\\text{Which three side lengths could belong to a}\\\\ \\text{right-angled triangle?}",
+      "options": [
+        "9,\\ 10,\\ 14",
+        "7,\\ 20,\\ 25",
+        "7,\\ 24,\\ 25",
+        "5,\\ 10,\\ 15"
+      ],
+      "correctIndex": 2,
+      "explanation": "7² + 24² = 49 + 576 = 625 = 25².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 13 cm and one shorter side of 5 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 13 cm and one shorter side of 5 cm.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "144\\text{ cm}",
+        "8\\text{ cm}",
+        "18\\text{ cm}",
+        "12\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "b² = 169 − 25 = 144, so b = 12 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 10 cm and one shorter side of 8 cm. Type the length of the other side in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 10 cm and one shorter side of 8 cm.}\\\\ \\text{Type the length of the other side in cm.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 100 − 64 = 36, so b = 6 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "To find a shorter side b when you know a and the hypotenuse c, which do you use?",
+      "latex": "\\text{To find a shorter side } b\\text{ when you know } a\\text{ and the}\\\\ \\text{hypotenuse } c\\text{, which do you use?}",
+      "options": [
+        "b^{2}=c^{2}-a^{2}",
+        "b^{2}=a^{2}-c^{2}",
+        "b^{2}=a^{2}+c^{2}",
+        "b=c-a"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rearrange a² + b² = c² to b² = c² − a².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 25 cm and one shorter side of 7 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 25 cm and one shorter side of 7 cm.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "26\\text{ cm}",
+        "24\\text{ cm}",
+        "576\\text{ cm}",
+        "18\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "b² = 625 − 49 = 576, so b = 24 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 17 m and one shorter side of 15 m. Type the length of the other side in m.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 17 m and one shorter side of 15 m.}\\\\ \\text{Type the length of the other side in m.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 289 − 225 = 64, so b = 8 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 9 cm and one shorter side of 4 cm. How long is the other side? Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 9 cm and one shorter side of}\\\\ \\text{4 cm. How long is the other side?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "65.0\\text{ cm}",
+        "9.8\\text{ cm}",
+        "8.1\\text{ cm}",
+        "5.0\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "b² = 81 − 16 = 65, so b ≈ 8.1 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 41 cm and one shorter side of 40 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 41 cm and one shorter side of 40 cm.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "81\\text{ cm}",
+        "1\\text{ cm}",
+        "9\\text{ cm}",
+        "57\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "b² = 1681 − 1600 = 81, so b = 9 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 12 cm and one shorter side of 7 cm. Type the length of the other side in cm. Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 12 cm and one shorter side of 7 cm.}\\\\ \\text{Type the length of the other side in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "9.7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 144 − 49 = 95, so b ≈ 9.7 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 6.5 cm and one shorter side of 2.5 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 6.5 cm and one shorter side of 2.5 cm.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "36\\text{ cm}",
+        "7\\text{ cm}",
+        "4\\text{ cm}",
+        "6\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "b² = 42.25 − 6.25 = 36, so b = 6 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 20 cm and one shorter side of 10 cm. How long is the other side? Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 20 cm and one shorter side of}\\\\ \\text{10 cm. How long is the other side?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "22.4\\text{ cm}",
+        "17.3\\text{ cm}",
+        "300.0\\text{ cm}",
+        "10.0\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "b² = 400 − 100 = 300, so b ≈ 17.3 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 29 m and one shorter side of 21 m. Type the length of the other side in m.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 29 m and one shorter side of 21 m.}\\\\ \\text{Type the length of the other side in m.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 841 − 441 = 400, so b = 20 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 2 m and one shorter side of 1.2 m. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 2 m and one shorter side of 1.2 m.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "2.56\\text{ m}",
+        "1.6\\text{ m}",
+        "2.3\\text{ m}",
+        "0.8\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "b² = 4 − 1.44 = 2.56, so b = 1.6 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which value of x makes a right-angled triangle with sides x, 12 and 15, where 15 is the hypotenuse?",
+      "latex": "\\text{Which value of } x\\text{ makes a right-angled}\\\\ \\text{triangle with sides } x\\text{, 12 and 15, where 15 is}\\\\ \\text{the hypotenuse?}",
+      "options": [
+        "27",
+        "3",
+        "9",
+        "19.2"
+      ],
+      "correctIndex": 2,
+      "explanation": "x² = 225 − 144 = 81, so x = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 50 cm and one shorter side of 14 cm. Type the length of the other side in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 50 cm and one shorter side of 14 cm.}\\\\ \\text{Type the length of the other side in cm.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 2500 − 196 = 2304, so b = 48 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 8 cm and one shorter side of 5 cm. How long is the other side? Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 8 cm and one shorter side of}\\\\ \\text{5 cm. How long is the other side?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "39.0\\text{ cm}",
+        "3.0\\text{ cm}",
+        "9.4\\text{ cm}",
+        "6.2\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "b² = 64 − 25 = 39, so b ≈ 6.2 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has sides of 11, 60 and 61. Which side is the hypotenuse?",
+      "latex": "\\text{A right-angled triangle has sides of 11, 60 and}\\\\ \\text{61. Which side is the hypotenuse?}",
+      "options": [
+        "61",
+        "11",
+        "60",
+        "71"
+      ],
+      "correctIndex": 0,
+      "explanation": "The hypotenuse is the longest side, 61.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 5.2 cm and one shorter side of 4.8 cm. Type the length of the other side in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 5.2 cm and one shorter side of 4.8 cm.}\\\\ \\text{Type the length of the other side in cm.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "b² = 27.04 − 23.04 = 4, so b = 2 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 15 cm and one shorter side of 9 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 15 cm and one shorter side of 9 cm.}\\\\ \\text{How long is the other side?}",
+      "options": [
+        "12\\text{ cm}",
+        "17.5\\text{ cm}",
+        "144\\text{ cm}",
+        "6\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "b² = 225 − 81 = 144, so b = 12 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pyt8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 5 m ladder leans against a wall. Its foot is 3 m from the wall. How far up the wall does it reach?",
+      "latex": "\\text{A 5 m ladder leans against a wall.}\\\\ \\text{Its foot is 3 m from the wall.}\\\\ \\text{How far up the wall does it reach?}",
+      "options": [
+        "2\\text{ m}",
+        "4\\text{ m}",
+        "5.8\\text{ m}",
+        "16\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "h² = 25 − 9 = 16, so h = 4 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 13 m wire runs from the top of a pole to the ground, 5 m from the base. Type the height of the pole in m.",
+      "latex": "\\text{A 13 m wire runs from the top of a}\\\\ \\text{pole to the ground, 5 m from the base.}\\\\ \\text{Type the height of the pole in m.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "h² = 169 − 25 = 144, so h = 12 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A TV has a 100 cm diagonal and is 80 cm wide. How tall is it?",
+      "latex": "\\text{A TV has a 100 cm diagonal and is 80 cm wide.}\\\\ \\text{How tall is it?}",
+      "options": [
+        "36\\text{ cm}",
+        "128.1\\text{ cm}",
+        "20\\text{ cm}",
+        "60\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "h² = 10 000 − 6400 = 3600, so h = 60 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Point A is at (1,2) and point B is at (4,6). How far apart are they?",
+      "latex": "\\text{Point A is at } (1,2)\\text{ and point B is at } (4,6)\\text{.}\\\\ \\text{How far apart are they?}",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "Across 3, up 4. d² = 9 + 16 = 25, so d = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 10 m ladder leans against a wall and reaches 8 m up. Type the distance from the foot of the ladder to the wall in m.",
+      "latex": "\\text{A 10 m ladder leans against}\\\\ \\text{a wall and reaches 8 m up.}\\\\ \\text{Type the distance from the foot of the ladder to}\\\\ \\text{the wall in m.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "d² = 100 − 64 = 36, so d = 6 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle has a diagonal of 17 cm and a width of 8 cm. What is its length?",
+      "latex": "\\text{A rectangle has a diagonal of 17 cm and a width of}\\\\ \\text{8 cm. What is its length?}",
+      "options": [
+        "18.8\\text{ cm}",
+        "9\\text{ cm}",
+        "225\\text{ cm}",
+        "15\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "l² = 289 − 64 = 225, so l = 15 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Point P is at (−2,1) and point Q is at (4,9). How far apart are they?",
+      "latex": "\\text{Point P is at } (-2,1)\\text{ and point Q is at } (4,9)\\text{.}\\\\ \\text{How far apart are they?}",
+      "options": [
+        "10",
+        "6",
+        "14",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "Across 6, up 8. d² = 36 + 64 = 100, so d = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 6 m ladder leans against a wall with its foot 2 m from the wall. Type how high up the wall it reaches, in m. Round to 1 decimal place.",
+      "latex": "\\text{A 6 m ladder leans against a wall}\\\\ \\text{with its foot 2 m from the wall.}\\\\ \\text{Type how high up the wall it reaches, in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "5.7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "h² = 36 − 4 = 32, so h ≈ 5.7 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A swimmer crosses a 30 m wide river, but the current carries her 16 m downstream. How far does she actually swim?",
+      "latex": "\\text{A swimmer crosses a 30 m wide river, but}\\\\ \\text{the current carries her 16 m downstream.}\\\\ \\text{How far does she actually swim?}",
+      "options": [
+        "34\\text{ m}",
+        "14\\text{ m}",
+        "46\\text{ m}",
+        "25.4\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "d² = 900 + 256 = 1156, so d = 34 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular screen has a 50 cm diagonal and is 30 cm tall. What is its area?",
+      "latex": "\\text{A rectangular screen has a 50 cm diagonal and is}\\\\ \\text{30 cm tall. What is its area?}",
+      "options": [
+        "1500\\text{ cm}^{2}",
+        "1200\\text{ cm}^{2}",
+        "2400\\text{ cm}^{2}",
+        "600\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Width² = 2500 − 900 = 1600, so width = 40 cm. Area = 40 × 30 = 1200 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Point A is at (0,0) and point B is at (5,12). Type the distance between them.",
+      "latex": "\\text{Point A is at } (0,0)\\text{ and point B is at } (5,12)\\text{.}\\\\ \\text{Type the distance between them.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "d² = 25 + 144 = 169, so d = 13.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2.5 m ramp rises from the ground to a step. The flat distance it covers is 2.4 m. How high is the step?",
+      "latex": "\\text{A 2.5 m ramp rises from the ground to a}\\\\ \\text{step. The flat distance it covers is 2.4 m.}\\\\ \\text{How high is the step?}",
+      "options": [
+        "3.5\\text{ m}",
+        "0.49\\text{ m}",
+        "0.1\\text{ m}",
+        "0.7\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "h² = 6.25 − 5.76 = 0.49, so h = 0.7 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a diagonal of 10 cm. How long is each side? Round to 1 decimal place.",
+      "latex": "\\text{A square has a diagonal of 10 cm.}\\\\ \\text{How long is each side? Round to 1 decimal place.}",
+      "options": [
+        "5.0\\text{ cm}",
+        "50.0\\text{ cm}",
+        "7.1\\text{ cm}",
+        "10.0\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "s² + s² = 100, so s² = 50 and s ≈ 7.1 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 4 m pole has a rope from its top to a peg on the ground. The rope is 5 m long. Type the distance from the peg to the base of the pole in m.",
+      "latex": "\\text{A 4 m pole has a rope from its top to a}\\\\ \\text{peg on the ground. The rope is 5 m long.}\\\\ \\text{Type the distance from the peg to the base of}\\\\ \\text{the pole in m.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "d² = 25 − 16 = 9, so d = 3 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Point C is at (2,−3) and point D is at (7,9). How far apart are they?",
+      "latex": "\\text{Point C is at } (2,-3)\\text{ and point D is at } (7,9)\\text{.}\\\\ \\text{How far apart are they?}",
+      "options": [
+        "169",
+        "13",
+        "11",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Across 5, up 12. d² = 25 + 144 = 169, so d = 13.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite flies on a 40 m string. It is directly above a point 24 m from the person holding it. How high is it?",
+      "latex": "\\text{A kite flies on a 40 m string.}\\\\ \\text{It is directly above a point 24 m from the person}\\\\ \\text{holding it. How high is it?}",
+      "options": [
+        "32\\text{ m}",
+        "46.6\\text{ m}",
+        "64\\text{ m}",
+        "16\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "h² = 1600 − 576 = 1024, so h = 32 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular field has a 65 m diagonal and is 25 m wide. Type its length in m.",
+      "latex": "\\text{A rectangular field has a 65 m diagonal and is}\\\\ \\text{25 m wide. Type its length in m.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "l² = 4225 − 625 = 3600, so l = 60 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A boat is 26 km from port in a straight line. It is 10 km east of the port. How far north of the port is it?",
+      "latex": "\\text{A boat is 26 km from port in a straight}\\\\ \\text{line. It is 10 km east of the port.}\\\\ \\text{How far north of the port is it?}",
+      "options": [
+        "16\\text{ km}",
+        "27.9\\text{ km}",
+        "24\\text{ km}",
+        "36\\text{ km}"
+      ],
+      "correctIndex": 2,
+      "explanation": "n² = 676 − 100 = 576, so n = 24 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pyt8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An isosceles triangle has two sides of 10 cm and a base of 12 cm. What is its height?",
+      "latex": "\\text{An isosceles triangle has two sides of 10 cm and a}\\\\ \\text{base of 12 cm. What is its height?}",
+      "options": [
+        "6\\text{ cm}",
+        "11.7\\text{ cm}",
+        "8\\text{ cm}",
+        "2\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Half the base is 6 cm. h² = 100 − 36 = 64, so h = 8 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An isosceles triangle has two sides of 13 cm and a base of 10 cm. Type its area in cm².",
+      "latex": "\\text{An isosceles triangle has two sides of 13 cm and a}\\\\ \\text{base of 10 cm. Type its area in cm².}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Height: h² = 169 − 25 = 144, so h = 12 cm. Area = ½ × 10 × 12 = 60 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 10 cm and one shorter side of 6 cm. What is its area?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse of 10 cm}\\\\ \\text{and one shorter side of 6 cm. What is its area?}",
+      "options": [
+        "48\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "30\\text{ cm}^{2}",
+        "60\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Other side = 8 cm. Area = ½ × 6 × 8 = 24 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 12 cm and 16 cm. How long is each side?",
+      "latex": "\\text{A rhombus has diagonals of 12 cm and 16 cm.}\\\\ \\text{How long is each side?}",
+      "options": [
+        "20\\text{ cm}",
+        "14\\text{ cm}",
+        "10\\text{ cm}",
+        "28\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The diagonals cross at right angles and bisect each other: 6 and 8. s² = 36 + 64 = 100, so s = 10 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 26 cm and one shorter side of 10 cm. Type its perimeter in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 26 cm and one shorter side of 10 cm.}\\\\ \\text{Type its perimeter in cm.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Other side: b² = 676 − 100 = 576, so b = 24 cm. 10 + 24 + 26 = 60 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is 3 cm by 4 cm. A second rectangle is 6 cm by 8 cm. How long is the diagonal of the second rectangle?",
+      "latex": "\\text{A rectangle is 3 cm by 4 cm.}\\\\ \\text{A second rectangle is 6 cm by 8 cm.}\\\\ \\text{How long is the diagonal of the second rectangle?}",
+      "options": [
+        "14\\text{ cm}",
+        "20\\text{ cm}",
+        "5\\text{ cm}",
+        "10\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "d² = 36 + 64 = 100, so d = 10 cm. Both sides doubled, so the 5 cm diagonal doubled too.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An equilateral triangle has sides of 8 cm. What is its height? Round to 1 decimal place.",
+      "latex": "\\text{An equilateral triangle has sides of 8 cm.}\\\\ \\text{What is its height? Round to 1 decimal place.}",
+      "options": [
+        "8.9\\text{ cm}",
+        "6.0\\text{ cm}",
+        "6.9\\text{ cm}",
+        "4.0\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Half the base is 4 cm. h² = 64 − 16 = 48, so h ≈ 6.9 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A right-angled triangle has shorter sides in the ratio 3:4 and a hypotenuse of 35 cm. Type the length of the shorter side in cm.",
+      "latex": "\\text{A right-angled triangle has shorter sides}\\\\ \\text{in the ratio } 3:4\\text{ and a hypotenuse of 35 cm.}\\\\ \\text{Type the length of the shorter side in cm.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Sides 3k, 4k, 5k with 5k = 35, so k = 7 and the shorter side is 21 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A path goes 9 m east, then 12 m north, then 8 m east. How far is the end from the start in a straight line? Round to 1 decimal place.",
+      "latex": "\\text{A path goes 9 m east, then}\\\\ \\text{12 m north, then 8 m east.}\\\\ \\text{How far is the end from the start in a straight}\\\\ \\text{line? Round to 1 decimal place.}",
+      "options": [
+        "20.8\\text{ m}",
+        "15\\text{ m}",
+        "23.0\\text{ m}",
+        "29.0\\text{ m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In total 17 m east and 12 m north. d² = 289 + 144 = 433, so d ≈ 20.8 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite (the shape) has diagonals that cross at right angles. One half of the short diagonal is 5 cm. The long diagonal is split into 12 cm and 20 cm. What is the perimeter? Round to 1 decimal place.",
+      "latex": "\\text{A kite (the shape) has diagonals}\\\\ \\text{that cross at right angles.}\\\\ \\text{One half of the short diagonal is 5 cm.}\\\\ \\text{The long diagonal is split into 12 cm and 20 cm.}\\\\ \\text{What is the perimeter? Round to 1 decimal place.}",
+      "options": [
+        "33.6\\text{ cm}",
+        "64.0\\text{ cm}",
+        "74.0\\text{ cm}",
+        "67.2\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Short sides: √(25 + 144) = 13 cm. Long sides: √(25 + 400) ≈ 20.6 cm. Perimeter ≈ 2 × 13 + 2 × 20.6 ≈ 67.2 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 7.5 m ladder reaches 6 m up a wall. Its foot slides 1.5 m further from the wall. Type how high up the wall it now reaches, in m. Round to 1 decimal place.",
+      "latex": "\\text{A 7.5 m ladder reaches 6 m up a wall.}\\\\ \\text{Its foot slides 1.5 m further from the wall.}\\\\ \\text{Type how high up the wall it now reaches, in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "4.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "First the foot is √(56.25 − 36) = 4.5 m out. Now it is 6 m out. h² = 56.25 − 36 = 20.25, so h = 4.5 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Is the triangle with corners (0,0), (4,0) and (4,3) right-angled, and how long is its longest side?",
+      "latex": "\\text{Is the triangle with corners}\\\\ (0,0)\\text{, }(4,0)\\text{ and }(4,3)\\\\ \\text{right-angled, and how long is its longest side?}",
+      "options": [
+        "\\text{Yes, 7 units}",
+        "\\text{Yes, 5 units}",
+        "\\text{No, 5 units}",
+        "\\text{Yes, 25 units}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sides along the axes meet at (4, 0) at a right angle. Longest side: √(16 + 9) = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular box lid is 30 cm by 40 cm. A thin rod lies flat on the lid from corner to corner. How long is the rod?",
+      "latex": "\\text{A rectangular box lid is 30 cm by 40 cm.}\\\\ \\text{A thin rod lies flat on the lid from corner to}\\\\ \\text{corner. How long is the rod?}",
+      "options": [
+        "50\\text{ cm}",
+        "70\\text{ cm}",
+        "2500\\text{ cm}",
+        "35\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "d² = 900 + 1600 = 2500, so d = 50 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An isosceles right-angled triangle has a hypotenuse of 10 cm. Type the length of each shorter side in cm. Round to 1 decimal place.",
+      "latex": "\\text{An isosceles right-angled triangle}\\\\ \\text{has a hypotenuse of 10 cm.}\\\\ \\text{Type the length of each shorter side in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "7.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "s² + s² = 100, so s² = 50 and s ≈ 7.1 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A right-angled triangle has a hypotenuse of 15 cm. One shorter side is 3 cm longer than the other. Test each option. Which is the shorter side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse of 15 cm.}\\\\ \\text{One shorter side is 3 cm longer than the other.}\\\\ \\text{Test each option. Which is the shorter side?}",
+      "options": [
+        "12\\text{ cm}",
+        "9\\text{ cm}",
+        "6\\text{ cm}",
+        "7.5\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Try 9 and 12: 81 + 144 = 225 = 15². So the shorter side is 9 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two hikers start at the same place. One walks 6 km north and the other walks 8 km west. How far apart are they?",
+      "latex": "\\text{Two hikers start at the same place.}\\\\ \\text{One walks 6 km north and the other walks 8 km}\\\\ \\text{west. How far apart are they?}",
+      "options": [
+        "2\\text{ km}",
+        "48\\text{ km}",
+        "14\\text{ km}",
+        "10\\text{ km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "d² = 36 + 64 = 100, so 10 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has a diagonal of 6 cm. Type its area in cm².",
+      "latex": "\\text{A square has a diagonal of 6 cm.}\\\\ \\text{Type its area in cm².}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "s² + s² = 36, so s² = 18. The area is s² = 18 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pyt8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides of 5 cm, 5 cm and 8 cm. What is its area?",
+      "latex": "\\text{A triangle has sides of 5 cm, 5 cm and 8 cm.}\\\\ \\text{What is its area?}",
+      "options": [
+        "12\\text{ cm}^{2}",
+        "24\\text{ cm}^{2}",
+        "20\\text{ cm}^{2}",
+        "16\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half the base is 4 cm. h² = 25 − 16 = 9, so h = 3 cm. Area = ½ × 8 × 3 = 12 cm².",
+      "estimatedSeconds": 85
+    }
+  ]
+}

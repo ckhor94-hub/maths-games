@@ -1,0 +1,1939 @@
+{
+  "slug": "international-time-zones-year8",
+  "title": "International Time Zones",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "tz8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8 and London is UTC+0. How many hours is Perth ahead of London?",
+      "latex": "\\text{Perth is UTC+8 and London is UTC+0.}\\\\ \\text{How many hours is Perth ahead of London?}",
+      "options": [
+        "16",
+        "0",
+        "4",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "8 − 0 = 8 hours.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tokyo is UTC+9 and Perth is UTC+8. It is 14:00 in Perth. What time is it in Tokyo? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Tokyo is UTC+9 and Perth is UTC+8.}\\\\ \\text{It is 14:00 in Perth. What time is it in Tokyo?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1500",
+        "15:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Tokyo is 1 hour ahead: 15:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does UTC stand for?",
+      "latex": "\\text{What does UTC stand for?}",
+      "options": [
+        "\\text{Universal Travel Calendar}",
+        "\\text{Upper Time Change}",
+        "\\text{United Time Clock}",
+        "\\text{Coordinated Universal Time}"
+      ],
+      "correctIndex": 3,
+      "explanation": "UTC is Coordinated Universal Time, the time zone that others are measured from.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Singapore is UTC+8 and Perth is UTC+8. It is 9:30 am in Perth. What time is it in Singapore?",
+      "latex": "\\text{Singapore is UTC+8 and Perth is UTC+8.}\\\\ \\text{It is 9:30 am in Perth.}\\\\ \\text{What time is it in Singapore?}",
+      "options": [
+        "\\text{9:30 am}",
+        "\\text{5:30 pm}",
+        "\\text{10:30 am}",
+        "\\text{8:30 am}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both are UTC+8, so the time is the same.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "London is UTC+0. It is 08:00 in London. What time is it in Perth (UTC+8)? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{London is UTC+0. It is 08:00 in London.}\\\\ \\text{What time is it in Perth (UTC+8)?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1600",
+        "16:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 + 8 = 16: 16:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A city that is UTC−5 is how far from UTC?",
+      "latex": "\\text{A city that is UTC−5 is how far from UTC?}",
+      "options": [
+        "\\text{10 hours behind}",
+        "\\text{5 hours ahead}",
+        "\\text{5 hours behind}",
+        "\\text{The same}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A minus sign means behind UTC.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Dubai is UTC+4 and Perth is UTC+8. How many hours is Dubai behind Perth?",
+      "latex": "\\text{Dubai is UTC+4 and Perth is UTC+8.}\\\\ \\text{How many hours is Dubai behind Perth?}",
+      "options": [
+        "2",
+        "12",
+        "4",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 − 4 = 4 hours.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Dubai is UTC+4 and Perth is UTC+8. It is 18:00 in Perth. What time is it in Dubai? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Dubai is UTC+4 and Perth is UTC+8.}\\\\ \\text{It is 18:00 in Perth. What time is it in Dubai?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1400",
+        "14:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 − 4 = 14: 14:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How are clocks in places east of London usually set, compared with London?",
+      "latex": "\\text{How are clocks in places east of London usually}\\\\ \\text{set, compared with London?}",
+      "options": [
+        "\\text{Behind}",
+        "\\text{Ahead}",
+        "\\text{A day behind}",
+        "\\text{The same}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sun rises earlier in the east, so clocks are ahead.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "New York is UTC−5. When it is 12:00 UTC, what time is it in New York?",
+      "latex": "\\text{New York is UTC−5.}\\\\ \\text{When it is 12:00 UTC, what time is it in New York?}",
+      "options": [
+        "\\text{07:00}",
+        "\\text{05:00}",
+        "\\text{12:00}",
+        "\\text{17:00}"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 − 5 = 7: 07:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Paris is UTC+1. It is 10:00 UTC. What time is it in Paris? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Paris is UTC+1. It is 10:00 UTC.}\\\\ \\text{What time is it in Paris?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1100",
+        "11:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 + 1 = 11: 11:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves at 09:00 and lands at 13:00 in the same time zone. How long is the flight?",
+      "latex": "\\text{A flight leaves at 09:00 and lands}\\\\ \\text{at 13:00 in the same time zone.}\\\\ \\text{How long is the flight?}",
+      "options": [
+        "\\text{4 hours}",
+        "\\text{5 hours}",
+        "\\text{3 hours}",
+        "\\text{22 hours}"
+      ],
+      "correctIndex": 0,
+      "explanation": "13 − 9 = 4 hours.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Tokyo is UTC+9 and London is UTC+0. It is noon in London. What time is it in Tokyo?",
+      "latex": "\\text{Tokyo is UTC+9 and London is UTC+0.}\\\\ \\text{It is noon in London. What time is it in Tokyo?}",
+      "options": [
+        "\\text{3:00 pm}",
+        "\\text{9:00 pm}",
+        "\\text{9:00 am}",
+        "\\text{3:00 am}"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 + 9 = 21:00, which is 9:00 pm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sydney is UTC+11 in December and Perth is UTC+8. Type how many hours Sydney is ahead of Perth. Type the number of hours.",
+      "latex": "\\text{Sydney is UTC+11 in December and Perth is UTC+8.}\\\\ \\text{Type how many hours Sydney is ahead of Perth.}\\\\ \\text{Type the number of hours.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "11 − 8 = 3 hours.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Los Angeles is UTC−8. How many hours is it behind UTC?",
+      "latex": "\\text{Los Angeles is UTC−8.}\\\\ \\text{How many hours is it behind UTC?}",
+      "options": [
+        "16",
+        "8",
+        "4",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "UTC−8 is 8 hours behind UTC.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Delhi is UTC+5:30 and London is UTC+0. It is 10:00 in London. What time is it in Delhi?",
+      "latex": "\\text{Delhi is UTC+5:30 and London is UTC+0.}\\\\ \\text{It is 10:00 in London. What time is it in Delhi?}",
+      "options": [
+        "\\text{04:30}",
+        "\\text{15:00}",
+        "\\text{16:30}",
+        "\\text{15:30}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10:00 + 5 h 30 min = 15:30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Johannesburg is UTC+2 and Perth is UTC+8. It is 20:00 in Perth. What time is it in Johannesburg? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Johannesburg is UTC+2 and Perth is UTC+8.}\\\\ \\text{It is 20:00 in Perth.}\\\\ \\text{What time is it in Johannesburg?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1400",
+        "14:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Johannesburg is 6 hours behind: 20 − 6 = 14:00.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which city is furthest ahead of UTC?",
+      "latex": "\\text{Which city is furthest ahead of UTC?}",
+      "options": [
+        "\\text{Tokyo, UTC+9}",
+        "\\text{Perth, UTC+8}",
+        "\\text{Auckland, UTC+13}",
+        "\\text{Dubai, UTC+4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "+13 is the largest offset.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tz8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8 and New York is UTC−5. How many hours is Perth ahead of New York?",
+      "latex": "\\text{Perth is UTC+8 and New York is UTC−5.}\\\\ \\text{How many hours is Perth ahead of New York?}",
+      "options": [
+        "3",
+        "8",
+        "13",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 − (−5) = 13 hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Perth is UTC+8 and New York is UTC−5. It is 21:00 in Perth. What time is it in New York? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Perth is UTC+8 and New York is UTC−5.}\\\\ \\text{It is 21:00 in Perth. What time is it in New York?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0800",
+        "08:00",
+        "8:00",
+        "800"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "21 − 13 = 8: 08:00 the same day.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "London is UTC+0 and Perth is UTC+8. It is 20:00 Monday in London. What time is it in Perth?",
+      "latex": "\\text{London is UTC+0 and Perth is UTC+8.}\\\\ \\text{It is 20:00 Monday in London.}\\\\ \\text{What time is it in Perth?}",
+      "options": [
+        "\\text{04:00 Tuesday}",
+        "\\text{12:00 Tuesday}",
+        "\\text{04:00 Monday}",
+        "\\text{12:00 Monday}"
+      ],
+      "correctIndex": 0,
+      "explanation": "20 + 8 = 28, which is 04:00 the next day.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Los Angeles is UTC−8 and Perth is UTC+8. It is 10:00 Wednesday in Perth. What time is it in Los Angeles?",
+      "latex": "\\text{Los Angeles is UTC−8 and Perth is UTC+8.}\\\\ \\text{It is 10:00 Wednesday in Perth.}\\\\ \\text{What time is it in Los Angeles?}",
+      "options": [
+        "\\text{02:00 Wednesday}",
+        "\\text{18:00 Wednesday}",
+        "\\text{02:00 Thursday}",
+        "\\text{18:00 Tuesday}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Los Angeles is 16 hours behind. 10 − 16 = −6, so 18:00 the day before.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tokyo is UTC+9 and Dubai is UTC+4. It is 07:00 in Tokyo. What time is it in Dubai? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Tokyo is UTC+9 and Dubai is UTC+4.}\\\\ \\text{It is 07:00 in Tokyo. What time is it in Dubai?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0200",
+        "02:00",
+        "2:00",
+        "200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Dubai is 5 hours behind: 07:00 − 5 h = 02:00.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 10:00 and takes 5 hours to reach Tokyo (UTC+9). What is the local time when it lands?",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 10:00}\\\\ \\text{and takes 5 hours to reach Tokyo (UTC+9).}\\\\ \\text{What is the local time when it lands?}",
+      "options": [
+        "\\text{11:00}",
+        "\\text{16:00}",
+        "\\text{14:00}",
+        "\\text{15:00}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perth time on landing: 15:00. Tokyo is 1 hour ahead: 16:00.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Singapore (UTC+8) at 23:00 and takes 7 hours to reach Sydney (UTC+11). What is the local time when it lands?",
+      "latex": "\\text{A flight leaves Singapore (UTC+8) at 23:00}\\\\ \\text{and takes 7 hours to reach Sydney (UTC+11).}\\\\ \\text{What is the local time when it lands?}",
+      "options": [
+        "\\text{09:00 the same day}",
+        "\\text{06:00 the next day}",
+        "\\text{03:00 the next day}",
+        "\\text{09:00 the next day}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Singapore time on landing: 06:00 next day. Sydney is 3 hours ahead: 09:00.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 08:00 and lands in Sydney (UTC+11) at 16:00 Sydney time. Type the flight time in hours.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 08:00 and}\\\\ \\text{lands in Sydney (UTC+11) at 16:00 Sydney time.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "16:00 Sydney = 13:00 Perth. 13 − 8 = 5 hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Paris is UTC+1 and Perth is UTC+8. A video call starts at 19:00 in Perth. What time is it in Paris?",
+      "latex": "\\text{Paris is UTC+1 and Perth is UTC+8.}\\\\ \\text{A video call starts at 19:00 in Perth.}\\\\ \\text{What time is it in Paris?}",
+      "options": [
+        "\\text{20:00}",
+        "\\text{12:00}",
+        "\\text{02:00}",
+        "\\text{11:00}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paris is 7 hours behind: 12:00.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Auckland is UTC+13 and London is UTC+0. It is 15:00 Friday in London. What time is it in Auckland?",
+      "latex": "\\text{Auckland is UTC+13 and London is UTC+0.}\\\\ \\text{It is 15:00 Friday in London.}\\\\ \\text{What time is it in Auckland?}",
+      "options": [
+        "\\text{04:00 Friday}",
+        "\\text{02:00 Saturday}",
+        "\\text{02:00 Friday}",
+        "\\text{04:00 Saturday}"
+      ],
+      "correctIndex": 3,
+      "explanation": "15 + 13 = 28: 04:00 Saturday.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "New York is UTC−5 and London is UTC+0. Type how many hours London is ahead of New York. Type the number of hours.",
+      "latex": "\\text{New York is UTC−5 and London is UTC+0.}\\\\ \\text{Type how many hours London is ahead of New York.}\\\\ \\text{Type the number of hours.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0 − (−5) = 5 hours.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why do countries use different time zones?",
+      "latex": "\\text{Why do countries use different time zones?}",
+      "options": [
+        "\\text{So noon is about when the sun is highest}",
+        "\\text{To make flights shorter}",
+        "\\text{So every country has the same time}",
+        "\\text{Because of the seasons only}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Time zones keep clock time close to the sun’s position.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8. A city is 3 hours behind Perth. What is its UTC offset?",
+      "latex": "\\text{Perth is UTC+8. A city is 3 hours behind Perth.}\\\\ \\text{What is its UTC offset?}",
+      "options": [
+        "\\text{UTC+5}",
+        "\\text{UTC−3}",
+        "\\text{UTC+3}",
+        "\\text{UTC+11}"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 − 3 = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Perth is UTC+8. Type the UTC offset of a city 10 hours behind Perth, as a number (for example, −3).",
+      "latex": "\\text{Perth is UTC+8.}\\\\ \\text{Type the UTC offset of a city 10 hours behind}\\\\ \\text{Perth, as a number (for example, −3).}",
+      "acceptedAnswers": [
+        "-2",
+        "−2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 − 10 = −2, so UTC−2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3-hour online meeting starts at 13:00 in London (UTC+0). When does it end in Perth (UTC+8)?",
+      "latex": "\\text{A 3-hour online meeting starts}\\\\ \\text{at 13:00 in London (UTC+0).}\\\\ \\text{When does it end in Perth (UTC+8)?}",
+      "options": [
+        "\\text{21:00}",
+        "\\text{16:00}",
+        "\\text{00:00 (midnight)}",
+        "\\text{23:00}"
+      ],
+      "correctIndex": 2,
+      "explanation": "It ends at 16:00 London, which is 24:00, midnight, in Perth.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Tokyo is UTC+9 and Los Angeles is UTC−8. How many hours apart are they?",
+      "latex": "\\text{Tokyo is UTC+9 and Los Angeles is UTC−8.}\\\\ \\text{How many hours apart are they?}",
+      "options": [
+        "9",
+        "1",
+        "17",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 − (−8) = 17.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Tokyo is UTC+9 and Los Angeles is UTC−8. It is 06:00 Monday in Tokyo. What time is it in Los Angeles? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Tokyo is UTC+9 and Los Angeles is UTC−8.}\\\\ \\text{It is 06:00 Monday in Tokyo.}\\\\ \\text{What time is it in Los Angeles?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1300",
+        "13:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 − 17 = −11, so 13:00 on Sunday.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In Perth (UTC+8) a match starts at 18:00 on Saturday. What time is it in Delhi (UTC+5:30)?",
+      "latex": "\\text{In Perth (UTC+8) a match}\\\\ \\text{starts at 18:00 on Saturday.}\\\\ \\text{What time is it in Delhi (UTC+5:30)?}",
+      "options": [
+        "\\text{20:30 Saturday}",
+        "\\text{15:30 Saturday}",
+        "\\text{13:30 Saturday}",
+        "\\text{16:30 Saturday}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Delhi is 2 h 30 min behind: 15:30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tz8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 23:30 on Monday and takes 17 hours to reach London (UTC+0). When does it land, London time?",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 23:30 on Monday}\\\\ \\text{and takes 17 hours to reach London (UTC+0).}\\\\ \\text{When does it land, London time?}",
+      "options": [
+        "\\text{08:30 Wednesday}",
+        "\\text{00:30 Tuesday}",
+        "\\text{08:30 Tuesday}",
+        "\\text{16:30 Tuesday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perth time on landing: 16:30 Tuesday. London is 8 hours behind: 08:30 Tuesday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 23:30 and takes 17 hours to reach London (UTC+0). Type the London time when it lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 23:30 and}\\\\ \\text{takes 17 hours to reach London (UTC+0).}\\\\ \\text{Type the London time when it lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0830",
+        "08:30",
+        "8:30",
+        "830"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "23:30 + 17 h = 16:30 Perth. 16:30 − 8 h = 08:30 London.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia in Perth (UTC+8) wants to call her cousin in London (UTC+0) between 9 am and 9 pm London time. Which Perth time works?",
+      "latex": "\\text{Mia in Perth (UTC+8) wants to call her cousin in}\\\\ \\text{London (UTC+0) between 9 am and 9 pm London time.}\\\\ \\text{Which Perth time works?}",
+      "options": [
+        "\\text{8:00 am}",
+        "\\text{3:00 pm}",
+        "\\text{4:00 pm}",
+        "\\text{6:00 pm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 pm Perth = 10 am London, which is in the window. 3 pm Perth = 7 am London.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Sydney (UTC+11) at 10:00 and lands in Perth (UTC+8) at 12:30 Perth time. How long is the flight?",
+      "latex": "\\text{A flight leaves Sydney (UTC+11) at 10:00 and}\\\\ \\text{lands in Perth (UTC+8) at 12:30 Perth time.}\\\\ \\text{How long is the flight?}",
+      "options": [
+        "\\text{5 h 30 min}",
+        "\\text{3 h}",
+        "\\text{2 h 30 min}",
+        "\\text{6 h}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10:00 Sydney = 07:00 Perth. 07:00 to 12:30 is 5 h 30 min.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Dubai (UTC+4) at 02:00 and lands in Perth (UTC+8) at 16:00 Perth time. Type the flight time in hours.",
+      "latex": "\\text{A flight leaves Dubai (UTC+4) at 02:00 and}\\\\ \\text{lands in Perth (UTC+8) at 16:00 Perth time.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "02:00 Dubai = 06:00 Perth. 16 − 6 = 10 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A live show starts at 20:00 on Sunday in New York (UTC−5). When does it start in Perth (UTC+8)?",
+      "latex": "\\text{A live show starts at 20:00}\\\\ \\text{on Sunday in New York (UTC−5).}\\\\ \\text{When does it start in Perth (UTC+8)?}",
+      "options": [
+        "\\text{09:00 Sunday}",
+        "\\text{07:00 Monday}",
+        "\\text{09:00 Monday}",
+        "\\text{07:00 Sunday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perth is 13 hours ahead: 20 + 13 = 33, which is 09:00 Monday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "It is 14:00 UTC. In which city is it already the next day?",
+      "latex": "\\text{It is 14:00 UTC.}\\\\ \\text{In which city is it already the next day?}",
+      "options": [
+        "\\text{Auckland, UTC+13}",
+        "\\text{None of these}",
+        "\\text{Perth, UTC+8}",
+        "\\text{Tokyo, UTC+9}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auckland: 14:00 + 13 h = 27:00, which is 03:00 the next day. Tokyo is at 23:00 and Perth at 22:00.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 06:00 and takes 11 hours to reach Dubai (UTC+4). Type the Dubai time when it lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 06:00}\\\\ \\text{and takes 11 hours to reach Dubai (UTC+4).}\\\\ \\text{Type the Dubai time when it lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1300",
+        "13:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth time on landing: 17:00. Dubai is 4 hours behind: 13:00.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ravi in Delhi (UTC+5:30) has a meeting at 11:00 Delhi time. What time is that in Perth (UTC+8)?",
+      "latex": "\\text{Ravi in Delhi (UTC+5:30) has}\\\\ \\text{a meeting at 11:00 Delhi time.}\\\\ \\text{What time is that in Perth (UTC+8)?}",
+      "options": [
+        "\\text{08:30}",
+        "\\text{13:30}",
+        "\\text{13:00}",
+        "\\text{14:30}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perth is 2 h 30 min ahead: 13:30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight lands in Tokyo (UTC+9) at 07:00 after 6 hours. It left from Perth (UTC+8). What Perth time did it leave?",
+      "latex": "\\text{A flight lands in Tokyo}\\\\ \\text{(UTC+9) at 07:00 after 6 hours.}\\\\ \\text{It left from Perth (UTC+8).}\\\\ \\text{What Perth time did it leave?}",
+      "options": [
+        "\\text{01:00}",
+        "\\text{00:00 (midnight)}",
+        "\\text{23:00 the day before}",
+        "\\text{02:00}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Landing at 07:00 Tokyo = 06:00 Perth. 06:00 − 6 h = 00:00.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight lands in Perth (UTC+8) at 05:00. It took 9 hours and left from Tokyo (UTC+9). Type the Tokyo time when it left. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight lands in Perth (UTC+8) at 05:00.}\\\\ \\text{It took 9 hours and left from Tokyo (UTC+9).}\\\\ \\text{Type the Tokyo time when it left.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2100",
+        "21:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "05:00 Perth = 06:00 Tokyo. 06:00 − 9 h = 21:00 the day before.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A team in Perth (UTC+8) and a team in London (UTC+0) both work 9 am to 5 pm local time. How many hours do their work days overlap?",
+      "latex": "\\text{A team in Perth (UTC+8) and a team in London}\\\\ \\text{(UTC+0) both work 9 am to 5 pm local time.}\\\\ \\text{How many hours do their work days overlap?}",
+      "options": [
+        "\\text{8 hours}",
+        "\\text{4 hours}",
+        "\\text{1 hour}",
+        "\\text{0 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "London 9 am = Perth 5 pm, when the Perth day ends. They do not overlap.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A webinar runs 15:00 to 16:30 in Singapore (UTC+8). When does it run in Auckland (UTC+13)?",
+      "latex": "\\text{A webinar runs 15:00 to}\\\\ \\text{16:30 in Singapore (UTC+8).}\\\\ \\text{When does it run in Auckland (UTC+13)?}",
+      "options": [
+        "\\text{20:00 to 21:30}",
+        "\\text{18:00 to 19:30}",
+        "\\text{20:00 to 22:30}",
+        "\\text{10:00 to 11:30}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Auckland is 5 hours ahead.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ana flies from Perth (UTC+8) at 13:00 and lands in Auckland (UTC+13) at 23:00 Auckland time. Type the flight time in hours.",
+      "latex": "\\text{Ana flies from Perth (UTC+8) at 13:00 and lands}\\\\ \\text{in Auckland (UTC+13) at 23:00 Auckland time.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "23:00 Auckland = 18:00 Perth. 18 − 13 = 5 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves London (UTC+0) at 21:00 Thursday and takes 16 hours to Perth (UTC+8). When does it land, Perth time?",
+      "latex": "\\text{A flight leaves London (UTC+0) at 21:00}\\\\ \\text{Thursday and takes 16 hours to Perth (UTC+8).}\\\\ \\text{When does it land, Perth time?}",
+      "options": [
+        "\\text{13:00 Friday}",
+        "\\text{21:00 Thursday}",
+        "\\text{05:00 Saturday}",
+        "\\text{21:00 Friday}"
+      ],
+      "correctIndex": 3,
+      "explanation": "London time on landing: 13:00 Friday. Perth is 8 hours ahead: 21:00 Friday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "\\text{Time zones only exist in Australia}",
+        "\\text{Flying east, local clocks move back}",
+        "\\text{Flying east, local clocks move forward}",
+        "\\text{All countries use whole-hour offsets}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Places further east are ahead, so clocks move forward.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cricket match starts at 10:30 in Sydney (UTC+11). Type the time it starts in Perth (UTC+8). Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A cricket match starts at}\\\\ \\text{10:30 in Sydney (UTC+11).}\\\\ \\text{Type the time it starts in Perth (UTC+8).}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0730",
+        "07:30",
+        "7:30",
+        "730"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 3 hours behind: 07:30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Leo’s flight from Perth (UTC+8) to Singapore (UTC+8) leaves at 14:15 and takes 5 h 10 min. When does it land?",
+      "latex": "\\text{Leo’s flight from Perth (UTC+8) to Singapore}\\\\ \\text{(UTC+8) leaves at 14:15 and takes 5 h 10 min.}\\\\ \\text{When does it land?}",
+      "options": [
+        "\\text{18:25}",
+        "\\text{19:25}",
+        "\\text{20:25}",
+        "\\text{19:05}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Same zone: 14:15 + 5 h 10 min = 19:25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Honolulu is UTC−10 and Perth is UTC+8. How many hours is Perth ahead of Honolulu?",
+      "latex": "\\text{Honolulu is UTC−10 and Perth is UTC+8.}\\\\ \\text{How many hours is Perth ahead of Honolulu?}",
+      "options": [
+        "8",
+        "18",
+        "10",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 − (−10) = 18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Honolulu is UTC−10 and Perth is UTC+8. It is 07:00 Tuesday in Perth. What time is it in Honolulu? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Honolulu is UTC−10 and Perth is UTC+8.}\\\\ \\text{It is 07:00 Tuesday in Perth.}\\\\ \\text{What time is it in Honolulu?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1300",
+        "13:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 − 18 = −11, so 13:00 Monday.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kathmandu is UTC+5:45 and Perth is UTC+8. It is 12:00 in Perth. What time is it in Kathmandu?",
+      "latex": "\\text{Kathmandu is UTC+5:45 and Perth is UTC+8.}\\\\ \\text{It is 12:00 in Perth.}\\\\ \\text{What time is it in Kathmandu?}",
+      "options": [
+        "\\text{09:45}",
+        "\\text{14:15}",
+        "\\text{10:15}",
+        "\\text{09:15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kathmandu is 2 h 15 min behind: 09:45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Adelaide is UTC+10:30 in December. It is 15:00 in Perth (UTC+8). What time is it in Adelaide?",
+      "latex": "\\text{Adelaide is UTC+10:30 in December.}\\\\ \\text{It is 15:00 in Perth (UTC+8).}\\\\ \\text{What time is it in Adelaide?}",
+      "options": [
+        "\\text{12:30}",
+        "\\text{17:30}",
+        "\\text{18:30}",
+        "\\text{17:00}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adelaide is 2 h 30 min ahead: 17:30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Delhi is UTC+5:30 and London is UTC+0. It is 22:00 in London. What time is it in Delhi? Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Delhi is UTC+5:30 and London is UTC+0.}\\\\ \\text{It is 22:00 in London. What time is it in Delhi?}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0330",
+        "03:30",
+        "3:30",
+        "330"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "22:00 + 5 h 30 min = 03:30 the next day.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two cities are UTC+9 and UTC−4. It is 08:00 Saturday in the UTC+9 city. What is the time in the other?",
+      "latex": "\\text{Two cities are UTC+9 and UTC−4.}\\\\ \\text{It is 08:00 Saturday in the UTC+9 city.}\\\\ \\text{What is the time in the other?}",
+      "options": [
+        "\\text{03:00 Saturday}",
+        "\\text{19:00 Saturday}",
+        "\\text{21:00 Saturday}",
+        "\\text{19:00 Friday}"
+      ],
+      "correctIndex": 3,
+      "explanation": "13 hours behind: 8 − 13 = −5, so 19:00 Friday.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Perth is UTC+8. At 02:00 on 1 January in Perth, what is the date and time in London (UTC+0)?",
+      "latex": "\\text{Perth is UTC+8.}\\\\ \\text{At 02:00 on 1 January in Perth, what is the date}\\\\ \\text{and time in London (UTC+0)?}",
+      "options": [
+        "\\text{02:00 on 1 January}",
+        "\\text{18:00 on 1 January}",
+        "\\text{18:00 on 31 December}",
+        "\\text{10:00 on 1 January}"
+      ],
+      "correctIndex": 2,
+      "explanation": "02:00 − 8 h = 18:00 the day before.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Perth is UTC+8. Type the UTC offset of a city that is 14 hours behind Perth, as a number (for example, −3).",
+      "latex": "\\text{Perth is UTC+8.}\\\\ \\text{Type the UTC offset of a city that is 14 hours}\\\\ \\text{behind Perth, as a number (for example, −3).}",
+      "acceptedAnswers": [
+        "-6",
+        "−6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 − 14 = −6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of cities is 12 hours apart?",
+      "latex": "\\text{Which pair of cities is 12 hours apart?}",
+      "options": [
+        "\\text{UTC+8 and UTC−4}",
+        "\\text{UTC+8 and UTC+4}",
+        "\\text{UTC+9 and UTC−5}",
+        "\\text{UTC−5 and UTC+5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 − (−4) = 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A city’s clocks are 21 hours behind Auckland (UTC+13). What is its UTC offset?",
+      "latex": "\\text{A city’s clocks are 21 hours}\\\\ \\text{behind Auckland (UTC+13).}\\\\ \\text{What is its UTC offset?}",
+      "options": [
+        "\\text{UTC−7}",
+        "\\text{UTC−21}",
+        "\\text{UTC−8}",
+        "\\text{UTC+8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "13 − 21 = −8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A city is UTC−3. It is 23:00 Wednesday there. Type the time in Perth (UTC+8). Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A city is UTC−3. It is 23:00 Wednesday there.}\\\\ \\text{Type the time in Perth (UTC+8).}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1000",
+        "10:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Perth is 11 hours ahead: 23 + 11 = 34, which is 10:00 Thursday.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 12:00 UTC, which city has the latest local time on the clock?",
+      "latex": "\\text{At 12:00 UTC, which city has the latest local}\\\\ \\text{time on the clock?}",
+      "options": [
+        "\\text{Dubai, UTC+4}",
+        "\\text{New York, UTC−5}",
+        "\\text{Perth, UTC+8}",
+        "\\text{Tokyo, UTC+9}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tokyo: 21:00, the latest of these.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight crosses from UTC+12 to UTC−11 heading east across the International Date Line. What happens to the date?",
+      "latex": "\\text{A flight crosses from UTC+12 to UTC−11 heading}\\\\ \\text{east across the International Date Line.}\\\\ \\text{What happens to the date?}",
+      "options": [
+        "\\text{It goes back two days}",
+        "\\text{It stays the same}",
+        "\\text{It goes forward one day}",
+        "\\text{It goes back one day}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Going east across the date line, the date goes back by one day.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Kathmandu is UTC+5:45. It is 08:00 UTC. Type the time in Kathmandu. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Kathmandu is UTC+5:45. It is 08:00 UTC.}\\\\ \\text{Type the time in Kathmandu.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1345",
+        "13:45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "08:00 + 5 h 45 min = 13:45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A video call is at 20:00 in Perth (UTC+8). For which city is this between 6 am and 11 am?",
+      "latex": "\\text{A video call is at 20:00 in Perth (UTC+8).}\\\\ \\text{For which city is this between 6 am and 11 am?}",
+      "options": [
+        "\\text{Tokyo, UTC+9}",
+        "\\text{New York, UTC−5}",
+        "\\text{Sydney, UTC+11}",
+        "\\text{London, UTC+0}"
+      ],
+      "correctIndex": 1,
+      "explanation": "New York: 20 − 13 = 07:00, morning. London 12:00 is noon, Tokyo 21:00, Sydney 23:00.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "It is 17:45 in Adelaide (UTC+10:30). What time is it in Perth (UTC+8)?",
+      "latex": "\\text{It is 17:45 in Adelaide (UTC+10:30).}\\\\ \\text{What time is it in Perth (UTC+8)?}",
+      "options": [
+        "\\text{20:15}",
+        "\\text{15:45}",
+        "\\text{15:15}",
+        "\\text{14:45}"
+      ],
+      "correctIndex": 2,
+      "explanation": "17:45 − 2 h 30 min = 15:15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two cities are UTC+5:30 and UTC−3:30. Type how many hours apart they are.",
+      "latex": "\\text{Two cities are UTC+5:30 and UTC−3:30.}\\\\ \\text{Type how many hours apart they are.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5.5 − (−3.5) = 9.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which offset is 9 h 30 min ahead of UTC?",
+      "latex": "\\text{Which offset is 9 h 30 min ahead of UTC?}",
+      "options": [
+        "\\text{UTC+9:30}",
+        "\\text{UTC+9:03}",
+        "\\text{UTC+9.3}",
+        "\\text{UTC−9:30}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ahead means plus: UTC+9:30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tz8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Los Angeles (UTC−8) at 22:00 Monday and takes 15 hours to reach Sydney (UTC+11). When does it land, Sydney time?",
+      "latex": "\\text{A flight leaves Los Angeles}\\\\ \\text{(UTC−8) at 22:00 Monday and takes}\\\\ \\text{15 hours to reach Sydney (UTC+11).}\\\\ \\text{When does it land, Sydney time?}",
+      "options": [
+        "\\text{18:00 Tuesday}",
+        "\\text{08:00 Tuesday}",
+        "\\text{08:00 Wednesday}",
+        "\\text{13:00 Tuesday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "LA time on landing: 13:00 Tuesday. Sydney is 19 hours ahead: 13 + 19 = 32, so 08:00 Wednesday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Los Angeles (UTC−8) at 22:00 and takes 15 hours to reach Sydney (UTC+11). Type the Sydney time when it lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Los Angeles (UTC−8) at 22:00}\\\\ \\text{and takes 15 hours to reach Sydney (UTC+11).}\\\\ \\text{Type the Sydney time when it lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0800",
+        "08:00",
+        "8:00",
+        "800"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "22:00 + 15 h = 13:00 LA. 13:00 + 19 h = 08:00.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Sydney (UTC+11) at 10:00 Saturday and takes 14 hours to reach Los Angeles (UTC−8). When does it land, LA time?",
+      "latex": "\\text{A flight leaves Sydney (UTC+11) at 10:00 Saturday}\\\\ \\text{and takes 14 hours to reach Los Angeles (UTC−8).}\\\\ \\text{When does it land, LA time?}",
+      "options": [
+        "\\text{05:00 Saturday}",
+        "\\text{00:00 Sunday}",
+        "\\text{19:00 Saturday}",
+        "\\text{05:00 Sunday}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sydney time on landing: 00:00 Sunday. LA is 19 hours behind: 05:00 Saturday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A plane leaves Perth (UTC+8) at 22:00 and lands in Johannesburg (UTC+2) at 05:00 local time the next day. How long is the flight?",
+      "latex": "\\text{A plane leaves Perth (UTC+8) at 22:00}\\\\ \\text{and lands in Johannesburg (UTC+2)}\\\\ \\text{at 05:00 local time the next day.}\\\\ \\text{How long is the flight?}",
+      "options": [
+        "\\text{7 hours}",
+        "\\text{13 hours}",
+        "\\text{11 hours}",
+        "\\text{1 hour}"
+      ],
+      "correctIndex": 1,
+      "explanation": "05:00 Johannesburg = 11:00 Perth. 22:00 to 11:00 is 13 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A plane leaves Perth (UTC+8) at 22:00 and lands in Johannesburg (UTC+2) at 05:00 local time the next day. Type the flight time in hours.",
+      "latex": "\\text{A plane leaves Perth (UTC+8) at 22:00}\\\\ \\text{and lands in Johannesburg (UTC+2)}\\\\ \\text{at 05:00 local time the next day.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "05:00 Joburg = 11:00 Perth next day. 22:00 to 11:00 = 13 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Zara in London (UTC+0) and Tom in Perth (UTC+8) can each talk from 7 am to 11 pm local time. What is the latest London time they can start a 1-hour call?",
+      "latex": "\\text{Zara in London (UTC+0) and Tom in Perth (UTC+8)}\\\\ \\text{can each talk from 7 am to 11 pm local time.}\\\\ \\text{What is the latest London time they can start}\\\\ \\text{a 1-hour call?}",
+      "options": [
+        "\\text{14:00}",
+        "\\text{22:00}",
+        "\\text{15:00}",
+        "\\text{07:00}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Perth 11 pm = London 15:00, so a 1-hour call must start by 14:00 London.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 15:40 and lands in Delhi (UTC+5:30) at 21:10 Delhi time. How long is the flight?",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 15:40 and}\\\\ \\text{lands in Delhi (UTC+5:30) at 21:10 Delhi time.}\\\\ \\text{How long is the flight?}",
+      "options": [
+        "\\text{3 h}",
+        "\\text{10 h 30 min}",
+        "\\text{5 h 30 min}",
+        "\\text{8 h}"
+      ],
+      "correctIndex": 3,
+      "explanation": "21:10 Delhi = 23:40 Perth. 15:40 to 23:40 is 8 h.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 15:40 and lands in Delhi (UTC+5:30) at 21:10 Delhi time. Type the flight time in hours.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 15:40 and}\\\\ \\text{lands in Delhi (UTC+5:30) at 21:10 Delhi time.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "21:10 Delhi = 23:40 Perth. 23:40 − 15:40 = 8 hours.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An online game launches at 00:00 UTC on 1 March. When is that in Perth (UTC+8)?",
+      "latex": "\\text{An online game launches at 00:00 UTC on 1 March.}\\\\ \\text{When is that in Perth (UTC+8)?}",
+      "options": [
+        "\\text{16:00 on 28 February}",
+        "\\text{00:00 on 1 March}",
+        "\\text{08:00 on 1 March}",
+        "\\text{16:00 on 1 March}"
+      ],
+      "correctIndex": 2,
+      "explanation": "00:00 + 8 h = 08:00, 1 March.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An online game launches at 00:00 UTC on 1 March 2027. When is that in New York (UTC−5)?",
+      "latex": "\\text{An online game launches at}\\\\ \\text{00:00 UTC on 1 March 2027.}\\\\ \\text{When is that in New York (UTC−5)?}",
+      "options": [
+        "\\text{17:00 on 28 February}",
+        "\\text{05:00 on 1 March}",
+        "\\text{19:00 on 1 March}",
+        "\\text{19:00 on 28 February}"
+      ],
+      "correctIndex": 3,
+      "explanation": "00:00 − 5 h = 19:00 the day before. 2027 is not a leap year, so it is 28 February.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Tokyo (UTC+9) at 18:00 and takes 10 hours to reach Honolulu (UTC−10). Type the Honolulu time when it lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight leaves Tokyo (UTC+9) at 18:00 and}\\\\ \\text{takes 10 hours to reach Honolulu (UTC−10).}\\\\ \\text{Type the Honolulu time when it lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0900",
+        "09:00",
+        "9:00",
+        "900"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Tokyo time on landing: 04:00 next day. Honolulu is 19 hours behind: 04 − 19 = −15, so 09:00 the day before.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight leaves Tokyo (UTC+9) at 18:00 on 5 May and lands in Honolulu (UTC−10) 10 hours later. What is the local date when it lands?",
+      "latex": "\\text{A flight leaves Tokyo (UTC+9) at 18:00 on 5 May}\\\\ \\text{and lands in Honolulu (UTC−10) 10 hours later.}\\\\ \\text{What is the local date when it lands?}",
+      "options": [
+        "\\text{4 May}",
+        "\\text{5 May}",
+        "\\text{6 May}",
+        "\\text{7 May}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tokyo time on landing: 04:00 on 6 May. Honolulu is 19 hours behind: 09:00 on 5 May.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Max in Perth (UTC+8) sends a message at 16:30. It arrives instantly in Kathmandu (UTC+5:45). What time is it there?",
+      "latex": "\\text{Max in Perth (UTC+8) sends a message at 16:30.}\\\\ \\text{It arrives instantly in Kathmandu (UTC+5:45).}\\\\ \\text{What time is it there?}",
+      "options": [
+        "\\text{14:45}",
+        "\\text{14:15}",
+        "\\text{10:45}",
+        "\\text{18:45}"
+      ],
+      "correctIndex": 1,
+      "explanation": "16:30 − 2 h 15 min = 14:15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A city is UTC+3. Another is UTC−7. Type how many hours ahead the first city is.",
+      "latex": "\\text{A city is UTC+3. Another is UTC−7.}\\\\ \\text{Type how many hours ahead the first city is.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 − (−7) = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight from Auckland (UTC+13) leaves at 19:00 Monday and lands in Honolulu (UTC−10) after 9 hours. What is the Honolulu date and time?",
+      "latex": "\\text{A flight from Auckland (UTC+13)}\\\\ \\text{leaves at 19:00 Monday and lands}\\\\ \\text{in Honolulu (UTC−10) after 9 hours.}\\\\ \\text{What is the Honolulu date and time?}",
+      "options": [
+        "\\text{05:00 Tuesday}",
+        "\\text{04:00 Monday}",
+        "\\text{05:00 Monday}",
+        "\\text{04:00 Tuesday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Auckland time on landing: 04:00 Tuesday. Honolulu is 23 hours behind: 05:00 Monday.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why can a flight from Auckland land in Honolulu on an earlier date than it left?",
+      "latex": "\\text{Why can a flight from Auckland land in Honolulu on}\\\\ \\text{an earlier date than it left?}",
+      "options": [
+        "\\text{Honolulu uses daylight saving}",
+        "\\text{The plane flies faster than the Earth turns}",
+        "\\text{It crosses the equator}",
+        "\\text{It crosses the International Date Line going east}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Crossing the date line going east turns the date back.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 2 h 30 min meeting starts at 22:00 in Perth (UTC+8). Type the time it ends in Tokyo (UTC+9). Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A 2 h 30 min meeting starts}\\\\ \\text{at 22:00 in Perth (UTC+8).}\\\\ \\text{Type the time it ends in Tokyo (UTC+9).}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0130",
+        "01:30",
+        "1:30",
+        "130"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Ends 00:30 Perth = 01:30 Tokyo.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A satellite passes over at 03:20 UTC. What is the local time in Adelaide (UTC+10:30)?",
+      "latex": "\\text{A satellite passes over at 03:20 UTC.}\\\\ \\text{What is the local time in Adelaide (UTC+10:30)?}",
+      "options": [
+        "\\text{13:50}",
+        "\\text{14:50}",
+        "\\text{16:50}",
+        "\\text{13:20}"
+      ],
+      "correctIndex": 0,
+      "explanation": "03:20 + 10 h 30 min = 13:50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tz8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Sam flies Perth (UTC+8) to London (UTC+0): 11 h to Dubai (UTC+4), a 3 h stop, then 7 h to London. He leaves Perth at 22:00 Monday. When does he land, London time?",
+      "latex": "\\text{Sam flies Perth (UTC+8) to London (UTC+0): 11 h}\\\\ \\text{to Dubai (UTC+4), a 3 h stop, then 7 h to London.}\\\\ \\text{He leaves Perth at 22:00 Monday.}\\\\ \\text{When does he land, London time?}",
+      "options": [
+        "\\text{15:00 Tuesday}",
+        "\\text{07:00 Tuesday}",
+        "\\text{11:00 Tuesday}",
+        "\\text{19:00 Tuesday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The journey takes 21 h, so it is 19:00 Tuesday in Perth on landing. London is 8 h behind: 11:00 Tuesday.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sam leaves Perth (UTC+8) at 22:00. He flies 11 h to Dubai (UTC+4), stops 3 h, then flies 7 h to London (UTC+0). Type the London time when he lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Sam leaves Perth (UTC+8) at 22:00.}\\\\ \\text{He flies 11 h to Dubai (UTC+4), stops}\\\\ \\text{3 h, then flies 7 h to London (UTC+0).}\\\\ \\text{Type the London time when he lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "1100",
+        "11:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total 21 h: 19:00 Perth next day. 19 − 8 = 11:00 London.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A plane leaves New York (UTC−5) at 20:00 Friday and lands in Perth (UTC+8) at 06:00 Sunday Perth time. How long was the journey?",
+      "latex": "\\text{A plane leaves New York (UTC−5)}\\\\ \\text{at 20:00 Friday and lands in Perth}\\\\ \\text{(UTC+8) at 06:00 Sunday Perth time.}\\\\ \\text{How long was the journey?}",
+      "options": [
+        "\\text{23 hours}",
+        "\\text{8 hours}",
+        "\\text{34 hours}",
+        "\\text{21 hours}"
+      ],
+      "correctIndex": 3,
+      "explanation": "06:00 Sunday Perth = 17:00 Saturday New York. 20:00 Friday to 17:00 Saturday = 21 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A plane leaves New York (UTC−5) at 20:00 Friday and lands in Perth (UTC+8) at 06:00 Sunday Perth time. Type the journey time in hours.",
+      "latex": "\\text{A plane leaves New York (UTC−5)}\\\\ \\text{at 20:00 Friday and lands in Perth}\\\\ \\text{(UTC+8) at 06:00 Sunday Perth time.}\\\\ \\text{Type the journey time in hours.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "06:00 Sun Perth = 17:00 Sat NY. 20:00 Fri to 17:00 Sat = 21 h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three friends in Perth (UTC+8), London (UTC+0) and New York (UTC−5) want a call when it is between 8 am and 10 pm for all of them. Which UTC time works?",
+      "latex": "\\text{Three friends in Perth (UTC+8), London (UTC+0)}\\\\ \\text{and New York (UTC−5) want a call when it}\\\\ \\text{is between 8 am and 10 pm for all of them.}\\\\ \\text{Which UTC time works?}",
+      "options": [
+        "\\text{13:00 UTC}",
+        "\\text{09:00 UTC}",
+        "\\text{18:00 UTC}",
+        "\\text{23:00 UTC}"
+      ],
+      "correctIndex": 0,
+      "explanation": "13:00 UTC: Perth 21:00, London 13:00, New York 08:00. All in the window.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "At 13:00 UTC, which city is closest to 10 pm local time: Perth (UTC+8), London (UTC+0) or New York (UTC−5)?",
+      "latex": "\\text{At 13:00 UTC, which city is closest to 10 pm}\\\\ \\text{local time: Perth (UTC+8), London (UTC+0) or}\\\\ \\text{New York (UTC−5)?}",
+      "options": [
+        "\\text{New York}",
+        "\\text{They are equal}",
+        "\\text{London}",
+        "\\text{Perth}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Perth is at 21:00, 1 hour before 10 pm. London is at 13:00 and New York at 08:00.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight leaves Perth (UTC+8) at 01:15 and lands in Singapore (UTC+8) at 06:20. It then leaves at 08:05 and lands in London (UTC+0) at 15:15 London time. Type the time in the air in hours, as a decimal.",
+      "latex": "\\text{A flight leaves Perth (UTC+8) at 01:15}\\\\ \\text{and lands in Singapore (UTC+8) at 06:20.}\\\\ \\text{It then leaves at 08:05 and lands in}\\\\ \\text{London (UTC+0) at 15:15 London time.}\\\\ \\text{Type the time in the air in hours, as a decimal.}",
+      "acceptedAnswers": [
+        "20.25",
+        "81/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Leg 1: 5 h 5 min. Leg 2: 08:05 Singapore = 00:05 London, to 15:15 is 15 h 10 min. Total 20 h 15 min = 20.25 h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A flight crosses the International Date Line going west. If it is 22:00 Sunday just before, and the zone changes from UTC−11 to UTC+12, what is the local time just after?",
+      "latex": "\\text{A flight crosses the International}\\\\ \\text{Date Line going west.}\\\\ \\text{If it is 22:00 Sunday just before, and the zone}\\\\ \\text{changes from UTC−11 to UTC+12, what is the local}\\\\ \\text{time just after?}",
+      "options": [
+        "\\text{21:00 Monday}",
+        "\\text{21:00 Sunday}",
+        "\\text{23:00 Sunday}",
+        "\\text{22:00 Monday}"
+      ],
+      "correctIndex": 0,
+      "explanation": "UTC+12 is 23 hours ahead of UTC−11: 22 + 23 = 45, which is 21:00 Monday.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A city is behind Perth (UTC+8) by the same number of hours that Perth is ahead of London (UTC+0). What is its offset?",
+      "latex": "\\text{A city is behind Perth (UTC+8) by the same number}\\\\ \\text{of hours that Perth is ahead of London (UTC+0).}\\\\ \\text{What is its offset?}",
+      "options": [
+        "\\text{UTC+16}",
+        "\\text{UTC+0}",
+        "\\text{UTC−8}",
+        "\\text{UTC+4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perth is 8 ahead of London. 8 − 8 = 0: UTC+0.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A flight from Sydney (UTC+11) to Perth (UTC+8) takes 5 h 15 min and leaves at 18:45 Sydney time. Type the Perth time when it lands. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{A flight from Sydney (UTC+11) to Perth (UTC+8)}\\\\ \\text{takes 5 h 15 min and leaves at 18:45 Sydney time.}\\\\ \\text{Type the Perth time when it lands.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "2100",
+        "21:00"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18:45 + 5 h 15 min = 24:00 Sydney = 21:00 Perth.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella leaves Perth (UTC+8) at 11:00 on 31 December and flies 12 hours to Honolulu (UTC−10). What date and time does she land?",
+      "latex": "\\text{Ella leaves Perth (UTC+8) at 11:00 on 31}\\\\ \\text{December and flies 12 hours to Honolulu (UTC−10).}\\\\ \\text{What date and time does she land?}",
+      "options": [
+        "\\text{23:00 on 31 December}",
+        "\\text{05:00 on 31 December}",
+        "\\text{05:00 on 1 January}",
+        "\\text{17:00 on 30 December}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perth time on landing: 23:00 on 31 Dec. Honolulu is 18 h behind: 05:00 on 31 Dec.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ella lands in Honolulu (UTC−10) at 05:00 on 31 December. How many hours is it until midnight in Honolulu?",
+      "latex": "\\text{Ella lands in Honolulu (UTC−10)}\\\\ \\text{at 05:00 on 31 December.}\\\\ \\text{How many hours is it until midnight in Honolulu?}",
+      "options": [
+        "5",
+        "1",
+        "19",
+        "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "From 05:00 to 24:00 is 19 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two cities are UTC+9:30 and UTC−2:30. It is 18:00 in the first. Type the time in the second. Type 24-hour time, e.g. 0945.",
+      "latex": "\\text{Two cities are UTC+9:30 and UTC−2:30.}\\\\ \\text{It is 18:00 in the first.}\\\\ \\text{Type the time in the second.}\\\\ \\text{Type 24-hour time, e.g. 0945.}",
+      "acceptedAnswers": [
+        "0600",
+        "06:00",
+        "6:00",
+        "600"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 hours behind: 18 − 12 = 06:00.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pilot’s flight from London (UTC+0) to Tokyo (UTC+9) leaves at 19:00 and lands at 15:00 the next day, Tokyo time. How long was it?",
+      "latex": "\\text{A pilot’s flight from London (UTC+0)}\\\\ \\text{to Tokyo (UTC+9) leaves at 19:00 and}\\\\ \\text{lands at 15:00 the next day, Tokyo time.}\\\\ \\text{How long was it?}",
+      "options": [
+        "\\text{20 hours}",
+        "\\text{11 hours}",
+        "\\text{9 hours}",
+        "\\text{15 hours}"
+      ],
+      "correctIndex": 1,
+      "explanation": "15:00 Tokyo = 06:00 London next day. 19:00 to 06:00 = 11 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which flight is the longest? A: leaves Perth (UTC+8) 08:00, lands Sydney (UTC+11) 16:00. B: leaves Perth 09:00, lands Tokyo (UTC+9) 18:00. C: leaves Perth 10:00, lands Dubai (UTC+4) 17:00.",
+      "latex": "\\text{Which flight is the longest?}\\\\ \\text{A: leaves Perth (UTC+8) 08:00,}\\\\ \\text{lands Sydney (UTC+11) 16:00.}\\\\ \\text{B: leaves Perth 09:00, lands Tokyo (UTC+9) 18:00.}\\\\ \\text{C: leaves Perth 10:00, lands Dubai (UTC+4) 17:00.}",
+      "options": [
+        "\\text{C}",
+        "\\text{A}",
+        "\\text{B}",
+        "\\text{They are equal}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A: 5 h. B: 8 h. C: 17:00 Dubai = 21:00 Perth, 11 h.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Leaving Perth (UTC+8) at 10:00, a flight lands in Dubai (UTC+4) at 17:00 Dubai time. Type the flight time in hours.",
+      "latex": "\\text{Leaving Perth (UTC+8) at 10:00, a flight}\\\\ \\text{lands in Dubai (UTC+4) at 17:00 Dubai time.}\\\\ \\text{Type the flight time in hours.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "17:00 Dubai = 21:00 Perth. 21 − 10 = 11 hours.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A city is UTC−3:30. It is 09:00 UTC. What time is it there?",
+      "latex": "\\text{A city is UTC−3:30. It is 09:00 UTC.}\\\\ \\text{What time is it there?}",
+      "options": [
+        "\\text{12:30}",
+        "\\text{06:30}",
+        "\\text{05:00}",
+        "\\text{05:30}"
+      ],
+      "correctIndex": 3,
+      "explanation": "09:00 − 3 h 30 min = 05:30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tz8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A message sent at 23:50 on Friday from Perth (UTC+8) reaches someone in Tokyo (UTC+9) at once. What do they see?",
+      "latex": "\\text{A message sent at 23:50 on Friday from Perth}\\\\ \\text{(UTC+8) reaches someone in Tokyo (UTC+9) at once.}\\\\ \\text{What do they see?}",
+      "options": [
+        "\\text{23:50 Friday}",
+        "\\text{22:50 Friday}",
+        "\\text{00:50 Saturday}",
+        "\\text{00:50 Friday}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tokyo is 1 hour ahead: 00:50 Saturday.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

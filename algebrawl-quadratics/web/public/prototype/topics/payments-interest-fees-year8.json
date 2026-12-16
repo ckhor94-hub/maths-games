@@ -1,0 +1,1897 @@
+{
+  "slug": "payments-interest-fees-year8",
+  "title": "Payments, Interest and Fees",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "pay8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop adds a 2% surcharge for card payments. What is the surcharge on $50?",
+      "latex": "\\text{A shop adds a 2\\% surcharge for card payments.}\\\\ \\text{What is the surcharge on \\$50?}",
+      "options": [
+        "\\$10",
+        "\\$0.50",
+        "\\$1",
+        "\\$2"
+      ],
+      "correctIndex": 2,
+      "explanation": "2% of 50 = 0.02 × 50 = 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A café adds a 1.5% card surcharge. Type the surcharge on $40. Type the amount in dollars.",
+      "latex": "\\text{A café adds a 1.5\\% card surcharge.}\\\\ \\text{Type the surcharge on \\$40.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "0.60",
+        "0.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.015 × 40 = 0.60.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which payment method uses money you already have in your bank account?",
+      "latex": "\\text{Which payment method uses money you already have}\\\\ \\text{in your bank account?}",
+      "options": [
+        "\\text{Buy now, pay later}",
+        "\\text{Debit card}",
+        "\\text{Lay-by}",
+        "\\text{Credit card}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A debit card takes money straight from your own account.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which payment method is borrowing money that you pay back later?",
+      "latex": "\\text{Which payment method is borrowing money that you}\\\\ \\text{pay back later?}",
+      "options": [
+        "\\text{Credit card}",
+        "\\text{Bank transfer from savings}",
+        "\\text{Debit card}",
+        "\\text{Cash}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A credit card lets you spend the bank’s money and pay it back later.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$200 is borrowed at 5% simple interest for 1 year. How much interest is charged?",
+      "latex": "\\text{\\$200 is borrowed at 5\\%}\\\\ \\text{simple interest for 1 year.}\\\\ \\text{How much interest is charged?}",
+      "options": [
+        "\\$20",
+        "\\$10",
+        "\\$5",
+        "\\$100"
+      ],
+      "correctIndex": 1,
+      "explanation": "5% of 200 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$500 is invested at 4% simple interest for 1 year. Type the interest earned. Type the amount in dollars.",
+      "latex": "\\text{\\$500 is invested at 4\\%}\\\\ \\text{simple interest for 1 year.}\\\\ \\text{Type the interest earned.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.04 × 500 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bank charges a $3 fee for each overseas ATM withdrawal. Ella makes 4 withdrawals. What are her fees?",
+      "latex": "\\text{A bank charges a \\$3 fee for}\\\\ \\text{each overseas ATM withdrawal.}\\\\ \\text{Ella makes 4 withdrawals. What are her fees?}",
+      "options": [
+        "\\$3",
+        "\\$12",
+        "\\$4",
+        "\\$7"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × 3 = 12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is an advantage of paying with cash?",
+      "latex": "\\text{Which is an advantage of paying with cash?}",
+      "options": [
+        "\\text{It always has a surcharge}",
+        "\\text{You earn interest on it}",
+        "\\text{It is easy to replace if lost}",
+        "\\text{You can only spend what you have}"
+      ],
+      "correctIndex": 3,
+      "explanation": "With cash you cannot spend more than you carry.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A phone costs $600. A card surcharge of 1% is added. Type the total price. Type the amount in dollars.",
+      "latex": "\\text{A phone costs \\$600.}\\\\ \\text{A card surcharge of 1\\% is added.}\\\\ \\text{Type the total price. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "606"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1% of 600 = 6. 600 + 6 = 606.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is a lay-by?",
+      "latex": "\\text{What is a lay-by?}",
+      "options": [
+        "\\text{Taking the item home and paying later}",
+        "\\text{Paying with a credit card}",
+        "\\text{A discount for paying cash}",
+        "\\text{Paying in parts before you take the item home}"
+      ],
+      "correctIndex": 3,
+      "explanation": "With lay-by you pay in instalments, then collect the item when it is paid off.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A buy now, pay later plan splits $120 into 4 equal payments. How much is each payment?",
+      "latex": "\\text{A buy now, pay later plan splits}\\\\ \\text{\\$120 into 4 equal payments.}\\\\ \\text{How much is each payment?}",
+      "options": [
+        "\\$30",
+        "\\$24",
+        "\\$480",
+        "\\$40"
+      ],
+      "correctIndex": 0,
+      "explanation": "120/4 = 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A late payment fee is $10. Jo pays late 3 times in a year. Type her total late fees. Type the amount in dollars.",
+      "latex": "\\text{A late payment fee is \\$10.}\\\\ \\text{Jo pays late 3 times in a year.}\\\\ \\text{Type her total late fees.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 10 = 30.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A credit card charges no interest if the full balance is paid by the due date. Mia pays the full $250 on time. How much interest does she pay?",
+      "latex": "\\text{A credit card charges no interest if the}\\\\ \\text{full balance is paid by the due date.}\\\\ \\text{Mia pays the full \\$250 on time.}\\\\ \\text{How much interest does she pay?}",
+      "options": [
+        "\\$250",
+        "\\$25",
+        "\\$2.50",
+        "\\$0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paying the full balance on time means no interest.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which fee is charged when you pay a bill after the due date?",
+      "latex": "\\text{Which fee is charged when you pay a bill}\\\\ \\text{after the due date?}",
+      "options": [
+        "\\text{A deposit}",
+        "\\text{A surcharge}",
+        "\\text{A late fee}",
+        "\\text{Interest earned}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A late fee is charged for paying after the due date.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$1000 is borrowed at 6% simple interest for 1 year. Type the interest. Type the amount in dollars.",
+      "latex": "\\text{\\$1000 is borrowed at 6\\%}\\\\ \\text{simple interest for 1 year.}\\\\ \\text{Type the interest. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.06 × 1000 = 60.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ticket costs $80. Paying by card adds a 2.5% surcharge. What is the surcharge?",
+      "latex": "\\text{A ticket costs \\$80. Paying by card adds}\\\\ \\text{a 2.5\\% surcharge.}\\\\ \\text{What is the surcharge?}",
+      "options": [
+        "\\$2",
+        "\\$0.80",
+        "\\$20",
+        "\\$2.50"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.025 × 80 = 2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which of these usually has NO fee?",
+      "latex": "\\text{Which of these usually has NO fee?}",
+      "options": [
+        "\\text{An overseas ATM withdrawal}",
+        "\\text{A late credit card payment}",
+        "\\text{Paying with cash}",
+        "\\text{A card surcharge}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cash payments have no surcharge or fee.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Sam buys a $90 jacket on lay-by. He pays a $10 deposit. Type how much he still owes. Type the amount in dollars.",
+      "latex": "\\text{Sam buys a \\$90 jacket on lay-by.}\\\\ \\text{He pays a \\$10 deposit.}\\\\ \\text{Type how much he still owes.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "90 − 10 = 80.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "pay8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$400 is borrowed at 5% simple interest for 2 years. How much interest is charged?",
+      "latex": "\\text{\\$400 is borrowed at 5\\%}\\\\ \\text{simple interest for 2 years.}\\\\ \\text{How much interest is charged?}",
+      "options": [
+        "\\$40",
+        "\\$20",
+        "\\$10",
+        "\\$80"
+      ],
+      "correctIndex": 0,
+      "explanation": "5% of 400 = 20 each year. 2 × 20 = 40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$300 is invested at 3% simple interest for 4 years. Type the total interest. Type the amount in dollars.",
+      "latex": "\\text{\\$300 is invested at 3\\%}\\\\ \\text{simple interest for 4 years.}\\\\ \\text{Type the total interest.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.03 × 300 = 9 per year. 4 × 9 = 36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A card surcharge of 1.5% is added to a $60 bill. What is the total paid?",
+      "latex": "\\text{A card surcharge of 1.5\\% is added to a \\$60 bill.}\\\\ \\text{What is the total paid?}",
+      "options": [
+        "\\$60.15",
+        "\\$69",
+        "\\$60.90",
+        "\\$61.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.015 × 60 = 0.90. 60 + 0.90 = 60.90.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$800 is borrowed at 10% simple interest for 3 years. What is the total amount paid back?",
+      "latex": "\\text{\\$800 is borrowed at 10\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{What is the total amount paid back?}",
+      "options": [
+        "\\$1100",
+        "\\$240",
+        "\\$880",
+        "\\$1040"
+      ],
+      "correctIndex": 3,
+      "explanation": "Interest = 0.1 × 800 × 3 = 240. 800 + 240 = 1040.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $250 bill has a 2% card surcharge. Type the total paid. Type the amount in dollars.",
+      "latex": "\\text{A \\$250 bill has a 2\\% card surcharge.}\\\\ \\text{Type the total paid. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "255"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2% of 250 = 5. 250 + 5 = 255.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is a disadvantage of a credit card?",
+      "latex": "\\text{Which is a disadvantage of a credit card?}",
+      "options": [
+        "\\text{You must carry lots of cash}",
+        "\\text{You can’t buy online}",
+        "\\text{High interest if you don’t pay on time}",
+        "\\text{You need the money in your account first}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unpaid credit card balances can attract high interest.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A buy now, pay later plan has 4 payments of $35 and a $10 late fee on one payment. What is the total paid?",
+      "latex": "\\text{A buy now, pay later plan has 4 payments}\\\\ \\text{of \\$35 and a \\$10 late fee on one payment.}\\\\ \\text{What is the total paid?}",
+      "options": [
+        "\\$145",
+        "\\$140",
+        "\\$150",
+        "\\$175"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × 35 = 140. 140 + 10 = 150.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $2000 loan has a $50 set-up fee. What percentage of the loan is the fee?",
+      "latex": "\\text{A \\$2000 loan has a \\$50 set-up fee.}\\\\ \\text{What percentage of the loan is the fee?}",
+      "options": [
+        "2.5\\%",
+        "25\\%",
+        "4\\%",
+        "0.25\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "50/2000 = 0.025 = 2.5%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$600 is borrowed at 4% simple interest for 3 years. Type the total interest. Type the amount in dollars.",
+      "latex": "\\text{\\$600 is borrowed at 4\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{Type the total interest.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.04 × 600 = 24 per year. 3 × 24 = 72.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lee pays a $2 fee on each of 15 card payments in a month. What are the fees for the month?",
+      "latex": "\\text{Lee pays a \\$2 fee on each of}\\\\ \\text{15 card payments in a month.}\\\\ \\text{What are the fees for the month?}",
+      "options": [
+        "\\$30",
+        "\\$15",
+        "\\$2",
+        "\\$17"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 × 2 = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A laptop costs $900 cash, or 12 monthly payments of $80. How much more does the payment plan cost?",
+      "latex": "\\text{A laptop costs \\$900 cash, or}\\\\ \\text{12 monthly payments of \\$80.}\\\\ \\text{How much more does the payment plan cost?}",
+      "options": [
+        "\\$80",
+        "\\$60",
+        "\\$960",
+        "\\$12"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 × 80 = 960. 960 − 900 = 60.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A TV costs $1200 cash, or 24 monthly payments of $55. Type how much more the payment plan costs. Type the amount in dollars.",
+      "latex": "\\text{A TV costs \\$1200 cash, or}\\\\ \\text{24 monthly payments of \\$55.}\\\\ \\text{Type how much more the payment plan costs.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "24 × 55 = 1320. 1320 − 1200 = 120.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An account pays 2% simple interest a year. How much interest does $1500 earn in 1 year?",
+      "latex": "\\text{An account pays 2\\% simple interest a year.}\\\\ \\text{How much interest does \\$1500 earn in 1 year?}",
+      "options": [
+        "\\$300",
+        "\\$30",
+        "\\$3",
+        "\\$15"
+      ],
+      "correctIndex": 1,
+      "explanation": "0.02 × 1500 = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ana is charged $6 interest on a $200 credit card balance for one month. What percentage is this?",
+      "latex": "\\text{Ana is charged \\$6 interest on a \\$200}\\\\ \\text{credit card balance for one month.}\\\\ \\text{What percentage is this?}",
+      "options": [
+        "0.3\\%",
+        "6\\%",
+        "30\\%",
+        "3\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "6/200 = 0.03 = 3%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $40 fee is charged on a $800 purchase. Type the fee as a percentage of the price. Type the percentage.",
+      "latex": "\\text{A \\$40 fee is charged on a}\\\\ \\text{\\$800 purchase.}\\\\ \\text{Type the fee as a percentage of the price.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "40/800 = 0.05 = 5%.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop gives 5% off for cash. A $120 bike is paid in cash. What is paid?",
+      "latex": "\\text{A shop gives 5\\% off for cash.}\\\\ \\text{A \\$120 bike is paid in cash. What is paid?}",
+      "options": [
+        "\\$126",
+        "\\$115",
+        "\\$6",
+        "\\$114"
+      ],
+      "correctIndex": 3,
+      "explanation": "5% of 120 = 6. 120 − 6 = 114.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why might a shop add a surcharge for card payments?",
+      "latex": "\\text{Why might a shop add a surcharge for}\\\\ \\text{card payments?}",
+      "options": [
+        "\\text{Cash costs the shop more}",
+        "\\text{The bank charges the shop a fee}",
+        "\\text{Cards are illegal}",
+        "\\text{To pay interest to the buyer}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Banks charge shops a fee for card payments, and some shops pass it on.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Kim invests $2000 at 5% simple interest for 2 years. Type the total value at the end. Type the amount in dollars.",
+      "latex": "\\text{Kim invests \\$2000 at 5\\%}\\\\ \\text{simple interest for 2 years.}\\\\ \\text{Type the total value at the end.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "2200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Interest = 0.05 × 2000 × 2 = 200. 2000 + 200 = 2200.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "pay8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ben buys a $450 bike. Card adds a 2% surcharge. Cash gets $10 off. How much does he save by paying cash?",
+      "latex": "\\text{Ben buys a \\$450 bike.}\\\\ \\text{Card adds a 2\\% surcharge. Cash gets \\$10 off.}\\\\ \\text{How much does he save by paying cash?}",
+      "options": [
+        "\\$9",
+        "\\$19",
+        "\\$20",
+        "\\$10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Card: 450 + 9 = 459. Cash: 450 − 10 = 440. Saving = 459 − 440 = 19.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $3000 car loan has 8% simple interest a year for 2 years and a $100 fee. Type the interest plus the fee. Type the amount in dollars.",
+      "latex": "\\text{A \\$3000 car loan has 8\\% simple interest}\\\\ \\text{a year for 2 years and a \\$100 fee.}\\\\ \\text{Type the interest plus the fee.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "580"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Interest = 0.08 × 3000 × 2 = 480. 480 + 100 = 580.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Zoe has $500 on her credit card and pays only $200 by the due date. She is charged 2% interest on the rest. What is the interest?",
+      "latex": "\\text{Zoe has \\$500 on her credit card}\\\\ \\text{and pays only \\$200 by the due date.}\\\\ \\text{She is charged 2\\% interest on the rest.}\\\\ \\text{What is the interest?}",
+      "options": [
+        "\\$6",
+        "\\$14",
+        "\\$4",
+        "\\$10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unpaid = 300. 2% of 300 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sofa costs $1500. Plan A: pay cash. Plan B: $150 deposit and 12 payments of $125. How much more does Plan B cost?",
+      "latex": "\\text{A sofa costs \\$1500. Plan A: pay cash.}\\\\ \\text{Plan B: \\$150 deposit and 12 payments of \\$125.}\\\\ \\text{How much more does Plan B cost?}",
+      "options": [
+        "\\$125",
+        "\\$150",
+        "\\$1650",
+        "\\$0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plan B: 150 + 12 × 125 = 150 + 1500 = 1650. 1650 − 1500 = 150.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which loan charges less interest? Loan A: $1000 at 6% for 2 years. Loan B: $1000 at 4% for 3 years.",
+      "latex": "\\text{Which loan charges less interest?}\\\\ \\text{Loan A: \\$1000 at 6\\% for 2 years.}\\\\ \\text{Loan B: \\$1000 at 4\\% for 3 years.}",
+      "options": [
+        "\\text{You can’t tell}",
+        "\\text{Loan A}",
+        "\\text{Loan B}",
+        "\\text{They are the same}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 0.06 × 1000 × 2 = 120. B: 0.04 × 1000 × 3 = 120. They are the same.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A buy now, pay later plan charges a $8 late fee on each late payment. Max makes 6 payments of $25 and is late 2 times. Type his total paid. Type the amount in dollars.",
+      "latex": "\\text{A buy now, pay later plan charges a}\\\\ \\text{\\$8 late fee on each late payment.}\\\\ \\text{Max makes 6 payments of \\$25 and is late 2 times.}\\\\ \\text{Type his total paid. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "166"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 25 = 150. 2 × 8 = 16. 150 + 16 = 166.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $20 fee is charged to send $400 overseas. What percentage of the money is lost to the fee?",
+      "latex": "\\text{A \\$20 fee is charged to send \\$400 overseas.}\\\\ \\text{What percentage of the money is lost to the fee?}",
+      "options": [
+        "20\\%",
+        "2\\%",
+        "5\\%",
+        "0.5\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "20/400 = 0.05 = 5%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Raj borrows $2400 at 5% simple interest a year. How much interest does he pay in 6 months?",
+      "latex": "\\text{Raj borrows \\$2400 at 5\\% simple interest a year.}\\\\ \\text{How much interest does he pay in 6 months?}",
+      "options": [
+        "\\$60",
+        "\\$120",
+        "\\$10",
+        "\\$720"
+      ],
+      "correctIndex": 0,
+      "explanation": "One year: 0.05 × 2400 = 120. Half a year: 60.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$5000 is invested at 3% simple interest. Type the interest earned in 5 years. Type the amount in dollars.",
+      "latex": "\\text{\\$5000 is invested at 3\\% simple interest.}\\\\ \\text{Type the interest earned in 5 years.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "750"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.03 × 5000 = 150 per year. 5 × 150 = 750.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $90 dinner bill has a 1.5% card surcharge. What is the total, to the nearest cent?",
+      "latex": "\\text{A \\$90 dinner bill has a 1.5\\% card surcharge.}\\\\ \\text{What is the total, to the nearest cent?}",
+      "options": [
+        "\\$90.15",
+        "\\$91.50",
+        "\\$91.35",
+        "\\$103.50"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.015 × 90 = 1.35. 90 + 1.35 = 91.35.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which choice costs Tia the least for a $600 phone?",
+      "latex": "\\text{Which choice costs Tia the least for}\\\\ \\text{a \\$600 phone?}",
+      "options": [
+        "6\\text{ payments of }\\$105",
+        "\\text{Credit card with a 1\\% surcharge}",
+        "\\text{Lay-by with a }\\$15\\text{ fee}",
+        "\\text{Debit card with no surcharge}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Debit: 600. Credit: 606. Plan: 630. Lay-by: 615.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Interest of $45 is charged on $900 for 1 year. Type the simple interest rate as a percentage. Type the percentage.",
+      "latex": "\\text{Interest of \\$45 is charged on \\$900 for 1 year.}\\\\ \\text{Type the simple interest rate as a percentage.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45/900 = 0.05 = 5%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A credit card has a $60 yearly fee and Joel earns rewards worth 1% of what he spends. How much must he spend in a year for the rewards to cover the fee?",
+      "latex": "\\text{A credit card has a \\$60 yearly fee and Joel}\\\\ \\text{earns rewards worth 1\\% of what he spends.}\\\\ \\text{How much must he spend in a year for the rewards}\\\\ \\text{to cover the fee?}",
+      "options": [
+        "\\$600",
+        "\\$6000",
+        "\\$60",
+        "\\$1600"
+      ],
+      "correctIndex": 1,
+      "explanation": "1% of the spend = 60, so the spend = 6000.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop offers 3 equal payments with no fee, or 5% off for paying the $240 now. What is each of the 3 payments?",
+      "latex": "\\text{A shop offers 3 equal payments with no}\\\\ \\text{fee, or 5\\% off for paying the \\$240 now.}\\\\ \\text{What is each of the 3 payments?}",
+      "options": [
+        "\\$76",
+        "\\$228",
+        "\\$80",
+        "\\$72"
+      ],
+      "correctIndex": 2,
+      "explanation": "240/3 = 80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A shop offers 5% off for paying $240 now. Type the price if you pay now. Type the amount in dollars.",
+      "latex": "\\text{A shop offers 5\\% off for paying \\$240 now.}\\\\ \\text{Type the price if you pay now.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "228"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5% of 240 = 12. 240 − 12 = 228.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$1200 grows to $1380 with simple interest over 3 years. What is the yearly interest?",
+      "latex": "\\text{\\$1200 grows to \\$1380 with}\\\\ \\text{simple interest over 3 years.}\\\\ \\text{What is the yearly interest?}",
+      "options": [
+        "\\$60",
+        "\\$45",
+        "\\$90",
+        "\\$180"
+      ],
+      "correctIndex": 0,
+      "explanation": "Interest = 1380 − 1200 = 180. 180/3 = 60 a year.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A gym costs $15 a week by direct debit or $700 a year up front. Which is cheaper for a year?",
+      "latex": "\\text{A gym costs \\$15 a week by direct}\\\\ \\text{debit or \\$700 a year up front.}\\\\ \\text{Which is cheaper for a year?}",
+      "options": [
+        "\\$15\\text{ a week}",
+        "\\text{They cost the same}",
+        "\\text{You can’t tell}",
+        "\\$700\\text{ up front}"
+      ],
+      "correctIndex": 3,
+      "explanation": "52 × 15 = 780, so ¤700 up front is cheaper.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A gym costs $15 a week by direct debit or $700 a year up front. Type how much is saved in a year by paying up front. Type the amount in dollars.",
+      "latex": "\\text{A gym costs \\$15 a week by direct}\\\\ \\text{debit or \\$700 a year up front.}\\\\ \\text{Type how much is saved in}\\\\ \\text{a year by paying up front.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "52 × 15 = 780. 780 − 700 = 80.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$750 is borrowed at 8% simple interest for 3 years. What is the interest?",
+      "latex": "\\text{\\$750 is borrowed at 8\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{What is the interest?}",
+      "options": [
+        "\\$18",
+        "\\$60",
+        "\\$180",
+        "\\$240"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.08 × 750 × 3 = 180.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$2500 is invested at 3.5% simple interest for 2 years. Type the interest. Type the amount in dollars.",
+      "latex": "\\text{\\$2500 is invested at 3.5\\%}\\\\ \\text{simple interest for 2 years.}\\\\ \\text{Type the interest. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "175"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.035 × 2500 × 2 = 175.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $64 meal has a 1.2% card surcharge. What is the surcharge, to the nearest cent?",
+      "latex": "\\text{A \\$64 meal has a 1.2\\% card surcharge.}\\\\ \\text{What is the surcharge, to the nearest cent?}",
+      "options": [
+        "\\$1.20",
+        "\\$0.64",
+        "\\$0.77",
+        "\\$7.68"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.012 × 64 = 0.768 ≈ 0.77.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about buy now, pay later is true?",
+      "latex": "\\text{Which statement about buy now, pay later is true?}",
+      "options": [
+        "\\text{It never has fees}",
+        "\\text{It is the same as lay-by}",
+        "\\text{You must pay before taking the item}",
+        "\\text{Missing a payment can cost a late fee}"
+      ],
+      "correctIndex": 3,
+      "explanation": "You take the item now, and missed payments can attract late fees.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $1800 loan is paid back as $1980 after 1 year. Type the simple interest rate as a percentage. Type the percentage.",
+      "latex": "\\text{A \\$1800 loan is paid back as \\$1980 after 1 year.}\\\\ \\text{Type the simple interest rate as a percentage.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Interest = 180. 180/1800 = 0.1 = 10%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simple interest on $4000 for 2 years is $320. What is the yearly rate?",
+      "latex": "\\text{Simple interest on \\$4000 for 2 years is \\$320.}\\\\ \\text{What is the yearly rate?}",
+      "options": [
+        "2\\%",
+        "4\\%",
+        "16\\%",
+        "8\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "320/2 = 160 a year. 160/4000 = 0.04 = 4%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $150 fee is charged on a $6000 loan. What percentage is the fee?",
+      "latex": "\\text{A \\$150 fee is charged on a \\$6000 loan.}\\\\ \\text{What percentage is the fee?}",
+      "options": [
+        "2.5\\%",
+        "4\\%",
+        "0.25\\%",
+        "25\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "150/6000 = 0.025 = 2.5%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A shop adds 2.5% to card payments. Type the total for a $360 card payment. Type the amount in dollars.",
+      "latex": "\\text{A shop adds 2.5\\% to card payments.}\\\\ \\text{Type the total for a \\$360 card payment.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "369"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.025 × 360 = 9. 360 + 9 = 369.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best reason to pay a credit card in full each month?",
+      "latex": "\\text{Which is the best reason to pay a credit card in}\\\\ \\text{full each month?}",
+      "options": [
+        "\\text{To earn a surcharge}",
+        "\\text{To get a lay-by}",
+        "\\text{To make the card limit lower}",
+        "\\text{To avoid paying interest}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paying in full by the due date avoids interest.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$3000 earns $90 simple interest in 1 year. How much would it earn in 4 years?",
+      "latex": "\\text{\\$3000 earns \\$90 simple interest in 1 year.}\\\\ \\text{How much would it earn in 4 years?}",
+      "options": [
+        "\\$3360",
+        "\\$90",
+        "\\$360",
+        "\\$270"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × 90 = 360.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$3000 earns $90 simple interest in 1 year. Type the yearly interest rate as a percentage. Type the percentage.",
+      "latex": "\\text{\\$3000 earns \\$90 simple interest in 1 year.}\\\\ \\text{Type the yearly interest rate as a percentage.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "90/3000 = 0.03 = 3%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $280 bill is paid by card with a surcharge of $4.20. What is the surcharge rate?",
+      "latex": "\\text{A \\$280 bill is paid by card}\\\\ \\text{with a surcharge of \\$4.20.}\\\\ \\text{What is the surcharge rate?}",
+      "options": [
+        "1.5\\%",
+        "0.15\\%",
+        "4.2\\%",
+        "15\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "4.20/280 = 0.015 = 1.5%.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which costs more? A: $500 at 6% simple interest for 2 years. B: $600 at 5% simple interest for 3 years.",
+      "latex": "\\text{Which costs more?}\\\\ \\text{A: \\$500 at 6\\% simple interest for 2 years.}\\\\ \\text{B: \\$600 at 5\\% simple interest for 3 years.}",
+      "options": [
+        "\\text{You can’t tell}",
+        "\\text{B}",
+        "\\text{They are the same}",
+        "\\text{A}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A: 0.06 × 500 × 2 = 60. B: 0.05 × 600 × 3 = 90. B costs more.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A buy now, pay later plan splits $360 into 4 payments. One payment is late and costs a $10 fee. Type the total paid. Type the amount in dollars.",
+      "latex": "\\text{A buy now, pay later plan}\\\\ \\text{splits \\$360 into 4 payments.}\\\\ \\text{One payment is late and costs a \\$10 fee.}\\\\ \\text{Type the total paid. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "370"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 + 10 = 370.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$1200 is borrowed at 7% simple interest a year for 18 months. What is the interest?",
+      "latex": "\\text{\\$1200 is borrowed at 7\\% simple}\\\\ \\text{interest a year for 18 months.}\\\\ \\text{What is the interest?}",
+      "options": [
+        "\\$252",
+        "\\$126",
+        "\\$84",
+        "\\$1512"
+      ],
+      "correctIndex": 1,
+      "explanation": "One year: 84. 1.5 years: 1.5 × 84 = 126.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An overseas card payment has a 3% fee. Lily pays $250. What is the fee?",
+      "latex": "\\text{An overseas card payment has a 3\\% fee.}\\\\ \\text{Lily pays \\$250. What is the fee?}",
+      "options": [
+        "\\$7.50",
+        "\\$0.75",
+        "\\$3",
+        "\\$75"
+      ],
+      "correctIndex": 0,
+      "explanation": "0.03 × 250 = 7.50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Simple interest on $800 at 5% a year is $160. Type the number of years.",
+      "latex": "\\text{Simple interest on \\$800 at 5\\% a year is \\$160.}\\\\ \\text{Type the number of years.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.05 × 800 = 40 a year. 160/40 = 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which method lets you take an item home today but pay in parts later?",
+      "latex": "\\text{Which method lets you take an item home today but}\\\\ \\text{pay in parts later?}",
+      "options": [
+        "\\text{Debit card}",
+        "\\text{Cash}",
+        "\\text{Lay-by}",
+        "\\text{Buy now, pay later}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Buy now, pay later gives you the item now and splits the cost.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "pay8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$2000 is borrowed at 6% simple interest for 3 years and paid back in 36 equal monthly payments. What is each payment?",
+      "latex": "\\text{\\$2000 is borrowed at 6\\% simple interest for 3}\\\\ \\text{years and paid back in 36 equal monthly payments.}\\\\ \\text{What is each payment?}",
+      "options": [
+        "\\$60",
+        "\\$55.56",
+        "\\$72",
+        "\\$65.56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total = 2000 + 0.06 × 2000 × 3 = 2360. 2360/36 ≈ 65.56.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$2000 is borrowed at 6% simple interest for 3 years. Type the total amount paid back. Type the amount in dollars.",
+      "latex": "\\text{\\$2000 is borrowed at 6\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{Type the total amount paid back.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "2360"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Interest = 0.06 × 2000 × 3 = 360. 2000 + 360 = 2360.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A card fee is 1.8%. For what bill is the fee $9?",
+      "latex": "\\text{A card fee is 1.8\\%. For what bill is the fee \\$9?}",
+      "options": [
+        "\\$162",
+        "\\$50",
+        "\\$500",
+        "\\$900"
+      ],
+      "correctIndex": 2,
+      "explanation": "9/0.018 = 500.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ivy has a $1200 credit card balance and pays $400. Interest of 1.5% is charged on the rest. What does she owe next month?",
+      "latex": "\\text{Ivy has a \\$1200 credit}\\\\ \\text{card balance and pays \\$400.}\\\\ \\text{Interest of 1.5\\% is charged on the rest.}\\\\ \\text{What does she owe next month?}",
+      "options": [
+        "\\$1218",
+        "\\$800",
+        "\\$812",
+        "\\$806"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rest = 800. 1.5% of 800 = 12. 800 + 12 = 812.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ivy has a $1200 credit card balance and pays $400. Interest of 1.5% is charged on the rest. Type the interest. Type the amount in dollars.",
+      "latex": "\\text{Ivy has a \\$1200 credit}\\\\ \\text{card balance and pays \\$400.}\\\\ \\text{Interest of 1.5\\% is charged on the rest.}\\\\ \\text{Type the interest. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1200 − 400 = 800. 0.015 × 800 = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Loan A: $5000 at 7% simple interest for 2 years, no fee. Loan B: $5000 at 6% for 2 years plus a $150 fee. Which is cheaper?",
+      "latex": "\\text{Loan A: \\$5000 at 7\\% simple}\\\\ \\text{interest for 2 years, no fee.}\\\\ \\text{Loan B: \\$5000 at 6\\% for}\\\\ \\text{2 years plus a \\$150 fee.}\\\\ \\text{Which is cheaper?}",
+      "options": [
+        "\\text{Loan B, by }\\$50",
+        "\\text{Loan A, by }\\$50",
+        "\\text{They cost the same}",
+        "\\text{Loan A, by }\\$150"
+      ],
+      "correctIndex": 1,
+      "explanation": "A: 0.07 × 5000 × 2 = 700. B: 0.06 × 5000 × 2 + 150 = 750. A is cheaper by 50.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $40 delivery fee is 5% of the value of the order. What is the value of the order?",
+      "latex": "\\text{A \\$40 delivery fee is 5\\%}\\\\ \\text{of the value of the order.}\\\\ \\text{What is the value of the order?}",
+      "options": [
+        "\\$800",
+        "\\$200",
+        "\\$42",
+        "\\$840"
+      ],
+      "correctIndex": 0,
+      "explanation": "40/0.05 = 800.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$4500 is invested at 4% simple interest. Type how many years it takes to earn $900.",
+      "latex": "\\text{\\$4500 is invested at 4\\% simple interest.}\\\\ \\text{Type how many years it takes to earn \\$900.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.04 × 4500 = 180 a year. 900/180 = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop adds 2% for card payments. The total paid by card is $204. What was the price before the surcharge?",
+      "latex": "\\text{A shop adds 2\\% for card payments.}\\\\ \\text{The total paid by card is \\$204.}\\\\ \\text{What was the price before the surcharge?}",
+      "options": [
+        "\\$199.92",
+        "\\$202",
+        "\\$208.08",
+        "\\$200"
+      ],
+      "correctIndex": 3,
+      "explanation": "204/1.02 = 200.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which saves the most on a $900 TV? A: 4% cash discount. B: $30 off with any payment. C: free delivery worth $35.",
+      "latex": "\\text{Which saves the most on a \\$900 TV?}\\\\ \\text{A: 4\\% cash discount.}\\\\ \\text{B: \\$30 off with any payment.}\\\\ \\text{C: free delivery worth \\$35.}",
+      "options": [
+        "\\text{They all save the same}",
+        "\\text{A}",
+        "\\text{B}",
+        "\\text{C}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A: 0.04 × 900 = 36. B: 30. C: 35. A saves the most.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $900 TV has a 4% discount for cash. Type the cash price. Type the amount in dollars.",
+      "latex": "\\text{A \\$900 TV has a 4\\% discount for cash.}\\\\ \\text{Type the cash price. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "864"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.04 × 900 = 36. 900 − 36 = 864.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Amir borrows $600 and pays back $690 after 2 years. What is the simple interest rate per year?",
+      "latex": "\\text{Amir borrows \\$600 and pays}\\\\ \\text{back \\$690 after 2 years.}\\\\ \\text{What is the simple interest rate per year?}",
+      "options": [
+        "7.5\\%",
+        "15\\%",
+        "3.75\\%",
+        "9\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Interest = 90. 90/2 = 45 a year. 45/600 = 0.075 = 7.5%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An ATM charges $2.50 per withdrawal. Withdrawing $50 at a time, what percentage of each withdrawal is the fee?",
+      "latex": "\\text{An ATM charges \\$2.50 per withdrawal.}\\\\ \\text{Withdrawing \\$50 at a time, what percentage of}\\\\ \\text{each withdrawal is the fee?}",
+      "options": [
+        "2.5\\%",
+        "50\\%",
+        "20\\%",
+        "5\\%"
+      ],
+      "correctIndex": 3,
+      "explanation": "2.50/50 = 0.05 = 5%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An ATM charges $2.50 per withdrawal. Type the fee as a percentage of a $200 withdrawal. Type the percentage.",
+      "latex": "\\text{An ATM charges \\$2.50 per withdrawal.}\\\\ \\text{Type the fee as a percentage}\\\\ \\text{of a \\$200 withdrawal.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "1.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2.50/200 = 0.0125 = 1.25%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $1000 laptop on a plan is 10 payments of $110. What percentage more than the cash price is paid?",
+      "latex": "\\text{A \\$1000 laptop on a plan is 10 payments of \\$110.}\\\\ \\text{What percentage more than the cash price is paid?}",
+      "options": [
+        "100\\%",
+        "10\\%",
+        "11\\%",
+        "1.1\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "10 × 110 = 1100. 100/1000 = 10%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is true of lay-by?",
+      "latex": "\\text{Which is true of lay-by?}",
+      "options": [
+        "\\text{You collect the item after paying in full}",
+        "\\text{You take the item home first}",
+        "\\text{It is a type of credit card}",
+        "\\text{You pay interest every month}"
+      ],
+      "correctIndex": 0,
+      "explanation": "With lay-by, the shop keeps the item until it is paid off.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A loan of $3600 costs $108 simple interest each year. Type the yearly rate as a percentage. Type the percentage.",
+      "latex": "\\text{A loan of \\$3600 costs \\$108}\\\\ \\text{simple interest each year.}\\\\ \\text{Type the yearly rate as a percentage.}\\\\ \\text{Type the percentage.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "108/3600 = 0.03 = 3%.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Interest on a credit card is 1.5% a month on the unpaid balance. Tom leaves $400 unpaid for 1 month. What is the interest?",
+      "latex": "\\text{Interest on a credit card is 1.5\\%}\\\\ \\text{a month on the unpaid balance.}\\\\ \\text{Tom leaves \\$400 unpaid for 1 month.}\\\\ \\text{What is the interest?}",
+      "options": [
+        "\\$4",
+        "\\$1.50",
+        "\\$6",
+        "\\$60"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.015 × 400 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "pay8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kai can pay $1200 now, or $100 deposit and 12 payments of $98. What percentage more does the plan cost, to 1 decimal place?",
+      "latex": "\\text{Kai can pay \\$1200 now, or \\$100}\\\\ \\text{deposit and 12 payments of \\$98.}\\\\ \\text{What percentage more does the plan cost, to 1}\\\\ \\text{decimal place?}",
+      "options": [
+        "5.9\\%",
+        "8.2\\%",
+        "6.3\\%",
+        "76\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plan = 100 + 1176 = 1276. Extra = 76. 76/1200 ≈ 6.3%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Kai can pay $1200 now, or $100 deposit and 12 payments of $98. Type how much more the plan costs. Type the amount in dollars.",
+      "latex": "\\text{Kai can pay \\$1200 now, or \\$100}\\\\ \\text{deposit and 12 payments of \\$98.}\\\\ \\text{Type how much more the plan costs.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "76"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "100 + 12 × 98 = 1276. 1276 − 1200 = 76.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$5000 is invested. Bank A pays 4% simple interest for 3 years. Bank B pays 5% simple interest for 2 years plus a $100 bonus. Which earns more?",
+      "latex": "\\text{\\$5000 is invested.}\\\\ \\text{Bank A pays 4\\% simple interest for 3 years.}\\\\ \\text{Bank B pays 5\\% simple interest}\\\\ \\text{for 2 years plus a \\$100 bonus.}\\\\ \\text{Which earns more?}",
+      "options": [
+        "\\text{Bank B}",
+        "\\text{Bank A}",
+        "\\text{They earn the same}",
+        "\\text{Bank B, by }\\$100"
+      ],
+      "correctIndex": 2,
+      "explanation": "A: 0.04 × 5000 × 3 = 600. B: 500 + 100 = 600. They earn the same.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A $2400 loan at 9% simple interest for 2 years is paid in 24 equal payments. What is each payment?",
+      "latex": "\\text{A \\$2400 loan at 9\\% simple interest for}\\\\ \\text{2 years is paid in 24 equal payments.}\\\\ \\text{What is each payment?}",
+      "options": [
+        "\\$127",
+        "\\$109",
+        "\\$100",
+        "\\$118"
+      ],
+      "correctIndex": 3,
+      "explanation": "Interest = 0.09 × 2400 × 2 = 432. Total = 2832. 2832/24 = 118.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $2400 loan at 9% simple interest for 2 years is paid in 24 equal payments. Type each payment. Type the amount in dollars.",
+      "latex": "\\text{A \\$2400 loan at 9\\% simple interest for}\\\\ \\text{2 years is paid in 24 equal payments.}\\\\ \\text{Type each payment. Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "118"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total = 2400 + 432 = 2832. 2832/24 = 118.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shop charges a 1.5% card surcharge. The card total is $507.50. What was the price?",
+      "latex": "\\text{A shop charges a 1.5\\% card surcharge.}\\\\ \\text{The card total is \\$507.50. What was the price?}",
+      "options": [
+        "\\$507.50",
+        "\\$515.11",
+        "\\$499.89",
+        "\\$500"
+      ],
+      "correctIndex": 3,
+      "explanation": "507.50/1.015 = 500.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What simple interest rate makes $800 grow to $1000 in 5 years?",
+      "latex": "\\text{What simple interest rate makes \\$800 grow to}\\\\ \\text{\\$1000 in 5 years?}",
+      "options": [
+        "20\\%",
+        "5\\%",
+        "25\\%",
+        "4\\%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interest = 200. 200/5 = 40 a year. 40/800 = 0.05 = 5%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "$1500 is invested at 6% simple interest. Type how many years it takes to reach $1950.",
+      "latex": "\\text{\\$1500 is invested at 6\\% simple interest.}\\\\ \\text{Type how many years it takes to reach \\$1950.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Interest needed = 450. 0.06 × 1500 = 90 a year. 450/90 = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ruby sends $1000 overseas. Service A: $15 fee. Service B: 1.2% fee. Which is cheaper, and by how much?",
+      "latex": "\\text{Ruby sends \\$1000 overseas.}\\\\ \\text{Service A: \\$15 fee. Service B: 1.2\\% fee.}\\\\ \\text{Which is cheaper, and by how much?}",
+      "options": [
+        "\\text{B, by }\\$3",
+        "\\text{B, by }\\$12",
+        "\\text{A, by }\\$3",
+        "\\text{A, by }\\$15"
+      ],
+      "correctIndex": 0,
+      "explanation": "B: 0.012 × 1000 = 12. A: 15. B is cheaper by 3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A credit card charges 20% interest a year on unpaid balances. About how much interest is charged on $600 left unpaid for 3 months?",
+      "latex": "\\text{A credit card charges 20\\%}\\\\ \\text{interest a year on unpaid balances.}\\\\ \\text{About how much interest is charged on \\$600 left}\\\\ \\text{unpaid for 3 months?}",
+      "options": [
+        "\\$10",
+        "\\$30",
+        "\\$360",
+        "\\$120"
+      ],
+      "correctIndex": 1,
+      "explanation": "One year: 0.2 × 600 = 120. 3 months is a quarter: 30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A credit card charges 18% interest a year. Type the interest on $800 left unpaid for 6 months. Type the amount in dollars.",
+      "latex": "\\text{A credit card charges 18\\% interest a year.}\\\\ \\text{Type the interest on \\$800}\\\\ \\text{left unpaid for 6 months.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One year: 0.18 × 800 = 144. Half a year: 72.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fridge costs $1500. Which way to pay is cheapest? A: 2% card surcharge. B: 10 payments of $155. C: $20 lay-by fee.",
+      "latex": "\\text{A fridge costs \\$1500.}\\\\ \\text{Which way to pay is cheapest?}\\\\ \\text{A: 2\\% card surcharge. B: 10 payments of \\$155.}\\\\ \\text{C: \\$20 lay-by fee.}",
+      "options": [
+        "\\text{A}",
+        "\\text{They cost the same}",
+        "\\text{B}",
+        "\\text{C}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 1500 + 30 = 1530. B: 10 × 155 = 1550. C: 1500 + 20 = 1520. C is cheapest.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "$3000 at 5% simple interest earns the same in 4 years as $4000 at what rate for 3 years?",
+      "latex": "\\text{\\$3000 at 5\\% simple interest earns the same in 4}\\\\ \\text{years as \\$4000 at what rate for 3 years?}",
+      "options": [
+        "5\\%",
+        "6\\%",
+        "3.75\\%",
+        "4\\%"
+      ],
+      "correctIndex": 0,
+      "explanation": "3000 × 0.05 × 4 = 600. 4000 × r × 3 = 600, so r = 0.05 = 5%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A $60 yearly card fee is 0.5% of what Lou spends in a year. Type how much Lou spends. Type the amount in dollars.",
+      "latex": "\\text{A \\$60 yearly card fee is 0.5\\%}\\\\ \\text{of what Lou spends in a year.}\\\\ \\text{Type how much Lou spends.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "12000"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "60/0.005 = 12000.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A buy now, pay later plan charges no interest but a $10 late fee. Lena pays 4 instalments of $45, two of them late. What percentage of the price did the fees add?",
+      "latex": "\\text{A buy now, pay later plan charges}\\\\ \\text{no interest but a \\$10 late fee.}\\\\ \\text{Lena pays 4 instalments of \\$45, two of them late.}\\\\ \\text{What percentage of the price did the fees add?}",
+      "options": [
+        "20\\%",
+        "10\\%",
+        "11.1\\%",
+        "5.6\\%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Price = 180. Fees = 20. 20/180 ≈ 11.1%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A car costs $12 000. Option A: pay cash. Option B: $2000 deposit and the rest at 6% simple interest for 2 years. How much more is B?",
+      "latex": "\\text{A car costs \\$12 000. Option A: pay cash.}\\\\ \\text{Option B: \\$2000 deposit and the rest}\\\\ \\text{at 6\\% simple interest for 2 years.}\\\\ \\text{How much more is B?}",
+      "options": [
+        "\\$1440",
+        "\\$1200",
+        "\\$2000",
+        "\\$720"
+      ],
+      "correctIndex": 1,
+      "explanation": "Borrowed = 10 000. Interest = 0.06 × 10 000 × 2 = 1200.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A car costs $12 000. Option B: $2000 deposit and the rest at 6% simple interest for 2 years. Type the total cost of option B. Type the amount in dollars.",
+      "latex": "\\text{A car costs \\$12 000.}\\\\ \\text{Option B: \\$2000 deposit and the rest}\\\\ \\text{at 6\\% simple interest for 2 years.}\\\\ \\text{Type the total cost of option B.}\\\\ \\text{Type the amount in dollars.}",
+      "acceptedAnswers": [
+        "13200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Borrowed 10 000. Interest 1200. 12 000 + 1200 = 13 200.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "pay8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is NOT a fee that can come with a credit card?",
+      "latex": "\\text{Which is NOT a fee that can come with}\\\\ \\text{a credit card?}",
+      "options": [
+        "\\text{Interest earned on savings}",
+        "\\text{A late payment fee}",
+        "\\text{A yearly card fee}",
+        "\\text{Interest on unpaid balances}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Interest earned on savings is money you receive, not a fee.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

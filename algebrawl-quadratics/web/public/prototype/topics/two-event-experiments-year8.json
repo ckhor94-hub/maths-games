@@ -1,0 +1,1910 @@
+{
+  "slug": "two-event-experiments-year8",
+  "title": "Two-Event Experiments",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Statistics and Probability",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "tex8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins were tossed together 40 times. Table: Outcome: HH, HT, TH, TT. Frequency: 10, 11, 13, 6. What is the relative frequency of HH?",
+      "latex": "\\text{Two coins were tossed together 40 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{HH} & \\text{HT} & \\text{TH} & \\text{TT}\\\\ \\hline \\text{Frequency} & 10 & 11 & 13 & 6 \\end{array}\\\\ \\text{What is the relative frequency of HH?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{10}{11}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 out of 40 = 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins were tossed together 40 times. Table: Outcome: HH, HT, TH, TT. Frequency: 10, 11, 13, 6. Type the relative frequency of TT. Type a fraction in simplest form.",
+      "latex": "\\text{Two coins were tossed together 40 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{HH} & \\text{HT} & \\text{TH} & \\text{TT}\\\\ \\hline \\text{Frequency} & 10 & 11 & 13 & 6 \\end{array}\\\\ \\text{Type the relative frequency of TT.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/20",
+        "0.15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 out of 40 = 3/20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins were tossed together 40 times. Table: Outcome: HH, HT, TH, TT. Frequency: 10, 11, 13, 6. What is the relative frequency of one head and one tail?",
+      "latex": "\\text{Two coins were tossed together 40 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{HH} & \\text{HT} & \\text{TH} & \\text{TT}\\\\ \\hline \\text{Frequency} & 10 & 11 & 13 & 6 \\end{array}\\\\ \\text{What is the relative frequency of one}\\\\ \\text{head and one tail?}",
+      "options": [
+        "\\dfrac{13}{40}",
+        "\\dfrac{11}{40}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "HT + TH = 11 + 13 = 24. 24 out of 40 = 3/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two fair coins are tossed. What is the theoretical probability of HH?",
+      "latex": "\\text{Two fair coins are tossed.}\\\\ \\text{What is the theoretical probability of HH?}",
+      "options": [
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "HH is 1 of 4 equally likely outcomes.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two fair coins are tossed 40 times. How many times would you expect HH?",
+      "latex": "\\text{Two fair coins are tossed 40 times.}\\\\ \\text{How many times would you expect HH?}",
+      "options": [
+        "40",
+        "20",
+        "10",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "40 × 1/4 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins were tossed together 40 times. Table: Outcome: HH, HT, TH, TT. Frequency: 10, 11, 13, 6. Type how many times TT was expected in the 40 tosses.",
+      "latex": "\\text{Two coins were tossed together 40 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{HH} & \\text{HT} & \\text{TH} & \\text{TT}\\\\ \\hline \\text{Frequency} & 10 & 11 & 13 & 6 \\end{array}\\\\ \\text{Type how many times TT was expected in}\\\\ \\text{the 40 tosses.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(TT) = 1/4, and 40 × 1/4 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins were tossed together 40 times. Table: Outcome: HH, HT, TH, TT. Frequency: 10, 11, 13, 6. Each outcome was expected 10 times. Which outcome was furthest from 10?",
+      "latex": "\\text{Two coins were tossed together 40 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{HH} & \\text{HT} & \\text{TH} & \\text{TT}\\\\ \\hline \\text{Frequency} & 10 & 11 & 13 & 6 \\end{array}\\\\ \\text{Each outcome was expected 10 times.}\\\\ \\text{Which outcome was furthest from 10?}",
+      "options": [
+        "\\text{HH}",
+        "\\text{TT}",
+        "\\text{HT}",
+        "\\text{TH}"
+      ],
+      "correctIndex": 1,
+      "explanation": "TT was 6, which is 4 away from 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why can experimental results differ from the theoretical probability?",
+      "latex": "\\text{Why can experimental results differ from the}\\\\ \\text{theoretical probability?}",
+      "options": [
+        "\\text{Results vary by chance}",
+        "\\text{The coins are always unfair}",
+        "\\text{The theory is wrong}",
+        "\\text{Coins remember past tosses}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each trial is random, so results vary by chance.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How is relative frequency calculated?",
+      "latex": "\\text{How is relative frequency calculated?}",
+      "options": [
+        "\\dfrac{\\text{times it happened}}{\\text{number of trials}}",
+        "\\text{times it happened × trials}",
+        "\\text{trials − times it happened}",
+        "\\dfrac{\\text{number of trials}}{\\text{times it happened}}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relative frequency is the number of times the event happened out of the number of trials.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die was rolled twice, and this pair of rolls was done 60 times. A double came up 12 times. Type the relative frequency of a double. Type a fraction in simplest form.",
+      "latex": "\\text{A die was rolled twice, and this}\\\\ \\text{pair of rolls was done 60 times.}\\\\ \\text{A double came up 12 times.}\\\\ \\text{Type the relative frequency of a double.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/5",
+        "0.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 out of 60 = 1/5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two fair dice are rolled. What is the theoretical probability of a double?",
+      "latex": "\\text{Two fair dice are rolled.}\\\\ \\text{What is the theoretical probability of a double?}",
+      "options": [
+        "\\dfrac{1}{12}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{36}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 doubles out of 36 outcomes = 1/6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two fair dice are rolled 60 times. How many doubles would you expect?",
+      "latex": "\\text{Two fair dice are rolled 60 times.}\\\\ \\text{How many doubles would you expect?}",
+      "options": [
+        "36",
+        "10",
+        "6",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "60 × 1/6 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin and a die are thrown together 120 times. Type how many times you would expect a head and a 6.",
+      "latex": "\\text{A coin and a die are thrown together 120 times.}\\\\ \\text{Type how many times you would expect}\\\\ \\text{a head and a 6.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(head and 6) = 1/12, and 120 × 1/12 = 10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number of trials usually gives a relative frequency closest to the theoretical probability?",
+      "latex": "\\text{Which number of trials usually gives a relative}\\\\ \\text{frequency closest to the theoretical probability?}",
+      "options": [
+        "\\text{50 trials}",
+        "\\text{10 trials}",
+        "\\text{1000 trials}",
+        "\\text{100 trials}"
+      ],
+      "correctIndex": 2,
+      "explanation": "More trials usually give results closer to the theoretical probability.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is half red and half blue. A pair of spins is done 80 times. How many times would you expect both red?",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{A pair of spins is done 80 times.}\\\\ \\text{How many times would you expect both red?}",
+      "options": [
+        "80",
+        "40",
+        "20",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "P(both red) = 1/4, and 80 × 1/4 = 20.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner is half red and half blue. A pair of spins is done 80 times. Both red came up 18 times. Type the relative frequency of both red. Type a fraction in simplest form.",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{A pair of spins is done 80 times.}\\\\ \\text{Both red came up 18 times.}\\\\ \\text{Type the relative frequency of both red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "9/40",
+        "0.225"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 out of 80 = 9/40.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia tossed two coins 20 times and got two heads 8 times. Does this show the coins are unfair?",
+      "latex": "\\text{Mia tossed two coins 20 times}\\\\ \\text{and got two heads 8 times.}\\\\ \\text{Does this show the coins are unfair?}",
+      "options": [
+        "\\text{No, because coins are always fair}",
+        "\\text{Yes, because 8 is not 5}",
+        "\\text{Yes, because heads is unlucky}",
+        "\\text{No, 20 trials is too few to tell}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Small numbers of trials vary a lot, so 8 instead of 5 is not strong evidence.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins were tossed 50 times. At least one head came up 36 times. Type the relative frequency of at least one head. Type a fraction in simplest form.",
+      "latex": "\\text{Two coins were tossed 50 times.}\\\\ \\text{At least one head came up 36 times.}\\\\ \\text{Type the relative frequency of at least one head.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "18/25",
+        "0.72"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "36 out of 50 = 18/25.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "tex8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. How many outcomes are there, if each counter is labelled?",
+      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{How many outcomes are there, if each}\\\\ \\text{counter is labelled?}",
+      "options": [
+        "9",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 choices each time: 3 × 3 = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. What is the probability that both are red?",
+      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{What is the probability that both are red?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{9}",
+        "\\dfrac{4}{9}"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × 2 = 4 of the 9 outcomes are red then red.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. Type the probability that both are blue. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{Type the probability that both are blue.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Only blue then blue: 1 of 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red counters and 1 blue counter. Two counters are taken with the first put back. This is done 90 times. How many times would you expect both red?",
+      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{Two counters are taken with the first put back.}\\\\ \\text{This is done 90 times.}\\\\ \\text{How many times would you expect both red?}",
+      "options": [
+        "45",
+        "60",
+        "30",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(both red) = 4/9, and 90 × 4/9 = 40.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 2 red counters and 1 blue counter. Two counters are taken with the first put back. This is done 90 times. Type how many times you would expect both blue.",
+      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{Two counters are taken with the first put back.}\\\\ \\text{This is done 90 times.}\\\\ \\text{Type how many times you would expect both blue.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "90 × 1/9 = 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which could simulate whether each of two babies is a boy or a girl, if both are equally likely?",
+      "latex": "\\text{Which could simulate whether each of two babies is}\\\\ \\text{a boy or a girl, if both are equally likely?}",
+      "options": [
+        "\\text{Toss two coins}",
+        "\\text{Roll one die}",
+        "\\text{Pick one card}",
+        "\\text{Spin a 1-to-3 spinner once}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each coin has two equally likely results, one for each baby.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quiz has 2 questions, each with 4 choices. A student guesses both. Which simulates this?",
+      "latex": "\\text{A quiz has 2 questions, each with 4 choices.}\\\\ \\text{A student guesses both. Which simulates this?}",
+      "options": [
+        "\\text{Toss a coin twice}",
+        "\\text{Roll a die once}",
+        "\\text{Spin a 4-part spinner once}",
+        "\\text{Spin a 4-part spinner twice}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each spin has a 1 in 4 chance of the correct choice, and there are two questions.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A student guesses both answers in a quiz with 2 questions, each with 4 choices. What is the probability that both are correct?",
+      "latex": "\\text{A student guesses both answers in a quiz}\\\\ \\text{with 2 questions, each with 4 choices.}\\\\ \\text{What is the probability that both are correct?}",
+      "options": [
+        "\\dfrac{1}{8}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{16}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "1/4 × 1/4 = 1/16.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A student guesses both answers in a quiz with 2 questions, each with 4 choices. This is simulated 160 times. Type the expected number of times both are correct.",
+      "latex": "\\text{A student guesses both answers in a quiz}\\\\ \\text{with 2 questions, each with 4 choices.}\\\\ \\text{This is simulated 160 times.}\\\\ \\text{Type the expected number of times}\\\\ \\text{both are correct.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "160 × 1/16 = 10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D. Tosses: 20, 20, 20, 20. HH: 3, 7, 5, 6. What is the relative frequency of HH for all groups combined?",
+      "latex": "\\text{Four groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|cccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D}\\\\ \\hline \\text{Tosses} & 20 & 20 & 20 & 20\\\\ \\text{HH} & 3 & 7 & 5 & 6 \\end{array}\\\\ \\text{What is the relative frequency of HH for all}\\\\ \\text{groups combined?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{21}{80}",
+        "\\dfrac{3}{20}",
+        "\\dfrac{21}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 + 7 + 5 + 6 = 21. 21 out of 80.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D. Tosses: 20, 20, 20, 20. HH: 3, 7, 5, 6. Which group’s relative frequency equals the theoretical 1/4?",
+      "latex": "\\text{Four groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|cccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D}\\\\ \\hline \\text{Tosses} & 20 & 20 & 20 & 20\\\\ \\text{HH} & 3 & 7 & 5 & 6 \\end{array}\\\\ \\text{Which group’s relative frequency equals the}\\\\ \\text{theoretical 1/4?}",
+      "options": [
+        "\\text{A}",
+        "\\text{C}",
+        "\\text{B}",
+        "\\text{D}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Group C: 5 out of 20 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D. Tosses: 20, 20, 20, 20. HH: 3, 7, 5, 6. Type the relative frequency of HH for group B. Type a fraction in simplest form.",
+      "latex": "\\text{Four groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|cccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D}\\\\ \\hline \\text{Tosses} & 20 & 20 & 20 & 20\\\\ \\text{HH} & 3 & 7 & 5 & 6 \\end{array}\\\\ \\text{Type the relative frequency of HH for group B.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "7/20",
+        "0.35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 out of 20.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why is a combined class result usually a better estimate than one group’s result?",
+      "latex": "\\text{Why is a combined class result usually a better}\\\\ \\text{estimate than one group’s result?}",
+      "options": [
+        "\\text{One group is always wrong}",
+        "\\text{It uses fewer trials}",
+        "\\text{It uses more trials}",
+        "\\text{It removes all chance}"
+      ],
+      "correctIndex": 2,
+      "explanation": "More trials usually give a relative frequency closer to the true probability.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin and a die are thrown together 60 times. How many times would you expect a head and an even number?",
+      "latex": "\\text{A coin and a die are thrown together 60 times.}\\\\ \\text{How many times would you expect a head and}\\\\ \\text{an even number?}",
+      "options": [
+        "10",
+        "15",
+        "30",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "P = 3/12 = 1/4, and 60 × 1/4 = 15.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A coin and a die are thrown together 60 times. A head and an even number came up 18 times. Type the relative frequency. Type a fraction in simplest form.",
+      "latex": "\\text{A coin and a die are thrown together 60 times.}\\\\ \\text{A head and an even number came up 18 times.}\\\\ \\text{Type the relative frequency.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/10",
+        "0.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18 out of 60 = 3/10.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A fair spinner numbered 1 to 3 is spun twice. This pair of spins is done 90 times. How many times would you expect a total of 4?",
+      "latex": "\\text{A fair spinner numbered 1 to 3 is spun twice.}\\\\ \\text{This pair of spins is done 90 times.}\\\\ \\text{How many times would you expect a total of 4?}",
+      "options": [
+        "45",
+        "9",
+        "30",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "(1, 3), (2, 2), (3, 1): P = 3/9 = 1/3, and 90 × 1/3 = 30.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ana’s experiment gave a relative frequency of 0.3 for an event with probability 0.25. What is the most likely reason?",
+      "latex": "\\text{Ana’s experiment gave a relative frequency}\\\\ \\text{of 0.3 for an event with probability 0.25.}\\\\ \\text{What is the most likely reason?}",
+      "options": [
+        "\\text{Natural variation from chance}",
+        "\\text{A relative frequency cannot be 0.3}",
+        "\\text{Ana made an error}",
+        "\\text{The probability is really 0.3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Results vary by chance, so a small difference is expected.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed 200 times. Type how many times you would expect exactly one head.",
+      "latex": "\\text{Two coins are tossed 200 times.}\\\\ \\text{Type how many times you would expect}\\\\ \\text{exactly one head.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(exactly one head) = 2/4 = 1/2, and 200 × 1/2 = 100.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "tex8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. How many ordered outcomes are there?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{How many ordered outcomes are there?}",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "RB, RG, BR, BG, GR, GB: 6 outcomes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. Which outcome is impossible?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Which outcome is impossible?}",
+      "options": [
+        "\\text{Blue then green}",
+        "\\text{Red then red}",
+        "\\text{Green then red}",
+        "\\text{Red then blue}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The red counter is not put back, so it cannot come out again.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. Type the probability of red then blue. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Type the probability of red then blue.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "RB is 1 of 6 outcomes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. What is the probability of getting red and blue, in either order?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the probability of getting red and blue,}\\\\ \\text{in either order?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{9}"
+      ],
+      "correctIndex": 2,
+      "explanation": "RB and BR: 2 of 6 = 1/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. One is taken and put back, then a second is taken. How many outcomes are there?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{One is taken and put back, then a second is taken.}\\\\ \\text{How many outcomes are there?}",
+      "options": [
+        "9",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 3 = 9 outcomes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has a red, a blue and a green counter. One is taken and put back, then a second is taken. Type the probability of red then red. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{One is taken and put back, then a second is taken.}\\\\ \\text{Type the probability of red then red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "RR is 1 of 9 outcomes.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. How many ordered outcomes are there?",
+      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{How many ordered outcomes are there?}",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 choices, then 3 choices: 4 × 3 = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. What is the probability that the total is 5?",
+      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the probability that the total is 5?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1, 4), (4, 1), (2, 3), (3, 2): 4 of 12 = 1/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. Type the probability that both cards are odd. Type a fraction in simplest form.",
+      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Type the probability that both cards are odd.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(1, 3) and (3, 1): 2 of 12 = 1/6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Leo took two counters from a bag of red, blue and green, without putting the first back. He did this 60 times. Table: Result: Contains red, No red. Frequency: 40, 20. What is the relative frequency of a result containing red?",
+      "latex": "\\text{Leo took two counters from a bag of red, blue}\\\\ \\text{and green, without putting the first back.}\\\\ \\text{He did this 60 times.}\\\\ \\begin{array}{l|cc} \\text{Result} & \\text{Contains red} & \\text{No red}\\\\ \\hline \\text{Frequency} & 40 & 20 \\end{array}\\\\ \\text{What is the relative frequency of a result}\\\\ \\text{containing red?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "40 out of 60 = 2/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. What is the theoretical probability that neither counter is red?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the theoretical probability that neither}\\\\ \\text{counter is red?}",
+      "options": [
+        "\\dfrac{2}{3}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "BG and GB: 2 of 6 = 1/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. This is done 60 times. How many times would you expect a result containing red?",
+      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{This is done 60 times.}\\\\ \\text{How many times would you expect a result}\\\\ \\text{containing red?}",
+      "options": [
+        "20",
+        "45",
+        "30",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "P = 4/6 = 2/3, and 60 × 2/3 = 40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 180 times. Type how many times you would expect a total of 7.",
+      "latex": "\\text{Two dice are rolled 180 times.}\\\\ \\text{Type how many times you would expect a total of 7.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(total 7) = 6/36 = 1/6, and 180 × 1/6 = 30.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice were rolled 36 times and a total of 7 came up 9 times. Which statement is true?",
+      "latex": "\\text{Two dice were rolled 36 times}\\\\ \\text{and a total of 7 came up 9 times.}\\\\ \\text{Which statement is true?}",
+      "options": [
+        "\\text{The dice must be unfair}",
+        "\\text{A total of 7 is impossible}",
+        "\\text{The relative frequency equals the probability}",
+        "\\text{The relative frequency is higher than the probability}"
+      ],
+      "correctIndex": 3,
+      "explanation": "9/36 = 1/4, which is higher than 1/6. Over 36 rolls this can happen by chance.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Lily tossed two coins 100 times and got HH 24 times. Then Lily tossed them 1000 times and got HH 255 times. Which result is closer to 1/4?",
+      "latex": "\\text{Lily tossed two coins 100}\\\\ \\text{times and got HH 24 times.}\\\\ \\text{Then Lily tossed them 1000}\\\\ \\text{times and got HH 255 times.}\\\\ \\text{Which result is closer to 1/4?}",
+      "options": [
+        "\\text{They are equally close}",
+        "\\text{Neither is close}",
+        "\\text{The 1000 tosses}",
+        "\\text{The 100 tosses}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.24 is 0.01 from 0.25, and 0.255 is 0.005 from 0.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins were tossed 1000 times and HH came up 255 times. Type the relative frequency of HH. Type a decimal.",
+      "latex": "\\text{Two coins were tossed 1000}\\\\ \\text{times and HH came up 255 times.}\\\\ \\text{Type the relative frequency of HH. Type a decimal.}",
+      "acceptedAnswers": [
+        "0.255",
+        "51/200"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "255 out of 1000 = 0.255.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner is half red and half blue. Sam does a pair of spins 40 times. Both spins were the same colour 22 times. What is the relative frequency of the same colour?",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{Sam does a pair of spins 40 times.}\\\\ \\text{Both spins were the same colour 22 times.}\\\\ \\text{What is the relative frequency of the same colour?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{9}{20}",
+        "\\dfrac{11}{20}",
+        "\\dfrac{11}{18}"
+      ],
+      "correctIndex": 2,
+      "explanation": "22 out of 40 = 11/20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner is half red and half blue. Sam does a pair of spins 40 times. Type how many times Sam should expect the same colour.",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{Sam does a pair of spins 40 times.}\\\\ \\text{Type how many times Sam should expect}\\\\ \\text{the same colour.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(same colour) = 2/4 = 1/2, and 40 × 1/2 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two counters are taken, with the first put back. How many outcomes are there, if each counter is labelled?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two counters are taken, with the first put back.}\\\\ \\text{How many outcomes are there, if each}\\\\ \\text{counter is labelled?}",
+      "options": [
+        "10",
+        "20",
+        "5",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 × 5 = 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two counters are taken, without putting the first back. How many ordered outcomes are there?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two counters are taken,}\\\\ \\text{without putting the first back.}\\\\ \\text{How many ordered outcomes are there?}",
+      "options": [
+        "25",
+        "20",
+        "10",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 4 = 20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken with the first put back. Type the probability that both are red. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken with the first put back.}\\\\ \\text{Type the probability that both are red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "9/25",
+        "0.36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 3 = 9 of 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken without putting the first back. Type the probability that both are red. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{Type the probability that both are red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "3/10",
+        "0.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 2 = 6 of 20 = 3/10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Is getting two reds more likely with or without putting the first back?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Is getting two reds more likely with or without}\\\\ \\text{putting the first back?}",
+      "options": [
+        "\\text{Equally likely}",
+        "\\text{Without putting it back}",
+        "\\text{With putting it back}",
+        "\\text{You cannot tell}"
+      ],
+      "correctIndex": 2,
+      "explanation": "With: 9/25 = 0.36. Without: 3/10 = 0.3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken without putting the first back. What is the probability that both are blue?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability that both are blue?}",
+      "options": [
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{4}{25}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 1 = 2 of 20 = 1/10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken without putting the first back. What is the probability of one red and one blue, in either order?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability of one red and one blue,}\\\\ \\text{in either order?}",
+      "options": [
+        "\\dfrac{3}{10}",
+        "\\dfrac{6}{25}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{12}{25}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Red then blue: 3 × 2 = 6. Blue then red: 2 × 3 = 6. 12 of 20 = 3/5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken with the first put back. Type the probability of one red and one blue, in either order. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken with the first put back.}\\\\ \\text{Type the probability of one red}\\\\ \\text{and one blue, in either order.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "12/25",
+        "0.48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 2 + 2 × 3 = 12 of 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why does keeping the first counter out change the probabilities for the second counter?",
+      "latex": "\\text{Why does keeping the first counter out change the}\\\\ \\text{probabilities for the second counter?}",
+      "options": [
+        "\\text{There is one fewer counter for the second draw}",
+        "\\text{It does not change them}",
+        "\\text{The first counter is always red}",
+        "\\text{The counters change colour}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The second draw is from a bag with one counter fewer.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 1 red and 1 blue counter. Two are taken without putting the first back. What is the probability that both are red?",
+      "latex": "\\text{A bag has 1 red and 1 blue counter.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability that both are red?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "1",
+        "\\dfrac{1}{4}",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "There is only one red counter, so it is impossible.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A class took two counters from a bag of 3 red and 2 blue, 100 times each way. Table: Method: With putting back, Without putting back. Both red: 38, 29. What is the relative frequency of both red with putting back?",
+      "latex": "\\text{A class took two counters from a bag of 3 red and}\\\\ \\text{2 blue, 100 times each way.}\\\\ \\begin{array}{l|cc} \\text{Method} & \\text{With putting back} & \\text{Without putting back}\\\\ \\hline \\text{Both red} & 38 & 29 \\end{array}\\\\ \\text{What is the relative frequency of both red}\\\\ \\text{with putting back?}",
+      "options": [
+        "\\dfrac{19}{50}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{9}{25}",
+        "\\dfrac{29}{100}"
+      ],
+      "correctIndex": 0,
+      "explanation": "38 out of 100 = 19/50.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A class took two counters from a bag of 3 red and 2 blue, 100 times each way. Table: Method: With putting back, Without putting back. Both red: 38, 29. Type the relative frequency of both red without putting back. Type a decimal.",
+      "latex": "\\text{A class took two counters from a bag of 3 red and}\\\\ \\text{2 blue, 100 times each way.}\\\\ \\begin{array}{l|cc} \\text{Method} & \\text{With putting back} & \\text{Without putting back}\\\\ \\hline \\text{Both red} & 38 & 29 \\end{array}\\\\ \\text{Type the relative frequency of}\\\\ \\text{both red without putting back.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.29",
+        "29/100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "29 out of 100 = 0.29.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A class took two counters from a bag of 3 red and 2 blue, 100 times each way. Table: Method: With putting back, Without putting back. Both red: 38, 29. The theoretical probability without putting back is 0.3. How does the class result compare?",
+      "latex": "\\text{A class took two counters from a bag of 3 red and}\\\\ \\text{2 blue, 100 times each way.}\\\\ \\begin{array}{l|cc} \\text{Method} & \\text{With putting back} & \\text{Without putting back}\\\\ \\hline \\text{Both red} & 38 & 29 \\end{array}\\\\ \\text{The theoretical probability}\\\\ \\text{without putting back is 0.3.}\\\\ \\text{How does the class result compare?}",
+      "options": [
+        "\\text{Exactly equal}",
+        "\\text{0.01 above}",
+        "\\text{0.09 below}",
+        "\\text{0.01 below}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.3 − 0.29 = 0.01, so it is 0.01 below.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken without putting the first back, 100 times. How many times would you expect both red?",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken without putting}\\\\ \\text{the first back, 100 times.}\\\\ \\text{How many times would you expect both red?}",
+      "options": [
+        "60",
+        "30",
+        "40",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "100 × 3/10 = 30.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 3 red and 2 blue counters. Two are taken with the first put back, 100 times. Type how many times you would expect both red.",
+      "latex": "\\text{A bag has 3 red and 2 blue counters.}\\\\ \\text{Two are taken with the first put back, 100 times.}\\\\ \\text{Type how many times you would expect both red.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "100 × 9/25 = 36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 5 are in a bag. Two are taken without putting the first back. What is the probability that both are even?",
+      "latex": "\\text{Cards numbered 1 to 5 are in a bag.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability that both are even?}",
+      "options": [
+        "\\dfrac{4}{25}",
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{2}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evens are 2 and 4: 2 × 1 = 2 of 5 × 4 = 20, so 1/10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 5 are in a bag. Two are taken with the first put back. What is the probability that both are even?",
+      "latex": "\\text{Cards numbered 1 to 5 are in a bag.}\\\\ \\text{Two are taken with the first put back.}\\\\ \\text{What is the probability that both are even?}",
+      "options": [
+        "\\dfrac{2}{25}",
+        "\\dfrac{2}{5}",
+        "\\dfrac{4}{25}",
+        "\\dfrac{1}{10}"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 2 = 4 of 25.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cards numbered 1 to 5 are in a bag. Two are taken without putting the first back. Type how many ordered outcomes have a total of 6.",
+      "latex": "\\text{Cards numbered 1 to 5 are in a bag.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{Type how many ordered outcomes have a total of 6.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(1, 5), (5, 1), (2, 4), (4, 2). (3, 3) is impossible.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "tex8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D, E. HH: 2, 6, 5, 9, 3. What is the range of the HH counts?",
+      "latex": "\\text{Five groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|ccccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E}\\\\ \\hline \\text{HH} & 2 & 6 & 5 & 9 & 3 \\end{array}\\\\ \\text{What is the range of the HH counts?}",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 − 2 = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Five groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D, E. HH: 2, 6, 5, 9, 3. Type the relative frequency of HH for all groups combined. Type a fraction in simplest form.",
+      "latex": "\\text{Five groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|ccccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E}\\\\ \\hline \\text{HH} & 2 & 6 & 5 & 9 & 3 \\end{array}\\\\ \\text{Type the relative frequency}\\\\ \\text{of HH for all groups combined.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/4",
+        "0.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 + 6 + 5 + 9 + 3 = 25. 25 out of 100 = 1/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five groups each tossed two coins 20 times and counted HH. Table: Group: A, B, C, D, E. HH: 2, 6, 5, 9, 3. Each group expected 5. Which group was furthest from 5?",
+      "latex": "\\text{Five groups each tossed two coins 20 times}\\\\ \\text{and counted HH.}\\\\ \\begin{array}{l|ccccc} \\text{Group} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E}\\\\ \\hline \\text{HH} & 2 & 6 & 5 & 9 & 3 \\end{array}\\\\ \\text{Each group expected 5.}\\\\ \\text{Which group was furthest from 5?}",
+      "options": [
+        "\\text{Group B}",
+        "\\text{Group A}",
+        "\\text{Group E}",
+        "\\text{Group D}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Group D got 9, which is 4 away. Group A got 2, which is 3 away.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Five groups each toss two coins 20 times. Their HH counts are 2, 6, 5, 9 and 3. What does this show?",
+      "latex": "\\text{Five groups each toss two coins 20 times.}\\\\ \\text{Their HH counts are 2, 6, 5, 9 and 3.}\\\\ \\text{What does this show?}",
+      "options": [
+        "\\text{The probability of HH is 9/20}",
+        "\\text{Small samples vary a lot}",
+        "\\text{The coins are unfair}",
+        "\\text{Group D cheated}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each group did only 20 trials, so the results spread out. Combined they give 25/100 = 1/4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "You think a die may be unfair. Which is the best test?",
+      "latex": "\\text{You think a die may be unfair.}\\\\ \\text{Which is the best test?}",
+      "options": [
+        "\\text{Look at it closely}",
+        "\\text{Roll it once}",
+        "\\text{Roll it 6 times}",
+        "\\text{Roll it 600 times and compare with expected}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Many trials give a reliable relative frequency to compare.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pair of fair dice is rolled 360 times. How many double sixes would you expect?",
+      "latex": "\\text{A pair of fair dice is rolled 360 times.}\\\\ \\text{How many double sixes would you expect?}",
+      "options": [
+        "10",
+        "6",
+        "36",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "360 × 1/36 = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pair of fair dice is rolled 360 times. Type how many totals of 7 you would expect.",
+      "latex": "\\text{A pair of fair dice is rolled 360 times.}\\\\ \\text{Type how many totals of 7 you would expect.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 × 6/36 = 60.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pair of dice is rolled 360 times and a total of 7 comes up 58 times. What is the best conclusion?",
+      "latex": "\\text{A pair of dice is rolled 360 times}\\\\ \\text{and a total of 7 comes up 58 times.}\\\\ \\text{What is the best conclusion?}",
+      "options": [
+        "\\text{The dice are unfair}",
+        "\\text{It is close to the expected 60, so no reason to doubt the dice}",
+        "\\text{The expected number is 58}",
+        "\\text{P(total 7) is exactly 58/360}"
+      ],
+      "correctIndex": 1,
+      "explanation": "58 is very close to 60, so this is normal variation.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two shots each have a 1 in 2 chance of scoring. This is simulated with two coins, 80 times. How many times would you expect both shots to score?",
+      "latex": "\\text{Two shots each have a 1 in 2 chance of scoring.}\\\\ \\text{This is simulated with two coins, 80 times.}\\\\ \\text{How many times would you expect both}\\\\ \\text{shots to score?}",
+      "options": [
+        "20",
+        "40",
+        "10",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "P(both) = 1/4, and 80 × 1/4 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A player scores 3 out of every 5 penalties. A spinner with 5 equal parts simulates one penalty. Type how many parts should show \"score\".",
+      "latex": "\\text{A player scores 3 out of every 5 penalties.}\\\\ \\text{A spinner with 5 equal}\\\\ \\text{parts simulates one penalty.}\\\\ \\text{Type how many parts should show \"score\".}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 of the 5 parts give a 3/5 chance.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A player scores 3 out of every 5 penalties. What is the probability of scoring both of two penalties?",
+      "latex": "\\text{A player scores 3 out of every 5 penalties.}\\\\ \\text{What is the probability of scoring both of}\\\\ \\text{two penalties?}",
+      "options": [
+        "\\dfrac{6}{25}",
+        "\\dfrac{3}{5}",
+        "\\dfrac{9}{25}",
+        "\\dfrac{3}{10}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/5 × 3/5 = 9/25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A player scores 3 out of every 5 penalties. Two penalties are simulated 200 times. Type how many times you would expect both to score.",
+      "latex": "\\text{A player scores 3 out of every 5 penalties.}\\\\ \\text{Two penalties are simulated 200 times.}\\\\ \\text{Type how many times you would expect}\\\\ \\text{both to score.}",
+      "acceptedAnswers": [
+        "72"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "200 × 9/25 = 72.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two coins are tossed 200 times. How many times would you expect at least one head?",
+      "latex": "\\text{Two coins are tossed 200 times.}\\\\ \\text{How many times would you expect at least one head?}",
+      "options": [
+        "100",
+        "50",
+        "150",
+        "200"
+      ],
+      "correctIndex": 2,
+      "explanation": "P(at least one head) = 3/4, and 200 × 3/4 = 150.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. Type the relative frequency of different colours. Type a fraction in simplest form.",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Type the relative frequency of different colours.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "60 out of 90 = 2/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. Each double was expected 10 times. Which colour came up as a double more often than expected?",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{Each double was expected 10 times.}\\\\ \\text{Which colour came up as a double more often}\\\\ \\text{than expected?}",
+      "options": [
+        "\\text{Blue}",
+        "\\text{Green}",
+        "\\text{None of them}",
+        "\\text{Red}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both red came up 15 times, more than 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner with equal red, blue and green parts was spun twice. This pair of spins was done 90 times. Table: Result: 2 red, 2 blue, 2 green, Different. Frequency: 15, 9, 6, 60. What is the relative frequency of both green?",
+      "latex": "\\text{A spinner with equal red, blue}\\\\ \\text{and green parts was spun twice.}\\\\ \\text{This pair of spins was done 90 times.}\\\\ \\begin{array}{l|cccc} \\text{Result} & \\text{2 red} & \\text{2 blue} & \\text{2 green} & \\text{Different}\\\\ \\hline \\text{Frequency} & 15 & 9 & 6 & 60 \\end{array}\\\\ \\text{What is the relative frequency of both green?}",
+      "options": [
+        "\\dfrac{1}{10}",
+        "\\dfrac{1}{15}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 out of 90 = 1/15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A spinner gave more red doubles than expected in 90 trials. How could you get a better idea of whether it is fair?",
+      "latex": "\\text{A spinner gave more red doubles}\\\\ \\text{than expected in 90 trials.}\\\\ \\text{How could you get a better idea of}\\\\ \\text{whether it is fair?}",
+      "options": [
+        "\\text{Spin it many more times}",
+        "\\text{Spin it fewer times}",
+        "\\text{Stop after a double}",
+        "\\text{Only count red}"
+      ],
+      "correctIndex": 0,
+      "explanation": "More trials give a more reliable relative frequency.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed 80 times. Type how many times you would expect exactly one tail.",
+      "latex": "\\text{Two coins are tossed 80 times.}\\\\ \\text{Type how many times you would expect}\\\\ \\text{exactly one tail.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(exactly one tail) = 2/4 = 1/2, and 80 × 1/2 = 40.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "tex8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken without putting the first back. How many ordered outcomes are there, if each counter is labelled?",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{How many ordered outcomes are there, if each}\\\\ \\text{counter is labelled?}",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 × 3 = 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken without putting the first back. Type the probability that both are red. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{Type the probability that both are red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 1 = 2 of 12 = 1/6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken without putting the first back. What is the probability that both are the same colour?",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability that both are}\\\\ \\text{the same colour?}",
+      "options": [
+        "\\dfrac{1}{2}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "RR: 2 and BB: 2, so 4 of 12 = 1/3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken, with the first put back. What is the probability that both are the same colour?",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken, with the first put back.}\\\\ \\text{What is the probability that both are}\\\\ \\text{the same colour?}",
+      "options": [
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "RR: 4 and BB: 4, so 8 of 16 = 1/2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken without putting the first back. Type the probability that the counters are different colours. Type a fraction in simplest form.",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{Type the probability that the}\\\\ \\text{counters are different colours.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "2/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "RB: 4 and BR: 4, so 8 of 12 = 2/3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bag has 2 red and 2 blue counters. Two are taken without putting the first back. This is done 120 times. How many times would you expect the same colour?",
+      "latex": "\\text{A bag has 2 red and 2 blue counters.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{This is done 120 times.}\\\\ \\text{How many times would you expect the same colour?}",
+      "options": [
+        "40",
+        "20",
+        "30",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "120 × 1/3 = 40.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four names, Ali, Bo, Cy and Di, are in a hat. One name is drawn for a first job, then another for a second job. How many ways can the jobs be given?",
+      "latex": "\\text{Four names, Ali, Bo, Cy and Di, are in a hat.}\\\\ \\text{One name is drawn for a first job,}\\\\ \\text{then another for a second job.}\\\\ \\text{How many ways can the jobs be given?}",
+      "options": [
+        "16",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × 3 = 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Four names, Ali, Bo, Cy and Di, are in a hat. One name is drawn for a first job, then another for a second job. Type the probability that Ali gets one of the jobs. Type a fraction in simplest form.",
+      "latex": "\\text{Four names, Ali, Bo, Cy and Di, are in a hat.}\\\\ \\text{One name is drawn for a first job,}\\\\ \\text{then another for a second job.}\\\\ \\text{Type the probability that}\\\\ \\text{Ali gets one of the jobs.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Ali first: 3 ways. Ali second: 3 ways. 6 of 12 = 1/2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Four names, Ali, Bo, Cy and Di, are in a hat. One name is drawn for a first job, then another for a second job. What is the probability that Ali gets the first job and Bo the second?",
+      "latex": "\\text{Four names, Ali, Bo, Cy and Di, are in a hat.}\\\\ \\text{One name is drawn for a first job,}\\\\ \\text{then another for a second job.}\\\\ \\text{What is the probability that Ali gets the first}\\\\ \\text{job and Bo the second?}",
+      "options": [
+        "\\dfrac{1}{16}",
+        "\\dfrac{1}{8}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only one of the 12 outcomes.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two counters were taken from a bag of 2 red and 2 blue, without putting the first back, 60 times. Table: Outcome: RR, RB, BR, BB. Frequency: 15, 18, 20, 7. What is the relative frequency of the same colour?",
+      "latex": "\\text{Two counters were taken from a bag of 2 red and 2}\\\\ \\text{blue, without putting the first back, 60 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{RR} & \\text{RB} & \\text{BR} & \\text{BB}\\\\ \\hline \\text{Frequency} & 15 & 18 & 20 & 7 \\end{array}\\\\ \\text{What is the relative frequency of the same colour?}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{19}{30}",
+        "\\dfrac{11}{30}",
+        "\\dfrac{1}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "RR + BB = 15 + 7 = 22. 22 out of 60 = 11/30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two counters were taken from a bag of 2 red and 2 blue, without putting the first back, 60 times. Table: Outcome: RR, RB, BR, BB. Frequency: 15, 18, 20, 7. Type the relative frequency of different colours. Type a fraction in simplest form.",
+      "latex": "\\text{Two counters were taken from a bag of 2 red and 2}\\\\ \\text{blue, without putting the first back, 60 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{RR} & \\text{RB} & \\text{BR} & \\text{BB}\\\\ \\hline \\text{Frequency} & 15 & 18 & 20 & 7 \\end{array}\\\\ \\text{Type the relative frequency of different colours.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "19/30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "RB + BR = 18 + 20 = 38. 38 out of 60 = 19/30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two counters were taken from a bag of 2 red and 2 blue, without putting the first back, 60 times. Table: Outcome: RR, RB, BR, BB. Frequency: 15, 18, 20, 7. Expected counts are RR 10, RB 20, BR 20 and BB 10. Which outcome was furthest from expected?",
+      "latex": "\\text{Two counters were taken from a bag of 2 red and 2}\\\\ \\text{blue, without putting the first back, 60 times.}\\\\ \\begin{array}{l|cccc} \\text{Outcome} & \\text{RR} & \\text{RB} & \\text{BR} & \\text{BB}\\\\ \\hline \\text{Frequency} & 15 & 18 & 20 & 7 \\end{array}\\\\ \\text{Expected counts are RR 10, RB 20, BR 20 and BB 10.}\\\\ \\text{Which outcome was furthest from expected?}",
+      "options": [
+        "\\text{RB}",
+        "\\text{BR}",
+        "\\text{RR}",
+        "\\text{BB}"
+      ],
+      "correctIndex": 2,
+      "explanation": "RR: 15 is 5 away. BB: 7 is 3 away. RB: 2 away. BR: 0 away.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Theory says the same colour has probability 1/3. In 60 trials the same colour came up 22 times, not 20. What is the best conclusion?",
+      "latex": "\\text{Theory says the same colour has probability 1/3.}\\\\ \\text{In 60 trials the same colour}\\\\ \\text{came up 22 times, not 20.}\\\\ \\text{What is the best conclusion?}",
+      "options": [
+        "\\text{The bag must have 3 red}",
+        "\\text{This is close enough to be chance}",
+        "\\text{The theory must be wrong}",
+        "\\text{The probability is 11/30}"
+      ],
+      "correctIndex": 1,
+      "explanation": "22 is close to 20, so this is normal variation.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 6 are in a bag. Two are taken without putting the first back. What is the probability that the total is 7?",
+      "latex": "\\text{Cards numbered 1 to 6 are in a bag.}\\\\ \\text{Two are taken without putting the first back.}\\\\ \\text{What is the probability that the total is 7?}",
+      "options": [
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{6}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{7}{30}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1, 6), (6, 1), (2, 5), (5, 2), (3, 4), (4, 3): 6 of 6 × 5 = 30, so 1/5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Cards numbered 1 to 6 are in a bag. Two are taken with the first put back. Type the probability that the total is 7. Type a fraction in simplest form.",
+      "latex": "\\text{Cards numbered 1 to 6 are in a bag.}\\\\ \\text{Two are taken with the first put back.}\\\\ \\text{Type the probability that the total is 7.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 of 6 × 6 = 36, so 1/6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Cards numbered 1 to 6 are in a bag. Why is a total of 7 more likely when the first card is not put back?",
+      "latex": "\\text{Cards numbered 1 to 6 are in a bag.}\\\\ \\text{Why is a total of 7 more likely when the first}\\\\ \\text{card is not put back?}",
+      "options": [
+        "\\text{7 is a lucky number}",
+        "\\text{It is not more likely}",
+        "\\text{There are more cards}",
+        "\\text{Doubles, which cannot make 7, are no longer possible}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The same 6 outcomes make 7, but there are only 30 outcomes instead of 36.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Random digits 0 to 9 simulate a 70% chance of rain each day. Which digits should mean rain?",
+      "latex": "\\text{Random digits 0 to 9 simulate}\\\\ \\text{a 70\\% chance of rain each day.}\\\\ \\text{Which digits should mean rain?}",
+      "options": [
+        "\\text{7 to 9}",
+        "\\text{0 to 9}",
+        "\\text{0 to 7}",
+        "\\text{0 to 6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0 to 6 is 7 of the 10 digits, which is 70%.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "tex8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "There is a 70% chance of rain each day, and days are independent. Type the probability of rain on two days in a row. Type a decimal.",
+      "latex": "\\text{There is a 70\\% chance of rain}\\\\ \\text{each day, and days are independent.}\\\\ \\text{Type the probability of rain on two days in a row.}\\\\ \\text{Type a decimal.}",
+      "acceptedAnswers": [
+        "0.49",
+        "49/100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.7 × 0.7 = 0.49.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

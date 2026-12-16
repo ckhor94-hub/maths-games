@@ -1,0 +1,1922 @@
+{
+  "slug": "quadrilaterals-angles-year8",
+  "title": "Quadrilaterals and Angle Reasoning",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "qa8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What do the angles in any quadrilateral add to?",
+      "latex": "\\text{What do the angles in any quadrilateral add to?}",
+      "options": [
+        "360^{\\circ}",
+        "90^{\\circ}",
+        "540^{\\circ}",
+        "180^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A quadrilateral splits into 2 triangles: 2 × 180° = 360°.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A quadrilateral has angles 90°, 90°, 110° and x°. Type x. Type the number only.",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles 90\\text{\\textdegree}, 90\\text{\\textdegree}, 110\\text{\\textdegree} and x\\text{\\textdegree}.}\\\\ \\text{Type x. Type the number only.}",
+      "acceptedAnswers": [
+        "70",
+        "70°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 − 90 − 90 − 110 = 70.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which quadrilateral has 4 equal sides and 4 right angles?",
+      "latex": "\\text{Which quadrilateral has 4 equal sides and}\\\\ \\text{4 right angles?}",
+      "options": [
+        "\\text{Kite}",
+        "\\text{Rhombus}",
+        "\\text{Rectangle}",
+        "\\text{Square}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A square has equal sides and right angles.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which quadrilateral has exactly one pair of parallel sides?",
+      "latex": "\\text{Which quadrilateral has exactly one pair of}\\\\ \\text{parallel sides?}",
+      "options": [
+        "\\text{Rhombus}",
+        "\\text{Parallelogram}",
+        "\\text{Trapezium}",
+        "\\text{Rectangle}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A trapezium has exactly one pair of parallel sides.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles 80°, 100°, 75° and x°. What is x?",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles 80\\text{\\textdegree}, 100\\text{\\textdegree}, 75\\text{\\textdegree} and x\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "105",
+        "115",
+        "85",
+        "95"
+      ],
+      "correctIndex": 0,
+      "explanation": "360 − 80 − 100 − 75 = 105.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A quadrilateral has angles 120°, 60°, 95° and y°. Type y. Type the number only.",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles 120\\text{\\textdegree}, 60\\text{\\textdegree}, 95\\text{\\textdegree} and y\\text{\\textdegree}.}\\\\ \\text{Type y. Type the number only.}",
+      "acceptedAnswers": [
+        "85",
+        "85°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 − 120 − 60 − 95 = 85.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which quadrilateral has 4 equal sides but its angles need not be right angles?",
+      "latex": "\\text{Which quadrilateral has 4 equal sides but its}\\\\ \\text{angles need not be right angles?}",
+      "options": [
+        "\\text{Kite}",
+        "\\text{Trapezium}",
+        "\\text{Rhombus}",
+        "\\text{Rectangle}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A rhombus has 4 equal sides; its angles can be any size.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which quadrilateral has two pairs of equal adjacent sides?",
+      "latex": "\\text{Which quadrilateral has two pairs of equal}\\\\ \\text{adjacent sides?}",
+      "options": [
+        "\\text{Trapezium}",
+        "\\text{Kite}",
+        "\\text{Parallelogram}",
+        "\\text{Rectangle}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A kite has two pairs of equal sides next to each other.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a rectangle, what size is each angle?",
+      "latex": "\\text{In a rectangle, what size is each angle?}",
+      "options": [
+        "45^{\\circ}",
+        "90^{\\circ}",
+        "60^{\\circ}",
+        "180^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every angle of a rectangle is a right angle.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Three angles of a quadrilateral are each 100°. Type the fourth angle. Type the number only.",
+      "latex": "\\text{Three angles of a quadrilateral are each 100\\text{\\textdegree}.}\\\\ \\text{Type the fourth angle. Type the number only.}",
+      "acceptedAnswers": [
+        "60",
+        "60°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 − 300 = 60.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is true for every parallelogram?",
+      "latex": "\\text{Which is true for every parallelogram?}",
+      "options": [
+        "\\text{The diagonals are equal}",
+        "\\text{All sides are equal}",
+        "\\text{All angles are 90°}",
+        "\\text{Opposite sides are parallel}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A parallelogram has two pairs of parallel opposite sides.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has one angle of 70°. What is the angle opposite it?",
+      "latex": "\\text{A parallelogram has one angle of 70\\text{\\textdegree}.}\\\\ \\text{What is the angle opposite it?}",
+      "options": [
+        "70^{\\circ}",
+        "290^{\\circ}",
+        "20^{\\circ}",
+        "110^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opposite angles of a parallelogram are equal.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has one angle of 70°. Type the size of an angle next to it. Type the number only.",
+      "latex": "\\text{A parallelogram has one angle of 70\\text{\\textdegree}.}\\\\ \\text{Type the size of an angle next to it.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angles next to each other add to 180°: 180 − 70 = 110.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many pairs of parallel sides does a rectangle have?",
+      "latex": "\\text{How many pairs of parallel sides does a}\\\\ \\text{rectangle have?}",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both pairs of opposite sides are parallel.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square has a diagonal drawn. What angle does the diagonal make with a side?",
+      "latex": "\\text{A square has a diagonal drawn.}\\\\ \\text{What angle does the diagonal make with a side?}",
+      "options": [
+        "30^{\\circ}",
+        "60^{\\circ}",
+        "90^{\\circ}",
+        "45^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The diagonal cuts the 90° corner in half.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has angles 110°, 70° and 110°. Type the fourth angle. Type the number only.",
+      "latex": "\\text{A kite has angles 110\\text{\\textdegree}, 70\\text{\\textdegree} and 110\\text{\\textdegree}.}\\\\ \\text{Type the fourth angle. Type the number only.}",
+      "acceptedAnswers": [
+        "70",
+        "70°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360 − 110 − 70 − 110 = 70.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which shape is NOT a parallelogram?",
+      "latex": "\\text{Which shape is NOT}\\\\ \\text{a parallelogram?}",
+      "options": [
+        "\\text{Square}",
+        "\\text{Trapezium}",
+        "\\text{Rhombus}",
+        "\\text{Rectangle}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A trapezium has only one pair of parallel sides.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A quadrilateral has angles x°, x°, 100° and 100°. Type x. Type the number only.",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles x\\text{\\textdegree}, x\\text{\\textdegree}, 100\\text{\\textdegree} and 100\\text{\\textdegree}.}\\\\ \\text{Type x. Type the number only.}",
+      "acceptedAnswers": [
+        "80",
+        "80°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2x + 200 = 360, so 2x = 160 and x = 80.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "qa8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles 2x°, 90°, 90° and 60°. What is x?",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles 2x\\text{\\textdegree}, 90\\text{\\textdegree}, 90\\text{\\textdegree} and 60\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "120",
+        "60",
+        "90",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "2x = 360 − 240 = 120, so x = 60.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel top and bottom sides. One bottom angle is 65°. Type the top angle on the same side. Type the number only.",
+      "latex": "\\text{A trapezium has parallel top and bottom sides.}\\\\ \\text{One bottom angle is 65\\text{\\textdegree}.}\\\\ \\text{Type the top angle on the same side.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "115",
+        "115°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Co-interior angles between parallel lines add to 180°: 180 − 65 = 115.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What do the angles of a pentagon add to?",
+      "latex": "\\text{What do the angles of a pentagon add to?}",
+      "options": [
+        "720^{\\circ}",
+        "450^{\\circ}",
+        "540^{\\circ}",
+        "360^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(5 − 2) × 180 = 540.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What do the angles of a hexagon add to?",
+      "latex": "\\text{What do the angles of a hexagon add to?}",
+      "options": [
+        "540^{\\circ}",
+        "360^{\\circ}",
+        "900^{\\circ}",
+        "720^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(6 − 2) × 180 = 720.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the angle sum of an octagon. Type the number only.",
+      "latex": "\\text{Type the angle sum of an octagon.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1080",
+        "1080°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(8 − 2) × 180 = 1080.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In which quadrilateral do the diagonals always cross at right angles?",
+      "latex": "\\text{In which quadrilateral do the diagonals always}\\\\ \\text{cross at right angles?}",
+      "options": [
+        "\\text{Rectangle}",
+        "\\text{Trapezium}",
+        "\\text{Parallelogram}",
+        "\\text{Rhombus}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The diagonals of a rhombus meet at 90°. A square is also a rhombus.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In which quadrilateral are the diagonals equal in length but not always at right angles?",
+      "latex": "\\text{In which quadrilateral are the diagonals equal in}\\\\ \\text{length but not always at right angles?}",
+      "options": [
+        "\\text{Trapezium}",
+        "\\text{Rectangle}",
+        "\\text{Kite}",
+        "\\text{Rhombus}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A rectangle has equal diagonals that need not meet at 90°.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has angles 3x° and 2x° next to each other. What is x?",
+      "latex": "\\text{A parallelogram has angles 3x\\text{\\textdegree}}\\\\ \\text{and 2x\\text{\\textdegree} next to each other.}\\\\ \\text{What is x?}",
+      "options": [
+        "30",
+        "45",
+        "36",
+        "72"
+      ],
+      "correctIndex": 2,
+      "explanation": "3x + 2x = 180, so 5x = 180 and x = 36.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has angles 3x° and 2x° next to each other. Type the larger angle. Type the number only.",
+      "latex": "\\text{A parallelogram has angles 3x\\text{\\textdegree}}\\\\ \\text{and 2x\\text{\\textdegree} next to each other.}\\\\ \\text{Type the larger angle. Type the number only.}",
+      "acceptedAnswers": [
+        "108",
+        "108°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5x = 180 gives x = 36. The larger angle is 3 × 36 = 108.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many triangles can a hexagon be split into from one corner?",
+      "latex": "\\text{How many triangles can a hexagon be split into}\\\\ \\text{from one corner?}",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "A polygon with n sides gives n − 2 triangles: 6 − 2 = 4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pentagon has four angles of 100°. What is the fifth angle?",
+      "latex": "\\text{A pentagon has four angles of 100\\text{\\textdegree}.}\\\\ \\text{What is the fifth angle?}",
+      "options": [
+        "140^{\\circ}",
+        "180^{\\circ}",
+        "40^{\\circ}",
+        "100^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "540 − 400 = 140.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A hexagon has five angles of 115°. Type the sixth angle. Type the number only.",
+      "latex": "\\text{A hexagon has five angles of 115\\text{\\textdegree}.}\\\\ \\text{Type the sixth angle. Type the number only.}",
+      "acceptedAnswers": [
+        "145",
+        "145°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "720 − 575 = 145.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "\\text{Every square is a rectangle}",
+        "\\text{Every rectangle is a square}",
+        "\\text{Every trapezium is a parallelogram}",
+        "\\text{Every rhombus is a square}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A square has all the properties of a rectangle, so it is a rectangle.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has angles of 120° and 50° where its equal sides meet. The other two angles are equal. What is each?",
+      "latex": "\\text{A kite has angles of 120\\text{\\textdegree} and 50\\text{\\textdegree}}\\\\ \\text{where its equal sides meet.}\\\\ \\text{The other two angles are equal. What is each?}",
+      "options": [
+        "190^{\\circ}",
+        "95^{\\circ}",
+        "120^{\\circ}",
+        "85^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "360 − 120 − 50 = 190. 190/2 = 95.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a trapezium the parallel sides are top and bottom. The bottom angles are 70° and 80°. Type the larger top angle. Type the number only.",
+      "latex": "\\text{In a trapezium the parallel}\\\\ \\text{sides are top and bottom.}\\\\ \\text{The bottom angles are 70\\text{\\textdegree} and 80\\text{\\textdegree}.}\\\\ \\text{Type the larger top angle. Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Top angles are 180 − 70 = 110 and 180 − 80 = 100. The larger is 110.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is each angle of a regular hexagon?",
+      "latex": "\\text{What is each angle of a regular hexagon?}",
+      "options": [
+        "60^{\\circ}",
+        "135^{\\circ}",
+        "120^{\\circ}",
+        "108^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "720/6 = 120.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is each angle of a regular pentagon?",
+      "latex": "\\text{What is each angle of a regular pentagon?}",
+      "options": [
+        "108^{\\circ}",
+        "72^{\\circ}",
+        "100^{\\circ}",
+        "120^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "540/5 = 108.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the size of each angle in a regular octagon. Type the number only.",
+      "latex": "\\text{Type the size of each angle in a regular octagon.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "135",
+        "135°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1080/8 = 135.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "qa8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "ABCD is a parallelogram. Angle A is 65°. What is angle B?",
+      "latex": "\\text{ABCD is a parallelogram. Angle A is 65\\text{\\textdegree}.}\\\\ \\text{What is angle B?}",
+      "options": [
+        "25^{\\circ}",
+        "295^{\\circ}",
+        "115^{\\circ}",
+        "65^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A and B are next to each other, so they add to 180°: 180 − 65 = 115.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "ABCD is a parallelogram. Angle A is 65°. Type angle C. Type the number only.",
+      "latex": "\\text{ABCD is a parallelogram. Angle A is 65\\text{\\textdegree}.}\\\\ \\text{Type angle C. Type the number only.}",
+      "acceptedAnswers": [
+        "65",
+        "65°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A and C are opposite, so they are equal.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles in the ratio 1 : 2 : 3 : 4. What is the largest angle?",
+      "latex": "\\text{A quadrilateral has angles}\\\\ \\text{in the ratio 1 : 2 : 3 : 4.}\\\\ \\text{What is the largest angle?}",
+      "options": [
+        "160^{\\circ}",
+        "144^{\\circ}",
+        "90^{\\circ}",
+        "120^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "10 parts = 360°, so 1 part = 36°. 4 × 36 = 144.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has a diagonal that makes a 35° angle with one side. What is the angle where the diagonals cross?",
+      "latex": "\\text{A rhombus has a diagonal that}\\\\ \\text{makes a 35\\text{\\textdegree} angle with one side.}\\\\ \\text{What is the angle where the diagonals cross?}",
+      "options": [
+        "55^{\\circ}",
+        "35^{\\circ}",
+        "70^{\\circ}",
+        "90^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The diagonals of a rhombus always cross at 90°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has one angle of 50°. Type the size of the angle next to it. Type the number only.",
+      "latex": "\\text{A rhombus has one angle of 50\\text{\\textdegree}.}\\\\ \\text{Type the size of the angle next to it.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "130",
+        "130°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A rhombus is a parallelogram, so next-door angles add to 180°: 130.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles x°, 2x°, x° and 2x°. What is x?",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles x\\text{\\textdegree}, 2x\\text{\\textdegree}, x\\text{\\textdegree} and 2x\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "60",
+        "45",
+        "90",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "6x = 360, so x = 60.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which name fits best? A quadrilateral has opposite sides parallel and all angles 90°, but its sides are not all equal.",
+      "latex": "\\text{Which name fits best?}\\\\ \\text{A quadrilateral has opposite sides parallel and}\\\\ \\text{all angles 90\\text{\\textdegree}, but its sides are not all equal.}",
+      "options": [
+        "\\text{Kite}",
+        "\\text{Rhombus}",
+        "\\text{Rectangle}",
+        "\\text{Square}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Right angles and parallel opposite sides, but sides not all equal: a rectangle.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A polygon has an angle sum of 900°. Type how many sides it has.",
+      "latex": "\\text{A polygon has an angle sum of 900\\text{\\textdegree}.}\\\\ \\text{Type how many sides it has.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(n − 2) × 180 = 900, so n − 2 = 5 and n = 7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Ali says a quadrilateral with four 90° angles must be a square. Is Ali right?",
+      "latex": "\\text{Ali says a quadrilateral with}\\\\ \\text{four 90\\text{\\textdegree} angles must be a square.}\\\\ \\text{Is Ali right?}",
+      "options": [
+        "\\text{No, it could be a rectangle}",
+        "\\text{Yes, always}",
+        "\\text{No, it could be a kite}",
+        "\\text{No, it could be a trapezium}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A rectangle also has four right angles but its sides need not be equal.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An isosceles trapezium has one bottom angle of 72°. What is the other bottom angle?",
+      "latex": "\\text{An isosceles trapezium has}\\\\ \\text{one bottom angle of 72\\text{\\textdegree}.}\\\\ \\text{What is the other bottom angle?}",
+      "options": [
+        "18^{\\circ}",
+        "108^{\\circ}",
+        "144^{\\circ}",
+        "72^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "An isosceles trapezium has equal base angles.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An isosceles trapezium has one bottom angle of 72°. Type each top angle. Type the number only.",
+      "latex": "\\text{An isosceles trapezium has}\\\\ \\text{one bottom angle of 72\\text{\\textdegree}.}\\\\ \\text{Type each top angle. Type the number only.}",
+      "acceptedAnswers": [
+        "108",
+        "108°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Co-interior angles: 180 − 72 = 108. Both top angles are equal.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has two equal angles of 105°. A third angle is 40°. What is the fourth?",
+      "latex": "\\text{A kite has two equal angles of 105\\text{\\textdegree}.}\\\\ \\text{A third angle is 40\\text{\\textdegree}. What is the fourth?}",
+      "options": [
+        "40^{\\circ}",
+        "110^{\\circ}",
+        "105^{\\circ}",
+        "150^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "360 − 105 − 105 − 40 = 110.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle’s diagonals cross. One angle where they cross is 64°. What are the other angles there?",
+      "latex": "\\text{A rectangle’s diagonals cross.}\\\\ \\text{One angle where they cross is 64\\text{\\textdegree}.}\\\\ \\text{What are the other angles there?}",
+      "options": [
+        "116^{\\circ},\\ 90^{\\circ},\\ 90^{\\circ}",
+        "26^{\\circ},\\ 64^{\\circ},\\ 26^{\\circ}",
+        "64^{\\circ},\\ 116^{\\circ},\\ 116^{\\circ}",
+        "64^{\\circ},\\ 64^{\\circ},\\ 64^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vertically opposite angles are equal and angles on a line add to 180°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A regular polygon has angles of 140°. Type how many sides it has.",
+      "latex": "\\text{A regular polygon has angles of 140\\text{\\textdegree}.}\\\\ \\text{Type how many sides it has.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each outside angle = 40°. 360/40 = 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The angles of a quadrilateral are 75°, 105°, 75° and 105°, with equal angles opposite. Which shape could it be?",
+      "latex": "\\text{The angles of a quadrilateral}\\\\ \\text{are 75\\text{\\textdegree}, 105\\text{\\textdegree}, 75\\text{\\textdegree} and 105\\text{\\textdegree},}\\\\ \\text{with equal angles opposite.}\\\\ \\text{Which shape could it be?}",
+      "options": [
+        "\\text{Trapezium with no equal angles}",
+        "\\text{Square}",
+        "\\text{Rectangle}",
+        "\\text{Parallelogram}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Opposite angles equal is a property of a parallelogram.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What do the outside (exterior) angles of any polygon add to, taking one at each corner?",
+      "latex": "\\text{What do the outside (exterior) angles of any}\\\\ \\text{polygon add to, taking one at each corner?}",
+      "options": [
+        "360^{\\circ}",
+        "720^{\\circ}",
+        "540^{\\circ}",
+        "180^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Walking around a polygon turns you through one full turn, 360°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Each exterior angle of a regular polygon is 30°. Type how many sides it has.",
+      "latex": "\\text{Each exterior angle of a regular polygon is 30\\text{\\textdegree}.}\\\\ \\text{Type how many sides it has.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "360/30 = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium ABCD has AB parallel to DC. Angle A is 110° and angle D is x°. What is x?",
+      "latex": "\\text{A trapezium ABCD has AB parallel to DC.}\\\\ \\text{Angle A is 110\\text{\\textdegree} and angle D is x\\text{\\textdegree}. What is x?}",
+      "options": [
+        "250",
+        "70",
+        "110",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "A and D are co-interior between the parallel sides: 180 − 110 = 70.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles (x + 10)°, (x + 20)°, (x + 30)° and (x + 40)°. What is x?",
+      "latex": "\\text{A quadrilateral has angles (x + 10)\\text{\\textdegree},}\\\\ \\text{(x + 20)\\text{\\textdegree}, (x + 30)\\text{\\textdegree} and (x + 40)\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "75",
+        "90",
+        "55",
+        "65"
+      ],
+      "correctIndex": 3,
+      "explanation": "4x + 100 = 360, so 4x = 260 and x = 65.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A quadrilateral has angles x°, 2x°, 3x° and 90°. Type x.",
+      "latex": "\\text{A quadrilateral has}\\\\ \\text{angles x\\text{\\textdegree}, 2x\\text{\\textdegree}, 3x\\text{\\textdegree} and 90\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6x + 90 = 360, so 6x = 270 and x = 45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the angle sum of a decagon (10 sides)?",
+      "latex": "\\text{What is the angle sum of a decagon (10 sides)?}",
+      "options": [
+        "1260^{\\circ}",
+        "1080^{\\circ}",
+        "1440^{\\circ}",
+        "1800^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "(10 − 2) × 180 = 1440.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is each angle of a regular decagon?",
+      "latex": "\\text{What is each angle of a regular decagon?}",
+      "options": [
+        "144^{\\circ}",
+        "36^{\\circ}",
+        "140^{\\circ}",
+        "150^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "1440/10 = 144.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the angle sum of a 12-sided polygon. Type the number only.",
+      "latex": "\\text{Type the angle sum of a 12-sided polygon.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "1800",
+        "1800°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(12 − 2) × 180 = 1800.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the most exact name for a parallelogram with equal diagonals?",
+      "latex": "\\text{Which is the most exact name for a parallelogram}\\\\ \\text{with equal diagonals?}",
+      "options": [
+        "\\text{Trapezium}",
+        "\\text{Rectangle}",
+        "\\text{Rhombus}",
+        "\\text{Kite}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A parallelogram whose diagonals are equal is a rectangle.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the most exact name for a parallelogram whose diagonals cross at right angles?",
+      "latex": "\\text{Which is the most exact name for a parallelogram}\\\\ \\text{whose diagonals cross at right angles?}",
+      "options": [
+        "\\text{Trapezium}",
+        "\\text{Rectangle}",
+        "\\text{Rhombus}",
+        "\\text{Kite}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A parallelogram with perpendicular diagonals is a rhombus.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a parallelogram, one angle is 40° more than the angle next to it. What is the smaller angle?",
+      "latex": "\\text{In a parallelogram, one angle is 40\\text{\\textdegree}}\\\\ \\text{more than the angle next to it.}\\\\ \\text{What is the smaller angle?}",
+      "options": [
+        "40^{\\circ}",
+        "70^{\\circ}",
+        "140^{\\circ}",
+        "110^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "x + x + 40 = 180, so x = 70.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a parallelogram, one angle is 40° more than the angle next to it. Type the larger angle. Type the number only.",
+      "latex": "\\text{In a parallelogram, one angle is 40\\text{\\textdegree}}\\\\ \\text{more than the angle next to it.}\\\\ \\text{Type the larger angle. Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x + (x + 40) = 180 gives x = 70. Larger = 110.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each exterior angle of a regular polygon is 24°. How many sides does it have?",
+      "latex": "\\text{Each exterior angle of a regular polygon is 24\\text{\\textdegree}.}\\\\ \\text{How many sides does it have?}",
+      "options": [
+        "18",
+        "12",
+        "15",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "360/24 = 15.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is each exterior angle of a regular octagon?",
+      "latex": "\\text{What is each exterior angle of a regular octagon?}",
+      "options": [
+        "60^{\\circ}",
+        "45^{\\circ}",
+        "40^{\\circ}",
+        "135^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "360/8 = 45.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A regular polygon has 20 sides. Type each interior angle. Type the number only.",
+      "latex": "\\text{A regular polygon has 20 sides.}\\\\ \\text{Type each interior angle. Type the number only.}",
+      "acceptedAnswers": [
+        "162",
+        "162°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Exterior = 360/20 = 18. Interior = 180 − 18 = 162.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is false?",
+      "latex": "\\text{Which statement is false?}",
+      "options": [
+        "\\text{Every kite is a rhombus}",
+        "\\text{Every rectangle is a parallelogram}",
+        "\\text{Every square is a rectangle}",
+        "\\text{Every square is a rhombus}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A kite’s two pairs of equal sides need not all be equal, so a kite need not be a rhombus.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pentagon has angles x°, x°, x°, 120° and 120°. What is x?",
+      "latex": "\\text{A pentagon has}\\\\ \\text{angles x\\text{\\textdegree}, x\\text{\\textdegree}, x\\text{\\textdegree}, 120\\text{\\textdegree} and 120\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "100",
+        "108",
+        "120",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "3x + 240 = 540, so 3x = 300 and x = 100.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A hexagon has angles 2x°, 2x°, 2x°, x°, x° and x°. Type x.",
+      "latex": "\\text{A hexagon has}\\\\ \\text{angles 2x\\text{\\textdegree}, 2x\\text{\\textdegree}, 2x\\text{\\textdegree}, x\\text{\\textdegree}, x\\text{\\textdegree} and x\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "9x = 720, so x = 80.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Can a regular polygon have interior angles of 130°?",
+      "latex": "\\text{Can a regular polygon have interior}\\\\ \\text{angles of 130\\text{\\textdegree}?}",
+      "options": [
+        "\\text{No, angles must be under 120°}",
+        "\\text{Yes, it has 7 sides}",
+        "\\text{Yes, it has 9 sides}",
+        "\\text{No, 360/50 is not a whole number}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exterior angle = 50°, and 360/50 = 7.2 is not a whole number.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has angles 4x°, 4x°, 3x° and 7x°. What is the largest angle?",
+      "latex": "\\text{A kite has angles 4x\\text{\\textdegree}, 4x\\text{\\textdegree}, 3x\\text{\\textdegree} and 7x\\text{\\textdegree}.}\\\\ \\text{What is the largest angle?}",
+      "options": [
+        "120^{\\circ}",
+        "80^{\\circ}",
+        "160^{\\circ}",
+        "140^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "18x = 360, so x = 20. 7 × 20 = 140.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has angles 4x°, 4x°, 3x° and 7x°. Type x.",
+      "latex": "\\text{A kite has angles 4x\\text{\\textdegree}, 4x\\text{\\textdegree}, 3x\\text{\\textdegree} and 7x\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18x = 360, so x = 20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "qa8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "ABCD is a parallelogram. Angle A = (3x + 10)° and angle C = (5x − 30)°. What is x?",
+      "latex": "\\text{ABCD is a parallelogram.}\\\\ \\text{Angle A = (3x + 10)\\text{\\textdegree} and angle C = (5x − 30)\\text{\\textdegree}.}\\\\ \\text{What is x?}",
+      "options": [
+        "25",
+        "10",
+        "20",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Opposite angles are equal: 3x + 10 = 5x − 30, so 2x = 40 and x = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "ABCD is a parallelogram. Angle A = (3x + 10)° and angle C = (5x − 30)°. Type angle B. Type the number only.",
+      "latex": "\\text{ABCD is a parallelogram.}\\\\ \\text{Angle A = (3x + 10)\\text{\\textdegree} and angle C = (5x − 30)\\text{\\textdegree}.}\\\\ \\text{Type angle B. Type the number only.}",
+      "acceptedAnswers": [
+        "110",
+        "110°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x = 20, so A = 70. B = 180 − 70 = 110.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has AB parallel to DC. Angle A = (2x + 20)° and angle D = (x + 40)°. What is angle A?",
+      "latex": "\\text{A trapezium has AB parallel to DC.}\\\\ \\text{Angle A = (2x + 20)\\text{\\textdegree} and angle D = (x + 40)\\text{\\textdegree}.}\\\\ \\text{What is angle A?}",
+      "options": [
+        "120^{\\circ}",
+        "80^{\\circ}",
+        "100^{\\circ}",
+        "40^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Co-interior: 3x + 60 = 180, so x = 40. A = 100.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A regular polygon’s interior angle is 4 times its exterior angle. How many sides does it have?",
+      "latex": "\\text{A regular polygon’s interior angle}\\\\ \\text{is 4 times its exterior angle.}\\\\ \\text{How many sides does it have?}",
+      "options": [
+        "8",
+        "5",
+        "12",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exterior x, interior 4x: 5x = 180, so x = 36. 360/36 = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A regular polygon’s interior angle is 2 times its exterior angle. Type how many sides it has.",
+      "latex": "\\text{A regular polygon’s interior angle}\\\\ \\text{is 2 times its exterior angle.}\\\\ \\text{Type how many sides it has.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3x = 180, so exterior = 60. 360/60 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a rhombus ABCD, angle ABC = 120°. The diagonal BD is drawn. What is angle ABD?",
+      "latex": "\\text{In a rhombus ABCD, angle ABC = 120\\text{\\textdegree}.}\\\\ \\text{The diagonal BD is drawn. What is angle ABD?}",
+      "options": [
+        "30^{\\circ}",
+        "60^{\\circ}",
+        "120^{\\circ}",
+        "90^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A diagonal of a rhombus cuts its angle in half: 120/2 = 60.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In rhombus ABCD, angle DAB = 70°. What is angle ABD?",
+      "latex": "\\text{In rhombus ABCD, angle DAB = 70\\text{\\textdegree}.}\\\\ \\text{What is angle ABD?}",
+      "options": [
+        "55^{\\circ}",
+        "35^{\\circ}",
+        "70^{\\circ}",
+        "110^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Triangle ABD is isosceles (AB = AD), so ABD = (180 − 70)/2 = 55.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square ABCD has diagonal AC. Point E on BC makes angle BAE = 20°. Type angle EAC. Type the number only.",
+      "latex": "\\text{A square ABCD has diagonal AC.}\\\\ \\text{Point E on BC makes angle BAE = 20\\text{\\textdegree}.}\\\\ \\text{Type angle EAC. Type the number only.}",
+      "acceptedAnswers": [
+        "25",
+        "25°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angle BAC = 45°. 45 − 20 = 25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The angle sum of a polygon is 2340°. How many sides does it have?",
+      "latex": "\\text{The angle sum of a polygon is 2340\\text{\\textdegree}.}\\\\ \\text{How many sides does it have?}",
+      "options": [
+        "14",
+        "13",
+        "16",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "2340/180 = 13 = n − 2, so n = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A regular polygon has interior angles of 156°. How many sides does it have?",
+      "latex": "\\text{A regular polygon has interior angles of 156\\text{\\textdegree}.}\\\\ \\text{How many sides does it have?}",
+      "options": [
+        "10",
+        "15",
+        "12",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exterior = 24°. 360/24 = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type how many diagonals can be drawn from one corner of a 9-sided polygon.",
+      "latex": "\\text{Type how many diagonals can be drawn from one}\\\\ \\text{corner of a 9-sided polygon.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Not to itself or its 2 neighbours: 9 − 3 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite ABCD has AB = AD and CB = CD. Angle A = 80° and angle C = 50°. What is angle B?",
+      "latex": "\\text{A kite ABCD has AB = AD and CB = CD.}\\\\ \\text{Angle A = 80\\text{\\textdegree} and angle C = 50\\text{\\textdegree}.}\\\\ \\text{What is angle B?}",
+      "options": [
+        "105^{\\circ}",
+        "125^{\\circ}",
+        "115^{\\circ}",
+        "130^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "B = D. 360 − 80 − 50 = 230. 230/2 = 115.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which reason shows the opposite angles of a parallelogram are equal?",
+      "latex": "\\text{Which reason shows the opposite angles of a}\\\\ \\text{parallelogram are equal?}",
+      "options": [
+        "\\text{All sides are equal}",
+        "\\text{Each pair of next-door angles is co-interior and adds to 180°}",
+        "\\text{All angles are 90°}",
+        "\\text{The diagonals are equal}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A + B = 180 and B + C = 180, so A = C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A pentagon has angles 3x°, 3x°, 2x°, 2x° and 2x°. Type the largest angle. Type the number only.",
+      "latex": "\\text{A pentagon has}\\\\ \\text{angles 3x\\text{\\textdegree}, 3x\\text{\\textdegree}, 2x\\text{\\textdegree}, 2x\\text{\\textdegree} and 2x\\text{\\textdegree}.}\\\\ \\text{Type the largest angle. Type the number only.}",
+      "acceptedAnswers": [
+        "135",
+        "135°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12x = 540, so x = 45. 3 × 45 = 135.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Three angles of a quadrilateral are equal and the fourth is 30° more than each of them. What is the fourth angle?",
+      "latex": "\\text{Three angles of a quadrilateral are equal and}\\\\ \\text{the fourth is 30\\text{\\textdegree} more than each of them.}\\\\ \\text{What is the fourth angle?}",
+      "options": [
+        "112.5^{\\circ}",
+        "90^{\\circ}",
+        "82.5^{\\circ}",
+        "120^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "4x + 30 = 360, so x = 82.5. Fourth = 112.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Can a quadrilateral have angles 100°, 100°, 100° and 70°?",
+      "latex": "\\text{Can a quadrilateral have}\\\\ \\text{angles 100\\text{\\textdegree}, 100\\text{\\textdegree}, 100\\text{\\textdegree} and 70\\text{\\textdegree}?}",
+      "options": [
+        "\\text{Yes, it is a trapezium}",
+        "\\text{No, a quadrilateral can’t have obtuse angles}",
+        "\\text{Yes, it is a kite}",
+        "\\text{No, they add to 370°}"
+      ],
+      "correctIndex": 3,
+      "explanation": "100 + 100 + 100 + 70 = 370, not 360.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A hexagon has two angles of 90° and the other four are equal. Type each of the equal angles. Type the number only.",
+      "latex": "\\text{A hexagon has two angles of 90\\text{\\textdegree}}\\\\ \\text{and the other four are equal.}\\\\ \\text{Type each of the equal angles.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "135",
+        "135°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "720 − 180 = 540. 540/4 = 135.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many sides has a polygon whose angle sum is twice that of a hexagon?",
+      "latex": "\\text{How many sides has a polygon whose angle sum is}\\\\ \\text{twice that of a hexagon?}",
+      "options": [
+        "10",
+        "14",
+        "8",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hexagon 720, so 1440. 1440/180 = 8 = n − 2, n = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "qa8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "ABCD is a parallelogram. The diagonal AC makes angle BAC = 30° and angle CAD = 45°. What is angle ABC?",
+      "latex": "\\text{ABCD is a parallelogram.}\\\\ \\text{The diagonal AC makes angle BAC}\\\\ \\text{= 30\\text{\\textdegree} and angle CAD = 45\\text{\\textdegree}.}\\\\ \\text{What is angle ABC?}",
+      "options": [
+        "135^{\\circ}",
+        "75^{\\circ}",
+        "105^{\\circ}",
+        "90^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Angle BAD = 75°. B is next to A, so B = 180 − 75 = 105.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "ABCD is a parallelogram. Angle BAC = 30° and angle CAD = 45°. Type angle BCD. Type the number only.",
+      "latex": "\\text{ABCD is a parallelogram.}\\\\ \\text{Angle BAC = 30\\text{\\textdegree} and angle CAD = 45\\text{\\textdegree}.}\\\\ \\text{Type angle BCD. Type the number only.}",
+      "acceptedAnswers": [
+        "75",
+        "75°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Angle BAD = 75°, and C is opposite A, so C = 75.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium ABCD has AB parallel to DC and AD = BC. Angle ADC = 64°. What is angle DAB?",
+      "latex": "\\text{A trapezium ABCD has AB}\\\\ \\text{parallel to DC and AD = BC.}\\\\ \\text{Angle ADC = 64\\text{\\textdegree}. What is angle DAB?}",
+      "options": [
+        "116^{\\circ}",
+        "64^{\\circ}",
+        "26^{\\circ}",
+        "128^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Co-interior with D: 180 − 64 = 116.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In a kite ABCD with AB = AD and CB = CD, the diagonals cross at E. Angle BAE = 25°. What is angle ABE?",
+      "latex": "\\text{In a kite ABCD with AB = AD and}\\\\ \\text{CB = CD, the diagonals cross at E.}\\\\ \\text{Angle BAE = 25\\text{\\textdegree}. What is angle ABE?}",
+      "options": [
+        "65^{\\circ}",
+        "55^{\\circ}",
+        "25^{\\circ}",
+        "90^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The diagonals of a kite cross at 90°. In triangle ABE: 180 − 90 − 25 = 65.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a kite ABCD with AB = AD and CB = CD, angle BAC = 25° and angle BCA = 40°. Type angle ABC. Type the number only.",
+      "latex": "\\text{In a kite ABCD with AB = AD and CB = CD,}\\\\ \\text{angle BAC = 25\\text{\\textdegree} and angle BCA = 40\\text{\\textdegree}.}\\\\ \\text{Type angle ABC. Type the number only.}",
+      "acceptedAnswers": [
+        "115",
+        "115°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "In triangle ABC: 180 − 25 − 40 = 115.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A regular hexagon and a square share a side. What is the angle between them at a shared corner, outside both shapes?",
+      "latex": "\\text{A regular hexagon and a square share a side.}\\\\ \\text{What is the angle between them at a shared corner,}\\\\ \\text{outside both shapes?}",
+      "options": [
+        "150^{\\circ}",
+        "210^{\\circ}",
+        "90^{\\circ}",
+        "120^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "360 − 120 − 90 = 150.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why can regular octagons and squares tile a floor, with two octagons and a square at each corner?",
+      "latex": "\\text{Why can regular octagons and squares tile a floor,}\\\\ \\text{with two octagons and a square at each corner?}",
+      "options": [
+        "\\text{135 + 135 + 90 = 180}",
+        "\\text{135 + 135 + 90 = 360}",
+        "\\text{120 + 120 + 90 = 360}",
+        "\\text{108 + 108 + 90 = 360}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each octagon angle is 135°, so 135 + 135 + 90 = 360°.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Regular pentagons are placed around a point. Type the gap left after three pentagons meet there. Type the number only.",
+      "latex": "\\text{Regular pentagons are placed around a point.}\\\\ \\text{Type the gap left after}\\\\ \\text{three pentagons meet there.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "36",
+        "36°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 108 = 324. 360 − 324 = 36.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In parallelogram PQRS, angle P = (4x)° and angle Q = (x + 30)°. What is angle R?",
+      "latex": "\\text{In parallelogram PQRS, angle P}\\\\ \\text{= (4x)\\text{\\textdegree} and angle Q = (x + 30)\\text{\\textdegree}.}\\\\ \\text{What is angle R?}",
+      "options": [
+        "30^{\\circ}",
+        "120^{\\circ}",
+        "150^{\\circ}",
+        "60^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "P + Q = 180: 5x + 30 = 180, so x = 30. R = P = 120.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A polygon has 7 sides. Six of its angles are 130°. What is the seventh?",
+      "latex": "\\text{A polygon has 7 sides.}\\\\ \\text{Six of its angles are 130\\text{\\textdegree}. What is the seventh?}",
+      "options": [
+        "140^{\\circ}",
+        "130^{\\circ}",
+        "120^{\\circ}",
+        "100^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sum = 900. 900 − 780 = 120.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The exterior angles of a pentagon are x°, 2x°, 3x°, 4x° and 5x°. Type x.",
+      "latex": "\\text{The exterior angles of a pentagon}\\\\ \\text{are x\\text{\\textdegree}, 2x\\text{\\textdegree}, 3x\\text{\\textdegree}, 4x\\text{\\textdegree} and 5x\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Exterior angles add to 360: 15x = 360, so x = 24.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quadrilateral has angles in the ratio 2 : 3 : 3 : 4. Which shape could it NOT be?",
+      "latex": "\\text{A quadrilateral has angles}\\\\ \\text{in the ratio 2 : 3 : 3 : 4.}\\\\ \\text{Which shape could it NOT be?}",
+      "options": [
+        "\\text{Trapezium}",
+        "\\text{Irregular quadrilateral}",
+        "\\text{Kite}",
+        "\\text{Parallelogram}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Angles are 60, 90, 90, 120. A parallelogram needs two pairs of equal opposite angles.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In square ABCD, point E is inside so that triangle ABE is equilateral. What is angle EAD?",
+      "latex": "\\text{In square ABCD, point E is inside}\\\\ \\text{so that triangle ABE is equilateral.}\\\\ \\text{What is angle EAD?}",
+      "options": [
+        "60^{\\circ}",
+        "45^{\\circ}",
+        "15^{\\circ}",
+        "30^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Angle BAD = 90°, angle BAE = 60°. 90 − 60 = 30.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In square ABCD, triangle ABE is equilateral with E inside. Type angle ADE. Type the number only.",
+      "latex": "\\text{In square ABCD, triangle ABE}\\\\ \\text{is equilateral with E inside.}\\\\ \\text{Type angle ADE. Type the number only.}",
+      "acceptedAnswers": [
+        "75",
+        "75°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "AD = AE, so triangle ADE is isosceles with angle DAE = 30°. (180 − 30)/2 = 75.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the smallest number of sides a regular polygon can have if each angle is more than 150°?",
+      "latex": "\\text{What is the smallest number of sides a regular}\\\\ \\text{polygon can have if each angle is more than 150\\text{\\textdegree}?}",
+      "options": [
+        "11",
+        "14",
+        "13",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exterior < 30°, so 360/n < 30 and n > 12. Smallest is 13.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia says the angle sum of a polygon is 1000°. Why can this not be true?",
+      "latex": "\\text{Mia says the angle sum of a polygon is 1000\\text{\\textdegree}.}\\\\ \\text{Why can this not be true?}",
+      "options": [
+        "\\text{Angle sums must be under 720°}",
+        "\\text{1000 is not a multiple of 180}",
+        "\\text{1000 is not a multiple of 360}",
+        "\\text{It is too big}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Angle sums are (n − 2) × 180, always a multiple of 180.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Each interior angle of a regular polygon is 165°. Type how many sides it has.",
+      "latex": "\\text{Each interior angle of a regular polygon is 165\\text{\\textdegree}.}\\\\ \\text{Type how many sides it has.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Exterior = 15°. 360/15 = 24.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "qa8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium ABCD has AB parallel to DC. Angle A = 3y° and angle D = 2y°. Angle B is 100°. What is angle C?",
+      "latex": "\\text{A trapezium ABCD has AB parallel to DC.}\\\\ \\text{Angle A = 3y\\text{\\textdegree} and angle D = 2y\\text{\\textdegree}.}\\\\ \\text{Angle B is 100\\text{\\textdegree}. What is angle C?}",
+      "options": [
+        "100^{\\circ}",
+        "108^{\\circ}",
+        "72^{\\circ}",
+        "80^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "B and C are co-interior: 180 − 100 = 80.",
+      "estimatedSeconds": 85
+    }
+  ]
+}
