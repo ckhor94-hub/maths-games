@@ -3,6 +3,8 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-16 — Year 8 stage 5 beta test results written — Muse
+
 ## 2026-12-16 — Algebrawl beta: Year 8 stage 6 topics — Claude
 
 - 5 new beta topics, 108 questions each, none live: Payments, interest and
