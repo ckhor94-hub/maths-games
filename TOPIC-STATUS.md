@@ -81,18 +81,24 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y8-21 | Complementary events | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`complementary-events-year8`) | Claude | – | 2026-12-15 | Stage 5. P(not A), probabilities summing to 1, "at least one" via the complement, expected counts. Percentage answers typed with or without %. |
 | Y8-23 | Statistics from displays | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`statistics-displays-year8`) | Claude | – | 2026-12-15 | Stage 5. Mean, median, mode and range from stem-and-leaf plots (empty stems shown) and frequency tables; outliers, missing values, comparing data sets. Builds on Y7-24/25 without repeating them. |
 | Y8-24 | Two-way tables and Venn diagrams | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`two-way-tables-venn-year8`) | Claude | – | 2026-12-15 | Stage 5. Completing tables, Venn diagrams in words, probabilities from both. "Of those who..." questions ask "what fraction of", not "given" (Y10 language). |
+| Y8-11 | Payments, interest and fees | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`payments-interest-fees-year8`) | Claude | – | 2026-12-16 | Stage 6. Card surcharges, lay-by, buy now pay later, simple interest I = P × r × years (whole and half years), fees as a percentage, comparing plans. |
+| Y8-15 | Quadrilaterals and angle reasoning | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`quadrilaterals-angles-year8`) | Claude | – | 2026-12-16 | Stage 6. Angle sum 360°, quadrilateral properties (inclusive definitions), polygon angle sums, regular polygons, exterior angles, parallel-line reasoning, tiling. |
+| Y8-16 | Congruence and transformations | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`congruence-transformations-year8`) | Claude | – | 2026-12-16 | Stage 6. Corresponding parts, SSS/SAS/ASA/AAS/RHS, AAA not enough, translations, reflections (axes and y = x), rotations about the origin, combined transformations. |
+| Y8-19 | International time zones | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`international-time-zones-year8`) | Claude | – | 2026-12-16 | Stage 6. UTC offsets always given in the question (no daylight-saving lookups), half-hour and 45-minute zones, flights across zones and days, the date line. Typed times in 24-hour form. |
+| Y8-22 | Two-event experiments | 8 | Algebrawl | 54 / 54 | 54 / 54 | in-beta | `beta-tests/algebrawl-quadratics/prototype/` (`two-event-experiments-year8`) | Claude | – | 2026-12-16 | Stage 6. Repeated experiments and simulations, relative frequency, expected vs observed, variation with sample size. Without replacement kept light: small sets listed by hand (SCSA v8 Year 8 has no without-replacement; AC v9 puts it in Year 9). |
 
 ## Coverage summary
 
 Update this section whenever a row reaches `live`.
 
 - Year 7: 28 of 28 topics live in the SCSA format (Algebrawl, 13 Dec).
-- Year 8: 10 of 26 topics live in the SCSA format (Algebrawl, stages 2 and 3, 15 Dec). 8 Algebrawl topics in beta (stage 4 measurement, stage 5 statistics).
+- Year 8: 10 of 26 topics live in the SCSA format (Algebrawl, stages 2 and 3, 15 Dec). 13 Algebrawl topics in beta (stage 4 measurement, stage 5 statistics, stage 6 mixed).
 
 ## Audit log
 
 Newest first. One line per Claude audit: date, topic and game, score, result.
 
+- 2026-12-16: Y8 stage 6 Algebrawl (beta): Payments, Quadrilaterals, Congruence, International time zones, Two-event experiments. Blind solve 540 questions: all keys matched; about 30 wording fixes (ambiguous "N times in all" trials, missing "a year" on interest rates, inclusive-definition options, a 3-4-5 triangle that also fits RHS). KaTeX 1980 strings, 0 errors. No ÷. Line-break check clean after a rewrap tweak (a continuation line no longer starts a new sentence partway along). No browser test: Muse to check clipping.
 - 2026-12-15: Y8 stage 5 Algebrawl (beta): Two-event probability, Complementary events, Statistics from displays, Two-way tables. Blind solve 432 questions: 4 wrong keys, 1 table whose totals didn't add up and 1 question with two right options, all fixed; about 70 wording fixes. KaTeX 1584 strings, 0 errors. No browser test (Muse checks clipping).
 - 2026-12-15: Y8 stage 3 Algebrawl (beta): Rational 9, Integers 9, Ratios 8.5, Percentage 8.5, Linear relationships 8. Blind solve 539/540 (1 key fixed). Line-break fixes applied to all 10 Y8 topics; every question renders in KaTeX.
 - 2026-12-14: Y8 stage 2 Algebrawl (beta): Index laws 9, Linear equations 9, Quadratics 8.5, Expanding 8, Simplifying 7. Fixes applied.

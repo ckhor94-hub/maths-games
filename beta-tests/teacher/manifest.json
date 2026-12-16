@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "teacherUrl": "https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/",
  "entries": [
   {
@@ -1274,6 +1274,111 @@
     "extension": 54
    },
    "topicFile": "../algebrawl-quadratics/prototype/topics/two-way-tables-venn-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "payments-interest-fees-year8",
+   "topicGroup": "payments-interest-fees-y8",
+   "title": "Payments, Interest and Fees",
+   "yearLevel": 8,
+   "strand": "Number and Algebra",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/payments-interest-fees-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "quadrilaterals-angles-year8",
+   "topicGroup": "quadrilaterals-angles-y8",
+   "title": "Quadrilaterals and Angle Reasoning",
+   "yearLevel": 8,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/quadrilaterals-angles-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "congruence-transformations-year8",
+   "topicGroup": "congruence-transformations-y8",
+   "title": "Congruence and Transformations",
+   "yearLevel": 8,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/congruence-transformations-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "international-time-zones-year8",
+   "topicGroup": "international-time-zones-y8",
+   "title": "International Time Zones",
+   "yearLevel": 8,
+   "strand": "Measurement and Geometry",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/international-time-zones-year8.json",
+   "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+   "status": "sample-awaiting-teacher-approval"
+  },
+  {
+   "game": "algebrawl-quadratics",
+   "gameName": "Algebrawl Quadratics",
+   "note": "Beta: Year 8, three bosses with separate question sets",
+   "topic": "two-event-experiments-year8",
+   "topicGroup": "two-event-experiments-y8",
+   "title": "Two-Event Experiments",
+   "yearLevel": 8,
+   "strand": "Statistics and Probability",
+   "difficulties": [
+    "general",
+    "extension"
+   ],
+   "questionCounts": {
+    "general": 54,
+    "extension": 54
+   },
+   "topicFile": "../algebrawl-quadratics/prototype/topics/two-event-experiments-year8.json",
    "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/beta-tests/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
    "status": "sample-awaiting-teacher-approval"
   }

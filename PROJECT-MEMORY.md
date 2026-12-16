@@ -432,7 +432,7 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
   solution. Current assets are v24 (see `CHANGELOG.md`).
 
-## Year 8 Algebrawl (beta, 15 Dec 2026)
+## Year 8 Algebrawl (beta, 16 Dec 2026)
 
 - Stages 1 to 3 of the Year 8 plan done: 10 topics (Y8-01 to Y8-10),
   108 questions each, promoted live by Calvin on 15 Dec. Scores and notes
@@ -450,7 +450,13 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   Two-way tables and Venn diagrams (strand Statistics and Probability).
   Keys blind-solved and wording checked from the files; Muse handover
   `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE5-BETA-TEST.md` for
-  clipping and line breaks. Remaining stage (medium-fit topics) not started.
+  clipping and line breaks. Muse's stage 5 results not in the repo yet.
+- Stage 6 (16 Dec) in beta, none live: Y8-11 Payments, interest and fees,
+  Y8-15 Quadrilaterals and angle reasoning, Y8-16 Congruence and
+  transformations, Y8-19 International time zones, Y8-22 Two-event
+  experiments. Keys blind-solved (540 matched), wording checked from the
+  files; Muse handover `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE6-BETA-TEST.md`.
+  All planned Y8 Algebrawl stages done; Y8-17, 25, 26 skipped as low fit.
 - Muse handover: browser-check the 28 live Year 7 topics for clipping and
   awkward line breaks, results to
   `algebrawl-quadratics/testing/Y7-CLIPPING-RESULTS.md`; Claude then fixes

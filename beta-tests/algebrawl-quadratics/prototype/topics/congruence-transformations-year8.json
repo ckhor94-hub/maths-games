@@ -1,0 +1,1900 @@
+{
+  "slug": "congruence-transformations-year8",
+  "title": "Congruence and Transformations",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "con8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does it mean for two shapes to be congruent?",
+      "latex": "\\text{What does it mean for two shapes to be congruent?}",
+      "options": [
+        "\\text{Same area only}",
+        "\\text{Same shape and same size}",
+        "\\text{Same perimeter only}",
+        "\\text{Same shape, different size}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Congruent shapes match exactly: same shape and same size.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. Which side matches AB?",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{Which side matches AB?}",
+      "options": [
+        "QR",
+        "PR",
+        "BC",
+        "PQ"
+      ],
+      "correctIndex": 3,
+      "explanation": "A matches P and B matches Q, so AB matches PQ.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. Which angle matches angle C?",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{Which angle matches angle C?}",
+      "options": [
+        "\\text{Angle A}",
+        "\\text{Angle P}",
+        "\\text{Angle R}",
+        "\\text{Angle Q}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The third letters match: C and R.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. AB = 7 cm. Type the length of PQ in cm.",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{AB = 7 cm. Type the length of PQ in cm.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Matching sides of congruent shapes are equal.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation changes the size of a shape?",
+      "latex": "\\text{Which transformation changes the size of a shape?}",
+      "options": [
+        "\\text{Enlargement}",
+        "\\text{Reflection}",
+        "\\text{Translation}",
+        "\\text{Rotation}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Translations, reflections and rotations keep the size, so the image is congruent. An enlargement does not.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation slides a shape without turning or flipping it?",
+      "latex": "\\text{Which transformation slides a shape without}\\\\ \\text{turning or flipping it?}",
+      "options": [
+        "\\text{Translation}",
+        "\\text{Rotation}",
+        "\\text{Reflection}",
+        "\\text{Enlargement}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A translation is a slide.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. Angle A = 50°. Type angle P. Type the number only.",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{Angle A = 50\\text{\\textdegree}. Type angle P.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "50",
+        "50°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Matching angles of congruent shapes are equal.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (2, 5) is translated 3 units right. Where does it go?",
+      "latex": "\\text{The point (2, 5) is translated 3 units right.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(5, 5)",
+        "(2, 8)",
+        "(5, 8)",
+        "(-1, 5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Right adds 3 to x: (5, 5).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (4, 1) is reflected in the y-axis. Where does it go?",
+      "latex": "\\text{The point (4, 1) is reflected in the y-axis.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(-4, -1)",
+        "(-4, 1)",
+        "(4, -1)",
+        "(1, 4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting in the y-axis changes the sign of x.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (3, −2) is translated 4 units up. Type the new y-coordinate.",
+      "latex": "\\text{The point (3, −2) is translated 4 units up.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−2 + 4 = 2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles have sides 4 cm, 5 cm and 6 cm. Which test shows they are congruent?",
+      "latex": "\\text{Two triangles have sides 4 cm, 5 cm and 6 cm.}\\\\ \\text{Which test shows they are congruent?}",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "SAS"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three pairs of equal sides: SSS.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which test uses two sides and the angle between them?",
+      "latex": "\\text{Which test uses two sides and the}\\\\ \\text{angle between them?}",
+      "options": [
+        "SSS",
+        "RHS",
+        "ASA",
+        "SAS"
+      ],
+      "correctIndex": 3,
+      "explanation": "SAS means side, angle (between), side.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. QR = 9 cm. Type the length of BC in cm.",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{QR = 9 cm. Type the length of BC in cm.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "QR matches BC.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which test is only for right-angled triangles?",
+      "latex": "\\text{Which test is only for right-angled triangles?}",
+      "options": [
+        "SSS",
+        "SAS",
+        "RHS",
+        "ASA"
+      ],
+      "correctIndex": 2,
+      "explanation": "RHS: right angle, hypotenuse, side.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is rotated 180°. Is the image congruent to the shape?",
+      "latex": "\\text{A shape is rotated 180\\text{\\textdegree}.}\\\\ \\text{Is the image congruent to the shape?}",
+      "options": [
+        "\\text{No, rotations change size}",
+        "\\text{Yes, rotations keep size and shape}",
+        "\\text{Only if it is a square}",
+        "\\text{No, it is upside down}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rotations keep size and shape, so the image is congruent.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (−3, 2) is reflected in the x-axis. Type the new y-coordinate.",
+      "latex": "\\text{The point (−3, 2) is reflected in the x-axis.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflecting in the x-axis changes the sign of y: (−3, −2).",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (6, 1) is translated 5 units left. Type the new x-coordinate.",
+      "latex": "\\text{The point (6, 1) is translated 5 units left.}\\\\ \\text{Type the new x-coordinate.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 − 5 = 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of shapes must be congruent?",
+      "latex": "\\text{Which pair of shapes must be congruent?}",
+      "options": [
+        "\\text{Two circles}",
+        "\\text{Two rectangles with area 12 cm²}",
+        "\\text{Two triangles with angles 60°, 60°, 60°}",
+        "\\text{Two squares with sides of 4 cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two squares with the same side length are identical.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "con8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle DEF is congruent to triangle XYZ, in that order. Which side matches EF?",
+      "latex": "\\text{Triangle DEF is congruent to}\\\\ \\text{triangle XYZ, in that order.}\\\\ \\text{Which side matches EF?}",
+      "options": [
+        "XZ",
+        "YZ",
+        "DF",
+        "XY"
+      ],
+      "correctIndex": 1,
+      "explanation": "E matches Y and F matches Z.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle DEF is congruent to triangle XYZ, in that order. DF = 11 cm. Type XZ in cm.",
+      "latex": "\\text{Triangle DEF is congruent to}\\\\ \\text{triangle XYZ, in that order.}\\\\ \\text{DF = 11 cm. Type XZ in cm.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "DF matches XZ.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (1, 3) is reflected in the x-axis, then translated 2 units right. Where does it end?",
+      "latex": "\\text{The point (1, 3) is reflected in the}\\\\ \\text{x-axis, then translated 2 units right.}\\\\ \\text{Where does it end?}",
+      "options": [
+        "(3, -3)",
+        "(-1, -3)",
+        "(3, 3)",
+        "(1, -1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflect: (1, −3). Then right 2: (3, −3).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (2, −1) is rotated 180° about the origin. Where does it go?",
+      "latex": "\\text{The point (2, −1) is}\\\\ \\text{rotated 180\\text{\\textdegree} about the origin.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(-2, -1)",
+        "(1, -2)",
+        "(-2, 1)",
+        "(2, 1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 180° rotation changes the sign of both coordinates.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The point (4, 2) is reflected in the y-axis, then translated 3 units down. Type the new y-coordinate.",
+      "latex": "\\text{The point (4, 2) is reflected in the}\\\\ \\text{y-axis, then translated 3 units down.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflect: (−4, 2). Down 3: (−4, −1).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles have two pairs of equal angles and the side between them equal. Which test is this?",
+      "latex": "\\text{Two triangles have two pairs of equal}\\\\ \\text{angles and the side between them equal.}\\\\ \\text{Which test is this?}",
+      "options": [
+        "RHS",
+        "ASA",
+        "SAS",
+        "SSS"
+      ],
+      "correctIndex": 1,
+      "explanation": "Angle, side (between), angle: ASA.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has AB = 5, BC = 6 and angle B = 40°. Triangle PQR has PQ = 5, QR = 6 and angle Q = 40°. Which test shows they are congruent?",
+      "latex": "\\text{Triangle ABC has AB = 5,}\\\\ \\text{BC = 6 and angle B = 40\\text{\\textdegree}.}\\\\ \\text{Triangle PQR has PQ = 5,}\\\\ \\text{QR = 6 and angle Q = 40\\text{\\textdegree}.}\\\\ \\text{Which test shows they are congruent?}",
+      "options": [
+        "SSS",
+        "ASA",
+        "RHS",
+        "SAS"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two sides and the angle between them: SAS.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two right-angled triangles both have hypotenuse 13 cm and one other side 5 cm. Which test shows they are congruent?",
+      "latex": "\\text{Two right-angled triangles both have}\\\\ \\text{hypotenuse 13 cm and one other side 5 cm.}\\\\ \\text{Which test shows they are congruent?}",
+      "options": [
+        "RHS",
+        "SAS",
+        "ASA",
+        "SSS"
+      ],
+      "correctIndex": 0,
+      "explanation": "Right angle, hypotenuse and a side: RHS.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle KLM is congruent to triangle RST, in that order. Angle L = 72°. Type angle S. Type the number only.",
+      "latex": "\\text{Triangle KLM is congruent to}\\\\ \\text{triangle RST, in that order.}\\\\ \\text{Angle L = 72\\text{\\textdegree}. Type angle S.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "72",
+        "72°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "L matches S.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has vertices (1, 1), (3, 1) and (1, 4). It is translated 2 left and 1 up. Which vertex is (−1, 2)?",
+      "latex": "\\text{A triangle has vertices (1,}\\\\ \\text{1), (3, 1) and (1, 4).}\\\\ \\text{It is translated 2 left and 1 up.}\\\\ \\text{Which vertex is (−1, 2)?}",
+      "options": [
+        "\\text{The image of (3, 1)}",
+        "\\text{The image of (1, 4)}",
+        "\\text{None of them}",
+        "\\text{The image of (1, 1)}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1, 1) moves to (1 − 2, 1 + 1) = (−1, 2).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which single transformation maps (3, 2) to (−3, 2)?",
+      "latex": "\\text{Which single transformation maps (3,}\\\\ \\text{2) to (−3, 2)?}",
+      "options": [
+        "\\text{Rotation of 180° about the origin}",
+        "\\text{Translation 3 units left}",
+        "\\text{Reflection in the y-axis}",
+        "\\text{Reflection in the x-axis}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only the x sign changes: reflection in the y-axis.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(5, −3) is rotated 180° about the origin. Type the x-coordinate of the image.",
+      "latex": "\\text{(5, −3) is rotated 180\\text{\\textdegree} about the origin.}\\\\ \\text{Type the x-coordinate of the image.}",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180° rotation: (−5, 3).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which single transformation maps (2, 4) to (−2, −4)?",
+      "latex": "\\text{Which single transformation maps (2,}\\\\ \\text{4) to (−2, −4)?}",
+      "options": [
+        "\\text{Rotation of 180° about the origin}",
+        "\\text{Reflection in the y-axis}",
+        "\\text{Translation 4 units down}",
+        "\\text{Reflection in the x-axis}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both signs change: a 180° rotation about the origin.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, with the vertices in that order. Angle A = 35° and angle B = 85°. What is angle R?",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{PQR, with the vertices in that order.}\\\\ \\text{Angle A = 35\\text{\\textdegree} and angle B = 85\\text{\\textdegree}.}\\\\ \\text{What is angle R?}",
+      "options": [
+        "35^{\\circ}",
+        "60^{\\circ}",
+        "120^{\\circ}",
+        "85^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = 180 − 35 − 85 = 60, and R matches C.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two congruent rectangles each have a length of 8 cm and a perimeter of 26 cm. Type the width of each in cm.",
+      "latex": "\\text{Two congruent rectangles each have a}\\\\ \\text{length of 8 cm and a perimeter of 26 cm.}\\\\ \\text{Type the width of each in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × (8 + w) = 26, so 8 + w = 13 and w = 5.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which information is NOT enough to prove two triangles congruent?",
+      "latex": "\\text{Which information is NOT enough to prove two}\\\\ \\text{triangles congruent?}",
+      "options": [
+        "\\text{Two sides and the included angle}",
+        "\\text{Two angles and the included side}",
+        "\\text{Three pairs of equal sides}",
+        "\\text{Three pairs of equal angles}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equal angles alone give the same shape but possibly a different size (AAA).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is reflected and then translated. How does the image compare with the shape?",
+      "latex": "\\text{A shape is reflected and then translated.}\\\\ \\text{How does the image compare with the shape?}",
+      "options": [
+        "\\text{Bigger}",
+        "\\text{Exactly the same position}",
+        "\\text{Congruent, but flipped}",
+        "\\text{Smaller}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflections and translations keep size and shape. The reflection flips it.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(−2, 5) is reflected in the x-axis, then translated 6 units right. Type the new x-coordinate.",
+      "latex": "\\text{(−2, 5) is reflected in the x-axis,}\\\\ \\text{then translated 6 units right.}\\\\ \\text{Type the new x-coordinate.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflect: (−2, −5). Right 6: (4, −5).",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "con8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has AB = 6 cm, AC = 8 cm and angle A = 50°. Triangle XYZ has XY = 6 cm, XZ = 8 cm and angle Y = 50°. Are they congruent by SAS?",
+      "latex": "\\text{Triangle ABC has AB = 6 cm,}\\\\ \\text{AC = 8 cm and angle A = 50\\text{\\textdegree}.}\\\\ \\text{Triangle XYZ has XY = 6 cm,}\\\\ \\text{XZ = 8 cm and angle Y = 50\\text{\\textdegree}.}\\\\ \\text{Are they congruent by SAS?}",
+      "options": [
+        "\\text{No, the angle is not between the two sides}",
+        "\\text{Yes, SSS}",
+        "\\text{Yes, ASA}",
+        "\\text{Yes, SAS}"
+      ],
+      "correctIndex": 0,
+      "explanation": "In XYZ the 50° angle is at Y, not between XY and XZ, so SAS does not apply.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle DEF, in that order. AB = 4 cm, BC = 7 cm and AC = 9 cm. Type the perimeter of triangle DEF in cm.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle DEF, in that order.}\\\\ \\text{AB = 4 cm, BC = 7 cm and AC = 9 cm.}\\\\ \\text{Type the perimeter of triangle DEF in cm.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Congruent triangles have equal perimeters: 4 + 7 + 9 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rectangle ABCD has diagonal AC. Why are triangles ABC and CDA congruent?",
+      "latex": "\\text{Rectangle ABCD has diagonal AC.}\\\\ \\text{Why are triangles ABC and CDA congruent?}",
+      "options": [
+        "\\text{AB = CD, BC = DA and AC is shared}",
+        "\\text{All their angles are 90°}",
+        "\\text{They are not congruent}",
+        "\\text{They have the same area only}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opposite sides of a rectangle are equal and AC is shared: SSS.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (3, 4) is reflected in the y-axis and then in the x-axis. Which single transformation does the same?",
+      "latex": "\\text{The point (3, 4) is reflected in}\\\\ \\text{the y-axis and then in the x-axis.}\\\\ \\text{Which single transformation does the same?}",
+      "options": [
+        "\\text{Rotation of 180° about the origin}",
+        "\\text{No single transformation}",
+        "\\text{Reflection in the y-axis}",
+        "\\text{Translation 6 units left}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(3, 4) → (−3, 4) → (−3, −4), the same as a 180° rotation.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has a vertex at (2, 3). It is translated 4 units left, then reflected in the x-axis. Type the new y-coordinate.",
+      "latex": "\\text{A triangle has a vertex at (2, 3).}\\\\ \\text{It is translated 4 units left,}\\\\ \\text{then reflected in the x-axis.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Translate: (−2, 3). Reflect: (−2, −3).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kite ABCD has AB = AD and CB = CD. Which test shows triangles ABC and ADC are congruent?",
+      "latex": "\\text{Kite ABCD has AB = AD and CB = CD.}\\\\ \\text{Which test shows triangles ABC and ADC}\\\\ \\text{are congruent?}",
+      "options": [
+        "RHS",
+        "SAS",
+        "SSS",
+        "ASA"
+      ],
+      "correctIndex": 2,
+      "explanation": "AB = AD, CB = CD and AC is shared: SSS.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has angles 40° at A and 60° at B, and AB = 5 cm. Triangle PQR has angles 40° at P and 60° at Q, and PQ = 5 cm. Which test?",
+      "latex": "\\text{Triangle ABC has angles 40\\text{\\textdegree} at}\\\\ \\text{A and 60\\text{\\textdegree} at B, and AB = 5 cm.}\\\\ \\text{Triangle PQR has angles 40\\text{\\textdegree} at}\\\\ \\text{P and 60\\text{\\textdegree} at Q, and PQ = 5 cm.}\\\\ \\text{Which test?}",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "RHS"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two angles and the side between them: ASA.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangle 6 cm by 4 cm is rotated 90°. Type the area of the image in cm².",
+      "latex": "\\text{A rectangle 6 cm by 4 cm is rotated 90\\text{\\textdegree}.}\\\\ \\text{Type the area of the image in cm².}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rotation keeps the size: 6 × 4 = 24.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is translated 3 right and 2 down, then 1 left and 5 up. What single translation does the same?",
+      "latex": "\\text{A shape is translated 3 right}\\\\ \\text{and 2 down, then 1 left and 5 up.}\\\\ \\text{What single translation does the same?}",
+      "options": [
+        "\\text{2 left and 3 down}",
+        "\\text{4 right and 7 up}",
+        "\\text{3 right and 5 up}",
+        "\\text{2 right and 3 up}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Across: 3 − 1 = 2 right. Up: −2 + 5 = 3 up.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, M is the midpoint of BC and AB = AC. Why are triangles ABM and ACM congruent?",
+      "latex": "\\text{In triangle ABC, M is the}\\\\ \\text{midpoint of BC and AB = AC.}\\\\ \\text{Why are triangles ABM and ACM congruent?}",
+      "options": [
+        "\\text{They are not congruent}",
+        "\\text{SSS: AB = AC, BM = CM and AM is shared}",
+        "\\text{RHS: both have a right angle given}",
+        "\\text{AAA: all angles equal}"
+      ],
+      "correctIndex": 1,
+      "explanation": "AB = AC, BM = CM (midpoint) and AM is a shared side.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. Angle P = 90° and angle Q = 34°. Type angle C. Type the number only.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{Angle P = 90\\text{\\textdegree} and angle Q = 34\\text{\\textdegree}. Type angle C.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "56",
+        "56°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "R = 180 − 90 − 34 = 56, and C matches R.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The point (−1, 2) is translated 3 right, then rotated 180° about the origin. Where does it end?",
+      "latex": "\\text{The point (−1, 2) is translated 3 right,}\\\\ \\text{then rotated 180\\text{\\textdegree} about the origin.}\\\\ \\text{Where does it end?}",
+      "options": [
+        "(-2, 2)",
+        "(4, -2)",
+        "(-2, -2)",
+        "(2, -2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Translate: (2, 2). Rotate 180°: (−2, −2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
+      "options": [
+        "\\text{Triangles with equal angles are congruent}",
+        "\\text{Triangles with equal areas are congruent}",
+        "\\text{Congruent triangles must face the same way}",
+        "\\text{Congruent triangles have equal areas}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Congruent shapes are identical in size, so their areas match. The other statements can fail.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two congruent triangles have a total area of 30 cm². Type the area of one triangle in cm².",
+      "latex": "\\text{Two congruent triangles}\\\\ \\text{have a total area of 30 cm².}\\\\ \\text{Type the area of one triangle in cm².}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "30/2 = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is reflected in a line to give triangle A′B′C′. AB = 6 cm and angle B = 70°. What are A′B′ and angle B′?",
+      "latex": "\\text{Triangle ABC is reflected in a}\\\\ \\text{line to give triangle A′B′C′.}\\\\ \\text{AB = 6 cm and angle B = 70\\text{\\textdegree}.}\\\\ \\text{What are A′B′ and angle B′?}",
+      "options": [
+        "6\\text{ cm and }110^{\\circ}",
+        "3\\text{ cm and }70^{\\circ}",
+        "6\\text{ cm and }70^{\\circ}",
+        "12\\text{ cm and }70^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A reflection keeps lengths and angles.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle with vertices (0, 0), (4, 0) and (0, 3) is reflected in the y-axis. What is the image of (4, 0)?",
+      "latex": "\\text{A triangle with vertices (0, 0), (4, 0)}\\\\ \\text{and (0, 3) is reflected in the y-axis.}\\\\ \\text{What is the image of (4, 0)?}",
+      "options": [
+        "(0, -4)",
+        "(-4, 0)",
+        "(0, 4)",
+        "(4, 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflect in the y-axis: (−4, 0).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Parallelogram ABCD has diagonal BD. Triangles ABD and CDB are congruent. AB = 10 cm. Type the length of CD in cm.",
+      "latex": "\\text{Parallelogram ABCD has diagonal BD.}\\\\ \\text{Triangles ABD and CDB are congruent. AB = 10 cm.}\\\\ \\text{Type the length of CD in cm.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "AB matches CD, and opposite sides of a parallelogram are equal.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Why are AAA (three equal angles) not enough to prove triangles congruent?",
+      "latex": "\\text{Why are AAA (three equal angles) not enough to}\\\\ \\text{prove triangles congruent?}",
+      "options": [
+        "\\text{It only works for squares}",
+        "\\text{Angles are never equal}",
+        "\\text{It needs four angles}",
+        "\\text{The triangles could be different sizes}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equal angles fix the shape, not the size.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle QRP, with the vertices in that order. Which side matches AC?",
+      "latex": "\\text{Triangle ABC is congruent to triangle}\\\\ \\text{QRP, with the vertices in that order.}\\\\ \\text{Which side matches AC?}",
+      "options": [
+        "QR",
+        "AB",
+        "QP",
+        "RP"
+      ],
+      "correctIndex": 2,
+      "explanation": "A matches Q and C matches P.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle QRP, in that order. BC = 12 cm. Type RP in cm.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle QRP, in that order.}\\\\ \\text{BC = 12 cm. Type RP in cm.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "B matches R and C matches P.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle LMN is congruent to triangle TSU, in that order. Which angle matches angle M?",
+      "latex": "\\text{Triangle LMN is congruent to}\\\\ \\text{triangle TSU, in that order.}\\\\ \\text{Which angle matches angle M?}",
+      "options": [
+        "\\text{Angle S}",
+        "\\text{Angle T}",
+        "\\text{Angle U}",
+        "\\text{Angle N}"
+      ],
+      "correctIndex": 0,
+      "explanation": "M is the second letter; S is the second letter.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(3, −1) is reflected in the line y = x. Where does it go?",
+      "latex": "\\text{(3, −1) is reflected in the line y = x.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(3, 1)",
+        "(1, -3)",
+        "(-1, 3)",
+        "(-3, 1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting in y = x swaps the coordinates.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(5, 2) is reflected in the line y = x. Type the new x-coordinate.",
+      "latex": "\\text{(5, 2) is reflected in the line y = x.}\\\\ \\text{Type the new x-coordinate.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Swap: (2, 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(4, 1) is rotated 90° anticlockwise about the origin. Where does it go?",
+      "latex": "\\text{(4, 1) is rotated 90\\text{\\textdegree}}\\\\ \\text{anticlockwise about the origin.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(1, -4)",
+        "(-1, 4)",
+        "(4, -1)",
+        "(-4, -1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "90° anticlockwise: (x, y) → (−y, x).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(4, 1) is rotated 90° clockwise about the origin. Where does it go?",
+      "latex": "\\text{(4, 1) is rotated 90\\text{\\textdegree} clockwise about the origin.}\\\\ \\text{Where does it go?}",
+      "options": [
+        "(-4, 1)",
+        "(1, -4)",
+        "(4, 1)",
+        "(-1, 4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "90° clockwise: (x, y) → (y, −x).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(−2, 3) is rotated 90° clockwise about the origin. Type the new y-coordinate.",
+      "latex": "\\text{(−2, 3) is rotated 90\\text{\\textdegree}}\\\\ \\text{clockwise about the origin.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(x, y) → (y, −x): (3, 2).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles have AB = PQ, BC = QR and angle A = angle P. Is this enough to prove them congruent?",
+      "latex": "\\text{Two triangles have AB = PQ,}\\\\ \\text{BC = QR and angle A = angle P.}\\\\ \\text{Is this enough to prove them congruent?}",
+      "options": [
+        "\\text{Yes, by SSS}",
+        "\\text{Yes, by SAS}",
+        "\\text{Yes, by RHS}",
+        "\\text{No, the angle is not between the sides}"
+      ],
+      "correctIndex": 3,
+      "explanation": "SAS needs the angle between the two sides. Angle A is not between AB and BC.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation maps (a, b) to (b, a)?",
+      "latex": "\\text{Which transformation maps}\\\\ \\text{(a, b) to (b, a)?}",
+      "options": [
+        "\\text{Rotation of 90° clockwise}",
+        "\\text{Reflection in the x-axis}",
+        "\\text{Rotation of 180°}",
+        "\\text{Reflection in y = x}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Swapping coordinates is a reflection in y = x.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle has vertices (1, 2), (4, 2) and (1, 6). Type the length of its longest side, in units.",
+      "latex": "\\text{A triangle has vertices (1,}\\\\ \\text{2), (4, 2) and (1, 6).}\\\\ \\text{Type the length of its longest side, in units.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Legs 3 and 4, so the longest side is 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of conditions proves two right-angled triangles congruent by RHS?",
+      "latex": "\\text{Which pair of conditions proves two right-angled}\\\\ \\text{triangles congruent by RHS?}",
+      "options": [
+        "\\text{One equal side and a right angle}",
+        "\\text{Equal hypotenuses and one other equal side}",
+        "\\text{Two equal angles}",
+        "\\text{Equal hypotenuses only}"
+      ],
+      "correctIndex": 1,
+      "explanation": "RHS needs the right angle, the hypotenuse and one other side.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is rotated 90° clockwise, then 90° clockwise again about the same point. What single transformation does the same?",
+      "latex": "\\text{A shape is rotated 90\\text{\\textdegree} clockwise, then 90\\text{\\textdegree}}\\\\ \\text{clockwise again about the same point.}\\\\ \\text{What single transformation does the same?}",
+      "options": [
+        "\\text{Rotation of 180°}",
+        "\\text{Reflection in the x-axis}",
+        "\\text{Translation}",
+        "\\text{Rotation of 90° anticlockwise}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two quarter turns make a half turn.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(6, −4) is rotated 90° anticlockwise about the origin. Type the new x-coordinate.",
+      "latex": "\\text{(6, −4) is rotated 90\\text{\\textdegree}}\\\\ \\text{anticlockwise about the origin.}\\\\ \\text{Type the new x-coordinate.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(x, y) → (−y, x): (4, 6).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle FDE, in that order. Angle B = 48° and angle C = 67°. What is angle F?",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle FDE, in that order.}\\\\ \\text{Angle B = 48\\text{\\textdegree} and angle C = 67\\text{\\textdegree}.}\\\\ \\text{What is angle F?}",
+      "options": [
+        "48^{\\circ}",
+        "67^{\\circ}",
+        "115^{\\circ}",
+        "65^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = 180 − 48 − 67 = 65, and A matches F.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles have sides 5, 7, 9 and 9, 5, 7. Are they congruent?",
+      "latex": "\\text{Two triangles have sides 5, 7, 9 and 9, 5, 7.}\\\\ \\text{Are they congruent?}",
+      "options": [
+        "\\text{Yes, by SSS}",
+        "\\text{Only if the angles are given}",
+        "\\text{No, the sides are in a different order}",
+        "\\text{Yes, by RHS}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The same three lengths in any order gives SSS.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. AB = 2x + 1 and PQ = 15. Type x.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{AB = 2x + 1 and PQ = 15. Type x.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2x + 1 = 15, so x = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which transformation could map the letter p onto the letter q?",
+      "latex": "\\text{Which transformation could map the letter p}\\\\ \\text{onto the letter q?}",
+      "options": [
+        "\\text{Translation}",
+        "\\text{Enlargement}",
+        "\\text{Reflection}",
+        "\\text{Rotation of 180°}"
+      ],
+      "correctIndex": 2,
+      "explanation": "p and q are mirror images.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "con8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "(2, 5) is reflected in the x-axis, then rotated 90° anticlockwise about the origin. Where does it end?",
+      "latex": "\\text{(2, 5) is reflected in the x-axis, then}\\\\ \\text{rotated 90\\text{\\textdegree} anticlockwise about the origin.}\\\\ \\text{Where does it end?}",
+      "options": [
+        "(5, 2)",
+        "(5, -2)",
+        "(2, -5)",
+        "(-5, 2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflect: (2, −5). Rotate 90° anticlockwise (x, y) → (−y, x): (5, 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(1, 4) is rotated 90° clockwise about the origin, then translated 3 units up. Type the new y-coordinate.",
+      "latex": "\\text{(1, 4) is rotated 90\\text{\\textdegree} clockwise about}\\\\ \\text{the origin, then translated 3 units up.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rotate: (4, −1). Up 3: (4, 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which single transformation maps (3, 1) to (1, −3)?",
+      "latex": "\\text{Which single transformation maps (3,}\\\\ \\text{1) to (1, −3)?}",
+      "options": [
+        "\\text{Reflection in the x-axis}",
+        "\\text{Rotation of 90° clockwise about the origin}",
+        "\\text{Rotation of 90° anticlockwise about the origin}",
+        "\\text{Reflection in y = x}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x, y) → (y, −x) is a 90° clockwise rotation.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Reflecting in the x-axis and then in the line y = x is the same as which single transformation?",
+      "latex": "\\text{Reflecting in the x-axis and then in the line y =}\\\\ \\text{x is the same as which single transformation?}",
+      "options": [
+        "\\text{Rotation of 90° anticlockwise about the origin}",
+        "\\text{Rotation of 180°}",
+        "\\text{Reflection in the y-axis}",
+        "\\text{Rotation of 90° clockwise about the origin}"
+      ],
+      "correctIndex": 0,
+      "explanation": "(x, y) → (x, −y) → (−y, x), a 90° anticlockwise rotation.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. Angle A = (3x + 5)° and angle P = 50°. Type x.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{Angle A = (3x + 5)\\text{\\textdegree} and angle P = 50\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3x + 5 = 50, so x = 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In quadrilateral ABCD, AB = CD and AD = CB. Which test shows triangles ABD and CDB are congruent?",
+      "latex": "\\text{In quadrilateral ABCD, AB = CD and AD = CB.}\\\\ \\text{Which test shows triangles ABD and CDB}\\\\ \\text{are congruent?}",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctIndex": 3,
+      "explanation": "AB = CD, AD = CB and BD is shared: SSS.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is isosceles with AB = AC. The line from A meets BC at right angles at D. Which test shows ABD and ACD are congruent?",
+      "latex": "\\text{Triangle ABC is isosceles with AB = AC.}\\\\ \\text{The line from A meets BC at right angles at D.}\\\\ \\text{Which test shows ABD and ACD are congruent?}",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctIndex": 2,
+      "explanation": "Right angles at D, hypotenuses AB = AC, and AD shared: RHS.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. AB = 3x − 2 and PQ = x + 8. Type x.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{AB = 3x − 2 and PQ = x + 8.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3x − 2 = x + 8, so 2x = 10 and x = 5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has A(1, 1), B(4, 1), C(1, 3). It is rotated 180° about the origin. What is the image of C?",
+      "latex": "\\text{Triangle ABC has A(1, 1),}\\\\ \\text{B(4, 1), C(1, 3).}\\\\ \\text{It is rotated 180\\text{\\textdegree} about the origin.}\\\\ \\text{What is the image of C?}",
+      "options": [
+        "(3, 1)",
+        "(-1, 3)",
+        "(1, -3)",
+        "(-1, -3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "180°: (x, y) → (−x, −y).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles each have angles 30° and 80°, and a side of 6 cm. Why might they NOT be congruent?",
+      "latex": "\\text{Two triangles each have angles 30\\text{\\textdegree}}\\\\ \\text{and 80\\text{\\textdegree}, and a side of 6 cm.}\\\\ \\text{Why might they NOT be congruent?}",
+      "options": [
+        "\\text{The third angles differ}",
+        "\\text{They must be congruent}",
+        "\\text{The 6 cm sides may be in different positions}",
+        "\\text{Triangles with 30° can’t be congruent}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 6 cm side must match the same position, between or opposite the same angles.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(−3, −1) is reflected in the y-axis, then in the line y = x. Type the new y-coordinate.",
+      "latex": "\\text{(−3, −1) is reflected in the}\\\\ \\text{y-axis, then in the line y = x.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Reflect y-axis: (3, −1). Swap: (−1, 3).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is reflected in the y-axis and then in the y-axis again. What is the result?",
+      "latex": "\\text{A shape is reflected in the y-axis}\\\\ \\text{and then in the y-axis again.}\\\\ \\text{What is the result?}",
+      "options": [
+        "\\text{The original shape in its first position}",
+        "\\text{A rotation of 180°}",
+        "\\text{A reflection in the x-axis}",
+        "\\text{A translation}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two reflections in the same line bring it back.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Parallelogram ABCD has diagonals that cross at E. Which test shows triangles ABE and CDE are congruent?",
+      "latex": "\\text{Parallelogram ABCD has diagonals that cross at E.}\\\\ \\text{Which test shows triangles ABE and CDE}\\\\ \\text{are congruent?}",
+      "options": [
+        "RHS",
+        "AAA",
+        "\\text{They are not congruent}",
+        "ASA"
+      ],
+      "correctIndex": 3,
+      "explanation": "AB = CD, and alternate angles ABE = CDE and BAE = DCE: ASA.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A square has vertices (0, 0), (3, 0), (3, 3) and (0, 3). It is translated 2 left and 5 up. Type the y-coordinate of the image of (3, 3).",
+      "latex": "\\text{A square has vertices (0, 0), (3,}\\\\ \\text{0), (3, 3) and (0, 3).}\\\\ \\text{It is translated 2 left and 5 up.}\\\\ \\text{Type the y-coordinate of the image of (3, 3).}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(3, 3) → (1, 8).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which pair of points could be a shape point and its image after a 90° anticlockwise rotation about the origin?",
+      "latex": "\\text{Which pair of points could be a shape point and}\\\\ \\text{its image after a 90\\text{\\textdegree} anticlockwise rotation}\\\\ \\text{about the origin?}",
+      "options": [
+        "(2, 3)\\text{ and }(-2, -3)",
+        "(2, 3)\\text{ and }(-3, 2)",
+        "(2, 3)\\text{ and }(3, -2)",
+        "(2, 3)\\text{ and }(3, 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x, y) → (−y, x): (2, 3) → (−3, 2).",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. AB = 7, BC = 10 and angle B = 45°. Which statement must be true?",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{AB = 7, BC = 10 and angle B = 45\\text{\\textdegree}.}\\\\ \\text{Which statement must be true?}",
+      "options": [
+        "\\text{PR = 10 and angle R = 45°}",
+        "\\text{QR = 7 and angle Q = 45°}",
+        "\\text{QR = 10 and angle Q = 45°}",
+        "\\text{PQ = 10 and angle P = 45°}"
+      ],
+      "correctIndex": 2,
+      "explanation": "BC matches QR and B matches Q.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two congruent isosceles triangles with sides 6 cm, 6 cm and 8 cm are joined along their 8 cm sides to make a rhombus. Type the perimeter of the rhombus in cm.",
+      "latex": "\\text{Two congruent isosceles triangles with}\\\\ \\text{sides 6 cm, 6 cm and 8 cm are joined}\\\\ \\text{along their 8 cm sides to make a rhombus.}\\\\ \\text{Type the perimeter of the rhombus in cm.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The rhombus has four sides of 6 cm: 4 × 6 = 24 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is translated, then reflected, then rotated. Is the final image congruent to the shape?",
+      "latex": "\\text{A shape is translated, then}\\\\ \\text{reflected, then rotated.}\\\\ \\text{Is the final image congruent to the shape?}",
+      "options": [
+        "\\text{No}",
+        "\\text{Yes}",
+        "\\text{Only if it is a triangle}",
+        "\\text{Only if the rotation is 180°}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each step keeps size and shape, so the image is congruent.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "con8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC has A(0, 0), B(4, 0), C(0, 2). Triangle PQR has P(5, 1), Q(5, 5), R(3, 1). Which transformation maps ABC onto PQR with A to P, B to Q and C to R?",
+      "latex": "\\text{Triangle ABC has A(0, 0),}\\\\ \\text{B(4, 0), C(0, 2).}\\\\ \\text{Triangle PQR has P(5, 1),}\\\\ \\text{Q(5, 5), R(3, 1).}\\\\ \\text{Which transformation maps ABC onto PQR with A to}\\\\ \\text{P, B to Q and C to R?}",
+      "options": [
+        "\\text{An enlargement}",
+        "\\text{A translation only}",
+        "\\text{Rotation of 90° anticlockwise, then a translation}",
+        "\\text{Reflection in the x-axis only}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rotating ABC 90° anticlockwise gives (0, 0), (0, 4), (−2, 0). Translating 5 right and 1 up gives P, Q and R.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC has A(0, 0), B(4, 0), C(0, 2). It is rotated 90° anticlockwise about the origin, then translated 5 right and 1 up. Type the x-coordinate of the image of C.",
+      "latex": "\\text{Triangle ABC has A(0, 0),}\\\\ \\text{B(4, 0), C(0, 2).}\\\\ \\text{It is rotated 90\\text{\\textdegree} anticlockwise about the}\\\\ \\text{origin, then translated 5 right and 1 up.}\\\\ \\text{Type the x-coordinate of the image of C.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rotate: (−2, 0). Translate: (3, 1).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangles ABC and DEF, AB = DE, angle A = angle D and angle C = angle F. Which test proves them congruent?",
+      "latex": "\\text{In triangles ABC and DEF, AB = DE,}\\\\ \\text{angle A = angle D and angle C = angle F.}\\\\ \\text{Which test proves them congruent?}",
+      "options": [
+        "SSS",
+        "SAS",
+        "RHS",
+        "AAS"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two angles and a side not between them that matches: AAS (the third angles are also equal, so ASA works too).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A reflection in the y-axis followed by a reflection in the x-axis maps (x, y) to (−x, −y). Which single transformation does the same?",
+      "latex": "\\text{A reflection in the y-axis followed by a}\\\\ \\text{reflection in the x-axis maps (x, y) to (−x, −y).}\\\\ \\text{Which single transformation does the same?}",
+      "options": [
+        "\\text{Reflection in y = x}",
+        "\\text{Reflection in the y-axis}",
+        "\\text{Rotation of 180° about the origin}",
+        "\\text{Rotation of 90° clockwise}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both signs change overall, like a half turn about the origin.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(2, −5) is rotated 90° anticlockwise about the origin and then reflected in the x-axis. Type the new y-coordinate.",
+      "latex": "\\text{(2, −5) is rotated 90\\text{\\textdegree} anticlockwise about}\\\\ \\text{the origin and then reflected in the x-axis.}\\\\ \\text{Type the new y-coordinate.}",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Rotate: (5, 2). Reflect: (5, −2).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Rectangle ABCD (not a square) has diagonals AC and BD crossing at E. How many pairs of congruent triangles are made by the two diagonals (counting the four small triangles only)?",
+      "latex": "\\text{Rectangle ABCD (not a square) has}\\\\ \\text{diagonals AC and BD crossing at E.}\\\\ \\text{How many pairs of congruent triangles are made}\\\\ \\text{by the two diagonals (counting the four small}\\\\ \\text{triangles only)?}",
+      "options": [
+        "2",
+        "1",
+        "6",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "AEB ≅ CED and AED ≅ CEB: 2 pairs.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. AB = x + y, BC = 9, PQ = 11 and QR = x − y. What is x?",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{AB = x + y, BC = 9, PQ = 11 and QR = x − y.}\\\\ \\text{What is x?}",
+      "options": [
+        "10",
+        "9",
+        "1",
+        "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "x + y = 11 and x − y = 9. Adding gives 2x = 20, so x = 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. AB = x + y, BC = 9, PQ = 11 and QR = x − y. Type y.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{AB = x + y, BC = 9, PQ = 11 and QR = x − y.}\\\\ \\text{Type y.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "x = 10 from adding, so y = 11 − 10 = 1.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point is reflected in the x-axis and the image is (4, 7). Where was the point?",
+      "latex": "\\text{A point is reflected in the}\\\\ \\text{x-axis and the image is (4, 7).}\\\\ \\text{Where was the point?}",
+      "options": [
+        "(7, 4)",
+        "(-4, -7)",
+        "(4, -7)",
+        "(-4, 7)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting back in the x-axis: (4, −7).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A point is rotated 90° clockwise about the origin and the image is (3, −5). Where was the point?",
+      "latex": "\\text{A point is rotated 90\\text{\\textdegree} clockwise about}\\\\ \\text{the origin and the image is (3, −5).}\\\\ \\text{Where was the point?}",
+      "options": [
+        "(-5, -3)",
+        "(5, 3)",
+        "(3, 5)",
+        "(-3, 5)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Undo with 90° anticlockwise: (x, y) → (−y, x) gives (5, 3).",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A point is translated 4 right and 2 down, and its image is (1, 6). Type the original x-coordinate.",
+      "latex": "\\text{A point is translated 4 right and}\\\\ \\text{2 down, and its image is (1, 6).}\\\\ \\text{Type the original x-coordinate.}",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 − 4 = −3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In kite ABCD (AB = AD, CB = CD), diagonal AC is drawn. Angle BAC = 30° and angle BCA = 50°. What is angle ADC?",
+      "latex": "\\text{In kite ABCD (AB = AD, CB =}\\\\ \\text{CD), diagonal AC is drawn.}\\\\ \\text{Angle BAC = 30\\text{\\textdegree} and angle BCA = 50\\text{\\textdegree}.}\\\\ \\text{What is angle ADC?}",
+      "options": [
+        "50^{\\circ}",
+        "80^{\\circ}",
+        "130^{\\circ}",
+        "100^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Triangles ABC and ADC are congruent (SSS), so ADC = ABC = 180 − 30 − 50 = 100.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which statement about reflections is FALSE?",
+      "latex": "\\text{Which statement about reflections is FALSE?}",
+      "options": [
+        "\\text{A reflection always keeps the same orientation}",
+        "\\text{A reflection keeps lengths}",
+        "\\text{A point on the mirror line stays where it is}",
+        "\\text{A reflection keeps angles}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A reflection reverses orientation, like left and right hands.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangle is rotated 90° clockwise about the origin three times. Type how many degrees anticlockwise one rotation would do the same. Type the number only.",
+      "latex": "\\text{A triangle is rotated 90\\text{\\textdegree} clockwise}\\\\ \\text{about the origin three times.}\\\\ \\text{Type how many degrees anticlockwise}\\\\ \\text{one rotation would do the same.}\\\\ \\text{Type the number only.}",
+      "acceptedAnswers": [
+        "90",
+        "90°"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Three quarter turns clockwise = one quarter turn anticlockwise.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles have AB = PQ = 8, angle B = angle Q = 90° and AC = PR = 10. Which test, and what is BC?",
+      "latex": "\\text{Two triangles have AB = PQ = 8, angle}\\\\ \\text{B = angle Q = 90\\text{\\textdegree} and AC = PR = 10.}\\\\ \\text{Which test, and what is BC?}",
+      "options": [
+        "\\text{RHS, }BC = 8",
+        "\\text{RHS, }BC = 6",
+        "\\text{SAS, }BC = 6",
+        "\\text{SSS, }BC = 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Right angle, hypotenuse 10 and side 8: RHS. BC² = 100 − 64 = 36, so BC = 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Square ABCD has E as the midpoint of AB and F as the midpoint of CD. Which pair of triangles is congruent by SAS?",
+      "latex": "\\text{Square ABCD has E as the midpoint}\\\\ \\text{of AB and F as the midpoint of CD.}\\\\ \\text{Which pair of triangles is congruent by SAS?}",
+      "options": [
+        "\\text{AED and ABC}",
+        "\\text{EBC and ABD}",
+        "\\text{None}",
+        "\\text{AED and CFB}"
+      ],
+      "correctIndex": 3,
+      "explanation": "AE = CF, angle A = angle C = 90° and AD = CB: SAS.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Triangle ABC is congruent to triangle PQR, in that order. Angle A = 2x°, angle B = 3x° and angle R = 4x°. Type x.",
+      "latex": "\\text{Triangle ABC is congruent to}\\\\ \\text{triangle PQR, in that order.}\\\\ \\text{Angle A = 2x\\text{\\textdegree}, angle B = 3x\\text{\\textdegree} and angle R = 4x\\text{\\textdegree}.}\\\\ \\text{Type x.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "R matches C. 2x + 3x + 4x = 180, so x = 20.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "con8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape and its image are congruent, and the image is a mirror image of the shape. Which transformation was it?",
+      "latex": "\\text{A shape and its image are congruent, and}\\\\ \\text{the image is a mirror image of the shape.}\\\\ \\text{Which transformation was it?}",
+      "options": [
+        "\\text{Translation}",
+        "\\text{Reflection}",
+        "\\text{Rotation of 90°}",
+        "\\text{Rotation of 180°}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only a reflection reverses orientation.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

@@ -3,6 +3,22 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-16 — Algebrawl beta: Year 8 stage 6 topics — Claude
+
+- 5 new beta topics, 108 questions each, none live: Payments, interest and
+  fees (Y8-11), Quadrilaterals and angle reasoning (Y8-15), Congruence and
+  transformations (Y8-16), International time zones (Y8-19), Two-event
+  experiments (Y8-22). Added to the beta teacher manifest and its embedded
+  copy.
+- Every key blind-solved: all 540 matched. About 30 wording fixes from the
+  file check (clearer trial counts, "a year" on interest rates, inclusive
+  quadrilateral definitions, x answers without a degree sign). KaTeX check
+  1980 strings, 0 errors; no ÷.
+- `rewrap-questions.py`: a line continuing a wrapped sentence no longer
+  starts a new sentence partway along.
+- Muse handover for the clipping check:
+  `algebrawl-quadratics/testing/HANDOVER-Y8-STAGE6-BETA-TEST.md`.
+
 ## 2026-12-15 — Algebrawl beta: Year 8 stage 5 statistics topics — Claude
 
 - 4 new beta topics, 108 questions each, none live: Two-event probability

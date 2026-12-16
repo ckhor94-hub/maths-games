@@ -264,6 +264,13 @@ and scrolls. Enemy-select boss names reserve two-line height
   splitting a sentence that fits on one line (50 characters or less) now
   costs extra, so such a sentence starts on a new line instead of wrapping.
   Only stage 5 files were rewrapped with it so far.
+- 16 Dec 2026 beta: Year 8 stage 6 (Y8-11, 15, 16, 19, 22) in the same
+  beta topics folder. Time-zone questions always state the UTC offsets;
+  typed times accept 1430, 14:30, and 800 / 8:00 for 0800. Money options
+  use `\$`, degree options `^{\circ}`.
+- `rewrap-questions.py` (16 Dec, Claude): a line that continues a wrapped
+  sentence now costs extra if a new sentence starts partway along it, so
+  the new sentence starts its own line. Only stage 6 files rewrapped with it.
 - 15 Dec 2026 beta: reworded copies of the 10 live Year 8 stage 2–3
   topics sit in the beta topics folder (66 wording fixes, no ÷ in
   explanations). Live copies unchanged until Calvin approves. The game

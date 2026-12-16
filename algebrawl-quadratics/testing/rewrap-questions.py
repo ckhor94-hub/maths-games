@@ -122,6 +122,10 @@ def wrap_para(tokens):
                     # does that sentence finish within this line?
                     if not any(b2 in ends for b2 in range(b+1, j+1)) and not last:
                         cost += 30000
+            # a line that continues a wrapped sentence should not start a new
+            # sentence partway along (Claude, 16 Dec 2026)
+            if i > 0 and (i-1) not in ends and any(b in ends for b in range(i, j)):
+                cost += 15000
             if not last and sid[j] == sid[j+1] and swidth[sid[j]] <= MAXW:
                 cost += 25000                      # splits a sentence that fits on one line
             if not last:
