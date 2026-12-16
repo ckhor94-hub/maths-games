@@ -7,6 +7,16 @@ status change: date, what changed, and the commit SHA if known.
 
 ## 2026-12-16 — Year 8 stage 5 beta test results written — Muse
 
+## 2026-12-16 — Year 8 stages 4 to 6 topics promoted live — Muse
+
+- Calvin approved promotion after beta tests and recheck. 13 topics
+  live: Area of Quadrilaterals, Circles, Pythagoras' Theorem, Volume
+  and Capacity of Prisms, Two-Event Probability, Complementary
+  Events, Statistics from Displays, Two-Way Tables and Venn
+  Diagrams, Payments Interest and Fees, Quadrilaterals and Angle
+  Reasoning, Congruence and Transformations, International Time
+  Zones, Two-Event Experiments.
+
 ## 2026-12-16 — Algebrawl beta: fixes from Muse's Y8 stage 5 and 6 tests — Claude
 
 - Stage 5: Statistics from Displays stem-and-leaf questions shortened so

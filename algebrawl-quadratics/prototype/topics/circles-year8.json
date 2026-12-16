@@ -1,0 +1,1901 @@
+{
+  "slug": "circles-year8",
+  "title": "Circles",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "cir8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 7 cm. What is its diameter?",
+      "latex": "\\text{A circle has a radius of 7 cm.}\\\\ \\text{What is its diameter?}",
+      "options": [
+        "21.98\\text{ cm}",
+        "14\\text{ cm}",
+        "3.5\\text{ cm}",
+        "49\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The diameter is twice the radius: 2 × 7 = 14 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 9 cm. Type its diameter in cm.",
+      "latex": "\\text{A circle has a radius of 9 cm.}\\\\ \\text{Type its diameter in cm.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 9 = 18 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which formula gives the circumference of a circle with diameter d?",
+      "latex": "\\text{Which formula gives the circumference of a circle}\\\\ \\text{with diameter } d\\text{?}",
+      "options": [
+        "C=2\\pi d",
+        "C=\\dfrac{\\pi d}{2}",
+        "C=\\pi d",
+        "C=\\pi d^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = πd, which is the same as 2πr.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 10 cm. What is its circumference? Round to 1 decimal place.",
+      "latex": "\\text{A circle has a diameter of}\\\\ \\text{10 cm. What is its circumference?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "62.8\\text{ cm}",
+        "78.5\\text{ cm}",
+        "15.7\\text{ cm}",
+        "31.4\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "C = πd = π × 10 ≈ 31.4 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 3 cm. Type its area in cm². Round to 1 decimal place.",
+      "latex": "\\text{A circle has a radius of 3 cm.}\\\\ \\text{Type its area in cm². Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "28.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = πr² = π × 9 ≈ 28.3 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which formula gives the area of a circle with radius r?",
+      "latex": "\\text{Which formula gives the area of a circle}\\\\ \\text{with radius } r\\text{?}",
+      "options": [
+        "A=2\\pi r",
+        "A=\\pi d",
+        "A=(\\pi r)^{2}",
+        "A=\\pi r^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = πr². Square the radius first, then multiply by π.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 4 cm. What is its circumference? Round to 1 decimal place.",
+      "latex": "\\text{A circle has a radius of 4 cm.}\\\\ \\text{What is its circumference?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "25.1\\text{ cm}",
+        "50.3\\text{ cm}",
+        "12.6\\text{ cm}",
+        "16.0\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "C = 2πr = 2 × π × 4 ≈ 25.1 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a diameter of 20 m. Type its circumference in m. Round to 1 decimal place.",
+      "latex": "\\text{A circle has a diameter of 20 m.}\\\\ \\text{Type its circumference in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "62.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = π × 20 ≈ 62.8 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 10 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A circle has a radius of 10 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "63\\text{ cm}^{2}",
+        "314\\text{ cm}^{2}",
+        "628\\text{ cm}^{2}",
+        "31\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = π × 10² = 100π ≈ 314 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the name for the distance from the centre of a circle to its edge?",
+      "latex": "\\text{What is the name for the distance from the centre}\\\\ \\text{of a circle to its edge?}",
+      "options": [
+        "\\text{Radius}",
+        "\\text{Diameter}",
+        "\\text{Chord}",
+        "\\text{Circumference}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The radius goes from the centre to the edge.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 6 cm. Type its area in cm², to the nearest whole number.",
+      "latex": "\\text{A circle has a radius of 6 cm.}\\\\ \\text{Type its area in cm², to the nearest whole number.}",
+      "acceptedAnswers": [
+        "113"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = π × 36 ≈ 113 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 8 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A circle has a diameter of 8 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "13\\text{ cm}^{2}",
+        "25\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "201\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The radius is 4 cm. A = π × 16 ≈ 50 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 1 m. What is its circumference, to 2 decimal places?",
+      "latex": "\\text{A circle has a diameter of 1 m.}\\\\ \\text{What is its circumference, to 2 decimal places?}",
+      "options": [
+        "0.79\\text{ m}",
+        "1.57\\text{ m}",
+        "3.14\\text{ m}",
+        "6.28\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = π × 1 ≈ 3.14 m.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 2.5 cm. Type its diameter in cm.",
+      "latex": "\\text{A circle has a radius of 2.5 cm.}\\\\ \\text{Type its diameter in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 2.5 = 5 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 2 cm. What is its area? Round to 1 decimal place.",
+      "latex": "\\text{A circle has a radius of 2 cm. What is its area?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "12.6\\text{ cm}^{2}",
+        "25.1\\text{ cm}^{2}",
+        "6.3\\text{ cm}^{2}",
+        "4.0\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = π × 2² = 4π ≈ 12.6 cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 9 cm. What is its exact circumference?",
+      "latex": "\\text{A circle has a diameter of 9 cm.}\\\\ \\text{What is its exact circumference?}",
+      "options": [
+        "81\\pi\\text{ cm}",
+        "4.5\\pi\\text{ cm}",
+        "18\\pi\\text{ cm}",
+        "9\\pi\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "C = πd = 9π cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 5 cm. Type its circumference in cm. Round to 1 decimal place.",
+      "latex": "\\text{A circle has a radius of 5 cm.}\\\\ \\text{Type its circumference in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "31.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = 2 × π × 5 = 10π ≈ 31.4 cm.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 6 cm. What is its exact area?",
+      "latex": "\\text{A circle has a radius of 6 cm.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "6\\pi\\text{ cm}^{2}",
+        "36\\pi\\text{ cm}^{2}",
+        "144\\pi\\text{ cm}^{2}",
+        "12\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = π × 6² = 36π cm².",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "cir8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bike wheel has a diameter of 60 cm. How far does it roll in one full turn, to the nearest cm?",
+      "latex": "\\text{A bike wheel has a diameter of 60 cm.}\\\\ \\text{How far does it roll in one full turn, to}\\\\ \\text{the nearest cm?}",
+      "options": [
+        "188\\text{ cm}",
+        "2827\\text{ cm}",
+        "94\\text{ cm}",
+        "377\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "One turn is the circumference: π × 60 ≈ 188 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round table has a radius of 0.5 m. Type its area in m², to 2 decimal places.",
+      "latex": "\\text{A round table has a radius of 0.5 m.}\\\\ \\text{Type its area in m², to 2 decimal places.}",
+      "acceptedAnswers": [
+        "0.79"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = π × 0.5² ≈ 0.79 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A round pool has a diameter of 4 m. How long is a fence that goes right around it? Round to 1 decimal place.",
+      "latex": "\\text{A round pool has a diameter of 4 m.}\\\\ \\text{How long is a fence that goes right around it?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "6.3\\text{ m}",
+        "12.6\\text{ m}",
+        "50.3\\text{ m}",
+        "25.1\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = π × 4 ≈ 12.6 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A pizza has a diameter of 30 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A pizza has a diameter of 30 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "707\\text{ cm}^{2}",
+        "188\\text{ cm}^{2}",
+        "2827\\text{ cm}^{2}",
+        "94\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The radius is 15 cm. A = π × 15² ≈ 707 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round garden has a radius of 3 m. Type its circumference in m. Round to 1 decimal place.",
+      "latex": "\\text{A round garden has a radius of}\\\\ \\text{3 m. Type its circumference in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "18.8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = 2 × π × 3 ≈ 18.8 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A clock face has a radius of 12 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A clock face has a radius of 12 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "75\\text{ cm}^{2}",
+        "452\\text{ cm}^{2}",
+        "144\\text{ cm}^{2}",
+        "905\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = π × 12² ≈ 452 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A coin has a diameter of 2.5 cm. What is its circumference? Round to 1 decimal place.",
+      "latex": "\\text{A coin has a diameter of 2.5 cm.}\\\\ \\text{What is its circumference?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "19.6\\text{ cm}",
+        "7.9\\text{ cm}",
+        "4.9\\text{ cm}",
+        "3.9\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = π × 2.5 ≈ 7.9 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round running track has a diameter of 100 m. Type its circumference in m, to the nearest metre.",
+      "latex": "\\text{A round running track has a diameter of 100 m.}\\\\ \\text{Type its circumference in m, to the nearest metre.}",
+      "acceptedAnswers": [
+        "314"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = π × 100 ≈ 314 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A bike wheel has a radius of 35 cm. How many metres does it travel in 10 full turns? Round to 1 decimal place.",
+      "latex": "\\text{A bike wheel has a radius of 35 cm.}\\\\ \\text{How many metres does it travel in 10 full turns?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "2.2\\text{ m}",
+        "3.8\\text{ m}",
+        "11.0\\text{ m}",
+        "22.0\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "One turn = 2 × π × 35 ≈ 219.9 cm. 10 turns ≈ 2199 cm ≈ 22.0 m.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sprinkler waters a circle with a radius of 5 m. What area does it water, to the nearest m²?",
+      "latex": "\\text{A sprinkler waters a circle with a radius of 5 m.}\\\\ \\text{What area does it water, to the nearest m²?}",
+      "options": [
+        "31\\text{ m}^{2}",
+        "157\\text{ m}^{2}",
+        "79\\text{ m}^{2}",
+        "16\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = π × 5² ≈ 79 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round rug has a diameter of 2 m. Type its area in m², to 2 decimal places.",
+      "latex": "\\text{A round rug has a diameter of 2 m.}\\\\ \\text{Type its area in m², to 2 decimal places.}",
+      "acceptedAnswers": [
+        "3.14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The radius is 1 m. A = π × 1² ≈ 3.14 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A round plate has a diameter of 26 cm. What is its radius?",
+      "latex": "\\text{A round plate has a diameter of 26 cm.}\\\\ \\text{What is its radius?}",
+      "options": [
+        "13\\text{ cm}",
+        "6.5\\text{ cm}",
+        "52\\text{ cm}",
+        "81.7\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The radius is half the diameter: 13 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A round lid has a radius of 4 cm. Which is closest to its circumference?",
+      "latex": "\\text{A round lid has a radius of 4 cm.}\\\\ \\text{Which is closest to its circumference?}",
+      "options": [
+        "13\\text{ cm}",
+        "16\\text{ cm}",
+        "50\\text{ cm}",
+        "25\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "C = 2 × π × 4 ≈ 25.1 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round trampoline has a radius of 1.8 m. Type its area in m². Round to 1 decimal place.",
+      "latex": "\\text{A round trampoline has a radius of 1.8 m.}\\\\ \\text{Type its area in m². Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "10.2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = π × 1.8² ≈ 10.2 m².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A road goes around a round lake with a diameter of 2 km. How long is the road? Round to 1 decimal place.",
+      "latex": "\\text{A road goes around a round lake with a}\\\\ \\text{diameter of 2 km. How long is the road?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "3.1\\text{ km}",
+        "1.6\\text{ km}",
+        "6.3\\text{ km}",
+        "12.6\\text{ km}"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = π × 2 ≈ 6.3 km.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A wire is bent into a circle with a radius of 7 cm. How long is the wire? Round to 1 decimal place.",
+      "latex": "\\text{A wire is bent into a circle with a}\\\\ \\text{radius of 7 cm. How long is the wire?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "22.0\\text{ cm}",
+        "88.0\\text{ cm}",
+        "44.0\\text{ cm}",
+        "153.9\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = 2 × π × 7 ≈ 44.0 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A dartboard has a radius of 22.5 cm. Type its diameter in cm.",
+      "latex": "\\text{A dartboard has a radius of 22.5 cm.}\\\\ \\text{Type its diameter in cm.}",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 22.5 = 45 cm.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the bigger area: a circle with radius 5 cm, or a square with sides of 9 cm?",
+      "latex": "\\text{Which has the bigger area: a circle with radius}\\\\ \\text{5 cm, or a square with sides of 9 cm?}",
+      "options": [
+        "\\text{The circle, by about 3 cm²}",
+        "\\text{They are equal}",
+        "\\text{The circle, by about 2.5 cm²}",
+        "\\text{The square, by about 2.5 cm²}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circle: π × 25 ≈ 78.5 cm². Square: 81 cm².",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "cir8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A semicircle has a diameter of 10 cm. What is its area? Round to 1 decimal place.",
+      "latex": "\\text{A semicircle has a diameter of 10 cm.}\\\\ \\text{What is its area? Round to 1 decimal place.}",
+      "options": [
+        "78.5\\text{ cm}^{2}",
+        "15.7\\text{ cm}^{2}",
+        "39.3\\text{ cm}^{2}",
+        "31.4\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The radius is 5 cm. A = ½ × π × 25 ≈ 39.3 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a circumference of 16π cm. Type its diameter in cm.",
+      "latex": "\\text{A circle has a circumference of } 16\\pi\\text{ cm.}\\\\ \\text{Type its diameter in cm.}",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = πd, so d = 16 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has an area of 49π cm². What is its radius?",
+      "latex": "\\text{A circle has an area of } 49\\pi\\text{ cm².}\\\\ \\text{What is its radius?}",
+      "options": [
+        "49\\text{ cm}",
+        "7\\text{ cm}",
+        "14\\text{ cm}",
+        "24.5\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "πr² = 49π, so r² = 49 and r = 7 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quarter circle has a radius of 4 cm. What is its area? Round to 1 decimal place.",
+      "latex": "\\text{A quarter circle has a radius of 4 cm.}\\\\ \\text{What is its area? Round to 1 decimal place.}",
+      "options": [
+        "12.6\\text{ cm}^{2}",
+        "50.3\\text{ cm}^{2}",
+        "6.3\\text{ cm}^{2}",
+        "3.1\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = ¼ × π × 4² = 4π ≈ 12.6 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a diameter of 14 cm. Type its area in cm², to the nearest whole number.",
+      "latex": "\\text{A circle has a diameter of 14 cm.}\\\\ \\text{Type its area in cm², to the nearest whole number.}",
+      "acceptedAnswers": [
+        "154"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The radius is 7 cm. A = π × 49 ≈ 154 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia finds the area of a circle with diameter 10 cm as π × 10². What went wrong?",
+      "latex": "\\text{Mia finds the area of a circle with diameter 10 cm}\\\\ \\text{as } \\pi\\times10^{2}\\text{. What went wrong?}",
+      "options": [
+        "\\text{She forgot to halve the answer}",
+        "\\text{She used the diameter, not the radius}",
+        "\\text{Nothing, she is right}",
+        "\\text{She should have used 2πr}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = πr² uses the radius, which is 5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A semicircle has a diameter of 10 cm. What is its perimeter, including the straight edge? Round to 1 decimal place.",
+      "latex": "\\text{A semicircle has a diameter of 10 cm.}\\\\ \\text{What is its perimeter, including the straight}\\\\ \\text{edge? Round to 1 decimal place.}",
+      "options": [
+        "41.4\\text{ cm}",
+        "25.7\\text{ cm}",
+        "15.7\\text{ cm}",
+        "35.7\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Curved part = ½ × π × 10 ≈ 15.7 cm. Add the 10 cm diameter: 25.7 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a circumference of 20π cm. Type its radius in cm.",
+      "latex": "\\text{A circle has a circumference of } 20\\pi\\text{ cm.}\\\\ \\text{Type its radius in cm.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2πr = 20π, so r = 10 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is longer: the circumference of a circle with diameter 7 cm, or the perimeter of a square with sides of 5 cm?",
+      "latex": "\\text{Which is longer: the circumference of a circle}\\\\ \\text{with diameter 7 cm, or the perimeter of a square}\\\\ \\text{with sides of 5 cm?}",
+      "options": [
+        "\\text{The circle, by about 9 cm}",
+        "\\text{The square, by about 2 cm}",
+        "\\text{They are the same}",
+        "\\text{The circle, by about 2 cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circle: π × 7 ≈ 22 cm. Square: 20 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has an area of 25π m². What is its diameter?",
+      "latex": "\\text{A circle has an area of } 25\\pi\\text{ m².}\\\\ \\text{What is its diameter?}",
+      "options": [
+        "12.5\\text{ m}",
+        "25\\text{ m}",
+        "10\\text{ m}",
+        "5\\text{ m}"
+      ],
+      "correctIndex": 2,
+      "explanation": "r² = 25, so r = 5 m and d = 10 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A semicircle has a radius of 6 cm. Type its area in cm², to the nearest whole number.",
+      "latex": "\\text{A semicircle has a radius of 6 cm.}\\\\ \\text{Type its area in cm², to the nearest whole number.}",
+      "acceptedAnswers": [
+        "57"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = ½ × π × 36 ≈ 57 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The radius of a circle is doubled. What happens to its circumference?",
+      "latex": "\\text{The radius of a circle is doubled.}\\\\ \\text{What happens to its circumference?}",
+      "options": [
+        "\\text{It doubles}",
+        "\\text{It stays the same}",
+        "\\text{It goes up by 2}",
+        "\\text{It is 4 times as big}"
+      ],
+      "correctIndex": 0,
+      "explanation": "C = 2πr, so doubling r doubles C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The radius of a circle is doubled. What happens to its area?",
+      "latex": "\\text{The radius of a circle is doubled.}\\\\ \\text{What happens to its area?}",
+      "options": [
+        "\\text{It is 8 times as big}",
+        "\\text{It doubles}",
+        "\\text{It is 4 times as big}",
+        "\\text{It stays the same}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A = πr². Doubling r makes r² four times as big.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a circumference of 12π cm. Type its radius in cm.",
+      "latex": "\\text{A circle has a circumference of } 12\\pi\\text{ cm.}\\\\ \\text{Type its radius in cm.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2πr = 12π, so r = 6 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quarter circle has a radius of 10 cm. What is its perimeter, including both straight edges? Round to 1 decimal place.",
+      "latex": "\\text{A quarter circle has a radius of 10 cm.}\\\\ \\text{What is its perimeter, including both straight}\\\\ \\text{edges? Round to 1 decimal place.}",
+      "options": [
+        "35.7\\text{ cm}",
+        "25.7\\text{ cm}",
+        "15.7\\text{ cm}",
+        "98.5\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Curved part = ¼ × 2 × π × 10 ≈ 15.7 cm. Add 10 + 10: 35.7 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The biggest circle that fits inside a 10 cm square is drawn. What is its area, to the nearest cm²?",
+      "latex": "\\text{The biggest circle that fits inside a 10 cm square}\\\\ \\text{is drawn. What is its area, to the nearest cm²?}",
+      "options": [
+        "21\\text{ cm}^{2}",
+        "314\\text{ cm}^{2}",
+        "100\\text{ cm}^{2}",
+        "79\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Its diameter is 10 cm, so r = 5 cm. A = π × 25 ≈ 79 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has an area of 64π cm². Type its radius in cm.",
+      "latex": "\\text{A circle has an area of } 64\\pi\\text{ cm².}\\\\ \\text{Type its radius in cm.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r² = 64, so r = 8 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A semicircle has a radius of 4 cm. What is its exact area?",
+      "latex": "\\text{A semicircle has a radius of 4 cm.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "16\\pi\\text{ cm}^{2}",
+        "32\\pi\\text{ cm}^{2}",
+        "4\\pi\\text{ cm}^{2}",
+        "8\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = ½ × π × 4² = 8π cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a circumference of 31.4 cm. What is its diameter, to the nearest cm?",
+      "latex": "\\text{A circle has a circumference of 31.4 cm.}\\\\ \\text{What is its diameter, to the nearest cm?}",
+      "options": [
+        "99\\text{ cm}",
+        "10\\text{ cm}",
+        "5\\text{ cm}",
+        "31\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "d = C/π = 31.4/π ≈ 10 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has an area of 78.5 cm². Type its radius in cm, to the nearest whole number.",
+      "latex": "\\text{A circle has an area of 78.5 cm².}\\\\ \\text{Type its radius in cm, to the}\\\\ \\text{nearest whole number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r² = 78.5/π ≈ 25, so r ≈ 5 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 2.5 m. What is its exact area?",
+      "latex": "\\text{A circle has a radius of 2.5 m.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "5\\pi\\text{ m}^{2}",
+        "6.25\\pi\\text{ m}^{2}",
+        "2.5\\pi\\text{ m}^{2}",
+        "25\\pi\\text{ m}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "A = π × 2.5² = 6.25π m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a circumference of 44 cm. What is its radius? Round to 1 decimal place.",
+      "latex": "\\text{A circle has a circumference of 44 cm.}\\\\ \\text{What is its radius? Round to 1 decimal place.}",
+      "options": [
+        "7.0\\text{ cm}",
+        "14.0\\text{ cm}",
+        "3.5\\text{ cm}",
+        "3.7\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "r = C/(2π) = 44/(2π) ≈ 7.0 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a diameter of 15 cm. Type its circumference in cm. Round to 1 decimal place.",
+      "latex": "\\text{A circle has a diameter of 15 cm.}\\\\ \\text{Type its circumference in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "47.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = π × 15 ≈ 47.1 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has an exact area of 100π cm². What is its exact circumference?",
+      "latex": "\\text{A circle has an exact area of } 100\\pi\\text{ cm².}\\\\ \\text{What is its exact circumference?}",
+      "options": [
+        "20\\pi\\text{ cm}",
+        "10\\pi\\text{ cm}",
+        "50\\pi\\text{ cm}",
+        "100\\pi\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "r² = 100, so r = 10 cm and C = 2π × 10 = 20π cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 0.4 m. What is its area, to 2 decimal places?",
+      "latex": "\\text{A circle has a radius of 0.4 m.}\\\\ \\text{What is its area, to 2 decimal places?}",
+      "options": [
+        "0.25\\text{ m}^{2}",
+        "1.26\\text{ m}^{2}",
+        "2.51\\text{ m}^{2}",
+        "0.50\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A = π × 0.4² ≈ 0.50 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has an area of 154 cm². Type its diameter in cm, to the nearest whole number.",
+      "latex": "\\text{A circle has an area of 154 cm².}\\\\ \\text{Type its diameter in cm, to the}\\\\ \\text{nearest whole number.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r² = 154/π ≈ 49, so r ≈ 7 cm and d ≈ 14 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a radius of 3.5 cm. What is its exact circumference?",
+      "latex": "\\text{A circle has a radius of 3.5 cm.}\\\\ \\text{What is its exact circumference?}",
+      "options": [
+        "3.5\\pi\\text{ cm}",
+        "12.25\\pi\\text{ cm}",
+        "7\\pi\\text{ cm}",
+        "14\\pi\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "C = 2πr = 2 × 3.5 × π = 7π cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 3 m. What is its area, to 2 decimal places?",
+      "latex": "\\text{A circle has a diameter of 3 m.}\\\\ \\text{What is its area, to 2 decimal places?}",
+      "options": [
+        "7.07\\text{ m}^{2}",
+        "4.71\\text{ m}^{2}",
+        "9.42\\text{ m}^{2}",
+        "28.27\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The radius is 1.5 m. A = π × 2.25 ≈ 7.07 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a circumference of 62.8 m. Type its radius in m, to the nearest whole number.",
+      "latex": "\\text{A circle has a circumference of 62.8 m.}\\\\ \\text{Type its radius in m, to the nearest whole number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r = 62.8/(2π) ≈ 10 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has an area of 12.25π cm². What is its radius?",
+      "latex": "\\text{A circle has an area of } 12.25\\pi\\text{ cm².}\\\\ \\text{What is its radius?}",
+      "options": [
+        "7\\text{ cm}",
+        "12.25\\text{ cm}",
+        "6.125\\text{ cm}",
+        "3.5\\text{ cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "r² = 12.25, so r = 3.5 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A semicircle has a diameter of 12 cm. What is its exact area?",
+      "latex": "\\text{A semicircle has a diameter of 12 cm.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "6\\pi\\text{ cm}^{2}",
+        "72\\pi\\text{ cm}^{2}",
+        "18\\pi\\text{ cm}^{2}",
+        "36\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "r = 6 cm. A = ½ × π × 36 = 18π cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a radius of 9 mm. Type its area in mm², to the nearest whole number.",
+      "latex": "\\text{A circle has a radius of 9 mm.}\\\\ \\text{Type its area in mm², to the nearest whole number.}",
+      "acceptedAnswers": [
+        "254"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "A = π × 81 ≈ 254 mm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has an area of 36π cm². What is its exact circumference?",
+      "latex": "\\text{A circle has an area of } 36\\pi\\text{ cm².}\\\\ \\text{What is its exact circumference?}",
+      "options": [
+        "18\\pi\\text{ cm}",
+        "36\\pi\\text{ cm}",
+        "12\\pi\\text{ cm}",
+        "6\\pi\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "r = 6 cm, so C = 2π × 6 = 12π cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 50 cm. What is its circumference in metres, to 2 decimal places?",
+      "latex": "\\text{A circle has a diameter of 50 cm.}\\\\ \\text{What is its circumference in metres, to 2}\\\\ \\text{decimal places?}",
+      "options": [
+        "157\\text{ m}",
+        "1.57\\text{ m}",
+        "0.79\\text{ m}",
+        "15.71\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "50 cm = 0.5 m. C = π × 0.5 ≈ 1.57 m.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has a diameter of 7 cm. Type its circumference in cm. Round to 1 decimal place.",
+      "latex": "\\text{A circle has a diameter of 7 cm.}\\\\ \\text{Type its circumference in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "22.0",
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "C = π × 7 ≈ 22.0 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a diameter of 1.2 m. What is its area, to 2 decimal places?",
+      "latex": "\\text{A circle has a diameter of 1.2 m.}\\\\ \\text{What is its area, to 2 decimal places?}",
+      "options": [
+        "1.88\\text{ m}^{2}",
+        "4.52\\text{ m}^{2}",
+        "3.77\\text{ m}^{2}",
+        "1.13\\text{ m}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The radius is 0.6 m. A = π × 0.36 ≈ 1.13 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "cir8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ring has an outer radius of 5 cm and an inner radius of 3 cm. What is its exact area?",
+      "latex": "\\text{A ring has an outer radius of 5 cm and an inner}\\\\ \\text{radius of 3 cm. What is its exact area?}",
+      "options": [
+        "16\\pi\\text{ cm}^{2}",
+        "2\\pi\\text{ cm}^{2}",
+        "34\\pi\\text{ cm}^{2}",
+        "4\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "π × 5² − π × 3² = 25π − 9π = 16π cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A running track has two straights of 100 m and two semicircle ends with a diameter of 60 m. Type its total length in m, to the nearest metre.",
+      "latex": "\\text{A running track has two straights of 100 m and}\\\\ \\text{two semicircle ends with a diameter of 60 m.}\\\\ \\text{Type its total length in m, to the nearest metre.}",
+      "acceptedAnswers": [
+        "388"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The two ends make one circle: π × 60 ≈ 188.5 m. 200 + 188.5 ≈ 388 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is a 10 cm square with a semicircle on one side. The semicircle has a diameter of 10 cm. What is the total area? Round to 1 decimal place.",
+      "latex": "\\text{A shape is a 10 cm square with a semicircle on}\\\\ \\text{one side. The semicircle has a diameter of 10 cm.}\\\\ \\text{What is the total area? Round to 1 decimal place.}",
+      "options": [
+        "115.7\\text{ cm}^{2}",
+        "257.1\\text{ cm}^{2}",
+        "178.5\\text{ cm}^{2}",
+        "139.3\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "100 + ½ × π × 25 ≈ 100 + 39.3 = 139.3 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The same shape is a 10 cm square with a semicircle of diameter 10 cm on one side. What is its perimeter? Round to 1 decimal place.",
+      "latex": "\\text{The same shape is a 10 cm square with a}\\\\ \\text{semicircle of diameter 10 cm on one side.}\\\\ \\text{What is its perimeter? Round to 1 decimal place.}",
+      "options": [
+        "40.0\\text{ cm}",
+        "61.4\\text{ cm}",
+        "45.7\\text{ cm}",
+        "55.7\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three sides of the square = 30 cm. The curve = ½ × π × 10 ≈ 15.7 cm. Total ≈ 45.7 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round pond has a radius of 3 m. A path 1 m wide goes around it. Type the area of the path in m². Round to 1 decimal place.",
+      "latex": "\\text{A round pond has a radius of 3 m.}\\\\ \\text{A path 1 m wide goes around it.}\\\\ \\text{Type the area of the path in m².}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "22.0",
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "π × 4² − π × 3² = 7π ≈ 22.0 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A garden bed is a quarter circle with a radius of 6 m. Edging goes all the way around it. How long is the edging? Round to 1 decimal place.",
+      "latex": "\\text{A garden bed is a quarter circle with a radius}\\\\ \\text{of 6 m. Edging goes all the way around it.}\\\\ \\text{How long is the edging? Round to 1 decimal place.}",
+      "options": [
+        "40.3\\text{ m}",
+        "30.8\\text{ m}",
+        "9.4\\text{ m}",
+        "21.4\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Curve = ¼ × 2 × π × 6 = 3π ≈ 9.4 m. Add 6 + 6: 21.4 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 20 cm by 20 cm tile has a circle with a diameter of 20 cm painted on it. What area is not painted, to the nearest cm²?",
+      "latex": "\\text{A 20 cm by 20 cm tile has a circle}\\\\ \\text{with a diameter of 20 cm painted on it.}\\\\ \\text{What area is not painted, to the nearest cm²?}",
+      "options": [
+        "86\\text{ cm}^{2}",
+        "314\\text{ cm}^{2}",
+        "337\\text{ cm}^{2}",
+        "400\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "400 − π × 10² ≈ 400 − 314 = 86 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A round cake with a diameter of 24 cm is cut into 8 equal slices. Type the area of the top of one slice in cm², to the nearest whole number.",
+      "latex": "\\text{A round cake with a diameter of}\\\\ \\text{24 cm is cut into 8 equal slices.}\\\\ \\text{Type the area of the top of one slice in cm², to}\\\\ \\text{the nearest whole number.}",
+      "acceptedAnswers": [
+        "57"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Whole cake: π × 12² ≈ 452.4 cm². 452.4/8 ≈ 57 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A window is a 1 m by 1 m square with a semicircle on top. What is its area, to 2 decimal places?",
+      "latex": "\\text{A window is a 1 m by 1 m square with a semicircle}\\\\ \\text{on top. What is its area, to 2 decimal places?}",
+      "options": [
+        "1.79\\text{ m}^{2}",
+        "2.57\\text{ m}^{2}",
+        "1.39\\text{ m}^{2}",
+        "1.20\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The semicircle has r = 0.5 m: ½ × π × 0.25 ≈ 0.39 m². Total ≈ 1.39 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A semicircle has a diameter of 10 cm. What is its exact perimeter, including the straight edge?",
+      "latex": "\\text{A semicircle has a diameter of 10 cm.}\\\\ \\text{What is its exact perimeter, including the}\\\\ \\text{straight edge?}",
+      "options": [
+        "5\\pi\\text{ cm}",
+        "10\\pi+10\\text{ cm}",
+        "5\\pi+10\\text{ cm}",
+        "25\\pi+10\\text{ cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Curve = ½ × π × 10 = 5π cm. Add the 10 cm diameter.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A wheel has a radius of 30 cm. Type how many full turns it makes in 100 m.",
+      "latex": "\\text{A wheel has a radius of 30 cm.}\\\\ \\text{Type how many full turns it makes in 100 m.}",
+      "acceptedAnswers": [
+        "53"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "One turn = 2 × π × 30 ≈ 188.5 cm. 10 000/188.5 ≈ 53.05, so 53 full turns.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ring has an outer diameter of 10 cm and an inner diameter of 6 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A ring has an outer diameter of}\\\\ \\text{10 cm and an inner diameter of 6 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "13\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "201\\text{ cm}^{2}",
+        "79\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Radii 5 cm and 3 cm: π × 25 − π × 9 = 16π ≈ 50 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quarter circle has a radius of 10 cm. What is its exact area?",
+      "latex": "\\text{A quarter circle has a radius of 10 cm.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "50\\pi\\text{ cm}^{2}",
+        "25\\pi\\text{ cm}^{2}",
+        "5\\pi\\text{ cm}^{2}",
+        "100\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "¼ × π × 10² = 25π cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A garden bed is a semicircle with a diameter of 6 m. Type its perimeter in m. Round to 1 decimal place.",
+      "latex": "\\text{A garden bed is a semicircle with a}\\\\ \\text{diameter of 6 m. Type its perimeter in m.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "15.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Curve = ½ × π × 6 ≈ 9.4 m. Add 6 m: 15.4 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle fits exactly inside a square with sides of 14 cm. What area is inside the square but outside the circle, to the nearest cm²?",
+      "latex": "\\text{A circle fits exactly inside}\\\\ \\text{a square with sides of 14 cm.}\\\\ \\text{What area is inside the square but outside the}\\\\ \\text{circle, to the nearest cm²?}",
+      "options": [
+        "154\\text{ cm}^{2}",
+        "42\\text{ cm}^{2}",
+        "88\\text{ cm}^{2}",
+        "196\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "196 − π × 7² ≈ 196 − 153.9 = 42 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is a 10 cm by 4 cm rectangle with a semicircle on each 4 cm end. What is its exact area?",
+      "latex": "\\text{A shape is a 10 cm by 4 cm rectangle}\\\\ \\text{with a semicircle on each 4 cm end.}\\\\ \\text{What is its exact area?}",
+      "options": [
+        "40+8\\pi\\text{ cm}^{2}",
+        "40+2\\pi\\text{ cm}^{2}",
+        "40+16\\pi\\text{ cm}^{2}",
+        "40+4\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The two semicircles make one circle with r = 2 cm: 4π. Total 40 + 4π cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has an area of 200 cm². Type its radius in cm. Round to 1 decimal place.",
+      "latex": "\\text{A circle has an area of 200 cm².}\\\\ \\text{Type its radius in cm. Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "8.0",
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r² = 200/π ≈ 63.7, so r ≈ 8.0 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A round rug has a circumference of 6.28 m. What is its area, to 2 decimal places?",
+      "latex": "\\text{A round rug has a circumference of 6.28 m.}\\\\ \\text{What is its area, to 2 decimal places?}",
+      "options": [
+        "3.14\\text{ m}^{2}",
+        "6.28\\text{ m}^{2}",
+        "1.00\\text{ m}^{2}",
+        "12.57\\text{ m}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "r = 6.28/(2π) ≈ 1 m. A = π × 1² ≈ 3.14 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "cir8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has a circumference of 50 cm. What is its area, to the nearest cm²?",
+      "latex": "\\text{A circle has a circumference of 50 cm.}\\\\ \\text{What is its area, to the nearest cm²?}",
+      "options": [
+        "199\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "796\\text{ cm}^{2}",
+        "63\\text{ cm}^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "r = 50/(2π) ≈ 7.96 cm. A = π × 7.96² ≈ 199 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The radius of a circle is tripled. Type how many times bigger its area becomes.",
+      "latex": "\\text{The radius of a circle is tripled.}\\\\ \\text{Type how many times bigger its area becomes.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Area depends on r². 3² = 9.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Circle A has 4 times the area of circle B. How does the radius of A compare with the radius of B?",
+      "latex": "\\text{Circle A has 4 times the area of circle B.}\\\\ \\text{How does the radius of A compare with}\\\\ \\text{the radius of B?}",
+      "options": [
+        "\\text{16 times as long}",
+        "\\text{Half as long}",
+        "\\text{4 times as long}",
+        "\\text{2 times as long}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Area grows with r². 4 times the area means √4 = 2 times the radius.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A wheel turns 400 times to travel 1 km. What is its diameter, to the nearest cm?",
+      "latex": "\\text{A wheel turns 400 times to travel 1 km.}\\\\ \\text{What is its diameter, to the nearest cm?}",
+      "options": [
+        "80\\text{ cm}",
+        "159\\text{ cm}",
+        "40\\text{ cm}",
+        "250\\text{ cm}"
+      ],
+      "correctIndex": 0,
+      "explanation": "One turn = 1000/400 = 2.5 m = 250 cm. d = 250/π ≈ 80 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A semicircle has an area of 18π cm². Type its radius in cm.",
+      "latex": "\\text{A semicircle has an area of } 18\\pi\\text{ cm².}\\\\ \\text{Type its radius in cm.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "½πr² = 18π, so r² = 36 and r = 6 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle and a square both have a perimeter of 40 cm. Which has the bigger area?",
+      "latex": "\\text{A circle and a square both have a perimeter of}\\\\ \\text{40 cm. Which has the bigger area?}",
+      "options": [
+        "\\text{They are equal}",
+        "\\text{The square, by about 27 cm²}",
+        "\\text{The circle, by about 27 cm²}",
+        "\\text{The circle, by about 7 cm²}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Square: 10 × 10 = 100 cm². Circle: r = 40/(2π) ≈ 6.37 cm, A ≈ 127.3 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle has the same number for its circumference and its area. What is its radius?",
+      "latex": "\\text{A circle has the same number for its circumference}\\\\ \\text{and its area. What is its radius?}",
+      "options": [
+        "2",
+        "4",
+        "\\pi",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "2πr = πr², so 2 = r.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Pizza A has a diameter of 30 cm. Pizza B has a diameter of 20 cm. Type how many times bigger the area of A is.",
+      "latex": "\\text{Pizza A has a diameter of 30 cm.}\\\\ \\text{Pizza B has a diameter of 20 cm.}\\\\ \\text{Type how many times bigger the area of A is.}",
+      "acceptedAnswers": [
+        "2.25",
+        "9/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(30/20)² = 1.5² = 2.25.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A quarter circle has an area of 9π cm². What is its radius?",
+      "latex": "\\text{A quarter circle has an area of } 9\\pi\\text{ cm².}\\\\ \\text{What is its radius?}",
+      "options": [
+        "3\\text{ cm}",
+        "6\\text{ cm}",
+        "12\\text{ cm}",
+        "36\\text{ cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "¼πr² = 9π, so r² = 36 and r = 6 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A sprinkler waters a circle with an area of 50 m². What is the radius it reaches? Round to 1 decimal place.",
+      "latex": "\\text{A sprinkler waters a circle with an area}\\\\ \\text{of 50 m². What is the radius it reaches?}\\\\ \\text{Round to 1 decimal place.}",
+      "options": [
+        "15.9\\text{ m}",
+        "4.0\\text{ m}",
+        "2.0\\text{ m}",
+        "8.0\\text{ m}"
+      ],
+      "correctIndex": 1,
+      "explanation": "r² = 50/π ≈ 15.9, so r ≈ 4.0 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A semicircle has a perimeter of 36 cm, including its straight edge. Type its radius in cm. Round to 1 decimal place.",
+      "latex": "\\text{A semicircle has a perimeter of 36 cm, including}\\\\ \\text{its straight edge. Type its radius in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "7.0",
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "πr + 2r = 36, so r = 36/(π + 2) ≈ 7.0 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A circle with radius r has an area of 10 cm². What is the area of a circle with radius 3r?",
+      "latex": "\\text{A circle with radius } r\\text{ has an area of 10 cm².}\\\\ \\text{What is the area of a circle with radius } 3r\\text{?}",
+      "options": [
+        "270\\text{ cm}^{2}",
+        "90\\text{ cm}^{2}",
+        "30\\text{ cm}^{2}",
+        "100\\text{ cm}^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tripling the radius makes the area 3² = 9 times as big: 90 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A round garden has an area of 314 m². Fencing costs $12 per metre. What does it cost to fence, to the nearest dollar?",
+      "latex": "\\text{A round garden has an area of 314}\\\\ \\text{m². Fencing costs \\$12 per metre.}\\\\ \\text{What does it cost to fence, to the nearest dollar?}",
+      "options": [
+        "\\$3768",
+        "\\$377",
+        "\\$754",
+        "\\$1508"
+      ],
+      "correctIndex": 2,
+      "explanation": "r² = 314/π ≈ 100, so r ≈ 10 m. C ≈ 62.8 m. 62.8 × 12 ≈ $754.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two circles have radii of 3 cm and 4 cm. A third circle has an area equal to their total area. Type its radius in cm.",
+      "latex": "\\text{Two circles have radii of 3 cm and 4 cm.}\\\\ \\text{A third circle has an area equal to their total}\\\\ \\text{area. Type its radius in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "πr² = 9π + 16π = 25π, so r = 5 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two circles have radii of 2 cm and 6 cm. What is the ratio of their circumferences?",
+      "latex": "\\text{Two circles have radii of 2 cm and 6 cm.}\\\\ \\text{What is the ratio of their circumferences?}",
+      "options": [
+        "1:6",
+        "3:1",
+        "1:9",
+        "1:3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circumference is in the same ratio as the radius: 2 : 6 = 1 : 3.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A square fits exactly inside a circle with a diameter of 10 cm, so its diagonals are 10 cm. What area is inside the circle but outside the square, to the nearest cm²?",
+      "latex": "\\text{A square fits exactly inside a circle with a}\\\\ \\text{diameter of 10 cm, so its diagonals are 10 cm.}\\\\ \\text{What area is inside the circle but outside the}\\\\ \\text{square, to the nearest cm²?}",
+      "options": [
+        "79\\text{ cm}^{2}",
+        "50\\text{ cm}^{2}",
+        "21\\text{ cm}^{2}",
+        "29\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Circle: π × 25 ≈ 78.5 cm². Square: ½ × 10 × 10 = 50 cm². 78.5 − 50 ≈ 29 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A circle has an area of 16π cm². Type its circumference in cm. Round to 1 decimal place.",
+      "latex": "\\text{A circle has an area of } 16\\pi\\text{ cm².}\\\\ \\text{Type its circumference in cm.}\\\\ \\text{Round to 1 decimal place.}",
+      "acceptedAnswers": [
+        "25.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "r = 4 cm, so C = 8π ≈ 25.1 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "cir8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A goat is tied by an 8 m rope to the corner of a fenced field. It can reach a quarter circle. What area can it graze, to the nearest m²?",
+      "latex": "\\text{A goat is tied by an 8 m rope to the corner of}\\\\ \\text{a fenced field. It can reach a quarter circle.}\\\\ \\text{What area can it graze, to the nearest m²?}",
+      "options": [
+        "101\\text{ m}^{2}",
+        "25\\text{ m}^{2}",
+        "50\\text{ m}^{2}",
+        "201\\text{ m}^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "¼ × π × 8² = 16π ≈ 50 m².",
+      "estimatedSeconds": 85
+    }
+  ]
+}
