@@ -3,6 +3,27 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-31 — Year 8 Extension moved to the HPL course, live — Claude
+
+- Calvin: HPL is the Extension level, including its Year 9 content, and checked
+  sets go straight to live for this job.
+- Reworked Extension sets: Multiplying and Dividing Integers, Rational and
+  Irrational Numbers, Index Laws, Statistics from Displays, Simplifying
+  Algebraic Expressions, Expanding and Factorising, Ratios Rates and Proportion,
+  Payments Interest and Fees, Complementary Events, Two-Event Probability,
+  Two-Event Experiments, Two-Way Tables and Venn Diagrams.
+- Linear Relationships, Linear Equations and Simple Quadratic Equations
+  Extension: 24 wording fixes brought over from the 15 Dec beta copies.
+- New Extension-only topics, 54 questions each: Surface Area of Prisms and
+  Cylinders, Volume of Cylinders, Enlargement and Similar Figures.
+- General: only wording changed. No ÷ in Year 8 explanations, and "Express … in
+  expanded/factorised form" in Expanding and Factorising. Some line breaks moved.
+- Teacher page: shows the General or HPL teaching week for the chosen level, and
+  locks the level on Extension-only topics.
+- Data collection and Misleading graphs skipped as a poor fit.
+- Keys computed by script, KaTeX check 0 errors, layout checked at 700px and
+  1280px. Staging copies removed.
+
 ## 2026-12-31 — Algebrawl: layout check page and first Extension staging set — Claude
 
 - New testing page `algebrawl-quadratics/testing/layout-check.html`: lays out

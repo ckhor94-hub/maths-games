@@ -79,7 +79,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many solutions does x² = 16 have?",
-      "latex": "\\text{How many solutions does}\\\\ x^{2}=16\\text{ have?}",
+      "latex": "\\text{How many solutions does } x^{2}=16\\text{ have?}",
       "options": [
         "\\text{None}",
         "\\text{One}",
@@ -529,7 +529,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Lee solved x² + 4 = 20 and wrote x = ±√24. What was the mistake?",
-      "latex": "\\text{Lee solved } x^{2}+4=20\\text{ and}\\\\ \\text{wrote }x=\\pm\\sqrt{24}\\text{.}\\\\ \\text{What was the mistake?}",
+      "latex": "\\text{Lee solved } x^{2}+4=20\\text{ and wrote } x=\\pm\\sqrt{24}\\text{.}\\\\ \\text{What was the mistake?}",
       "options": [
         "\\text{No mistake}",
         "\\text{He added 4 instead of subtracting}",
@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has the solutions x = ±5?",
-      "latex": "\\text{Which equation has the}\\\\ \\text{solutions }x=\\pm5\\text{?}",
+      "latex": "\\text{Which equation has the solutions } x=\\pm5\\text{?}",
       "options": [
         "x^{2}+25=30",
         "x^{2}+5=10",
@@ -859,7 +859,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square courtyard has area 400 m². How much fencing goes all the way round it?",
-      "latex": "\\text{A square courtyard has}\\\\ \\text{area 400 m².}\\\\ \\text{How much fencing goes all the way round it?}",
+      "latex": "\\text{A square courtyard has area 400 m².}\\\\ \\text{How much fencing goes all the way round it?}",
       "options": [
         "80\\text{ m}",
         "100\\text{ m}",
@@ -893,7 +893,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "How many solutions does x² + 2 = 11 have?",
-      "latex": "\\text{How many solutions does}\\\\ x^{2}+2=11\\text{ have?}",
+      "latex": "\\text{How many solutions does } x^{2}+2=11\\text{ have?}",
       "options": [
         "\\text{One}",
         "\\text{None}",
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ria says x² = 50 has solutions x = ±25. What should she write?",
-      "latex": "\\text{Ria says } x^{2}=50\\text{ has}\\\\ \\text{solutions }x=\\pm25\\text{.}\\\\ \\text{What should she write?}",
+      "latex": "\\text{Ria says } x^{2}=50\\text{ has solutions } x=\\pm25\\text{.}\\\\ \\text{What should she write?}",
       "options": [
         "x=\\pm5",
         "x=\\pm\\sqrt{50}",
@@ -1261,16 +1261,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve m² = 1/100.",
-      "latex": "\\text{Solve }m^{2}=\\dfrac{1}{100}\\text{.}",
+      "prompt": "Solve p² = 1/100.",
+      "latex": "\\text{Solve }p^{2}=\\dfrac{1}{100}\\text{.}",
       "options": [
-        "m=\\dfrac{1}{10}",
-        "m=\\pm10",
-        "m=\\pm\\dfrac{1}{10}",
-        "m=\\pm\\dfrac{1}{50}"
+        "p=\\dfrac{1}{10}",
+        "p=\\pm10",
+        "p=\\pm\\dfrac{1}{10}",
+        "p=\\pm\\dfrac{1}{50}"
       ],
       "correctIndex": 2,
-      "explanation": "(1/10)² = 1/100, so m = ±1/10.",
+      "explanation": "(1/10)² = 1/100, so p = ±1/10.",
       "estimatedSeconds": 60
     },
     {
@@ -1297,8 +1297,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "x² − 1/4 = 2. Type the positive solution as a fraction.",
-      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution as a fraction.}",
+      "prompt": "x² − 1/4 = 2. Type the positive solution as an improper fraction.",
+      "latex": "x^{2}-\\dfrac{1}{4}=2\\text{.}\\\\ \\text{Type the positive solution as an}\\\\ \\text{improper fraction.}",
       "acceptedAnswers": [
         "3/2",
         "1.5"
@@ -1438,7 +1438,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has the solutions x = ±√10?",
-      "latex": "\\text{Which equation has the}\\\\ \\text{solutions }x=\\pm\\sqrt{10}\\text{?}",
+      "latex": "\\text{Which equation has the solutions } x=\\pm\\sqrt{10}\\text{?}",
       "options": [
         "x^{2}-6=4",
         "x^{2}+6=4",
@@ -1594,8 +1594,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
-      "latex": "\\text{A right triangle has shorter sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse } c\\\\ \\text{satisfies }c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
+      "prompt": "A right-angled triangle has shorter sides 6 cm and 8 cm. The hypotenuse c satisfies c² = 6² + 8². Find c.",
+      "latex": "\\text{A right-angled triangle has}\\\\ \\text{shorter sides 6 cm and 8 cm.}\\\\ \\text{The hypotenuse } c\\text{ satisfies } c^{2}=6^{2}+8^{2}\\text{.}\\\\ \\text{Find }c\\text{.}",
       "options": [
         "100\\text{ cm}",
         "14\\text{ cm}",
@@ -1612,8 +1612,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A right triangle has shorter sides 5 m and 12 m. Solve c² = 5² + 12² for the hypotenuse. Type the number of metres.",
-      "latex": "\\text{A right triangle has shorter sides 5 m and}\\\\ \\text{12 m. Solve } c^{2}=5^{2}+12^{2}\\text{ for the hypotenuse.}\\\\ \\text{Type the number of metres.}",
+      "prompt": "A right-angled triangle has shorter sides 5 m and 12 m. Solve c² = 5² + 12² for the hypotenuse. Type the number of metres.",
+      "latex": "\\text{A right-angled triangle has}\\\\ \\text{shorter sides 5 m and 12 m.}\\\\ \\text{Solve } c^{2}=5^{2}+12^{2}\\text{ for the hypotenuse.}\\\\ \\text{Type the number of metres.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1646,8 +1646,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
-      "latex": "\\text{A right triangle has hypotenuse 10 cm and one side}\\\\ \\text{6 cm. The other side } b\\\\ \\text{satisfies }b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
+      "prompt": "A right-angled triangle has hypotenuse 10 cm and one side 6 cm. The other side b satisfies b² + 36 = 100. Find b.",
+      "latex": "\\text{A right-angled triangle has}\\\\ \\text{hypotenuse 10 cm and one side 6 cm.}\\\\ \\text{The other side } b\\text{ satisfies } b^{2}+36=100\\text{.}\\\\ \\text{Find }b\\text{.}",
       "options": [
         "8\\text{ cm}",
         "\\sqrt{136}\\text{ cm}",
@@ -1680,8 +1680,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Two squares have areas x² and 16 cm². Together they cover 41 cm². Find x.",
-      "latex": "\\text{Two squares have areas } x^{2}\\text{ and 16 cm².}\\\\ \\text{Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
+      "prompt": "One square has side x cm and another has area 16 cm². Together they cover 41 cm². Find x.",
+      "latex": "\\text{One square has side } x\\text{ cm}\\\\ \\text{and another has area 16 cm².}\\\\ \\text{Together they cover 41 cm².}\\\\ \\text{Find }x\\text{.}",
       "options": [
         "25\\text{ cm}",
         "5\\text{ cm}",
@@ -1716,8 +1716,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A right triangle has shorter sides 9 cm and 12 cm. Solve c² = 9² + 12². Type the hypotenuse in cm.",
-      "latex": "\\text{A right triangle has shorter sides 9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
+      "prompt": "A right-angled triangle has shorter sides 9 cm and 12 cm. Solve c² = 9² + 12². Type the hypotenuse in cm.",
+      "latex": "\\text{A right-angled triangle has shorter sides}\\\\ \\text{9 cm and 12 cm.}\\\\ \\text{Solve }c^{2}=9^{2}+12^{2}\\text{.}\\\\ \\text{Type the hypotenuse in cm.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1741,7 +1741,7 @@
         "162\\text{ cm}^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "Side = 36 ÷ 4 = 9 cm, so area = 81 cm². Double is 162 cm².",
+      "explanation": "Side = 36/4 = 9 cm, so area = 81 cm². Double is 162 cm².",
       "estimatedSeconds": 85
     },
     {
@@ -1785,8 +1785,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has legs 1 m and 2 m. Use c² = 1² + 2² to find the exact hypotenuse.",
-      "latex": "\\text{A right triangle has legs 1 m and 2 m.}\\\\ \\text{Use } c^{2}=1^{2}+2^{2}\\text{ to find the exact hypotenuse.}",
+      "prompt": "A right-angled triangle has shorter sides 1 m and 2 m. Use c² = 1² + 2² to find the exact hypotenuse.",
+      "latex": "\\text{A right-angled triangle has}\\\\ \\text{shorter sides 1 m and 2 m.}\\\\ \\text{Use } c^{2}=1^{2}+2^{2}\\text{ to find the exact hypotenuse.}",
       "options": [
         "3\\text{ m}",
         "\\sqrt{5}\\text{ m}",
@@ -1803,8 +1803,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A right triangle has shorter sides 8 cm and 15 cm. Use c² = 8² + 15² to find the hypotenuse.",
-      "latex": "\\text{A right triangle has shorter sides 8 cm and 15 cm.}\\\\ \\text{Use } c^{2}=8^{2}+15^{2}\\text{ to find the hypotenuse.}",
+      "prompt": "A right-angled triangle has shorter sides 8 cm and 15 cm. Use c² = 8² + 15² to find the hypotenuse.",
+      "latex": "\\text{A right-angled triangle has}\\\\ \\text{shorter sides 8 cm and 15 cm.}\\\\ \\text{Use } c^{2}=8^{2}+15^{2}\\text{ to find the hypotenuse.}",
       "options": [
         "17\\text{ cm}",
         "289\\text{ cm}",
@@ -1822,7 +1822,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A square has side s cm. When 11 cm² is added to its area the total is 60 cm². Solve s² + 11 = 60. Type s.",
-      "latex": "\\text{A square has side } s\\text{ cm.}\\\\ \\text{When 11 cm² is added to its area the total is 60}\\\\ \\text{cm². Solve } s^{2}+11=60\\text{. Type } s\\text{.}",
+      "latex": "\\text{A square has side } s\\text{ cm.}\\\\ \\text{When 11 cm² is added to its}\\\\ \\text{area the total is 60 cm².}\\\\ \\text{Solve } s^{2}+11=60\\text{. Type } s\\text{.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -1856,7 +1856,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A square has the same area as a 4 cm by 9 cm rectangle. What is the side length of the square?",
-      "latex": "\\text{A square has the same area as a 4 cm by 9 cm}\\\\ \\text{rectangle. What is the side length of the square?}",
+      "latex": "\\text{A square has the same area}\\\\ \\text{as a 4 cm by 9 cm rectangle.}\\\\ \\text{What is the side length of the square?}",
       "options": [
         "36\\text{ cm}",
         "6\\text{ cm}",

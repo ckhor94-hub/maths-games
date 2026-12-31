@@ -69,7 +69,7 @@
         "x=5"
       ],
       "correctIndex": 0,
-      "explanation": "Divide both sides by −4: x = 20 ÷ (−4) = −5.",
+      "explanation": "Divide both sides by −4: x = 20/(−4) = −5.",
       "estimatedSeconds": 45
     },
     {
@@ -589,7 +589,7 @@
         "\\text{Nothing, }x=0\\text{ is right}"
       ],
       "correctIndex": 1,
-      "explanation": "Multiply by 3: x + 2 = 18, so x = 16. Ben did 6 ÷ 3 = 2, so x + 2 = 2 and x = 0.",
+      "explanation": "Multiply by 3: x + 2 = 18, so x = 16. Ben did 6/3 = 2, so x + 2 = 2 and x = 0.",
       "estimatedSeconds": 55
     },
     {
@@ -651,7 +651,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "I think of a number, multiply it by 3 and subtract 7. The answer is −1. What is my number?",
-      "latex": "\\text{I think of a number, multiply it by 3 and subtract}\\\\ \\text{7. The answer is } {-}1\\text{. What is my number?}",
+      "latex": "\\text{I think of a number, multiply}\\\\ \\text{it by 3 and subtract 7.}\\\\ \\text{The answer is } {-}1\\text{. What is my number?}",
       "options": [
         "-2",
         "-\\dfrac{8}{3}",
@@ -669,7 +669,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A plumber charges 60 dollars to visit plus 45 dollars per hour. A bill is 240 dollars. How many hours did the job take? Type the number.",
-      "latex": "\\text{A plumber charges 60 dollars to visit plus}\\\\ \\text{45 dollars per hour. A bill is 240 dollars.}\\\\ \\text{How many hours did the job take? Type the number.}",
+      "latex": "\\text{A plumber charges 60 dollars to}\\\\ \\text{visit plus 45 dollars per hour.}\\\\ \\text{A bill is 240 dollars.}\\\\ \\text{How many hours did the job take? Type the number.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -685,7 +685,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The temperature in Perth at midnight was 12 °C. It fell 2 °C each hour for h hours to reach 4 °C. Which equation and answer are correct?",
-      "latex": "\\text{The temperature in Perth at midnight was 12 \\text{\\textdegree}C.}\\\\ \\text{It fell 2 \\text{\\textdegree}C each hour for } h\\text{ hours to reach}\\\\ \\text{4 \\text{\\textdegree}C. Which equation and answer are correct?}",
+      "latex": "\\text{The temperature in Perth at midnight was 12 \\text{\\textdegree}C.}\\\\ \\text{It fell 2 \\text{\\textdegree}C each hour}\\\\ \\text{for } h\\text{ hours to reach 4 \\text{\\textdegree}C.}\\\\ \\text{Which equation and answer are correct?}",
       "options": [
         "12-2h=4,\\; h=8",
         "2h-12=4,\\; h=8",
@@ -721,7 +721,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Three friends share a pizza bill equally. Each also pays 4 dollars for a drink. Each person pays 15 dollars. Solve b/3 + 4 = 15 to find the bill b. Type the number.",
-      "latex": "\\text{Three friends share a pizza bill equally.}\\\\ \\text{Each also pays 4 dollars for a}\\\\ \\text{drink. Each person pays 15 dollars.}\\\\ \\text{Solve } \\dfrac{b}{3}+4=15\\text{ to find the bill } b\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{Three friends share a pizza bill equally.}\\\\ \\text{Each also pays 4 dollars for a drink.}\\\\ \\text{Each person pays 15 dollars.}\\\\ \\text{Solve } \\dfrac{b}{3}+4=15\\text{ to find the bill } b\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "33"
       ],
@@ -737,7 +737,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A rectangle has perimeter 46 cm. Its length is 15 cm. Which equation finds the width w?",
-      "latex": "\\text{A rectangle has perimeter}\\\\ \\text{46 cm. Its length is 15 cm.}\\\\ \\text{Which equation finds the width } w\\text{?}",
+      "latex": "\\text{A rectangle has perimeter 46 cm.}\\\\ \\text{Its length is 15 cm.}\\\\ \\text{Which equation finds the width } w\\text{?}",
       "options": [
         "w+15=46",
         "2w+30=46",
@@ -773,7 +773,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I think of a number, divide it by 4 and add 9. The answer is 6. What is my number? Type the number.",
-      "latex": "\\text{I think of a number, divide it by 4 and}\\\\ \\text{add 9. The answer is 6. What is my number?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{I think of a number, divide it by 4 and add 9.}\\\\ \\text{The answer is 6. What is my number?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "-12"
       ],
@@ -807,7 +807,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which equation has the solution x = −3?",
-      "latex": "\\text{Which equation has the}\\\\ \\text{solution }x=-3\\text{?}",
+      "latex": "\\text{Which equation has the solution } x=-3\\text{?}",
       "options": [
         "-2x+9=3",
         "2x+9=15",
@@ -825,7 +825,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Mia is 3 times as old as her brother. Their ages add to 48. Solve 3a + a = 48 to find her brother’s age a. Type the number.",
-      "latex": "\\text{Mia is 3 times as old as her}\\\\ \\text{brother. Their ages add to 48.}\\\\ \\text{Solve } 3a+a=48\\text{ to find her brother’s age } a\\text{.}\\\\ \\text{Type the number.}",
+      "latex": "\\text{Mia is 3 times as old as her brother.}\\\\ \\text{Their ages add to 48.}\\\\ \\text{Solve } 3a+a=48\\text{ to find her brother’s age } a\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -841,7 +841,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A taxi charges 5 dollars plus 2 dollars per kilometre. A ride costs 31 dollars. Which equation is correct?",
-      "latex": "\\text{A taxi charges 5 dollars plus 2 dollars}\\\\ \\text{per kilometre. A ride costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
+      "latex": "\\text{A taxi charges 5 dollars}\\\\ \\text{plus 2 dollars per kilometre.}\\\\ \\text{A ride costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
       "options": [
         "5+2k=31",
         "2+5k=31",
@@ -911,7 +911,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which value of p makes p/2 − 5 = −1 true?",
-      "latex": "\\text{Which value of } p\\text{ makes}\\\\ \\dfrac{p}{2}-5=-1\\text{ true?}",
+      "latex": "\\text{Which value of } p\\text{ makes } \\dfrac{p}{2}-5=-1\\text{ true?}",
       "options": [
         "p=8",
         "p=-12",
@@ -929,7 +929,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Cinema tickets cost 14 dollars each and a popcorn costs 8 dollars. A family buys t tickets and one popcorn for 78 dollars. Find t. Type the number.",
-      "latex": "\\text{Cinema tickets cost 14 dollars}\\\\ \\text{each and a popcorn costs 8 dollars.}\\\\ \\text{A family buys } t\\text{ tickets and one popcorn for}\\\\ \\text{78 dollars. Find } t\\text{. Type the number.}",
+      "latex": "\\text{Cinema tickets cost 14 dollars}\\\\ \\text{each and a popcorn costs 8 dollars.}\\\\ \\text{A family buys } t\\text{ tickets and}\\\\ \\text{one popcorn for 78 dollars.}\\\\ \\text{Find } t\\text{. Type the number.}",
       "acceptedAnswers": [
         "5"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Sam says the solution of 4 − 3x = 19 is x = 5. Is he right?",
-      "latex": "\\text{Sam says the solution of } 4-3x=19\\text{ is}\\\\ x=5\\text{. Is he right?}",
+      "latex": "\\text{Sam says the solution of } 4-3x=19\\text{ is } x=5\\text{.}\\\\ \\text{Is he right?}",
       "options": [
         "\\text{No, it is }x=-5",
         "\\text{No, it is }x=\\dfrac{23}{3}",
@@ -1157,9 +1157,9 @@
       "prompt": "Which step is wrong? −5x + 3 = 18, so −5x = 15, so x = 3.",
       "latex": "\\text{Which step is wrong? } {-}5x+3=18\\text{, so}\\\\ {-}5x=15\\text{, so } x=3\\text{.}",
       "options": [
-        "\\text{The first step: }{-}5x=21",
+        "\\text{The first step. It should be }{-}5x=21",
         "\\text{Both steps}",
-        "\\text{The last step: }x=-3",
+        "\\text{The last step. It should be }x=-3",
         "\\text{No step is wrong}"
       ],
       "correctIndex": 2,
@@ -1589,7 +1589,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ella has some money. She spends half of it and then 12 dollars more. She has 18 dollars left. How much did she start with?",
-      "latex": "\\text{Ella has some money.}\\\\ \\text{She spends half of it and then}\\\\ \\text{12 dollars more. She has 18 dollars left.}\\\\ \\text{How much did she start with?}",
+      "latex": "\\text{Ella has some money.}\\\\ \\text{She spends half of it and then 12 dollars more.}\\\\ \\text{She has 18 dollars left.}\\\\ \\text{How much did she start with?}",
       "options": [
         "36",
         "12",
@@ -1649,7 +1649,7 @@
         "\\dfrac{x+7+11}{5}=3,\\; x=-3"
       ],
       "correctIndex": 0,
-      "explanation": "Mean = sum ÷ 3, so (x + 18)/3 = 5. Multiply by 3: x + 18 = 15. So x = −3.",
+      "explanation": "Mean = sum divided by 3, so (x + 18)/3 = 5. Multiply by 3: x + 18 = 15. So x = −3.",
       "estimatedSeconds": 85
     },
     {
@@ -1659,7 +1659,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A plumber charges 80 dollars plus 55 dollars per hour, then takes 25 dollars off for paying cash. A cash bill is 220 dollars. How many hours? Type the number.",
-      "latex": "\\text{A plumber charges 80 dollars plus 55 dollars}\\\\ \\text{per hour, then takes 25 dollars off for paying}\\\\ \\text{cash. A cash bill is 220 dollars. How many hours?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{A plumber charges 80 dollars plus 55 dollars per}\\\\ \\text{hour, then takes 25 dollars off for paying cash.}\\\\ \\text{A cash bill is 220 dollars. How many hours?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -1693,7 +1693,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Jack is 4 years older than Lily. Their ages add to 30. Which equation finds Lily’s age L?",
-      "latex": "\\text{Jack is 4 years older than}\\\\ \\text{Lily. Their ages add to 30.}\\\\ \\text{Which equation finds Lily’s age } L\\text{?}",
+      "latex": "\\text{Jack is 4 years older than Lily.}\\\\ \\text{Their ages add to 30.}\\\\ \\text{Which equation finds Lily’s age } L\\text{?}",
       "options": [
         "4L=30",
         "L+4=30",
@@ -1710,8 +1710,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Solve the age equation L + L + 4 = 30. Type Lily’s age.",
-      "latex": "\\text{Solve the age equation } L+L+4=30\\text{. Type Lily’s age.}",
+      "prompt": "Lily is L years old and Jack is 4 years older. Their ages add to 30, so L + L + 4 = 30. Type Lily’s age.",
+      "latex": "\\text{Lily is } L\\text{ years old and Jack is 4 years older.}\\\\ \\text{Their ages add to 30, so } L+L+4=30\\text{.}\\\\ \\text{Type Lily’s age.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1727,7 +1727,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "At 6 am the temperature in Kalgoorlie was −3 °C. It rose 2.5 °C each hour. After how many hours was it 12 °C?",
-      "latex": "\\text{At 6 am the temperature in Kalgoorlie}\\\\ \\text{was } {-}3\\text{ \\text{\\textdegree}C. It rose 2.5 \\text{\\textdegree}C each hour.}\\\\ \\text{After how many hours was it}\\\\ \\text{12 \\text{\\textdegree}C?}",
+      "latex": "\\text{At 6 am the temperature in Kalgoorlie was } {-}3\\text{ \\text{\\textdegree}C.}\\\\ \\text{It rose 2.5 \\text{\\textdegree}C each hour.}\\\\ \\text{After how many hours was it 12 \\text{\\textdegree}C?}",
       "options": [
         "4",
         "3.6",
@@ -1763,7 +1763,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "I think of a number. I multiply it by −3, add 8, then halve the result. The answer is 10. What is my number? Type the number.",
-      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by } {-}3\\text{, add 8, then halve the}\\\\ \\text{result. The answer is 10. What is my number?}\\\\ \\text{Type the number.}",
+      "latex": "\\text{I think of a number.}\\\\ \\text{I multiply it by } {-}3\\text{, add}\\\\ \\text{8, then halve the result.}\\\\ \\text{The answer is 10. What is my number?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "-4"
       ],
@@ -1783,7 +1783,7 @@
       "options": [
         "\\text{She should subtract 4}",
         "\\text{No mistake}",
-        "\\text{She multiplied only }x\\text{ by 3, not the 4}",
+        "\\text{She didn’t multiply the 4 by 3}",
         "\\text{She should divide 2 by 3}"
       ],
       "correctIndex": 2,
@@ -1831,7 +1831,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Concert tickets cost 45 dollars for adults and 20 dollars for children. A group of 2 adults and some children paid 190 dollars. How many children?",
-      "latex": "\\text{Concert tickets cost 45 dollars for}\\\\ \\text{adults and 20 dollars for children.}\\\\ \\text{A group of 2 adults and some children paid}\\\\ \\text{190 dollars. How many children?}",
+      "latex": "\\text{Concert tickets cost 45 dollars for}\\\\ \\text{adults and 20 dollars for children.}\\\\ \\text{A group of 2 adults and some}\\\\ \\text{children paid 190 dollars.}\\\\ \\text{How many children?}",
       "options": [
         "5",
         "4",
@@ -1849,7 +1849,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Check: which value of x solves (2x − 1)/3 = −5?",
-      "latex": "\\text{Check: which value of } x\\\\ \\text{solves }\\dfrac{2x-1}{3}=-5\\text{?}",
+      "latex": "\\text{Check: which value of } x\\text{ solves } \\dfrac{2x-1}{3}=-5\\text{?}",
       "options": [
         "x=-\\dfrac{14}{3}",
         "x=7",

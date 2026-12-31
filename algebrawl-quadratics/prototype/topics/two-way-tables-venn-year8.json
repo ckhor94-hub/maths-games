@@ -741,7 +741,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A Venn diagram shows households: 14 only Netflix, 5 only Stan, 8 both and 3 neither. Type the probability that a household has exactly one of them. Type a fraction in simplest form.",
-      "latex": "\\text{A Venn diagram shows households: 14 only}\\\\ \\text{Netflix, 5 only Stan, 8 both and 3 neither.}\\\\ \\text{Type the probability that a household has exactly}\\\\ \\text{one of them. Type a fraction in simplest form.}",
+      "latex": "\\text{A Venn diagram shows households: 14 only}\\\\ \\text{Netflix, 5 only Stan, 8 both and 3 neither.}\\\\ \\text{Type the probability that a}\\\\ \\text{household has exactly one of them.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "19/30"
       ],
@@ -827,7 +827,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A survey of 50 people: 30 like apples, 25 like bananas and 10 like both. How many like neither?",
-      "latex": "\\text{A survey of 50 people: 30 like apples, 25 like}\\\\ \\text{bananas and 10 like both. How many like neither?}",
+      "latex": "\\text{A survey of 50 people: 30 like apples,}\\\\ \\text{25 like bananas and 10 like both.}\\\\ \\text{How many like neither?}",
       "options": [
         "15",
         "5",
@@ -863,7 +863,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a group of 40, 22 play an instrument, 15 sing and 6 do both. Type how many do neither.",
-      "latex": "\\text{In a group of 40, 22 play an instrument, 15 sing}\\\\ \\text{and 6 do both. Type how many do neither.}",
+      "latex": "\\text{In a group of 40, 22 play an}\\\\ \\text{instrument, 15 sing and 6 do both.}\\\\ \\text{Type how many do neither.}",
       "acceptedAnswers": [
         "9"
       ],
@@ -915,7 +915,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A survey asked if people had seen a film. Two-way table with columns Yes, No, Total. Adults: 36, 4, 40. Children: 18, 22, 40. Total: 54, 26, 80. Type the fraction of the children who have seen it. Type a fraction in simplest form.",
-      "latex": "\\text{A survey asked if people had seen a film.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Adults} & 36 & 4 & 40\\\\ \\text{Children} & 18 & 22 & 40\\\\ \\text{Total} & 54 & 26 & 80 \\end{array}\\\\ \\text{Type the fraction of the children who have seen}\\\\ \\text{it. Type a fraction in simplest form.}",
+      "latex": "\\text{A survey asked if people had seen a film.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Yes} & \\text{No} & \\text{Total}\\\\ \\hline \\text{Adults} & 36 & 4 & 40\\\\ \\text{Children} & 18 & 22 & 40\\\\ \\text{Total} & 54 & 26 & 80 \\end{array}\\\\ \\text{Type the fraction of the}\\\\ \\text{children who have seen it.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "9/20",
         "0.45"
@@ -984,7 +984,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Of 60 students, 35 study French, 20 study Japanese and 8 study both. Type how many study neither.",
-      "latex": "\\text{Of 60 students, 35 study French, 20 study Japanese}\\\\ \\text{and 8 study both. Type how many study neither.}",
+      "latex": "\\text{Of 60 students, 35 study French,}\\\\ \\text{20 study Japanese and 8 study both.}\\\\ \\text{Type how many study neither.}",
       "acceptedAnswers": [
         "13"
       ],
@@ -1035,8 +1035,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In a group, P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.1. What is P(A or B)?",
-      "latex": "\\text{In a group, P(A) = 0.5, P(B) = 0.4 and P(A and B)}\\\\ \\text{= 0.1. What is P(A or B)?}",
+      "prompt": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.1. What is P(A ∪ B)?",
+      "latex": "P(A)=0.5\\text{, }P(B)=0.4\\text{ and }P(A\\cap B)=0.1\\text{.}\\\\ \\text{What is } P(A\\cup B)\\text{?}",
       "options": [
         "0.8",
         "1",
@@ -1053,8 +1053,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "P(A) = 0.3 and P(B) = 0.45. A and B are mutually exclusive. Type P(A or B).",
-      "latex": "\\text{P(A) = 0.3 and P(B) = 0.45.}\\\\ \\text{A and B are mutually exclusive. Type P(A or B).}",
+      "prompt": "P(A) = 0.3 and P(B) = 0.45. A and B are mutually exclusive. What is P(A ∪ B)? Type a decimal.",
+      "latex": "P(A)=0.3\\text{ and }P(B)=0.45\\text{.}\\\\ \\text{A and B are mutually exclusive. What is } P(A\\cup B)\\text{?}\\\\ \\text{Type a decimal.}",
       "acceptedAnswers": [
         "0.75",
         "3/4"
@@ -1089,7 +1089,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The table shows the books 60 students are reading. Two-way table with columns Fiction, Non-fiction, Total. Library: 24, 16, 40. Bought: 12, 8, 20. Total: 36, 24, 60. Type the probability that a book is fiction or bought, or both. Type a fraction in simplest form.",
-      "latex": "\\text{The table shows the books 60 students are reading.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Fiction} & \\text{Non-fiction} & \\text{Total}\\\\ \\hline \\text{Library} & 24 & 16 & 40\\\\ \\text{Bought} & 12 & 8 & 20\\\\ \\text{Total} & 36 & 24 & 60 \\end{array}\\\\ \\text{Type the probability that a book is fiction or}\\\\ \\text{bought, or both. Type a fraction in simplest form.}",
+      "latex": "\\text{The table shows the books 60 students are reading.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Fiction} & \\text{Non-fiction} & \\text{Total}\\\\ \\hline \\text{Library} & 24 & 16 & 40\\\\ \\text{Bought} & 12 & 8 & 20\\\\ \\text{Total} & 36 & 24 & 60 \\end{array}\\\\ \\text{Type the probability that a book}\\\\ \\text{is fiction or bought, or both.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "11/15"
       ],
@@ -1122,8 +1122,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Events A and B are mutually exclusive. What is P(A and B)?",
-      "latex": "\\text{Events A and B are mutually exclusive.}\\\\ \\text{What is P(A and B)?}",
+      "prompt": "Events A and B are mutually exclusive. What is P(A ∩ B)?",
+      "latex": "\\text{Events A and B are mutually exclusive.}\\\\ \\text{What is } P(A\\cap B)\\text{?}",
       "options": [
         "0.5",
         "0",
@@ -1158,8 +1158,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A card is drawn from cards numbered 1 to 20. A = even, B = multiple of 5. Type P(A or B). Type a fraction in simplest form.",
-      "latex": "\\text{A card is drawn from cards numbered 1 to 20.}\\\\ \\text{A = even, B = multiple of 5. Type P(A or B).}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A card is drawn from cards numbered 1 to 20. A is \"even\" and B is \"a multiple of 5\". What is P(A ∪ B)? Type a fraction in simplest form.",
+      "latex": "\\text{A card is drawn from cards numbered 1 to 20.}\\\\ \\text{A is \"even\" and B is \"a multiple of 5\".}\\\\ \\text{What is } P(A\\cup B)\\text{? Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "3/5",
         "0.6"
@@ -1191,24 +1191,6 @@
       "id": "twv8-e-gauss-14",
       "difficulty": "extension",
       "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "A survey of 50 adults. Some numbers are missing. Two-way table with columns Car, No car, Total. Licence: ?, 6, ?. No licence: 4, ?, ?. Total: 30, ?, 50. How many adults have no licence and no car?",
-      "latex": "\\text{A survey of 50 adults. Some numbers are missing.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Car} & \\text{No car} & \\text{Total}\\\\ \\hline \\text{Licence} & ? & 6 & ?\\\\ \\text{No licence} & 4 & ? & ?\\\\ \\text{Total} & 30 & ? & 50 \\end{array}\\\\ \\text{How many adults have no licence and no car?}",
-      "options": [
-        "14",
-        "16",
-        "20",
-        "6"
-      ],
-      "correctIndex": 0,
-      "explanation": "No car total: 50 − 30 = 20. 20 − 6 = 14.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "twv8-e-gauss-15",
-      "difficulty": "extension",
-      "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "A survey of 50 adults. Some numbers are missing. Two-way table with columns Car, No car, Total. Licence: ?, 6, ?. No licence: 4, ?, ?. Total: 30, ?, 50. Type the probability that an adult has a licence. Type a fraction in simplest form.",
@@ -1223,31 +1205,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "twv8-e-gauss-16",
+      "id": "twv8-e-gauss-15",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which Venn diagram shows mutually exclusive events?",
-      "latex": "\\text{Which Venn diagram shows mutually}\\\\ \\text{exclusive events?}",
-      "options": [
-        "\\text{Two circles that cover the whole box}",
-        "\\text{Two circles that do not overlap}",
-        "\\text{One circle inside the other}",
-        "\\text{Two circles that overlap}"
-      ],
-      "correctIndex": 1,
-      "explanation": "No overlap means no outcomes in both.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "twv8-e-gauss-17",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "P(A) = 0.6, P(B) = 0.5 and P(A or B) = 0.8. What is P(A and B)?",
-      "latex": "\\text{P(A) = 0.6, P(B) = 0.5 and}\\\\ \\text{P(A or B) = 0.8.}\\\\ \\text{What is P(A and B)?}",
+      "prompt": "P(A) = 0.6, P(B) = 0.5 and P(A ∪ B) = 0.8. What is P(A ∩ B)?",
+      "latex": "P(A)=0.6\\text{, }P(B)=0.5\\text{ and }P(A\\cup B)=0.8\\text{.}\\\\ \\text{What is } P(A\\cap B)\\text{?}",
       "options": [
         "1.1",
         "0.2",
@@ -1259,13 +1223,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "twv8-e-gauss-18",
+      "id": "twv8-e-gauss-16",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "In a class of 30, 18 have a sister, 12 have a brother and 5 have both. Type the probability that a student has a sister but no brother. Type a fraction in simplest form.",
-      "latex": "\\text{In a class of 30, 18 have a sister,}\\\\ \\text{12 have a brother and 5 have both.}\\\\ \\text{Type the probability that a student has a sister}\\\\ \\text{but no brother. Type a fraction in simplest form.}",
+      "latex": "\\text{In a class of 30, 18 have a sister,}\\\\ \\text{12 have a brother and 5 have both.}\\\\ \\text{Type the probability that a student}\\\\ \\text{has a sister but no brother.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "13/30"
       ],
@@ -1275,13 +1239,49 @@
       "estimatedSeconds": 60
     },
     {
+      "id": "twv8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram has 6 in A only, 4 in both, 7 in B only and 3 outside. How many are in A ∪ B?",
+      "latex": "\\text{A Venn diagram has 6 in A only, 4}\\\\ \\text{in both, 7 in B only and 3 outside.}\\\\ \\text{How many are in } A\\cup B\\text{?}",
+      "options": [
+        "4",
+        "13",
+        "20",
+        "17"
+      ],
+      "correctIndex": 3,
+      "explanation": "A ∪ B is everything in A, in B or in both: 6 + 4 + 7 = 17.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "twv8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which region of a Venn diagram is (A ∪ B)′?",
+      "latex": "\\text{Which region of a Venn diagram is } (A\\cup B)'\\text{?}",
+      "options": [
+        "\\text{The overlap of the circles}",
+        "\\text{Everything in A but not B}",
+        "\\text{Outside both circles}",
+        "\\text{Everything in both circles}"
+      ],
+      "correctIndex": 2,
+      "explanation": "A ∪ B is everything in the circles, so its complement is everything outside them.",
+      "estimatedSeconds": 60
+    },
+    {
       "id": "twv8-e-newton-01",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. How many drink both?",
-      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. How many drink both?}",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38}\\\\ \\text{drink coffee and 12 drink neither.}\\\\ \\text{How many drink both?}",
       "options": [
         "3",
         "7",
@@ -1299,7 +1299,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. How many drink coffee only?",
-      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. How many drink coffee only?}",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38}\\\\ \\text{drink coffee and 12 drink neither.}\\\\ \\text{How many drink coffee only?}",
       "options": [
         "38",
         "30",
@@ -1317,7 +1317,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Of 80 people, 45 drink tea, 38 drink coffee and 12 drink neither. What is P(tea only)?",
-      "latex": "\\text{Of 80 people, 45 drink tea, 38 drink coffee and 12}\\\\ \\text{drink neither. What is P(tea only)?}",
+      "latex": "\\text{Of 80 people, 45 drink tea, 38}\\\\ \\text{drink coffee and 12 drink neither.}\\\\ \\text{What is P(tea only)?}",
       "options": [
         "\\dfrac{9}{16}",
         "\\dfrac{3}{8}",
@@ -1387,8 +1387,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. What is P(not A)?",
-      "latex": "\\text{A Venn diagram has 12 in A only, 5 in both, 9 in B}\\\\ \\text{only and 4 outside. What is P(not A)?}",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. What is P(A′)?",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5}\\\\ \\text{in both, 9 in B only and 4 outside.}\\\\ \\text{What is } P(A')\\text{?}",
       "options": [
         "\\dfrac{13}{30}",
         "\\dfrac{17}{30}",
@@ -1405,8 +1405,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. Type P(A or B but not both). Type a fraction in simplest form.",
-      "latex": "\\text{A Venn diagram has 12 in A only, 5 in both, 9 in}\\\\ \\text{B only and 4 outside. Type P(A or B but not both).}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. What is the probability of A or B, but not both? Type a fraction in simplest form.",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5}\\\\ \\text{in both, 9 in B only and 4 outside.}\\\\ \\text{What is the probability of A or B, but not both?}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "7/10",
         "0.7"
@@ -1459,7 +1459,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Of 100 students, 55 are in Year 8 and 20 are vegetarian. 12 Year 8 students are vegetarian. Type the fraction of the vegetarians who are in Year 7. Type a fraction in simplest form.",
-      "latex": "\\text{Of 100 students, 55 are in Year 8 and 20 are}\\\\ \\text{vegetarian. 12 Year 8 students are vegetarian.}\\\\ \\text{Type the fraction of the vegetarians who are in}\\\\ \\text{Year 7. Type a fraction in simplest form.}",
+      "latex": "\\text{Of 100 students, 55 are in Year 8 and 20 are}\\\\ \\text{vegetarian. 12 Year 8 students are vegetarian.}\\\\ \\text{Type the fraction of the}\\\\ \\text{vegetarians who are in Year 7.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "2/5",
         "0.4"
@@ -1475,16 +1475,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Two events A and B have P(A) = 0.35 and P(B) = 0.4, and P(A or B) = 0.75. Which is true?",
-      "latex": "\\text{Two events A and B have P(A) = 0.35 and P(B)}\\\\ \\text{= 0.4, and P(A}\\\\ \\text{or B) = 0.75.}\\\\ \\text{Which is true?}",
+      "prompt": "P(A) = 0.35, P(B) = 0.4 and P(A ∪ B) = 0.75. Which is true?",
+      "latex": "P(A)=0.35\\text{, }P(B)=0.4\\text{ and }P(A\\cup B)=0.75\\text{.}\\\\ \\text{Which is true?}",
       "options": [
         "\\text{A and B always happen together}",
-        "\\text{P(A and B) = 0.14}",
-        "\\text{P(A and B) = 0.05}",
+        "P(A\\cap B)=0.14",
+        "P(A\\cap B)=0.05",
         "\\text{A and B are mutually exclusive}"
       ],
       "correctIndex": 3,
-      "explanation": "0.35 + 0.4 = 0.75, so P(A and B) = 0, which means they are mutually exclusive.",
+      "explanation": "0.35 + 0.4 = 0.75, so P(A ∩ B) = 0, which means they are mutually exclusive.",
       "estimatedSeconds": 70
     },
     {
@@ -1525,24 +1525,6 @@
       "id": "twv8-e-newton-15",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. In a Venn diagram for this table, what number goes in the overlap?",
-      "latex": "\\text{The table shows the devices 50 students have.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Laptop} & \\text{No laptop} & \\text{Total}\\\\ \\hline \\text{Tablet} & 9 & 11 & 20\\\\ \\text{No tablet} & 21 & 9 & 30\\\\ \\text{Total} & 30 & 20 & 50 \\end{array}\\\\ \\text{In a Venn diagram for this table, what number goes}\\\\ \\text{in the overlap?}",
-      "options": [
-        "21",
-        "11",
-        "30",
-        "9"
-      ],
-      "correctIndex": 3,
-      "explanation": "Tablet and laptop: 9.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "twv8-e-newton-16",
-      "difficulty": "extension",
-      "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The table shows the devices 50 students have. Two-way table with columns Laptop, No laptop, Total. Tablet: 9, 11, 20. No tablet: 21, 9, 30. Total: 30, 20, 50. Type the fraction of the students with a laptop who also have a tablet. Type a fraction in simplest form.",
@@ -1557,13 +1539,13 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "twv8-e-newton-17",
+      "id": "twv8-e-newton-16",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A and B) = 0.15. What is P(neither A nor B)?",
-      "latex": "\\text{P(A) = 0.45, P(B) = 0.3 and}\\\\ \\text{P(A and B) = 0.15.}\\\\ \\text{What is P(neither A nor B)?}",
+      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A ∩ B) = 0.15. What is P((A ∪ B)′)?",
+      "latex": "P(A)=0.45\\text{, }P(B)=0.3\\text{ and }P(A\\cap B)=0.15\\text{.}\\\\ \\text{What is } P((A\\cup B)')\\text{?}",
       "options": [
         "0.25",
         "0.4",
@@ -1571,17 +1553,17 @@
         "0.1"
       ],
       "correctIndex": 1,
-      "explanation": "P(A or B) = 0.45 + 0.3 − 0.15 = 0.6. 1 − 0.6 = 0.4.",
+      "explanation": "P(A ∪ B) = 0.45 + 0.3 − 0.15 = 0.6. 1 − 0.6 = 0.4.",
       "estimatedSeconds": 70
     },
     {
-      "id": "twv8-e-newton-18",
+      "id": "twv8-e-newton-17",
       "difficulty": "extension",
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A and B) = 0.15. Type P(A only).",
-      "latex": "\\text{P(A) = 0.45, P(B) = 0.3 and}\\\\ \\text{P(A and B) = 0.15.}\\\\ \\text{Type P(A only).}",
+      "prompt": "P(A) = 0.45, P(B) = 0.3 and P(A ∩ B) = 0.15. What is P(A ∩ B′)? Type a decimal.",
+      "latex": "P(A)=0.45\\text{, }P(B)=0.3\\text{ and }P(A\\cap B)=0.15\\text{.}\\\\ \\text{What is } P(A\\cap B')\\text{? Type a decimal.}",
       "acceptedAnswers": [
         "0.3",
         "3/10"
@@ -1589,6 +1571,24 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "0.45 − 0.15 = 0.3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "twv8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A Venn diagram has 12 in A only, 5 in both, 9 in B only and 4 outside. How many are in A ∩ B′?",
+      "latex": "\\text{A Venn diagram has 12 in A only, 5}\\\\ \\text{in both, 9 in B only and 4 outside.}\\\\ \\text{How many are in } A\\cap B'\\text{?}",
+      "options": [
+        "12",
+        "17",
+        "5",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "A ∩ B′ means in A and not in B, which is the A only region.",
       "estimatedSeconds": 70
     },
     {
@@ -1683,8 +1683,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "P(A) = 0.5 and P(B) = 0.3. A and B are mutually exclusive. What is P(neither A nor B)?",
-      "latex": "\\text{P(A) = 0.5 and P(B) = 0.3.}\\\\ \\text{A and B are mutually exclusive.}\\\\ \\text{What is P(neither A nor B)?}",
+      "prompt": "P(A) = 0.5 and P(B) = 0.3. A and B are mutually exclusive. What is P((A ∪ B)′)?",
+      "latex": "P(A)=0.5\\text{ and }P(B)=0.3\\text{.}\\\\ \\text{A and B are mutually exclusive.}\\\\ \\text{What is } P((A\\cup B)')\\text{?}",
       "options": [
         "0.8",
         "0.35",
@@ -1692,7 +1692,7 @@
         "0.2"
       ],
       "correctIndex": 3,
-      "explanation": "P(A or B) = 0.8. 1 − 0.8 = 0.2.",
+      "explanation": "P(A ∪ B) = 0.8. 1 − 0.8 = 0.2.",
       "estimatedSeconds": 85
     },
     {
@@ -1702,7 +1702,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "Of 75 people, 40 like jazz, 30 like rock and 20 like neither. Type how many like both.",
-      "latex": "\\text{Of 75 people, 40 like jazz, 30 like rock and 20}\\\\ \\text{like neither. Type how many like both.}",
+      "latex": "\\text{Of 75 people, 40 like jazz, 30}\\\\ \\text{like rock and 20 like neither.}\\\\ \\text{Type how many like both.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -1735,16 +1735,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A teacher says P(A) = 0.7 and P(B) = 0.6, and A and B are mutually exclusive. Why is this impossible?",
-      "latex": "\\text{A teacher says P(A) = 0.7 and P(B) =}\\\\ \\text{0.6, and A and B are mutually exclusive.}\\\\ \\text{Why is this impossible?}",
+      "prompt": "A teacher says P(A) = 0.7, P(B) = 0.6 and A and B are mutually exclusive. Why is this impossible?",
+      "latex": "\\text{A teacher says } P(A)=0.7\\text{, } P(B)=0.6\\\\ \\text{and A and B are mutually exclusive.}\\\\ \\text{Why is this impossible?}",
       "options": [
-        "\\text{P(A or B) would be 1.3, more than 1}",
+        "P(A\\cup B)\\text{ would be 1.3}",
         "\\text{0.7 is too large}",
         "\\text{It is possible}",
         "\\text{Mutually exclusive events must be equal}"
       ],
       "correctIndex": 0,
-      "explanation": "For mutually exclusive events P(A or B) = P(A) + P(B) = 1.3, which is more than 1.",
+      "explanation": "For mutually exclusive events P(A ∪ B) = P(A) + P(B) = 1.3, which is more than 1.",
       "estimatedSeconds": 85
     },
     {
@@ -1772,7 +1772,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The table shows 60 days of weather. Two-way table with columns Rain, No rain, Total. Cold: 18, 12, 30. Warm: 9, 21, 30. Total: 27, 33, 60. Type the fraction of the rainy days that were warm. Type a fraction in simplest form.",
-      "latex": "\\text{The table shows 60 days of weather.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Rain} & \\text{No rain} & \\text{Total}\\\\ \\hline \\text{Cold} & 18 & 12 & 30\\\\ \\text{Warm} & 9 & 21 & 30\\\\ \\text{Total} & 27 & 33 & 60 \\end{array}\\\\ \\text{Type the fraction of the rainy days that were}\\\\ \\text{warm. Type a fraction in simplest form.}",
+      "latex": "\\text{The table shows 60 days of weather.}\\\\ \\begin{array}{l|ccc} \\text{} & \\text{Rain} & \\text{No rain} & \\text{Total}\\\\ \\hline \\text{Cold} & 18 & 12 & 30\\\\ \\text{Warm} & 9 & 21 & 30\\\\ \\text{Total} & 27 & 33 & 60 \\end{array}\\\\ \\text{Type the fraction of the}\\\\ \\text{rainy days that were warm.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "1/3"
       ],
@@ -1806,7 +1806,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "In a Venn diagram, A only = 3x, both = x, B only = 2x and neither = 8. The total is 32. What is x?",
-      "latex": "\\text{In a Venn diagram, A only = 3x, both = x, B only =}\\\\ \\text{2x and neither = 8. The total is 32. What is x?}",
+      "latex": "\\text{In a Venn diagram, A only = 3x, both}\\\\ \\text{= x, B only = 2x and neither = 8.}\\\\ \\text{The total is 32. What is x?}",
       "options": [
         "5",
         "4",
@@ -1857,8 +1857,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "P(A) = 0.6, P(B) = 0.25 and P(A and B) = 0.1. Type P(B but not A).",
-      "latex": "\\text{P(A) = 0.6, P(B) = 0.25 and}\\\\ \\text{P(A and B) = 0.1.}\\\\ \\text{Type P(B but not A).}",
+      "prompt": "P(A) = 0.6, P(B) = 0.25 and P(A ∩ B) = 0.1. What is P(A′ ∩ B)? Type a decimal.",
+      "latex": "P(A)=0.6\\text{, }P(B)=0.25\\text{ and }P(A\\cap B)=0.1\\text{.}\\\\ \\text{What is } P(A'\\cap B)\\text{? Type a decimal.}",
       "acceptedAnswers": [
         "0.15",
         "3/20"

@@ -10,10 +10,12 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 ## Rules for every topic
 
 - **General** = the year-level content description at routine, familiar level.
-- **Extension** = the **same year's** content, harder: multi-step, unfamiliar contexts, reverse questions, reasoning. **Never** content SCSA places in a later year.
-- Before writing questions, read the Year 7 and Year 8 columns side by side and exclude anything from a later year.
+- **Extension, Year 7** = the **same year's** content, harder: multi-step, unfamiliar contexts, reverse questions, reasoning. **Never** content SCSA places in a later year.
+- **Extension, Year 8** = the Year 8 HPL/GATE course, including its Year 9 content marked (9), at HPL difficulty. Gauss is the warm-up; Newton and Fibonacci are at HPL main-practice level (Calvin, 31 Dec 2026; replaces the same-year rule for Year 8). It stays the Extension level of the normal game: no separate HPL game, link or student label.
+- **General, Year 8** = the Year 8 General course. No Year 9 content.
+- Before writing questions, read the Year 7 and Year 8 columns side by side and exclude anything from a later year (Year 8 Extension: exclude only what the HPL outline teaches after that topic's HPL week).
 - Algebrawl: 3 bosses (Gauss → Newton → Fibonacci), difficulty rising across the bosses, **18 questions per boss per level** (108 per topic). Each question carries a `boss` field. Other games keep their own counts (about 12 General + 12 Extension), per `HOW-TO-UPDATE-TEACHER-INDEX.md`.
-- New work goes into `beta-tests/` first. Claude (the overseer) tests it there, and Calvin approves before it moves live.
+- New work goes into `beta-tests/` first. Claude (the overseer) tests it there, and Calvin approves before it moves live. Exception: for the Year 8 HPL job of 31 Dec 2026 Calvin chose "Straight to live" for checked sets. The rule still holds for other work.
 - Game fit: **High** suits a quick-fire quiz well. **Medium** works with some care (diagrams described in words, or multiple-choice only). **Low** is mainly investigation or discussion, so build it last or skip it.
 
 ## Year 7
@@ -59,9 +61,9 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y8-02 | Multiplying and dividing integers | Number and Algebra | Multiply and divide integers; order of operations; (−5)² vs −5² | Sign rules; two-term products and quotients | Multi-step with brackets and powers; unknown-factor questions | High | |
 | Y8-03 | Ratios, rates and proportion | Number and Algebra | Proportional reasoning; unknowns in equivalent ratios; rates; best buys; distance–time graphs | Find unknowns in equivalent ratios; unit rates | Best buy across different units; ratio sharing; reading distance–time graphs | High | |
 | Y8-04 | Percentage increase and decrease | Number and Algebra | Percentage increases and decreases, using fractions and decimals (multipliers) | Increase or decrease by a common percentage | Multipliers above 100%; reverse percentages; successive changes | High | |
-| Y8-05 | Index laws | Number and Algebra | Index laws for numbers with positive-integer and zero indices (numerical bases only; variable bases are Year 9) | Multiply and divide same base; power of a power; zero index | Combined laws; fractions in index form; missing index | High (Algebrawl) | |
+| Y8-05 | Index laws | Number and Algebra | Index laws for numbers with positive-integer and zero indices (numerical bases only in General). Extension adds the HPL Year 9 content | Multiply and divide same base; power of a power; zero index | Variable bases, zero index, negative base-10 indices, scientific notation | High (Algebrawl) | |
 | Y8-06 | Simplifying algebraic expressions | Number and Algebra | Create and simplify expressions with the four operations; like terms | Collect like terms; simplify × and ÷ | Mixed operations with negatives; write and simplify from context | High (Algebrawl) | |
-| Y8-07 | Expanding and factorising | Number and Algebra | Distributive law: expand and factorise with a common numerical factor (no pronumeral factor: Year 9) | Expand a(b + c) with a number a; factor out a number | Expand and simplify two bracket terms with numerical factors and negatives; factorise fully by the HCF | High (Algebrawl) | |
+| Y8-07 | Expanding and factorising | Number and Algebra | Distributive law: expand and factorise with a common numerical factor (no pronumeral factor: Year 9). Extension adds binomial products | Expand a(b + c) with a number a; factor out a number | Expand and simplify two bracket terms with numerical factors and negatives; factorise fully by the HCF | High (Algebrawl) | |
 | Y8-08 | Linear equations | Number and Algebra | Solve linear equations with up to three operations, negative coefficients or like terms; verify (brackets and unknowns on both sides are Year 9) | Two- and three-step equations | Like terms on one side; negative coefficients; fraction forms; word problems; verify | High (Algebrawl) | |
 | Y8-09 | Simple quadratic equations | Number and Algebra | Solve x² = k and explain two solutions when k > 0 (k = 0, k < 0 and ax² = k are Year 9) | Solve x² = k for perfect squares | Non-perfect squares (±√k); x² ± c = d; area and Pythagoras contexts (positive root only) | High (Algebrawl) | |
 | Y8-10 | Linear relationships and graphs | Number and Algebra | y = mx + c; table ↔ equation ↔ graph; compare lines (steepness, parallel, intersecting) | Complete a table; read m and c | Equation from a table or two points; compare and describe several lines | High | |
@@ -79,10 +81,46 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y8-22 | Two-event experiments | Statistics and Probability | Repeated experiments and simulations for two events; with and without replacement | Estimate probability from results | Compare with and without replacement; variation | Medium | |
 | Y8-23 | Statistics from displays | Statistics and Probability | Mean, median, mode and range from stem-and-leaf plots, column graphs and frequency tables; outliers | Read and calculate from a display | Mean from a frequency table; effect of outliers | High | |
 | Y8-24 | Two-way tables and Venn diagrams | Statistics and Probability | Two-way tables and Venn diagrams; mutually exclusive events; estimate probabilities | Read and complete a table | Convert between Venn and two-way table; probabilities from them | High | |
-| Y8-25 | Data collection and sampling | Statistics and Probability | Census, survey, experiment, observation; random samples and chance variation | Census or sample? Name the method | Bias, sample size and reliability (multiple choice) | Low | |
-| Y8-26 | Misleading graphs | Statistics and Probability | Identify misleading features in media displays; validity and reliability | Spot the misleading feature | Explain the effect of the misleading feature (multiple choice) | Low | |
+| Y8-25 | Data collection and sampling | Statistics and Probability | Census, survey, experiment, observation; random samples and chance variation | Census or sample? Name the method | Bias, sample size and reliability (multiple choice) | Low (skipped 31 Dec 2026: Calvin wants only topics that suit Algebrawl) | |
+| Y8-26 | Misleading graphs | Statistics and Probability | Identify misleading features in media displays; validity and reliability | Spot the misleading feature | Explain the effect of the misleading feature (multiple choice) | Low (skipped 31 Dec 2026: needs drawn graphs) | |
+| Y8-27 | Surface area of prisms and cylinders | Measurement and Geometry | HPL Term 3 Weeks 6 and 7 (Year 9 content) | None (Extension only) | Prisms, cylinders, open solids, reverse and composite problems | High | |
+| Y8-28 | Volume of cylinders | Measurement and Geometry | HPL Term 3 Week 9 (Year 9 content) | None (Extension only) | V = πr²h, capacity, reverse, hollow and composite solids | High | |
+| Y8-29 | Enlargement and similar figures | Measurement and Geometry | HPL Term 4 Weeks 4 and 5 (Year 9 content) | None (Extension only) | Scale factor, matching sides, maps, plans, shadows | High | |
 
 **Checked 14 Dec 2026 (stage 1 of the Year 8 plan):** Y8-05 to Y8-09 were checked against SCSA Year 7 and Year 9; see `TOPIC-PLAN-Y8-CHECK.md` for what sits where and notes for the later stages. No 2027 Year 8 course outline was available.
+
+## Year 8 teaching weeks (2027 draft outlines)
+
+Use Extension in the HPL week, not the General week. The teacher page shows these from `manifest.json` (`taught`, `taughtNote`).
+
+| Topic | General | Extension (HPL) | Note |
+| --- | --- | --- | --- |
+| Multiplying and Dividing Integers | Term 1 Week 2 | Term 1 Week 1 | – |
+| Rational and Irrational Numbers | Term 1 Weeks 3 to 5 | Term 1 Week 5 | Gauss also suits Week 2. |
+| Index Laws | Term 2 Week 1 | Term 1 Week 4 | Gauss also suits Week 3. |
+| Statistics from Displays | Term 1 Weeks 8 and 9 | Term 1 Week 9 | – |
+| Simplifying Algebraic Expressions | Term 2 Weeks 2 and 3 | Term 2 Week 1 | – |
+| Expanding and Factorising | Term 2 Week 4 | Term 2 Week 3 | Gauss also suits Week 2. |
+| Percentage Increase and Decrease | Term 2 Weeks 6 and 7 | Term 2 Week 4 | – |
+| Ratios, Rates and Proportion | Term 2 Weeks 8 and 9 | Term 2 Week 5 | – |
+| Payments, Interest and Fees | Term 2 Week 7 | Term 2 Week 9 | In Week 8, simple interest is one week ahead. |
+| Linear Relationships and Graphs | Term 3 Weeks 2 and 3 | Term 3 Week 1 | – |
+| Linear Equations | Term 3 Week 4 | Term 3 Week 2 | – |
+| Simple Quadratic Equations | Term 3 Week 6 | Term 3 Week 2 | – |
+| Pythagoras' Theorem | Term 3 Weeks 6 and 7 | Term 3 Week 3 | – |
+| Area of Quadrilaterals | Term 3 Weeks 7 and 8 | Term 3 Week 5 | – |
+| Circles | Term 3 Week 9 | Term 3 Week 5 | – |
+| Surface Area of Prisms and Cylinders | – | Term 3 Week 7 | Gauss (prisms) also suits Week 6. |
+| Volume and Capacity of Prisms | Term 4 Weeks 1 and 2 | Term 3 Week 8 | – |
+| Volume of Cylinders | – | Term 3 Week 9 | – |
+| Quadrilaterals and Angle Reasoning | Term 4 Week 4 | Term 4 Week 2 | – |
+| Congruence and Transformations | Term 4 Week 5 | Term 4 Week 3 | – |
+| Enlargement and Similar Figures | – | Term 4 Week 5 | Gauss also suits Week 4. |
+| Complementary Events | Term 4 Week 7 | Term 4 Week 7 | – |
+| Two-Event Probability | Term 4 Week 7 | Term 4 Week 7 | – |
+| Two-Event Experiments | Term 4 Week 8 | Term 4 Week 8 | – |
+| Two-Way Tables and Venn Diagrams | Term 4 Week 9 | Term 4 Week 9 | – |
+| International Time Zones | Term 4 Week 10 | Term 4 Week 10 | – |
 
 ## Suggested build order
 

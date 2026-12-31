@@ -1,0 +1,959 @@
+{
+  "slug": "surface-area-year8",
+  "title": "Surface Area of Prisms and Cylinders",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "sa8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has edges of 4 cm. What is its surface area in cm²?",
+      "latex": "\\text{A cube has edges of 4 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "64",
+        "16",
+        "24",
+        "96"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each face is 4 × 4 = 16 cm². There are 6 faces, so 6 × 16 = 96 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has edges of 7 cm. What is its surface area in cm²? Type the number.",
+      "latex": "\\text{A cube has edges of 7 cm.}\\\\ \\text{What is its surface area in cm²? Type the number.}",
+      "acceptedAnswers": [
+        "294"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 7² = 6 × 49 = 294 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 5 cm by 3 cm by 2 cm. What is its surface area in cm²?",
+      "latex": "\\text{A rectangular prism is 5 cm by 3 cm by 2 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "31",
+        "62",
+        "30",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "The three different faces are 15, 10 and 6. They add to 31, and there are two of each: 62 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which faces make the net of a triangular prism?",
+      "latex": "\\text{Which faces make the net of a triangular prism?}",
+      "options": [
+        "\\text{3 triangles and 2 rectangles}",
+        "\\text{2 triangles and 3 rectangles}",
+        "\\text{2 triangles and 2 rectangles}",
+        "\\text{4 triangles}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two ends are triangles. Each of the 3 sides of the triangle joins to a rectangle.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rectangular prism is 6 cm by 5 cm by 4 cm. What is its surface area in cm²? Type the number.",
+      "latex": "\\text{A rectangular prism is 6 cm by 5 cm by 4 cm.}\\\\ \\text{What is its surface area in cm²? Type the number.}",
+      "acceptedAnswers": [
+        "148"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × (30 + 24 + 20) = 2 × 74 = 148 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangular prism has ends with sides 3 cm, 4 cm and 5 cm and a right angle. It is 10 cm long. What is its surface area in cm²?",
+      "latex": "\\text{A triangular prism has ends with sides}\\\\ \\text{3 cm, 4 cm and 5 cm and a right angle.}\\\\ \\text{It is 10 cm long. What is its surface area in cm²?}",
+      "options": [
+        "126",
+        "120",
+        "144",
+        "132"
+      ],
+      "correctIndex": 3,
+      "explanation": "The two triangles have area 6 each. The rectangles are (3 + 4 + 5) × 10 = 120. The total is 132 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The end of a prism has area 6 cm² and perimeter 12 cm. The prism is 8 cm long. What is its surface area in cm²?",
+      "latex": "\\text{The end of a prism has area}\\\\ \\text{6 cm² and perimeter 12 cm.}\\\\ \\text{The prism is 8 cm long.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "102",
+        "96",
+        "108",
+        "72"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two ends: 2 × 6 = 12. The other faces: 12 × 8 = 96. The total is 108 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has ends with sides 6 cm, 8 cm and 10 cm and a right angle. It is 12 cm long. What is its surface area in cm²? Type the number.",
+      "latex": "\\text{A triangular prism has ends with sides}\\\\ \\text{6 cm, 8 cm and 10 cm and a right angle.}\\\\ \\text{It is 12 cm long. What is its surface area in cm²?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "336"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Two triangles: 2 × 24 = 48. Rectangles: 24 × 12 = 288. The total is 336 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A box with no lid is 6 cm long, 4 cm wide and 3 cm high. What is the area of its outside faces in cm²?",
+      "latex": "\\text{A box with no lid is 6 cm}\\\\ \\text{long, 4 cm wide and 3 cm high.}\\\\ \\text{What is the area of its outside faces in cm²?}",
+      "options": [
+        "108",
+        "84",
+        "72",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "Base: 24. Sides: 2 × 18 + 2 × 12 = 60. The total is 84 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has a surface area of 150 cm². How long is each edge in cm?",
+      "latex": "\\text{A cube has a surface area of 150 cm².}\\\\ \\text{How long is each edge in cm?}",
+      "options": [
+        "5",
+        "25",
+        "12.5",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each face is 150/6 = 25 cm², and √25 = 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a surface area of 54 cm². How long is each edge in cm? Type the number.",
+      "latex": "\\text{A cube has a surface area of 54 cm².}\\\\ \\text{How long is each edge in cm? Type the number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each face is 54/6 = 9 cm², and √9 = 3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism is 8 cm long and has square ends with 3 cm sides. What is its surface area in cm²?",
+      "latex": "\\text{A prism is 8 cm long and has}\\\\ \\text{square ends with 3 cm sides.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "72",
+        "105",
+        "57",
+        "114"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two ends: 2 × 9 = 18. Four sides: 4 × 24 = 96. The total is 114 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many cm² are in 1 m²?",
+      "latex": "\\text{How many cm² are in 1 m²?}",
+      "options": [
+        "100",
+        "1000",
+        "10\\,000",
+        "1\\,000\\,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 m² is 100 cm × 100 cm = 10 000 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The end of a prism has area 20 cm² and perimeter 18 cm. The prism is 10 cm long. What is its surface area in cm²? Type the number.",
+      "latex": "\\text{The end of a prism has area}\\\\ \\text{20 cm² and perimeter 18 cm.}\\\\ \\text{The prism is 10 cm long.}\\\\ \\text{What is its surface area in cm²? Type the number.}",
+      "acceptedAnswers": [
+        "220"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × 20 + 18 × 10 = 40 + 180 = 220 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 2 m by 50 cm by 30 cm. What is its surface area in m²?",
+      "latex": "\\text{A rectangular prism is 2 m by 50 cm by 30 cm.}\\\\ \\text{What is its surface area in m²?}",
+      "options": [
+        "3.5",
+        "1.75",
+        "0.3",
+        "35"
+      ],
+      "correctIndex": 0,
+      "explanation": "In metres: 2 × (2 × 0.5 + 2 × 0.3 + 0.5 × 0.3) = 2 × 1.75 = 3.5 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A prism is l long. Its ends have area A and perimeter p. Which formula gives its surface area?",
+      "latex": "\\text{A prism is } l\\text{ long.}\\\\ \\text{Its ends have area } A\\text{ and perimeter } p\\text{.}\\\\ \\text{Which formula gives its surface area?}",
+      "options": [
+        "2A+pl",
+        "A+pl",
+        "2A+l",
+        "2Al"
+      ],
+      "correctIndex": 0,
+      "explanation": "There are two ends, 2A. The other faces unfold to a rectangle p long and l wide.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has edges of 1.5 m. What is its surface area in m²? Type the number.",
+      "latex": "\\text{A cube has edges of 1.5 m.}\\\\ \\text{What is its surface area in m²? Type the number.}",
+      "acceptedAnswers": [
+        "13.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × 1.5² = 6 × 2.25 = 13.5 m².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism is 10 cm by 4 cm by 3 cm. What is its surface area in cm²?",
+      "latex": "\\text{A rectangular prism is 10 cm by 4 cm by 3 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "82",
+        "120",
+        "164",
+        "140"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × (40 + 30 + 12) = 2 × 82 = 164 cm².",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sa8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The curved surface of a cylinder is unrolled. What shape is it?",
+      "latex": "\\text{The curved surface of a cylinder is unrolled.}\\\\ \\text{What shape is it?}",
+      "options": [
+        "\\text{A circle}",
+        "\\text{A rectangle}",
+        "\\text{A triangle}",
+        "\\text{A trapezium}"
+      ],
+      "correctIndex": 1,
+      "explanation": "It unrolls to a rectangle. One side is the height and the other is the circumference.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cylinder has radius 6 cm and height 4 cm. Its surface area is □π cm². Type the number.",
+      "latex": "\\text{A cylinder has radius 6 cm and height 4 cm.}\\\\ \\text{Its surface area is } \\square\\pi\\text{ cm². Type the number.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Ends: 2 × π × 36 = 72π. Curved surface: 2 × π × 6 × 4 = 48π. The total is 120π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The curved surface of a cylinder unrolls to a rectangle. One side is the height. What is the length of the other side?",
+      "latex": "\\text{The curved surface of a}\\\\ \\text{cylinder unrolls to a rectangle.}\\\\ \\text{One side is the height.}\\\\ \\text{What is the length of the other side?}",
+      "options": [
+        "\\text{The diameter}",
+        "\\text{The radius}",
+        "\\text{The area of the base}",
+        "\\text{The circumference}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The other side goes once around the circular base, so it is the circumference.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which formula gives the surface area of a closed cylinder?",
+      "latex": "\\text{Which formula gives the surface area of a}\\\\ \\text{closed cylinder?}",
+      "options": [
+        "\\pi r^{2}+2\\pi rh",
+        "2\\pi r^{2}+\\pi rh",
+        "\\pi r^{2}h",
+        "2\\pi r^{2}+2\\pi rh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two circles are 2πr². The curved surface is the circumference times the height, 2πrh.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cylinder has radius 2.5 cm and height 8 cm. Its curved surface has area □π cm². Type the number.",
+      "latex": "\\text{A cylinder has radius 2.5 cm and height 8 cm.}\\\\ \\text{Its curved surface has area } \\square\\pi\\text{ cm².}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × π × 2.5 × 8 = 40π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has radius 3 cm and height 5 cm. What is its surface area in cm²?",
+      "latex": "\\text{A closed cylinder has radius 3 cm and height 5 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "39\\pi",
+        "48\\pi",
+        "45\\pi",
+        "30\\pi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ends: 2 × 9π = 18π. Curved surface: 2 × π × 3 × 5 = 30π. The total is 48π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cylinder has radius 4 cm and height 10 cm. What is the area of its curved surface in cm²?",
+      "latex": "\\text{A cylinder has radius 4 cm and height 10 cm.}\\\\ \\text{What is the area of its curved surface in cm²?}",
+      "options": [
+        "80\\pi",
+        "40\\pi",
+        "160\\pi",
+        "112\\pi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × π × 4 × 10 = 80π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cylinder has radius 7 cm. Its two circular ends have a total area of □π cm². Type the number.",
+      "latex": "\\text{A cylinder has radius 7 cm.}\\\\ \\text{Its two circular ends have a total area of } \\square\\pi\\text{ cm².}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "98"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × π × 7² = 2 × 49π = 98π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has diameter 10 cm and height 6 cm. What is its surface area in cm²?",
+      "latex": "\\text{A closed cylinder has diameter}\\\\ \\text{10 cm and height 6 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "320\\pi",
+        "60\\pi",
+        "85\\pi",
+        "110\\pi"
+      ],
+      "correctIndex": 3,
+      "explanation": "The radius is 5. Ends: 50π. Curved surface: 2 × π × 5 × 6 = 60π. The total is 110π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cup is a cylinder with no lid. Its radius is 3 cm and its height is 7 cm. What is the area of its outside surface in cm²?",
+      "latex": "\\text{A cup is a cylinder with no lid.}\\\\ \\text{Its radius is 3 cm and its height is 7 cm.}\\\\ \\text{What is the area of its outside surface in cm²?}",
+      "options": [
+        "60\\pi",
+        "42\\pi",
+        "51\\pi",
+        "63\\pi"
+      ],
+      "correctIndex": 2,
+      "explanation": "One circle: 9π. Curved surface: 2 × π × 3 × 7 = 42π. The total is 51π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A closed cylinder has diameter 6 cm and height 11 cm. Its surface area is □π cm². Type the number.",
+      "latex": "\\text{A closed cylinder has diameter}\\\\ \\text{6 cm and height 11 cm.}\\\\ \\text{Its surface area is } \\square\\pi\\text{ cm². Type the number.}",
+      "acceptedAnswers": [
+        "84"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The radius is 3. Ends: 18π. Curved surface: 66π. The total is 84π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has radius 2 cm and height 2 cm. What is its surface area in cm²?",
+      "latex": "\\text{A closed cylinder has radius 2 cm and height 2 cm.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "8\\pi",
+        "16\\pi",
+        "12\\pi",
+        "4\\pi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ends: 8π. Curved surface: 2 × π × 2 × 2 = 8π. The total is 16π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A label goes once around a tin. The tin has diameter 8 cm and height 12 cm. What is the area of the label in cm²?",
+      "latex": "\\text{A label goes once around a tin.}\\\\ \\text{The tin has diameter 8 cm and height 12 cm.}\\\\ \\text{What is the area of the label in cm²?}",
+      "options": [
+        "96\\pi",
+        "192\\pi",
+        "128\\pi",
+        "48\\pi"
+      ],
+      "correctIndex": 0,
+      "explanation": "The circumference is 8π. Then 8π × 12 = 96π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cylinder has height 7 cm. Its curved surface has area 84π cm². What is its radius in cm? Type the number.",
+      "latex": "\\text{A cylinder has height 7 cm.}\\\\ \\text{Its curved surface has area } 84\\pi\\text{ cm².}\\\\ \\text{What is its radius in cm? Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2πr × 7 = 14πr. Then 84/14 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cylinder has radius 5 cm. Its curved surface has area 60π cm². What is its height in cm?",
+      "latex": "\\text{A cylinder has radius 5 cm.}\\\\ \\text{Its curved surface has area } 60\\pi\\text{ cm².}\\\\ \\text{What is its height in cm?}",
+      "options": [
+        "12",
+        "2.4",
+        "6",
+        "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "2π × 5 × h = 10πh. Then 60/10 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has radius 5 cm and height 10 cm. What is its surface area, to the nearest cm²?",
+      "latex": "\\text{A closed cylinder has radius}\\\\ \\text{5 cm and height 10 cm.}\\\\ \\text{What is its surface area, to the nearest cm²?}",
+      "options": [
+        "393",
+        "314",
+        "471",
+        "785"
+      ],
+      "correctIndex": 2,
+      "explanation": "50π + 100π = 150π, which is about 471 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cardboard tube has no ends. Its radius is 3 cm and its length is 20 cm. Its outside surface has area □π cm². Type the number.",
+      "latex": "\\text{A cardboard tube has no ends.}\\\\ \\text{Its radius is 3 cm and its length is 20 cm.}\\\\ \\text{Its outside surface has area } \\square\\pi\\text{ cm².}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × π × 3 × 20 = 120π.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The radius of a cylinder is doubled and the height stays the same. What happens to the area of the curved surface?",
+      "latex": "\\text{The radius of a cylinder is doubled}\\\\ \\text{and the height stays the same.}\\\\ \\text{What happens to the area of the curved surface?}",
+      "options": [
+        "\\text{It doubles}",
+        "\\text{It is 4 times as large}",
+        "\\text{It stays the same}",
+        "\\text{It is 8 times as large}"
+      ],
+      "correctIndex": 0,
+      "explanation": "2π × 2r × h = 2 × 2πrh, so the curved surface doubles.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sa8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has radius 4 cm and surface area 88π cm². What is its height in cm?",
+      "latex": "\\text{A closed cylinder has radius}\\\\ \\text{4 cm and surface area } 88\\pi\\text{ cm².}\\\\ \\text{What is its height in cm?}",
+      "options": [
+        "11",
+        "18",
+        "3",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ends: 32π. That leaves 56π = 8πh, so h = 7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a surface area of 216 cm². What is its volume in cm³? Type the number.",
+      "latex": "\\text{A cube has a surface area of 216 cm².}\\\\ \\text{What is its volume in cm³? Type the number.}",
+      "acceptedAnswers": [
+        "216"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Each face is 36 cm², so each edge is 6 cm. The volume is 6³ = 216 cm³.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each edge of a cube is doubled. What happens to its surface area?",
+      "latex": "\\text{Each edge of a cube is doubled.}\\\\ \\text{What happens to its surface area?}",
+      "options": [
+        "\\text{It is 2 times as large}",
+        "\\text{It is 4 times as large}",
+        "\\text{It is 8 times as large}",
+        "\\text{It is 6 times as large}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each face has twice the length and twice the width, so its area is 4 times as large.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two cubes with 3 cm edges are glued together, face to face. What is the surface area of the new solid in cm²?",
+      "latex": "\\text{Two cubes with 3 cm edges are}\\\\ \\text{glued together, face to face.}\\\\ \\text{What is the surface area of the new solid in cm²?}",
+      "options": [
+        "108",
+        "90",
+        "99",
+        "81"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two cubes have 2 × 54 = 108. The two glued faces are hidden: 108 − 18 = 90 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "The radius and height of a closed cylinder are equal. Its surface area is 100π cm². What is its radius in cm? Type the number.",
+      "latex": "\\text{The radius and height of a}\\\\ \\text{closed cylinder are equal.}\\\\ \\text{Its surface area is } 100\\pi\\text{ cm².}\\\\ \\text{What is its radius in cm? Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2πr² + 2πr² = 4πr². Then r² = 25, so r = 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A room is 5 m long, 4 m wide and 2.5 m high. The four walls and the ceiling are painted. What area is painted in m²?",
+      "latex": "\\text{A room is 5 m long, 4 m wide and 2.5 m high.}\\\\ \\text{The four walls and the ceiling are painted.}\\\\ \\text{What area is painted in m²?}",
+      "options": [
+        "85",
+        "45",
+        "50",
+        "65"
+      ],
+      "correctIndex": 3,
+      "explanation": "Walls: 2 × 12.5 + 2 × 10 = 45. Ceiling: 20. The total is 65 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A closed cylinder has radius 2 m and height 5 m. One litre of paint covers 10 m². How many whole litres are needed to paint the outside once?",
+      "latex": "\\text{A closed cylinder has radius 2 m and height 5 m.}\\\\ \\text{One litre of paint covers 10 m².}\\\\ \\text{How many whole litres are needed to paint}\\\\ \\text{the outside once?}",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "28π is about 88 m². Then 88/10 = 8.8, so 9 litres are needed.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two closed cylinders have radius 3 cm and height 5 cm. They are joined end to end. The new surface area is □π cm². Type the number.",
+      "latex": "\\text{Two closed cylinders have}\\\\ \\text{radius 3 cm and height 5 cm.}\\\\ \\text{They are joined end to end.}\\\\ \\text{The new surface area is } \\square\\pi\\text{ cm². Type the number.}",
+      "acceptedAnswers": [
+        "78"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The new cylinder has height 10. Ends: 18π. Curved surface: 60π. The total is 78π.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "The ends of a prism are trapeziums with parallel sides 4 cm and 10 cm and height 4 cm. The other two sides are 5 cm. The prism is 10 cm long. What is its surface area in cm²?",
+      "latex": "\\text{The ends of a prism are trapeziums with}\\\\ \\text{parallel sides 4 cm and 10 cm and height 4 cm.}\\\\ \\text{The other two sides are 5 cm.}\\\\ \\text{The prism is 10 cm long.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "268",
+        "296",
+        "240",
+        "336"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each end is (4 + 10)/2 × 4 = 28. The perimeter is 24. Then 2 × 28 + 24 × 10 = 296 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A solid half cylinder has radius 4 cm and is 10 cm long. What is its surface area in cm²?",
+      "latex": "\\text{A solid half cylinder has}\\\\ \\text{radius 4 cm and is 10 cm long.}\\\\ \\text{What is its surface area in cm²?}",
+      "options": [
+        "56\\pi+80",
+        "56\\pi",
+        "112\\pi",
+        "72\\pi+80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two half circles: 16π. Curved surface: 40π. The flat rectangle: 8 × 10 = 80. The total is 56π + 80.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank with no lid is 8 m long, 5 m wide and 4 m high. What is the area of its outside faces in m²? Type the number.",
+      "latex": "\\text{A tank with no lid is 8 m}\\\\ \\text{long, 5 m wide and 4 m high.}\\\\ \\text{What is the area of its outside faces in m²?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "144"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Base: 40. Sides: 2 × 32 + 2 × 20 = 104. The total is 144 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Closed cylinder A has radius 2 cm and height 6 cm. B has radius 3 cm and height 3 cm. Which has the greater surface area?",
+      "latex": "\\text{Closed cylinder A has radius 2 cm and height 6 cm.}\\\\ \\text{B has radius 3 cm and height 3 cm.}\\\\ \\text{Which has the greater surface area?}",
+      "options": [
+        "\\text{A, by }4\\pi\\text{ cm}^{2}",
+        "\\text{A, by }12\\pi\\text{ cm}^{2}",
+        "\\text{They are equal}",
+        "\\text{B, by }4\\pi\\text{ cm}^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A: 8π + 24π = 32π. B: 18π + 18π = 36π. B is greater by 4π.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A box is 30 cm by 20 cm by 10 cm. Wrapping it needs 10% more paper than its surface area. How much paper is needed in cm²?",
+      "latex": "\\text{A box is 30 cm by 20 cm by 10 cm.}\\\\ \\text{Wrapping it needs 10\\% more}\\\\ \\text{paper than its surface area.}\\\\ \\text{How much paper is needed in cm²?}",
+      "options": [
+        "2200",
+        "2210",
+        "2420",
+        "1210"
+      ],
+      "correctIndex": 2,
+      "explanation": "The surface area is 2 × (600 + 300 + 200) = 2200. Then 2200 × 1.1 = 2420 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A triangular prism has ends with sides 5 cm, 12 cm and 13 cm and a right angle. It is 10 cm long. What is its surface area in cm²? Type the number.",
+      "latex": "\\text{A triangular prism has ends with sides}\\\\ \\text{5 cm, 12 cm and 13 cm and a right angle.}\\\\ \\text{It is 10 cm long. What is its surface area in cm²?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "360"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Two triangles: 2 × 30 = 60. Rectangles: 30 × 10 = 300. The total is 360 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A cube has 6 cm edges. A hole with a 2 cm by 2 cm square end is cut right through it. What is the surface area now, including inside the hole, in cm²?",
+      "latex": "\\text{A cube has 6 cm edges.}\\\\ \\text{A hole with a 2 cm by 2 cm square}\\\\ \\text{end is cut right through it.}\\\\ \\text{What is the surface area now, including inside}\\\\ \\text{the hole, in cm²?}",
+      "options": [
+        "256",
+        "208",
+        "216",
+        "264"
+      ],
+      "correctIndex": 0,
+      "explanation": "The cube has 216. Take off two holes of 4, then add 4 inside faces of 2 × 6 = 12: 216 − 8 + 48 = 256.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A roller is a cylinder with diameter 1 m and width 2 m. What area of ground does it cover in 10 full turns, to the nearest m²?",
+      "latex": "\\text{A roller is a cylinder with}\\\\ \\text{diameter 1 m and width 2 m.}\\\\ \\text{What area of ground does it cover in 10 full}\\\\ \\text{turns, to the nearest m²?}",
+      "options": [
+        "63",
+        "31",
+        "126",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "One turn covers π × 1 × 2 = 2π. Ten turns cover 20π, which is about 63 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sheet of paper is 12π cm by 9 cm. The 12π cm side is rolled to make the circle of a tube. What is the radius of the tube in cm? Type the number.",
+      "latex": "\\text{A sheet of paper is } 12\\pi\\text{ cm by 9 cm.}\\\\ \\text{The 12 } \\pi\\text{ cm side is rolled}\\\\ \\text{to make the circle of a tube.}\\\\ \\text{What is the radius of the tube in cm?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The circumference is 12π = 2πr, so r = 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sa8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangular prism has a 5 cm by 3 cm base and a surface area of 94 cm². What is its height in cm?",
+      "latex": "\\text{A rectangular prism has a 5 cm by 3 cm}\\\\ \\text{base and a surface area of 94 cm².}\\\\ \\text{What is its height in cm?}",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 × 15 + 16h = 94. So 16h = 64 and h = 4.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

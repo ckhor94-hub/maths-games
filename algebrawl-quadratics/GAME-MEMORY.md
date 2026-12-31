@@ -1,6 +1,6 @@
 # Algebrawl — game memory
 
-Last updated: 2026-12-15 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
+Last updated: 2026-12-31 (AWST). For any AI assistant (Muse, Claude, ChatGPT, Codex) working on this repo for Calvin Khor.
 
 **Read this file first.** It merges the game summary with the full former
 `web/public/prototype/HOW-TO-CHANGE-TOPIC.md` guide (that file is now just a
@@ -280,6 +280,16 @@ and scrolls. Enemy-select boss names reserve two-line height
   topics sit in the beta topics folder (66 wording fixes, no ÷ in
   explanations). Live copies unchanged until Calvin approves. The game
   reads a typed mixed number "1 1/2" as 11/2, so ask for improper fractions.
+- 31 Dec 2026: **Year 8 Extension = the Year 8 HPL course**, including its Year 9
+  content (Calvin). It is still the ordinary Extension level: no separate HPL
+  game or label. 15 Year 8 Extension sets reworked or fixed and 3
+  Extension-only topics added (`surface-area-year8`, `volume-cylinders-year8`,
+  `similar-figures-year8`; `difficultyBands` is `["extension"]`, so they have no
+  General questions). Calvin chose "Straight to live" for this job. π answers
+  are typed as the number in "□π"; sets use `\cap`, `\cup` and `A'`.
+- 31 Dec 2026: `testing/layout-check.html?dir=<folder>&t=<slugs>&w=700|1280&band=extension|general`
+  lays out every question in the battle panel and lists any that scroll or
+  wrap. Add `&show=<id ending>` to see one. Not linked from the teacher page.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE

@@ -29,6 +29,8 @@ against Year 9 (nothing beyond Year 8).
 
 ## Changes to the Year 8 algebra plan (applied in `TOPIC-PLAN-Y7-Y8.md`)
 
+**31 Dec 2026:** the exclusions below now apply to **General** only. Year 8 Extension follows the HPL course, including its Year 9 content (see `TOPIC-PLAN-Y7-Y8.md`).
+
 1. **Y8-05 Index laws:** numerical bases only. No pronumeral bases, no negative indices.
 2. **Y8-06 Simplifying:** four operations with negative coefficients is the Year 8 step
    up from Year 7. a × a = a² is allowed as notation; no index laws with variable bases

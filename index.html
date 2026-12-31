@@ -25,6 +25,7 @@ main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:col
 .topic.original{border:1px dashed #888780;color:#444441}
 .topic.original[aria-pressed="true"]{border:2px solid #0F6E56;background:#E1F5EE;color:#085041}
 .level{display:flex;background:#EDEDEA;border-radius:12px;padding:4px;max-width:520px}
+.level button:disabled{opacity:.4;cursor:not-allowed}
 .level button{flex:1;height:44px;border:0;border-radius:9px;background:transparent;color:#5F5E5A;font-size:15px}
 .level button[aria-pressed="true"]{background:#fff;color:#1A1A1A;font-weight:600}
 .heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -70,7 +71,7 @@ main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:col
 <script>
 const FALLBACK_MANIFEST = {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-31",
   "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
   "entries": [
     {
@@ -988,7 +989,12 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/index-laws-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Week 1",
+        "extension": "Term 1 Week 4"
+      },
+      "taughtNote": "Gauss also suits Week 3."
     },
     {
       "game": "algebrawl-quadratics",
@@ -1009,7 +1015,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/simplifying-expressions-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Weeks 2 and 3",
+        "extension": "Term 2 Week 1"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1030,7 +1040,12 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/expanding-factorising-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Week 4",
+        "extension": "Term 2 Week 3"
+      },
+      "taughtNote": "Gauss also suits Week 2."
     },
     {
       "game": "algebrawl-quadratics",
@@ -1051,7 +1066,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/linear-equations-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Week 4",
+        "extension": "Term 3 Week 2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1072,7 +1091,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/quadratic-equations-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Week 6",
+        "extension": "Term 3 Week 2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1093,7 +1116,12 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/rational-irrational-numbers-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 1 Weeks 3 to 5",
+        "extension": "Term 1 Week 5"
+      },
+      "taughtNote": "Gauss also suits Week 2."
     },
     {
       "game": "algebrawl-quadratics",
@@ -1114,7 +1142,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/multiplying-dividing-integers-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 1 Week 2",
+        "extension": "Term 1 Week 1"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1135,7 +1167,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/ratios-rates-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Weeks 8 and 9",
+        "extension": "Term 2 Week 5"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1156,7 +1192,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/percentage-change-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Weeks 6 and 7",
+        "extension": "Term 2 Week 4"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1177,7 +1217,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/linear-relationships-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Weeks 2 and 3",
+        "extension": "Term 3 Week 1"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1198,7 +1242,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/area-quadrilaterals-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Weeks 7 and 8",
+        "extension": "Term 3 Week 5"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1219,7 +1267,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/circles-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Week 9",
+        "extension": "Term 3 Week 5"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1240,7 +1292,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/pythagoras-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 3 Weeks 6 and 7",
+        "extension": "Term 3 Week 3"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1261,7 +1317,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/volume-capacity-prisms-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Weeks 1 and 2",
+        "extension": "Term 3 Week 8"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1282,7 +1342,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/two-event-probability-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 7",
+        "extension": "Term 4 Week 7"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1303,7 +1367,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/complementary-events-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 7",
+        "extension": "Term 4 Week 7"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1324,7 +1392,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/statistics-displays-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 1 Weeks 8 and 9",
+        "extension": "Term 1 Week 9"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1345,7 +1417,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/two-way-tables-venn-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 9",
+        "extension": "Term 4 Week 9"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1366,7 +1442,12 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/payments-interest-fees-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 2 Week 7",
+        "extension": "Term 2 Week 9"
+      },
+      "taughtNote": "In Week 8, simple interest is one week ahead."
     },
     {
       "game": "algebrawl-quadratics",
@@ -1387,7 +1468,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/quadrilaterals-angles-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 4",
+        "extension": "Term 4 Week 2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1408,7 +1493,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/congruence-transformations-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 5",
+        "extension": "Term 4 Week 3"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1429,7 +1518,11 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/international-time-zones-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 10",
+        "extension": "Term 4 Week 10"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1450,7 +1543,79 @@ const FALLBACK_MANIFEST = {
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/two-event-experiments-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "Term 4 Week 8",
+        "extension": "Term 4 Week 8"
+      }
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "Extension only: Year 9 content in the Year 8 HPL course",
+      "topic": "surface-area-year8",
+      "topicGroup": "surface-area-y8",
+      "title": "Surface Area of Prisms and Cylinders",
+      "yearLevel": 8,
+      "strand": "Measurement and Geometry",
+      "difficulties": [
+        "extension"
+      ],
+      "questionCounts": {
+        "extension": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/surface-area-year8.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "extension": "Term 3 Week 7"
+      },
+      "taughtNote": "Gauss (prisms) also suits Week 6."
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "Extension only: Year 9 content in the Year 8 HPL course",
+      "topic": "volume-cylinders-year8",
+      "topicGroup": "volume-cylinders-y8",
+      "title": "Volume of Cylinders",
+      "yearLevel": 8,
+      "strand": "Measurement and Geometry",
+      "difficulties": [
+        "extension"
+      ],
+      "questionCounts": {
+        "extension": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/volume-cylinders-year8.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "extension": "Term 3 Week 9"
+      }
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "Extension only: Year 9 content in the Year 8 HPL course",
+      "topic": "similar-figures-year8",
+      "topicGroup": "similar-figures-y8",
+      "title": "Enlargement and Similar Figures",
+      "yearLevel": 8,
+      "strand": "Measurement and Geometry",
+      "difficulties": [
+        "extension"
+      ],
+      "questionCounts": {
+        "extension": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/similar-figures-year8.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "extension": "Term 4 Week 5"
+      },
+      "taughtNote": "Gauss also suits Week 4."
     }
   ]
 };
@@ -1564,13 +1729,18 @@ function render(){
   document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{state.topic=b.dataset.topic;saveState();render();}));
 
   const isOriginal=state.topic==='original';
+  const group=topicGroups()[state.topic];
+  // A topic with one level only (for example Surface Area, Extension) always shows that level.
+  const hasLevel=l=>isOriginal||!group||group.entries.some(e=>(e.difficulties||[]).includes(l));
+  const level=hasLevel(state.level)?state.level:(state.level==='general'?'extension':'general');
   document.getElementById('level').style.display=isOriginal?'none':'flex';
   document.querySelectorAll('[data-level]').forEach(b=>{
-    b.setAttribute('aria-pressed',String(state.level===b.dataset.level));
+    b.setAttribute('aria-pressed',String(level===b.dataset.level));
+    b.disabled=!hasLevel(b.dataset.level);
+    b.title=b.disabled?'This topic has no '+b.textContent+' questions':'';
     b.onclick=()=>{state.level=b.dataset.level;saveState();render();};
   });
 
-  const group=topicGroups()[state.topic];
   const cards=document.getElementById('cards');
   if(!group){
     document.getElementById('topicTitle').textContent='';
@@ -1582,17 +1752,19 @@ function render(){
   document.getElementById('topicMeta').textContent=
     (isOriginal?'':('Year '+group.yearLevel+' · '))+group.entries.length+(group.entries.length===1?' game':' games');
   cards.innerHTML=group.entries.map(e=>{
-    const url=isOriginal?withSession(e.studentUrlTemplate):studentUrl(e,state.level);
+    const url=isOriginal?withSession(e.studentUrlTemplate):studentUrl(e,level);
     const tag=isOriginal?'<span class="tag original">Original</span>'
       :(e.status==='approved'?'<span class="tag approved">Approved</span>':'<span class="tag">Sample</span>');
     let meta;
     if(isOriginal){ meta=esc(e.note||'Original game, built-in topics'); }
     else{
       const blurb=GAME_BLURB[e.game]||['questions',''];
-      const n=(e.questionCounts&&e.questionCounts[state.level])||0;
+      const n=(e.questionCounts&&e.questionCounts[level])||0;
       meta=n+' '+blurb[0]+(blurb[1]?' · '+blurb[1]:'');
+      if(e.taught&&e.taught[level]) meta+='<br>Taught in '+(level==='extension'?'HPL':'General')+': '+esc(e.taught[level])
+        +(level==='extension'&&e.taughtNote?'. '+esc(e.taughtNote):'');
     }
-    const preview=isOriginal?'':'<a class="preview" target="_blank" rel="noopener" href="preview.html?entry='+encodeURIComponent(e.game+':'+e.topic)+'&difficulty='+encodeURIComponent(state.level)+'">Preview</a>';
+    const preview=isOriginal?'':'<a class="preview" target="_blank" rel="noopener" href="preview.html?entry='+encodeURIComponent(e.game+':'+e.topic)+'&difficulty='+encodeURIComponent(level)+'">Preview</a>';
     const board=(!isOriginal&&BOARD_URLS[e.game]&&validSession(SESSION_CODE))
       ?'<a class="board" target="_blank" rel="noopener" aria-label="Teacher board" title="Teacher board" href="'+esc(boardUrl(e.game))+'"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#444441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a>'
       :'';
@@ -1628,7 +1800,7 @@ saveState();
 render();
 (async()=>{
   try{
-    const res=await fetch('manifest.json?v=5',{cache:'no-cache'});
+    const res=await fetch('manifest.json?v=6',{cache:'no-cache'});
     if(!res.ok) throw new Error('manifest '+res.status);
     CURRENT_MANIFEST=await res.json();
   }catch(e){ CURRENT_MANIFEST=FALLBACK_MANIFEST; }

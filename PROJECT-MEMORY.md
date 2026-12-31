@@ -432,6 +432,22 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
   solution. Current assets are v24 (see `CHANGELOG.md`).
 
+## Year 8 Extension is the HPL course (31 Dec 2026)
+
+- Calvin: HPL **is** the Extension level. General = Year 8 General course.
+  Extension = Year 8 HPL/GATE course, including its Year 9 content, inside the
+  normal Extension games (no separate HPL game or student label).
+- Live: 15 Year 8 Extension sets reworked or fixed, plus Surface Area, Volume of
+  Cylinders, and Enlargement and Similar Figures (Extension only). For this job
+  Calvin chose "Straight to live" for checked sets. Other work still goes to
+  `beta-tests/` first.
+- Skipped: Data collection and Misleading graphs. Calvin wants only topics that
+  suit Algebrawl.
+- The teacher page shows the week each level is taught (`taught` and
+  `taughtNote` in `manifest.json`) and locks the level on Extension-only topics.
+- The beta copies of the Year 8 stage 2 and 3 topics still hold some General
+  rewordings that Calvin has not approved.
+
 ## Year 8 Algebrawl (beta, 16 Dec 2026)
 
 - Stages 1 to 3 of the Year 8 plan done: 10 topics (Y8-01 to Y8-10),

@@ -151,7 +151,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The probability of a head on a biased coin is 0.65. Type the probability of a tail. Type a decimal.",
-      "latex": "\\text{The probability of a head on a biased coin}\\\\ \\text{is 0.65. Type the probability of a tail.}\\\\ \\text{Type a decimal.}",
+      "latex": "\\text{The probability of a head}\\\\ \\text{on a biased coin is 0.65.}\\\\ \\text{Type the probability of a tail. Type a decimal.}",
       "acceptedAnswers": [
         "0.35",
         "7/20"
@@ -309,7 +309,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The probability that a phone battery lasts all day is 0.92. Type the probability that it does not. Type a decimal.",
-      "latex": "\\text{The probability that a phone battery lasts all day}\\\\ \\text{is 0.92. Type the probability that it does not.}\\\\ \\text{Type a decimal.}",
+      "latex": "\\text{The probability that a phone}\\\\ \\text{battery lasts all day is 0.92.}\\\\ \\text{Type the probability that it does not.}\\\\ \\text{Type a decimal.}",
       "acceptedAnswers": [
         "0.08",
         "2/25"
@@ -521,7 +521,7 @@
       "type": "typed",
       "instruction": "Type your answer:",
       "prompt": "The probability that a light globe is faulty is 0.03. Type the probability that it works. Type a decimal.",
-      "latex": "\\text{The probability that a light globe is faulty}\\\\ \\text{is 0.03. Type the probability that it works.}\\\\ \\text{Type a decimal.}",
+      "latex": "\\text{The probability that a light}\\\\ \\text{globe is faulty is 0.03.}\\\\ \\text{Type the probability that it works.}\\\\ \\text{Type a decimal.}",
       "acceptedAnswers": [
         "0.97",
         "97/100"
@@ -853,7 +853,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A doctor says a test gives a correct result 99.5% of the time. What is the chance it is wrong?",
-      "latex": "\\text{A doctor says a test gives a correct result 99.5\\%}\\\\ \\text{of the time. What is the chance it is wrong?}",
+      "latex": "\\text{A doctor says a test gives a}\\\\ \\text{correct result 99.5\\% of the time.}\\\\ \\text{What is the chance it is wrong?}",
       "options": [
         "9.5\\%",
         "5\\%",
@@ -871,7 +871,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The probability Ella is picked for the team is 0.35. The probability Max is picked is 0.35. Which is true?",
-      "latex": "\\text{The probability Ella is picked for the team is}\\\\ \\text{0.35. The probability Max is picked is 0.35.}\\\\ \\text{Which is true?}",
+      "latex": "\\text{The probability Ella is}\\\\ \\text{picked for the team is 0.35.}\\\\ \\text{The probability Max is picked is 0.35.}\\\\ \\text{Which is true?}",
       "options": [
         "\\text{Each is not picked with probability 0.65}",
         "\\text{Both will be picked}",
@@ -990,22 +990,6 @@
       "id": "comp8-e-gauss-02",
       "difficulty": "extension",
       "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled. P(no 6) = 25/36. Type the probability of at least one 6. Type a fraction in simplest form.",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{P(no 6) = }\\dfrac{25}{36}\\text{.}\\\\ \\text{Type the probability of at least one 6.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "11/36"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "1 − 25/36 = 11/36.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-03",
-      "difficulty": "extension",
-      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What is the complement of \"at least one head\" when two coins are tossed?",
@@ -1021,7 +1005,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-04",
+      "id": "comp8-e-gauss-03",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1039,23 +1023,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-05",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A die is rolled. Type the probability of rolling at least a 2. Type a fraction in simplest form.",
-      "latex": "\\text{A die is rolled.}\\\\ \\text{Type the probability of rolling at least a 2.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "5/6"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: rolling a 1, P = 1/6. 1 − 1/6 = 5/6.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-06",
+      "id": "comp8-e-gauss-04",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1073,42 +1041,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-07",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "P(A) = 0.27. What is P(not A)?",
-      "latex": "\\text{P(A) = 0.27. What is P(not A)?}",
-      "options": [
-        "0.27",
-        "1.27",
-        "0.83",
-        "0.73"
-      ],
-      "correctIndex": 3,
-      "explanation": "1 − 0.27 = 0.73.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-08",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two coins are tossed. Type the probability of at least one tail as a decimal.",
-      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of at least one}\\\\ \\text{tail as a decimal.}",
-      "acceptedAnswers": [
-        "0.75",
-        "3/4"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "P(no tails) = 0.25. 1 − 0.25 = 0.75.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-09",
+      "id": "comp8-e-gauss-05",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1126,7 +1059,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-10",
+      "id": "comp8-e-gauss-06",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1144,23 +1077,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-11",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled. Type the probability that the total is at most 11. Type a fraction in simplest form.",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is at most 11.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "35/36"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: total 12, P = 1/36. 1 − 1/36 = 35/36.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-12",
+      "id": "comp8-e-gauss-07",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1178,7 +1095,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-13",
+      "id": "comp8-e-gauss-08",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1196,23 +1113,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-14",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled. Type the probability that the total is at least 3. Type a fraction in simplest form.",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is at least 3.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "35/36"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: total 2, P = 1/36.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "comp8-e-gauss-15",
+      "id": "comp8-e-gauss-09",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1230,25 +1131,106 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-16",
+      "id": "comp8-e-gauss-10",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "P(at least one goal) in a match is 0.84. What is P(no goals)?",
-      "latex": "\\text{P(at least one goal) in a match is 0.84.}\\\\ \\text{What is P(no goals)?}",
+      "prompt": "Exactly one of the events A, B and C must happen. P(A) = 0.2 and P(B) = 0.45. What is P(not C)?",
+      "latex": "\\text{Exactly one of the events A, B and C must happen.}\\\\ \\text{P(A) = 0.2 and P(B) = 0.45.}\\\\ \\text{What is P(not C)?}",
       "options": [
-        "0.84",
-        "0.61",
-        "0.16",
-        "0.06"
+        "0.2",
+        "0.35",
+        "0.45",
+        "0.65"
       ],
-      "correctIndex": 2,
-      "explanation": "No goals is the complement: 1 − 0.84 = 0.16.",
+      "correctIndex": 3,
+      "explanation": "P(C) = 1 − 0.65 = 0.35, so P(not C) = 0.65.",
       "estimatedSeconds": 60
     },
     {
-      "id": "comp8-e-gauss-17",
+      "id": "comp8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. P(no 6) = 25/36. Type the probability of at least one 6. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{P(no 6) = }\\dfrac{25}{36}\\text{.}\\\\ \\text{Type the probability of at least one 6.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "11/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 − 25/36 = 11/36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "comp8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A die is rolled. Type the probability of rolling at least a 2. Type a fraction in simplest form.",
+      "latex": "\\text{A die is rolled.}\\\\ \\text{Type the probability of rolling at least a 2.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: rolling a 1, P = 1/6. 1 − 1/6 = 5/6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "comp8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two coins are tossed. Type the probability of at least one tail as a decimal.",
+      "latex": "\\text{Two coins are tossed.}\\\\ \\text{Type the probability of at least one}\\\\ \\text{tail as a decimal.}",
+      "acceptedAnswers": [
+        "0.75",
+        "3/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(no tails) = 0.25. 1 − 0.25 = 0.75.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "comp8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is at most 11. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is at most 11.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "35/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: total 12, P = 1/36. 1 − 1/36 = 35/36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "comp8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is at least 3. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is at least 3.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "35/36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: total 2, P = 1/36.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "comp8-e-gauss-16",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "typed",
@@ -1265,21 +1247,39 @@
       "estimatedSeconds": 60
     },
     {
+      "id": "comp8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two dice are rolled. A is \"the total is at least 10\". What is A′?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{A is \"the total is at least 10\". What is } A'\\text{?}",
+      "options": [
+        "\\text{The total is 10 or less}",
+        "\\text{The total is less than 9}",
+        "\\text{The total is more than 10}",
+        "\\text{The total is 9 or less}"
+      ],
+      "correctIndex": 3,
+      "explanation": "A′ is the complement: every outcome that is not in A. \"Not at least 10\" means 9 or less.",
+      "estimatedSeconds": 60
+    },
+    {
       "id": "comp8-e-gauss-18",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Exactly one of the events A, B and C must happen. P(A) = 0.2 and P(B) = 0.45. What is P(not C)?",
-      "latex": "\\text{Exactly one of the events A, B and C must happen.}\\\\ \\text{P(A) = 0.2 and P(B) = 0.45.}\\\\ \\text{What is P(not C)?}",
+      "prompt": "P(A′) = 3/8. What is P(A)?",
+      "latex": "P(A')=\\dfrac{3}{8}\\text{. What is } P(A)\\text{?}",
       "options": [
-        "0.2",
-        "0.35",
-        "0.45",
-        "0.65"
+        "\\dfrac{3}{8}",
+        "\\dfrac{8}{3}",
+        "\\dfrac{5}{8}",
+        "\\dfrac{5}{3}"
       ],
-      "correctIndex": 3,
-      "explanation": "P(C) = 1 − 0.65 = 0.35, so P(not C) = 0.65.",
+      "correctIndex": 2,
+      "explanation": "P(A) + P(A′) = 1, so P(A) = 1 − 3/8 = 5/8.",
       "estimatedSeconds": 60
     },
     {
@@ -1304,23 +1304,6 @@
       "id": "comp8-e-newton-02",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Bag A has 2 red and 3 blue balls. Bag B has 1 red and 4 blue balls. One ball is taken from each. Type the probability of at least one red. Type a fraction in simplest form.",
-      "latex": "\\text{Bag A has 2 red and 3 blue balls.}\\\\ \\text{Bag B has 1 red and 4 blue balls.}\\\\ \\text{One ball is taken from each.}\\\\ \\text{Type the probability of at least one red.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "13/25",
-        "0.52"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "No red: 3 × 4 = 12 of 25. 1 − 12/25 = 13/25.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-03",
-      "difficulty": "extension",
-      "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin is tossed and a fair spinner numbered 1 to 5 is spun. What is the probability of NOT (a head and a 5)?",
@@ -1336,41 +1319,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-04",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Two dice are rolled. What is the probability that the product is at least 2?",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the product}\\\\ \\text{is at least 2?}",
-      "options": [
-        "\\dfrac{11}{12}",
-        "\\dfrac{1}{36}",
-        "\\dfrac{17}{18}",
-        "\\dfrac{35}{36}"
-      ],
-      "correctIndex": 3,
-      "explanation": "Only (1, 1) gives a product less than 2. 1 − 1/36 = 35/36.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-05",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled. Type the probability that the total is more than 3. Type a fraction in simplest form.",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is more than}\\\\ \\text{3. Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "11/12"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Totals 2 and 3: 3 of 36 = 1/12. 1 − 1/12 = 11/12.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-06",
+      "id": "comp8-e-newton-03",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1388,7 +1337,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-07",
+      "id": "comp8-e-newton-04",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1406,23 +1355,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-08",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled 72 times. Type how many times you would expect the total NOT to be 7.",
-      "latex": "\\text{Two dice are rolled 72 times.}\\\\ \\text{Type how many times you would expect the}\\\\ \\text{total NOT to be 7.}",
-      "acceptedAnswers": [
-        "60"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "P(not 7) = 5/6. 72 × 5/6 = 60.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-09",
+      "id": "comp8-e-newton-05",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1440,7 +1373,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-10",
+      "id": "comp8-e-newton-06",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1458,24 +1391,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-11",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A spinner lands on 1, 2, 3 or 4. P(1) = P(2) = 0.2 and P(3) = 0.35. Type P(4). Type a decimal.",
-      "latex": "\\text{A spinner lands on 1, 2, 3 or 4.}\\\\ \\text{P(1) = P(2) = 0.2 and P(3) = 0.35.}\\\\ \\text{Type P(4). Type a decimal.}",
-      "acceptedAnswers": [
-        "0.25",
-        "1/4"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "1 − 0.2 − 0.2 − 0.35 = 0.25.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-12",
+      "id": "comp8-e-newton-07",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1493,7 +1409,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-13",
+      "id": "comp8-e-newton-08",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1511,23 +1427,7 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-14",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A fair spinner numbered 1 to 3 is spun twice. Type the probability that the total is at least 3. Type a fraction in simplest form.",
-      "latex": "\\text{A fair spinner numbered 1 to 3 is spun twice.}\\\\ \\text{Type the probability that the total is at least 3.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "8/9"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: total 2, only (1, 1). 1 − 1/9 = 8/9.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "comp8-e-newton-15",
+      "id": "comp8-e-newton-09",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1545,25 +1445,107 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-16",
+      "id": "comp8-e-newton-10",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In a two-dice game you lose only on a double. What is the probability you do NOT lose?",
-      "latex": "\\text{In a two-dice game you lose only on a double.}\\\\ \\text{What is the probability you do NOT lose?}",
+      "prompt": "Which is the complement of \"both dice are even\"?",
+      "latex": "\\text{Which is the complement of \"both dice are even\"?}",
       "options": [
-        "\\dfrac{35}{36}",
-        "\\dfrac{5}{6}",
-        "\\dfrac{2}{3}",
-        "\\dfrac{1}{6}"
+        "\\text{At least one die is odd}",
+        "\\text{Both dice are odd}",
+        "\\text{Exactly one die is odd}",
+        "\\text{Neither die is even}"
       ],
-      "correctIndex": 1,
-      "explanation": "P(double) = 1/6. 1 − 1/6 = 5/6.",
+      "correctIndex": 0,
+      "explanation": "Both even fails when at least one die is odd.",
       "estimatedSeconds": 70
     },
     {
-      "id": "comp8-e-newton-17",
+      "id": "comp8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bag A has 2 red and 3 blue balls. Bag B has 1 red and 4 blue balls. One ball is taken from each. Type the probability of at least one red. Type a fraction in simplest form.",
+      "latex": "\\text{Bag A has 2 red and 3 blue balls.}\\\\ \\text{Bag B has 1 red and 4 blue balls.}\\\\ \\text{One ball is taken from each.}\\\\ \\text{Type the probability of at least one red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "13/25",
+        "0.52"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "No red: 3 × 4 = 12 of 25. 1 − 12/25 = 13/25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "comp8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is more than 3. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that}\\\\ \\text{the total is more than 3.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "11/12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Totals 2 and 3: 3 of 36 = 1/12. 1 − 1/12 = 11/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "comp8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 72 times. Type how many times you would expect the total NOT to be 7.",
+      "latex": "\\text{Two dice are rolled 72 times.}\\\\ \\text{Type how many times you would expect the}\\\\ \\text{total NOT to be 7.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(not 7) = 5/6. 72 × 5/6 = 60.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "comp8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on 1, 2, 3 or 4. P(1) = P(2) = 0.2 and P(3) = 0.35. Type P(4). Type a decimal.",
+      "latex": "\\text{A spinner lands on 1, 2, 3 or 4.}\\\\ \\text{P(1) = P(2) = 0.2 and P(3) = 0.35.}\\\\ \\text{Type P(4). Type a decimal.}",
+      "acceptedAnswers": [
+        "0.25",
+        "1/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 − 0.2 − 0.2 − 0.35 = 0.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "comp8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair spinner numbered 1 to 3 is spun twice. Type the probability that the total is at least 3. Type a fraction in simplest form.",
+      "latex": "\\text{A fair spinner numbered 1 to 3 is spun twice.}\\\\ \\text{Type the probability that the total is at least 3.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "8/9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: total 2, only (1, 1). 1 − 1/9 = 8/9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "comp8-e-newton-16",
       "difficulty": "extension",
       "boss": "newton",
       "type": "typed",
@@ -1579,21 +1561,39 @@
       "estimatedSeconds": 70
     },
     {
+      "id": "comp8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A) is 4 times P(A′). What is P(A)?",
+      "latex": "P(A)\\text{ is 4 times } P(A')\\text{. What is } P(A)\\text{?}",
+      "options": [
+        "0.25",
+        "0.8",
+        "0.75",
+        "0.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(A) + P(A′) = 1 is 5 equal parts, and P(A) is 4 of them. 4/5 = 0.8.",
+      "estimatedSeconds": 70
+    },
+    {
       "id": "comp8-e-newton-18",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is the complement of \"both dice are even\"?",
-      "latex": "\\text{Which is the complement of \"both dice are even\"?}",
+      "prompt": "Two dice are rolled. A is \"both dice show more than 2\". What is P(A′)?",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{A is \"both dice show more than 2\". What is } P(A')\\text{?}",
       "options": [
-        "\\text{At least one die is odd}",
-        "\\text{Both dice are odd}",
-        "\\text{Exactly one die is odd}",
-        "\\text{Neither die is even}"
+        "\\dfrac{5}{9}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{1}{9}",
+        "\\dfrac{1}{3}"
       ],
       "correctIndex": 0,
-      "explanation": "Both even fails when at least one die is odd.",
+      "explanation": "A has 4 × 4 = 16 outcomes, so A′ has 36 − 16 = 20. 20/36 = 5/9.",
       "estimatedSeconds": 70
     },
     {
@@ -1618,26 +1618,10 @@
       "id": "comp8-e-fib-02",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled. Type the probability that the total is between 3 and 11, not including 3 or 11. Type a fraction in simplest form.",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is}\\\\ \\text{between 3 and 11, not including 3 or 11.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "5/6"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: totals 2, 3, 11, 12: 1 + 2 + 2 + 1 = 6 of 36. 1 − 1/6 = 5/6.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-03",
-      "difficulty": "extension",
-      "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ali has a 0.9 chance of passing each of two tests, and the tests do not affect each other. The chance of passing both is 0.81. What is the chance of failing at least one?",
-      "latex": "\\text{Ali has a 0.9 chance of passing each of}\\\\ \\text{two tests, and the tests do not affect each}\\\\ \\text{other. The chance of passing both is 0.81.}\\\\ \\text{What is the chance of failing at least one?}",
+      "latex": "\\text{Ali has a 0.9 chance of passing each of two}\\\\ \\text{tests, and the tests do not affect each other.}\\\\ \\text{The chance of passing both is 0.81.}\\\\ \\text{What is the chance of failing at least one?}",
       "options": [
         "0.19",
         "0.01",
@@ -1649,7 +1633,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-04",
+      "id": "comp8-e-fib-03",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1667,42 +1651,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-05",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Bag A has 3 red and 1 green ball. Bag B has 2 red and 2 green balls. One ball is taken from each. Type the probability of at least one green. Type a fraction in simplest form.",
-      "latex": "\\text{Bag A has 3 red and 1 green ball.}\\\\ \\text{Bag B has 2 red and 2 green balls.}\\\\ \\text{One ball is taken from each.}\\\\ \\text{Type the probability of at least one green.}\\\\ \\text{Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "5/8",
-        "0.625"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Both red: 3 × 2 = 6 of 16 = 3/8. 1 − 3/8 = 5/8.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-06",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Two fair spinners are each numbered 1 to 4 and are spun. What is the probability that the product is NOT a multiple of 2?",
-      "latex": "\\text{Two fair spinners are each}\\\\ \\text{numbered 1 to 4 and are spun.}\\\\ \\text{What is the probability that the product is NOT a}\\\\ \\text{multiple of 2?}",
-      "options": [
-        "\\dfrac{1}{4}",
-        "\\dfrac{3}{4}",
-        "\\dfrac{1}{2}",
-        "\\dfrac{1}{8}"
-      ],
-      "correctIndex": 0,
-      "explanation": "Odd product needs both odd: 2 × 2 = 4 of 16 = 1/4.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-07",
+      "id": "comp8-e-fib-04",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1720,23 +1669,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-08",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Two dice are rolled 144 times. Type how many times you would expect neither die to show a 1.",
-      "latex": "\\text{Two dice are rolled 144 times.}\\\\ \\text{Type how many times you would expect neither}\\\\ \\text{die to show a 1.}",
-      "acceptedAnswers": [
-        "100"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "P = 25/36. 144 × 25/36 = 100.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-09",
+      "id": "comp8-e-fib-05",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1754,7 +1687,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-10",
+      "id": "comp8-e-fib-06",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1772,29 +1705,13 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-11",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A fair spinner numbered 1 to 6 is spun twice. Type how many outcomes have at least one number above 4.",
-      "latex": "\\text{A fair spinner numbered 1 to 6 is spun twice.}\\\\ \\text{Type how many outcomes have at least one}\\\\ \\text{number above 4.}",
-      "acceptedAnswers": [
-        "20"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Complement: both 4 or less, 4 × 4 = 16. 36 − 16 = 20.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-12",
+      "id": "comp8-e-fib-07",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A coin is tossed twice. Kim says P(at least one head) = 1 − P(at least one tail). Why is she wrong?",
-      "latex": "\\text{A coin is tossed twice.}\\\\ \\text{Kim says P(at least one head) = 1 − P(at least one}\\\\ \\text{tail). Why is she wrong?}",
+      "latex": "\\text{A coin is tossed twice.}\\\\ \\text{Kim says P(at least one head)}\\\\ \\text{= 1 − P(at least one tail).}\\\\ \\text{Why is she wrong?}",
       "options": [
         "\\text{HT and TH are in both events}",
         "\\text{There are only 3 outcomes}",
@@ -1806,13 +1723,13 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-13",
+      "id": "comp8-e-fib-08",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A spinner lands on red, blue or green. P(red) = 2 × P(blue) and P(green) = 0.25. What is P(blue)?",
-      "latex": "\\text{A spinner lands on red, blue or green.}\\\\ \\text{P(red) = 2 × P(blue) and}\\\\ \\text{P(green) = 0.25.}\\\\ \\text{What is P(blue)?}",
+      "latex": "\\text{A spinner lands on red, blue or green.}\\\\ \\text{P(red) = 2 × P(blue) and P(green) = 0.25.}\\\\ \\text{What is P(blue)?}",
       "options": [
         "0.375",
         "0.75",
@@ -1824,24 +1741,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-14",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A spinner lands on A, B or C. P(A) = 3 × P(B) and P(C) = 0.2. Type P(A). Type a decimal.",
-      "latex": "\\text{A spinner lands on A, B or C.}\\\\ \\text{P(A) = 3 × P(B) and P(C) = 0.2.}\\\\ \\text{Type P(A). Type a decimal.}",
-      "acceptedAnswers": [
-        "0.6",
-        "3/5"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "P(A) + P(B) = 0.8, and 4 × P(B) = 0.8, so P(B) = 0.2 and P(A) = 0.6.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-15",
+      "id": "comp8-e-fib-09",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1859,42 +1759,7 @@
       "estimatedSeconds": 85
     },
     {
-      "id": "comp8-e-fib-16",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "In a quiz, 3 in every 8 people get the bonus question wrong. Of 200 people, how many get it right?",
-      "latex": "\\text{In a quiz, 3 in every 8 people}\\\\ \\text{get the bonus question wrong.}\\\\ \\text{Of 200 people, how many get it right?}",
-      "options": [
-        "75",
-        "80",
-        "125",
-        "160"
-      ],
-      "correctIndex": 2,
-      "explanation": "P(right) = 5/8. 200 × 5/8 = 125.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-17",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A code has two digits, each 0 to 9, chosen at random. Type the probability that the code has at least one 0. Type a fraction in simplest form.",
-      "latex": "\\text{A code has two digits, each}\\\\ \\text{0 to 9, chosen at random.}\\\\ \\text{Type the probability that the code has at least}\\\\ \\text{one 0. Type a fraction in simplest form.}",
-      "acceptedAnswers": [
-        "19/100",
-        "0.19"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "No 0: 9 × 9 = 81 of 100. 1 − 81/100 = 19/100.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "comp8-e-fib-18",
+      "id": "comp8-e-fib-10",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1909,6 +1774,141 @@
       ],
       "correctIndex": 3,
       "explanation": "P(event) = 0.62. 250/0.62 ≈ 403.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled. Type the probability that the total is between 3 and 11, not including 3 or 11. Type a fraction in simplest form.",
+      "latex": "\\text{Two dice are rolled.}\\\\ \\text{Type the probability that the total is}\\\\ \\text{between 3 and 11, not including 3 or 11.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: totals 2, 3, 11, 12: 1 + 2 + 2 + 1 = 6 of 36. 1 − 1/6 = 5/6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Bag A has 3 red and 1 green ball. Bag B has 2 red and 2 green balls. One ball is taken from each. Type the probability of at least one green. Type a fraction in simplest form.",
+      "latex": "\\text{Bag A has 3 red and 1 green ball.}\\\\ \\text{Bag B has 2 red and 2 green balls.}\\\\ \\text{One ball is taken from each.}\\\\ \\text{Type the probability of at least one green.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "5/8",
+        "0.625"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both red: 3 × 2 = 6 of 16 = 3/8. 1 − 3/8 = 5/8.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two dice are rolled 144 times. Type how many times you would expect neither die to show a 1.",
+      "latex": "\\text{Two dice are rolled 144 times.}\\\\ \\text{Type how many times you would expect neither}\\\\ \\text{die to show a 1.}",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P = 25/36. 144 × 25/36 = 100.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A fair spinner numbered 1 to 6 is spun twice. Type how many outcomes have at least one number above 4.",
+      "latex": "\\text{A fair spinner numbered 1 to 6 is spun twice.}\\\\ \\text{Type how many outcomes have at least one}\\\\ \\text{number above 4.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Complement: both 4 or less, 4 × 4 = 16. 36 − 16 = 20.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A spinner lands on A, B or C. P(A) = 3 × P(B) and P(C) = 0.2. Type P(A). Type a decimal.",
+      "latex": "\\text{A spinner lands on A, B or C.}\\\\ \\text{P(A) = 3 × P(B) and P(C) = 0.2.}\\\\ \\text{Type P(A). Type a decimal.}",
+      "acceptedAnswers": [
+        "0.6",
+        "3/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "P(A) + P(B) = 0.8, and 4 × P(B) = 0.8, so P(B) = 0.2 and P(A) = 0.6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A code has two digits, each 0 to 9, chosen at random. Type the probability that the code has at least one 0. Type a fraction in simplest form.",
+      "latex": "\\text{A code has two digits, each}\\\\ \\text{0 to 9, chosen at random.}\\\\ \\text{Type the probability that}\\\\ \\text{the code has at least one 0.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "19/100",
+        "0.19"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "No 0: 9 × 9 = 81 of 100. 1 − 81/100 = 19/100.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "P(A′) = 0.35. In 240 trials, how many times would you expect A to happen?",
+      "latex": "P(A')=0.35\\text{.}\\\\ \\text{In 240 trials, how many times would you}\\\\ \\text{expect A to happen?}",
+      "options": [
+        "84",
+        "35",
+        "205",
+        "156"
+      ],
+      "correctIndex": 3,
+      "explanation": "P(A) = 1 − 0.35 = 0.65. Then 0.65 × 240 = 156.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "comp8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A is any event. What is P(A ∪ A′)?",
+      "latex": "\\text{A is any event. What is } P(A\\cup A')\\text{?}",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "2\\times P(A)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Every outcome is in A or in A′, so the union has all the outcomes. Its probability is 1.",
       "estimatedSeconds": 85
     }
   ]
