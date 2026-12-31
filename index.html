@@ -88,48 +88,6 @@ const FALLBACK_MANIFEST = {
     {
       "game": "lll-algebra",
       "gameName": "LLL Algebra",
-      "note": "Full original game plus custom algebra level set from link",
-      "topic": "expanding-brackets",
-      "topicGroup": "expanding-brackets",
-      "title": "Expanding Brackets",
-      "yearLevel": 8,
-      "strand": "Number and Algebra",
-      "difficulties": [
-        "general",
-        "extension"
-      ],
-      "questionCounts": {
-        "general": 12,
-        "extension": 6
-      },
-      "topicFile": "lll-algebra/prototype/topics/expanding-brackets.json",
-      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
-    },
-    {
-      "game": "lll-algebra",
-      "gameName": "LLL Algebra",
-      "note": "Full original game plus custom algebra level set from link",
-      "topic": "linear-equations",
-      "topicGroup": "linear-equations",
-      "title": "Linear Equations",
-      "yearLevel": 8,
-      "strand": "Number and Algebra",
-      "difficulties": [
-        "general",
-        "extension"
-      ],
-      "questionCounts": {
-        "general": 12,
-        "extension": 6
-      },
-      "topicFile": "lll-algebra/prototype/topics/linear-equations.json",
-      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
-    },
-    {
-      "game": "lll-algebra",
-      "gameName": "LLL Algebra",
       "note": "Step-by-step equation solving, built-in levels",
       "topic": "default",
       "topicGroup": "original",
@@ -196,27 +154,6 @@ const FALLBACK_MANIFEST = {
       ],
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/",
       "status": "default-original"
-    },
-    {
-      "game": "broken-calculators",
-      "gameName": "Broken Calculators",
-      "note": "Full original game plus custom broken-keys puzzle pack from link",
-      "topic": "percentages-indices",
-      "topicGroup": "percentages-indices",
-      "title": "Percentages & Indices",
-      "yearLevel": 8,
-      "strand": "Number and Algebra",
-      "difficulties": [
-        "general",
-        "extension"
-      ],
-      "questionCounts": {
-        "general": 12,
-        "extension": 6
-      },
-      "topicFile": "broken-calculators/prototype/topics/percentages-indices.json",
-      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
     },
     {
       "game": "broken-calculators",
@@ -2095,7 +2032,7 @@ saveState();
 render();
 (async()=>{
   try{
-    const res=await fetch('manifest.json?v=7',{cache:'no-cache'});
+    const res=await fetch('manifest.json?v=8',{cache:'no-cache'});
     if(!res.ok) throw new Error('manifest '+res.status);
     CURRENT_MANIFEST=await res.json();
   }catch(e){ CURRENT_MANIFEST=FALLBACK_MANIFEST; }

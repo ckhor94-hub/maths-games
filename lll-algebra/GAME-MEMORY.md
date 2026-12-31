@@ -50,11 +50,11 @@ Chalky. Original: https://ckhor94-hub.github.io/maths-games/lll-algebra/
 - `general` serves the 12 general levels; `extension` the 6 extension levels (15+ minute
   activity); a single-band link is only that band's 6 levels, so warn Calvin
   it is shorter.
-- Example: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=general
-- Custom topics (samples, awaiting Calvin's approval — status
-  `sample-awaiting-teacher-approval`): `linear-equations` and
-  `expanding-brackets`, each 18 levels, 12 general / 6 extension after relabelling. Each has
-  5 formula-sheet entries injected by the loader; add entries for any new slug.
+- No custom topics right now. Deleted 31 Dec 2026 on Calvin's word: the samples
+  `linear-equations` and `expanding-brackets` (Year 9 work in General). The
+  prototype is kept for future topics. With no topic file it opens the original
+  game, and an old student link adds a "topic could not be loaded" banner.
+  Formula-sheet entries for both old slugs are still in the loader, unused.
 
 ## Question (level) schema — summary
 
@@ -111,8 +111,6 @@ answer leak. Independently recompute every level before showing Calvin.
 - Live and full-feature; 2026-12-09 fixes (English-only original, Home
   buttons, boot overlay, bubble overflow, custom formula sheets, tracker-v4
   aggregate) passed live-browser re-test.
-- Sample topics `linear-equations` / `expanding-brackets` awaiting Calvin's
-  approval.
 - Known fragility: the loader patches the original by exact string anchors;
   a future original update changing those lines makes the prototype show its
   error banner until anchors are updated (original unaffected).
@@ -207,10 +205,9 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 8. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add LLL Algebra custom rows, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's `HOW-TO-UPDATE-TEACHER-INDEX.md`. Also update the master `PROJECT-MEMORY.md` in the same push whenever a game/topic/tracking status changes.
 9. Return student link: `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=general`
 
-## Existing topics (samples awaiting Calvin's approval)
+## Existing topics
 
-- `linear-equations` — 18 levels (12 general / 6 extension), 40 steps: one/two-step, stacked-fraction coefficients, x on both sides, negatives, brackets, clearing fractions.
-- `expanding-brackets` — 18 levels (12 general / 6 extension), 59 steps: single brackets, negative outside, brackets both sides, double brackets, expand-and-simplify expressions, fractional coefficient.
+None (both samples deleted 31 Dec 2026).
 
 ## Live session tracking (added 9 Dec 2026)
 

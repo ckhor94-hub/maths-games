@@ -28,11 +28,11 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y7-02 | Percentages | 7 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/percentages.json` | – | – | 2026-12-11 | Old format (no bosses). Rebuild to the 18-per-boss format. |
 | Y8-08 | Linear equations | 8 | Algebrawl | 12 | 6 | dropped | – (file deleted) | – | – | 2026-12-31 | File deleted 31 Dec 2026 on Calvin's word. Old placeholder removed from the live index by Calvin 15 Dec 2026; replaced by `linear-equations-year8` (54/54, live). |
 | – | Quadratics (Year 9) | 9 | Algebrawl | 12 | 6 | placeholder | live: `algebrawl-quadratics/prototype/topics/quadratics.json` | – | – | 2026-12-11 | Outside the Year 7–8 plan. Leave as is unless Calvin asks. |
-| Y8-07 | Expanding brackets | 8 | LLL Algebra | 12 | 6 | placeholder | live: `lll-algebra/prototype/topics/expanding-brackets.json` | – | – | 2026-12-11 | |
-| Y8-08 | Linear equations | 8 | LLL Algebra | 12 | 6 | placeholder | live: `lll-algebra/prototype/topics/linear-equations.json` | – | – | 2026-12-11 | |
+| Y8-07 | Expanding brackets | 8 | LLL Algebra | 12 | 6 | dropped | – (file deleted) | – | – | 2026-12-31 | Deleted 31 Dec 2026 on Calvin's word: unapproved sample, never updated. |
+| Y8-08 | Linear equations | 8 | LLL Algebra | 12 | 6 | dropped | – (file deleted) | – | – | 2026-12-31 | Deleted 31 Dec 2026 on Calvin's word: unapproved sample, never updated. |
 | Y7-02 | Percentages | 7 | Math Rush | 14 | 7 | placeholder | live: `math-rush/prototype/real/topics/percentages-year7.json` | – | – | 2026-12-11 | |
 | Y7-03 | Fractions | 7 | Math Rush | 8 | 4 | placeholder | live: `math-rush/prototype/real/topics/fractions-year7.json` | – | – | 2026-12-11 | May map to Y7-01 or Y7-03; decide when rebuilt. |
-| Y8-04 / Y8-05 | Percentages and indices | 8 | Broken Calculators | 12 | 6 | placeholder | live: `broken-calculators/prototype/topics/percentages-indices.json` | – | – | 2026-12-11 | Mixes two plan topics. |
+| Y8-04 / Y8-05 | Percentages and indices | 8 | Broken Calculators | 12 | 6 | dropped | – (file deleted) | – | – | 2026-12-31 | Deleted 31 Dec 2026 on Calvin's word: unapproved sample, never updated. |
 | Y7-03 | Fractions | 7 | Broken Calculators | 12 | 6 | placeholder | live: `broken-calculators/prototype/topics/fractions.json` | – | – | 2026-12-11 | |
 | Y7-02 | Percentages | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/percentages.json` | – | – | 2026-12-11 | |
 | Y7-03 | Fractions | 7 | Playgrounds | 12 | 6 | placeholder | live: `playgrounds/prototype/topics/fractions.json` | – | – | 2026-12-11 | |

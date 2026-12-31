@@ -3,6 +3,13 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-31 — Three old Year 8 sample sets deleted, live — Claude
+
+- On Calvin's word: LLL Algebra `linear-equations` and `expanding-brackets`, and
+  Broken Calculators `percentages-indices`, with their teacher page entries.
+- The original games and Broken Calculators `fractions` are unchanged. Old links to
+  the deleted sets open the original games. To go back: `a801690`.
+
 ## 2026-12-31 — Year 8 General matched to the 8MAT course, live — Claude
 
 - Calvin approved the beta below: 15 changed General sets, the new Calculating with

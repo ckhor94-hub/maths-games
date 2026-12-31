@@ -55,8 +55,9 @@ Packs. Original: https://ckhor94-hub.github.io/maths-games/broken-calculators/
   shorter than 15 minutes.
 - Example: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
 - Custom packs (samples, awaiting Calvin's approval — status
-  `sample-awaiting-teacher-approval`): `fractions` and
-  `percentages-indices`, each 18 puzzles, 12 general / 6 extension after relabelling.
+  `sample-awaiting-teacher-approval`): `fractions`, 18 puzzles, 12 general /
+  6 extension after relabelling. `percentages-indices` was deleted 31 Dec 2026 on
+  Calvin's word; an old link to it opens the original game's home screen.
 
 ## Puzzle schema — summary
 
@@ -117,7 +118,7 @@ decimals). Validate every puzzle in node before showing Calvin.
   + expression echo, keypad fits short screens, Back to pack grid, persisted
   progress, attempts counted on pointerdown, target wrap, per-topic board
   peaks) passed live-browser re-test.
-- Sample packs `fractions` / `percentages-indices` awaiting Calvin's approval.
+- Sample pack `fractions` awaiting Calvin's approval.
 
 ## Pointers
 
@@ -193,7 +194,6 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 ## Existing packs (samples, awaiting Calvin's approval)
 
 - `fractions` — 18 puzzles (12 general / 6 extension), extra keys `. ( )`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
-- `percentages-indices` — 18 puzzles (12 general / 6 extension), extra keys `. ( ) ^ √`. Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=percentages-indices&difficulty=general
 
 ## Fix 2026-12-09 — Play button / puzzle start (p5 v2 touchStarted)
 

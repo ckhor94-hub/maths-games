@@ -310,10 +310,9 @@ Sample topics everywhere are awaiting Calvin's approval.
   EN/JA selector removed, stored `lll_lang` forced `en`, zero Japanese
   characters in repo text; mechanics unchanged.
 - Topics (18 levels each, relabelled 12 general / 6 extension on 10 Dec 2026; new topics aim for about 12 + 12; sample-awaiting-teacher-approval):
-  `linear-equations`, `expanding-brackets`. Native step-by-step pick-right-move
+  none now; `linear-equations` and `expanding-brackets` were deleted 31 Dec 2026. Native step-by-step pick-right-move
   format, native stacked fractions `{top}/{bottom}` (no KaTeX — would break
   pixel font), no typed answers (engine is move-choice only), English only.
-- Student link: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=linear-equations&difficulty=general
 - Board: https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/board/?session=7B2
   (levels solved, accuracy). Live 200s verified; gameplay browser test pending parent/Calvin.
 - Pointer: LLL Algebra root `GAME-MEMORY.md` (see Pointers table)
@@ -332,7 +331,7 @@ Sample topics everywhere are awaiting Calvin's approval.
   totals+breakdown). **Original checked 2026-12-09: already English-only,
   no language selector**, no original files touched.
 - Packs (18 puzzles each, relabelled 12 general / 6 extension on 10 Dec 2026; new packs aim for about 12 + 12; sample-awaiting-teacher-approval):
-  `fractions`, `percentages-indices`. Target + broken/extra keys, original
+  `fractions` (`percentages-indices` was deleted 31 Dec 2026). Target + broken/extra keys, original
   3-different-solutions rule; MC does not fit. KaTeX stacked-fraction prompts.
   Single-band links have only 6 puzzles; `auto` is the 15+ min classroom link.
 - Student link: https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic=fractions&difficulty=general
@@ -408,8 +407,7 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
 4. **LLL Algebra and Broken Calculators prototypes** done 2026-12-09 (see above); gameplay/session browser tests pending parent/Calvin.
 5. **Sample topics awaiting Calvin approval:** Math Rush percentages/fractions,
    Algebrawl quadratics/percentages, Playgrounds
-   percentages/fractions, LLL linear-equations/expanding-brackets,
-   Broken Calculators fractions/percentages-indices.
+   percentages/fractions, Broken Calculators fractions.
 6. **Ideas discussed, not built:** larger approved question banks with random
    fresh batches per load; cross-game gold/XP persistence (localStorage shared
    profile on same `github.io` origin, name of student's choice, per-laptop only)
@@ -457,7 +455,9 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   `generalCourse` in the manifest. Blocks with no topic say why.
 - All Year 8 topic files now have status `approved`. The old Algebrawl
   `linear-equations.json` sample (Year 9 content) and the beta copies are deleted.
-  LLL Algebra has its own `linear-equations.json`, which stays.
+- Also deleted on Calvin's word: the unapproved Year 8 samples LLL Algebra
+  `linear-equations` and `expanding-brackets`, and Broken Calculators
+  `percentages-indices`. The original games are untouched. Commit before: `a801690`.
 
 ## Year 8 Algebrawl (beta, 16 Dec 2026)
 
