@@ -9,7 +9,7 @@
 <script type="module">
 import katex from 'https://cdn.jsdelivr.net/npm/katex@0.18.4/dist/katex.mjs';
 const p=new URLSearchParams(location.search),dir=p.get('dir')||'../prototype/topics/',band=p.get('band')||'extension',w=+(p.get('w')||700),show=p.get('show');
-const [W,H]=w<=700?[672,504]:[845,624];
+const [W,H]=w<=700?[672,624]:[845,624];
 const out=document.getElementById('out'),stages=document.getElementById('stages');
 await document.fonts.ready;
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
@@ -30,7 +30,7 @@ for(const slug of p.get('t').split(',')){
   s.querySelectorAll('.ab-maths').forEach((m,i)=>{if(m.scrollWidth>m.clientWidth+1)f.push((i?'option '+i:'question')+' wide by '+(m.scrollWidth-m.clientWidth))});
   if(c.scrollHeight>c.clientHeight+2)f.push('tall by '+(c.scrollHeight-c.clientHeight));
   let wr=0;s.querySelectorAll('.qf .ab-prose').forEach(t=>{const ys=new Set([...t.getClientRects()].map(r=>Math.round(r.top/8)));if(ys.size>1)wr++});if(wr)f.push('question text wraps');
-  if(f.length)lines.push(q.id+': '+f.join('; '));else if(!show)s.remove();
+  if(f.length)lines.push(q.id+': '+f.join('; '));if(!show)s.remove();
  }}
 out.textContent=`checked ${n} at ${w}px, flagged ${lines.length}\n`+lines.join('\n')+'\nDONE';
 </script></body></html>
