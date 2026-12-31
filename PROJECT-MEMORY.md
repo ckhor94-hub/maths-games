@@ -445,8 +445,21 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   suit Algebrawl.
 - The teacher page shows the week each level is taught (`taught` and
   `taughtNote` in `manifest.json`) and locks the level on Extension-only topics.
-- The beta copies of the Year 8 stage 2 and 3 topics still hold some General
-  rewordings that Calvin has not approved.
+- The beta copies were refreshed from live on 31 Dec 2026 (see the next section).
+
+## Year 8 General matched to the 8MAT course (beta, 31 Dec 2026)
+
+- In `beta-tests/`, waiting for Calvin; nothing live has changed. General only:
+  no Extension question was touched.
+- Year 9 methods removed from General, gaps filled, and a new General-only topic
+  `rational-number-operations-year8` (Calculating with Rational Numbers, Y8-30).
+  Includes 17 of the 15 Dec General rewordings; three others were replaced.
+  What changed per topic: `TOPIC-STATUS.md`.
+- Beta teacher page: Year 8 shows "Year 8 General course, week by week", from
+  `generalCourse` in the manifest. Blocks with no topic say why.
+- At promotion: copy the beta topics live and to the `web/public` mirror, set the
+  Year 8 topic files to `approved`, delete the old unlisted `linear-equations.json`
+  sample (Year 9 content) from both, then clear `beta-tests/`.
 
 ## Year 8 Algebrawl (beta, 16 Dec 2026)
 
@@ -455,7 +468,7 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   in `TOPIC-STATUS.md`; syllabus check in `TOPIC-PLAN-Y8-CHECK.md`.
 - 15 Dec: wording check (files only, no browser) on those 10 topics
   flagged 66 questions; all reworded in their `beta-tests/` copies, plus
-  ÷ removed from explanations. Live copies unchanged until Calvin approves.
+  ÷ removed from explanations. Folded into the 31 Dec work above.
 - Stage 4 (measurement) in beta, none live: Y8-12 Area of quadrilaterals,
   Y8-13 Circles, Y8-14 Pythagoras' theorem, Y8-18 Volume and capacity of
   prisms, in `beta-tests/algebrawl-quadratics/prototype/topics/` under the

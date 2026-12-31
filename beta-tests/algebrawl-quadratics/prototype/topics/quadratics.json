@@ -1,0 +1,325 @@
+{
+  "slug": "quadratics",
+  "title": "Quadratics",
+  "yearLevel": 9,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general",
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "estimatedMinutes": 15,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "quad-01",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x+2)(x+3)",
+      "latex": "(x+2)(x+3)",
+      "options": [
+        "x^2+3x+6",
+        "x^2+5x+8",
+        "x^2+5x+6",
+        "x^2+6x+5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply each term: x² + (2 + 3)x + (2 × 3) = x² + 5x + 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-02",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x+3)(x-2)",
+      "latex": "(x+3)(x-2)",
+      "options": [
+        "x^2+x-4",
+        "x^2-6x+1",
+        "x^2-x-6",
+        "x^2+x-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply each term: x² + (3 + (−2))x + (3 × −2) = x² + x − 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-03",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x-4)(x+5)",
+      "latex": "(x-4)(x+5)",
+      "options": [
+        "x^2+x-18",
+        "x^2+x-20",
+        "x^2-x-20",
+        "x^2-20x+1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply each term: x² + (−4 + 5)x + (−4 × 5) = x² + x − 20.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-04",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x+6)(x-1)",
+      "latex": "(x+6)(x-1)",
+      "options": [
+        "x^2+3x-6",
+        "x^2-6x+5",
+        "x^2+5x-6",
+        "x^2+5x-4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply each term: x² + (6 + (−1))x + (6 × −1) = x² + 5x − 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-05",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x-3)(x-4)",
+      "latex": "(x-3)(x-4)",
+      "options": [
+        "x^2+12x-7",
+        "x^2-7x+12",
+        "x^2-7x+14",
+        "x^2-9x+12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply each term: x² + (−3 + (−4))x + (−3 × −4) = x² − 7x + 12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-06",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(x+5)(x+2)",
+      "latex": "(x+5)(x+2)",
+      "options": [
+        "x^2+10x+7",
+        "x^2+5x+10",
+        "x^2+7x+10",
+        "x^2+7x+12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply each term: x² + (5 + 2)x + (5 × 2) = x² + 7x + 10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-07",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²+5x+6",
+      "latex": "x^2+5x+6",
+      "options": [
+        "(x+3)(x+3)",
+        "(x-2)(x-3)",
+        "(x+2)(x+2)",
+        "(x+2)(x+3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two numbers that multiply to 6 and add to 5 are 2 and 3, so x² + 5x + 6 = (x + 2)(x + 3).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-08",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²-x-20",
+      "latex": "x^2-x-20",
+      "options": [
+        "(x-4)(x+5)",
+        "(x+4)(x-5)",
+        "(x+4)(x-6)",
+        "(x+5)(x-5)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two numbers that multiply to −20 and add to −1 are 4 and −5, so x² − x − 20 = (x + 4)(x − 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-09",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²+3x-18",
+      "latex": "x^2+3x-18",
+      "options": [
+        "(x-2)(x+6)",
+        "(x-3)(x+5)",
+        "(x-3)(x+6)",
+        "(x+3)(x-6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two numbers that multiply to −18 and add to 3 are −3 and 6, so x² + 3x − 18 = (x − 3)(x + 6).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-10",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²-9x+14",
+      "latex": "x^2-9x+14",
+      "options": [
+        "(x-1)(x-7)",
+        "(x+2)(x+7)",
+        "(x-2)(x-8)",
+        "(x-2)(x-7)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two numbers that multiply to 14 and add to −9 are −2 and −7, so x² − 9x + 14 = (x − 2)(x − 7).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-11",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²+10x+25",
+      "latex": "x^2+10x+25",
+      "options": [
+        "(x-5)(x-5)",
+        "(x+5)(x+5)",
+        "(x+6)(x+5)",
+        "(x+5)(x+4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two numbers that multiply to 25 and add to 10 are 5 and 5, so x² + 10x + 25 = (x + 5)(x + 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-12",
+      "difficulty": "general",
+      "type": "multiple-choice",
+      "instruction": "Factorise:",
+      "prompt": "x²-5x-6",
+      "latex": "x^2-5x-6",
+      "options": [
+        "(x+6)(x-1)",
+        "(x-5)(x+1)",
+        "(x-6)(x+0)",
+        "(x-6)(x+1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two numbers that multiply to −6 and add to −5 are −6 and 1, so x² − 5x − 6 = (x − 6)(x + 1).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-13",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(2x+3)(x-4)",
+      "latex": "(2x+3)(x-4)",
+      "options": [
+        "2x^2-5x-9",
+        "2x^2+3x-12",
+        "2x^2-5x-12",
+        "2x^2-3x-12"
+      ],
+      "correctIndex": 2,
+      "explanation": "FOIL: 2x × x = 2x², the middle terms add to −5x, and the constants multiply to −12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-14",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(3x-2)(2x+5)",
+      "latex": "(3x-2)(2x+5)",
+      "options": [
+        "6x^2+13x-10",
+        "6x^2+11x-7",
+        "6x^2+11x-10",
+        "6x^2-4x-10"
+      ],
+      "correctIndex": 2,
+      "explanation": "FOIL: 3x × 2x = 6x², the middle terms add to 11x, and the constants multiply to −10.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-15",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(2x+5)(3x-1)",
+      "latex": "(2x+5)(3x-1)",
+      "options": [
+        "6x^2+15x-5",
+        "6x^2+13x-2",
+        "6x^2+10x-5",
+        "6x^2+13x-5"
+      ],
+      "correctIndex": 3,
+      "explanation": "FOIL: 2x × 3x = 6x², the middle terms add to 13x, and the constants multiply to −5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-16",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(4x+1)(x+6)",
+      "latex": "(4x+1)(x+6)",
+      "options": [
+        "4x^2+25x+6",
+        "4x^2+27x+6",
+        "4x^2+x+6",
+        "4x^2+25x+9"
+      ],
+      "correctIndex": 0,
+      "explanation": "FOIL: 4x × x = 4x², the middle terms add to 25x, and the constants multiply to 6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-17",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(2x-3)(3x+2)",
+      "latex": "(2x-3)(3x+2)",
+      "options": [
+        "6x^2-5x-6",
+        "6x^2-5x-3",
+        "6x^2-3x-6",
+        "6x^2-9x-6"
+      ],
+      "correctIndex": 0,
+      "explanation": "FOIL: 2x × 3x = 6x², the middle terms add to −5x, and the constants multiply to −6.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "quad-18",
+      "difficulty": "extension",
+      "type": "multiple-choice",
+      "instruction": "Expand and simplify:",
+      "prompt": "(3x+4)(2x-5)",
+      "latex": "(3x+4)(2x-5)",
+      "options": [
+        "6x^2-7x-17",
+        "6x^2-7x-20",
+        "6x^2-5x-20",
+        "6x^2+8x-20"
+      ],
+      "correctIndex": 1,
+      "explanation": "FOIL: 3x × 2x = 6x², the middle terms add to −7x, and the constants multiply to −20.",
+      "estimatedSeconds": 60
+    }
+  ]
+}

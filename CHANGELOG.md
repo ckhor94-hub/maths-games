@@ -3,6 +3,23 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-31 — Year 8 General matched to the 8MAT course, beta only — Claude
+
+- Beta refreshed from live, then General changed in 15 Year 8 topics. No Extension
+  question and nothing live changed. Waiting for Calvin.
+- Year 9 methods removed from General: unknowns on both sides, interest over
+  several years, draws with and without replacement, congruence tests.
+- Gaps filled: drawn column graphs, perimeter, shorter sides with Pythagoras,
+  inequality signs with index form and percentages, tree diagrams, "at least" and
+  both kinds of "or", checking by substitution. Recurring decimals to fractions
+  removed from General.
+- New General topic: Calculating with Rational Numbers (54 questions, Term 1 Week 5).
+- 17 General rewordings from the 15 Dec beta copies kept.
+- Beta teacher page: week-by-week Year 8 General list, with a reason for each block
+  that has no topic.
+- `TOPIC-STATUS.md`: IDs Y8-02 and Y8-10 now match the plan.
+- 163 questions solved again without the keys, all matched. KaTeX 0 errors.
+
 ## 2026-12-31 — Year 8 Extension moved to the HPL course, live — Claude
 
 - Calvin: HPL is the Extension level, including its Year 9 content, and checked

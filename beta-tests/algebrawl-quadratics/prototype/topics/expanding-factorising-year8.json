@@ -26,8 +26,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 3(x + 4).",
-      "latex": "\\text{Expand }3(x+4)\\text{.}",
+      "prompt": "Express 3(x + 4) in expanded form.",
+      "latex": "\\text{Express } 3(x+4)\\text{ in expanded form.}",
       "options": [
         "3x+7",
         "3x+4",
@@ -44,8 +44,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 5(a + 2). The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand } 5(a+2)\\text{. The answer is } 5a+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "Express 5(a + 2) in expanded form. The answer is 5a + □. Type the missing number.",
+      "latex": "\\text{Express } 5(a+2)\\text{ in expanded form.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -60,8 +60,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 2(y − 6).",
-      "latex": "\\text{Expand }2(y-6)\\text{.}",
+      "prompt": "Express 2(y − 6) in expanded form.",
+      "latex": "\\text{Express } 2(y-6)\\text{ in expanded form.}",
       "options": [
         "2y-12",
         "2y-6",
@@ -78,8 +78,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 4(2m + 3).",
-      "latex": "\\text{Expand }4(2m+3)\\text{.}",
+      "prompt": "Express 4(2m + 3) in expanded form.",
+      "latex": "\\text{Express } 4(2m+3)\\text{ in expanded form.}",
       "options": [
         "8m+12",
         "6m+7",
@@ -96,8 +96,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 6(k + 5). The answer is 6k + □. Type the missing number.",
-      "latex": "\\text{Expand } 6(k+5)\\text{. The answer is } 6k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "Express 6(k + 5) in expanded form. The answer is 6k + □. Type the missing number.",
+      "latex": "\\text{Express } 6(k+5)\\text{ in expanded form.}\\\\ \\text{The answer is } 6k+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "30"
       ],
@@ -112,8 +112,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 7(3 − p).",
-      "latex": "\\text{Expand }7(3-p)\\text{.}",
+      "prompt": "Express 7(3 − p) in expanded form.",
+      "latex": "\\text{Express } 7(3-p)\\text{ in expanded form.}",
       "options": [
         "10-7p",
         "21+7p",
@@ -148,8 +148,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 3(4x + 2). The answer is □ x + 6. Type the missing number.",
-      "latex": "\\text{Expand }3(4x+2)\\text{.}\\\\ \\text{The answer is } \\square x+6\\text{. Type the missing number.}",
+      "prompt": "Express 3(4x + 2) in expanded form. The answer is □x + 6. Type the missing number.",
+      "latex": "\\text{Express } 3(4x+2)\\text{ in expanded form.}\\\\ \\text{The answer is } \\square x+6\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "12"
       ],
@@ -164,8 +164,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 10(a − 3).",
-      "latex": "\\text{Expand }10(a-3)\\text{.}",
+      "prompt": "Express 10(a − 3) in expanded form.",
+      "latex": "\\text{Express } 10(a-3)\\text{ in expanded form.}",
       "options": [
         "10a+30",
         "10a-30",
@@ -182,8 +182,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 2(5b + 7).",
-      "latex": "\\text{Expand }2(5b+7)\\text{.}",
+      "prompt": "Express 2(5b + 7) in expanded form.",
+      "latex": "\\text{Express } 2(5b+7)\\text{ in expanded form.}",
       "options": [
         "10b+7",
         "7b+9",
@@ -200,8 +200,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 8(x − 2). The answer is 8x − □. Type the missing number.",
-      "latex": "\\text{Expand } 8(x-2)\\text{. The answer is } 8x-\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "Express 8(x − 2) in expanded form. The answer is 8x − □. Type the missing number.",
+      "latex": "\\text{Express } 8(x-2)\\text{ in expanded form.}\\\\ \\text{The answer is } 8x-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "16"
       ],
@@ -234,8 +234,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 9(2 + y).",
-      "latex": "\\text{Expand }9(2+y)\\text{.}",
+      "prompt": "Express 9(2 + y) in expanded form.",
+      "latex": "\\text{Express } 9(2+y)\\text{ in expanded form.}",
       "options": [
         "18+9y",
         "18+y",
@@ -252,8 +252,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 4(3a − 5). The answer is 12a − □. Type the missing number.",
-      "latex": "\\text{Expand }4(3a-5)\\text{.}\\\\ \\text{The answer is } 12a-\\square\\text{. Type the missing number.}",
+      "prompt": "Express 4(3a − 5) in expanded form. The answer is 12a − □. Type the missing number.",
+      "latex": "\\text{Express } 4(3a-5)\\text{ in expanded form.}\\\\ \\text{The answer is } 12a-\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "20"
       ],
@@ -268,8 +268,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 6(2x + y).",
-      "latex": "\\text{Expand }6(2x+y)\\text{.}",
+      "prompt": "Express 6(2x + y) in expanded form.",
+      "latex": "\\text{Express } 6(2x+y)\\text{ in expanded form.}",
       "options": [
         "8x+6y",
         "12xy",
@@ -304,8 +304,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand 5(2n − 1). The answer is □ n − 5. Type the missing number.",
-      "latex": "\\text{Expand }5(2n-1)\\text{.}\\\\ \\text{The answer is } \\square n-5\\text{. Type the missing number.}",
+      "prompt": "Express 5(2n − 1) in expanded form. The answer is □n − 5. Type the missing number.",
+      "latex": "\\text{Express } 5(2n-1)\\text{ in expanded form.}\\\\ \\text{The answer is } \\square n-5\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "10"
       ],
@@ -320,8 +320,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand 3(a + b + 2).",
-      "latex": "\\text{Expand }3(a+b+2)\\text{.}",
+      "prompt": "Express 3(a + b + 2) in expanded form.",
+      "latex": "\\text{Express } 3(a+b+2)\\text{ in expanded form.}",
       "options": [
         "3ab+6",
         "3a+3b+6",
@@ -338,8 +338,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 5x + 15.",
-      "latex": "\\text{Factorise }5x+15\\text{.}",
+      "prompt": "Express 5x + 15 in factorised form.",
+      "latex": "\\text{Express } 5x+15\\text{ in factorised form.}",
       "options": [
         "5(x+3)",
         "5(x+15)",
@@ -372,8 +372,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 3y − 12.",
-      "latex": "\\text{Factorise }3y-12\\text{.}",
+      "prompt": "Express 3y − 12 in factorised form.",
+      "latex": "\\text{Express } 3y-12\\text{ in factorised form.}",
       "options": [
         "3(y-4)",
         "y(3-12)",
@@ -399,7 +399,7 @@
         "6"
       ],
       "correctIndex": 3,
-      "explanation": "6 divides both 6m and 18, and no larger number divides 6. So the HCF is 6.",
+      "explanation": "6 divides both 6 and 18, and no larger number divides 6. So the HCF is 6.",
       "estimatedSeconds": 55
     },
     {
@@ -424,8 +424,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 2x + 8.",
-      "latex": "\\text{Factorise }2x+8\\text{.}",
+      "prompt": "Express 2x + 8 in factorised form.",
+      "latex": "\\text{Express } 2x+8\\text{ in factorised form.}",
       "options": [
         "2(x+6)",
         "2(x+8)",
@@ -442,8 +442,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 10n + 5.",
-      "latex": "\\text{Factorise }10n+5\\text{.}",
+      "prompt": "Express 10n + 5 in factorised form.",
+      "latex": "\\text{Express } 10n+5\\text{ in factorised form.}",
       "options": [
         "5(n+1)",
         "5(2n+1)",
@@ -476,8 +476,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 4a + 4b.",
-      "latex": "\\text{Factorise }4a+4b\\text{.}",
+      "prompt": "Express 4a + 4b in factorised form.",
+      "latex": "\\text{Express } 4a+4b\\text{ in factorised form.}",
       "options": [
         "4a(1+b)",
         "4ab",
@@ -528,8 +528,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 12 − 3x.",
-      "latex": "\\text{Factorise }12-3x\\text{.}",
+      "prompt": "Express 12 − 3x in factorised form.",
+      "latex": "\\text{Express } 12-3x\\text{ in factorised form.}",
       "options": [
         "3(9-x)",
         "12(1-x)",
@@ -546,8 +546,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 7m + 7.",
-      "latex": "\\text{Factorise }7m+7\\text{.}",
+      "prompt": "Express 7m + 7 in factorised form.",
+      "latex": "\\text{Express } 7m+7\\text{ in factorised form.}",
       "options": [
         "14m",
         "7(m+1)",
@@ -580,8 +580,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 8x + 12 fully.",
-      "latex": "\\text{Factorise } 8x+12\\text{ fully.}",
+      "prompt": "Express 8x + 12 in fully factorised form.",
+      "latex": "\\text{Express } 8x+12\\text{ in fully factorised form.}",
       "options": [
         "8(x+4)",
         "4(2x+3)",
@@ -632,8 +632,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 2a + 6b + 4.",
-      "latex": "\\text{Factorise }2a+6b+4\\text{.}",
+      "prompt": "Express 2a + 6b + 4 in factorised form.",
+      "latex": "\\text{Express } 2a+6b+4\\text{ in factorised form.}",
       "options": [
         "2(a+6b+4)",
         "2a(1+3b+2)",
@@ -650,8 +650,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 3(x + 2) + 5.",
-      "latex": "\\text{Expand and simplify } 3(x+2)+5\\text{.}",
+      "prompt": "Express 3(x + 2) + 5 in expanded form and simplify.",
+      "latex": "\\text{Express } 3(x+2)+5\\text{ in expanded form and simplify.}",
       "options": [
         "3x+10",
         "8x+6",
@@ -668,8 +668,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 2(a + 4) + 3a. The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 2(a+4)+3a\\text{.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
+      "prompt": "Express 2(a + 4) + 3a in expanded form and simplify. The answer is 5a + □. Type the missing number.",
+      "latex": "\\text{Express } 2(a+4)+3a\\text{ in expanded form and simplify.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "8"
       ],
@@ -684,8 +684,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 4(m + 1) + 2m.",
-      "latex": "\\text{Expand and simplify } 4(m+1)+2m\\text{.}",
+      "prompt": "Express 4(m + 1) + 2m in expanded form and simplify.",
+      "latex": "\\text{Express } 4(m+1)+2m\\text{ in expanded form and simplify.}",
       "options": [
         "6m+4",
         "6m+1",
@@ -702,8 +702,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 5(y − 2) + 4.",
-      "latex": "\\text{Expand and simplify } 5(y-2)+4\\text{.}",
+      "prompt": "Express 5(y − 2) + 4 in expanded form and simplify.",
+      "latex": "\\text{Express } 5(y-2)+4\\text{ in expanded form and simplify.}",
       "options": [
         "5y+2",
         "5y+6",
@@ -720,8 +720,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 2(3x + 1) + x. The answer is □ x + 2. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 2(3x+1)+x\\text{.}\\\\ \\text{The answer is } \\square x+2\\text{. Type the missing number.}",
+      "prompt": "Express 2(3x + 1) + x in expanded form and simplify. The answer is □x + 2. Type the missing number.",
+      "latex": "\\text{Express } 2(3x+1)+x\\text{ in expanded form and simplify.}\\\\ \\text{The answer is } \\square x+2\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -754,8 +754,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 3(2a + 5) − 6a.",
-      "latex": "\\text{Expand and simplify } 3(2a+5)-6a\\text{.}",
+      "prompt": "Express 3(2a + 5) − 6a in expanded form and simplify.",
+      "latex": "\\text{Express } 3(2a+5)-6a\\text{ in expanded form and simplify.}",
       "options": [
         "6a+15",
         "12a+15",
@@ -772,8 +772,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A garden bed is 3 m wide and (x + 5) m long, so its area is 3(x + 5). Expanded, this is 3x + □. Type the missing number.",
-      "latex": "\\text{A garden bed is 3 m wide and } (x+5)\\text{ m long, so}\\\\ \\text{its area is } 3(x+5)\\text{. Expanded, this is } 3x+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "A garden bed is 3 m wide and (x + 5) m long. Express its area in expanded form. The answer is 3x + □. Type the missing number.",
+      "latex": "\\text{A garden bed is 3 m wide and } (x+5)\\text{ m long.}\\\\ \\text{Express its area in expanded form.}\\\\ \\text{The answer is } 3x+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "15"
       ],
@@ -806,8 +806,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 2(n + 3) + 2(n + 1).",
-      "latex": "\\text{Expand and simplify } 2(n+3)+2(n+1)\\text{.}",
+      "prompt": "Express 2(n + 3) + 2(n + 1) in expanded form and simplify.",
+      "latex": "\\text{Express } 2(n+3)+2(n+1)\\text{ in expanded}\\\\ \\text{form and simplify.}",
       "options": [
         "2n+8",
         "4n+6",
@@ -824,8 +824,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 5(k + 2) − 3. The answer is 5k + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 5(k+2)-3\\text{. The answer is } 5k+\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "Express 5(k + 2) − 3 in expanded form and simplify. The answer is 5k + □. Type the missing number.",
+      "latex": "\\text{Express } 5(k+2)-3\\text{ in expanded form and simplify.}\\\\ \\text{The answer is } 5k+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "7"
       ],
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 9a + 6.",
-      "latex": "\\text{Factorise }9a+6\\text{.}",
+      "prompt": "Express 9a + 6 in factorised form.",
+      "latex": "\\text{Express } 9a+6\\text{ in factorised form.}",
       "options": [
         "3(3a+6)",
         "3(3a+2)",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 6(p + 2) − 2p.",
-      "latex": "\\text{Expand and simplify } 6(p+2)-2p\\text{.}",
+      "prompt": "Express 6(p + 2) − 2p in expanded form and simplify.",
+      "latex": "\\text{Express } 6(p+2)-2p\\text{ in expanded form and simplify.}",
       "options": [
         "4p+2",
         "4p+12",
@@ -910,8 +910,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 14y − 21.",
-      "latex": "\\text{Factorise }14y-21\\text{.}",
+      "prompt": "Express 14y − 21 in factorised form.",
+      "latex": "\\text{Express } 14y-21\\text{ in factorised form.}",
       "options": [
         "7(2y-3)",
         "7(2y-21)",
@@ -928,8 +928,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 3(a + 4) + 2(a + 1). The answer is 5a + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 3(a+4)+2(a+1)\\text{.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
+      "prompt": "Express 3(a + 4) + 2(a + 1) in expanded form and simplify. The answer is 5a + □. Type the missing number.",
+      "latex": "\\text{Express } 3(a+4)+2(a+1)\\text{ in}\\\\ \\text{expanded form and simplify.}\\\\ \\text{The answer is } 5a+\\square\\text{. Type the missing number.}",
       "acceptedAnswers": [
         "14"
       ],
@@ -945,7 +945,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Five friends each pay (t + 4) dollars for a movie and a drink. Which expression is the total?",
-      "latex": "\\text{Five friends each pay } (t+4)\\text{ dollars for a movie}\\\\ \\text{and a drink. Which expression is the total?}",
+      "latex": "\\text{Five friends each pay } (t+4)\\\\ \\text{dollars for a movie and a drink.}\\\\ \\text{Which expression is the total?}",
       "options": [
         "5t+9",
         "5t+20",
@@ -962,8 +962,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand −2(x − 5).",
-      "latex": "\\text{Expand }{-}2(x-5)\\text{.}",
+      "prompt": "Express −2(x − 5) in expanded form.",
+      "latex": "\\text{Express } {-}2(x-5)\\text{ in expanded form.}",
       "options": [
         "-2x+10",
         "2x+10",
@@ -978,44 +978,10 @@
       "id": "expf8-e-gauss-02",
       "difficulty": "extension",
       "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand −3(a + 4). The answer is −3a − □. Type the missing number.",
-      "latex": "\\text{Expand }{-}3(a+4)\\text{.}\\\\ \\text{The answer is } {-}3a-\\square\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "12"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "−3 × 4 = −12, so −3(a + 4) = −3a − 12.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-03",
-      "difficulty": "extension",
-      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand −(3m + 4).",
-      "latex": "\\text{Expand }{-}(3m+4)\\text{.}",
-      "options": [
-        "-3m+4",
-        "-3m-4",
-        "-3m+4m",
-        "3m-4"
-      ],
-      "correctIndex": 1,
-      "explanation": "The minus sign means −1 multiplies both terms: −3m − 4.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-04",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 3(x + 2) − 2(x − 4).",
-      "latex": "\\text{Expand and simplify } 3(x+2)-2(x-4)\\text{.}",
+      "prompt": "Express 3(x + 2) − 2(x − 4) in expanded form and simplify.",
+      "latex": "\\text{Express } 3(x+2)-2(x-4)\\text{ in expanded}\\\\ \\text{form and simplify.}",
       "options": [
         "5x-2",
         "x-2",
@@ -1027,47 +993,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-gauss-05",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 5(y − 1) − 2(y + 3). The answer is 3y − □. Type the missing number.",
-      "latex": "\\text{Expand and simplify } 5(y-1)-2(y+3)\\text{.}\\\\ \\text{The answer is } 3y-\\square\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "11"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "5y − 5 − 2y − 6 = 3y − 11.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-06",
+      "id": "expf8-e-gauss-03",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand −4(2 − 3k).",
-      "latex": "\\text{Expand }{-}4(2-3k)\\text{.}",
-      "options": [
-        "-8-12k",
-        "-8+12k",
-        "8-12k",
-        "-8+3k"
-      ],
-      "correctIndex": 1,
-      "explanation": "−4 × 2 = −8 and −4 × (−3k) = +12k. The answer is −8 + 12k.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-07",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 4(2a − 1) − (a + 3).",
-      "latex": "\\text{Expand and simplify } 4(2a-1)-(a+3)\\text{.}",
+      "prompt": "Express 4(2a − 1) − (a + 3) in expanded form and simplify.",
+      "latex": "\\text{Express } 4(2a-1)-(a+3)\\text{ in expanded}\\\\ \\text{form and simplify.}",
       "options": [
         "7a-7",
         "7a-1",
@@ -1079,75 +1011,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-gauss-08",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 2(3n + 4) − 5(n − 2). The answer is n + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 2(3n+4)-5(n-2)\\text{.}\\\\ \\text{The answer is } n+\\square\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "18"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "6n + 8 − 5n + 10 = n + 18.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-09",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify −2(m + 3) + 2(m − 3).",
-      "latex": "\\text{Expand and}\\\\ \\text{simplify }{-}2(m+3)+2(m-3)\\text{.}",
-      "options": [
-        "4m",
-        "0",
-        "-12",
-        "4m-12"
-      ],
-      "correctIndex": 2,
-      "explanation": "−2m − 6 + 2m − 6 = −12. The m terms cancel.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-10",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Expand −6(x + y − 2).",
-      "latex": "\\text{Expand }{-}6(x+y-2)\\text{.}",
-      "options": [
-        "-6x-6y+12",
-        "-6x-y+2",
-        "-6x+6y+12",
-        "-6x-6y-12"
-      ],
-      "correctIndex": 0,
-      "explanation": "Multiply each term by −6: −6x − 6y + 12.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-11",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 7(x + 1) − 3(2x + 1). The answer is x + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 7(x+1)-3(2x+1)\\text{.}\\\\ \\text{The answer is } x+\\square\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "4"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "7x + 7 − 6x − 3 = x + 4.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-12",
+      "id": "expf8-e-gauss-04",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1165,47 +1029,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-gauss-13",
+      "id": "expf8-e-gauss-05",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 10 − 2(p + 3).",
-      "latex": "\\text{Expand and simplify } 10-2(p+3)\\text{.}",
-      "options": [
-        "10-2p+3",
-        "4-2p",
-        "16-2p",
-        "8p+6"
-      ],
-      "correctIndex": 1,
-      "explanation": "−2(p + 3) = −2p − 6. Then 10 − 6 = 4. The answer is 4 − 2p.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-14",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 4(3k − 2) − 2(5k − 4). The answer is □ k. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 4(3k-2)-2(5k-4)\\text{.}\\\\ \\text{The answer is } \\square k\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "2"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "12k − 8 − 10k + 8 = 2k.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-15",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify 1/2(4x + 6) − x.",
-      "latex": "\\text{Expand and simplify } \\dfrac{1}{2}(4x+6)-x\\text{.}",
+      "prompt": "Express 1/2(4x + 6) − x in expanded form and simplify.",
+      "latex": "\\text{Express } \\dfrac{1}{2}(4x+6)-x\\text{ in expanded form and simplify.}",
       "options": [
         "3x+3",
         "x+6",
@@ -1217,13 +1047,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-gauss-16",
+      "id": "expf8-e-gauss-06",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify −5(a − b) + 3(a + b).",
-      "latex": "\\text{Expand and}\\\\ \\text{simplify }{-}5(a-b)+3(a+b)\\text{.}",
+      "prompt": "Express −5(a − b) + 3(a + b) in expanded form and simplify.",
+      "latex": "\\text{Express } {-}5(a-b)+3(a+b)\\text{ in expanded}\\\\ \\text{form and simplify.}",
       "options": [
         "8a-2b",
         "-2a+2b",
@@ -1235,81 +1065,13 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-gauss-17",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 3(2x − 5) + 4(x + 4). The answer is 10x + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 3(2x-5)+4(x+4)\\text{.}\\\\ \\text{The answer is } 10x+\\square\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "1"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "6x − 15 + 4x + 16 = 10x + 1.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-gauss-18",
+      "id": "expf8-e-gauss-07",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Expand and simplify −(2y − 7) − (y + 1).",
-      "latex": "\\text{Expand and simplify } {-}(2y-7)-(y+1)\\text{.}",
-      "options": [
-        "-3y+8",
-        "-y+6",
-        "-3y+6",
-        "-3y-8"
-      ],
-      "correctIndex": 2,
-      "explanation": "−2y + 7 − y − 1 = −3y + 6.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "expf8-e-newton-01",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 12a + 18 fully.",
-      "latex": "\\text{Factorise } 12a+18\\text{ fully.}",
-      "options": [
-        "3(4a+6)",
-        "12(a+6)",
-        "6(2a+3)",
-        "2(6a+9)"
-      ],
-      "correctIndex": 2,
-      "explanation": "The highest common factor of 12 and 18 is 6: 12a + 18 = 6(2a + 3). 2(6a + 9) is not fully factorised.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-02",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Factorise 20x − 30 fully. The answer is □(2x − 3). Type the missing number.",
-      "latex": "\\text{Factorise } 20x-30\\text{ fully. The answer is } \\square(2x-3)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "10"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "The HCF of 20 and 30 is 10: 20x − 30 = 10(2x − 3).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-03",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise −4x − 8 using a negative common factor.",
-      "latex": "\\text{Factorise } {-}4x-8\\text{ using a negative common factor.}",
+      "prompt": "Express −4x − 8 in factorised form, using a negative common factor.",
+      "latex": "\\text{Express } {-}4x-8\\text{ in factorised form, using a negative}\\\\ \\text{common factor.}",
       "options": [
         "4(-x+2)",
         "-4(x+2)",
@@ -1318,16 +1080,16 @@
       ],
       "correctIndex": 1,
       "explanation": "Take out −4: −4 × x = −4x and −4 × 2 = −8. So −4x − 8 = −4(x + 2).",
-      "estimatedSeconds": 70
+      "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-newton-04",
+      "id": "expf8-e-gauss-08",
       "difficulty": "extension",
-      "boss": "newton",
+      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 6a + 9b − 3 fully.",
-      "latex": "\\text{Factorise } 6a+9b-3\\text{ fully.}",
+      "prompt": "Express 6a + 9b − 3 in fully factorised form.",
+      "latex": "\\text{Express } 6a+9b-3\\text{ in fully factorised form.}",
       "options": [
         "3(2a+3b)",
         "3(2a+3b-3)",
@@ -1336,64 +1098,30 @@
       ],
       "correctIndex": 3,
       "explanation": "Every term has a factor of 3: 6a + 9b − 3 = 3(2a + 3b − 1).",
-      "estimatedSeconds": 70
+      "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-newton-05",
+      "id": "expf8-e-gauss-09",
       "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "24m + 36 = 12(□ m + 3). Type the missing number.",
-      "latex": "24m+36=12(\\square m+3)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "2"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "24m/12 = 2m, so the missing number is 2.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-06",
-      "difficulty": "extension",
-      "boss": "newton",
+      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which shows 16y − 40 factorised fully?",
-      "latex": "\\text{Which shows } 16y-40\\text{ factorised fully?}",
+      "prompt": "Express −6p − 9q in factorised form, using a negative common factor.",
+      "latex": "\\text{Express } {-}6p-9q\\text{ in factorised form, using a}\\\\ \\text{negative common factor.}",
       "options": [
-        "8(2y-40)",
-        "2(8y-20)",
-        "4(4y-10)",
-        "8(2y-5)"
+        "3(2p+3q)",
+        "-3(2p+3q)",
+        "-6(p+9q)",
+        "-3(2p-3q)"
       ],
-      "correctIndex": 3,
-      "explanation": "The HCF of 16 and 40 is 8: 16y − 40 = 8(2y − 5).",
-      "estimatedSeconds": 70
+      "correctIndex": 1,
+      "explanation": "Take out −3: −3 × 2p = −6p and −3 × 3q = −9q. So −6p − 9q = −3(2p + 3q).",
+      "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-newton-07",
+      "id": "expf8-e-gauss-10",
       "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise −10k + 15 using a negative common factor.",
-      "latex": "\\text{Factorise } {-}10k+15\\text{ using a negative common factor.}",
-      "options": [
-        "-5(2k-3)",
-        "-5(2k+3)",
-        "-5(k-3)",
-        "5(-2k-3)"
-      ],
-      "correctIndex": 0,
-      "explanation": "Take out −5: −5 × 2k = −10k and −5 × (−3) = +15. So −10k + 15 = −5(2k − 3).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-08",
-      "difficulty": "extension",
-      "boss": "newton",
+      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Is 4(3x + 6) fully factorised?",
@@ -1406,288 +1134,12 @@
       ],
       "correctIndex": 0,
       "explanation": "3x + 6 still has a factor of 3, so 4(3x + 6) = 12(x + 2), which is fully factorised.",
-      "estimatedSeconds": 70
+      "estimatedSeconds": 60
     },
     {
-      "id": "expf8-e-newton-09",
+      "id": "expf8-e-gauss-11",
       "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Factorise 18n + 27 fully. The answer is 9(2n + □). Type the missing number.",
-      "latex": "\\text{Factorise } 18n+27\\text{ fully. The answer is } 9(2n+\\square)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "3"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "The HCF is 9: 27/9 = 3, so 18n + 27 = 9(2n + 3).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-10",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 15x + 25y + 5 fully.",
-      "latex": "\\text{Factorise } 15x+25y+5\\text{ fully.}",
-      "options": [
-        "5(3x+25y+5)",
-        "5(3x+5y+1)",
-        "5(3x+5y)",
-        "15(x+y+5)"
-      ],
-      "correctIndex": 1,
-      "explanation": "Every term has a factor of 5: 15x + 25y + 5 = 5(3x + 5y + 1).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-11",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise −6p − 9q using a negative common factor.",
-      "latex": "\\text{Factorise } {-}6p-9q\\text{ using a negative common factor.}",
-      "options": [
-        "3(2p+3q)",
-        "-3(2p+3q)",
-        "-6(p+9q)",
-        "-3(2p-3q)"
-      ],
-      "correctIndex": 1,
-      "explanation": "Take out −3: −3 × 2p = −6p and −3 × 3q = −9q. So −6p − 9q = −3(2p + 3q).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-12",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "−14a + 21 = −7(2a − □). Type the missing number.",
-      "latex": "-14a+21=-7(2a-\\square)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "3"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "−7 × (−3) = +21, so the missing number is 3.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-13",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "What is the highest common factor of 30x, 45 and 60?",
-      "latex": "\\text{What is the highest common factor of}\\\\ 30x\\text{, 45 and 60?}",
-      "options": [
-        "15x",
-        "30",
-        "15",
-        "5"
-      ],
-      "correctIndex": 2,
-      "explanation": "15 divides 30, 45 and 60. No larger number divides all three, so the HCF is 15.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-14",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 36 − 24c fully.",
-      "latex": "\\text{Factorise } 36-24c\\text{ fully.}",
-      "options": [
-        "12(3-2c)",
-        "12(3-24c)",
-        "4(9-6c)",
-        "6(6-4c)"
-      ],
-      "correctIndex": 0,
-      "explanation": "The HCF of 36 and 24 is 12: 36 − 24c = 12(3 − 2c).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-15",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Factorise 32x − 48y fully. The answer is 16(2x − □ y). Type the missing number.",
-      "latex": "\\text{Factorise } 32x-48y\\text{ fully. The answer is } 16(2x-\\square y)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "3"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "The HCF of 32 and 48 is 16: 48y/16 = 3y, so the answer is 16(2x − 3y).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-16",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which is NOT equal to 12x + 24?",
-      "latex": "\\text{Which is NOT equal to } 12x+24\\text{?}",
-      "options": [
-        "4(3x+6)",
-        "12(x+2)",
-        "6(2x+4)",
-        "12(x+12)"
-      ],
-      "correctIndex": 3,
-      "explanation": "12(x + 12) = 12x + 144. The others all expand to 12x + 24.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-17",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Factorise −8a + 8 using a negative common factor.",
-      "latex": "\\text{Factorise } {-}8a+8\\text{ using a negative common factor.}",
-      "options": [
-        "8(a-1)",
-        "-8(a-8)",
-        "-8(a-1)",
-        "-8(a+1)"
-      ],
-      "correctIndex": 2,
-      "explanation": "Take out −8: −8 × a = −8a and −8 × (−1) = +8. So −8a + 8 = −8(a − 1).",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-newton-18",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "45m + 60 = □(3m + 4). Type the missing number.",
-      "latex": "45m+60=\\square(3m+4)\\text{.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "15"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "45/3 = 15 and 60/4 = 15, so the factor is 15.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "expf8-e-fib-01",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "A rectangle is (3x + 5) cm long and 2 cm wide. Which expression is its area?",
-      "latex": "\\text{A rectangle is } (3x+5)\\text{ cm long and 2 cm wide.}\\\\ \\text{Which expression is its area?}",
-      "options": [
-        "5x+7",
-        "6x+5",
-        "3x+10",
-        "6x+10"
-      ],
-      "correctIndex": 3,
-      "explanation": "Area = 2(3x + 5) = 6x + 10.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-02",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 3(2a + b) − 2(a − b). The answer is 4a + □ b. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 3(2a+b)-2(a-b)\\text{.}\\\\ \\text{The answer is } 4a+\\square b\\text{. Type the missing number.}",
-      "acceptedAnswers": [
-        "5"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "6a + 3b − 2a + 2b = 4a + 5b.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-03",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "A rectangle has area 8x + 12. Its width is 4. Which expression is its length?",
-      "latex": "\\text{A rectangle has area } 8x+12\\text{. Its width is 4.}\\\\ \\text{Which expression is its length?}",
-      "options": [
-        "4x+8",
-        "2x+3",
-        "2x+12",
-        "8x+3"
-      ],
-      "correctIndex": 1,
-      "explanation": "8x + 12 = 4(2x + 3), so the length is 2x + 3.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-04",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which expression is equivalent to 5(x + 2) − 3(x + 2)?",
-      "latex": "\\text{Which expression is equivalent}\\\\ \\text{to }5(x+2)-3(x+2)\\text{?}",
-      "options": [
-        "2(x+2)",
-        "2(x-2)",
-        "2x+2",
-        "8(x+2)"
-      ],
-      "correctIndex": 0,
-      "explanation": "5 lots of (x + 2) minus 3 lots of (x + 2) is 2 lots: 2(x + 2) = 2x + 4.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-05",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Tickets cost (p + 6) dollars each. Four tickets are bought and a 10 dollar voucher is used. The total is 4p + □ dollars. Type the missing number.",
-      "latex": "\\text{Tickets cost } (p+6)\\text{ dollars each.}\\\\ \\text{Four tickets are bought and a 10 dollar}\\\\ \\text{voucher is used. The total is } 4p+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
-      "acceptedAnswers": [
-        "14"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "4(p + 6) − 10 = 4p + 24 − 10 = 4p + 14.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-06",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Find the missing numbers: □(3a − □) = 12a − 20.",
-      "latex": "\\text{Find the missing}\\\\ \\text{numbers: }\\square(3a-\\square)=12a-20\\text{.}",
-      "options": [
-        "4\\text{ and }5",
-        "4\\text{ and }20",
-        "12\\text{ and }20",
-        "3\\text{ and }5"
-      ],
-      "correctIndex": 0,
-      "explanation": "12a/3a = 4, so the factor is 4. Then 20/4 = 5. So 4(3a − 5) = 12a − 20.",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "expf8-e-fib-07",
-      "difficulty": "extension",
-      "boss": "fibonacci",
+      "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Ava says 6(x + 4) − 6x = 4. Is she right?",
@@ -1700,6 +1152,554 @@
       ],
       "correctIndex": 3,
       "explanation": "6(x + 4) = 6x + 24. Then 6x + 24 − 6x = 24, not 4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which shows 16y − 40 factorised fully?",
+      "latex": "\\text{Which shows } 16y-40\\text{ factorised fully?}",
+      "options": [
+        "8(2y-40)",
+        "2(8y-20)",
+        "4(4y-10)",
+        "8(2y-5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The HCF of 16 and 40 is 8: 16y − 40 = 8(2y − 5).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Express 5(y − 1) − 2(y + 3) in expanded form and simplify. The answer is 3y − □. Type the missing number.",
+      "latex": "\\text{Express } 5(y-1)-2(y+3)\\text{ in}\\\\ \\text{expanded form and simplify.}\\\\ \\text{The answer is } 3y-\\square\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5y − 5 − 2y − 6 = 3y − 11.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Express 2(3n + 4) − 5(n − 2) in expanded form and simplify. The answer is n + □. Type the missing number.",
+      "latex": "\\text{Express } 2(3n+4)-5(n-2)\\text{ in}\\\\ \\text{expanded form and simplify.}\\\\ \\text{The answer is } n+\\square\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "18"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6n + 8 − 5n + 10 = n + 18.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Express 4(3k − 2) − 2(5k − 4) in expanded form and simplify. The answer is □k. Type the missing number.",
+      "latex": "\\text{Express } 4(3k-2)-2(5k-4)\\text{ in}\\\\ \\text{expanded form and simplify.}\\\\ \\text{The answer is } \\square k\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12k − 8 − 10k + 8 = 2k.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Express 32x − 48y in fully factorised form. The answer is 16(2x − □y). Type the missing number.",
+      "latex": "\\text{Express } 32x-48y\\text{ in fully factorised form.}\\\\ \\text{The answer is } 16(2x-\\square y)\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The HCF of 32 and 48 is 16: 48y/16 = 3y, so the answer is 16(2x − 3y).",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "For all values of x, 3(2x + k) = 6x + 21. What is k? Type the number.",
+      "latex": "\\text{For all values of } x\\text{, } 3(2x+k)=6x+21\\text{. What is } k\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × k = 21, so k = 7.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Express 5(2y − 3) − 4(2y − 5) in expanded form and simplify. The answer is 2y + □. Type the missing number.",
+      "latex": "\\text{Express } 5(2y-3)-4(2y-5)\\text{ in}\\\\ \\text{expanded form and simplify.}\\\\ \\text{The answer is } 2y+\\square\\text{. Type the missing number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10y − 15 − 8y + 20 = 2y + 5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "expf8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (x + 3)(x + 5) in expanded form.",
+      "latex": "\\text{Express } (x+3)(x+5)\\text{ in expanded form.}",
+      "options": [
+        "x^{2}+15",
+        "x^{2}+8x+15",
+        "x^{2}+15x+8",
+        "x^{2}+8x+8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply every pair: x², 5x, 3x and 15. Then 5x + 3x = 8x, so the answer is x² + 8x + 15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(x + 6)(x + 9) = x² + □x + 54 Type the missing number.",
+      "latex": "(x+6)(x+9)=x^{2}+\\square x+54\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The x terms are 9x and 6x. 9x + 6x = 15x.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (a − 4)(a + 7) in expanded form.",
+      "latex": "\\text{Express } (a-4)(a+7)\\text{ in expanded form.}",
+      "options": [
+        "a^{2}-3a-28",
+        "a^{2}+11a-28",
+        "a^{2}+3a+28",
+        "a^{2}+3a-28"
+      ],
+      "correctIndex": 3,
+      "explanation": "The terms are a², 7a, −4a and −28. Then 7a − 4a = 3a.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (m − 2)(m − 6) in expanded form.",
+      "latex": "\\text{Express } (m-2)(m-6)\\text{ in expanded form.}",
+      "options": [
+        "m^{2}-8m-12",
+        "m^{2}+8m+12",
+        "m^{2}-4m+12",
+        "m^{2}-8m+12"
+      ],
+      "correctIndex": 3,
+      "explanation": "The terms are m², −6m, −2m and +12, because (−2) × (−6) = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(a − 8)(a + 3) = a² − 5a − □ Type the missing number.",
+      "latex": "(a-8)(a+3)=a^{2}-5a-\\square\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The number term is −8 × 3 = −24, so the missing number is 24.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (x + 4)² in expanded form.",
+      "latex": "\\text{Express } (x+4)^{2}\\text{ in expanded form.}",
+      "options": [
+        "x^{2}+16",
+        "x^{2}+8x+16",
+        "x^{2}+4x+16",
+        "x^{2}+8x+8"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x + 4)² = (x + 4)(x + 4). The terms are x², 4x, 4x and 16.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (2x + 1)(x + 3) in expanded form.",
+      "latex": "\\text{Express } (2x+1)(x+3)\\text{ in expanded form.}",
+      "options": [
+        "2x^{2}+7x+3",
+        "2x^{2}+6x+3",
+        "2x^{2}+5x+3",
+        "3x^{2}+7x+3"
+      ],
+      "correctIndex": 0,
+      "explanation": "The terms are 2x², 6x, x and 3. Then 6x + x = 7x.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(2m + 5)(m + 4) = 2m² + □m + 20 Type the missing number.",
+      "latex": "(2m+5)(m+4)=2m^{2}+\\square m+20\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The m terms are 2m × 4 = 8m and 5 × m = 5m. 8m + 5m = 13m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (y − 5)(y + 5) in expanded form.",
+      "latex": "\\text{Express } (y-5)(y+5)\\text{ in expanded form.}",
+      "options": [
+        "y^{2}+25",
+        "y^{2}-10y-25",
+        "y^{2}-10",
+        "y^{2}-25"
+      ],
+      "correctIndex": 3,
+      "explanation": "The terms are y², 5y, −5y and −25. The middle terms add to 0.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which product is equal to x(x + 2) + 3(x + 2)?",
+      "latex": "\\text{Which product is equal to } x(x+2)+3(x+2)\\text{?}",
+      "options": [
+        "3x(x+2)",
+        "(x+5)(x+2)",
+        "(x+3)(x+2)",
+        "(x+3)^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both parts have the bracket (x + 2). There are x lots and 3 lots of it, so (x + 3) lots.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(y − 7)² = y² − □y + 49 Type the missing number.",
+      "latex": "(y-7)^{2}=y^{2}-\\square y+49\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The y terms are −7y and −7y, which add to −14y.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (3k − 2)(k − 4) in expanded form.",
+      "latex": "\\text{Express } (3k-2)(k-4)\\text{ in expanded form.}",
+      "options": [
+        "3k^{2}-10k+8",
+        "3k^{2}-14k+8",
+        "3k^{2}-14k-8",
+        "3k^{2}-6k+8"
+      ],
+      "correctIndex": 1,
+      "explanation": "The terms are 3k², −12k, −2k and +8. Then −12k − 2k = −14k.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which shows the four terms of (x + 6)(x − 2)?",
+      "latex": "\\text{Which shows the four terms of } (x+6)(x-2)\\text{?}",
+      "options": [
+        "x^{2}-2x+6x-12",
+        "x^{2}-2x+6x+12",
+        "x^{2}+2x+6x-12",
+        "x^{2}-2x-6x-12"
+      ],
+      "correctIndex": 0,
+      "explanation": "x × x = x², x × (−2) = −2x, 6 × x = 6x and 6 × (−2) = −12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the constant term when (3x − 2)(2x − 5) is expanded? Type the number.",
+      "latex": "\\text{What is the constant term}\\\\ \\text{when } (3x-2)(2x-5)\\text{ is expanded?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The constant term is −2 × (−5) = 10.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (a + b)(a + 2b) in expanded form.",
+      "latex": "\\text{Express } (a+b)(a+2b)\\text{ in expanded form.}",
+      "options": [
+        "a^{2}+2a b+2b^{2}",
+        "a^{2}+2b^{2}",
+        "a^{2}+3a b+2b^{2}",
+        "a^{2}+3a b+3b^{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The terms are a², 2ab, ab and 2b². Then 2ab + ab = 3ab.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (w − 3)² in expanded form.",
+      "latex": "\\text{Express } (w-3)^{2}\\text{ in expanded form.}",
+      "options": [
+        "w^{2}-9",
+        "w^{2}+9",
+        "w^{2}-6w+9",
+        "w^{2}-6w-9"
+      ],
+      "correctIndex": 2,
+      "explanation": "(w − 3)(w − 3) has terms w², −3w, −3w and +9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the coefficient of x when (4x − 1)(x + 6) is expanded? Type the number.",
+      "latex": "\\text{What is the coefficient of } x\\\\ \\text{when } (4x-1)(x+6)\\text{ is expanded?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "23"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The x terms are 24x and −x. 24x − x = 23x.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (5 − p)(2 + p) in expanded form.",
+      "latex": "\\text{Express } (5-p)(2+p)\\text{ in expanded form.}",
+      "options": [
+        "10+3p-p^{2}",
+        "10-3p-p^{2}",
+        "10+7p-p^{2}",
+        "10+3p+p^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The terms are 10, 5p, −2p and −p². Then 5p − 2p = 3p.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "expf8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rectangle is (2x + 3) cm by (x + 4) cm. Which expression is its area in cm²?",
+      "latex": "\\text{A rectangle is } (2x+3)\\text{ cm by } (x+4)\\text{ cm.}\\\\ \\text{Which expression is its area in cm²?}",
+      "options": [
+        "2x^{2}+7x+12",
+        "2x^{2}+12",
+        "3x+7",
+        "2x^{2}+11x+12"
+      ],
+      "correctIndex": 3,
+      "explanation": "(2x + 3)(x + 4) has terms 2x², 8x, 3x and 12. The area is 2x² + 11x + 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(x + a)(x + 4) = x² + 11x + 28 for all values of x. What is the value of a? Type the number.",
+      "latex": "(x+a)(x+4)=x^{2}+11x+28\\text{ for all values of } x\\text{.}\\\\ \\text{What is the value of } a\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "a + 4 = 11, so a = 7. Check: 7 × 4 = 28.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express (3x − 2)(3x + 2) in expanded form.",
+      "latex": "\\text{Express } (3x-2)(3x+2)\\text{ in expanded form.}",
+      "options": [
+        "9x^{2}+4",
+        "9x^{2}-4",
+        "9x^{2}-12x-4",
+        "3x^{2}-4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The terms are 9x², 6x, −6x and −4. The middle terms add to 0.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Leo writes (x + 5)² = x² + 25. Which term is missing?",
+      "latex": "\\text{Leo writes } (x+5)^{2}=x^{2}+25\\text{. Which term is missing?}",
+      "options": [
+        "5x",
+        "10x",
+        "25x",
+        "\\text{None, Leo is right}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(x + 5)(x + 5) has two middle terms, 5x and 5x. They add to 10x.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "(x − 3)(x + k) = x² + 2x − 15 for all values of x. What is the value of k? Type the number.",
+      "latex": "(x-3)(x+k)=x^{2}+2x-15\\text{ for all values of } x\\text{.}\\\\ \\text{What is the value of } k\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "−3 × k = −15, so k = 5. Check: −3 + 5 = 2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Express 2(x + 3)(x − 1) in expanded form.",
+      "latex": "\\text{Express } 2(x+3)(x-1)\\text{ in expanded form.}",
+      "options": [
+        "2x^{2}+4x-3",
+        "2x^{2}+8x-6",
+        "4x^{2}+8x-12",
+        "2x^{2}+4x-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "(x + 3)(x − 1) = x² + 2x − 3. Double every term: 2x² + 4x − 6.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "expf8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Simplify (x + 3)(x + 4) − x².",
+      "latex": "\\text{Simplify }(x+3)(x+4)-x^{2}\\text{.}",
+      "options": [
+        "12",
+        "7x+7",
+        "7x+12",
+        "12x+7"
+      ],
+      "correctIndex": 2,
+      "explanation": "(x + 3)(x + 4) = x² + 7x + 12. Subtract x² to leave 7x + 12.",
       "estimatedSeconds": 85
     },
     {
@@ -1708,14 +1708,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "For all values of x, 3(2x + k) = 6x + 21. What is k? Type the number.",
-      "latex": "\\text{For all values}\\\\ \\text{of }x\\text{, }3(2x+k)=6x+21\\text{.}\\\\ \\text{What is } k\\text{? Type the number.}",
+      "prompt": "(5x + 1)(5x − 1) = □x² − 1 Type the missing number.",
+      "latex": "(5x+1)(5x-1)=\\square x^{2}-1\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
-        "7"
+        "25"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3 × k = 21, so k = 7.",
+      "explanation": "5x × 5x = 25x². The middle terms −5x and 5x add to 0.",
       "estimatedSeconds": 85
     },
     {
@@ -1724,16 +1724,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A square has side (m + 3) cm. Which expression is its perimeter?",
-      "latex": "\\text{A square has side } (m+3)\\text{ cm.}\\\\ \\text{Which expression is its perimeter?}",
+      "prompt": "Which product is equal to x² + 5x − 6?",
+      "latex": "\\text{Which product is equal to } x^{2}+5x-6\\text{?}",
       "options": [
-        "4m+7",
-        "4m+3",
-        "4m+12",
-        "m+12"
+        "(x-6)(x+1)",
+        "(x+6)(x-1)",
+        "(x+3)(x+2)",
+        "(x+5)(x-6)"
       ],
-      "correctIndex": 2,
-      "explanation": "Perimeter = 4(m + 3) = 4m + 12 cm.",
+      "correctIndex": 1,
+      "explanation": "(x + 6)(x − 1) has terms x², −x, 6x and −6, which is x² + 5x − 6.",
       "estimatedSeconds": 85
     },
     {
@@ -1742,16 +1742,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which factorisation shows that 6n + 9 is always a multiple of 3 when n is a whole number?",
-      "latex": "\\text{Which factorisation shows that } 6n+9\\text{ is always a}\\\\ \\text{multiple of 3 when } n\\text{ is a whole number?}",
+      "prompt": "A square with side x cm is cut out of a square with side (x + 7) cm. What area is left, in cm²?",
+      "latex": "\\text{A square with side } x\\text{ cm is cut out}\\\\ \\text{of a square with side } (x+7)\\text{ cm.}\\\\ \\text{What area is left, in cm²?}",
       "options": [
-        "3(2n+3)",
-        "6(n+9)",
-        "6n(1+9)",
-        "2(3n+4.5)"
+        "14x+49",
+        "49",
+        "7x+49",
+        "x^{2}+14x+49"
       ],
       "correctIndex": 0,
-      "explanation": "6n + 9 = 3(2n + 3), and 3 times a whole number is a multiple of 3.",
+      "explanation": "(x + 7)² − x² = x² + 14x + 49 − x² = 14x + 49.",
       "estimatedSeconds": 85
     },
     {
@@ -1760,14 +1760,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify −2(4 − x) + 3(x − 1). The answer is 5x − □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ {-}2(4-x)+3(x-1)\\text{.}\\\\ \\text{The answer is } 5x-\\square\\text{. Type the missing number.}",
+      "prompt": "(4x + 3)² = 16x² + □x + 9 Type the missing number.",
+      "latex": "(4x+3)^{2}=16x^{2}+\\square x+9\\\\ \\text{Type the missing number.}",
       "acceptedAnswers": [
-        "11"
+        "24"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "−8 + 2x + 3x − 3 = 5x − 11.",
+      "explanation": "The middle terms are 12x and 12x, which add to 24x.",
       "estimatedSeconds": 85
     },
     {
@@ -1776,16 +1776,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 4(a + 3) + 2(a + 3), then factorise the result fully.",
-      "latex": "\\text{Simplify } 4(a+3)+2(a+3)\\text{, then factorise}\\\\ \\text{the result fully.}",
+      "prompt": "Simplify (x + 2)(x + 5) − (x + 1)(x + 4).",
+      "latex": "\\text{Simplify }(x+2)(x+5)-(x+1)(x+4)\\text{.}",
       "options": [
-        "6(a+18)",
-        "8(a+3)",
-        "6a+3",
-        "6(a+3)"
+        "2x+14",
+        "12x+6",
+        "6",
+        "2x+6"
       ],
       "correctIndex": 3,
-      "explanation": "4(a + 3) + 2(a + 3) = 4a + 12 + 2a + 6 = 6a + 18, and the HCF is 6, so 6a + 18 = 6(a + 3).",
+      "explanation": "x² + 7x + 10 − (x² + 5x + 4) = 2x + 6.",
       "estimatedSeconds": 85
     },
     {
@@ -1794,16 +1794,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is NOT equal to −3(x − 4)?",
-      "latex": "\\text{Which is NOT equal to } {-}3(x-4)\\text{?}",
+      "prompt": "Use (50 + 2)(50 − 2) to evaluate 52 × 48.",
+      "latex": "\\text{Use } (50+2)(50-2)\\text{ to evaluate } 52\\times48\\text{.}",
       "options": [
-        "12-3x",
-        "-3x+12",
-        "-3x-12",
-        "3(4-x)"
+        "2504",
+        "2500",
+        "2496",
+        "2396"
       ],
       "correctIndex": 2,
-      "explanation": "−3(x − 4) = −3x + 12. −3x − 12 has the wrong sign on 12.",
+      "explanation": "50² − 2² = 2500 − 4 = 2496.",
       "estimatedSeconds": 85
     },
     {
@@ -1812,14 +1812,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A phone plan costs (c + 5) dollars a month. Three months cost 3c + □ dollars. Type the missing number.",
-      "latex": "\\text{A phone plan costs } (c+5)\\text{ dollars a}\\\\ \\text{month. Three months cost } 3c+\\square\\text{ dollars.}\\\\ \\text{Type the missing number.}",
+      "prompt": "x² = 20. What is the value of (x + 3)(x − 3)? Type the number.",
+      "latex": "x^{2}=20\\text{. What is the value of } (x+3)(x-3)\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
-        "15"
+        "11"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3(c + 5) = 3c + 15.",
+      "explanation": "(x + 3)(x − 3) = x² − 9. Then 20 − 9 = 11.",
       "estimatedSeconds": 85
     },
     {
@@ -1828,16 +1828,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Factorise 20x + 30y − 10 fully.",
-      "latex": "\\text{Factorise } 20x+30y-10\\text{ fully.}",
+      "prompt": "Express (2a − 3b)² in expanded form.",
+      "latex": "\\text{Express } (2a-3b)^{2}\\text{ in expanded form.}",
       "options": [
-        "10(2x+3y)",
-        "5(4x+6y-2)",
-        "10(2x+3y-1)",
-        "10(2x+3y-10)"
+        "4a^{2}-12a b+9b^{2}",
+        "4a^{2}+9b^{2}",
+        "4a^{2}-9b^{2}",
+        "4a^{2}-6a b+9b^{2}"
       ],
-      "correctIndex": 2,
-      "explanation": "The HCF of 20, 30 and 10 is 10: 10(2x + 3y − 1).",
+      "correctIndex": 0,
+      "explanation": "The terms are 4a², −6ab, −6ab and +9b². The middle terms add to −12ab.",
       "estimatedSeconds": 85
     },
     {
@@ -1846,16 +1846,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Use factorising to evaluate 7 × 23 + 7 × 77.",
-      "latex": "\\text{Use factorising to evaluate } 7\\times23+7\\times77\\text{.}",
+      "prompt": "n is a whole number greater than 1. How does (n − 1)(n + 1) compare with n²?",
+      "latex": "n\\text{ is a whole number greater than 1.}\\\\ \\text{How does } (n-1)(n+1)\\text{ compare with } n^{2}\\text{?}",
       "options": [
-        "7000",
-        "700",
-        "539",
-        "161"
+        "\\text{It is 1 less}",
+        "\\text{It is 1 more}",
+        "\\text{They are equal}",
+        "\\text{It is 2 less}"
       ],
-      "correctIndex": 1,
-      "explanation": "7 × 23 + 7 × 77 = 7(23 + 77) = 7 × 100 = 700.",
+      "correctIndex": 0,
+      "explanation": "(n − 1)(n + 1) = n² − 1, which is 1 less than n². Example: 4 × 6 = 24 and 5² = 25.",
       "estimatedSeconds": 85
     },
     {
@@ -1864,14 +1864,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Expand and simplify 5(2y − 3) − 4(2y − 5). The answer is 2y + □. Type the missing number.",
-      "latex": "\\text{Expand and simplify}\\\\ 5(2y-3)-4(2y-5)\\text{.}\\\\ \\text{The answer is } 2y+\\square\\text{. Type the missing number.}",
+      "prompt": "(x + 6)² = x² + px + 36 for all values of x. What is the value of p? Type the number.",
+      "latex": "(x+6)^{2}=x^{2}+px+36\\text{ for all values of } x\\text{.}\\\\ \\text{What is the value of } p\\text{? Type the number.}",
       "acceptedAnswers": [
-        "5"
+        "12"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "10y − 15 − 8y + 20 = 2y + 5.",
+      "explanation": "The middle terms are 6x and 6x. They add to 12x, so p = 12.",
       "estimatedSeconds": 85
     },
     {
@@ -1880,16 +1880,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A student factorises 9x − 12 as 3(3x − 12). What is the mistake?",
-      "latex": "\\text{A student factorises}\\\\ 9x-12\\text{ as }3(3x-12)\\text{.}\\\\ \\text{What is the mistake?}",
+      "prompt": "A triangle has base (2x + 6) cm and height (x + 1) cm. Which expression is its area in cm²?",
+      "latex": "\\text{A triangle has base } (2x+6)\\text{ cm and height } (x+1)\\text{ cm.}\\\\ \\text{Which expression is its area in cm²?}",
       "options": [
-        "\\text{There is no mistake}",
-        "\\text{12 was not divided by 3}",
-        "\\text{The sign should be }+",
-        "\\text{The 9 should stay}"
+        "2x^{2}+8x+6",
+        "x^{2}+3x+3",
+        "x^{2}+4x+3",
+        "x^{2}+8x+3"
       ],
-      "correctIndex": 1,
-      "explanation": "Each term must be divided by 3: 12/3 = 4, so 9x − 12 = 3(3x − 4).",
+      "correctIndex": 2,
+      "explanation": "Half the base is x + 3. Then (x + 3)(x + 1) = x² + 4x + 3.",
       "estimatedSeconds": 85
     }
   ]

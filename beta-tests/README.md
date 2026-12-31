@@ -11,10 +11,11 @@ Rules (also in PROJECT-MEMORY.md):
    game's GAME-MEMORY.md, and delete the beta files from this folder in the same push.
 4. Only this README stays in the folder.
 
-## Currently in beta (2026-12-14)
+## Currently in beta (31 Dec 2026)
 
-- `algebrawl-quadratics/prototype/`: Algebrawl beta copy of live v23 code, loading 10 Year 8 topics
-  from its own `topics/` folder: algebra Y8-05 to Y8-09 (stage 2) and number Y8-01 to Y8-04 and
-  Y8-10 (stage 3). Images and CSS load from the live game.
-- `teacher/`: copy of the teacher page and preview listing the beta topics (beta links).
-  Teacher page: https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/
+- `algebrawl-quadratics/prototype/`: Algebrawl with the Year 8 General changes, waiting for
+  Calvin. Refreshed from live on 31 Dec 2026, so its Extension sets are the live ones.
+  15 topics have changed General questions and `rational-number-operations-year8` is new.
+  The old `linear-equations.json` sample is left out on purpose: it is to be deleted from live.
+- `teacher/`: the teacher page with these topics and the Year 8 General week list.
+  https://ckhor94-hub.github.io/maths-games/beta-tests/teacher/

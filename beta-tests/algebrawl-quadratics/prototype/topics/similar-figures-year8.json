@@ -1,0 +1,960 @@
+{
+  "slug": "similar-figures-year8",
+  "title": "Enlargement and Similar Figures",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "extension"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "sim8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A line 4 cm long is enlarged with scale factor 3. How long is the image in cm?",
+      "latex": "\\text{A line 4 cm long is enlarged with scale factor 3.}\\\\ \\text{How long is the image in cm?}",
+      "options": [
+        "7",
+        "1",
+        "16",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply by the scale factor: 4 × 3 = 12 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A line 8 cm long is enlarged with scale factor 1.5. How long is the image in cm? Type the number.",
+      "latex": "\\text{A line 8 cm long is enlarged}\\\\ \\text{with scale factor 1.5.}\\\\ \\text{How long is the image in cm? Type the number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8 × 1.5 = 12 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A triangle has sides 3 cm, 4 cm and 5 cm. It is enlarged with scale factor 2.5. What are the side lengths of the image?",
+      "latex": "\\text{A triangle has sides 3 cm, 4 cm and 5 cm.}\\\\ \\text{It is enlarged with scale factor 2.5.}\\\\ \\text{What are the side lengths of the image?}",
+      "options": [
+        "\\text{5.5 cm, 6.5 cm, 7.5 cm}",
+        "\\text{7.5 cm, 10 cm, 12.5 cm}",
+        "\\text{6 cm, 8 cm, 10 cm}",
+        "\\text{7.5 cm, 4 cm, 5 cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply every side by 2.5: 7.5, 10 and 12.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is enlarged with scale factor 2. What stays the same?",
+      "latex": "\\text{A shape is enlarged with scale factor 2.}\\\\ \\text{What stays the same?}",
+      "options": [
+        "\\text{The length of each side}",
+        "\\text{The size of each angle}",
+        "\\text{The perimeter}",
+        "\\text{The area}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Similar shapes have equal angles. The lengths all change.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 14 cm side becomes 35 cm after an enlargement. What is the scale factor? Type the number.",
+      "latex": "\\text{A 14 cm side becomes 35 cm after an enlargement.}\\\\ \\text{What is the scale factor? Type the number.}",
+      "acceptedAnswers": [
+        "2.5",
+        "5/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "35/14 = 2.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What does a scale factor between 0 and 1 do?",
+      "latex": "\\text{What does a scale factor between 0 and 1 do?}",
+      "options": [
+        "\\text{Makes a larger image}",
+        "\\text{Turns the shape}",
+        "\\text{Changes the angles}",
+        "\\text{Makes a smaller image}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying by a number between 0 and 1 makes every length shorter.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 6 cm side becomes 15 cm after an enlargement. What is the scale factor?",
+      "latex": "\\text{A 6 cm side becomes 15 cm after an enlargement.}\\\\ \\text{What is the scale factor?}",
+      "options": [
+        "9",
+        "0.4",
+        "2.5",
+        "2.25"
+      ],
+      "correctIndex": 2,
+      "explanation": "Scale factor = image/original = 15/6 = 2.5.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two triangles are similar. One has sides 6 cm and 9 cm. The matching sides of the other are x cm and 12 cm. What is the value of x? Type the number.",
+      "latex": "\\text{Two triangles are similar.}\\\\ \\text{One has sides 6 cm and 9 cm.}\\\\ \\text{The matching sides of the}\\\\ \\text{other are } x\\text{ cm and 12 cm.}\\\\ \\text{What is the value of } x\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The scale factor is 12/9 = 4/3. Then 6 × 4/3 = 8.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which symbol means \"is similar to\"?",
+      "latex": "\\text{Which symbol means \"is similar to\"?}",
+      "options": [
+        "\\equiv",
+        "\\sim",
+        "\\perp",
+        "\\parallel"
+      ],
+      "correctIndex": 1,
+      "explanation": "∼ means similar and ≡ means congruent.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Triangles ABC and PQR are similar, in that order. Angle B is 47°. How large is angle Q?",
+      "latex": "\\text{Triangles } ABC\\text{ and } PQR\\text{ are similar, in that order.}\\\\ \\text{Angle } B\\text{ is 47°. How large is angle } Q\\text{?}",
+      "options": [
+        "\\text{47°}",
+        "\\text{94°}",
+        "\\text{133°}",
+        "\\text{43°}"
+      ],
+      "correctIndex": 0,
+      "explanation": "B matches Q, and matching angles in similar shapes are equal.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A shape has a perimeter of 20 cm. It is enlarged with scale factor 3. What is the perimeter of the image in cm? Type the number.",
+      "latex": "\\text{A shape has a perimeter of 20 cm.}\\\\ \\text{It is enlarged with scale factor 3.}\\\\ \\text{What is the perimeter of the image in cm?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Every side is 3 times as long, so the perimeter is 3 × 20 = 60 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which rectangle is similar to a 4 cm by 6 cm rectangle?",
+      "latex": "\\text{Which rectangle is similar to a 4 cm by}\\\\ \\text{6 cm rectangle?}",
+      "options": [
+        "\\text{6 cm by 8 cm}",
+        "\\text{8 cm by 10 cm}",
+        "\\text{5 cm by 8 cm}",
+        "\\text{10 cm by 15 cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "10/4 = 2.5 and 15/6 = 2.5. The scale factors match.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Are a 5 cm by 8 cm rectangle and a 10 cm by 13 cm rectangle similar?",
+      "latex": "\\text{Are a 5 cm by 8 cm rectangle and a 10 cm by 13 cm}\\\\ \\text{rectangle similar?}",
+      "options": [
+        "\\text{Yes, 5 cm is added to each side}",
+        "\\text{Yes, all their angles are 90°}",
+        "\\text{No, the scale factors differ}",
+        "\\text{No, the angles differ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "10/5 = 2 but 13/8 = 1.625. Similar shapes need one scale factor.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "An image is 45 cm long. The scale factor was 5. How long was the original in cm? Type the number.",
+      "latex": "\\text{An image is 45 cm long. The scale factor was 5.}\\\\ \\text{How long was the original in cm? Type the number.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "45/5 = 9 cm.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 20 cm side becomes 12 cm. What is the scale factor?",
+      "latex": "\\text{A 20 cm side becomes 12 cm.}\\\\ \\text{What is the scale factor?}",
+      "options": [
+        "0.6",
+        "8",
+        "0.4",
+        "1.6"
+      ],
+      "correctIndex": 0,
+      "explanation": "12/20 = 0.6. The image is smaller, so the scale factor is less than 1.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which two shapes are always similar?",
+      "latex": "\\text{Which two shapes are always similar?}",
+      "options": [
+        "\\text{Two squares}",
+        "\\text{Two rectangles}",
+        "\\text{Two rhombuses}",
+        "\\text{Two isosceles triangles}"
+      ],
+      "correctIndex": 0,
+      "explanation": "All squares have 90° angles and equal sides, so one scale factor fits every side.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two angles of a triangle are 50° and 60°. What is the third angle of a similar triangle in degrees? Type the number.",
+      "latex": "\\text{Two angles of a triangle are 50° and 60°.}\\\\ \\text{What is the third angle of a}\\\\ \\text{similar triangle in degrees?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "180 − 50 − 60 = 70. Similar triangles have the same angles.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is enlarged with scale factor 1. What is true of the image?",
+      "latex": "\\text{A shape is enlarged with scale factor 1.}\\\\ \\text{What is true of the image?}",
+      "options": [
+        "\\text{It is 1 cm longer on each side}",
+        "\\text{It has no area}",
+        "\\text{It is congruent to the original}",
+        "\\text{It is twice as large}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Every length is multiplied by 1, so nothing changes.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "sim8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles are similar. One has sides 8 cm and 10 cm. The matching sides of the other are x cm and 15 cm. What is the value of x?",
+      "latex": "\\text{Two triangles are similar.}\\\\ \\text{One has sides 8 cm and 10 cm.}\\\\ \\text{The matching sides of the}\\\\ \\text{other are } x\\text{ cm and 15 cm.}\\\\ \\text{What is the value of } x\\text{?}",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "18.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "The scale factor is 15/10 = 1.5. Then 8 × 1.5 = 12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A plan has a scale of 1:200. A wall is 3.5 cm long on the plan. How long is it in metres? Type the number.",
+      "latex": "\\text{A plan has a scale of 1:200.}\\\\ \\text{A wall is 3.5 cm long on the plan.}\\\\ \\text{How long is it in metres? Type the number.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3.5 × 200 = 700 cm, which is 7 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A map has a scale of 1:50 000. Two towns are 4 cm apart on the map. How far apart are they?",
+      "latex": "\\text{A map has a scale of 1:50 000.}\\\\ \\text{Two towns are 4 cm apart on the map.}\\\\ \\text{How far apart are they?}",
+      "options": [
+        "\\text{20 km}",
+        "\\text{200 m}",
+        "\\text{12.5 km}",
+        "\\text{2 km}"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 × 50 000 = 200 000 cm = 2000 m = 2 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A map has a scale of 1:25 000. A road is 3 km long. How long is it on the map?",
+      "latex": "\\text{A map has a scale of 1:25 000.}\\\\ \\text{A road is 3 km long. How long is it on the map?}",
+      "options": [
+        "\\text{7.5 cm}",
+        "\\text{1.2 cm}",
+        "\\text{75 cm}",
+        "\\text{12 cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 km = 300 000 cm. Then 300 000/25 000 = 12 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A map has a scale of 1:20 000. A track is 7 cm long on the map. How long is it in km? Type the number.",
+      "latex": "\\text{A map has a scale of 1:20 000.}\\\\ \\text{A track is 7 cm long on the map.}\\\\ \\text{How long is it in km? Type the number.}",
+      "acceptedAnswers": [
+        "1.4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × 20 000 = 140 000 cm = 1400 m = 1.4 km.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 1.5 m stick has a 2 m shadow. At the same time a tree has a 12 m shadow. How tall is the tree in m?",
+      "latex": "\\text{A 1.5 m stick has a 2 m shadow.}\\\\ \\text{At the same time a tree has a 12 m shadow.}\\\\ \\text{How tall is the tree in m?}",
+      "options": [
+        "16",
+        "9",
+        "11.5",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "The triangles are similar. 12/2 = 6, so the tree is 1.5 × 6 = 9 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A photo is 10 cm wide and 15 cm high. It is enlarged so that it is 25 cm wide. How high is it in cm?",
+      "latex": "\\text{A photo is 10 cm wide and 15 cm high.}\\\\ \\text{It is enlarged so that it is 25 cm wide.}\\\\ \\text{How high is it in cm?}",
+      "options": [
+        "37.5",
+        "30",
+        "40",
+        "16.7"
+      ],
+      "correctIndex": 0,
+      "explanation": "The scale factor is 25/10 = 2.5. Then 15 × 2.5 = 37.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A person 1.8 m tall has a 1.2 m shadow. At the same time a building has a 14 m shadow. How tall is the building in m? Type the number.",
+      "latex": "\\text{A person 1.8 m tall has a 1.2 m shadow.}\\\\ \\text{At the same time a building has a 14 m shadow.}\\\\ \\text{How tall is the building in m? Type the number.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1.8/1.2 = 1.5. Then 14 × 1.5 = 21 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A model car has a scale of 1:18. It is 25 cm long. How long is the real car?",
+      "latex": "\\text{A model car has a scale of 1:18. It is 25 cm long.}\\\\ \\text{How long is the real car?}",
+      "options": [
+        "\\text{45 m}",
+        "\\text{1.4 m}",
+        "\\text{0.45 m}",
+        "\\text{4.5 m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "25 × 18 = 450 cm = 4.5 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 3 cm by 4 cm rectangle is enlarged with scale factor 3. What is the area of the image in cm²?",
+      "latex": "\\text{A 3 cm by 4 cm rectangle is}\\\\ \\text{enlarged with scale factor 3.}\\\\ \\text{What is the area of the image in cm²?}",
+      "options": [
+        "36",
+        "144",
+        "108",
+        "63"
+      ],
+      "correctIndex": 2,
+      "explanation": "The image is 9 cm by 12 cm. Its area is 108 cm².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A bus is 12 m long. A model of it has a scale of 1:50. How long is the model in cm? Type the number.",
+      "latex": "\\text{A bus is 12 m long.}\\\\ \\text{A model of it has a scale of 1:50.}\\\\ \\text{How long is the model in cm? Type the number.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 m = 1200 cm. Then 1200/50 = 24 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A house plan has a scale of 1:100. A room is 4.5 cm by 6 cm on the plan. What is the area of the room in m²?",
+      "latex": "\\text{A house plan has a scale of 1:100.}\\\\ \\text{A room is 4.5 cm by 6 cm on the plan.}\\\\ \\text{What is the area of the room in m²?}",
+      "options": [
+        "2700",
+        "27",
+        "0.27",
+        "270"
+      ],
+      "correctIndex": 1,
+      "explanation": "The room is 4.5 m by 6 m, so its area is 27 m².",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "An image has a perimeter of 42 cm. The scale factor was 1.75. What was the perimeter of the original in cm?",
+      "latex": "\\text{An image has a perimeter of 42 cm.}\\\\ \\text{The scale factor was 1.75.}\\\\ \\text{What was the perimeter of the original in cm?}",
+      "options": [
+        "24",
+        "73.5",
+        "40.25",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "42/1.75 = 24 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two triangles are similar. One has sides 9 cm and 12 cm. The matching sides of the other are 15 cm and x cm. What is the value of x? Type the number.",
+      "latex": "\\text{Two triangles are similar.}\\\\ \\text{One has sides 9 cm and 12 cm.}\\\\ \\text{The matching sides of the}\\\\ \\text{other are 15 cm and } x\\text{ cm.}\\\\ \\text{What is the value of } x\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The scale factor is 15/9 = 5/3. Then 12 × 5/3 = 20.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "△ABC ∼ △DEF. Which side matches AC?",
+      "latex": "\\triangle ABC\\sim\\triangle DEF\\text{. Which side matches } AC\\text{?}",
+      "options": [
+        "DE",
+        "EF",
+        "DF",
+        "AB"
+      ],
+      "correctIndex": 2,
+      "explanation": "The order of the letters shows the matching points: A to D and C to F.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "On a map, 1 cm stands for 5 km. Which ratio is the scale of the map?",
+      "latex": "\\text{On a map, 1 cm stands for 5 km.}\\\\ \\text{Which ratio is the scale of the map?}",
+      "options": [
+        "1:5000",
+        "1:50\\,000",
+        "1:500\\,000",
+        "1:5\\,000\\,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 km = 5000 m = 500 000 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 5 cm by 8 cm photo is enlarged so that its longer side is 20 cm. How long is its shorter side in cm? Type the number.",
+      "latex": "\\text{A 5 cm by 8 cm photo is enlarged}\\\\ \\text{so that its longer side is 20 cm.}\\\\ \\text{How long is its shorter side in cm?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "12.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The scale factor is 20/8 = 2.5. Then 5 × 2.5 = 12.5 cm.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One triangle has angles of 40° and 75°. Another has angles of 65° and 40°. Are they similar?",
+      "latex": "\\text{One triangle has angles of 40° and 75°.}\\\\ \\text{Another has angles of 65° and 40°.}\\\\ \\text{Are they similar?}",
+      "options": [
+        "\\text{Yes, all three angles match}",
+        "\\text{No, only one angle matches}",
+        "\\text{No, the side lengths are not given}",
+        "\\text{Yes, all triangles are similar}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The missing angles are 65° and 75°. Both triangles have 40°, 65° and 75°.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "sim8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "In triangle ABC, D is on AB and E is on AC. DE is parallel to BC. AD = 4, DB = 6 and DE = 6. How long is BC?",
+      "latex": "\\text{In triangle } ABC\\text{, } D\\text{ is on } AB\\text{ and } E\\text{ is on } AC\\text{.}\\\\ DE\\text{ is parallel to } BC\\text{. } AD=4\\text{, } DB=6\\text{ and } DE=6\\text{.}\\\\ \\text{How long is } BC\\text{?}",
+      "options": [
+        "9",
+        "12",
+        "10",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "AB = 10, so the scale factor is 10/4 = 2.5. Then BC = 6 × 2.5 = 15.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In triangle ABC, D is on AB and E is on AC. DE is parallel to BC. AD = 5, DB = 7.5 and DE = 4. How long is BC? Type the number.",
+      "latex": "\\text{In triangle } ABC\\text{, } D\\text{ is on } AB\\text{ and } E\\text{ is on } AC\\text{.}\\\\ DE\\text{ is parallel to } BC\\text{. } AD=5\\text{, } DB=7.5\\text{ and } DE=4\\text{.}\\\\ \\text{How long is } BC\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "AB = 12.5, so the scale factor is 12.5/5 = 2.5. Then BC = 4 × 2.5 = 10.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A mirror lies on the ground. Mai stands 2 m from it and sees the top of a wall 9 m from it. Mai’s eyes are 1.6 m high. How high is the wall in m?",
+      "latex": "\\text{A mirror lies on the ground.}\\\\ \\text{Mai stands 2 m from it and sees}\\\\ \\text{the top of a wall 9 m from it.}\\\\ \\text{Mai’s eyes are 1.6 m high.}\\\\ \\text{How high is the wall in m?}",
+      "options": [
+        "11.25",
+        "7.2",
+        "8.6",
+        "14.4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two triangles are similar. 9/2 = 4.5, so the wall is 1.6 × 4.5 = 7.2 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is enlarged with scale factor 3. The image is then enlarged with scale factor 0.5. What is the overall scale factor?",
+      "latex": "\\text{A shape is enlarged with scale factor 3.}\\\\ \\text{The image is then enlarged with scale factor 0.5.}\\\\ \\text{What is the overall scale factor?}",
+      "options": [
+        "3.5",
+        "1.5",
+        "2.5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply the scale factors: 3 × 0.5 = 1.5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A map has a scale of 1:250 000. A river is 8.4 cm long on the map. How long is it in km? Type the number.",
+      "latex": "\\text{A map has a scale of 1:250 000.}\\\\ \\text{A river is 8.4 cm long on the map.}\\\\ \\text{How long is it in km? Type the number.}",
+      "acceptedAnswers": [
+        "21"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "8.4 × 250 000 = 2 100 000 cm = 21 km.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 6 cm by 4 cm rectangle is enlarged with scale factor 2.5. What is the area of the image in cm²?",
+      "latex": "\\text{A 6 cm by 4 cm rectangle is}\\\\ \\text{enlarged with scale factor 2.5.}\\\\ \\text{What is the area of the image in cm²?}",
+      "options": [
+        "60",
+        "62.5",
+        "120",
+        "150"
+      ],
+      "correctIndex": 3,
+      "explanation": "The image is 15 cm by 10 cm. Its area is 150 cm².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 15 cm by 10 cm photo has a 2 cm border all round. Is the outside of the border similar to the photo?",
+      "latex": "\\text{A 15 cm by 10 cm photo has}\\\\ \\text{a 2 cm border all round.}\\\\ \\text{Is the outside of the border similar to the photo?}",
+      "options": [
+        "\\text{Yes, the border is even}",
+        "\\text{Yes, both are rectangles}",
+        "\\text{No, the scale factors differ}",
+        "\\text{No, the angles differ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The outside is 19 cm by 14 cm. 19/15 is about 1.27 but 14/10 = 1.4.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two similar shapes have perimeters 18 cm and 27 cm. A side of the smaller shape is 4 cm. How long is the matching side in cm? Type the number.",
+      "latex": "\\text{Two similar shapes have}\\\\ \\text{perimeters 18 cm and 27 cm.}\\\\ \\text{A side of the smaller shape is 4 cm.}\\\\ \\text{How long is the matching side in cm?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The scale factor is 27/18 = 1.5. Then 4 × 1.5 = 6 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A road is 6 cm long on a map with scale 1:40 000. How long is it on a map with scale 1:15 000?",
+      "latex": "\\text{A road is 6 cm long on a map with scale 1:40 000.}\\\\ \\text{How long is it on a map with scale 1:15 000?}",
+      "options": [
+        "\\text{2.25 cm}",
+        "\\text{16 cm}",
+        "\\text{10 cm}",
+        "\\text{90 cm}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The road is 6 × 40 000 = 240 000 cm. Then 240 000/15 000 = 16 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two triangles are similar. One has sides 4 and 6. The matching sides of the other are 10 and x + 2. What is the value of x?",
+      "latex": "\\text{Two triangles are similar. One has sides 4 and 6.}\\\\ \\text{The matching sides of the other are 10 and } x+2\\text{.}\\\\ \\text{What is the value of } x\\text{?}",
+      "options": [
+        "13",
+        "15",
+        "10",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "The scale factor is 10/4 = 2.5. Then x + 2 = 15, so x = 13.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two triangles are similar. One has sides 4 and 5. The matching sides of the other are 12 and x + 3. What is the value of x? Type the number.",
+      "latex": "\\text{Two triangles are similar. One has sides 4 and 5.}\\\\ \\text{The matching sides of the other are 12 and } x+3\\text{.}\\\\ \\text{What is the value of } x\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The scale factor is 3. Then x + 3 = 15, so x = 12.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Matching sides of two similar shapes are in the ratio 5:8. One is 12 cm longer than the other. How long is the longer side in cm?",
+      "latex": "\\text{Matching sides of two similar}\\\\ \\text{shapes are in the ratio 5:8.}\\\\ \\text{One is 12 cm longer than the other.}\\\\ \\text{How long is the longer side in cm?}",
+      "options": [
+        "20",
+        "19.2",
+        "24",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "The difference is 3 parts, so 1 part is 4 cm. The longer side is 8 × 4 = 32 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A phone screen has a width to height ratio of 9:16. It is 7.2 cm wide. How high is it in cm?",
+      "latex": "\\text{A phone screen has a width}\\\\ \\text{to height ratio of 9:16.}\\\\ \\text{It is 7.2 cm wide. How high is it in cm?}",
+      "options": [
+        "14.2",
+        "4.05",
+        "12.8",
+        "11.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "7.2/9 = 0.8. Then 16 × 0.8 = 12.8 cm.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "In a photo taken from the air, a car that is 4.2 m long measures 1.4 cm. A building measures 9 cm. How long is the building in m? Type the number.",
+      "latex": "\\text{In a photo taken from the air, a car}\\\\ \\text{that is 4.2 m long measures 1.4 cm.}\\\\ \\text{A building measures 9 cm.}\\\\ \\text{How long is the building in m? Type the number.}",
+      "acceptedAnswers": [
+        "27"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1 cm stands for 4.2/1.4 = 3 m. Then 9 × 3 = 27 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A plan has a scale of 1:50. A garden is 3 cm by 4 cm on the plan. What is its real area in m²?",
+      "latex": "\\text{A plan has a scale of 1:50.}\\\\ \\text{A garden is 3 cm by 4 cm on the plan.}\\\\ \\text{What is its real area in m²?}",
+      "options": [
+        "3",
+        "6",
+        "0.6",
+        "600"
+      ],
+      "correctIndex": 0,
+      "explanation": "The garden is 150 cm by 200 cm, or 1.5 m by 2 m. Its area is 3 m².",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A ramp rises 1 m for every 14 m along the ground. How far along the ground does it go to rise 0.45 m?",
+      "latex": "\\text{A ramp rises 1 m for every 14 m along the ground.}\\\\ \\text{How far along the ground does it go}\\\\ \\text{to rise 0.45 m?}",
+      "options": [
+        "\\text{6.3 m}",
+        "\\text{31.1 m}",
+        "\\text{14.45 m}",
+        "\\text{3.2 m}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The triangles are similar. 0.45 × 14 = 6.3 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A person 1.6 m tall has a 2.4 m shadow. At the same time a tree has an 18 m shadow. How tall is the tree in m? Type the number.",
+      "latex": "\\text{A person 1.6 m tall has a 2.4 m shadow.}\\\\ \\text{At the same time a tree has an 18 m shadow.}\\\\ \\text{How tall is the tree in m? Type the number.}",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "18/2.4 = 7.5. Then 1.6 × 7.5 = 12 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "sim8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A shape is enlarged with scale factor 4/3. Which scale factor takes the image back to the original?",
+      "latex": "\\text{A shape is enlarged with scale factor } \\dfrac{4}{3}\\text{.}\\\\ \\text{Which scale factor takes the image back}\\\\ \\text{to the original?}",
+      "options": [
+        "-\\dfrac{4}{3}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{4}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "4/3 × 3/4 = 1, so the reciprocal takes it back.",
+      "estimatedSeconds": 85
+    }
+  ]
+}

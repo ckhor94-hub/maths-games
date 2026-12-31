@@ -216,16 +216,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The shorter sides of a right-angled triangle are 20 m and 21 m. How long is the hypotenuse?",
-      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{20 m and 21 m.}\\\\ \\text{How long is the hypotenuse?}",
+      "prompt": "A right-angled triangle has a hypotenuse of 5 cm and one shorter side of 3 cm. How long is the other side?",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 5 cm and one shorter side of 3 cm.}\\\\ \\text{How long is the other side?}",
       "options": [
-        "29\\text{ m}",
-        "41\\text{ m}",
-        "841\\text{ m}",
-        "1\\text{ m}"
+        "\\text{4 cm}",
+        "\\text{2 cm}",
+        "\\text{8 cm}",
+        "\\text{5.8 cm}"
       ],
       "correctIndex": 0,
-      "explanation": "c² = 400 + 441 = 841, so c = 29 m.",
+      "explanation": "Subtract, because the hypotenuse is known: 25 − 9 = 16, so the side is 4 cm.",
       "estimatedSeconds": 45
     },
     {
@@ -268,16 +268,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The shorter sides of a right-angled triangle are 12 cm and 16 cm. How long is the hypotenuse?",
-      "latex": "\\text{The shorter sides of a right-angled triangle are}\\\\ \\text{12 cm and 16 cm. How long is the hypotenuse?}",
+      "prompt": "A right-angled triangle has hypotenuse c and shorter sides a and b. Which equation gives a²?",
+      "latex": "\\text{A right-angled triangle has hypotenuse}\\\\ c\\text{ and shorter sides } a\\text{ and } b\\text{.}\\\\ \\text{Which equation gives } a^{2}\\text{?}",
       "options": [
-        "14\\text{ cm}",
-        "28\\text{ cm}",
-        "400\\text{ cm}",
-        "20\\text{ cm}"
+        "a^{2}=c^{2}+b^{2}",
+        "a^{2}=b^{2}-c^{2}",
+        "a^{2}=2c-2b",
+        "a^{2}=c^{2}-b^{2}"
       ],
       "correctIndex": 3,
-      "explanation": "c² = 144 + 256 = 400, so c = 20 cm.",
+      "explanation": "a² + b² = c². Subtract b² from both sides: a² = c² − b².",
       "estimatedSeconds": 45
     },
     {
@@ -304,14 +304,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The shorter sides of a right-angled triangle are 30 cm and 40 cm. Type the length of the hypotenuse in cm.",
-      "latex": "\\text{The shorter sides of a right-angled}\\\\ \\text{triangle are 30 cm and 40 cm.}\\\\ \\text{Type the length of the hypotenuse in cm.}",
+      "prompt": "A right-angled triangle has a hypotenuse of 15 cm and one shorter side of 12 cm. Type the length of the other side in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 15 cm and one shorter side of 12 cm.}\\\\ \\text{Type the length of the other side in cm.}",
       "acceptedAnswers": [
-        "50"
+        "9"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "c² = 900 + 1600 = 2500, so c = 50 cm.",
+      "explanation": "225 − 144 = 81, so the side is 9 cm.",
       "estimatedSeconds": 45
     },
     {
@@ -494,16 +494,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A phone screen is 7 cm wide and 15 cm tall. How long is its diagonal? Round to 1 decimal place.",
-      "latex": "\\text{A phone screen is 7 cm wide and}\\\\ \\text{15 cm tall. How long is its diagonal?}\\\\ \\text{Round to 1 decimal place.}",
+      "prompt": "A 13 m ladder leans against a wall. Its foot is 5 m from the wall. How high up the wall does it reach?",
+      "latex": "\\text{A 13 m ladder leans against a wall.}\\\\ \\text{Its foot is 5 m from the wall.}\\\\ \\text{How high up the wall does it reach?}",
       "options": [
-        "16.6\\text{ cm}",
-        "274.0\\text{ cm}",
-        "22.0\\text{ cm}",
-        "13.3\\text{ cm}"
+        "\\text{12 m}",
+        "\\text{8 m}",
+        "\\text{18 m}",
+        "\\text{13.9 m}"
       ],
       "correctIndex": 0,
-      "explanation": "c² = 49 + 225 = 274, so c ≈ 16.6 cm.",
+      "explanation": "The ladder is the hypotenuse: 169 − 25 = 144, so it reaches 12 m.",
       "estimatedSeconds": 55
     },
     {
@@ -546,16 +546,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A plane flies 120 km north and then 50 km east. How far is it from the start in a straight line?",
-      "latex": "\\text{A plane flies 120 km north and then 50 km east.}\\\\ \\text{How far is it from the start in a straight line?}",
+      "prompt": "A ramp is 2.5 m long and covers a flat distance of 2.4 m. How high does it rise?",
+      "latex": "\\text{A ramp is 2.5 m long and covers}\\\\ \\text{a flat distance of 2.4 m.}\\\\ \\text{How high does it rise?}",
       "options": [
-        "109\\text{ km}",
-        "70\\text{ km}",
-        "170\\text{ km}",
-        "130\\text{ km}"
+        "\\text{0.1 m}",
+        "\\text{4.9 m}",
+        "\\text{3.5 m}",
+        "\\text{0.7 m}"
       ],
       "correctIndex": 3,
-      "explanation": "c² = 14 400 + 2500 = 16 900, so 130 km.",
+      "explanation": "The ramp is the hypotenuse: 6.25 − 5.76 = 0.49, so it rises 0.7 m.",
       "estimatedSeconds": 55
     },
     {
@@ -617,14 +617,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A cable runs from the top of a 20 m mast to a point on the ground 15 m from its base. Type the length of the cable in m.",
-      "latex": "\\text{A cable runs from the top of a 20 m mast to}\\\\ \\text{a point on the ground 15 m from its base.}\\\\ \\text{Type the length of the cable in m.}",
+      "prompt": "A 25 m cable runs from the top of a mast to the ground. It meets the ground 7 m from the base of the mast. Type the height of the mast in m.",
+      "latex": "\\text{A 25 m cable runs from the}\\\\ \\text{top of a mast to the ground.}\\\\ \\text{It meets the ground 7 m from the base of the mast.}\\\\ \\text{Type the height of the mast in m.}",
       "acceptedAnswers": [
-        "25"
+        "24"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "c² = 400 + 225 = 625, so 25 m.",
+      "explanation": "The cable is the hypotenuse: 625 − 49 = 576, so the mast is 24 m.",
       "estimatedSeconds": 55
     },
     {
@@ -633,16 +633,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A picture frame is 50 cm wide and 120 cm tall. How long is its diagonal?",
-      "latex": "\\text{A picture frame is 50 cm wide and 120 cm tall.}\\\\ \\text{How long is its diagonal?}",
+      "prompt": "A rectangle is 8 cm wide and its diagonal is 17 cm. How long is it?",
+      "latex": "\\text{A rectangle is 8 cm wide}\\\\ \\text{and its diagonal is 17 cm.}\\\\ \\text{How long is it?}",
       "options": [
-        "170\\text{ cm}",
-        "130\\text{ cm}",
-        "70\\text{ cm}",
-        "109\\text{ cm}"
+        "\\text{9 cm}",
+        "\\text{15 cm}",
+        "\\text{25 cm}",
+        "\\text{18.8 cm}"
       ],
       "correctIndex": 1,
-      "explanation": "c² = 2500 + 14 400 = 16 900, so 130 cm.",
+      "explanation": "The diagonal is the hypotenuse: 289 − 64 = 225, so it is 15 cm long.",
       "estimatedSeconds": 55
     },
     {
@@ -789,16 +789,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which set of side lengths does not make a right-angled triangle?",
-      "latex": "\\text{Which set of side lengths does not make a}\\\\ \\text{right-angled triangle?}",
+      "prompt": "A right-angled triangle has a hypotenuse of 9 cm and one shorter side of 5 cm. How long is the other side? Round to 1 decimal place.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 9 cm and one shorter side of 5 cm.}\\\\ \\text{How long is the other side?}\\\\ \\text{Round to 1 decimal place.}",
       "options": [
-        "8,\\ 15,\\ 17",
-        "6,\\ 8,\\ 10",
-        "3,\\ 4,\\ 5",
-        "4,\\ 6,\\ 8"
+        "\\text{4.0 cm}",
+        "\\text{10.3 cm}",
+        "\\text{14.0 cm}",
+        "\\text{7.5 cm}"
       ],
       "correctIndex": 3,
-      "explanation": "4² + 6² = 52, but 8² = 64.",
+      "explanation": "81 − 25 = 56, and √56 ≈ 7.5 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -841,16 +841,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The sides 3, 4 and 5 make a right-angled triangle. Which of these does too?",
-      "latex": "\\text{The sides 3, 4 and 5 make a right-angled triangle.}\\\\ \\text{Which of these does too?}",
+      "prompt": "An isosceles triangle has two sides of 13 cm and a base of 10 cm. What is its height?",
+      "latex": "\\text{An isosceles triangle has two}\\\\ \\text{sides of 13 cm and a base of 10 cm.}\\\\ \\text{What is its height?}",
       "options": [
-        "6,\\ 8,\\ 12",
-        "30,\\ 40,\\ 50",
-        "4,\\ 5,\\ 6",
-        "3,\\ 5,\\ 7"
+        "\\text{8.3 cm}",
+        "\\text{12 cm}",
+        "\\text{13.9 cm}",
+        "\\text{3 cm}"
       ],
       "correctIndex": 1,
-      "explanation": "Multiplying every side by 10 keeps the same shape, so 30, 40, 50 works.",
+      "explanation": "The height cuts the base into two 5 cm halves: 169 − 25 = 144, so the height is 12 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -929,15 +929,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Two shorter sides of a right-angled triangle are 1.5 m and 2 m. Type the length of the hypotenuse in m.",
-      "latex": "\\text{Two shorter sides of a right-angled triangle are}\\\\ \\text{1.5 m and 2 m.}\\\\ \\text{Type the length of the hypotenuse in m.}",
+      "prompt": "A right-angled triangle has a hypotenuse of 29 cm and one shorter side of 20 cm. Type its perimeter in cm.",
+      "latex": "\\text{A right-angled triangle has a hypotenuse}\\\\ \\text{of 29 cm and one shorter side of 20 cm.}\\\\ \\text{Type its perimeter in cm.}",
       "acceptedAnswers": [
-        "2.5",
-        "5/2"
+        "70"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "c² = 2.25 + 4 = 6.25, so c = 2.5 m.",
+      "explanation": "841 − 400 = 441, so the other side is 21 cm. 20 + 21 + 29 = 70 cm.",
       "estimatedSeconds": 70
     },
     {

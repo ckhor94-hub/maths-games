@@ -73,7 +73,7 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y8-14 | Pythagoras' theorem | Measurement and Geometry | Use Pythagoras' theorem to find an unknown side of a right-angled triangle | Find the hypotenuse | Find a shorter side; diagonals; context problems; is it right-angled? | High | |
 | Y8-15 | Quadrilaterals and angle reasoning | Measurement and Geometry | Properties and angle sum of quadrilaterals; extend to polygons; parallel-line reasoning | Angle sum; name a quadrilateral from its properties | Multi-step with reasons; interior angle sum of polygons | Medium | |
 | Y8-16 | Congruence and transformations | Measurement and Geometry | Corresponding sides and angles of congruent figures; transformations mapping one figure to another | Match corresponding parts | Identify the combination of transformations | Medium | |
-| Y8-17 | Cross-sections of solids | Measurement and Geometry | Cross-sections of solids; identify prisms | Name the cross-section (multiple choice) | Prism or not, and why | Low | |
+| Y8-17 | Cross-sections of solids | Measurement and Geometry | Cross-sections of solids; identify prisms | Name the cross-section (multiple choice) | Prism or not, and why | Low (no topic: students need to draw them) | |
 | Y8-18 | Volume and capacity of prisms | Measurement and Geometry | V = area of cross-section × length; capacity; unit conversions (mm³, cm³, m³, mL, L, kL) | Volume of simple prisms | Triangular and trapezoidal prisms; missing dimension; capacity conversions | High | |
 | Y8-19 | International time zones | Measurement and Geometry | National and international time zones; duration of events across zones | Time in another city | Flight durations across zones and days | Medium | |
 | Y8-20 | Two-event probability | Statistics and Probability | Sample spaces (lists, tree diagrams, tables) for two events; "and", "not", "at least", "or" | Two-dice and two-coin tables; simple events | "At least", inclusive vs exclusive "or" | High | |
@@ -86,8 +86,13 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y8-27 | Surface area of prisms and cylinders | Measurement and Geometry | HPL Term 3 Weeks 6 and 7 (Year 9 content) | None (Extension only) | Prisms, cylinders, open solids, reverse and composite problems | High | |
 | Y8-28 | Volume of cylinders | Measurement and Geometry | HPL Term 3 Week 9 (Year 9 content) | None (Extension only) | V = πr²h, capacity, reverse, hollow and composite solids | High | |
 | Y8-29 | Enlargement and similar figures | Measurement and Geometry | HPL Term 4 Weeks 4 and 5 (Year 9 content) | None (Extension only) | Scale factor, matching sides, maps, plans, shadows | High | |
+| Y8-30 | Calculating with rational numbers | Number and Algebra | Four operations with rational numbers, including negatives and index form; rounding and estimation (General Term 1 Week 5) | One-step fractions and decimals, two-step and negatives, then contexts and reasonableness | None (General only) | High | |
 
 **Checked 14 Dec 2026 (stage 1 of the Year 8 plan):** Y8-05 to Y8-09 were checked against SCSA Year 7 and Year 9; see `TOPIC-PLAN-Y8-CHECK.md` for what sits where and notes for the later stages. No 2027 Year 8 course outline was available.
+
+**Year 8 General blocks with no topic (31 Dec 2026):** data collection and misleading graphs (Y8-25, Y8-26), modelling, cross-sections (Y8-17), and surface area and cylinders at General level (beyond year level; Extension topics exist for HPL). Geometric language and the other blue review weeks point to the matching Year 7 topics. The beta teacher page lists every General week with its topic or the reason there is none (`generalCourse` in the manifest).
+
+**Not in Year 8 General (SCSA Year 9):** congruence tests (SSS, SAS, ASA, RHS), draws with or without replacement, interest over more than one year, unknowns on both sides. Angle sums of other polygons are Year 8.
 
 ## Year 8 teaching weeks (2027 draft outlines)
 
@@ -96,12 +101,13 @@ Use Extension in the HPL week, not the General week. The teacher page shows thes
 | Topic | General | Extension (HPL) | Note |
 | --- | --- | --- | --- |
 | Multiplying and Dividing Integers | Term 1 Week 2 | Term 1 Week 1 | – |
-| Rational and Irrational Numbers | Term 1 Weeks 3 to 5 | Term 1 Week 5 | Gauss also suits Week 2. |
+| Calculating with Rational Numbers (beta) | Term 1 Week 5 | – | General only. |
+| Rational and Irrational Numbers | Term 1 Weeks 3 and 4 | Term 1 Week 5 | Gauss also suits Week 2. |
 | Index Laws | Term 2 Week 1 | Term 1 Week 4 | Gauss also suits Week 3. |
 | Statistics from Displays | Term 1 Weeks 8 and 9 | Term 1 Week 9 | – |
 | Simplifying Algebraic Expressions | Term 2 Weeks 2 and 3 | Term 2 Week 1 | – |
 | Expanding and Factorising | Term 2 Week 4 | Term 2 Week 3 | Gauss also suits Week 2. |
-| Percentage Increase and Decrease | Term 2 Weeks 6 and 7 | Term 2 Week 4 | – |
+| Percentage Increase and Decrease | Term 2 Week 7 | Term 2 Week 4 | – |
 | Ratios, Rates and Proportion | Term 2 Weeks 8 and 9 | Term 2 Week 5 | – |
 | Payments, Interest and Fees | Term 2 Week 7 | Term 2 Week 9 | In Week 8, simple interest is one week ahead. |
 | Linear Relationships and Graphs | Term 3 Weeks 2 and 3 | Term 3 Week 1 | – |

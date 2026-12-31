@@ -290,12 +290,16 @@ and scrolls. Enemy-select boss names reserve two-line height
 - 31 Dec 2026: `testing/layout-check.html?dir=<folder>&t=<slugs>&w=700|1280&band=extension|general`
   lays out every question in the battle panel and lists any that scroll or
   wrap. Add `&show=<id ending>` to see one. Not linked from the teacher page.
+- 31 Dec 2026 beta: column graphs and tree diagrams are drawn in KaTeX inside `latex`
+  (`\rule` columns with `\raisebox` gridlines; nested arrays with `\nearrow` and
+  `\searrow`). `prompt` describes the same display in words. A topic can be General
+  only: `difficultyBands` is `["general"]`.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE
   code kept dormant; enemy-select back reads BACK TO MAIN MENU and goes
   home. No Continue button. About screen is Calvin's approved funny
   story with original credits below (v23). Multiple-choice answer
-  options shuffle on every load in all Algebrawls (v24; beta copy is
-  `beta-tests/algebrawl-quadratics/prototype/assets/index-ByfJ-02P-shuffle24.js?v=24`).
+  options shuffle on every load in all Algebrawls (v24; the beta copy
+  now uses the live v29 bundles with image paths changed).
   History in repo-root `CHANGELOG.md`.

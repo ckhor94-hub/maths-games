@@ -182,16 +182,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Write 0.7̇ as a fraction.",
-      "latex": "\\text{Write } 0.\\dot{7}\\text{ as a fraction.}",
+      "prompt": "Which symbol makes this true? −0.7 □ −0.2",
+      "latex": "\\text{Which symbol makes this true? } -0.7\\ \\square\\ -0.2",
       "options": [
-        "\\dfrac{7}{9}",
-        "\\dfrac{77}{100}",
-        "\\dfrac{1}{7}",
-        "\\dfrac{7}{10}"
+        "<",
+        ">",
+        "=",
+        "\\geq"
       ],
       "correctIndex": 0,
-      "explanation": "One repeating digit goes over 9: 0.777… = 7/9.",
+      "explanation": "−0.7 is to the left of −0.2 on a number line, so −0.7 < −0.2.",
       "estimatedSeconds": 45
     },
     {
@@ -252,14 +252,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Write 0.1̇ as a fraction. Type the fraction in simplest form.",
-      "latex": "\\text{Write } 0.\\dot{1}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "prompt": "Write 105% as a decimal.",
+      "latex": "\\text{Write 105\\% as a decimal.}",
       "acceptedAnswers": [
-        "1/9"
+        "1.05"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "0.111… = 1/9.",
+      "explanation": "105% = 105/100 = 1.05. It is more than 1.",
       "estimatedSeconds": 45
     },
     {
@@ -442,16 +442,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which of these is an irrational number?",
-      "latex": "\\text{Which of these is an irrational number?}",
+      "prompt": "Which value of n makes n ≤ −2 true?",
+      "latex": "\\text{Which value of } n\\text{ makes } n\\leq-2\\text{ true?}",
       "options": [
-        "\\sqrt{25}",
-        "0.\\dot{3}",
-        "-4",
-        "\\sqrt{10}"
+        "-1.9",
+        "0",
+        "2",
+        "-2"
       ],
       "correctIndex": 3,
-      "explanation": "10 is not a square number, so √10 is irrational.",
+      "explanation": "≤ means less than or equal to. −2 is equal to −2, so it works. The others are greater than −2.",
       "estimatedSeconds": 55
     },
     {
@@ -512,14 +512,15 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Round 5/9 to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\dfrac{5}{9}\\text{ to 2 decimal places. Type the decimal.}",
+      "prompt": "Which is larger, 130% or 1.25? Type the larger number as a decimal.",
+      "latex": "\\text{Which is larger, 130\\% or 1.25?}\\\\ \\text{Type the larger number as a decimal.}",
       "acceptedAnswers": [
-        "0.56"
+        "1.3",
+        "130%"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "5/9 = 0.555… Round up: 0.56.",
+      "explanation": "130% = 1.3, and 1.3 > 1.25.",
       "estimatedSeconds": 55
     },
     {
@@ -528,16 +529,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Round 0.3̇6̇ to 2 decimal places.",
-      "latex": "\\text{Round } 0.\\dot{3}\\dot{6}\\text{ to 2 decimal places.}",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
       "options": [
-        "0.37",
-        "0.3",
-        "0.4",
-        "0.36"
+        "\\dfrac{3}{8}>0.4",
+        "\\sqrt{10}<3",
+        "2^{3}<7",
+        "45\\%>0.4"
       ],
       "correctIndex": 3,
-      "explanation": "0.363636… The third decimal place is 3, so round down: 0.36.",
+      "explanation": "45% = 0.45, which is more than 0.4. The others are false: 3/8 = 0.375, √10 is more than 3 and 2³ = 8.",
       "estimatedSeconds": 55
     },
     {
@@ -598,16 +599,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "What is √64?",
-      "latex": "\\text{What is } \\sqrt{64}\\text{?}",
+      "prompt": "Which is larger, 2³ or √63?",
+      "latex": "\\text{Which is larger, } 2^{3}\\text{ or } \\sqrt{63}\\text{?}",
       "options": [
-        "16",
-        "8",
-        "4",
-        "32"
+        "\\sqrt{63}",
+        "2^{3}",
+        "\\text{They are equal}",
+        "\\text{You can’t tell}"
       ],
       "correctIndex": 1,
-      "explanation": "8 × 8 = 64.",
+      "explanation": "2³ = 8 and √64 = 8. √63 is a little less than √64, so 2³ is larger.",
       "estimatedSeconds": 55
     },
     {
@@ -616,14 +617,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Work out √144.",
-      "latex": "\\text{Work out } \\sqrt{144}\\text{.}",
+      "prompt": "Which is larger, 3² or √80? Type the larger one as a whole number.",
+      "latex": "\\text{Which is larger, } 3^{2}\\text{ or } \\sqrt{80}\\text{?}\\\\ \\text{Type the larger one as a whole number.}",
       "acceptedAnswers": [
-        "12"
+        "9"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "12 × 12 = 144.",
+      "explanation": "3² = 9 and √81 = 9. √80 is a little less than √81, so 3² = 9 is larger.",
       "estimatedSeconds": 55
     },
     {
@@ -635,7 +636,7 @@
       "prompt": "Which decimal is irrational?",
       "latex": "\\text{Which decimal is irrational?}",
       "options": [
-        "0.1010",
+        "0.1011",
         "0.\\dot{1}\\dot{0}",
         "0.101001000100001\\ldots",
         "0.101"
@@ -811,13 +812,13 @@
       "prompt": "Which list is in order, smallest first?",
       "latex": "\\text{Which list is in order, smallest first?}",
       "options": [
-        "0.2,\\ 0.25,\\ 0.\\dot{2}",
-        "0.25,\\ 0.\\dot{2},\\ 0.2",
-        "0.2,\\ 0.\\dot{2},\\ 0.25",
-        "0.\\dot{2},\\ 0.2,\\ 0.25"
+        "450\\%,\\ \\sqrt{20},\\ 2^{2}",
+        "\\sqrt{20},\\ 2^{2},\\ 450\\%",
+        "2^{2},\\ \\sqrt{20},\\ 450\\%",
+        "2^{2},\\ 450\\%,\\ \\sqrt{20}"
       ],
       "correctIndex": 2,
-      "explanation": "0.2 < 0.222… < 0.25.",
+      "explanation": "2² = 4, 450% = 4.5 and √20 ≈ 4.47, because 4.5² = 20.25 is more than 20.",
       "estimatedSeconds": 70
     },
     {
@@ -826,14 +827,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Round π to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\pi\\text{ to 2 decimal places. Type the decimal.}",
+      "prompt": "Type how many whole numbers n make this true: √10 < n < 2³",
+      "latex": "\\text{Type how many whole numbers } n\\text{ make this}\\\\ \\text{true: } \\sqrt{10}<n<2^{3}",
       "acceptedAnswers": [
-        "3.14"
+        "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "π = 3.14159… The third decimal place is 1, so round down: 3.14.",
+      "explanation": "√10 ≈ 3.2 and 2³ = 8. The whole numbers between them are 4, 5, 6 and 7.",
       "estimatedSeconds": 70
     },
     {
@@ -913,7 +914,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "Which number is between 1/3 and 1/2?",
-      "latex": "\\text{Which number is between}\\\\ \\dfrac{1}{3}\\text{ and }\\dfrac{1}{2}\\text{?}",
+      "latex": "\\text{Which number is between } \\dfrac{1}{3}\\text{ and } \\dfrac{1}{2}\\text{?}",
       "options": [
         "0.55",
         "0.\\dot{3}",
@@ -930,14 +931,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Write 11/4 as a decimal.",
-      "latex": "\\text{Write } \\dfrac{11}{4}\\text{ as a decimal.}",
+      "prompt": "Which is the smallest: √13, 290% or 2²? Type it as a decimal.",
+      "latex": "\\text{Which is the smallest: } \\sqrt{13}\\text{, 290\\% or } 2^{2}\\text{?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
-        "2.75"
+        "2.9",
+        "290%"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "11/4 = 2 3/4 = 2.75.",
+      "explanation": "√13 is between 3 and 4, 290% = 2.9 and 2² = 4. The smallest is 2.9.",
       "estimatedSeconds": 70
     },
     {
@@ -998,24 +1000,6 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Write 0.16̇ as a fraction in simplest form.",
-      "latex": "\\text{Write } 0.1\\dot{6}\\text{ as a fraction in simplest form.}",
-      "options": [
-        "\\dfrac{1}{6}",
-        "\\dfrac{4}{25}",
-        "\\dfrac{16}{99}",
-        "\\dfrac{1}{16}"
-      ],
-      "correctIndex": 0,
-      "explanation": "0.1666… = 1/6, since 1/6 = 0.1666…",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-04",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
       "prompt": "Which fraction gives a terminating decimal?",
       "latex": "\\text{Which fraction gives a terminating decimal?}",
       "options": [
@@ -1029,7 +1013,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-05",
+      "id": "rat8-e-gauss-04",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "typed",
@@ -1045,25 +1029,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-06",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Why is 3/16 a terminating decimal?",
-      "latex": "\\text{Why is } \\dfrac{3}{16}\\text{ a terminating decimal?}",
-      "options": [
-        "\\text{16 is a square number}",
-        "\\text{16 has only 2 as a prime factor}",
-        "\\text{16 is even}",
-        "\\text{3 is odd}"
-      ],
-      "correctIndex": 1,
-      "explanation": "16 = 2⁴. Only 2s and 5s in the denominator give a terminating decimal: 3/16 = 0.1875.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-07",
+      "id": "rat8-e-gauss-05",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1081,59 +1047,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-08",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Write 1.6̇ as an improper fraction. Type the fraction in simplest form.",
-      "latex": "\\text{Write } 1.\\dot{6}\\text{ as an improper fraction.}\\\\ \\text{Type the fraction in simplest form.}",
-      "acceptedAnswers": [
-        "5/3"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "0.666… = 2/3, so 1.666… = 1 2/3 = 5/3.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-09",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which fraction gives a recurring decimal?",
-      "latex": "\\text{Which fraction gives a recurring decimal?}",
-      "options": [
-        "\\dfrac{9}{20}",
-        "\\dfrac{7}{30}",
-        "\\dfrac{11}{25}",
-        "\\dfrac{3}{8}"
-      ],
-      "correctIndex": 1,
-      "explanation": "30 = 2 × 3 × 5. The factor 3 makes it recur: 7/30 = 0.2333…",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-10",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "x = 0.5̇. What is 10x − x?",
-      "latex": "x=0.\\dot{5}\\text{. What is } 10x-x\\text{?}",
-      "options": [
-        "5",
-        "5.5",
-        "4.5",
-        "0.5"
-      ],
-      "correctIndex": 0,
-      "explanation": "10x = 5.555… and x = 0.555… Subtracting gives exactly 5, so 9x = 5 and x = 5/9.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-11",
+      "id": "rat8-e-gauss-06",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "typed",
@@ -1149,25 +1063,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-12",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which number is equal to 0.9̇?",
-      "latex": "\\text{Which number is equal to } 0.\\dot{9}\\text{?}",
-      "options": [
-        "0.\\dot{8}",
-        "0.9",
-        "1",
-        "0.99"
-      ],
-      "correctIndex": 2,
-      "explanation": "x = 0.999…, 10x = 9.999… Subtract: 9x = 9, so x = 1.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-13",
+      "id": "rat8-e-gauss-07",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1185,23 +1081,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-14",
-      "difficulty": "extension",
-      "boss": "gauss",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "1/7 = 0.142857142857… Type how many digits are in the repeating block.",
-      "latex": "\\dfrac{1}{7}=0.142857142857\\ldots\\\\ \\text{Type how many digits are in the repeating block.}",
-      "acceptedAnswers": [
-        "6"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "The block 142857 repeats, and it has 6 digits.",
-      "estimatedSeconds": 60
-    },
-    {
-      "id": "rat8-e-gauss-15",
+      "id": "rat8-e-gauss-08",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1219,7 +1099,7 @@
       "estimatedSeconds": 60
     },
     {
-      "id": "rat8-e-gauss-16",
+      "id": "rat8-e-gauss-09",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "multiple-choice",
@@ -1237,37 +1117,160 @@
       "estimatedSeconds": 60
     },
     {
+      "id": "rat8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which square root is irrational?",
+      "latex": "\\text{Which square root is irrational?}",
+      "options": [
+        "\\sqrt{0.04}",
+        "\\sqrt{\\dfrac{9}{16}}",
+        "\\sqrt{0.36}",
+        "\\sqrt{\\dfrac{1}{2}}"
+      ],
+      "correctIndex": 3,
+      "explanation": "√(9/16) = 3/4, √0.04 = 0.2 and √0.36 = 0.6. √(1/2) = 0.7071… is irrational.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate −3/4−(−5/6).",
+      "latex": "\\text{Calculate }{-}\\dfrac{3}{4}-(-\\dfrac{5}{6})\\text{.}",
+      "options": [
+        "-\\dfrac{19}{12}",
+        "-\\dfrac{1}{12}",
+        "\\dfrac{1}{5}",
+        "\\dfrac{1}{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtracting a negative is adding its opposite: −9/12 + 10/12 = 1/12.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate (−2/3)² × 9/8.",
+      "latex": "\\text{Calculate }(-\\dfrac{2}{3})^{2}\\times\\dfrac{9}{8}\\text{.}",
+      "options": [
+        "-\\dfrac{1}{2}",
+        "-\\dfrac{3}{4}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "(−2/3)² = 4/9, which is positive. Then 4/9 × 9/8 = 4/8 = 1/2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide −5/6 by 10/9.",
+      "latex": "\\text{Divide } {-}\\dfrac{5}{6}\\text{ by } \\dfrac{10}{9}\\text{.}",
+      "options": [
+        "-\\dfrac{25}{27}",
+        "\\dfrac{3}{4}",
+        "-\\dfrac{3}{4}",
+        "-\\dfrac{4}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply by the reciprocal: −5/6 × 9/10 = −45/60 = −3/4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is between −3/4 and −2/3?",
+      "latex": "\\text{Which number is between } {-}\\dfrac{3}{4}\\text{ and } {-}\\dfrac{2}{3}\\text{?}",
+      "options": [
+        "-0.6",
+        "-0.7",
+        "-0.8",
+        "-0.65"
+      ],
+      "correctIndex": 1,
+      "explanation": "−3/4 = −0.75 and −2/3 is about −0.667. Only −0.7 is between them.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate −1/3 + 5/6 × (−2).",
+      "latex": "\\text{Calculate }{-}\\dfrac{1}{3}+\\dfrac{5}{6}\\times(-2)\\text{.}",
+      "options": [
+        "-2",
+        "-1",
+        "\\dfrac{4}{3}",
+        "-\\dfrac{7}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply first: 5/6 × (−2) = −5/3. Then −1/3 − 5/3 = −6/3 = −2.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rat8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2.4 − (−1.35) × 2. Type the number.",
+      "latex": "\\text{Evaluate }2.4-(-1.35)\\times2\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply first: −1.35 × 2 = −2.7. Then 2.4 − (−2.7) = 2.4 + 2.7 = 5.1.",
+      "estimatedSeconds": 60
+    },
+    {
       "id": "rat8-e-gauss-17",
       "difficulty": "extension",
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Work out 0.6̇ + 0.3̇.",
-      "latex": "\\text{Work out } 0.\\dot{6}+0.\\dot{3}\\text{.}",
+      "prompt": "Evaluate (−1/2)³ × (−16). Type the number.",
+      "latex": "\\text{Evaluate }(-\\dfrac{1}{2})^{3}\\times(-16)\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
-        "1"
+        "2"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2/3 + 1/3 = 1.",
+      "explanation": "(−1/2)³ = −1/8. Then −1/8 × (−16) = 2.",
       "estimatedSeconds": 60
     },
     {
       "id": "rat8-e-gauss-18",
       "difficulty": "extension",
       "boss": "gauss",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "1/9 = 0.1̇. Use this to write 0.5̇ as a fraction.",
-      "latex": "\\dfrac{1}{9}=0.\\dot{1}\\text{.}\\\\ \\text{Use this to write } 0.\\dot{5}\\text{ as a fraction.}",
-      "options": [
-        "\\dfrac{1}{45}",
-        "\\dfrac{1}{2}",
-        "\\dfrac{5}{9}",
-        "\\dfrac{1}{5}"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "□ − 1.5 = −0.7 Type the missing number.",
+      "latex": "\\square-1.5=-0.7\\\\ \\text{Type the missing number.}",
+      "acceptedAnswers": [
+        "0.8",
+        "4/5"
       ],
-      "correctIndex": 2,
-      "explanation": "0.555… is 5 lots of 0.111…, so it is 5 × 1/9 = 5/9.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 1.5 to both sides: −0.7 + 1.5 = 0.8.",
       "estimatedSeconds": 60
     },
     {
@@ -1276,32 +1279,34 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which one of these is irrational?",
-      "latex": "\\text{Which one of these is irrational?}",
+      "prompt": "Evaluate ∛−64.",
+      "latex": "\\text{Evaluate }\\sqrt[3]{-64}\\text{.}",
       "options": [
-        "\\sqrt{144}",
-        "0.\\dot{4}",
-        "\\sqrt{\\dfrac{4}{9}}",
-        "\\sqrt{12}"
+        "-8",
+        "-4",
+        "4",
+        "\\text{It has no value}"
       ],
-      "correctIndex": 3,
-      "explanation": "12 is not a square number, so √12 = 3.4641… is irrational.",
+      "correctIndex": 1,
+      "explanation": "(−4) × (−4) × (−4) = −64, so the cube root of −64 is −4.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-02",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "√n is more than 7 and less than 8, and n is a whole number. Type the largest value n could be.",
-      "latex": "\\sqrt{n}\\text{ is more than 7 and less than 8, and } n\\text{ is a whole}\\\\ \\text{number. Type the largest value } n\\text{ could be.}",
-      "acceptedAnswers": [
-        "63"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Between which two whole numbers is ∛50?",
+      "latex": "\\text{Between which two whole numbers is } \\sqrt[3]{50}\\text{?}",
+      "options": [
+        "3\\text{ and }4",
+        "2\\text{ and }3",
+        "7\\text{ and }8",
+        "16\\text{ and }17"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "7² = 49 and 8² = 64. n must be less than 64, so the largest is 63.",
+      "correctIndex": 0,
+      "explanation": "3³ = 27 and 4³ = 64. 50 is between 27 and 64, so ∛50 is between 3 and 4.",
       "estimatedSeconds": 70
     },
     {
@@ -1310,16 +1315,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is closest to π?",
-      "latex": "\\text{Which is closest to } \\pi\\text{?}",
+      "prompt": "Which number is the largest?",
+      "latex": "\\text{Which number is the largest?}",
       "options": [
-        "3.2",
-        "\\dfrac{22}{7}",
-        "3.1",
-        "3"
+        "\\sqrt{9}",
+        "3.05",
+        "\\dfrac{28}{10}",
+        "\\sqrt[3]{30}"
       ],
-      "correctIndex": 1,
-      "explanation": "22/7 = 3.1428…, which differs from π = 3.1415… by about 0.001.",
+      "correctIndex": 3,
+      "explanation": "∛30 is about 3.11, √9 = 3 and 28/10 = 2.8. So ∛30 is the largest.",
       "estimatedSeconds": 70
     },
     {
@@ -1328,36 +1333,146 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Work out √2 × √2.",
-      "latex": "\\text{Work out } \\sqrt{2}\\times\\sqrt{2}\\text{.}",
+      "prompt": "Between which two integers is ∛−20?",
+      "latex": "\\text{Between which two integers is } \\sqrt[3]{-20}\\text{?}",
       "options": [
-        "1.41",
-        "4",
-        "2",
-        "2\\sqrt{2}"
+        "-2\\text{ and }-1",
+        "-5\\text{ and }-4",
+        "2\\text{ and }3",
+        "-3\\text{ and }-2"
       ],
-      "correctIndex": 2,
-      "explanation": "√2 × √2 = (√2)² = 2. Two irrational numbers can multiply to a rational one.",
+      "correctIndex": 3,
+      "explanation": "(−3)³ = −27 and (−2)³ = −8. −20 is between them, so ∛−20 is between −3 and −2.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-05",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Round √55 to 1 decimal place. Type the decimal.",
-      "latex": "\\text{Round } \\sqrt{55}\\text{ to 1 decimal place. Type the decimal.}",
-      "acceptedAnswers": [
-        "7.4"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the largest? Write each one in scientific notation first.",
+      "latex": "\\text{Which number is the largest?}\\\\ \\text{Write each one in scientific notation first.}",
+      "options": [
+        "840\\times10^{3}",
+        "8.3\\times10^{5}",
+        "0.085\\times10^{7}",
+        "9.1\\times10^{4}"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "√55 = 7.416… Round down: 7.4.",
+      "correctIndex": 2,
+      "explanation": "They are 8.5 × 10⁵, 8.4 × 10⁵, 8.3 × 10⁵ and 9.1 × 10⁴. The largest is 8.5 × 10⁵.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is the smallest?",
+      "latex": "\\text{Which number is the smallest?}",
+      "options": [
+        "5.4\\times10^{-4}",
+        "48\\times10^{-5}",
+        "0.0006",
+        "4.5\\times10^{-3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "48 × 10⁻⁵ = 4.8 × 10⁻⁴. The others are 5.4 × 10⁻⁴, 6 × 10⁻⁴ and 4.5 × 10⁻³.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in ascending order?",
+      "latex": "\\text{Which list is in ascending order?}",
+      "options": [
+        "9\\times10^{3},\\ 2.5\\times10^{4},\\ 31\\times10^{3}",
+        "2.5\\times10^{4},\\ 9\\times10^{3},\\ 31\\times10^{3}",
+        "9\\times10^{3},\\ 31\\times10^{3},\\ 2.5\\times10^{4}",
+        "31\\times10^{3},\\ 2.5\\times10^{4},\\ 9\\times10^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "They are 9000, 25 000 and 31 000, so that is the order from smallest to largest.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "x is between 0 and 1. Which statement is true?",
+      "latex": "x\\text{ is between 0 and 1. Which statement is true?}",
+      "options": [
+        "\\sqrt{x}>x",
+        "\\sqrt{x}<x",
+        "\\sqrt{x}=x",
+        "x^{2}>x"
+      ],
+      "correctIndex": 0,
+      "explanation": "Test x = 0.25: √0.25 = 0.5, which is more than 0.25. And 0.25² = 0.0625, which is less.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which number is greater than −5 × 10⁶?",
+      "latex": "\\text{Which number is greater than } {-}5\\times10^{6}\\text{?}",
+      "options": [
+        "-5.1\\times10^{6}",
+        "-6\\times10^{6}",
+        "-1\\times10^{7}",
+        "-8\\times10^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "−8 × 10⁵ = −0.8 × 10⁶. This is closer to 0 than −5 × 10⁶, so it is greater.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "n is a whole number and ∛n is between 4 and 5. Which could be the value of n?",
+      "latex": "n\\text{ is a whole number and } \\sqrt[3]{n}\\text{ is between 4 and 5.}\\\\ \\text{Which could be the value of } n\\text{?}",
+      "options": [
+        "60",
+        "130",
+        "100",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "4³ = 64 and 5³ = 125, so n is between 64 and 125. Only 100 fits.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "∛25 < □ < √11 Which whole number makes this true?",
+      "latex": "\\sqrt[3]{25}<\\square<\\sqrt{11}\\\\ \\text{Which whole number makes this true?}",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "∛25 is less than ∛27 = 3, and √11 is more than √9 = 3. So 3 is between them.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rat8-e-newton-12",
       "difficulty": "extension",
       "boss": "newton",
       "type": "multiple-choice",
@@ -1375,125 +1490,19 @@
       "estimatedSeconds": 70
     },
     {
-      "id": "rat8-e-newton-07",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Pick the irrational number.",
-      "latex": "\\text{Pick the irrational number.}",
-      "options": [
-        "\\sqrt{1.44}",
-        "\\sqrt{14}",
-        "0.\\dot{1}\\dot{4}",
-        "\\dfrac{14}{99}"
-      ],
-      "correctIndex": 1,
-      "explanation": "14 is not a square number, so √14 is irrational. √1.44 = 1.2.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "rat8-e-newton-08",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "A square has an area of 20 cm². Type its side length in cm, rounded to 1 decimal place.",
-      "latex": "\\text{A square has an area of 20 cm².}\\\\ \\text{Type its side length in cm, rounded to 1}\\\\ \\text{decimal place.}",
-      "acceptedAnswers": [
-        "4.5"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "Side = √20 = 4.472… cm. Round up: 4.5 cm.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "rat8-e-newton-09",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which of these is true?",
-      "latex": "\\text{Which of these is true?}",
-      "options": [
-        "\\sqrt{9}+\\sqrt{16}=5",
-        "\\sqrt{9}+\\sqrt{16}=7",
-        "\\sqrt{9+16}=7",
-        "\\sqrt{25}=7"
-      ],
-      "correctIndex": 1,
-      "explanation": "√9 + √16 = 3 + 4 = 7. But √(9 + 16) = √25 = 5.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "rat8-e-newton-10",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "A circle has diameter 1 m. Its circumference is π m. Is the circumference rational?",
-      "latex": "\\text{A circle has diameter 1 m.}\\\\ \\text{Its circumference is } \\pi\\text{ m.}\\\\ \\text{Is the circumference rational?}",
-      "options": [
-        "\\text{No, because }\\pi\\text{ is irrational}",
-        "\\text{Yes, it is 3.14 m}",
-        "\\text{Yes, because 1 is rational}",
-        "\\text{Yes, it is }\\dfrac{22}{7}\\text{ m}"
-      ],
-      "correctIndex": 0,
-      "explanation": "The circumference is exactly π m, and π is irrational.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "rat8-e-newton-11",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Type the whole number closest to √90.",
-      "latex": "\\text{Type the whole number closest to } \\sqrt{90}\\text{.}",
-      "acceptedAnswers": [
-        "9"
-      ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "9² = 81 and 10² = 100. √90 = 9.49…, which is closer to 9.",
-      "estimatedSeconds": 70
-    },
-    {
-      "id": "rat8-e-newton-12",
-      "difficulty": "extension",
-      "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which is a rational number between √2 and √3?",
-      "latex": "\\text{Which is a rational number between } \\sqrt{2}\\text{ and } \\sqrt{3}\\text{?}",
-      "options": [
-        "\\sqrt{2.5}",
-        "1.8",
-        "1.4",
-        "1.5"
-      ],
-      "correctIndex": 3,
-      "explanation": "√2 = 1.414… and √3 = 1.732… 1.5 is between them and is rational.",
-      "estimatedSeconds": 70
-    },
-    {
       "id": "rat8-e-newton-13",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which square root is irrational?",
-      "latex": "\\text{Which square root is irrational?}",
-      "options": [
-        "\\sqrt{0.04}",
-        "\\sqrt{\\dfrac{9}{16}}",
-        "\\sqrt{0.36}",
-        "\\sqrt{\\dfrac{1}{2}}"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate ∛−125 + √49. Type the number.",
+      "latex": "\\text{Evaluate }\\sqrt[3]{-125}+\\sqrt{49}\\text{.}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "2"
       ],
-      "correctIndex": 3,
-      "explanation": "√(9/16) = 3/4, √0.04 = 0.2 and √0.36 = 0.6. √(1/2) = 0.7071… is irrational.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∛−125 = −5 and √49 = 7. Then −5 + 7 = 2.",
       "estimatedSeconds": 70
     },
     {
@@ -1502,50 +1511,46 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Round 7/9 to 3 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\dfrac{7}{9}\\text{ to 3 decimal places. Type the decimal.}",
+      "prompt": "Type the whole number closest to ∛100.",
+      "latex": "\\text{Type the whole number closest to } \\sqrt[3]{100}\\text{.}",
       "acceptedAnswers": [
-        "0.778"
+        "5"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "7/9 = 0.777… Round up: 0.778.",
+      "explanation": "4³ = 64 and 5³ = 125. 4.5³ is about 91, so ∛100 is more than 4.5 and is closest to 5.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-15",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which statement about decimals is true?",
-      "latex": "\\text{Which statement about decimals is true?}",
-      "options": [
-        "\\text{Every recurring decimal is rational}",
-        "\\text{Every recurring decimal is irrational}",
-        "\\text{Every decimal that never ends is rational}",
-        "\\pi\\text{ is a recurring decimal}"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A cube has a volume of 343 cm³. What is its edge length in cm? Type the number.",
+      "latex": "\\text{A cube has a volume of } 343\\text{ cm³.}\\\\ \\text{What is its edge length in cm? Type the number.}",
+      "acceptedAnswers": [
+        "7"
       ],
-      "correctIndex": 0,
-      "explanation": "A recurring decimal can always be written as a fraction, so it is rational.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × 7 × 7 = 343, so the edge length is ∛343 = 7 cm.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-16",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which is the best estimate of √0.5?",
-      "latex": "\\text{Which is the best estimate of } \\sqrt{0.5}\\text{?}",
-      "options": [
-        "0.7",
-        "0.5",
-        "0.05",
-        "0.25"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "How many times as large as 9 × 10² is 7.2 × 10⁴? Type the number.",
+      "latex": "\\text{How many times as large as } 9\\times10^{2}\\text{ is } 7.2\\times10^{4}\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "80"
       ],
-      "correctIndex": 0,
-      "explanation": "0.7² = 0.49, which is close to 0.5.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7.2 × 10⁴ = 72 000 and 9 × 10² = 900. Then 72 000/900 = 80.",
       "estimatedSeconds": 70
     },
     {
@@ -1554,32 +1559,30 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "How many of these are irrational? √4, √5, π, 0.3̇, √49",
-      "latex": "\\text{How many of these are irrational?}\\\\ \\sqrt{4}\\text{, }\\sqrt{5}\\text{, }\\pi\\text{, }0.\\dot{3}\\text{, }\\sqrt{49}",
+      "prompt": "How many whole numbers are between √20 and ∛400? Type the number.",
+      "latex": "\\text{How many whole numbers are between } \\sqrt{20}\\text{ and } \\sqrt[3]{400}\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
-        "2"
+        "3"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "√5 and π are irrational. √4 = 2, √49 = 7 and 0.333… = 1/3 are rational.",
+      "explanation": "√20 is about 4.5. 7³ = 343 and 8³ = 512, so ∛400 is about 7.4. The whole numbers are 5, 6 and 7.",
       "estimatedSeconds": 70
     },
     {
       "id": "rat8-e-newton-18",
       "difficulty": "extension",
       "boss": "newton",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "A positive number squared equals 2. Which describes the number?",
-      "latex": "\\text{A positive number squared equals 2.}\\\\ \\text{Which describes the number?}",
-      "options": [
-        "\\text{Rational, exactly }\\dfrac{1}{2}",
-        "\\text{Rational, exactly 1.4}",
-        "\\text{Irrational, about 1.41}",
-        "\\text{Irrational, about 4}"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "√n is more than 7 and less than 8, and n is a whole number. Type the largest value n could be.",
+      "latex": "\\sqrt{n}\\text{ is more than 7 and less than}\\\\ \\text{8, and } n\\text{ is a whole number.}\\\\ \\text{Type the largest value } n\\text{ could be.}",
+      "acceptedAnswers": [
+        "63"
       ],
-      "correctIndex": 2,
-      "explanation": "The number is √2 = 1.414…, which is irrational.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7² = 49 and 8² = 64. n must be less than 64, so the largest is 63.",
       "estimatedSeconds": 70
     },
     {
@@ -1588,32 +1591,34 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which of these is the largest?",
-      "latex": "\\text{Which of these is the largest?}",
+      "prompt": "x rounds to 4.6, to 1 decimal place. Which inequality shows all values of x?",
+      "latex": "x\\text{ rounds to 4.6, to 1 decimal place.}\\\\ \\text{Which inequality shows all values of } x\\text{?}",
       "options": [
-        "\\dfrac{22}{7}",
-        "\\sqrt{10}",
-        "3.1",
-        "\\pi"
+        "4.55<x\\leq4.65",
+        "4.5\\leq x<4.7",
+        "4.55\\leq x\\leq4.64",
+        "4.55\\leq x<4.65"
       ],
-      "correctIndex": 1,
-      "explanation": "√10 = 3.162…, π = 3.1415…, 22/7 = 3.1428… and 3.1. √10 is largest.",
+      "correctIndex": 3,
+      "explanation": "4.55 rounds up to 4.6, so it is included. 4.65 rounds up to 4.7, so it is not included.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-02",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Type the largest of 2³, 3² and √64.",
-      "latex": "\\text{Type the largest of } 2^{3}\\text{, } 3^{2}\\text{ and } \\sqrt{64}\\text{.}",
-      "acceptedAnswers": [
-        "9"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Riders must be at least 120 cm tall but less than 190 cm. Which inequality shows the heights h allowed?",
+      "latex": "\\text{Riders must be at least 120 cm}\\\\ \\text{tall but less than 190 cm.}\\\\ \\text{Which inequality shows the heights } h\\text{ allowed?}",
+      "options": [
+        "120<h<190",
+        "120<h\\leq190",
+        "120\\leq h<190",
+        "120\\leq h\\leq190"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "2³ = 8, 3² = 9 and √64 = 8. The largest is 9.",
+      "correctIndex": 2,
+      "explanation": "\"At least 120\" includes 120. \"Less than 190\" does not include 190.",
       "estimatedSeconds": 85
     },
     {
@@ -1622,16 +1627,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which list goes from smallest to largest?",
-      "latex": "\\text{Which list goes from smallest to largest?}",
+      "prompt": "x > 4. Which statement about −x is true?",
+      "latex": "x>4\\text{. Which statement about } {-}x\\text{ is true?}",
       "options": [
-        "2^{2},\\ 4.5,\\ \\sqrt{20}",
-        "\\sqrt{20},\\ 2^{2},\\ 4.5",
-        "2^{2},\\ \\sqrt{20},\\ 4.5",
-        "4.5,\\ \\sqrt{20},\\ 2^{2}"
+        "-x>-4",
+        "-x<-4",
+        "-x>4",
+        "-x=-4"
       ],
-      "correctIndex": 2,
-      "explanation": "2² = 4, √20 = 4.47… and 4.5.",
+      "correctIndex": 1,
+      "explanation": "Test x = 5: −5 is less than −4. Opposites are in the reverse order on the number line.",
       "estimatedSeconds": 85
     },
     {
@@ -1640,32 +1645,34 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which of these is the smallest?",
-      "latex": "\\text{Which of these is the smallest?}",
+      "prompt": "Which value of x satisfies −2.5 ≤ x < −1?",
+      "latex": "\\text{Which value of } x\\text{ satisfies } {-}2.5\\leq x<-1\\text{?}",
       "options": [
-        "\\dfrac{1}{2}",
-        "0.\\dot{4}",
-        "\\sqrt{0.16}",
-        "0.45"
+        "-1",
+        "-2.5",
+        "-0.5",
+        "-3"
       ],
-      "correctIndex": 2,
-      "explanation": "√0.16 = 0.4. The others are 0.444…, 0.45 and 0.5.",
+      "correctIndex": 1,
+      "explanation": "−2.5 is included because of the ≤ sign. −1 is not included, and the others are outside.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-05",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Type the whole number between √30 and √40.",
-      "latex": "\\text{Type the whole number between } \\sqrt{30}\\text{ and } \\sqrt{40}\\text{.}",
-      "acceptedAnswers": [
-        "6"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which list is in ascending order?",
+      "latex": "\\text{Which list is in ascending order?}",
+      "options": [
+        "\\sqrt[3]{-30},\\ -3,\\ -\\sqrt{8}",
+        "-3,\\ \\sqrt[3]{-30},\\ -\\sqrt{8}",
+        "-\\sqrt{8},\\ -3,\\ \\sqrt[3]{-30}",
+        "\\sqrt[3]{-30},\\ -\\sqrt{8},\\ -3"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "√30 = 5.48… and √40 = 6.32… The only whole number between them is 6.",
+      "correctIndex": 0,
+      "explanation": "∛−30 is about −3.11 and −√8 is about −2.83. So the order is ∛−30, −3, −√8.",
       "estimatedSeconds": 85
     },
     {
@@ -1674,16 +1681,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which list is in increasing order?",
-      "latex": "\\text{Which list is in increasing order?}",
+      "prompt": "A pencil is 12 cm long, to the nearest cm. What is the upper bound of its length?",
+      "latex": "\\text{A pencil is 12 cm long, to the nearest cm.}\\\\ \\text{What is the upper bound of its length?}",
       "options": [
-        "\\pi,\\ \\sqrt{10},\\ 3.2",
-        "\\pi,\\ 3.2,\\ \\sqrt{10}",
-        "3.2,\\ \\pi,\\ \\sqrt{10}",
-        "\\sqrt{10},\\ \\pi,\\ 3.2"
+        "12.4\\text{ cm}",
+        "12.49\\text{ cm}",
+        "13\\text{ cm}",
+        "12.5\\text{ cm}"
       ],
-      "correctIndex": 0,
-      "explanation": "π = 3.1415…, √10 = 3.162… and 3.2.",
+      "correctIndex": 3,
+      "explanation": "Every length up to, but not including, 12.5 cm rounds to 12 cm. So the upper bound is 12.5 cm.",
       "estimatedSeconds": 85
     },
     {
@@ -1692,32 +1699,34 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which number is between 3² and 2⁴?",
-      "latex": "\\text{Which number is between } 3^{2}\\text{ and } 2^{4}\\text{?}",
+      "prompt": "Which number is closest to 3?",
+      "latex": "\\text{Which number is closest to 3?}",
       "options": [
-        "\\sqrt{144}",
-        "\\sqrt{49}",
-        "2^{3}",
-        "\\sqrt{300}"
+        "\\sqrt[3]{28}",
+        "2.97",
+        "\\sqrt{8.9}",
+        "3.02"
       ],
-      "correctIndex": 0,
-      "explanation": "3² = 9 and 2⁴ = 16. √144 = 12 is between them.",
+      "correctIndex": 2,
+      "explanation": "√8.9 is about 2.983 and ∛28 is about 3.037. The gaps are 0.017, 0.037, 0.03 and 0.02.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-08",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "Round √2 + √3 to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\sqrt{2}+\\sqrt{3}\\text{ to 2 decimal places. Type the decimal.}",
-      "acceptedAnswers": [
-        "3.15"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "5.6 × 10⁻⁴ < x < 5.6 × 10⁻³ Which could be the value of x?",
+      "latex": "5.6\\times10^{-4}<x<5.6\\times10^{-3}\\\\ \\text{Which could be the value of } x\\text{?}",
+      "options": [
+        "0.012",
+        "0.00056",
+        "0.0012",
+        "0.0001"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "√2 = 1.4142… and √3 = 1.7320… The sum is 3.1462…, which rounds to 3.15.",
+      "correctIndex": 2,
+      "explanation": "The limits are 0.00056 and 0.0056. Only 0.0012 is between them.",
       "estimatedSeconds": 85
     },
     {
@@ -1726,16 +1735,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which number is closest to 5?",
-      "latex": "\\text{Which number is closest to 5?}",
+      "prompt": "Planet A is 7.2 × 10⁸ km from a star, B is 68 × 10⁷ km and C is 0.71 × 10⁹ km. Which order is closest to farthest?",
+      "latex": "\\text{Planet A is } 7.2\\times10^{8}\\text{ km from a star,}\\\\ \\text{B is } 68\\times10^{7}\\text{ km and C is } 0.71\\times10^{9}\\text{ km.}\\\\ \\text{Which order is closest to farthest?}",
       "options": [
-        "4.8",
-        "2^{2}",
-        "\\dfrac{21}{4}",
-        "\\sqrt{24}"
+        "\\text{C, B, A}",
+        "\\text{B, C, A}",
+        "\\text{A, C, B}",
+        "\\text{B, A, C}"
       ],
-      "correctIndex": 3,
-      "explanation": "√24 = 4.899…, which is about 0.1 from 5. The others are further away.",
+      "correctIndex": 1,
+      "explanation": "In scientific notation B is 6.8 × 10⁸, C is 7.1 × 10⁸ and A is 7.2 × 10⁸.",
       "estimatedSeconds": 85
     },
     {
@@ -1744,54 +1753,38 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is greater, 2⁵ or 5²?",
-      "latex": "\\text{Which is greater, } 2^{5}\\text{ or } 5^{2}\\text{?}",
+      "prompt": "A square has sides of 5 cm, to the nearest cm. What is the least possible perimeter?",
+      "latex": "\\text{A square has sides of 5 cm, to the nearest cm.}\\\\ \\text{What is the least possible perimeter?}",
       "options": [
-        "5^{2}",
-        "2^{5}",
-        "\\text{You can’t tell}",
-        "\\text{They are equal}"
+        "18\\text{ cm}",
+        "19.5\\text{ cm}",
+        "20\\text{ cm}",
+        "16\\text{ cm}"
       ],
-      "correctIndex": 1,
-      "explanation": "2⁵ = 32 and 5² = 25.",
+      "correctIndex": 0,
+      "explanation": "The lower bound of each side is 4.5 cm. Then 4 × 4.5 = 18 cm.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-11",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "typed",
-      "instruction": "Type your answer:",
-      "prompt": "How many whole numbers lie between √10 and √50?",
-      "latex": "\\text{How many whole numbers lie between } \\sqrt{10}\\text{ and } \\sqrt{50}\\text{?}",
-      "acceptedAnswers": [
-        "4"
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia says 1/3 = 33%. Which symbol should she use? 1/3 □ 33%",
+      "latex": "\\text{Mia says } \\dfrac{1}{3}=33\\%\\text{. Which symbol should she use?}\\\\ \\dfrac{1}{3}\\;\\square\\;33\\%",
+      "options": [
+        "<",
+        "=",
+        "\\leq",
+        ">"
       ],
-      "tolerance": 0,
-      "placeholder": "Type your answer",
-      "explanation": "√10 = 3.16… and √50 = 7.07… The whole numbers 4, 5, 6 and 7 lie between them.",
+      "correctIndex": 3,
+      "explanation": "1/3 = 0.333…, but 33% = 0.33 exactly. So 1/3 is greater than 33%.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-12",
-      "difficulty": "extension",
-      "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which number is irrational and lies between 4 and 5?",
-      "latex": "\\text{Which number is irrational and lies}\\\\ \\text{between 4 and 5?}",
-      "options": [
-        "\\sqrt{26}",
-        "\\sqrt{16}",
-        "\\sqrt{18}",
-        "4.5"
-      ],
-      "correctIndex": 2,
-      "explanation": "√18 = 4.24… is irrational. √16 = 4, 4.5 is rational and √26 = 5.09…",
-      "estimatedSeconds": 85
-    },
-    {
-      "id": "rat8-e-fib-13",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "multiple-choice",
@@ -1809,55 +1802,67 @@
       "estimatedSeconds": 85
     },
     {
+      "id": "rat8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "What is the smallest whole number n for which √n > ∛100? Type the number.",
+      "latex": "\\text{What is the smallest whole}\\\\ \\text{number } n\\text{ for which } \\sqrt{n}>\\sqrt[3]{100}\\text{?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "∛100 is about 4.64 and 4.64² is about 21.5. The next whole number is 22.",
+      "estimatedSeconds": 85
+    },
+    {
       "id": "rat8-e-fib-14",
       "difficulty": "extension",
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Work out π + √9, rounded to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Work out } \\pi+\\sqrt{9}\\text{, rounded to 2 decimal places.}\\\\ \\text{Type the decimal.}",
+      "prompt": "−3 < x ≤ 4, and x is an integer. How many values can x have? Type the number.",
+      "latex": "-3<x\\leq4\\text{, and } x\\text{ is an integer.}\\\\ \\text{How many values can } x\\text{ have? Type the number.}",
       "acceptedAnswers": [
-        "6.14"
+        "7"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "π + 3 = 6.14159…, which rounds to 6.14.",
+      "explanation": "−3 is not included and 4 is. The integers are −2, −1, 0, 1, 2, 3 and 4.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-15",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which is the best estimate of 10π?",
-      "latex": "\\text{Which is the best estimate of } 10\\pi\\text{?}",
-      "options": [
-        "3.14",
-        "314",
-        "30",
-        "31.4"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A mass rounds to 6.3 kg, to 1 decimal place. What is its lower bound in kg? Type the number.",
+      "latex": "\\text{A mass rounds to 6.3 kg, to 1 decimal place.}\\\\ \\text{What is its lower bound in kg? Type the number.}",
+      "acceptedAnswers": [
+        "6.25"
       ],
-      "correctIndex": 3,
-      "explanation": "10 × 3.14159… = 31.4159…",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6.25 is the smallest number that rounds to 6.3.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-16",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Kai says √2 lies between 1.4 and 1.5. Is Kai right?",
-      "latex": "\\text{Kai says } \\sqrt{2}\\text{ lies between}\\\\ \\text{1.4 and 1.5.}\\\\ \\text{Is Kai right?}",
-      "options": [
-        "\\text{Yes: }1.4^{2}<2<1.5^{2}",
-        "\\text{No: it is between 1.5 and 1.6}",
-        "\\text{Yes: }\\sqrt{2}=1.45\\text{ exactly}",
-        "\\text{No: }\\sqrt{2}=1.5"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "x rounds to 2500, to 2 significant figures. What is the lower bound of x? Type the number.",
+      "latex": "x\\text{ rounds to 2500, to 2 significant figures.}\\\\ \\text{What is the lower bound of } x\\text{? Type the number.}",
+      "acceptedAnswers": [
+        "2450"
       ],
-      "correctIndex": 0,
-      "explanation": "1.4² = 1.96 and 1.5² = 2.25. 2 is between them, so √2 is between 1.4 and 1.5.",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The second significant figure is in the hundreds, so go down by 50: 2500 − 50 = 2450.",
       "estimatedSeconds": 85
     },
     {
@@ -1866,32 +1871,30 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Type the largest whole number less than 2π.",
-      "latex": "\\text{Type the largest whole number less than } 2\\pi\\text{.}",
+      "prompt": "What is the smallest integer greater than −√50? Type the number.",
+      "latex": "\\text{What is the smallest integer greater than } {-}\\sqrt{50}\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
-        "6"
+        "-7"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2π = 6.283…, so the largest whole number below it is 6.",
+      "explanation": "√50 is about 7.07, so −√50 is about −7.07. The next integer up is −7.",
       "estimatedSeconds": 85
     },
     {
       "id": "rat8-e-fib-18",
       "difficulty": "extension",
       "boss": "fibonacci",
-      "type": "multiple-choice",
-      "instruction": "Choose the correct answer:",
-      "prompt": "Which one has the smallest value?",
-      "latex": "\\text{Which one has the smallest value?}",
-      "options": [
-        "\\sqrt{0.5}",
-        "\\dfrac{5}{9}",
-        "0.5",
-        "0.5^{2}"
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A sand grain is 4 × 10⁻⁴ m wide. A hair is 8 × 10⁻⁵ m wide. How many times as wide as the hair is the grain? Type the number.",
+      "latex": "\\text{A sand grain is } 4\\times10^{-4}\\text{ m wide.}\\\\ \\text{A hair is } 8\\times10^{-5}\\text{ m wide.}\\\\ \\text{How many times as wide as the hair is the grain?}\\\\ \\text{Type the number.}",
+      "acceptedAnswers": [
+        "5"
       ],
-      "correctIndex": 3,
-      "explanation": "0.5² = 0.25, √0.5 = 0.707… and 5/9 = 0.555…",
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 10⁻⁴ = 40 × 10⁻⁵. Then 40/8 = 5.",
       "estimatedSeconds": 85
     }
   ]

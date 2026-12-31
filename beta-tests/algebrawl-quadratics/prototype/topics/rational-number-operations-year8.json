@@ -1,0 +1,963 @@
+{
+  "slug": "rational-number-operations-year8",
+  "title": "Calculating with Rational Numbers",
+  "yearLevel": 8,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "sample-awaiting-teacher-approval",
+  "questions": [
+    {
+      "id": "rno8-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2/3 + 1/4.",
+      "latex": "\\text{Work out } \\dfrac{2}{3}+\\dfrac{1}{4}\\text{.}",
+      "options": [
+        "\\dfrac{3}{7}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{11}{12}",
+        "\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Use twelfths: 8/12 + 3/12 = 11/12.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 5/6 − 1/2. Type a fraction in simplest form.",
+      "latex": "\\text{Work out } \\dfrac{5}{6}-\\dfrac{1}{2}\\text{. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "5/6 − 3/6 = 2/6 = 1/3.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3/4 × 2/5.",
+      "latex": "\\text{Work out } \\dfrac{3}{4}\\times\\dfrac{2}{5}\\text{.}",
+      "options": [
+        "\\dfrac{3}{10}",
+        "\\dfrac{5}{9}",
+        "\\dfrac{15}{8}",
+        "\\dfrac{3}{20}"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × 2 = 6 and 4 × 5 = 20. 6/20 = 3/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −1/2 + 1/4.",
+      "latex": "\\text{Work out } -\\dfrac{1}{2}+\\dfrac{1}{4}\\text{.}",
+      "options": [
+        "\\dfrac{1}{4}",
+        "-\\dfrac{3}{4}",
+        "-\\dfrac{1}{6}",
+        "-\\dfrac{1}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "−2/4 + 1/4 = −1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 2.5 × 0.4.",
+      "latex": "\\text{Work out } 2.5\\times0.4\\text{.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "25 × 4 = 100. There are two decimal places in total, so 2.5 × 0.4 = 1.00 = 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is 3/4 divided by 1/2?",
+      "latex": "\\text{What is } \\dfrac{3}{4}\\text{ divided by } \\dfrac{1}{2}\\text{?}",
+      "options": [
+        "\\dfrac{3}{8}",
+        "\\dfrac{3}{2}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiply by the reciprocal: 3/4 × 2/1 = 6/4 = 3/2.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −0.6 + 0.25.",
+      "latex": "\\text{Work out } -0.6+0.25\\text{.}",
+      "options": [
+        "-0.85",
+        "0.35",
+        "0.85",
+        "-0.35"
+      ],
+      "correctIndex": 3,
+      "explanation": "Start at −0.6 and move 0.25 to the right: −0.35.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −1.2 × 3.",
+      "latex": "\\text{Work out } -1.2\\times3\\text{.}",
+      "acceptedAnswers": [
+        "-3.6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "12 × 3 = 36, so 1.2 × 3 = 3.6. Negative × positive is negative: −3.6.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (2/3)².",
+      "latex": "\\text{Evaluate }\\left(\\dfrac{2}{3}\\right)^{2}\\text{.}",
+      "options": [
+        "\\dfrac{4}{3}",
+        "\\dfrac{4}{9}",
+        "\\dfrac{4}{6}",
+        "\\dfrac{2}{9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/3 × 2/3 = 4/9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1 1/2 + 3/4.",
+      "latex": "\\text{Work out } 1\\dfrac{1}{2}+\\dfrac{3}{4}\\text{.}",
+      "options": [
+        "2\\dfrac{1}{4}",
+        "1\\dfrac{2}{3}",
+        "1\\dfrac{1}{4}",
+        "2\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "6/4 + 3/4 = 9/4 = 2 1/4.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 0.3².",
+      "latex": "\\text{Evaluate }0.3^{2}\\text{.}",
+      "acceptedAnswers": [
+        "0.09"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.3 × 0.3 = 0.09.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −3.6/4.",
+      "latex": "\\text{Work out } \\dfrac{-3.6}{4}\\text{.}",
+      "options": [
+        "0.9",
+        "-9",
+        "-0.9",
+        "-0.09"
+      ],
+      "correctIndex": 2,
+      "explanation": "36/4 = 9, so 3.6/4 = 0.9. Negative divided by positive is negative: −0.9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is the reciprocal of −3/5?",
+      "latex": "\\text{What is the reciprocal of } -\\dfrac{3}{5}\\text{?}",
+      "options": [
+        "\\dfrac{5}{3}",
+        "\\dfrac{3}{5}",
+        "-\\dfrac{5}{3}",
+        "-\\dfrac{2}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Swap the top and the bottom and keep the sign: −5/3. The two numbers multiply to 1.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 7.2/0.8.",
+      "latex": "\\text{Work out } \\dfrac{7.2}{0.8}\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the top and bottom by 10: 72/8 = 9.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of 4.9 × 10.2?",
+      "latex": "\\text{Which is the best estimate of } 4.9\\times10.2\\text{?}",
+      "options": [
+        "50",
+        "5",
+        "500",
+        "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "4.9 is about 5 and 10.2 is about 10: 5 × 10 = 50.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2/7 − 3/7.",
+      "latex": "\\text{Work out } -\\dfrac{2}{7}-\\dfrac{3}{7}\\text{.}",
+      "options": [
+        "\\dfrac{5}{7}",
+        "-\\dfrac{1}{7}",
+        "\\dfrac{1}{7}",
+        "-\\dfrac{5}{7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both parts are negative: −2/7 − 3/7 = −5/7.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 1/5 + 1/2. Type a fraction in simplest form.",
+      "latex": "\\text{Work out } \\dfrac{1}{5}+\\dfrac{1}{2}\\text{. Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "7/10",
+        "0.7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Use tenths: 2/10 + 5/10 = 7/10.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of 19.8/4.1?",
+      "latex": "\\text{Which is the best estimate of } \\dfrac{19.8}{4.1}\\text{?}",
+      "options": [
+        "4",
+        "5",
+        "80",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "19.8 is about 20 and 4.1 is about 4: 20/4 = 5.",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "rno8-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2/3 + 1/2.",
+      "latex": "\\text{Work out } -\\dfrac{2}{3}+\\dfrac{1}{2}\\text{.}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "-\\dfrac{7}{6}",
+        "-\\dfrac{1}{5}",
+        "-\\dfrac{1}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Use sixths: −4/6 + 3/6 = −1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −3/4 × 8.",
+      "latex": "\\text{Work out } -\\dfrac{3}{4}\\times8\\text{.}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3/4 of 8 is 6. Negative × positive is negative: −6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −2/5 × (−5/8).",
+      "latex": "\\text{Work out } -\\dfrac{2}{5}\\times\\left(-\\dfrac{5}{8}\\right)\\text{.}",
+      "options": [
+        "-\\dfrac{1}{4}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{16}{25}",
+        "\\dfrac{7}{13}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negative × negative is positive: 10/40 = 1/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is −1/2 divided by 1/4?",
+      "latex": "\\text{What is } -\\dfrac{1}{2}\\text{ divided by } \\dfrac{1}{4}\\text{?}",
+      "options": [
+        "-2",
+        "-\\dfrac{1}{8}",
+        "2",
+        "-\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply by the reciprocal: −1/2 × 4 = −2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 1.5 − 2.8.",
+      "latex": "\\text{Work out } 1.5-2.8\\text{.}",
+      "acceptedAnswers": [
+        "-1.3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2.8 − 1.5 = 1.3. The number taken away is bigger, so the answer is −1.3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 1/2 + 1/3 × 3/4.",
+      "latex": "\\text{Work out } \\dfrac{1}{2}+\\dfrac{1}{3}\\times\\dfrac{3}{4}\\text{.}",
+      "options": [
+        "\\dfrac{5}{8}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply first: 1/3 × 3/4 = 1/4. Then 1/2 + 1/4 = 3/4.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−1/2)³.",
+      "latex": "\\text{Evaluate }\\left(-\\dfrac{1}{2}\\right)^{3}\\text{.}",
+      "options": [
+        "\\dfrac{1}{8}",
+        "-\\dfrac{3}{2}",
+        "-\\dfrac{1}{8}",
+        "-\\dfrac{1}{6}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three negatives multiply to a negative: −1/2 × (−1/2) × (−1/2) = −1/8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out 0.5² + 0.1.",
+      "latex": "\\text{Work out } 0.5^{2}+0.1\\text{.}",
+      "acceptedAnswers": [
+        "0.35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "0.5² = 0.25. Then 0.25 + 0.1 = 0.35.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 2 1/2 × 1 1/5.",
+      "latex": "\\text{Work out } 2\\dfrac{1}{2}\\times1\\dfrac{1}{5}\\text{.}",
+      "options": [
+        "3",
+        "2\\dfrac{1}{10}",
+        "3\\dfrac{7}{10}",
+        "2\\dfrac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "5/2 × 6/5 = 30/10 = 3.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out −0.4 × (−0.2).",
+      "latex": "\\text{Work out } -0.4\\times(-0.2)\\text{.}",
+      "options": [
+        "-0.08",
+        "0.8",
+        "-0.8",
+        "0.08"
+      ],
+      "correctIndex": 3,
+      "explanation": "4 × 2 = 8 with two decimal places: 0.08. Negative × negative is positive.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −4.5/−0.5.",
+      "latex": "\\text{Work out } \\dfrac{-4.5}{-0.5}\\text{.}",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply the top and bottom by 10: −45/(−5) = 9.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Do not calculate exactly. Which of these is less than 8?",
+      "latex": "\\text{Do not calculate exactly.}\\\\ \\text{Which of these is less than 8?}",
+      "options": [
+        "8\\times1.1",
+        "8\\times0.9",
+        "\\dfrac{8}{0.5}",
+        "\\dfrac{8}{0.9}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying by a number less than 1 makes 8 smaller. Dividing by a number less than 1 makes it bigger.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 3/4 − (−1/8).",
+      "latex": "\\text{Work out } \\dfrac{3}{4}-\\left(-\\dfrac{1}{8}\\right)\\text{.}",
+      "options": [
+        "\\dfrac{5}{8}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{4}{12}",
+        "\\dfrac{7}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtracting a negative is the same as adding: 6/8 + 1/8 = 7/8.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (3/4)² − 1/16. Type a fraction in simplest form.",
+      "latex": "\\text{Work out } \\left(\\dfrac{3}{4}\\right)^{2}-\\dfrac{1}{16}\\text{.}\\\\ \\text{Type a fraction in simplest form.}",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(3/4)² = 9/16. Then 9/16 − 1/16 = 8/16 = 1/2.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which estimate is best for checking 6.1 × 3.9 = 23.79?",
+      "latex": "\\text{Which estimate is best for checking } 6.1\\times3.9=23.79\\text{?}",
+      "options": [
+        "6+4=10",
+        "6\\times4=24",
+        "7\\times3=21",
+        "61\\times39=2379"
+      ],
+      "correctIndex": 1,
+      "explanation": "Round each number to the nearest whole number: 6 × 4 = 24, which is close to 23.79.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Work out 10³ × 0.045.",
+      "latex": "\\text{Work out } 10^{3}\\times0.045\\text{.}",
+      "options": [
+        "45",
+        "4.5",
+        "450",
+        "0.0045"
+      ],
+      "correctIndex": 0,
+      "explanation": "10³ = 1000, and 1000 × 0.045 = 45.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out −2 + 0.75 × 4.",
+      "latex": "\\text{Work out } -2+0.75\\times4\\text{.}",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Multiply first: 0.75 × 4 = 3. Then −2 + 3 = 1.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "What is 5/6 divided by −5?",
+      "latex": "\\text{What is } \\dfrac{5}{6}\\text{ divided by } -5\\text{?}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "-\\dfrac{25}{6}",
+        "-\\dfrac{1}{6}",
+        "-6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply by the reciprocal: 5/6 × (−1/5) = −5/30 = −1/6.",
+      "estimatedSeconds": 55
+    },
+    {
+      "id": "rno8-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "One batch of muffins needs 3/4 cup of milk. How much milk do 2 1/2 batches need?",
+      "latex": "\\text{One batch of muffins needs } \\dfrac{3}{4}\\text{ cup of milk.}\\\\ \\text{How much milk do } 2\\dfrac{1}{2}\\text{ batches need?}",
+      "options": [
+        "3\\dfrac{1}{4}\\text{ cups}",
+        "1\\dfrac{1}{2}\\text{ cups}",
+        "1\\dfrac{7}{8}\\text{ cups}",
+        "2\\dfrac{3}{8}\\text{ cups}"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/4 × 5/2 = 15/8 = 1 7/8 cups.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A 3.6 m rope is cut into pieces that are 0.45 m long. Type how many pieces there are.",
+      "latex": "\\text{A 3.6 m rope is cut into}\\\\ \\text{pieces that are 0.45 m long.}\\\\ \\text{Type how many pieces there are.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3.6/0.45 = 360/45 = 8 pieces.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A freezer is at −2.5 °C. It cools by another 1.8 °C. What is its temperature now?",
+      "latex": "\\text{A freezer is at } -2.5\\text{ \\textdegree C.}\\\\ \\text{It cools by another 1.8 \\textdegree C.}\\\\ \\text{What is its temperature now?}",
+      "options": [
+        "-4.3\\text{ \\textdegree C}",
+        "-0.7\\text{ \\textdegree C}",
+        "4.3\\text{ \\textdegree C}",
+        "0.7\\text{ \\textdegree C}"
+      ],
+      "correctIndex": 0,
+      "explanation": "−2.5 − 1.8 = −4.3 °C.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Tom says 0.3 × 0.2 = 0.6. How can you tell he is wrong without calculating?",
+      "latex": "\\text{Tom says } 0.3\\times0.2=0.6\\text{.}\\\\ \\text{How can you tell he is wrong without calculating?}",
+      "options": [
+        "\\text{The answer must be more than 1}",
+        "\\text{The answer must be negative}",
+        "\\text{The answer must be a whole number}",
+        "\\text{The answer must be less than 0.3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.2 is less than 1, so 0.3 × 0.2 must be less than 0.3. The answer is 0.06.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "□ + 2/3 = 1/6. Type the missing number as a fraction in simplest form.",
+      "latex": "\\square+\\dfrac{2}{3}=\\dfrac{1}{6}\\text{.}\\\\ \\text{Type the missing number as a fraction in}\\\\ \\text{simplest form.}",
+      "acceptedAnswers": [
+        "-1/2",
+        "-0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "1/6 − 2/3 = 1/6 − 4/6 = −3/6 = −1/2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Mia eats 1/3 of a pizza and Leo eats 1/4 of it. What fraction is left?",
+      "latex": "\\text{Mia eats } \\dfrac{1}{3}\\text{ of a pizza and Leo eats } \\dfrac{1}{4}\\text{ of it.}\\\\ \\text{What fraction is left?}",
+      "options": [
+        "\\dfrac{7}{12}",
+        "\\dfrac{5}{12}",
+        "\\dfrac{5}{7}",
+        "\\dfrac{11}{12}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eaten: 4/12 + 3/12 = 7/12. Left: 1 − 7/12 = 5/12.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "There are 40 students. 3/5 of them play sport, and 1/4 of those play tennis. How many play tennis?",
+      "latex": "\\text{There are 40 students. } \\dfrac{3}{5}\\text{ of them play}\\\\ \\text{sport, and } \\dfrac{1}{4}\\text{ of those play tennis.}\\\\ \\text{How many play tennis?}",
+      "options": [
+        "10",
+        "24",
+        "34",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "3/5 of 40 = 24. 1/4 of 24 = 6.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Ella buys 3 pairs of socks for $4.95 each. She pays with a $20 note. Type her change in dollars.",
+      "latex": "\\text{Ella buys 3 pairs of socks for \\$4.95 each.}\\\\ \\text{She pays with a \\$20 note.}\\\\ \\text{Type her change in dollars.}",
+      "acceptedAnswers": [
+        "5.15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × 4.95 = 14.85. 20 − 14.85 = 5.15.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which has the greatest value?",
+      "latex": "\\text{Which has the greatest value?}",
+      "options": [
+        "-0.5^{2}",
+        "(-0.5)^{2}",
+        "(-0.5)^{3}",
+        "0.5^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "(−0.5)² = 0.25 and 0.5³ = 0.125. The other two are negative.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "−3/4 × □ = 1/2. What is the missing number?",
+      "latex": "-\\dfrac{3}{4}\\times\\square=\\dfrac{1}{2}\\text{. What is the missing number?}",
+      "options": [
+        "-\\dfrac{2}{3}",
+        "\\dfrac{2}{3}",
+        "-\\dfrac{3}{8}",
+        "\\dfrac{5}{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Divide 1/2 by −3/4: 1/2 × (−4/3) = −4/6 = −2/3.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Type the mean of −1.5, 2 and −3.5.",
+      "latex": "\\text{Type the mean of } -1.5\\text{, } 2\\text{ and } -3.5\\text{.}",
+      "acceptedAnswers": [
+        "-1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Total: −1.5 + 2 − 3.5 = −3. Then −3/3 = −1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Kim works out 48.2 × 0.51 and gets 245.82. Is this reasonable?",
+      "latex": "\\text{Kim works out } 48.2\\times0.51\\text{ and gets 245.82.}\\\\ \\text{Is this reasonable?}",
+      "options": [
+        "\\text{No, it should be about 2.5}",
+        "\\text{Yes, 50 × 5 is 250}",
+        "\\text{No, it should be about 25}",
+        "\\text{Yes, multiplying makes it bigger}"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.51 is about one half, and half of 48.2 is about 24. The decimal point is in the wrong place.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "How many 3/8 L bottles can be filled from a 6 L drum?",
+      "latex": "\\text{How many } \\dfrac{3}{8}\\text{ L bottles can be filled}\\\\ \\text{from a 6 L drum?}",
+      "options": [
+        "2",
+        "18",
+        "16",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 divided by 3/8 = 6 × 8/3 = 48/3 = 16.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Work out (−2)³ × 1/4 + 1.5.",
+      "latex": "\\text{Work out } (-2)^{3}\\times\\dfrac{1}{4}+1.5\\text{.}",
+      "acceptedAnswers": [
+        "-0.5",
+        "-1/2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "(−2)³ = −8. −8 × 1/4 = −2. Then −2 + 1.5 = −0.5.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "n is a number between 0 and 1. Which of these is the largest?",
+      "latex": "n\\text{ is a number between 0 and 1.}\\\\ \\text{Which of these is the largest?}",
+      "options": [
+        "\\dfrac{1}{n}",
+        "n",
+        "n^{2}",
+        "\\dfrac{n}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Try n = 0.5: 1/n = 2, n² = 0.25 and n/2 = 0.25. Dividing 1 by a number less than 1 gives more than 1.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A diver is at −4.2 m. She rises 1.5 m, then sinks 2.1 m. Where is she now?",
+      "latex": "\\text{A diver is at } -4.2\\text{ m.}\\\\ \\text{She rises 1.5 m, then sinks 2.1 m.}\\\\ \\text{Where is she now?}",
+      "options": [
+        "-3.6\\text{ m}",
+        "-7.8\\text{ m}",
+        "-0.6\\text{ m}",
+        "-4.8\\text{ m}"
+      ],
+      "correctIndex": 3,
+      "explanation": "−4.2 + 1.5 = −2.7. Then −2.7 − 2.1 = −4.8 m.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A tank is 2/3 full. After 20 L is used, it is 1/2 full. Type how many litres the full tank holds.",
+      "latex": "\\text{A tank is } \\dfrac{2}{3}\\text{ full.}\\\\ \\text{After 20 L is used, it is } \\dfrac{1}{2}\\text{ full.}\\\\ \\text{Type how many litres the full tank holds.}",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2/3 − 1/2 = 1/6 of the tank is 20 L. 6 × 20 = 120 L.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Which is the best estimate of (19.7 × 5.1)/0.48?",
+      "latex": "\\text{Which is the best estimate of } \\dfrac{19.7\\times5.1}{0.48}\\text{?}",
+      "options": [
+        "50",
+        "200",
+        "20",
+        "2000"
+      ],
+      "correctIndex": 1,
+      "explanation": "20 × 5 = 100, and 100/0.5 = 200.",
+      "estimatedSeconds": 70
+    }
+  ]
+}
