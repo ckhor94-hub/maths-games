@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "simp8-g-gauss-01",
@@ -768,7 +768,7 @@
         "18p"
       ],
       "correctIndex": 2,
-      "explanation": "3p/6 = 3p/6, which simplifies to p/2.",
+      "explanation": "3/6 = 1/2, so 3p/6 = p/2.",
       "estimatedSeconds": 70
     },
     {

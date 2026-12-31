@@ -52,7 +52,8 @@ Link format (topic and difficulty baked in; students get one link, no choices):
 Optional `&session=<code>` enables live teacher tracking (below).
 
 Topics so far (18 questions each, 12 general / 6 extension after relabelling, mixed
-multiple-choice + typed): `quadratics`, `linear-equations`, `percentages`.
+multiple-choice + typed): `quadratics`, `percentages`.
+The `linear-equations` sample was deleted 31 Dec 2026; use `linear-equations-year7` or `-year8`.
 Sample topics are awaiting Calvin's approval — do not treat them as approved
 for class until he says so.
 
@@ -127,7 +128,7 @@ Full schema is in the merged topic guide below. Essentials:
   shuffled on every load, Year 7 question line breaks re-wrapped
   15 Dec 2026, 10 Year 8 topics live).
   Dated change history is in repo-root `CHANGELOG.md`.
-- Sample topics (quadratics, linear-equations, percentages) awaiting Calvin's
+- Sample topics (quadratics, percentages) awaiting Calvin's
   approval.
 - Firebase rules tightened 2026-12-10 (no expiry). See master PROJECT-MEMORY.md and repo-root `firebase-rules.json`. Tracker records must keep `name` (max 40 chars) and `updatedAt`, session code max 40 chars, or writes get 401.
 
@@ -290,7 +291,7 @@ and scrolls. Enemy-select boss names reserve two-line height
 - 31 Dec 2026: `testing/layout-check.html?dir=<folder>&t=<slugs>&w=700|1280&band=extension|general`
   lays out every question in the battle panel and lists any that scroll or
   wrap. Add `&show=<id ending>` to see one. Not linked from the teacher page.
-- 31 Dec 2026 beta: column graphs and tree diagrams are drawn in KaTeX inside `latex`
+- 31 Dec 2026: column graphs and tree diagrams are drawn in KaTeX inside `latex`
   (`\rule` columns with `\raisebox` gridlines; nested arrays with `\nearrow` and
   `\searrow`). `prompt` describes the same display in words. A topic can be General
   only: `difficultyBands` is `["general"]`.

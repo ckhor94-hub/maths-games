@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "aq8-g-gauss-01",
@@ -182,16 +182,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A kite has diagonals of 12 cm and 9 cm. What is its area?",
-      "latex": "\\text{A kite has diagonals of 12 cm and 9 cm.}\\\\ \\text{What is its area?}",
+      "prompt": "A parallelogram has sides of 9 cm and 6 cm. What is its perimeter?",
+      "latex": "\\text{A parallelogram has sides of 9 cm and 6 cm.}\\\\ \\text{What is its perimeter?}",
       "options": [
-        "21\\text{ cm}^{2}",
-        "42\\text{ cm}^{2}",
-        "54\\text{ cm}^{2}",
-        "108\\text{ cm}^{2}"
+        "\\text{15 cm}",
+        "\\text{54 cm}",
+        "\\text{30 cm}",
+        "\\text{24 cm}"
       ],
       "correctIndex": 2,
-      "explanation": "A = ½ × 12 × 9 = 54 cm².",
+      "explanation": "Opposite sides are equal: 9 + 6 + 9 + 6 = 30 cm.",
       "estimatedSeconds": 45
     },
     {
@@ -216,16 +216,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A trapezium has parallel sides of 3 cm and 7 cm and a height of 5 cm. What is its area?",
-      "latex": "\\text{A trapezium has parallel sides of 3 cm and 7 cm}\\\\ \\text{and a height of 5 cm. What is its area?}",
+      "prompt": "Each side of a rhombus is 7 cm long. What is its perimeter?",
+      "latex": "\\text{Each side of a rhombus is 7 cm long.}\\\\ \\text{What is its perimeter?}",
       "options": [
-        "105\\text{ cm}^{2}",
-        "25\\text{ cm}^{2}",
-        "50\\text{ cm}^{2}",
-        "15\\text{ cm}^{2}"
+        "\\text{14 cm}",
+        "\\text{28 cm}",
+        "\\text{49 cm}",
+        "\\text{21 cm}"
       ],
       "correctIndex": 1,
-      "explanation": "A = ½ × 10 × 5 = 25 cm².",
+      "explanation": "All 4 sides are equal: 4 × 7 = 28 cm.",
       "estimatedSeconds": 45
     },
     {
@@ -304,14 +304,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A kite has diagonals of 16 cm and 5 cm. Type its area in cm².",
-      "latex": "\\text{A kite has diagonals of 16 cm and 5 cm.}\\\\ \\text{Type its area in cm².}",
+      "prompt": "A kite has two sides of 5 cm and two sides of 8 cm. Type its perimeter in cm.",
+      "latex": "\\text{A kite has two sides of}\\\\ \\text{5 cm and two sides of 8 cm.}\\\\ \\text{Type its perimeter in cm.}",
       "acceptedAnswers": [
-        "40"
+        "26"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A = ½ × 16 × 5 = 40 cm².",
+      "explanation": "2 × 5 + 2 × 8 = 10 + 16 = 26 cm.",
       "estimatedSeconds": 45
     },
     {
@@ -390,16 +390,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A floor tile is a rhombus with diagonals of 20 cm and 15 cm. What is its area?",
-      "latex": "\\text{A floor tile is a rhombus with diagonals of 20 cm}\\\\ \\text{and 15 cm. What is its area?}",
+      "prompt": "A trapezium has parallel sides of 10 cm and 16 cm. Its other two sides are 5 cm each and its height is 4 cm. What is its perimeter?",
+      "latex": "\\text{A trapezium has parallel sides of 10 cm and 16 cm.}\\\\ \\text{Its other two sides are 5 cm}\\\\ \\text{each and its height is 4 cm.}\\\\ \\text{What is its perimeter?}",
       "options": [
-        "300\\text{ cm}^{2}",
-        "150\\text{ cm}^{2}",
-        "70\\text{ cm}^{2}",
-        "35\\text{ cm}^{2}"
+        "\\text{52 cm}",
+        "\\text{36 cm}",
+        "\\text{26 cm}",
+        "\\text{40 cm}"
       ],
       "correctIndex": 1,
-      "explanation": "A = ½ × 20 × 15 = 150 cm².",
+      "explanation": "Add the four sides: 10 + 16 + 5 + 5 = 36 cm. The height is not a side.",
       "estimatedSeconds": 55
     },
     {
@@ -547,16 +547,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A floor tile is a parallelogram with a base of 30 cm and a height of 20 cm. What is its area?",
-      "latex": "\\text{A floor tile is a parallelogram with a base of}\\\\ \\text{30 cm and a height of 20 cm. What is its area?}",
+      "prompt": "A parallelogram has a base of 12 cm, a slant side of 5 cm and a perpendicular height of 4 cm. What is its perimeter?",
+      "latex": "\\text{A parallelogram has a base of 12 cm, a slant}\\\\ \\text{side of 5 cm and a perpendicular height of 4 cm.}\\\\ \\text{What is its perimeter?}",
       "options": [
-        "100\\text{ cm}^{2}",
-        "1200\\text{ cm}^{2}",
-        "600\\text{ cm}^{2}",
-        "300\\text{ cm}^{2}"
+        "\\text{32 cm}",
+        "\\text{48 cm}",
+        "\\text{34 cm}",
+        "\\text{17 cm}"
       ],
       "correctIndex": 2,
-      "explanation": "A = 30 × 20 = 600 cm².",
+      "explanation": "Use the slant side, not the height: 2 × (12 + 5) = 34 cm.",
       "estimatedSeconds": 55
     },
     {
@@ -565,14 +565,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A road sign is a rhombus. Both diagonals are 90 cm long. Type its area in cm².",
-      "latex": "\\text{A road sign is a rhombus.}\\\\ \\text{Both diagonals are 90 cm long.}\\\\ \\text{Type its area in cm².}",
+      "prompt": "A rhombus has a perimeter of 52 cm. Type the length of each side in cm.",
+      "latex": "\\text{A rhombus has a perimeter of 52 cm.}\\\\ \\text{Type the length of each side in cm.}",
       "acceptedAnswers": [
-        "4050"
+        "13"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A = ½ × 90 × 90 = 4050 cm².",
+      "explanation": "4 equal sides: 52/4 = 13 cm.",
       "estimatedSeconds": 55
     },
     {
@@ -789,16 +789,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A rhombus has diagonals of 10 cm and 24 cm. What is its area?",
-      "latex": "\\text{A rhombus has diagonals of 10 cm and 24 cm.}\\\\ \\text{What is its area?}",
+      "prompt": "The diagonals of a rhombus are 6 cm and 8 cm. They cut each other in half at right angles. What is the perimeter of the rhombus?",
+      "latex": "\\text{The diagonals of a rhombus are 6 cm and 8 cm.}\\\\ \\text{They cut each other in half at right angles.}\\\\ \\text{What is the perimeter of the rhombus?}",
       "options": [
-        "34\\text{ cm}^{2}",
-        "60\\text{ cm}^{2}",
-        "120\\text{ cm}^{2}",
-        "240\\text{ cm}^{2}"
+        "\\text{28 cm}",
+        "\\text{24 cm}",
+        "\\text{20 cm}",
+        "\\text{14 cm}"
       ],
       "correctIndex": 2,
-      "explanation": "A = ½ × 10 × 24 = 120 cm².",
+      "explanation": "Half the diagonals are 3 cm and 4 cm. Side² = 9 + 16 = 25, so each side is 5 cm. 4 × 5 = 20 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -825,14 +825,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A kite has diagonals of 18 cm and 11 cm. Type its area in cm².",
-      "latex": "\\text{A kite has diagonals of 18 cm and 11 cm.}\\\\ \\text{Type its area in cm².}",
+      "prompt": "A parallelogram has a perimeter of 40 cm. One side is 12 cm. Type the length of the side next to it in cm.",
+      "latex": "\\text{A parallelogram has a perimeter of 40 cm.}\\\\ \\text{One side is 12 cm.}\\\\ \\text{Type the length of the side next to it in cm.}",
       "acceptedAnswers": [
-        "99"
+        "8"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A = ½ × 18 × 11 = 99 cm².",
+      "explanation": "Two sides next to each other add to 40/2 = 20 cm. 20 − 12 = 8 cm.",
       "estimatedSeconds": 70
     },
     {
@@ -859,16 +859,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A shape is a parallelogram with base 6 cm and height 4 cm joined to a 6 cm by 2 cm rectangle. What is its total area?",
-      "latex": "\\text{A shape is a parallelogram with base 6 cm and}\\\\ \\text{height 4 cm joined to a 6 cm by 2 cm rectangle.}\\\\ \\text{What is its total area?}",
+      "prompt": "A kite has a perimeter of 34 cm. Its two longer sides are 10 cm each. How long is each shorter side?",
+      "latex": "\\text{A kite has a perimeter of 34 cm.}\\\\ \\text{Its two longer sides are 10 cm each.}\\\\ \\text{How long is each shorter side?}",
       "options": [
-        "48\\text{ cm}^{2}",
-        "12\\text{ cm}^{2}",
-        "24\\text{ cm}^{2}",
-        "36\\text{ cm}^{2}"
+        "\\text{14 cm}",
+        "\\text{24 cm}",
+        "\\text{12 cm}",
+        "\\text{7 cm}"
       ],
       "correctIndex": 3,
-      "explanation": "24 + 12 = 36 cm².",
+      "explanation": "34 − 20 = 14 cm for the two shorter sides. 14/2 = 7 cm.",
       "estimatedSeconds": 70
     },
     {

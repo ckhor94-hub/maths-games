@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "eqn8-g-gauss-01",
@@ -182,8 +182,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "What is the first step to solve −3x + 8 = −1?",
-      "latex": "\\text{What is the first step to solve } {-}3x+8=-1\\text{?}",
+      "prompt": "What is the best first step to solve −3x + 8 = −1?",
+      "latex": "\\text{What is the best first step to solve } {-}3x+8=-1\\text{?}",
       "options": [
         "\\text{Multiply both sides by }{-}3",
         "\\text{Divide both sides by 3}",
@@ -252,14 +252,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Solve x/5 + 3 = −1. Type the value of x.",
-      "latex": "\\text{Solve }\\dfrac{x}{5}+3=-1\\text{.}\\\\ \\text{Type the value of } x\\text{.}",
+      "prompt": "Eve tests x = 4 in the equation 5x − 6 = 19. She substitutes into the left side. Type the value she should get.",
+      "latex": "\\text{Eve tests } x=4\\text{ in the equation } 5x-6=19\\text{.}\\\\ \\text{She substitutes into the left side.}\\\\ \\text{Type the value she should get.}",
       "acceptedAnswers": [
-        "-20"
+        "14"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Subtract 3: x/5 = −4. Multiply by 5: x = −20.",
+      "explanation": "5 × 4 − 6 = 14. This is not 19, so x = 4 is not the solution.",
       "estimatedSeconds": 45
     },
     {
@@ -286,16 +286,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve 8x + 20 = 4.",
-      "latex": "\\text{Solve }8x+20=4\\text{.}",
+      "prompt": "Which working shows that x = −2 is the solution of 8x + 20 = 4?",
+      "latex": "\\text{Which working shows that } x=-2\\text{ is the}\\\\ \\text{solution of } 8x+20=4\\text{?}",
       "options": [
-        "x=-3",
-        "x=3",
-        "x=-2",
-        "x=\\dfrac{1}{2}"
+        "8(2)+20=36",
+        "8-2+20=26",
+        "8(-2)+20=4",
+        "4(-2)+20=12"
       ],
       "correctIndex": 2,
-      "explanation": "Subtract 20: 8x = −16. Divide by 8: x = −2.",
+      "explanation": "Put −2 in place of x: 8 × (−2) + 20 = −16 + 20 = 4. Both sides are equal.",
       "estimatedSeconds": 45
     },
     {
@@ -476,8 +476,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "To solve (x + 5)/3 = 4, what should you do first?",
-      "latex": "\\text{To solve } \\dfrac{x+5}{3}=4\\text{, what should you do first?}",
+      "prompt": "To solve (x + 5)/3 = 4, what is the best first step?",
+      "latex": "\\text{To solve } \\dfrac{x+5}{3}=4\\text{, what is the best first step?}",
       "options": [
         "\\text{Subtract 5}",
         "\\text{Multiply both sides by 3}",
@@ -546,16 +546,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve 2x + 5 + 3x = 30.",
-      "latex": "\\text{Solve }2x+5+3x=30\\text{.}",
+      "prompt": "Nia solves 2x + 5 + 3x = 30 and gets x = 7. What does checking by substitution show?",
+      "latex": "\\text{Nia solves } 2x+5+3x=30\\text{ and gets } x=7\\text{.}\\\\ \\text{What does checking by substitution show?}",
       "options": [
-        "x=6",
-        "x=5",
-        "x=7",
-        "x=25"
+        "\\text{The left side is 30, so she is right}",
+        "\\text{The left side is 40, so she is wrong}",
+        "\\text{The left side is 35, so she is wrong}",
+        "\\text{You can’t check an answer}"
       ],
       "correctIndex": 1,
-      "explanation": "Collect like terms: 5x + 5 = 30. Subtract 5: 5x = 25. So x = 5.",
+      "explanation": "2 × 7 + 5 + 3 × 7 = 14 + 5 + 21 = 40, not 30. The solution is x = 5.",
       "estimatedSeconds": 55
     },
     {
@@ -598,16 +598,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve 9x − 4x − 6 = 14.",
-      "latex": "\\text{Solve }9x-4x-6=14\\text{.}",
+      "prompt": "Substitute x = 4 to test each equation. Which one has the solution x = 4?",
+      "latex": "\\text{Substitute } x=4\\text{ to test each equation.}\\\\ \\text{Which one has the solution } x=4\\text{?}",
       "options": [
-        "x=4",
-        "x=2",
-        "x=\\dfrac{20}{13}",
-        "x=\\dfrac{8}{5}"
+        "9x-4x-6=14",
+        "9x-4x+6=14",
+        "9x+4x-6=14",
+        "9x-4x-6=-14"
       ],
       "correctIndex": 0,
-      "explanation": "Collect like terms: 5x − 6 = 14. Add 6: 5x = 20. So x = 4.",
+      "explanation": "9 × 4 − 4 × 4 − 6 = 36 − 16 − 6 = 14, so both sides are equal.",
       "estimatedSeconds": 55
     },
     {
@@ -708,7 +708,7 @@
         "\\text{No, because }5(-2)+13=-3",
         "\\text{Yes, because }5(-2)+13=3",
         "\\text{No, because }5(-2)+13=23",
-        "\\text{Yes, because }{-}10=13"
+        "\\text{No, a solution can’t be negative}"
       ],
       "correctIndex": 1,
       "explanation": "Substitute: 5 × (−2) + 13 = −10 + 13 = 3. Both sides are equal, so x = −2 is a solution.",
@@ -788,16 +788,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A phone costs 35 dollars a month plus a 90 dollar start fee. After m months the total paid is 405 dollars. Find m.",
-      "latex": "\\text{A phone costs 35 dollars a month}\\\\ \\text{plus a 90 dollar start fee.}\\\\ \\text{After } m\\text{ months the total paid is 405 dollars.}\\\\ \\text{Find }m\\text{.}",
+      "prompt": "A phone plan costs $35 a month plus a $90 start fee. Jo says 10 months cost $405. Which check is correct?",
+      "latex": "\\text{A phone plan costs \\$35 a}\\\\ \\text{month plus a \\$90 start fee.}\\\\ \\text{Jo says 10 months cost \\$405.}\\\\ \\text{Which check is correct?}",
       "options": [
-        "m=14",
-        "m=12",
-        "m=9",
-        "m=11"
+        "35\\times10+90=405\\text{, so Jo is right}",
+        "35+10+90=135\\text{, so Jo is wrong}",
+        "35\\times10+90=440\\text{, so Jo is wrong}",
+        "35\\times10=350\\text{, so Jo is right}"
       ],
       "correctIndex": 2,
-      "explanation": "35m + 90 = 405. Subtract 90: 35m = 315. Divide by 35: m = 9.",
+      "explanation": "35 × 10 + 90 = 350 + 90 = 440, not 405. The answer is 9 months: 35 × 9 + 90 = 405.",
       "estimatedSeconds": 70
     },
     {
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A taxi charges 5 dollars plus 2 dollars per kilometre. A ride costs 31 dollars. Which equation is correct?",
-      "latex": "\\text{A taxi charges 5 dollars}\\\\ \\text{plus 2 dollars per kilometre.}\\\\ \\text{A ride costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
+      "prompt": "A taxi charges 5 dollars plus 2 dollars per kilometre. A ride of k kilometres costs 31 dollars. Which equation is correct?",
+      "latex": "\\text{A taxi charges 5 dollars}\\\\ \\text{plus 2 dollars per kilometre.}\\\\ \\text{A ride of } k\\text{ kilometres costs 31 dollars.}\\\\ \\text{Which equation is correct?}",
       "options": [
         "5+2k=31",
         "2+5k=31",
@@ -858,16 +858,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Solve the equation from the taxi ride: 5 + 2k = 31.",
-      "latex": "\\text{Solve the equation from the taxi ride: } 5+2k=31\\text{.}",
+      "prompt": "A taxi ride of k km costs $31, so 5 + 2k = 31. Which check shows that k = 13 is correct?",
+      "latex": "\\text{A taxi ride of } k\\text{ km costs \\$31, so } 5+2k=31\\text{.}\\\\ \\text{Which check shows that } k=13\\text{ is correct?}",
       "options": [
-        "k=26",
-        "k=13",
-        "k=18",
-        "k=\\dfrac{31}{7}"
+        "5+13=18",
+        "5+2(13)=31",
+        "2(5)+13=23",
+        "(5+2)13=91"
       ],
       "correctIndex": 1,
-      "explanation": "Subtract 5: 2k = 26. Divide by 2: k = 13.",
+      "explanation": "Put 13 in place of k: 5 + 2 × 13 = 5 + 26 = 31.",
       "estimatedSeconds": 70
     },
     {

@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "tep8-g-gauss-01",
@@ -219,14 +219,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A fair spinner numbered 1 to 4 is spun twice. Type how many outcomes there are.",
-      "latex": "\\text{A fair spinner numbered 1 to 4 is spun twice.}\\\\ \\text{Type how many outcomes there are.}",
+      "prompt": "The tree diagram shows a coin toss, then a spin of a spinner. Tree diagram: H or T, then 1, 2 or 3. Type how many outcomes there are.",
+      "latex": "\\text{The tree diagram shows a coin toss, then a}\\\\ \\text{spin of a spinner.}\\\\ \\begin{array}{l} \\nearrow\\ \\text{H}\\ \\begin{array}{l} \\nearrow\\ 1\\\\ \\rightarrow\\ 2\\\\ \\searrow\\ 3 \\end{array}\\\\ \\searrow\\ \\text{T}\\ \\begin{array}{l} \\nearrow\\ 1\\\\ \\rightarrow\\ 2\\\\ \\searrow\\ 3 \\end{array} \\end{array}\\\\ \\text{Type how many outcomes there are.}",
       "acceptedAnswers": [
-        "16"
+        "6"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "4 × 4 = 16 outcomes.",
+      "explanation": "Count the ends of the branches: H1, H2, H3, T1, T2, T3.",
       "estimatedSeconds": 45
     },
     {
@@ -253,16 +253,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "You choose a sandwich (ham or egg) and a drink (juice, milk or water). How many choices are there?",
-      "latex": "\\text{You choose a sandwich (ham or egg)}\\\\ \\text{and a drink (juice, milk or water).}\\\\ \\text{How many choices are there?}",
+      "prompt": "The tree diagram shows a coin tossed twice. Tree diagram: H (upper) or T (lower), then H (upper) or T (lower). Which outcome do you get if you follow the lower branch, then the upper branch?",
+      "latex": "\\text{The tree diagram shows a coin tossed twice.}\\\\ \\begin{array}{l} \\nearrow\\ \\text{H}\\ \\begin{array}{l} \\nearrow\\ \\text{H}\\\\ \\searrow\\ \\text{T} \\end{array}\\\\ \\searrow\\ \\text{T}\\ \\begin{array}{l} \\nearrow\\ \\text{H}\\\\ \\searrow\\ \\text{T} \\end{array} \\end{array}\\\\ \\text{Which outcome do you get if you follow the lower}\\\\ \\text{branch, then the upper branch?}",
       "options": [
-        "3",
-        "5",
-        "8",
-        "6"
+        "\\text{HT}",
+        "\\text{TT}",
+        "\\text{HH}",
+        "\\text{TH}"
       ],
       "correctIndex": 3,
-      "explanation": "2 × 3 = 6 choices.",
+      "explanation": "The lower branch is T. The upper branch after it is H, so the outcome is TH.",
       "estimatedSeconds": 45
     },
     {
@@ -373,16 +373,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Two dice are rolled. What is the probability that the total is 10?",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that the total is 10?}",
+      "prompt": "A fair coin is tossed twice. What is the probability of at least one tail?",
+      "latex": "\\text{A fair coin is tossed twice.}\\\\ \\text{What is the probability of at least one tail?}",
       "options": [
-        "\\dfrac{1}{36}",
-        "\\dfrac{1}{12}",
-        "\\dfrac{1}{10}",
-        "\\dfrac{1}{6}"
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{2}{3}"
       ],
       "correctIndex": 1,
-      "explanation": "(4, 6), (5, 5), (6, 4): 3 of 36 = 1/12.",
+      "explanation": "At least one tail means one or two tails: HT, TH, TT. 3 of 4.",
       "estimatedSeconds": 55
     },
     {
@@ -461,16 +461,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Two dice are rolled. What is the probability that both show an even number?",
-      "latex": "\\text{Two dice are rolled.}\\\\ \\text{What is the probability that both show}\\\\ \\text{an even number?}",
+      "prompt": "A fair coin is tossed and a fair die is rolled. What is the probability of a head or a 6 (or both)?",
+      "latex": "\\text{A fair coin is tossed and a fair die is rolled.}\\\\ \\text{What is the probability of a head or}\\\\ \\text{a 6 (or both)?}",
       "options": [
-        "\\dfrac{1}{4}",
-        "\\dfrac{1}{6}",
-        "\\dfrac{1}{3}",
+        "\\dfrac{7}{12}",
+        "\\dfrac{2}{3}",
+        "\\dfrac{1}{12}",
         "\\dfrac{1}{2}"
       ],
       "correctIndex": 0,
-      "explanation": "3 × 3 = 9 of 36 = 1/4.",
+      "explanation": "H1, H2, H3, H4, H5, H6 and T6: 7 of 12. H6 is counted once.",
       "estimatedSeconds": 55
     },
     {
@@ -636,14 +636,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Ana picks a shirt from 3 shirts and pants from 2 pairs, at random. Type the probability she picks one particular outfit. Type a fraction in simplest form.",
-      "latex": "\\text{Ana picks a shirt from 3 shirts}\\\\ \\text{and pants from 2 pairs, at random.}\\\\ \\text{Type the probability she}\\\\ \\text{picks one particular outfit.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "The tree diagram shows a random shirt (red or blue), then a random hat (white, green or yellow). Tree diagram: R or B, then W, G or Y. Type the probability of BW as a fraction.",
+      "latex": "\\text{The tree diagram shows a random shirt (red or}\\\\ \\text{blue), then a random hat (white, green or yellow).}\\\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array}\\\\ \\searrow\\ \\text{B}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array} \\end{array}\\\\ \\text{Type the probability of BW as a fraction.}",
       "acceptedAnswers": [
         "1/6"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3 × 2 = 6 outfits, so 1/6.",
+      "explanation": "There are 6 ends on the tree and BW is 1 of them: 1/6.",
       "estimatedSeconds": 55
     },
     {
@@ -739,16 +739,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A café sells 2 drinks (coffee, tea) and 3 cakes (muffin, slice, tart). You pick one of each at random. What is the probability of coffee and a muffin?",
-      "latex": "\\text{A café sells 2 drinks (coffee, tea)}\\\\ \\text{and 3 cakes (muffin, slice, tart).}\\\\ \\text{You pick one of each at random.}\\\\ \\text{What is the probability of coffee and a muffin?}",
+      "prompt": "A spinner is half red (R) and half blue (B). The tree diagram shows two spins. Tree diagram: R or B, then R or B. What is the probability that both spins are the same colour?",
+      "latex": "\\text{A spinner is half red (R) and half blue (B).}\\\\ \\text{The tree diagram shows two spins.}\\\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\\\ \\searrow\\ \\text{B} \\end{array}\\\\ \\searrow\\ \\text{B}\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\\\ \\searrow\\ \\text{B} \\end{array} \\end{array}\\\\ \\text{What is the probability that both spins are}\\\\ \\text{the same colour?}",
       "options": [
+        "\\dfrac{1}{4}",
+        "\\dfrac{1}{2}",
         "\\dfrac{1}{3}",
-        "\\dfrac{1}{6}",
-        "\\dfrac{1}{5}",
-        "\\dfrac{1}{2}"
+        "\\dfrac{3}{4}"
       ],
       "correctIndex": 1,
-      "explanation": "2 × 3 = 6 pairs; coffee and muffin is 1 of them.",
+      "explanation": "RR and BB: 2 of the 4 outcomes = 1/2.",
       "estimatedSeconds": 70
     },
     {
@@ -791,16 +791,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A code has two digits. Each digit is 1, 2 or 3. How many codes are possible?",
-      "latex": "\\text{A code has two digits. Each digit is 1, 2 or 3.}\\\\ \\text{How many codes are possible?}",
+      "prompt": "Two fair dice are rolled. What is the probability that at least one die shows a 6?",
+      "latex": "\\text{Two fair dice are rolled.}\\\\ \\text{What is the probability that at least one}\\\\ \\text{die shows a 6?}",
       "options": [
-        "9",
-        "6",
-        "3",
-        "27"
+        "\\dfrac{11}{36}",
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{36}",
+        "\\dfrac{5}{18}"
       ],
       "correctIndex": 0,
-      "explanation": "3 × 3 = 9.",
+      "explanation": "6 outcomes have a 6 first and 6 have a 6 second. (6, 6) is in both lists, so 6 + 6 − 1 = 11 of 36.",
       "estimatedSeconds": 70
     },
     {
@@ -932,14 +932,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "An ice cream shop has 4 flavours and 2 kinds of cone. Type how many flavour-and-cone choices there are.",
-      "latex": "\\text{An ice cream shop has 4}\\\\ \\text{flavours and 2 kinds of cone.}\\\\ \\text{Type how many flavour-and-cone choices there are.}",
+      "prompt": "A fair coin is tossed and a fair die is rolled. Type the probability of a head or a 6, but not both. Type a fraction in simplest form.",
+      "latex": "\\text{A fair coin is tossed and a fair die is rolled.}\\\\ \\text{Type the probability of a}\\\\ \\text{head or a 6, but not both.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
-        "8"
+        "1/2",
+        "0.5"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "4 × 2 = 8.",
+      "explanation": "H1, H2, H3, H4, H5 and T6: 6 of 12 = 1/2. H6 is left out because it is both.",
       "estimatedSeconds": 70
     },
     {

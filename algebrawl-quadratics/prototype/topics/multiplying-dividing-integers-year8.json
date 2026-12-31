@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "int8-g-gauss-01",
@@ -736,8 +736,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A diver goes down 6 m each minute. Where is the diver after 7 minutes, starting at the surface?",
-      "latex": "\\text{A diver goes down 6 m each minute.}\\\\ \\text{Where is the diver after 7 minutes, starting}\\\\ \\text{at the surface?}",
+      "prompt": "A diver goes down 6 m each minute. What is the diver’s position after 7 minutes, starting at the surface? Use negative numbers for below the surface.",
+      "latex": "\\text{A diver goes down 6 m each minute.}\\\\ \\text{What is the diver’s position after}\\\\ \\text{7 minutes, starting at the surface?}\\\\ \\text{Use negative numbers for below the surface.}",
       "options": [
         "-13\\text{ m}",
         "-42\\text{ m}",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is the score for Sam?",
-      "latex": "\\text{In a quiz, a right answer scores}\\\\ \\text{3 and a wrong answer scores } {-}2\\text{.}\\\\ \\text{Sam gets 4 right and 5 wrong.}\\\\ \\text{What is the score for Sam?}",
+      "prompt": "In a quiz, a right answer scores 3 and a wrong answer scores −2. Sam gets 4 right and 5 wrong. What is Sam’s score?",
+      "latex": "\\text{In a quiz, a right answer scores 3 and a wrong}\\\\ \\text{answer scores } {-}2\\text{. Sam gets 4 right and 5 wrong.}\\\\ \\text{What is Sam’s score?}",
       "options": [
         "-2",
         "2",

@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "lin8-g-gauss-01",
@@ -580,8 +580,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "What do y = 3x + 2, y = 3x and y = 3x − 7 have in common?",
-      "latex": "\\text{What do } y=3x+2\\text{, } y=3x\\text{ and } y=3x-7\\text{ have in common?}",
+      "prompt": "What do the lines y = 3x + 2, y = 3x and y = 3x − 7 have in common?",
+      "latex": "\\text{What do the lines } y=3x+2,\\ y=3x\\\\ \\text{and } y=3x-7\\text{ have in common?}",
       "options": [
         "\\text{All are horizontal}",
         "\\text{The same steepness}",
@@ -616,14 +616,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "y = 2x − 3 and y = x + 1 meet where x = □. Type the missing number.",
-      "latex": "y=2x-3\\text{ and } y=x+1\\text{ meet where } x=\\square\\text{.}\\\\ \\text{Type the missing number.}",
+      "prompt": "The lines y = 2x − 3 and y = x + 1 meet where y = 5. Type the x value there.",
+      "latex": "\\text{The lines } y=2x-3\\text{ and } y=x+1\\text{ meet where } y=5\\text{.}\\\\ \\text{Type the } x\\text{ value there.}",
       "acceptedAnswers": [
         "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2x − 3 = x + 1 gives x = 4.",
+      "explanation": "x + 1 = 5, so x = 4. Check: 2(4) − 3 = 5.",
       "estimatedSeconds": 55
     },
     {
@@ -757,7 +757,7 @@
       "prompt": "A gym costs C = 3n + 10 dollars for n visits. What does the 10 mean?",
       "latex": "\\text{A gym costs } C=3n+10\\text{ dollars for } n\\text{ visits.}\\\\ \\text{What does the 10 mean?}",
       "options": [
-        "\\text{A fixed joining fee of \\$10}",
+        "\\text{A fixed fee of \\$10}",
         "\\text{\\$10 per visit}",
         "\\text{The total cost}",
         "\\text{10 visits}"
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A car has 50 L of fuel and uses 8 L per 100 km. Which rule gives the fuel F L after d hundred km?",
-      "latex": "\\text{A car has 50 L of fuel and uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel } F\\text{ L after } d\\text{ hundred km?}",
+      "prompt": "A car has 50 L of fuel and uses 8 L per 100 km. Which rule gives the fuel left, F litres, after travelling d hundred kilometres?",
+      "latex": "\\text{A car has 50 L of fuel and uses 8 L per 100 km.}\\\\ \\text{Which rule gives the fuel left, } F\\text{ litres, after}\\\\ \\text{travelling } d\\text{ hundred kilometres?}",
       "options": [
         "F=8d+50",
         "F=42d",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Gym A costs $10 per visit. Gym B costs $30 plus $5 per visit. When do they cost the same?",
-      "latex": "\\text{Gym A costs \\$10 per visit.}\\\\ \\text{Gym B costs \\$30 plus \\$5 per visit.}\\\\ \\text{When do they cost the same?}",
+      "prompt": "Gym A costs $10 per visit. Gym B costs $30 plus $5 per visit. Test each option. When do they cost the same?",
+      "latex": "\\text{Gym A costs \\$10 per visit.}\\\\ \\text{Gym B costs \\$30 plus \\$5 per visit.}\\\\ \\text{Test each option. When do they cost the same?}",
       "options": [
         "\\text{At 30 visits}",
         "\\text{At 6 visits}",
@@ -901,7 +901,7 @@
         "\\text{At 5 visits}"
       ],
       "correctIndex": 1,
-      "explanation": "10n = 30 + 5n gives 5n = 30, so n = 6.",
+      "explanation": "At 6 visits, A costs 10 × 6 = $60 and B costs 30 + 5 × 6 = $60.",
       "estimatedSeconds": 70
     },
     {

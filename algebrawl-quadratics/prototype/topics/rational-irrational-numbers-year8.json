@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "rat8-g-gauss-01",
@@ -182,16 +182,16 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Write 0.7̇ as a fraction.",
-      "latex": "\\text{Write } 0.\\dot{7}\\text{ as a fraction.}",
+      "prompt": "Which symbol makes this true? −0.7 □ −0.2",
+      "latex": "\\text{Which symbol makes this true? } -0.7\\ \\square\\ -0.2",
       "options": [
-        "\\dfrac{7}{9}",
-        "\\dfrac{77}{100}",
-        "\\dfrac{1}{7}",
-        "\\dfrac{7}{10}"
+        "<",
+        ">",
+        "=",
+        "\\geq"
       ],
       "correctIndex": 0,
-      "explanation": "One repeating digit goes over 9: 0.777… = 7/9.",
+      "explanation": "−0.7 is to the left of −0.2 on a number line, so −0.7 < −0.2.",
       "estimatedSeconds": 45
     },
     {
@@ -252,14 +252,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Write 0.1̇ as a fraction. Type the fraction in simplest form.",
-      "latex": "\\text{Write } 0.\\dot{1}\\text{ as a fraction.}\\\\ \\text{Type the fraction in simplest form.}",
+      "prompt": "Write 105% as a decimal.",
+      "latex": "\\text{Write 105\\% as a decimal.}",
       "acceptedAnswers": [
-        "1/9"
+        "1.05"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "0.111… = 1/9.",
+      "explanation": "105% = 105/100 = 1.05. It is more than 1.",
       "estimatedSeconds": 45
     },
     {
@@ -442,16 +442,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which of these is an irrational number?",
-      "latex": "\\text{Which of these is an irrational number?}",
+      "prompt": "Which value of n makes n ≤ −2 true?",
+      "latex": "\\text{Which value of } n\\text{ makes } n\\leq-2\\text{ true?}",
       "options": [
-        "\\sqrt{25}",
-        "0.\\dot{3}",
-        "-4",
-        "\\sqrt{10}"
+        "-1.9",
+        "0",
+        "2",
+        "-2"
       ],
       "correctIndex": 3,
-      "explanation": "10 is not a square number, so √10 is irrational.",
+      "explanation": "≤ means less than or equal to. −2 is equal to −2, so it works. The others are greater than −2.",
       "estimatedSeconds": 55
     },
     {
@@ -512,14 +512,15 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Round 5/9 to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\dfrac{5}{9}\\text{ to 2 decimal places. Type the decimal.}",
+      "prompt": "Which is larger, 130% or 1.25? Type the larger number as a decimal.",
+      "latex": "\\text{Which is larger, 130\\% or 1.25?}\\\\ \\text{Type the larger number as a decimal.}",
       "acceptedAnswers": [
-        "0.56"
+        "1.3",
+        "130%"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "5/9 = 0.555… Round up: 0.56.",
+      "explanation": "130% = 1.3, and 1.3 > 1.25.",
       "estimatedSeconds": 55
     },
     {
@@ -528,16 +529,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Round 0.3̇6̇ to 2 decimal places.",
-      "latex": "\\text{Round } 0.\\dot{3}\\dot{6}\\text{ to 2 decimal places.}",
+      "prompt": "Which statement is true?",
+      "latex": "\\text{Which statement is true?}",
       "options": [
-        "0.37",
-        "0.3",
-        "0.4",
-        "0.36"
+        "\\dfrac{3}{8}>0.4",
+        "\\sqrt{10}<3",
+        "2^{3}<7",
+        "45\\%>0.4"
       ],
       "correctIndex": 3,
-      "explanation": "0.363636… The third decimal place is 3, so round down: 0.36.",
+      "explanation": "45% = 0.45, which is more than 0.4. The others are false: 3/8 = 0.375, √10 is more than 3 and 2³ = 8.",
       "estimatedSeconds": 55
     },
     {
@@ -598,16 +599,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "What is √64?",
-      "latex": "\\text{What is } \\sqrt{64}\\text{?}",
+      "prompt": "Which is larger, 2³ or √63?",
+      "latex": "\\text{Which is larger, } 2^{3}\\text{ or } \\sqrt{63}\\text{?}",
       "options": [
-        "16",
-        "8",
-        "4",
-        "32"
+        "\\sqrt{63}",
+        "2^{3}",
+        "\\text{They are equal}",
+        "\\text{You can’t tell}"
       ],
       "correctIndex": 1,
-      "explanation": "8 × 8 = 64.",
+      "explanation": "2³ = 8 and √64 = 8. √63 is a little less than √64, so 2³ is larger.",
       "estimatedSeconds": 55
     },
     {
@@ -616,14 +617,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Work out √144.",
-      "latex": "\\text{Work out } \\sqrt{144}\\text{.}",
+      "prompt": "Which is larger, 3² or √80? Type the larger one as a whole number.",
+      "latex": "\\text{Which is larger, } 3^{2}\\text{ or } \\sqrt{80}\\text{?}\\\\ \\text{Type the larger one as a whole number.}",
       "acceptedAnswers": [
-        "12"
+        "9"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "12 × 12 = 144.",
+      "explanation": "3² = 9 and √81 = 9. √80 is a little less than √81, so 3² = 9 is larger.",
       "estimatedSeconds": 55
     },
     {
@@ -632,10 +633,10 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "In which decimal does the pattern of zeros keep growing, so it never repeats?",
-      "latex": "\\text{In which decimal does the pattern of zeros keep}\\\\ \\text{growing, so it never repeats?}",
+      "prompt": "Which decimal is irrational?",
+      "latex": "\\text{Which decimal is irrational?}",
       "options": [
-        "0.1010",
+        "0.1011",
         "0.\\dot{1}\\dot{0}",
         "0.101001000100001\\ldots",
         "0.101"
@@ -811,13 +812,13 @@
       "prompt": "Which list is in order, smallest first?",
       "latex": "\\text{Which list is in order, smallest first?}",
       "options": [
-        "0.2,\\ 0.25,\\ 0.\\dot{2}",
-        "0.25,\\ 0.\\dot{2},\\ 0.2",
-        "0.2,\\ 0.\\dot{2},\\ 0.25",
-        "0.\\dot{2},\\ 0.2,\\ 0.25"
+        "450\\%,\\ \\sqrt{20},\\ 2^{2}",
+        "\\sqrt{20},\\ 2^{2},\\ 450\\%",
+        "2^{2},\\ \\sqrt{20},\\ 450\\%",
+        "2^{2},\\ 450\\%,\\ \\sqrt{20}"
       ],
       "correctIndex": 2,
-      "explanation": "0.2 < 0.222… < 0.25.",
+      "explanation": "2² = 4, 450% = 4.5 and √20 ≈ 4.47, because 4.5² = 20.25 is more than 20.",
       "estimatedSeconds": 70
     },
     {
@@ -826,14 +827,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Round π to 2 decimal places. Type the decimal.",
-      "latex": "\\text{Round } \\pi\\text{ to 2 decimal places. Type the decimal.}",
+      "prompt": "Type how many whole numbers n make this true: √10 < n < 2³",
+      "latex": "\\text{Type how many whole numbers } n\\text{ make this}\\\\ \\text{true: } \\sqrt{10}<n<2^{3}",
       "acceptedAnswers": [
-        "3.14"
+        "4"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "π = 3.14159… The third decimal place is 1, so round down: 3.14.",
+      "explanation": "√10 ≈ 3.2 and 2³ = 8. The whole numbers between them are 4, 5, 6 and 7.",
       "estimatedSeconds": 70
     },
     {
@@ -863,7 +864,7 @@
       "prompt": "Which is larger, 0.4̇ or 4/9?",
       "latex": "\\text{Which is larger, } 0.\\dot{4}\\text{ or } \\dfrac{4}{9}\\text{?}",
       "options": [
-        "\\text{It cannot be told}",
+        "\\text{You can’t tell}",
         "\\dfrac{4}{9}",
         "\\text{They are equal}",
         "0.\\dot{4}"
@@ -930,14 +931,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Write 11/4 as a decimal.",
-      "latex": "\\text{Write } \\dfrac{11}{4}\\text{ as a decimal.}",
+      "prompt": "Which is the smallest: √13, 290% or 2²? Type it as a decimal.",
+      "latex": "\\text{Which is the smallest: } \\sqrt{13}\\text{, 290\\% or } 2^{2}\\text{?}\\\\ \\text{Type it as a decimal.}",
       "acceptedAnswers": [
-        "2.75"
+        "2.9",
+        "290%"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "11/4 = 2 3/4 = 2.75.",
+      "explanation": "√13 is between 3 and 4, 290% = 2.9 and 2² = 4. The smallest is 2.9.",
       "estimatedSeconds": 70
     },
     {

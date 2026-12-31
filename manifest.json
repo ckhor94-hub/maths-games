@@ -1047,10 +1047,32 @@
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
       "status": "approved",
       "taught": {
-        "general": "Term 1 Weeks 3 to 5",
+        "general": "Term 1 Weeks 3 and 4",
         "extension": "Term 1 Week 5"
       },
       "taughtNote": "Gauss also suits Week 2."
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "General only: Term 1 Week 5 of the Year 8 General course",
+      "topic": "rational-number-operations-year8",
+      "topicGroup": "rational-number-operations-y8",
+      "title": "Calculating with Rational Numbers",
+      "yearLevel": 8,
+      "strand": "Number and Algebra",
+      "difficulties": [
+        "general"
+      ],
+      "questionCounts": {
+        "general": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/rational-number-operations-year8.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "general": "Term 1 Week 5"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1123,7 +1145,7 @@
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
       "status": "approved",
       "taught": {
-        "general": "Term 2 Weeks 6 and 7",
+        "general": "Term 2 Week 7",
         "extension": "Term 2 Week 4"
       }
     },
@@ -1545,6 +1567,256 @@
         "extension": "Term 4 Week 5"
       },
       "taughtNote": "Gauss also suits Week 4."
+    }
+  ],
+  "generalCourse": [
+    {
+      "week": "Term 1 Week 1",
+      "content": "Getting to know you",
+      "topics": [],
+      "note": "No game topic needed."
+    },
+    {
+      "week": "Term 1 Week 2",
+      "content": "Integers and number laws",
+      "topics": [
+        "multiplying-dividing-integers-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Weeks 3 and 4",
+      "content": "Rational and irrational numbers, the real number line",
+      "topics": [
+        "rational-irrational-numbers-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 5",
+      "content": "Four operations with rational numbers, estimation",
+      "topics": [
+        "rational-number-operations-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 6",
+      "content": "Revision: real numbers",
+      "topics": [
+        "multiplying-dividing-integers-year8",
+        "rational-irrational-numbers-year8",
+        "rational-number-operations-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 7",
+      "content": "Data collection, sampling and misleading graphs",
+      "topics": [],
+      "note": "No game topic: it needs drawn graphs and discussion. Use the lessons to revise it for Investigation 1."
+    },
+    {
+      "week": "Term 1 Weeks 8 to 10",
+      "content": "Statistics from displays, revision",
+      "topics": [
+        "statistics-displays-year8"
+      ],
+      "note": "Investigation 1 also covers Week 7, which has no game topic."
+    },
+    {
+      "week": "Term 2 Week 1",
+      "content": "Index laws",
+      "topics": [
+        "index-laws-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Weeks 2 and 3",
+      "content": "Simplifying expressions",
+      "topics": [
+        "simplifying-expressions-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Week 4",
+      "content": "Distributive law",
+      "topics": [
+        "expanding-factorising-year8"
+      ],
+      "note": "Week 5 is revision of Weeks 1 to 4."
+    },
+    {
+      "week": "Term 2 Week 6",
+      "content": "Review: fractions, decimals and percentages",
+      "topics": [
+        "fractions-decimals-percentages-year7"
+      ],
+      "note": "Year 7 topic, for review."
+    },
+    {
+      "week": "Term 2 Week 7",
+      "content": "Percentage change, payments and penalties",
+      "topics": [
+        "percentage-change-year8",
+        "payments-interest-fees-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Week 8",
+      "content": "Ratios and proportional reasoning",
+      "topics": [
+        "ratios-year7",
+        "ratios-rates-year8"
+      ],
+      "note": "Start with the Year 7 topic for review. Gauss in the Year 8 topic is ratios."
+    },
+    {
+      "week": "Term 2 Week 9",
+      "content": "Rates and rate graphs",
+      "topics": [
+        "ratios-rates-year8"
+      ],
+      "note": "Newton and Fibonacci are rates."
+    },
+    {
+      "week": "Term 2 Week 10",
+      "content": "Revision and modelling",
+      "topics": [],
+      "note": "No game topic for modelling: it needs longer written work. For revision, use the Weeks 6 to 9 topics."
+    },
+    {
+      "week": "Term 3 Week 1",
+      "content": "Review: patterns and tables of values, modelling",
+      "topics": [
+        "growing-patterns-year7"
+      ],
+      "note": "Year 7 topic, for review. No game topic for modelling."
+    },
+    {
+      "week": "Term 3 Weeks 2 and 3",
+      "content": "Linear relationships",
+      "topics": [
+        "linear-relationships-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Week 4",
+      "content": "Linear equations",
+      "topics": [
+        "linear-equations-year8"
+      ],
+      "note": "Week 5 is revision of Weeks 1 to 4."
+    },
+    {
+      "week": "Term 3 Week 6",
+      "content": "Simple quadratic equations, Pythagoras’ theorem",
+      "topics": [
+        "quadratic-equations-year8",
+        "pythagoras-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Weeks 7 and 8",
+      "content": "Pythagoras’ theorem, perimeter and area",
+      "topics": [
+        "pythagoras-year8",
+        "area-quadrilaterals-year8"
+      ],
+      "note": "The area topic includes perimeter."
+    },
+    {
+      "week": "Term 3 Week 9",
+      "content": "Circles",
+      "topics": [
+        "circles-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Week 10",
+      "content": "Surface area of prisms, cylinders",
+      "topics": [],
+      "note": "No General questions: this is beyond Year 8 level. The Surface Area and Cylinders topics are Extension only."
+    },
+    {
+      "week": "Term 4 Week 1",
+      "content": "Cross-sections and prisms",
+      "topics": [
+        "volume-capacity-prisms-year8"
+      ],
+      "note": "No game topic for cross-sections: students need to draw them."
+    },
+    {
+      "week": "Term 4 Week 2",
+      "content": "Volume and capacity",
+      "topics": [
+        "volume-capacity-prisms-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 3",
+      "content": "Review: geometric language",
+      "topics": [
+        "geometry-language-year7"
+      ],
+      "note": "Year 7 topic, for review."
+    },
+    {
+      "week": "Term 4 Week 4",
+      "content": "Quadrilaterals",
+      "topics": [
+        "quadrilaterals-angles-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 5",
+      "content": "Congruent figures",
+      "topics": [
+        "congruence-transformations-year8"
+      ],
+      "note": "Week 6 is revision of Weeks 1 to 5."
+    },
+    {
+      "week": "Term 4 Week 7",
+      "content": "Complementary events, two-event probability",
+      "topics": [
+        "single-stage-probability-year7",
+        "complementary-events-year8",
+        "two-event-probability-year8"
+      ],
+      "note": "Start with the Year 7 topic for review."
+    },
+    {
+      "week": "Term 4 Week 8",
+      "content": "Variation in chance experiments",
+      "topics": [
+        "two-event-experiments-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 9",
+      "content": "Two-way tables and Venn diagrams",
+      "topics": [
+        "two-way-tables-venn-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 10",
+      "content": "International time zones",
+      "topics": [
+        "international-time-zones-year8"
+      ],
+      "note": ""
     }
   ]
 }

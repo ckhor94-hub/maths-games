@@ -90,7 +90,7 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 
 **Checked 14 Dec 2026 (stage 1 of the Year 8 plan):** Y8-05 to Y8-09 were checked against SCSA Year 7 and Year 9; see `TOPIC-PLAN-Y8-CHECK.md` for what sits where and notes for the later stages. No 2027 Year 8 course outline was available.
 
-**Year 8 General blocks with no topic (31 Dec 2026):** data collection and misleading graphs (Y8-25, Y8-26), modelling, cross-sections (Y8-17), and surface area and cylinders at General level (beyond year level; Extension topics exist for HPL). Geometric language and the other blue review weeks point to the matching Year 7 topics. The beta teacher page lists every General week with its topic or the reason there is none (`generalCourse` in the manifest).
+**Year 8 General blocks with no topic (31 Dec 2026):** data collection and misleading graphs (Y8-25, Y8-26), modelling, cross-sections (Y8-17), and surface area and cylinders at General level (beyond year level; Extension topics exist for HPL). Geometric language and the other blue review weeks point to the matching Year 7 topics. The teacher page lists every General week with its topic or the reason there is none (`generalCourse` in the manifest).
 
 **Not in Year 8 General (SCSA Year 9):** congruence tests (SSS, SAS, ASA, RHS), draws with or without replacement, interest over more than one year, unknowns on both sides. Angle sums of other polygons are Year 8.
 
@@ -101,7 +101,7 @@ Use Extension in the HPL week, not the General week. The teacher page shows thes
 | Topic | General | Extension (HPL) | Note |
 | --- | --- | --- | --- |
 | Multiplying and Dividing Integers | Term 1 Week 2 | Term 1 Week 1 | – |
-| Calculating with Rational Numbers (beta) | Term 1 Week 5 | – | General only. |
+| Calculating with Rational Numbers | Term 1 Week 5 | – | General only. |
 | Rational and Irrational Numbers | Term 1 Weeks 3 and 4 | Term 1 Week 5 | Gauss also suits Week 2. |
 | Index Laws | Term 2 Week 1 | Term 1 Week 4 | Gauss also suits Week 3. |
 | Statistics from Displays | Term 1 Weeks 8 and 9 | Term 1 Week 9 | – |

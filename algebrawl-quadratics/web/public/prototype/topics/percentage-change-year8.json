@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "pct8-g-gauss-01",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A jug holds 2 L, and a new jug holds 1.5 L. What is the percentage decrease?",
-      "latex": "\\text{A jug holds 2 L, and a new jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease?}",
+      "prompt": "A jug holds 2 L, and a new jug holds 1.5 L. What is the percentage decrease in capacity?",
+      "latex": "\\text{A jug holds 2 L, and a new jug holds 1.5 L.}\\\\ \\text{What is the percentage decrease in capacity?}",
       "options": [
         "50\\%",
         "25\\%",

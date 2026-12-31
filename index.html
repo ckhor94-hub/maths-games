@@ -45,6 +45,16 @@ main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:col
 .copy{flex:1;min-height:44px;border-radius:10px;border:0;background:#0F6E56;color:#fff;font-size:15px;font-weight:500}
 .preview{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #B4B2A9;background:#fff;color:#1A1A1A;font-size:15px;display:inline-flex;align-items:center;text-decoration:none}
 .board{width:44px;height:44px;border-radius:10px;border:1px solid #B4B2A9;background:#fff;display:flex;align-items:center;justify-content:center}
+.course{background:#fff;border:1px solid #E4E4E0;border-radius:14px;padding:0 16px}
+.course summary{min-height:48px;display:flex;align-items:center;font-size:15px;font-weight:500;cursor:pointer}
+.course summary::before{content:"\25B8";margin-right:8px;color:#5F5E5A}
+.course[open] summary::before{content:"\25BE"}
+.courseRow{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:12px 0;border-top:1px solid #E4E4E0;font-size:14px;line-height:1.45}
+.courseRow .wk{color:#5F5E5A}
+.courseRow .chips{margin-top:6px}
+.courseRow .topic{height:auto;min-height:44px;padding:8px 14px;text-align:left}
+.courseRow .note{margin:6px 0 0;font-size:13px;color:#5F5E5A}
+@media(max-width:560px){.courseRow{grid-template-columns:1fr}}
 .empty{color:#5F5E5A;font-size:15px}
 #toast{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:#111;color:#fff;padding:.6rem 1.2rem;border-radius:8px;display:none;max-width:92vw;text-align:center;z-index:10}
 .sr{position:absolute;left:-9999px}
@@ -60,6 +70,7 @@ main{max-width:1080px;margin:0 auto;padding:16px;display:flex;flex-direction:col
 <div class="chips" id="years" role="group" aria-label="Year"></div>
 <div><label class="sr" for="search">Find a topic</label><input id="search" placeholder="Find a topic" autocomplete="off"></div>
 <div id="topics"></div>
+<details class="course" id="course" hidden><summary>Year 8 General course, week by week</summary><div id="courseRows"></div></details>
 <div class="level" id="level" role="group" aria-label="Level">
 <button type="button" data-level="general">General</button>
 <button type="button" data-level="extension">Extension</button>
@@ -1118,10 +1129,32 @@ const FALLBACK_MANIFEST = {
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
       "status": "approved",
       "taught": {
-        "general": "Term 1 Weeks 3 to 5",
+        "general": "Term 1 Weeks 3 and 4",
         "extension": "Term 1 Week 5"
       },
       "taughtNote": "Gauss also suits Week 2."
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "General only: Term 1 Week 5 of the Year 8 General course",
+      "topic": "rational-number-operations-year8",
+      "topicGroup": "rational-number-operations-y8",
+      "title": "Calculating with Rational Numbers",
+      "yearLevel": 8,
+      "strand": "Number and Algebra",
+      "difficulties": [
+        "general"
+      ],
+      "questionCounts": {
+        "general": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/rational-number-operations-year8.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "general": "Term 1 Week 5"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -1194,7 +1227,7 @@ const FALLBACK_MANIFEST = {
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
       "status": "approved",
       "taught": {
-        "general": "Term 2 Weeks 6 and 7",
+        "general": "Term 2 Week 7",
         "extension": "Term 2 Week 4"
       }
     },
@@ -1617,6 +1650,256 @@ const FALLBACK_MANIFEST = {
       },
       "taughtNote": "Gauss also suits Week 4."
     }
+  ],
+  "generalCourse": [
+    {
+      "week": "Term 1 Week 1",
+      "content": "Getting to know you",
+      "topics": [],
+      "note": "No game topic needed."
+    },
+    {
+      "week": "Term 1 Week 2",
+      "content": "Integers and number laws",
+      "topics": [
+        "multiplying-dividing-integers-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Weeks 3 and 4",
+      "content": "Rational and irrational numbers, the real number line",
+      "topics": [
+        "rational-irrational-numbers-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 5",
+      "content": "Four operations with rational numbers, estimation",
+      "topics": [
+        "rational-number-operations-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 6",
+      "content": "Revision: real numbers",
+      "topics": [
+        "multiplying-dividing-integers-year8",
+        "rational-irrational-numbers-year8",
+        "rational-number-operations-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 1 Week 7",
+      "content": "Data collection, sampling and misleading graphs",
+      "topics": [],
+      "note": "No game topic: it needs drawn graphs and discussion. Use the lessons to revise it for Investigation 1."
+    },
+    {
+      "week": "Term 1 Weeks 8 to 10",
+      "content": "Statistics from displays, revision",
+      "topics": [
+        "statistics-displays-year8"
+      ],
+      "note": "Investigation 1 also covers Week 7, which has no game topic."
+    },
+    {
+      "week": "Term 2 Week 1",
+      "content": "Index laws",
+      "topics": [
+        "index-laws-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Weeks 2 and 3",
+      "content": "Simplifying expressions",
+      "topics": [
+        "simplifying-expressions-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Week 4",
+      "content": "Distributive law",
+      "topics": [
+        "expanding-factorising-year8"
+      ],
+      "note": "Week 5 is revision of Weeks 1 to 4."
+    },
+    {
+      "week": "Term 2 Week 6",
+      "content": "Review: fractions, decimals and percentages",
+      "topics": [
+        "fractions-decimals-percentages-year7"
+      ],
+      "note": "Year 7 topic, for review."
+    },
+    {
+      "week": "Term 2 Week 7",
+      "content": "Percentage change, payments and penalties",
+      "topics": [
+        "percentage-change-year8",
+        "payments-interest-fees-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 2 Week 8",
+      "content": "Ratios and proportional reasoning",
+      "topics": [
+        "ratios-year7",
+        "ratios-rates-year8"
+      ],
+      "note": "Start with the Year 7 topic for review. Gauss in the Year 8 topic is ratios."
+    },
+    {
+      "week": "Term 2 Week 9",
+      "content": "Rates and rate graphs",
+      "topics": [
+        "ratios-rates-year8"
+      ],
+      "note": "Newton and Fibonacci are rates."
+    },
+    {
+      "week": "Term 2 Week 10",
+      "content": "Revision and modelling",
+      "topics": [],
+      "note": "No game topic for modelling: it needs longer written work. For revision, use the Weeks 6 to 9 topics."
+    },
+    {
+      "week": "Term 3 Week 1",
+      "content": "Review: patterns and tables of values, modelling",
+      "topics": [
+        "growing-patterns-year7"
+      ],
+      "note": "Year 7 topic, for review. No game topic for modelling."
+    },
+    {
+      "week": "Term 3 Weeks 2 and 3",
+      "content": "Linear relationships",
+      "topics": [
+        "linear-relationships-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Week 4",
+      "content": "Linear equations",
+      "topics": [
+        "linear-equations-year8"
+      ],
+      "note": "Week 5 is revision of Weeks 1 to 4."
+    },
+    {
+      "week": "Term 3 Week 6",
+      "content": "Simple quadratic equations, Pythagoras’ theorem",
+      "topics": [
+        "quadratic-equations-year8",
+        "pythagoras-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Weeks 7 and 8",
+      "content": "Pythagoras’ theorem, perimeter and area",
+      "topics": [
+        "pythagoras-year8",
+        "area-quadrilaterals-year8"
+      ],
+      "note": "The area topic includes perimeter."
+    },
+    {
+      "week": "Term 3 Week 9",
+      "content": "Circles",
+      "topics": [
+        "circles-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 3 Week 10",
+      "content": "Surface area of prisms, cylinders",
+      "topics": [],
+      "note": "No General questions: this is beyond Year 8 level. The Surface Area and Cylinders topics are Extension only."
+    },
+    {
+      "week": "Term 4 Week 1",
+      "content": "Cross-sections and prisms",
+      "topics": [
+        "volume-capacity-prisms-year8"
+      ],
+      "note": "No game topic for cross-sections: students need to draw them."
+    },
+    {
+      "week": "Term 4 Week 2",
+      "content": "Volume and capacity",
+      "topics": [
+        "volume-capacity-prisms-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 3",
+      "content": "Review: geometric language",
+      "topics": [
+        "geometry-language-year7"
+      ],
+      "note": "Year 7 topic, for review."
+    },
+    {
+      "week": "Term 4 Week 4",
+      "content": "Quadrilaterals",
+      "topics": [
+        "quadrilaterals-angles-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 5",
+      "content": "Congruent figures",
+      "topics": [
+        "congruence-transformations-year8"
+      ],
+      "note": "Week 6 is revision of Weeks 1 to 5."
+    },
+    {
+      "week": "Term 4 Week 7",
+      "content": "Complementary events, two-event probability",
+      "topics": [
+        "single-stage-probability-year7",
+        "complementary-events-year8",
+        "two-event-probability-year8"
+      ],
+      "note": "Start with the Year 7 topic for review."
+    },
+    {
+      "week": "Term 4 Week 8",
+      "content": "Variation in chance experiments",
+      "topics": [
+        "two-event-experiments-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 9",
+      "content": "Two-way tables and Venn diagrams",
+      "topics": [
+        "two-way-tables-venn-year8"
+      ],
+      "note": ""
+    },
+    {
+      "week": "Term 4 Week 10",
+      "content": "International time zones",
+      "topics": [
+        "international-time-zones-year8"
+      ],
+      "note": ""
+    }
   ]
 };
 let SESSION_CODE='';
@@ -1693,7 +1976,19 @@ function visibleGroups(){
     return true;
   }).sort((a,b)=>a.title.localeCompare(b.title));
 }
+function renderCourse(){
+  // Year 8 General course, week by week. Every outline block is listed, with a reason where there is no topic.
+  const box=document.getElementById('course'), rows=CURRENT_MANIFEST.generalCourse||[];
+  box.hidden=state.year!=='8'||!rows.length||!!state.search;
+  if(box.hidden) return;
+  const by={}; (CURRENT_MANIFEST.entries||[]).forEach(e=>{if(e.game==='algebrawl-quadratics') by[e.topic]=e;});
+  document.getElementById('courseRows').innerHTML=rows.map(r=>'<div class="courseRow"><div class="wk">'+esc(r.week)+'</div><div>'+esc(r.content)
+    +(r.topics.length?'<div class="chips">'+r.topics.filter(t=>by[t]).map(t=>'<button type="button" class="topic" data-course="'+esc(by[t].topicGroup)+'">'+esc(by[t].title)+(by[t].yearLevel===7?' (Year 7)':'')+'</button>').join('')+'</div>':'')
+    +(r.note?'<p class="note">'+esc(r.note)+'</p>':'')+'</div></div>').join('');
+  box.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>{state.topic=b.dataset.course;state.level='general';saveState();render();document.getElementById('level').scrollIntoView({behavior:'smooth',block:'start'});}));
+}
 function render(){
+  renderCourse();
   const entries=CURRENT_MANIFEST.entries||[];
   const years=[...new Set(entries.filter(e=>e.yearLevel).map(e=>String(e.yearLevel)))].sort();
   if(state.year!=='all' && !years.includes(state.year)) state.year='all';
@@ -1800,7 +2095,7 @@ saveState();
 render();
 (async()=>{
   try{
-    const res=await fetch('manifest.json?v=6',{cache:'no-cache'});
+    const res=await fetch('manifest.json?v=7',{cache:'no-cache'});
     if(!res.ok) throw new Error('manifest '+res.status);
     CURRENT_MANIFEST=await res.json();
   }catch(e){ CURRENT_MANIFEST=FALLBACK_MANIFEST; }

@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "rr8-g-gauss-01",
@@ -546,8 +546,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A phone plan charges 25 cents per minute. What does a 12 minute call cost?",
-      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12 minute call cost?}",
+      "prompt": "A phone plan charges 25 cents per minute. What does a 12-minute call cost?",
+      "latex": "\\text{A phone plan charges 25 cents per minute.}\\\\ \\text{What does a 12-minute call cost?}",
       "options": [
         "\\text{\\$30.00}",
         "\\text{\\$3.00}",

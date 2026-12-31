@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "tex8-g-gauss-01",
@@ -342,8 +342,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. How many outcomes are there, if each counter is labelled?",
-      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{How many outcomes are there, if each}\\\\ \\text{counter is labelled?}",
+      "prompt": "A fair spinner has 3 equal parts: 2 red and 1 blue. It is spun twice. How many equally likely outcomes are there?",
+      "latex": "\\text{A fair spinner has 3 equal}\\\\ \\text{parts: 2 red and 1 blue.}\\\\ \\text{It is spun twice.}\\\\ \\text{How many equally likely outcomes are there?}",
       "options": [
         "9",
         "4",
@@ -351,7 +351,7 @@
         "3"
       ],
       "correctIndex": 0,
-      "explanation": "3 choices each time: 3 × 3 = 9.",
+      "explanation": "There are 3 parts each time: 3 × 3 = 9.",
       "estimatedSeconds": 55
     },
     {
@@ -360,8 +360,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. What is the probability that both are red?",
-      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{What is the probability that both are red?}",
+      "prompt": "A fair spinner has 3 equal parts: 2 red and 1 blue. It is spun twice. What is the probability that both spins are red?",
+      "latex": "\\text{A fair spinner has 3 equal}\\\\ \\text{parts: 2 red and 1 blue.}\\\\ \\text{It is spun twice.}\\\\ \\text{What is the probability that both spins are red?}",
       "options": [
         "\\dfrac{2}{3}",
         "\\dfrac{1}{3}",
@@ -378,8 +378,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A bag has 2 red counters and 1 blue counter. A counter is taken, put back, then a second is taken. Type the probability that both are blue. Type a fraction in simplest form.",
-      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{A counter is taken, put}\\\\ \\text{back, then a second is taken.}\\\\ \\text{Type the probability that both are blue.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A fair spinner has 3 equal parts: 2 red and 1 blue. It is spun twice. Type the probability that both spins are blue. Type a fraction in simplest form.",
+      "latex": "\\text{A fair spinner has 3 equal}\\\\ \\text{parts: 2 red and 1 blue.}\\\\ \\text{It is spun twice.}\\\\ \\text{Type the probability that both spins are blue.}\\\\ \\text{Type a fraction in simplest form.}",
       "acceptedAnswers": [
         "1/9"
       ],
@@ -394,8 +394,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has 2 red counters and 1 blue counter. Two counters are taken with the first put back. This is done 90 times. How many times would you expect both red?",
-      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{Two counters are taken with the first put back.}\\\\ \\text{This is done 90 times.}\\\\ \\text{How many times would you expect both red?}",
+      "prompt": "A fair spinner has 3 equal parts: 2 red and 1 blue. A pair of spins is done 90 times. How many times would you expect both red?",
+      "latex": "\\text{A fair spinner has 3 equal}\\\\ \\text{parts: 2 red and 1 blue.}\\\\ \\text{A pair of spins is done 90 times.}\\\\ \\text{How many times would you expect both red?}",
       "options": [
         "45",
         "60",
@@ -412,14 +412,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A bag has 2 red counters and 1 blue counter. Two counters are taken with the first put back. This is done 90 times. Type how many times you would expect both blue.",
-      "latex": "\\text{A bag has 2 red counters and 1 blue counter.}\\\\ \\text{Two counters are taken with the first put back.}\\\\ \\text{This is done 90 times.}\\\\ \\text{Type how many times you would expect both blue.}",
+      "prompt": "A fair spinner has 3 equal parts: 2 red and 1 blue. A pair of spins is done 90 times. Type how many times you would expect both blue.",
+      "latex": "\\text{A fair spinner has 3 equal}\\\\ \\text{parts: 2 red and 1 blue.}\\\\ \\text{A pair of spins is done 90 times.}\\\\ \\text{Type how many times you would expect both blue.}",
       "acceptedAnswers": [
         "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "90 × 1/9 = 10.",
+      "explanation": "P(both blue) = 1/9, and 90 × 1/9 = 10.",
       "estimatedSeconds": 55
     },
     {
@@ -473,7 +473,7 @@
         "\\dfrac{1}{4}"
       ],
       "correctIndex": 2,
-      "explanation": "1/4 × 1/4 = 1/16.",
+      "explanation": "There are 4 × 4 = 16 equally likely pairs of guesses. Only 1 pair has both correct: 1/16.",
       "estimatedSeconds": 55
     },
     {
@@ -656,16 +656,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. How many ordered outcomes are there?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{How many ordered outcomes are there?}",
+      "prompt": "Two fair dice are rolled 360 times. How many times would you expect a total of 4?",
+      "latex": "\\text{Two fair dice are rolled 360 times.}\\\\ \\text{How many times would you expect a total of 4?}",
       "options": [
-        "6",
-        "3",
-        "4",
-        "9"
+        "30",
+        "90",
+        "40",
+        "12"
       ],
       "correctIndex": 0,
-      "explanation": "RB, RG, BR, BG, GR, GB: 6 outcomes.",
+      "explanation": "(1, 3), (2, 2) and (3, 1): P = 3/36 = 1/12. 360 × 1/12 = 30.",
       "estimatedSeconds": 70
     },
     {
@@ -674,16 +674,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. Which outcome is impossible?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Which outcome is impossible?}",
+      "prompt": "Two fair coins are tossed 400 times. Which number of double heads would be the most surprising?",
+      "latex": "\\text{Two fair coins are tossed 400 times.}\\\\ \\text{Which number of double heads would be the}\\\\ \\text{most surprising?}",
       "options": [
-        "\\text{Blue then green}",
-        "\\text{Red then red}",
-        "\\text{Green then red}",
-        "\\text{Red then blue}"
+        "104",
+        "150",
+        "96",
+        "92"
       ],
       "correctIndex": 1,
-      "explanation": "The red counter is not put back, so it cannot come out again.",
+      "explanation": "Expected: 400 × 1/4 = 100. 150 is much further from 100 than the others.",
       "estimatedSeconds": 70
     },
     {
@@ -692,14 +692,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. Type the probability of red then blue. Type a fraction in simplest form.",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Type the probability of red then blue.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A fair coin and a fair die are thrown together 240 times. A head and a number more than 4 came up 50 times. Type how many more times this is than expected.",
+      "latex": "\\text{A fair coin and a fair die}\\\\ \\text{are thrown together 240 times.}\\\\ \\text{A head and a number more than 4 came up 50 times.}\\\\ \\text{Type how many more times this is than expected.}",
       "acceptedAnswers": [
-        "1/6"
+        "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "RB is 1 of 6 outcomes.",
+      "explanation": "H5 and H6: P = 2/12 = 1/6. 240 × 1/6 = 40, and 50 − 40 = 10.",
       "estimatedSeconds": 70
     },
     {
@@ -708,16 +708,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. What is the probability of getting red and blue, in either order?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the probability of getting red and blue,}\\\\ \\text{in either order?}",
+      "prompt": "Two fair spinners, each numbered 1 to 4, are spun 80 times. They show the same number 28 times. How does this compare with the expected number?",
+      "latex": "\\text{Two fair spinners, each numbered}\\\\ \\text{1 to 4, are spun 80 times.}\\\\ \\text{They show the same number 28 times.}\\\\ \\text{How does this compare with the expected number?}",
       "options": [
-        "\\dfrac{1}{6}",
-        "\\dfrac{1}{2}",
-        "\\dfrac{1}{3}",
-        "\\dfrac{2}{9}"
+        "\\text{8 fewer than expected}",
+        "\\text{Exactly as expected}",
+        "\\text{8 more than expected}",
+        "\\text{12 more than expected}"
       ],
       "correctIndex": 2,
-      "explanation": "RB and BR: 2 of 6 = 1/3.",
+      "explanation": "P(same) = 4/16 = 1/4. Expected: 80 × 1/4 = 20. 28 − 20 = 8 more.",
       "estimatedSeconds": 70
     },
     {
@@ -726,16 +726,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. One is taken and put back, then a second is taken. How many outcomes are there?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{One is taken and put back, then a second is taken.}\\\\ \\text{How many outcomes are there?}",
+      "prompt": "Sam uses a random number tool to copy rolling two dice. What should the tool do for each trial?",
+      "latex": "\\text{Sam uses a random number tool}\\\\ \\text{to copy rolling two dice.}\\\\ \\text{What should the tool do for each trial?}",
       "options": [
-        "9",
-        "3",
-        "8",
-        "6"
+        "\\text{Give two whole numbers from 1 to 6}",
+        "\\text{Give one whole number from 2 to 12}",
+        "\\text{Give one whole number from 1 to 6}",
+        "\\text{Give two whole numbers from 1 to 12}"
       ],
       "correctIndex": 0,
-      "explanation": "3 × 3 = 9 outcomes.",
+      "explanation": "Each die needs its own number from 1 to 6. One number from 2 to 12 would make every total equally likely, which is wrong for two dice.",
       "estimatedSeconds": 70
     },
     {
@@ -744,14 +744,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A bag has a red, a blue and a green counter. One is taken and put back, then a second is taken. Type the probability of red then red. Type a fraction in simplest form.",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{One is taken and put back, then a second is taken.}\\\\ \\text{Type the probability of red then red.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "A fair spinner has equal red, blue and green parts. A pair of spins is done 180 times. Type how many times you would expect red then red.",
+      "latex": "\\text{A fair spinner has equal}\\\\ \\text{red, blue and green parts.}\\\\ \\text{A pair of spins is done 180 times.}\\\\ \\text{Type how many times you would expect red then red.}",
       "acceptedAnswers": [
-        "1/9"
+        "20"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "RR is 1 of 9 outcomes.",
+      "explanation": "P(red then red) = 1/9, and 180 × 1/9 = 20.",
       "estimatedSeconds": 70
     },
     {
@@ -760,16 +760,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. How many ordered outcomes are there?",
-      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{How many ordered outcomes are there?}",
+      "prompt": "Two coins are tossed many times. The relative frequency of two heads is 0.4 after 10 trials, 0.28 after 100 trials and 0.252 after 1000 trials. What does this show?",
+      "latex": "\\text{Two coins are tossed many times.}\\\\ \\text{The relative frequency of two heads}\\\\ \\text{is 0.4 after 10 trials, 0.28 after 100}\\\\ \\text{trials and 0.252 after 1000 trials.}\\\\ \\text{What does this show?}",
       "options": [
-        "8",
-        "12",
-        "16",
-        "6"
+        "\\text{The coins are unfair}",
+        "\\text{It gets closer to 0.25 with more trials}",
+        "\\text{It will be exactly 0.25 next}",
+        "\\text{Two heads becomes impossible}"
       ],
       "correctIndex": 1,
-      "explanation": "4 choices, then 3 choices: 4 × 3 = 12.",
+      "explanation": "The theoretical probability is 1/4 = 0.25. More trials usually give results closer to it.",
       "estimatedSeconds": 70
     },
     {
@@ -778,16 +778,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. What is the probability that the total is 5?",
-      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the probability that the total is 5?}",
+      "prompt": "Three students each toss two coins 50 times. They get two heads 9, 16 and 11 times. What is the relative frequency of two heads for all the results together?",
+      "latex": "\\text{Three students each toss two coins 50 times.}\\\\ \\text{They get two heads 9, 16 and 11 times.}\\\\ \\text{What is the relative frequency of two heads for}\\\\ \\text{all the results together?}",
       "options": [
-        "\\dfrac{1}{3}",
-        "\\dfrac{5}{12}",
-        "\\dfrac{1}{4}",
-        "\\dfrac{1}{6}"
+        "\\dfrac{6}{25}",
+        "\\dfrac{18}{25}",
+        "\\dfrac{9}{50}",
+        "\\dfrac{1}{4}"
       ],
       "correctIndex": 0,
-      "explanation": "(1, 4), (4, 1), (2, 3), (3, 2): 4 of 12 = 1/3.",
+      "explanation": "9 + 16 + 11 = 36 out of 150, which is 6/25.",
       "estimatedSeconds": 70
     },
     {
@@ -796,14 +796,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Cards numbered 1, 2, 3 and 4 are in a bag. Two are taken one after the other, without putting the first back. Type the probability that both cards are odd. Type a fraction in simplest form.",
-      "latex": "\\text{Cards numbered 1, 2, 3 and 4 are in a bag.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{Type the probability that both cards are odd.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "Two fair dice are rolled 72 times. A total of 9 comes up 5 times. Type how many fewer times this is than expected.",
+      "latex": "\\text{Two fair dice are rolled 72 times.}\\\\ \\text{A total of 9 comes up 5 times.}\\\\ \\text{Type how many fewer times this is than expected.}",
       "acceptedAnswers": [
-        "1/6"
+        "3"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "(1, 3) and (3, 1): 2 of 12 = 1/6.",
+      "explanation": "(3, 6), (4, 5), (5, 4) and (6, 3): P = 4/36 = 1/9. 72 × 1/9 = 8, and 8 − 5 = 3.",
       "estimatedSeconds": 70
     },
     {
@@ -812,16 +812,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Leo took two counters from a bag of red, blue and green, without putting the first back. He did this 60 times. Table: Result: Contains red, No red. Frequency: 40, 20. What is the relative frequency of a result containing red?",
-      "latex": "\\text{Leo took two counters from a bag of red, blue}\\\\ \\text{and green, without putting the first back.}\\\\ \\text{He did this 60 times.}\\\\ \\begin{array}{l|cc} \\text{Result} & \\text{Contains red} & \\text{No red}\\\\ \\hline \\text{Frequency} & 40 & 20 \\end{array}\\\\ \\text{What is the relative frequency of a result}\\\\ \\text{containing red?}",
+      "prompt": "A spinner is half red and half blue. A pair of spins is done 60 times. Table: Result: Both red, Both blue, One of each. Frequency: 18, 12, 30. What is the relative frequency of at least one red?",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{A pair of spins is done 60 times.}\\\\ \\begin{array}{l|ccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{One of each}\\\\ \\hline \\text{Frequency} & 18 & 12 & 30 \\end{array}\\\\ \\text{What is the relative frequency of at}\\\\ \\text{least one red?}",
       "options": [
-        "\\dfrac{1}{3}",
-        "\\dfrac{2}{3}",
-        "\\dfrac{4}{9}",
-        "\\dfrac{1}{2}"
+        "\\dfrac{3}{10}",
+        "\\dfrac{4}{5}",
+        "\\dfrac{1}{2}",
+        "\\dfrac{3}{4}"
       ],
       "correctIndex": 1,
-      "explanation": "40 out of 60 = 2/3.",
+      "explanation": "Both red or one of each: 18 + 30 = 48. 48 out of 60 = 4/5.",
       "estimatedSeconds": 70
     },
     {
@@ -830,16 +830,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. What is the theoretical probability that neither counter is red?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{What is the theoretical probability that neither}\\\\ \\text{counter is red?}",
+      "prompt": "A spinner is half red and half blue. A pair of spins is done 60 times. Table: Result: Both red, Both blue, One of each. Frequency: 18, 12, 30. What is the theoretical probability of one of each?",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{A pair of spins is done 60 times.}\\\\ \\begin{array}{l|ccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{One of each}\\\\ \\hline \\text{Frequency} & 18 & 12 & 30 \\end{array}\\\\ \\text{What is the theoretical probability}\\\\ \\text{of one of each?}",
       "options": [
-        "\\dfrac{2}{3}",
-        "\\dfrac{4}{9}",
-        "\\dfrac{1}{6}",
-        "\\dfrac{1}{3}"
+        "\\dfrac{1}{3}",
+        "\\dfrac{1}{4}",
+        "\\dfrac{3}{10}",
+        "\\dfrac{1}{2}"
       ],
       "correctIndex": 3,
-      "explanation": "BG and GB: 2 of 6 = 1/3.",
+      "explanation": "RR, RB, BR and BB are equally likely. RB and BR are one of each: 2 of 4 = 1/2.",
       "estimatedSeconds": 70
     },
     {
@@ -848,16 +848,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A bag has a red, a blue and a green counter. Two are taken one after the other, without putting the first back. This is done 60 times. How many times would you expect a result containing red?",
-      "latex": "\\text{A bag has a red, a blue and a green counter.}\\\\ \\text{Two are taken one after the other,}\\\\ \\text{without putting the first back.}\\\\ \\text{This is done 60 times.}\\\\ \\text{How many times would you expect a result}\\\\ \\text{containing red?}",
+      "prompt": "A spinner is half red and half blue. A pair of spins is done 60 times. Table: Result: Both red, Both blue, One of each. Frequency: 18, 12, 30. Use the theoretical probability. In 200 more pairs of spins, how many would you expect to be both blue?",
+      "latex": "\\text{A spinner is half red and half blue.}\\\\ \\text{A pair of spins is done 60 times.}\\\\ \\begin{array}{l|ccc} \\text{Result} & \\text{Both red} & \\text{Both blue} & \\text{One of each}\\\\ \\hline \\text{Frequency} & 18 & 12 & 30 \\end{array}\\\\ \\text{Use the theoretical probability.}\\\\ \\text{In 200 more pairs of spins, how many would you}\\\\ \\text{expect to be both blue?}",
       "options": [
-        "20",
-        "45",
-        "30",
-        "40"
+        "40",
+        "100",
+        "67",
+        "50"
       ],
       "correctIndex": 3,
-      "explanation": "P = 4/6 = 2/3, and 60 × 2/3 = 40.",
+      "explanation": "P(both blue) = 1/4, and 200 × 1/4 = 50.",
       "estimatedSeconds": 70
     },
     {

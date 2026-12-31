@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "pay8-g-gauss-01",
@@ -339,16 +339,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "$400 is borrowed at 5% simple interest for 2 years. How much interest is charged?",
-      "latex": "\\text{\\$400 is borrowed at 5\\%}\\\\ \\text{simple interest for 2 years.}\\\\ \\text{How much interest is charged?}",
+      "prompt": "Zara owes $80 on a store card. She pays late, so 5% interest is added. How much does she owe now?",
+      "latex": "\\text{Zara owes \\$80 on a store card.}\\\\ \\text{She pays late, so 5\\% interest is added.}\\\\ \\text{How much does she owe now?}",
       "options": [
-        "\\$40",
-        "\\$20",
-        "\\$10",
-        "\\$80"
+        "\\text{\\$84}",
+        "\\text{\\$85}",
+        "\\text{\\$4}",
+        "\\text{\\$76}"
       ],
       "correctIndex": 0,
-      "explanation": "5% of 400 = 20 each year. 2 × 20 = 40.",
+      "explanation": "5% of 80 = 4. 80 + 4 = 84.",
       "estimatedSeconds": 55
     },
     {
@@ -357,14 +357,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "$300 is invested at 3% simple interest for 4 years. Type the total interest. Type the amount in dollars.",
-      "latex": "\\text{\\$300 is invested at 3\\%}\\\\ \\text{simple interest for 4 years.}\\\\ \\text{Type the total interest.}\\\\ \\text{Type the amount in dollars.}",
+      "prompt": "A $50 phone bill is paid late by card. A $10 late fee is added, plus a 2% card surcharge on the $50. Type the total paid. Type the amount in dollars.",
+      "latex": "\\text{A \\$50 phone bill is paid late by card.}\\\\ \\text{A \\$10 late fee is added, plus a}\\\\ \\text{2\\% card surcharge on the \\$50.}\\\\ \\text{Type the total paid. Type the amount in dollars.}",
       "acceptedAnswers": [
-        "36"
+        "61"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "0.03 × 300 = 9 per year. 4 × 9 = 36.",
+      "explanation": "2% of 50 = 1. 50 + 10 + 1 = 61.",
       "estimatedSeconds": 55
     },
     {
@@ -391,16 +391,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "$800 is borrowed at 10% simple interest for 3 years. What is the total amount paid back?",
-      "latex": "\\text{\\$800 is borrowed at 10\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{What is the total amount paid back?}",
+      "prompt": "A concert ticket costs $90 now, or 3 payments of $32. What is true about the 3 payments?",
+      "latex": "\\text{A concert ticket costs \\$90}\\\\ \\text{now, or 3 payments of \\$32.}\\\\ \\text{What is true about the 3 payments?}",
       "options": [
-        "\\$1100",
-        "\\$240",
-        "\\$880",
-        "\\$1040"
+        "\\text{The cost is spread out, and it is \\$6 less}",
+        "\\text{The full price is paid today}",
+        "\\text{They cost the same as paying now}",
+        "\\text{The cost is spread out, but it is \\$6 more}"
       ],
       "correctIndex": 3,
-      "explanation": "Interest = 0.1 × 800 × 3 = 240. 800 + 240 = 1040.",
+      "explanation": "3 × 32 = 96. 96 − 90 = 6. Smaller payments are an advantage, but the ticket costs $6 more.",
       "estimatedSeconds": 55
     },
     {
@@ -479,14 +479,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "$600 is borrowed at 4% simple interest for 3 years. Type the total interest. Type the amount in dollars.",
-      "latex": "\\text{\\$600 is borrowed at 4\\%}\\\\ \\text{simple interest for 3 years.}\\\\ \\text{Type the total interest.}\\\\ \\text{Type the amount in dollars.}",
+      "prompt": "Kit pays off a $120 skateboard. The plan charges a $7 fee for each week a payment is late. Kit is 3 weeks late. Type the total cost. Type the amount in dollars.",
+      "latex": "\\text{Kit pays off a \\$120 skateboard.}\\\\ \\text{The plan charges a \\$7 fee for}\\\\ \\text{each week a payment is late.}\\\\ \\text{Kit is 3 weeks late. Type the total cost.}\\\\ \\text{Type the amount in dollars.}",
       "acceptedAnswers": [
-        "72"
+        "141"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "0.04 × 600 = 24 per year. 3 × 24 = 72.",
+      "explanation": "3 × 7 = 21. 120 + 21 = 141.",
       "estimatedSeconds": 55
     },
     {
@@ -635,14 +635,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Kim invests $2000 at 5% simple interest for 2 years. Type the total value at the end. Type the amount in dollars.",
-      "latex": "\\text{Kim invests \\$2000 at 5\\%}\\\\ \\text{simple interest for 2 years.}\\\\ \\text{Type the total value at the end.}\\\\ \\text{Type the amount in dollars.}",
+      "prompt": "A $200 bill is not paid on time. The company adds 3% interest to the bill. Type the new amount owed. Type the amount in dollars.",
+      "latex": "\\text{A \\$200 bill is not paid on time.}\\\\ \\text{The company adds 3\\% interest to the bill.}\\\\ \\text{Type the new amount owed.}\\\\ \\text{Type the amount in dollars.}",
       "acceptedAnswers": [
-        "2200"
+        "206"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Interest = 0.05 × 2000 × 2 = 200. 2000 + 200 = 2200.",
+      "explanation": "3% of 200 = 6. 200 + 6 = 206.",
       "estimatedSeconds": 55
     },
     {
@@ -669,14 +669,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A $3000 car loan has 8% simple interest a year for 2 years and a $100 fee. Type the interest plus the fee. Type the amount in dollars.",
-      "latex": "\\text{A \\$3000 car loan has 8\\% simple interest}\\\\ \\text{a year for 2 years and a \\$100 fee.}\\\\ \\text{Type the interest plus the fee.}\\\\ \\text{Type the amount in dollars.}",
+      "prompt": "A $360 laptop is paid off in 6 equal payments. A $4 fee is added to each payment. Type the amount of one payment, including the fee. Type the amount in dollars.",
+      "latex": "\\text{A \\$360 laptop is paid off in 6 equal payments.}\\\\ \\text{A \\$4 fee is added to each payment.}\\\\ \\text{Type the amount of one payment, including the fee.}\\\\ \\text{Type the amount in dollars.}",
       "acceptedAnswers": [
-        "580"
+        "64"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Interest = 0.08 × 3000 × 2 = 480. 480 + 100 = 580.",
+      "explanation": "360/6 = 60. 60 + 4 = 64.",
       "estimatedSeconds": 70
     },
     {
@@ -721,16 +721,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which loan charges less interest? Loan A: $1000 at 6% for 2 years. Loan B: $1000 at 4% for 3 years.",
-      "latex": "\\text{Which loan charges less interest?}\\\\ \\text{Loan A: \\$1000 at 6\\% for 2 years.}\\\\ \\text{Loan B: \\$1000 at 4\\% for 3 years.}",
+      "prompt": "A $300 bill is paid late. Company A charges a $12 late fee. Company B charges 4% of the bill. Which penalty is bigger?",
+      "latex": "\\text{A \\$300 bill is paid late.}\\\\ \\text{Company A charges a \\$12 late fee.}\\\\ \\text{Company B charges 4\\% of the bill.}\\\\ \\text{Which penalty is bigger?}",
       "options": [
+        "\\text{Company A’s}",
+        "\\text{Company B’s}",
         "\\text{You can’t tell}",
-        "\\text{Loan A}",
-        "\\text{Loan B}",
         "\\text{They are the same}"
       ],
       "correctIndex": 3,
-      "explanation": "A: 0.06 × 1000 × 2 = 120. B: 0.04 × 1000 × 3 = 120. They are the same.",
+      "explanation": "4% of 300 = 12, so both penalties are $12.",
       "estimatedSeconds": 70
     },
     {
@@ -773,16 +773,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Raj borrows $2400 at 5% simple interest a year. How much interest does he pay in 6 months?",
-      "latex": "\\text{Raj borrows \\$2400 at 5\\% simple interest a year.}\\\\ \\text{How much interest does he pay in 6 months?}",
+      "prompt": "Raj owes $80. A $5 fee is added each month he does not pay. After how many months does he owe $120?",
+      "latex": "\\text{Raj owes \\$80.}\\\\ \\text{A \\$5 fee is added each month he does not pay.}\\\\ \\text{After how many months does he owe \\$120?}",
       "options": [
-        "\\$60",
-        "\\$120",
-        "\\$10",
-        "\\$720"
+        "\\text{8 months}",
+        "\\text{24 months}",
+        "\\text{16 months}",
+        "\\text{5 months}"
       ],
       "correctIndex": 0,
-      "explanation": "One year: 0.05 × 2400 = 120. Half a year: 60.",
+      "explanation": "120 − 80 = 40 dollars of fees. 40/5 = 8 months.",
       "estimatedSeconds": 70
     },
     {
@@ -791,14 +791,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "$5000 is invested at 3% simple interest. Type the interest earned in 5 years. Type the amount in dollars.",
-      "latex": "\\text{\\$5000 is invested at 3\\% simple interest.}\\\\ \\text{Type the interest earned in 5 years.}\\\\ \\text{Type the amount in dollars.}",
+      "prompt": "A bike costs $400. A payment plan has a 10% deposit, then 8 payments of $48. Type how much more the plan costs. Type the amount in dollars.",
+      "latex": "\\text{A bike costs \\$400.}\\\\ \\text{A payment plan has a 10\\%}\\\\ \\text{deposit, then 8 payments of \\$48.}\\\\ \\text{Type how much more the plan costs.}\\\\ \\text{Type the amount in dollars.}",
       "acceptedAnswers": [
-        "750"
+        "24"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "0.03 × 5000 = 150 per year. 5 × 150 = 750.",
+      "explanation": "Deposit: 40. Payments: 8 × 48 = 384. 40 + 384 = 424, which is 24 more than 400.",
       "estimatedSeconds": 70
     },
     {
@@ -911,16 +911,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "$1200 grows to $1380 with simple interest over 3 years. What is the yearly interest?",
-      "latex": "\\text{\\$1200 grows to \\$1380 with}\\\\ \\text{simple interest over 3 years.}\\\\ \\text{What is the yearly interest?}",
+      "prompt": "Ivy owes $250 and pays $100 on time. She is charged 6% interest on the rest, plus a $10 fee. How much extra is she charged?",
+      "latex": "\\text{Ivy owes \\$250 and pays \\$100 on time.}\\\\ \\text{She is charged 6\\% interest}\\\\ \\text{on the rest, plus a \\$10 fee.}\\\\ \\text{How much extra is she charged?}",
       "options": [
-        "\\$60",
-        "\\$45",
-        "\\$90",
-        "\\$180"
+        "\\text{\\$19}",
+        "\\text{\\$25}",
+        "\\text{\\$16}",
+        "\\text{\\$9}"
       ],
       "correctIndex": 0,
-      "explanation": "Interest = 1380 − 1200 = 180. 180/3 = 60 a year.",
+      "explanation": "The rest is 250 − 100 = 150. 6% of 150 = 9. 9 + 10 = 19.",
       "estimatedSeconds": 70
     },
     {
@@ -938,7 +938,7 @@
         "\\$700\\text{ up front}"
       ],
       "correctIndex": 3,
-      "explanation": "52 × 15 = 780, so ¤700 up front is cheaper.",
+      "explanation": "52 × 15 = 780, so $700 up front is cheaper.",
       "estimatedSeconds": 70
     },
     {

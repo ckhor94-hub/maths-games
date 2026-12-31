@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "quad8-g-gauss-01",
@@ -148,14 +148,14 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "m² = 100. Type the positive solution.",
-      "latex": "m^{2}=100\\text{.}\\\\ \\text{Type the positive solution.}",
+      "prompt": "p² = 100. Type the positive solution.",
+      "latex": "p^{2}=100\\text{.}\\\\ \\text{Type the positive solution.}",
       "acceptedAnswers": [
         "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "10² = 100, so m = 10 (or m = −10).",
+      "explanation": "10² = 100, so p = 10 (or p = −10).",
       "estimatedSeconds": 45
     },
     {
@@ -460,14 +460,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "m² − 50 = 50. Type the positive solution.",
-      "latex": "m^{2}-50=50\\text{.}\\\\ \\text{Type the positive solution.}",
+      "prompt": "p² − 50 = 50. Type the positive solution.",
+      "latex": "p^{2}-50=50\\text{.}\\\\ \\text{Type the positive solution.}",
       "acceptedAnswers": [
         "10"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Add 50: m² = 100. So m = 10 (or m = −10).",
+      "explanation": "Add 50: p² = 100. So p = 10 (or p = −10).",
       "estimatedSeconds": 55
     },
     {
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Which is a correct way to write the solution of x² = 36?",
-      "latex": "\\text{Which is a correct way to write the}\\\\ \\text{solution of } x^{2}=36\\text{?}",
+      "prompt": "Which is a correct way to write the solutions of x² = 36?",
+      "latex": "\\text{Which is a correct way to write the}\\\\ \\text{solutions of } x^{2}=36\\text{?}",
       "options": [
         "x=-6",
         "x=\\pm18",

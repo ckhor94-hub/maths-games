@@ -3,6 +3,14 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-31 — Year 8 General matched to the 8MAT course, live — Claude
+
+- Calvin approved the beta below: 15 changed General sets, the new Calculating with
+  Rational Numbers topic and the week-by-week teacher page list are live.
+- Year 8 topic files set to `approved`.
+- Deleted on Calvin's word: the old unlisted Algebrawl `linear-equations.json` sample
+  (live and `web/public`) and the beta copies. To go back: `13a1ff1`.
+
 ## 2026-12-31 — Year 8 General matched to the 8MAT course, beta only — Claude
 
 - Beta refreshed from live, then General changed in 15 Year 8 topics. No Extension

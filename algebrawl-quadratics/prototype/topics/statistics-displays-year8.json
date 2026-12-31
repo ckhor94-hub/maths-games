@@ -18,7 +18,7 @@
     "fibonacci"
   ],
   "estimatedMinutes": 20,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "sdis8-g-gauss-01",
@@ -216,8 +216,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The table shows goals scored in 10 games. Table: Goals: 0, 1, 2, 3. Frequency: 2, 4, 3, 1. In how many games were at least 2 goals scored?",
-      "latex": "\\text{The table shows goals scored in 10 games.}\\\\ \\begin{array}{l|cccc} \\text{Goals} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 2 & 4 & 3 & 1 \\end{array}\\\\ \\text{In how many games were at least 2 goals scored?}",
+      "prompt": "The column graph shows goals scored in 10 games. Column graph: Goals: 0, 1, 2, 3. Games: 2, 4, 3, 1. In how many games were at least 2 goals scored?",
+      "latex": "\\text{The column graph shows goals scored in 10 games.}\\\\ \\begin{array}{r|cccc} \\scriptsize\\text{Games} & &&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.06em}{$\\scriptstyle 1$}}\\llap{\\raisebox{0.68em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.3em}{$\\scriptstyle 3$}}\\llap{\\raisebox{1.92em}{$\\scriptstyle 4$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.26em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.88em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.5em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.12em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.24em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.48em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{0.62em}}\\\\ \\hline \\scriptsize\\text{Goals} & 0 & 1 & 2 & 3 \\end{array}\\\\ \\text{In how many games were at least 2 goals scored?}",
       "options": [
         "4",
         "3",
@@ -250,8 +250,8 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The table shows the number of books read in a month. Table: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. What is the range?",
-      "latex": "\\text{The table shows the number of books}\\\\ \\text{read in a month.}\\\\ \\begin{array}{l|cccc} \\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee}\\\\ \\hline \\text{Books} & 3 & 7 & 2 & 4 \\end{array}\\\\ \\text{What is the range?}",
+      "prompt": "The column graph shows books read in a month. Column graph: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. What is the range?",
+      "latex": "\\text{The column graph shows books read in a month.}\\\\ \\begin{array}{r|cccc} \\scriptsize\\text{Books} & &&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.06em}{$\\scriptstyle 1$}}\\llap{\\raisebox{0.68em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.3em}{$\\scriptstyle 3$}}\\llap{\\raisebox{1.92em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.54em}{$\\scriptstyle 5$}}\\llap{\\raisebox{3.16em}{$\\scriptstyle 6$}}\\llap{\\raisebox{3.78em}{$\\scriptstyle 7$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.26em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.88em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.5em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.12em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.74em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.36em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.98em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.34em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.24em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.48em}}\\\\ \\hline \\scriptsize\\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee} \\end{array}\\\\ \\text{What is the range?}",
       "options": [
         "2",
         "5",
@@ -268,8 +268,8 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The table shows the number of books read in a month. Table: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. Type the mean number of books.",
-      "latex": "\\text{The table shows the number of books}\\\\ \\text{read in a month.}\\\\ \\begin{array}{l|cccc} \\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee}\\\\ \\hline \\text{Books} & 3 & 7 & 2 & 4 \\end{array}\\\\ \\text{Type the mean number of books.}",
+      "prompt": "The column graph shows books read in a month. Column graph: Student: Ari, Bea, Cal, Dee. Books: 3, 7, 2, 4. Type the mean number of books.",
+      "latex": "\\text{The column graph shows books read in a month.}\\\\ \\begin{array}{r|cccc} \\scriptsize\\text{Books} & &&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.06em}{$\\scriptstyle 1$}}\\llap{\\raisebox{0.68em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.3em}{$\\scriptstyle 3$}}\\llap{\\raisebox{1.92em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.54em}{$\\scriptstyle 5$}}\\llap{\\raisebox{3.16em}{$\\scriptstyle 6$}}\\llap{\\raisebox{3.78em}{$\\scriptstyle 7$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.26em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.88em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.5em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.12em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.74em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.36em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.98em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.34em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.24em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.48em}}\\\\ \\hline \\scriptsize\\text{Student} & \\text{Ari} & \\text{Bea} & \\text{Cal} & \\text{Dee} \\end{array}\\\\ \\text{Type the mean number of books.}",
       "acceptedAnswers": [
         "4"
       ],
@@ -338,8 +338,8 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The table shows ratings out of 5 given to a movie. Table: Rating: 1, 2, 3, 4, 5. Frequency: 2, 3, 7, 5, 3. What is the median rating?",
-      "latex": "\\text{The table shows ratings out of 5 given to a movie.}\\\\ \\begin{array}{l|ccccc} \\text{Rating} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 7 & 5 & 3 \\end{array}\\\\ \\text{What is the median rating?}",
+      "prompt": "The column graph shows ratings out of 5 for a movie. Column graph: Rating: 1, 2, 3, 4, 5. People: 2, 3, 7, 5, 3. What is the median rating?",
+      "latex": "\\text{The column graph shows ratings out of}\\\\ \\text{5 for a movie.}\\\\ \\begin{array}{r|ccccc} \\scriptsize\\text{People} & &&&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.06em}{$\\scriptstyle 1$}}\\llap{\\raisebox{0.68em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.3em}{$\\scriptstyle 3$}}\\llap{\\raisebox{1.92em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.54em}{$\\scriptstyle 5$}}\\llap{\\raisebox{3.16em}{$\\scriptstyle 6$}}\\llap{\\raisebox{3.78em}{$\\scriptstyle 7$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.26em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.88em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.5em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.12em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.74em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.36em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.98em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.24em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.34em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{3.1em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}}\\\\ \\hline \\scriptsize\\text{Rating} & 1 & 2 & 3 & 4 & 5 \\end{array}\\\\ \\text{What is the median rating?}",
       "options": [
         "2.5",
         "4",
@@ -356,8 +356,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The table shows ratings out of 5 given to a movie. Table: Rating: 1, 2, 3, 4, 5. Frequency: 2, 3, 7, 5, 3. Type the mean rating.",
-      "latex": "\\text{The table shows ratings out of 5 given to a movie.}\\\\ \\begin{array}{l|ccccc} \\text{Rating} & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & 2 & 3 & 7 & 5 & 3 \\end{array}\\\\ \\text{Type the mean rating.}",
+      "prompt": "The column graph shows ratings out of 5 for a movie. Column graph: Rating: 1, 2, 3, 4, 5. People: 2, 3, 7, 5, 3. Type the mean rating.",
+      "latex": "\\text{The column graph shows ratings out of}\\\\ \\text{5 for a movie.}\\\\ \\begin{array}{r|ccccc} \\scriptsize\\text{People} & &&&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.06em}{$\\scriptstyle 1$}}\\llap{\\raisebox{0.68em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.3em}{$\\scriptstyle 3$}}\\llap{\\raisebox{1.92em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.54em}{$\\scriptstyle 5$}}\\llap{\\raisebox{3.16em}{$\\scriptstyle 6$}}\\llap{\\raisebox{3.78em}{$\\scriptstyle 7$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.26em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.88em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.5em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.12em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.74em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.36em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.98em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.24em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.34em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{3.1em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.86em}}\\\\ \\hline \\scriptsize\\text{Rating} & 1 & 2 & 3 & 4 & 5 \\end{array}\\\\ \\text{Type the mean rating.}",
       "acceptedAnswers": [
         "3.2",
         "16/5"
@@ -599,8 +599,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The table shows the number of pets owned by 25 students. Table: Pets: 0, 1, 2, 3. Frequency: 6, 10, 7, 2. Type the mean. Round to 1 decimal place.",
-      "latex": "\\text{The table shows the number of pets owned}\\\\ \\text{by 25 students.}\\\\ \\begin{array}{l|cccc} \\text{Pets} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 6 & 10 & 7 & 2 \\end{array}\\\\ \\text{Type the mean. Round to 1 decimal place.}",
+      "prompt": "The column graph shows pets owned by 25 students. Column graph: Pets: 0, 1, 2, 3. Students: 6, 10, 7, 2. Type the mean. Round to 1 decimal place.",
+      "latex": "\\text{The column graph shows pets owned by 25 students.}\\\\ \\begin{array}{r|cccc} \\scriptsize\\text{Students} & &&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.32em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.2em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.08em}{$\\scriptstyle 6$}}\\llap{\\raisebox{2.96em}{$\\scriptstyle 8$}}\\llap{\\raisebox{3.84em}{$\\scriptstyle 10$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.08em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.52em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.96em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.4em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.84em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.28em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.72em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.16em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.6em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{4.04em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.64em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.4em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{3.08em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{0.88em}}\\\\ \\hline \\scriptsize\\text{Pets} & 0 & 1 & 2 & 3 \\end{array}\\\\ \\text{Type the mean. Round to 1 decimal place.}",
       "acceptedAnswers": [
         "1.2"
       ],
@@ -721,8 +721,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The table shows the scores of 30 students in a quiz out of 4. Table: Score: 0, 1, 2, 3, 4. Frequency: 1, 4, 9, 10, 6. Type the mode.",
-      "latex": "\\text{The table shows the scores of 30 students in a}\\\\ \\text{quiz out of 4.}\\\\ \\begin{array}{l|ccccc} \\text{Score} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 1 & 4 & 9 & 10 & 6 \\end{array}\\\\ \\text{Type the mode.}",
+      "prompt": "The column graph shows 30 students’ quiz scores out of 4. Column graph: Score: 0, 1, 2, 3, 4. Students: 1, 4, 9, 10, 6. Type the mode.",
+      "latex": "\\text{The column graph shows 30 students’ quiz}\\\\ \\text{scores out of 4.}\\\\ \\begin{array}{r|ccccc} \\scriptsize\\text{Students} & &&&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.32em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.2em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.08em}{$\\scriptstyle 6$}}\\llap{\\raisebox{2.96em}{$\\scriptstyle 8$}}\\llap{\\raisebox{3.84em}{$\\scriptstyle 10$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.08em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.52em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.96em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.4em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.84em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.28em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.72em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.16em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.6em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{4.04em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{0.44em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.76em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{3.96em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.4em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.64em}}\\\\ \\hline \\scriptsize\\text{Score} & 0 & 1 & 2 & 3 & 4 \\end{array}\\\\ \\text{Type the mode.}",
       "acceptedAnswers": [
         "3"
       ],
@@ -737,8 +737,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The table shows the scores of 30 students in a quiz out of 4. Table: Score: 0, 1, 2, 3, 4. Frequency: 1, 4, 9, 10, 6. What is the median?",
-      "latex": "\\text{The table shows the scores of 30 students in a}\\\\ \\text{quiz out of 4.}\\\\ \\begin{array}{l|ccccc} \\text{Score} & 0 & 1 & 2 & 3 & 4\\\\ \\hline \\text{Frequency} & 1 & 4 & 9 & 10 & 6 \\end{array}\\\\ \\text{What is the median?}",
+      "prompt": "The column graph shows 30 students’ quiz scores out of 4. Column graph: Score: 0, 1, 2, 3, 4. Students: 1, 4, 9, 10, 6. What is the median?",
+      "latex": "\\text{The column graph shows 30 students’ quiz}\\\\ \\text{scores out of 4.}\\\\ \\begin{array}{r|ccccc} \\scriptsize\\text{Students} & &&&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.32em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.2em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.08em}{$\\scriptstyle 6$}}\\llap{\\raisebox{2.96em}{$\\scriptstyle 8$}}\\llap{\\raisebox{3.84em}{$\\scriptstyle 10$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.08em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.52em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.96em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.4em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.84em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.28em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.72em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.16em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.6em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{4.04em}{\\textcolor{#8A7B66}{\\rule{11.5em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{0.44em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.76em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{3.96em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.4em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.64em}}\\\\ \\hline \\scriptsize\\text{Score} & 0 & 1 & 2 & 3 & 4 \\end{array}\\\\ \\text{What is the median?}",
       "options": [
         "2.5",
         "4",
@@ -947,8 +947,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "The table shows how many times 20 students went to the gym in a week. Table: Visits: 0, 1, 2, 3. Frequency: 5, 8, 4, 3. Type the mean.",
-      "latex": "\\text{The table shows how many times 20 students went to}\\\\ \\text{the gym in a week.}\\\\ \\begin{array}{l|cccc} \\text{Visits} & 0 & 1 & 2 & 3\\\\ \\hline \\text{Frequency} & 5 & 8 & 4 & 3 \\end{array}\\\\ \\text{Type the mean.}",
+      "prompt": "The column graph shows gym visits in a week for 20 students. Column graph: Visits: 0, 1, 2, 3. Students: 5, 8, 4, 3. Type the mean.",
+      "latex": "\\text{The column graph shows gym visits in a week}\\\\ \\text{for 20 students.}\\\\ \\begin{array}{r|cccc} \\scriptsize\\text{Students} & &&&\\\\[-0.2em] \\llap{\\raisebox{-0.56em}{$\\scriptstyle 0$}}\\llap{\\raisebox{0.54em}{$\\scriptstyle 2$}}\\llap{\\raisebox{1.64em}{$\\scriptstyle 4$}}\\llap{\\raisebox{2.74em}{$\\scriptstyle 6$}}\\llap{\\raisebox{3.84em}{$\\scriptstyle 8$}} & \\rlap{\\kern{-0.5em}\\raisebox{0.19em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{0.74em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.29em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{1.84em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.39em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{2.94em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{3.49em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\rlap{\\kern{-0.5em}\\raisebox{4.04em}{\\textcolor{#8A7B66}{\\rule{9.2em}{0.03em}}}}\\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.75em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{4.4em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{2.2em}} & \\textcolor{#F5B301}{\\rule[-0.36em]{1.3em}{1.65em}}\\\\ \\hline \\scriptsize\\text{Visits} & 0 & 1 & 2 & 3 \\end{array}\\\\ \\text{Type the mean.}",
       "acceptedAnswers": [
         "1.25",
         "5/4"

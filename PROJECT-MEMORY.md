@@ -407,7 +407,7 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
    restrictions + Analytics.
 4. **LLL Algebra and Broken Calculators prototypes** done 2026-12-09 (see above); gameplay/session browser tests pending parent/Calvin.
 5. **Sample topics awaiting Calvin approval:** Math Rush percentages/fractions,
-   Algebrawl quadratics/linear-equations/percentages, Playgrounds
+   Algebrawl quadratics/percentages, Playgrounds
    percentages/fractions, LLL linear-equations/expanding-brackets,
    Broken Calculators fractions/percentages-indices.
 6. **Ideas discussed, not built:** larger approved question banks with random
@@ -445,21 +445,19 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   suit Algebrawl.
 - The teacher page shows the week each level is taught (`taught` and
   `taughtNote` in `manifest.json`) and locks the level on Extension-only topics.
-- The beta copies were refreshed from live on 31 Dec 2026 (see the next section).
 
-## Year 8 General matched to the 8MAT course (beta, 31 Dec 2026)
+## Year 8 General matched to the 8MAT course (live, 31 Dec 2026)
 
-- In `beta-tests/`, waiting for Calvin; nothing live has changed. General only:
-  no Extension question was touched.
+- Approved by Calvin and live. General only: no Extension question was touched.
+  Commit before it went live: `13a1ff1`.
 - Year 9 methods removed from General, gaps filled, and a new General-only topic
   `rational-number-operations-year8` (Calculating with Rational Numbers, Y8-30).
-  Includes 17 of the 15 Dec General rewordings; three others were replaced.
   What changed per topic: `TOPIC-STATUS.md`.
-- Beta teacher page: Year 8 shows "Year 8 General course, week by week", from
+- Teacher page: Year 8 shows "Year 8 General course, week by week", from
   `generalCourse` in the manifest. Blocks with no topic say why.
-- At promotion: copy the beta topics live and to the `web/public` mirror, set the
-  Year 8 topic files to `approved`, delete the old unlisted `linear-equations.json`
-  sample (Year 9 content) from both, then clear `beta-tests/`.
+- All Year 8 topic files now have status `approved`. The old Algebrawl
+  `linear-equations.json` sample (Year 9 content) and the beta copies are deleted.
+  LLL Algebra has its own `linear-equations.json`, which stays.
 
 ## Year 8 Algebrawl (beta, 16 Dec 2026)
 
