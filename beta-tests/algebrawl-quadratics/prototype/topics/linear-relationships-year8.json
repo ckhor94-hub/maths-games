@@ -581,7 +581,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "What do the lines y = 3x + 2, y = 3x and y = 3x − 7 have in common?",
-      "latex": "\\text{What do the lines } y=3x+2,\\ y=3x\\text{ and } y=3x-7\\\\ \\text{have in common?}",
+      "latex": "\\text{What do the lines } y=3x+2,\\ y=3x\\\\ \\text{and } y=3x-7\\text{ have in common?}",
       "options": [
         "\\text{All are horizontal}",
         "\\text{The same steepness}",
