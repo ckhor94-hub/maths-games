@@ -17,7 +17,7 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | `fixes-needed` | Claude tested it; fixes listed in Notes. |
 | `tested` | Claude's checks passed; waiting for Calvin. |
 | `approved` | Calvin approved; ready to move live. |
-| `live` | Moved out of `beta-tests/` to the live game; teacher page updated. |
+| `live` | Published to the live game under MG-01; teacher page updated. |
 | `dropped` | Not going ahead (reason in Notes). |
 
 ## Status
@@ -91,7 +91,7 @@ Owner: **Claude, the overseer.** Builders (Muse, Sonnet, others) update their ow
 | Y8-27 | Surface area of prisms and cylinders | 8 | Algebrawl | – | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`surface-area-year8`) | Claude | – | 2026-12-31 | Extension only (HPL Year 9 content). Keys computed by script; layout checked at 700px and 1280px. Straight to live, as Calvin chose for this job. |
 | Y8-28 | Volume of cylinders | 8 | Algebrawl | – | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`volume-cylinders-year8`) | Claude | – | 2026-12-31 | Extension only (HPL Year 9 content). Keys computed by script; layout checked at 700px and 1280px. Straight to live, as Calvin chose for this job. |
 | Y8-29 | Enlargement and similar figures | 8 | Algebrawl | – | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`similar-figures-year8`) | Claude | – | 2026-12-31 | Extension only (HPL Year 9 content). Keys computed by script; layout checked at 700px and 1280px. Straight to live, as Calvin chose for this job. |
-| Y8-30 | Calculating with rational numbers | 8 | Algebrawl | 54 / 54 | – | live | `algebrawl-quadratics/prototype/` (`rational-number-operations-year8`) | Claude | – | 2026-12-31 | General only (Term 1 Week 5). Every key solved again separately, all matched. Approved by Calvin and live 31 Dec 2026. |
+| Y8-30 | Calculating with rational numbers | 8 | Algebrawl | 54 / 54 | 54 / 54 | live | `algebrawl-quadratics/prototype/` (`rational-number-operations-year8`) | Codex | – | 2027-01-01 | General Term 1 Week 5. Extension Term 1 Week 2, based on HPL Real Numbers Lessons 3–4. 18 Extension questions per boss, independently checked. |
 
 ## Coverage summary
 

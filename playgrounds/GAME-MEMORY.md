@@ -43,8 +43,7 @@
 - `difficulty=general|extension` serves only that band, in file order.
 - Current topics (sample sets, awaiting Calvin's approval — do not present as final):
   `percentages` and `fractions`, 18 questions each (12 multiple-choice + 6 typed).
-- **Calvin approves questions before they are pushed as final.** Sample topics stay
-  labelled `sample-awaiting-teacher-approval` in their JSON until he approves.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 
 ## Questions
 
@@ -116,7 +115,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 3. Multiple-choice question: `{id,difficulty:"general|extension",type:"multiple-choice",prompt,options:[4 strings],correctIndex,explanation,estimatedSeconds}`. Wrong options must be common student mistakes, unique, not equivalent to correct.
 4. Typed question: `{id,difficulty,type:"typed",prompt,acceptedAnswers:[strings],tolerance?:number,explanation,estimatedSeconds}`. Normalisation: trim, case-insensitive, spaces/`$`/commas/`%` removed, leading `x=` stripped, unicode minus handled; tolerance for numeric answers. List fraction forms explicitly (e.g. `"3/4"`); do not rely on equivalence the normaliser cannot see.
 5. At least 15 questions, balanced bands, mixed MC/typed with typed placed early in each band. Recompute every answer independently; validate JSON, unique options, valid correctIndex, non-empty acceptedAnswers.
-6. Show questions to Calvin and get approval before pushing. Set `status` to `sample-awaiting-teacher-approval` until he approves.
+6. Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 7. Push only the topic file (plus teacher manifest). Verify topic JSON and page return 200 (allow Pages deploy lag). Browser-test: custom chapter opens first and names the topic, built-in chapters still listed, scene sliders move, first mission matches topic, typed question accepts correct and retries wrong without leaking, explanation after correct, Quick-fire and Field guide tabs open, progress/XP saved after answering.
 8. Cache: GitHub Pages serves `max-age=600`. If JS changes, rename the asset file (e.g. `app-proto3.js`) and update `index.html`; never reuse a JS filename for changed code.
 9. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add Playgrounds custom rows, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's HOW-TO-UPDATE-TEACHER-INDEX.md.

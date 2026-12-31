@@ -15,7 +15,7 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 - **General, Year 8** = the Year 8 General course. No Year 9 content.
 - Before writing questions, read the Year 7 and Year 8 columns side by side and exclude anything from a later year (Year 8 Extension: exclude only what the HPL outline teaches after that topic's HPL week).
 - Algebrawl: 3 bosses (Gauss → Newton → Fibonacci), difficulty rising across the bosses, **18 questions per boss per level** (108 per topic). Each question carries a `boss` field. Other games keep their own counts (about 12 General + 12 Extension), per `HOW-TO-UPDATE-TEACHER-INDEX.md`.
-- New work goes into `beta-tests/` first. Claude (the overseer) tests it there, and Calvin approves before it moves live. Exception: for the Year 8 HPL job of 31 Dec 2026 Calvin chose "Straight to live" for checked sets. The rule still holds for other work.
+- Follow [MG-01](PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 - Game fit: **High** suits a quick-fire quiz well. **Medium** works with some care (diagrams described in words, or multiple-choice only). **Low** is mainly investigation or discussion, so build it last or skip it.
 
 ## Year 7
@@ -86,7 +86,7 @@ Topics group one or more content descriptions. **The SCSA code column is left bl
 | Y8-27 | Surface area of prisms and cylinders | Measurement and Geometry | HPL Term 3 Weeks 6 and 7 (Year 9 content) | None (Extension only) | Prisms, cylinders, open solids, reverse and composite problems | High | |
 | Y8-28 | Volume of cylinders | Measurement and Geometry | HPL Term 3 Week 9 (Year 9 content) | None (Extension only) | V = πr²h, capacity, reverse, hollow and composite solids | High | |
 | Y8-29 | Enlargement and similar figures | Measurement and Geometry | HPL Term 4 Weeks 4 and 5 (Year 9 content) | None (Extension only) | Scale factor, matching sides, maps, plans, shadows | High | |
-| Y8-30 | Calculating with rational numbers | Number and Algebra | Four operations with rational numbers, including negatives and index form; rounding and estimation (General Term 1 Week 5) | One-step fractions and decimals, two-step and negatives, then contexts and reasonableness | None (General only) | High | |
+| Y8-30 | Calculating with rational numbers | Number and Algebra | Four operations with rational numbers, including negatives and index form; rounding and estimation (General Term 1 Week 5) | One-step fractions and decimals, two-step and negatives, then contexts and reasonableness | Signed fractions, mixed numbers and decimals; powers and order of operations; estimates, error checks and reverse problems | High | |
 
 **Checked 14 Dec 2026 (stage 1 of the Year 8 plan):** Y8-05 to Y8-09 were checked against SCSA Year 7 and Year 9; see `TOPIC-PLAN-Y8-CHECK.md` for what sits where and notes for the later stages. No 2027 Year 8 course outline was available.
 
@@ -101,7 +101,7 @@ Use Extension in the HPL week, not the General week. The teacher page shows thes
 | Topic | General | Extension (HPL) | Note |
 | --- | --- | --- | --- |
 | Multiplying and Dividing Integers | Term 1 Week 2 | Term 1 Week 1 | – |
-| Calculating with Rational Numbers | Term 1 Week 5 | – | General only. |
+| Calculating with Rational Numbers | Term 1 Week 5 | Term 1 Week 2 | HPL Real Numbers Lessons 3–4. |
 | Rational and Irrational Numbers | Term 1 Weeks 3 and 4 | Term 1 Week 5 | Gauss also suits Week 2. |
 | Index Laws | Term 2 Week 1 | Term 1 Week 4 | Gauss also suits Week 3. |
 | Statistics from Displays | Term 1 Weeks 8 and 9 | Term 1 Week 9 | – |

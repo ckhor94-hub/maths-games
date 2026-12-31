@@ -1138,24 +1138,28 @@
     {
       "game": "algebrawl-quadratics",
       "gameName": "Algebrawl Quadratics",
-      "note": "General only: Term 1 Week 5 of the Year 8 General course",
+      "note": "General and HPL question sets for all three bosses",
       "topic": "rational-number-operations-year8",
       "topicGroup": "rational-number-operations-y8",
       "title": "Calculating with Rational Numbers",
       "yearLevel": 8,
       "strand": "Number and Algebra",
       "difficulties": [
-        "general"
+        "general",
+        "extension"
       ],
       "questionCounts": {
-        "general": 54
+        "general": 54,
+        "extension": 54
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/rational-number-operations-year8.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
       "status": "approved",
       "taught": {
-        "general": "Term 1 Week 5"
-      }
+        "general": "Term 1 Week 5",
+        "extension": "Term 1 Week 2"
+      },
+      "taughtNote": "HPL: use after Real Numbers Lessons 3 and 4."
     },
     {
       "game": "algebrawl-quadratics",

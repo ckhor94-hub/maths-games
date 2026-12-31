@@ -92,8 +92,7 @@ answer leak. Independently recompute every level before showing Calvin.
 
 ## Calvin's rules that bite here
 
-- Calvin approves questions before pushing; keep samples labelled
-  `sample-awaiting-teacher-approval` until he approves.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 - Cache-busting: GitHub Pages caches ~10 minutes. On any JS change rename the
   asset (currently `app-proto-v3.js`, `levels-proto-v2.js`,
   `session-tracker-v4.js`) and bump `?v=`; never reuse a JS filename for
@@ -200,7 +199,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
    - Maths notation is the engine's own (no KaTeX in this game — do not add it; it would break the pixel font/typewriter): stacked fractions `{x}/{2}` (drawn numerator above denominator), powers `x^3` / `x²`, subscripts `x_1`, roots `√16`. Plain `x/2` stays inline — use `{x}/{2}` when a stacked fraction is wanted. Never put LaTeX (`\frac`) in topic files; it would show raw.
 4. Counts: about 12 general + 12 extension levels for new topics, enough steps for a 15+ minute activity.
 5. Validate before showing Calvin (all must pass): JSON parses; slug matches file name; general/extension bands (about 12 + 12 for new topics); unique ids; hints length = steps length; every `wrong` has 3 unique options, none equal to `value`; independently recompute every level — substitute `answer` into `equation` (or evaluate expression levels at several x values) and check each step's `result` follows from the previous line. The two sample topics were checked this way with a script.
-6. Show questions to Calvin and get approval before pushing. Keep `"status": "sample-awaiting-teacher-approval"` until he approves.
+6. Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 7. Push only `prototype/topics/<slug>.json` (plus teacher manifest) via the GitHub snapshot-push procedure. Verify live (allow Pages deploy lag): topic JSON returns 200; student link opens straight into custom Easy 1 (title/sample match the topic, not a fallback), wrong tap retries without leaking, hint works, solving shows the explanation and Next level, home screen still lists all 13 built-ins plus the custom card, a built-in topic still plays. If stale, hard-refresh or add `&v=<new>`.
 8. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add LLL Algebra custom rows, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's `HOW-TO-UPDATE-TEACHER-INDEX.md`. Also update the master `PROJECT-MEMORY.md` in the same push whenever a game/topic/tracking status changes.
 9. Return student link: `https://ckhor94-hub.github.io/maths-games/lll-algebra/prototype/?topic=<slug>&difficulty=general`

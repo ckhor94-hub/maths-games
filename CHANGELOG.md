@@ -3,6 +3,24 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2027-01-01 — HPL rational-number operations and direct publishing — Codex
+
+- Added 54 Extension questions for Year 8 HPL Real Numbers Lessons 3–4. The teacher index shows Term 1 Week 2 for Extension and Week 5 for General.
+- Calvin directed game drafts to go straight to live. MG-01 records the checked-draft policy in PROJECT-MEMORY.md. Topic, index and game guides refer to it.
+- Previous staging rule:
+  > - **Beta tests (Calvin, 10 Dec 2026; updated 11 Dec 2026):** all unfinished or
+  >   experimental work goes in the `beta-tests/` folder in this repo first (live check at
+  >   https://ckhor94-hub.github.io/maths-games/beta-tests/), never straight onto a live
+  >   path. **Before trying a beta test, first copy the current `main` version of the
+  >   files being tested into `beta-tests/`** (update `beta-tests/` from `main` first), so
+  >   the test is built on the current live code, never a stale copy. Then make the
+  >   experimental changes in `beta-tests/`. Calvin checks it there. Once approved, move
+  >   the files to their real place, update the pointers and this file, and **delete the
+  >   files in `beta-tests/`** in the same push. Only `beta-tests/README.md` stays. Do not
+  >   leave old beta copies behind. No long-lived branches (the old `redesign` branch was
+  >   deleted 11 Dec 2026 — test in `beta-tests/` instead): use a short-lived branch only
+  >   if needed, and delete it after merging.
+
 ## 2027-01-01 — Year 7 General matched to the 7MAT course — Codex
 
 - Audited all 34 listed sets across Algebrawl, Math Rush, Playgrounds and Broken Calculators against the 2027 draft outline and available lesson materials.

@@ -55,9 +55,7 @@ activities, no saved progress required).
 
 - Calvin is in control. Students get **one link** with game + topic + difficulty
   (+ optional session code) baked in. No menus or choices for students.
-- Built-in/original topics stay untouched as the base. Extra custom topics are
-  AI-generated, **Calvin approves the questions**, then AI adds them to GitHub and
-  returns the student link.
+- Built-in and original topics stay available. Publish custom topics under MG-01 and return the student link.
 - Teacher index page lists topics by strand with game cards (**Copy link** and **Preview**)
   buttons, plus a session-code box and Teacher board buttons (see below).
 
@@ -72,18 +70,7 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
   planned → building → in-beta → tested → approved → live; Claude is the overseer and
   owns it. Builders update their row in the same push as the work. Algebrawl topics use
   3 bosses × 18 questions per level, difficulty rising Gauss → Newton → Fibonacci.
-- **Beta tests (Calvin, 10 Dec 2026; updated 11 Dec 2026):** all unfinished or
-  experimental work goes in the `beta-tests/` folder in this repo first (live check at
-  https://ckhor94-hub.github.io/maths-games/beta-tests/), never straight onto a live
-  path. **Before trying a beta test, first copy the current `main` version of the
-  files being tested into `beta-tests/`** (update `beta-tests/` from `main` first), so
-  the test is built on the current live code, never a stale copy. Then make the
-  experimental changes in `beta-tests/`. Calvin checks it there. Once approved, move
-  the files to their real place, update the pointers and this file, and **delete the
-  files in `beta-tests/`** in the same push. Only `beta-tests/README.md` stays. Do not
-  leave old beta copies behind. No long-lived branches (the old `redesign` branch was
-  deleted 11 Dec 2026 — test in `beta-tests/` instead): use a short-lived branch only
-  if needed, and delete it after merging.
+- **MG-01** — A maths-games draft passes its applicable checks → Publish it directly to live. Run the existing content and gameplay checks on a local copy of current main.
 - **UI screenshot check (Calvin, 11 Dec 2026):** before pushing any UI change,
   screenshot every changed page at ~1280px wide and ~700px wide, inspect the
   screenshots yourself, and fix any overflow, overlap, misalignment or cut-off
@@ -95,18 +82,12 @@ Gmail account); there is no separate GitHub password. Binary assets (GIF/PNG/JPE
    unchanged, attribution kept. All other custom work goes in a mirrored
    `prototype/` folder
    (Algebrawl: `web/public/prototype/`, served at `/algebrawl-quadratics/prototype/`).
-   Never edit working original game files for topic/tracking changes. Only move
-   prototype work into the real game after Calvin tests and approves it.
+   Keep topic and tracking changes in the custom prototype. Follow MG-01 for publication.
 2. **Student link baked in:** `?topic=<slug>&difficulty=general|extension`
    (+ `&session=<code>` only when tracking a class session). Link skips menus and
    goes straight to the topic. Difficulty is either picked by Calvin in the link
    or `auto` (ramps easy → medium → hard).
-3. **Calvin approves questions before pushing.** Sample topics are labelled
-   `sample-awaiting-teacher-approval` until he approves them. Question files can
-   hold more than ~18 questions; current samples are ~18 (12 multiple-choice +
-   6 typed) unless the per-game MD says otherwise. There is currently **no**
-   large approved question bank with random fresh batches — each topic file is a
-   fixed set; question order and multiple-choice option order are shuffled.
+3. **Question status:** Use the existing live status for checked sets published under MG-01. Question order and multiple-choice options are shuffled within each fixed bank.
 4. **Typed answers supported** alongside multiple-choice in the same topic file:
    `type: "typed"`, `acceptedAnswers`, optional numeric `tolerance`. Normalise
    trimming, case, spaces, `$`, commas, `%`, leading `x=` assignment, unicode minus.
@@ -442,13 +423,15 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   Extension = Year 8 HPL/GATE course, including its Year 9 content, inside the
   normal Extension games (no separate HPL game or student label).
 - Live: 15 Year 8 Extension sets reworked or fixed, plus Surface Area, Volume of
-  Cylinders, and Enlargement and Similar Figures (Extension only). For this job
-  Calvin chose "Straight to live" for checked sets. Other work still goes to
-  `beta-tests/` first.
+  Cylinders, and Enlargement and Similar Figures (Extension only).
 - Skipped: Data collection and Misleading graphs. Calvin wants only topics that
   suit Algebrawl.
 - The teacher page shows the week each level is taught (`taught` and
   `taughtNote` in `manifest.json`) and locks the level on Extension-only topics.
+
+## Calculating with Rational Numbers, Year 8 HPL (1 Jan 2027)
+
+- Y8-30 includes a 54-question Extension bank for Real Numbers Lessons 3–4. The teacher index gives HPL Term 1 Week 2 and General Term 1 Week 5.
 
 ## Year 8 General matched to the 8MAT course (live, 31 Dec 2026)
 

@@ -97,8 +97,7 @@ decimals). Validate every puzzle in node before showing Calvin.
 
 ## Calvin's rules that bite here
 
-- Calvin approves puzzles before pushing as final; keep samples labelled
-  `sample-awaiting-teacher-approval` until he approves.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 - Cache-busting: GitHub Pages caches ~10 minutes. On any JS change rename the
   asset (currently `app-proto4.js`, `session-tracker-v3.js`) and bump `?v=`;
   never reuse a JS filename for changed code. If Calvin sees the old version,
@@ -169,7 +168,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
    - JSON parses; ids unique; bands balanced; every `brokenKeys`/`extraKeys` entry is a real key.
    - For every puzzle: 3 distinct solutions, every character an allowed key, and in node `eval(solution.replace(/√/g,'Math.sqrt').replace(/\^/g,'**')) === target` exactly (no tolerance — the game uses `==`).
    - Render-check every prompt formula with KaTeX `renderToString(..., {throwOnError:true})`.
-6. Show puzzles to Calvin and get approval before pushing as final. Set `status` to `sample-awaiting-teacher-approval` until he approves.
+6. Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 7. Push only `prototype/` files (snapshot push, UTF-8 only). Verify live (allow Pages deploy lag): prototype page, topic JSON and board return 200; student link opens straight on puzzle 1 of the pack (not the hub, not another pack); banner shows the prompt with stacked fractions and no raw LaTeX; a verified solution earns a star, a wrong/duplicate expression shakes and earns none; 3 solutions show the congrats overlay and advance; Back shows the pack grid; "Original game" reaches the hub and an original level + a built-in Challenge Pack level still play; original URL still loads.
 8. Cache: GitHub Pages caches ~10 minutes. If JS changes, rename the asset (`app-proto3.js`, `session-tracker-v3.js`) and bump the `?v=` in `prototype/index.html`; never reuse a JS filename for changed code. Tell Calvin to hard-refresh or add `&v=<new>` if he sees the old version.
 9. Update teacher index + master memory per the master file's pointers (manifest row: studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}`, board `https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/board/?session=<code>`), unless the task explicitly says not to.

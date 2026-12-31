@@ -39,7 +39,7 @@ Plain link, opens in English. No topic/difficulty/session parameters apply.
 
 - **No custom topics.** This is a visual equation solver / levels game; topic
   swapping does not apply. There is no topic schema to add questions to.
-- **Calvin approves any new questions or levels** before they are pushed.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
   Do not add or change Learn levels/questions without his explicit approval.
 - Keep every original feature (solver, Learn levels, scenes, sounds,
   accessibility text) and the original attribution.

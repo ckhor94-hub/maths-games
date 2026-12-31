@@ -39,8 +39,7 @@
 - `difficulty=general|extension` serves only that band, in file order.
 - Current topics (sample sets, awaiting Calvin's approval — do not present as final):
   `percentages-year7` (21 questions), `fractions-year7` (12-question sample).
-- **Calvin approves questions before they are pushed as final.** Sample topics stay
-  labelled `sample-awaiting-teacher-approval` in their JSON until he approves.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 
 ## Questions
 
@@ -174,7 +173,7 @@ Rules:
    - Every question: 4 unique options, valid `correctIndex`, valid difficulty, non-empty prompt/explanation.
    - Independently recompute every answer. Do not trust generation. Check `options[correctIndex]` is correct AND no other option is also correct (watch equivalent fractions/decimals, unsimplified forms).
    - Band counts and total time as above.
-4. Show Calvin the questions (or summary + sample if he asks) and get explicit approval. Do not push unapproved questions as `approved`; sample files must keep sample status.
+4. Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 5. Commit ONLY `prototype/real/topics/<slug>.json` to `ckhor94-hub/maths-games/math-rush` main. Never touch working game files, `prototype/real/index.html`, or other topics in the same commit unless Calvin asked.
 6. Verify live (allow ~1 min Pages deploy, retry):
    - `GET https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/topics/<slug>.json` → 200, correct slug/title.

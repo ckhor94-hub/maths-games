@@ -8,7 +8,8 @@
     "algebrawl-quadratics"
   ],
   "difficultyBands": [
-    "general"
+    "general",
+    "extension"
   ],
   "difficultyMode": "pick-one-band",
   "bosses": [
@@ -958,6 +959,942 @@
       "correctIndex": 1,
       "explanation": "20 × 5 = 100, and 100/0.5 = 200.",
       "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-gauss-01",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −3/10+7/15.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{3}{10}+\\dfrac{7}{15}\\end{gathered}",
+      "options": [
+        "\\dfrac{1}{6}",
+        "-\\dfrac{1}{6}",
+        "\\dfrac{23}{30}",
+        "\\dfrac{4}{25}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use thirtieths: negative nine plus fourteen gives five thirtieths.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-02",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate 7/12−(−1/8).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{7}{12}-(-\\dfrac{1}{8})\\end{gathered}",
+      "options": [
+        "\\dfrac{8}{20}",
+        "\\dfrac{11}{24}",
+        "-\\dfrac{17}{24}",
+        "\\dfrac{17}{24}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtracting a negative adds it. Use twenty-fourths: fourteen plus three.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-03",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −1 1/4+3/8.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-1\\,\\dfrac{1}{4}+\\dfrac{3}{8}\\end{gathered}",
+      "options": [
+        "-\\dfrac{1}{8}",
+        "\\dfrac{7}{8}",
+        "-\\dfrac{7}{8}",
+        "-\\dfrac{13}{8}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Negative one and a quarter is negative ten eighths. Add three eighths.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-04",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −3.6+1.75.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-3.6+1.75\\end{gathered}",
+      "options": [
+        "1.85",
+        "-2.15",
+        "-5.35",
+        "-1.85"
+      ],
+      "correctIndex": 3,
+      "explanation": "The positive addend moves the result 1.75 towards zero.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-05",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 2/5−0.95.\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{2}{5}-0.95\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-0.55"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Two fifths is 0.4. Subtract 0.95.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-06",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −0.65−(−1.4).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-0.65-(-1.4)\\end{gathered}",
+      "options": [
+        "-2.05",
+        "2.05",
+        "0.75",
+        "-0.75"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting −1.4 is adding 1.4.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-07",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −7/10+3/20.\nType a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{7}{10}+\\dfrac{3}{20}\\\\\\text{Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-11/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Use twentieths: negative fourteen plus three.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-08",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −5/12 × 9/10.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{5}{12}\\times \\dfrac{9}{10}\\end{gathered}",
+      "options": [
+        "-\\dfrac{3}{8}",
+        "-\\dfrac{25}{54}",
+        "\\dfrac{3}{8}",
+        "-\\dfrac{45}{22}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cancel five against ten and nine against twelve before multiplying.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-09",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −4/9 × −3/8.\nType a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{4}{9}\\times -\\dfrac{3}{8}\\\\\\text{Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both factors are negative. Cancel to get one sixth.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-10",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (7/15) divided by (−14/25).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{\\dfrac{7}{15}}{-\\dfrac{14}{25}}\\end{gathered}",
+      "options": [
+        "-\\dfrac{6}{5}",
+        "\\dfrac{5}{6}",
+        "-\\dfrac{98}{375}",
+        "-\\dfrac{5}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply seven fifteenths by the reciprocal, negative twenty-five fourteenths.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-11",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (−5/6) divided by (−5/9).\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{-\\dfrac{5}{6}}{-\\dfrac{5}{9}}\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "1.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Both signs are negative. Cancel the fives to get one and a half.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-12",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−3/5)².",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\(-\\dfrac{3}{5})^2\\end{gathered}",
+      "options": [
+        "\\dfrac{9}{25}",
+        "\\dfrac{9}{10}",
+        "-\\dfrac{9}{25}",
+        "\\dfrac{6}{10}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Square both the numerator and denominator. The result is positive.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-13",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −(2/7)².",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-(\\dfrac{2}{7})^2\\end{gathered}",
+      "options": [
+        "-\\dfrac{4}{14}",
+        "\\dfrac{4}{49}",
+        "-\\dfrac{2}{49}",
+        "-\\dfrac{4}{49}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The minus is outside the square. Square two sevenths first.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-14",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −0.7 × 0.4.\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-0.7\\times 0.4\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-0.28"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Seven times four is 28. Use two decimal places and a negative sign.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-15",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−1.8) divided by 0.6.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{-1.8}{0.6}\\end{gathered}",
+      "options": [
+        "3",
+        "-1.08",
+        "-0.3",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Scale both numbers by ten. Eighteen divided by six is three. The signs are different, so the answer is −3.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-16",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −2/3+5/6.\nType a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{2}{3}+\\dfrac{5}{6}\\\\\\text{Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "1/6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative two thirds is negative four sixths. Add five sixths.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-17",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Estimate the product −5.2 × 0.68.\nRound each factor to one significant figure.",
+      "latex": "\\begin{gathered}\\text{Estimate the product -5.2 × 0.68.}\\\\\\text{Round each factor to one significant figure.}\\end{gathered}",
+      "options": [
+        "-35",
+        "-0.35",
+        "-3.5",
+        "3.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Round −5.2 to −5 and 0.68 to 0.7. Multiply those values.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-gauss-18",
+      "difficulty": "extension",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Determine the reciprocal of three eighths.",
+      "latex": "\\begin{gathered}\\text{Determine the reciprocal of three eighths.}\\end{gathered}",
+      "options": [
+        "\\dfrac{11}{3}",
+        "\\dfrac{8}{3}",
+        "\\dfrac{3}{8}",
+        "\\dfrac{8}{1}"
+      ],
+      "correctIndex": 1,
+      "explanation": "The reciprocal has numerator eight and denominator three.",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "rno8-e-newton-01",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −1 3/8−(−5/12).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-1\\,\\dfrac{3}{8}-(-\\dfrac{5}{12})\\end{gathered}",
+      "options": [
+        "-\\dfrac{23}{24}",
+        "-\\dfrac{1}{24}",
+        "-\\dfrac{43}{24}",
+        "\\dfrac{23}{24}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use twenty-fourths: negative thirty-three plus ten.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-02",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate 5/13−0.9+8/13.\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{5}{13}-0.9+\\dfrac{8}{13}\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "0.1"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add the fractions first. Their sum is one. Subtract 0.9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-03",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −0.35+(−2/5)−(−1 1/4).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-0.35+(-\\dfrac{2}{5})-(-1\\,\\dfrac{1}{4})\\end{gathered}",
+      "options": [
+        "-0.5",
+        "0.5",
+        "-2",
+        "1.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Write two fifths as 0.4. Add −0.35, −0.4 and 1.25.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-04",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −1 3/5−(−7/10).\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-1\\,\\dfrac{3}{5}-(-\\dfrac{7}{10})\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-0.9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Write the mixed number as −1.6. Add 0.7.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-05",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−2 1/3) divided by (1 3/4).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{-2\\,\\dfrac{1}{3}}{1\\,\\dfrac{3}{4}}\\end{gathered}",
+      "options": [
+        "-\\dfrac{3}{4}",
+        "\\dfrac{4}{3}",
+        "-\\dfrac{4}{3}",
+        "-\\dfrac{49}{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert to improper fractions. Multiply negative seven thirds by four sevenths.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-06",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate −1 5/6 × −9/22.\nType a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-1\\,\\dfrac{5}{6}\\times -\\dfrac{9}{22}\\\\\\text{Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "3/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Negative eleven sixths times negative nine twenty-seconds gives three quarters.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-07",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−0.875) divided by (−7/12).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{-0.875}{-\\dfrac{7}{12}}\\end{gathered}",
+      "options": [
+        "-1.5",
+        "\\dfrac{2}{3}",
+        "\\dfrac{49}{96}",
+        "1.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Write −0.875 as negative seven eighths. Multiply by negative twelve sevenths.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-08",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate −1/3+5/6 × (−3/5).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\-\\dfrac{1}{3}+\\dfrac{5}{6}\\times (-\\dfrac{3}{5})\\end{gathered}",
+      "options": [
+        "-\\dfrac{1}{6}",
+        "\\dfrac{1}{6}",
+        "-\\dfrac{3}{10}",
+        "-\\dfrac{5}{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply first to get negative one half. Then add negative one third.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-09",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (3/4−1 1/2) × (−2/3).\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\(\\dfrac{3}{4}-1\\,\\dfrac{1}{2})\\times (-\\dfrac{2}{3})\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "0.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The brackets give negative three quarters. Multiply by negative two thirds.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-10",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (−4/5)²−7/10.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\(-\\dfrac{4}{5})^2-\\dfrac{7}{10}\\end{gathered}",
+      "options": [
+        "-\\dfrac{3}{50}",
+        "\\dfrac{9}{50}",
+        "-\\dfrac{67}{50}",
+        "\\dfrac{3}{50}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtract seven tenths from sixteen twenty-fifths. Use fiftieths.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-11",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (1/2−3/4)²+1/8.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\(\\dfrac{1}{2}-\\dfrac{3}{4})^2+\\dfrac{1}{8}\\end{gathered}",
+      "options": [
+        "\\dfrac{3}{8}",
+        "-\\dfrac{1}{8}",
+        "\\dfrac{3}{16}",
+        "\\dfrac{1}{16}"
+      ],
+      "correctIndex": 2,
+      "explanation": "The bracket gives negative one quarter. Its square is one sixteenth.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-12",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate (5/6−1 1/6) divided by (−2/9).\nType a decimal or whole number.",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{\\dfrac{5}{6}-1\\,\\dfrac{1}{6}}{-\\dfrac{2}{9}}\\\\\\text{Type a decimal or whole number.}\\end{gathered}",
+      "acceptedAnswers": [
+        "1.5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The numerator is negative one third. Multiply it by negative nine halves.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-13",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Estimate the product −7.82 × 0.39.\nRound each factor to one significant figure.",
+      "latex": "\\begin{gathered}\\text{Estimate the product -7.82 × 0.39.}\\\\\\text{Round each factor to one significant figure.}\\end{gathered}",
+      "options": [
+        "-0.32",
+        "3.2",
+        "-3.2",
+        "-32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Round the factors to −8 and 0.4. Their product is −3.2.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-14",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Estimate 9.12 divided by −0.29.\nRound each number to one significant figure.",
+      "latex": "\\begin{gathered}\\text{Estimate 9.12 divided by -0.29.}\\\\\\text{Round each number to one significant figure.}\\end{gathered}",
+      "options": [
+        "-2.7",
+        "-30",
+        "-3",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Round to 9 and −0.3. There are 30 groups of 0.3 in 9.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-15",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A diver starts at −6.4 m. She rises 1.75 m.\nShe then descends one and three fifths metres.\nDetermine her final position in metres. Type the number only.",
+      "latex": "\\begin{gathered}\\text{A diver starts at -6.4 m. She rises 1.75 m.}\\\\\\text{She then descends one and three fifths metres.}\\\\\\text{Determine her final position in metres. Type the number only.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-6.25"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Add 1.75 and subtract 1.6. The net change is 0.15 m upwards.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-16",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A calculator result for −5.6 × 0.43 has the digits 2408.\nWhich placement of the sign and decimal point is reasonable?",
+      "latex": "\\begin{gathered}\\text{A calculator result for -5.6 × 0.43 has the digits 2408.}\\\\\\text{Which placement of the sign and decimal point is reasonable?}\\end{gathered}",
+      "options": [
+        "2.408",
+        "-2.408",
+        "-0.2408",
+        "-24.08"
+      ],
+      "correctIndex": 1,
+      "explanation": "The estimate −6 × 0.4 is −2.4. The negative option close to it is −2.408.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-17",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "I multiply a number by negative three eighths.\nThen I subtract 0.15 and get three fifths.\nDetermine the number.",
+      "latex": "\\begin{gathered}\\text{I multiply a number by negative three eighths.}\\\\\\text{Then I subtract 0.15 and get three fifths.}\\\\\\text{Determine the number.}\\end{gathered}",
+      "options": [
+        "2",
+        "-\\dfrac{1}{2}",
+        "-\\dfrac{9}{32}",
+        "-2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Add 0.15 to three fifths. Divide 0.75 by negative three eighths.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-newton-18",
+      "difficulty": "extension",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 2.4 m ribbon is cut into pieces 0.3 m long.\nDetermine the number of pieces.",
+      "latex": "\\begin{gathered}\\text{A 2.4 m ribbon is cut into pieces 0.3 m long.}\\\\\\text{Determine the number of pieces.}\\end{gathered}",
+      "options": [
+        "80",
+        "0.125",
+        "8",
+        "0.72"
+      ],
+      "correctIndex": 2,
+      "explanation": "Three tenths is 0.3. Eight groups of 0.3 make 2.4.",
+      "estimatedSeconds": 70
+    },
+    {
+      "id": "rno8-e-fib-01",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "I multiply a number by negative two thirds.\nThen I add seven twelfths and get five sixths.\nDetermine the number.",
+      "latex": "\\begin{gathered}\\text{I multiply a number by negative two thirds.}\\\\\\text{Then I add seven twelfths and get five sixths.}\\\\\\text{Determine the number.}\\end{gathered}",
+      "options": [
+        "-\\dfrac{8}{3}",
+        "-\\dfrac{1}{6}",
+        "\\dfrac{3}{8}",
+        "-\\dfrac{3}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first subtraction gives one quarter. Multiply by negative three halves.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-02",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I halve a number and change its sign.\nThen I subtract one and one eighth and get −0.7.\nDetermine the original number.\nType a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{I halve a number and change its sign.}\\\\\\text{Then I subtract one and one eighth and get -0.7.}\\\\\\text{Determine the original number.}\\\\\\text{Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-17/20"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo the subtraction to get 0.425. Divide by negative one half.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-03",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Two numbers have sum negative three quarters.\nThe larger is one and a quarter more than the smaller.\nDetermine the larger number.",
+      "latex": "\\begin{gathered}\\text{Two numbers have sum negative three quarters.}\\\\\\text{The larger is one and a quarter more than the smaller.}\\\\\\text{Determine the larger number.}\\end{gathered}",
+      "options": [
+        "1",
+        "-1",
+        "\\dfrac{1}{4}",
+        "-\\dfrac{1}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add the sum and the difference. Then halve to find the larger number.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-04",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Two numbers have sum −0.3 and differ by 1.4.\nDetermine the smaller number. Type a decimal.",
+      "latex": "\\begin{gathered}\\text{Two numbers have sum -0.3 and differ by 1.4.}\\\\\\text{Determine the smaller number. Type a decimal.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-0.85"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Subtract the difference from the sum. Then halve to find the smaller number.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-05",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate the sum below.\n1/5−1/4+1/6−1/5+...+1/15−1/14",
+      "latex": "\\begin{gathered}\\text{Evaluate the sum below.}\\\\\\dfrac{1}{5}-\\dfrac{1}{4}+\\dfrac{1}{6}-\\dfrac{1}{5}+\\cdots +\\dfrac{1}{15}-\\dfrac{1}{14}\\end{gathered}",
+      "options": [
+        "\\dfrac{11}{60}",
+        "-\\dfrac{11}{60}",
+        "-\\dfrac{1}{60}",
+        "-\\dfrac{19}{60}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consecutive middle fractions cancel. Only one fifteenth minus one quarter remains.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-06",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Evaluate the sum below. Type a fraction in simplest form.\n1/3−1/4+1/4−1/5+...+1/11−1/12",
+      "latex": "\\begin{gathered}\\text{Evaluate the sum below. Type a fraction in simplest form.}\\\\\\dfrac{1}{3}-\\dfrac{1}{4}+\\dfrac{1}{4}-\\dfrac{1}{5}+\\cdots +\\dfrac{1}{11}-\\dfrac{1}{12}\\end{gathered}",
+      "acceptedAnswers": [
+        "1/4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The middle terms cancel. One third minus one twelfth is one quarter.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-07",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate ((−1 1/4)²−3/16) divided by (−11/8).",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\\\dfrac{(-1\\,\\dfrac{1}{4})^2-\\dfrac{3}{16}}{-\\dfrac{11}{8}}\\end{gathered}",
+      "options": [
+        "1",
+        "-\\dfrac{8}{11}",
+        "-\\dfrac{121}{64}",
+        "-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring gives twenty-five sixteenths. Subtract three sixteenths, then divide by negative eleven eighths.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-08",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A 4.3 m by 9.8 m patio uses 0.48 m by 0.41 m tiles.\nRound each length to one significant figure.\nEstimate the number of tiles using the rounded areas.",
+      "latex": "\\begin{gathered}\\text{A 4.3 m by 9.8 m patio uses 0.48 m by 0.41 m tiles.}\\\\\\text{Round each length to one significant figure.}\\\\\\text{Estimate the number of tiles using the rounded areas.}\\end{gathered}",
+      "options": [
+        "80",
+        "8",
+        "20",
+        "200"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rounded areas are 40 square metres and 0.2 square metres. Their quotient is 200.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-09",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Estimate −8.4 divided by 0.21, then add 4.7.\nRound all three numbers to one significant figure first.",
+      "latex": "\\begin{gathered}\\text{Estimate -8.4 divided by 0.21, then add 4.7.}\\\\\\text{Round all three numbers to one significant figure first.}\\end{gathered}",
+      "options": [
+        "-5",
+        "-45",
+        "-1",
+        "-35"
+      ],
+      "correctIndex": 3,
+      "explanation": "Round to −8, 0.2 and 5. Divide first to get −40, then add 5.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-10",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "I quarter a number, add one and one eighth, then triple it.\nThe result is 2.7. Determine the number. Type a decimal.",
+      "latex": "\\begin{gathered}\\text{I quarter a number, add one and one eighth, then triple it.}\\\\\\text{The result is 2.7. Determine the number. Type a decimal.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-0.9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Undo the tripling to get 0.9. Subtract 1.125, then multiply by four.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-11",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Water rises from −2.75 m to negative one and a half metres in 30 minutes.\nDetermine the rate of rise in metres per hour.",
+      "latex": "\\begin{gathered}\\text{Water rises from -2.75 m to negative one and a half metres in 30 minutes.}\\\\\\text{Determine the rate of rise in metres per hour.}\\end{gathered}",
+      "options": [
+        "0.625",
+        "2.5",
+        "-2.5",
+        "8.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "The water rises by 1.25 m in half an hour. Double this rise.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-12",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A jug starts with one and a half litres and ends with two thirds of a litre.\nEach glass holds five twelfths of a litre.\nDetermine the number of glasses filled.",
+      "latex": "\\begin{gathered}\\text{A jug starts with one and a half litres and ends with two thirds of a litre.}\\\\\\text{Each glass holds five twelfths of a litre.}\\\\\\text{Determine the number of glasses filled.}\\end{gathered}",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The amount used is five sixths of a litre. Split it into portions of five twelfths.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-13",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Evaluate (2/3−1.25)²−(1/6)².",
+      "latex": "\\begin{gathered}\\text{Evaluate.}\\\\(\\dfrac{2}{3}-1.25)^2-(\\dfrac{1}{6})^2\\end{gathered}",
+      "options": [
+        "\\dfrac{5}{16}",
+        "-\\dfrac{5}{16}",
+        "\\dfrac{49}{144}",
+        "\\dfrac{17}{48}"
+      ],
+      "correctIndex": 0,
+      "explanation": "The bracket is negative seven twelfths. Subtract four from forty-nine in units of one hundred forty-fourth.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-14",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Jai says the square of negative two thirds is negative four ninths.\nDetermine the correct result.",
+      "latex": "\\begin{gathered}\\text{Jai says the square of negative two thirds is negative four ninths.}\\\\\\text{Determine the correct result.}\\end{gathered}",
+      "options": [
+        "\\dfrac{4}{9}",
+        "-\\dfrac{4}{9}",
+        "\\dfrac{2}{3}",
+        "-\\dfrac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Repeated multiplication gives a positive result less than one. Square both parts of the fraction.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-15",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A number is multiplied by −2.\nThen negative three fifths is added to make one fifth.\nDetermine the number. Type a fraction in simplest form.",
+      "latex": "\\begin{gathered}\\text{A number is multiplied by -2.}\\\\\\text{Then negative three fifths is added to make one fifth.}\\\\\\text{Determine the number. Type a fraction in simplest form.}\\end{gathered}",
+      "acceptedAnswers": [
+        "-2/5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Adding three fifths gives four fifths. Undo the factor of −2.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-16",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Pia says −3.15 divided by 0.45 is −0.7.\nRound the numbers to −3 and 0.5 to check.\nWhich exact answer is reasonable?",
+      "latex": "\\begin{gathered}\\text{Pia says -3.15 divided by 0.45 is -0.7.}\\\\\\text{Round the numbers to -3 and 0.5 to check.}\\\\\\text{Which exact answer is reasonable?}\\end{gathered}",
+      "options": [
+        "7",
+        "-7",
+        "-0.7",
+        "-70"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scale the numbers by 100. Negative 315 divided by 45 is −7.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-17",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A climber starts two thirds of a metre below a marker.\nShe rises by one sixth of a metre.\nHow many more metres take her one metre above the marker?",
+      "latex": "\\begin{gathered}\\text{A climber starts two thirds of a metre below a marker.}\\\\\\text{She rises by one sixth of a metre.}\\\\\\text{How many more metres take her one metre above the marker?}\\end{gathered}",
+      "options": [
+        "1.5",
+        "-0.5",
+        "1",
+        "0.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first rise brings the position to negative one half. A further 1.5 m reaches 1 m.",
+      "estimatedSeconds": 85
+    },
+    {
+      "id": "rno8-e-fib-18",
+      "difficulty": "extension",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A game applies two score changes: −0.8 and one quarter.\nThe combined change is multiplied by negative six elevenths.\nDetermine the result.",
+      "latex": "\\begin{gathered}\\text{A game applies two score changes: -0.8 and one quarter.}\\\\\\text{The combined change is multiplied by negative six elevenths.}\\\\\\text{Determine the result.}\\end{gathered}",
+      "options": [
+        "1.8",
+        "-0.3",
+        "0.03",
+        "0.3"
+      ],
+      "correctIndex": 3,
+      "explanation": "The bracket is negative eleven twentieths. Multiplying by negative six elevenths gives three tenths.",
+      "estimatedSeconds": 85
     }
   ]
 }

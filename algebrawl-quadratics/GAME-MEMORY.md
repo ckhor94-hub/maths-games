@@ -78,8 +78,7 @@ Full schema is in the merged topic guide below. Essentials:
   `x^2` or raw LaTeX there. KaTeX fields (`latex`, `options`) keep LaTeX.
 - **Fractions (Calvin, 14 Dec 2026):** write division as a fraction, not with the ÷ sign or a slash.
 - **Line breaks (Calvin, 14 Dec 2026):** if a second sentence or instruction would start partway along a line and wrap, put it on a new line instead. For example, "Type the missing number" goes on its own line. Calvin's example: "I square a number and subtract 10. / The answer is 39. Type the / positive number." should show as "I square a number and subtract 10. / The answer is 39. / Type the positive number."
-- **Calvin approves questions before they go live.** Show him the set first;
-  keep `status` as `sample-awaiting-teacher-approval` until he approves.
+- Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 
 ## Session tracking and teacher board
 
@@ -156,7 +155,7 @@ Reader: an AI agent (Muse / ChatGPT / Claude) asked by Calvin to add or change a
 2. Schema: `{slug,title,yearLevel,subject,strand,games:["algebrawl-quadratics"],difficultyBands:["general","extension"],difficultyMode:"pick-one-band",estimatedMinutes,status,questions:[...]}`.
 3. Each question is either multiple-choice `{id,difficulty:"general|extension",type:"multiple-choice",instruction,prompt,latex,options:[4 KaTeX strings],correctIndex,explanation,estimatedSeconds}` or typed (see Typed-answer questions below). `latex` and `options` are KaTeX (no $ signs), e.g. `"latex":"3x+5=20"`, `"options":["x=5","x=3","x=15","x=-5"]`.
 4. At least 15 questions, balanced bands (boss needs 5 correct to win; more questions = replay variety). Wrong options must be common student mistakes, unique, and not mathematically equivalent to the correct option. Recompute every answer independently; validate JSON, 4 unique options, valid correctIndex.
-5. Show questions to Calvin and get approval before pushing. Set `status` to `sample-awaiting-teacher-approval` until he approves.
+5. Follow [MG-01](../PROJECT-MEMORY.md#calvins-rules-apply-to-every-game) for publication.
 6. Commit/push only the topic file (plus teacher manifest). Wait for GitHub Actions deploy, verify topic JSON and page return 200, browser-test: intro names the topic, FIGHT starts, first question matches topic/difficulty, feedback shows a verdict and a boss line.
 7. Update teacher index: in `ckhor94-hub/maths-games`, root `manifest.json`, add entry game `algebrawl-quadratics`, topic slug, difficulties general/extension, studentUrlTemplate `https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}`. Follow that repo's HOW-TO-UPDATE-TEACHER-INDEX.md.
 8. Return student link to Calvin: `https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic=<slug>&difficulty=general`
@@ -295,6 +294,7 @@ and scrolls. Enemy-select boss names reserve two-line height
   (`\rule` columns with `\raisebox` gridlines; nested arrays with `\nearrow` and
   `\searrow`). `prompt` describes the same display in words. A topic can be General
   only: `difficultyBands` is `["general"]`.
+- 1 Jan 2027: Calculating with Rational Numbers (Y8-30) now has a 54-question Extension set for Year 8 HPL Real Numbers Lessons 3–4. Gauss warms up signed arithmetic. Newton adds mixed forms, estimation and order of operations. Fibonacci adds reverse problems, error checks and telescoping sums.
 - Historical beta audit and handovers are in `algebrawl-quadratics/testing/`. The promoted beta copies were removed from `beta-tests/`.
 - Current: boss 3 is Leonardo Fibonacci (id `fibonacci`); PLAY skips
   SELECT MODE and starts a new game directly (v22). PlayMenu/SELECT MODE
