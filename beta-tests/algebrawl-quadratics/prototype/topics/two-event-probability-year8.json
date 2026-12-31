@@ -636,8 +636,8 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "A shirt is red (R) or blue (B). A hat is white (W), green (G) or yellow (Y). One of each is picked at random. Tree diagram: R or B, then W, G or Y. Type the probability of a blue shirt and a white hat. Type a fraction in simplest form.",
-      "latex": "\\text{A shirt is red (R) or blue (B).}\\\\ \\text{A hat is white (W), green (G) or yellow (Y).}\\\\ \\text{One of each is picked at random.}\\\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array}\\\\ \\searrow\\ \\text{B}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array} \\end{array}\\\\ \\text{Type the probability of a}\\\\ \\text{blue shirt and a white hat.}\\\\ \\text{Type a fraction in simplest form.}",
+      "prompt": "The tree diagram shows a random shirt (red or blue), then a random hat (white, green or yellow). Tree diagram: R or B, then W, G or Y. Type the probability of BW as a fraction.",
+      "latex": "\\text{The tree diagram shows a random shirt (red or}\\\\ \\text{blue), then a random hat (white, green or yellow).}\\\\ \\begin{array}{l} \\nearrow\\ \\text{R}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array}\\\\ \\searrow\\ \\text{B}\\ \\begin{array}{l} \\nearrow\\ \\text{W}\\\\ \\rightarrow\\ \\text{G}\\\\ \\searrow\\ \\text{Y} \\end{array} \\end{array}\\\\ \\text{Type the probability of BW as a fraction.}",
       "acceptedAnswers": [
         "1/6"
       ],
