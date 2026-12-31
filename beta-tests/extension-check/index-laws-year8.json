@@ -980,7 +980,7 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "18m⁹/6m⁴ = 3mⁿ. What is the value of n? Type the number.",
+      "prompt": "18m⁹/(6m⁴) = 3mⁿ. What is the value of n? Type the number.",
       "latex": "\\dfrac{18m^{9}}{6m^{4}}=3m^{n}\\text{. What is the value of } n\\text{?}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "5"
@@ -996,7 +996,7 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 20x⁸/4x².",
+      "prompt": "Simplify 20x⁸/(4x²).",
       "latex": "\\text{Simplify }\\dfrac{20x^{8}}{4x^{2}}\\text{.}",
       "options": [
         "5x^{4}",
@@ -1188,7 +1188,7 @@
       "boss": "gauss",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Evaluate 8k⁶/2k⁶, where k ≠ 0. Type the number.",
+      "prompt": "Evaluate 8k⁶/(2k⁶), where k ≠ 0. Type the number.",
       "latex": "\\text{Evaluate } \\dfrac{8k^{6}}{2k^{6}}\\text{, where } k\\neq0\\text{. Type the number.}",
       "acceptedAnswers": [
         "4"
@@ -1256,7 +1256,7 @@
       "boss": "gauss",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 15a⁴b³/3ab.",
+      "prompt": "Simplify 15a⁴b³/(3ab).",
       "latex": "\\text{Simplify }\\dfrac{15a^{4}b^{3}}{3ab}\\text{.}",
       "options": [
         "5a^{4}b^{3}",
@@ -1274,7 +1274,7 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 12a⁵b⁴/8a²b.",
+      "prompt": "Simplify 12a⁵b⁴/(8a²b).",
       "latex": "\\text{Simplify }\\dfrac{12a^{5}b^{4}}{8a^{2}b}\\text{.}",
       "options": [
         "4a^{3}b^{3}",
@@ -1431,7 +1431,7 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify ((3x²)³)/9x⁴.",
+      "prompt": "Simplify ((3x²)³)/(9x⁴).",
       "latex": "\\text{Simplify }\\dfrac{(3x^{2})^{3}}{9x^{4}}\\text{.}",
       "options": [
         "x^{2}",
@@ -1483,7 +1483,7 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify 4m³p² × 3m p⁵.",
+      "prompt": "Simplify 4m³p² × 3mp⁵.",
       "latex": "\\text{Simplify }4m^{3}p^{2}\\times3m p^{5}\\text{.}",
       "options": [
         "12m^{4}p^{7}",
@@ -1587,7 +1587,7 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify ((2x³)² × 5x)/10x⁴.",
+      "prompt": "Simplify ((2x³)² × 5x)/(10x⁴).",
       "latex": "\\text{Simplify }\\dfrac{(2x^{3})^{2}\\times5x}{10x^{4}}\\text{.}",
       "options": [
         "x^{3}",
@@ -1777,7 +1777,7 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Simplify ((a²b)³ × a b⁴)/a⁵b².",
+      "prompt": "Simplify ((a²b)³ × ab⁴)/(a⁵b²).",
       "latex": "\\text{Simplify }\\dfrac{(a^{2}b)^{3}\\times a b^{4}}{a^{5}b^{2}}\\text{.}",
       "options": [
         "a^{2}b^{6}",
@@ -1813,7 +1813,7 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Evaluate ((5x⁰)² + (5x)⁰)/2x⁰, where x ≠ 0. Type the number.",
+      "prompt": "Evaluate ((5x⁰)² + (5x)⁰)/(2x⁰), where x ≠ 0. Type the number.",
       "latex": "\\text{Evaluate } \\dfrac{(5x^{0})^{2}+(5x)^{0}}{2x^{0}}\\text{, where } x\\neq0\\text{.}\\\\ \\text{Type the number.}",
       "acceptedAnswers": [
         "13"
