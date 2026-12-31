@@ -69,7 +69,7 @@
         "5"
       ],
       "correctIndex": 3,
-      "explanation": "Total = 1 + 3 + 4 + 8 + 9 = 25. Mean = 25 ÷ 5 = 5.",
+      "explanation": "Total = 1 + 3 + 4 + 8 + 9 = 25. Mean = 25 divided by 5 = 5.",
       "estimatedSeconds": 45
     },
     {
@@ -139,7 +139,7 @@
         "8"
       ],
       "correctIndex": 2,
-      "explanation": "Total = 3 + 6 + 6 + 9 + 11 = 35. Mean = 35 ÷ 5 = 7.",
+      "explanation": "Total = 3 + 6 + 6 + 9 + 11 = 35. Mean = 35 divided by 5 = 7.",
       "estimatedSeconds": 45
     },
     {
@@ -155,7 +155,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 5 + 7 + 9 + 3 + 6 = 30. Mean = 30 ÷ 5 = 6.",
+      "explanation": "Total = 5 + 7 + 9 + 3 + 6 = 30. Mean = 30 divided by 5 = 6.",
       "estimatedSeconds": 45
     },
     {
@@ -191,7 +191,7 @@
         "5"
       ],
       "correctIndex": 3,
-      "explanation": "There are two middle values, 4 and 6. The median is halfway between: (4 + 6) ÷ 2 = 5.",
+      "explanation": "There are two middle values, 4 and 6. The median is halfway between: (4 + 6) divided by 2 = 5.",
       "estimatedSeconds": 45
     },
     {
@@ -277,7 +277,7 @@
         "60"
       ],
       "correctIndex": 2,
-      "explanation": "Total = 150. Mean = 150 ÷ 5 = 30.",
+      "explanation": "Total = 150. Mean = 150 divided by 5 = 30.",
       "estimatedSeconds": 45
     },
     {
@@ -347,7 +347,7 @@
         "6"
       ],
       "correctIndex": 1,
-      "explanation": "Total = 78 goals. Mean = 78 ÷ 6 = 13 goals.",
+      "explanation": "Total = 78 goals. Mean = 78 divided by 6 = 13 goals.",
       "estimatedSeconds": 55
     },
     {
@@ -399,7 +399,7 @@
         "3.75\\text{ mm}"
       ],
       "correctIndex": 0,
-      "explanation": "Total = 15 mm. Mean = 15 ÷ 5 = 3 mm.",
+      "explanation": "Total = 15 mm. Mean = 15 divided by 5 = 3 mm.",
       "estimatedSeconds": 55
     },
     {
@@ -417,7 +417,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 60 minutes. Mean = 60 ÷ 6 = 10 minutes.",
+      "explanation": "Total = 60 minutes. Mean = 60 divided by 6 = 10 minutes.",
       "estimatedSeconds": 55
     },
     {
@@ -453,7 +453,7 @@
         "9"
       ],
       "correctIndex": 2,
-      "explanation": "In order: 11, 13, 15, 17, 19, 20. Median = (15 + 17) ÷ 2 = 16.",
+      "explanation": "In order: 11, 13, 15, 17, 19, 20. Median = (15 + 17) divided by 2 = 16.",
       "estimatedSeconds": 55
     },
     {
@@ -487,7 +487,7 @@
         "7.8"
       ],
       "correctIndex": 0,
-      "explanation": "Total = 39 books. Mean = 39 ÷ 6 = 6.5 books.",
+      "explanation": "Total = 39 books. Mean = 39 divided by 6 = 6.5 books.",
       "estimatedSeconds": 60
     },
     {
@@ -505,7 +505,7 @@
         "16"
       ],
       "correctIndex": 3,
-      "explanation": "Total = 80. Mean = 80 ÷ 5 = 16.",
+      "explanation": "Total = 80. Mean = 80 divided by 5 = 16.",
       "estimatedSeconds": 55
     },
     {
@@ -540,7 +540,7 @@
         "\\text{The range is 5}"
       ],
       "correctIndex": 1,
-      "explanation": "Mean = 25 ÷ 5 = 5. The median and mode are 4, and the range is 6.",
+      "explanation": "Mean = 25 divided by 5 = 5. The median and mode are 4, and the range is 6.",
       "estimatedSeconds": 60
     },
     {
@@ -558,7 +558,7 @@
         "1.6\\text{ m}"
       ],
       "correctIndex": 0,
-      "explanation": "In order: 1.4, 1.6, 2.2, 3.0. Median = (1.6 + 2.2) ÷ 2 = 1.9 m.",
+      "explanation": "In order: 1.4, 1.6, 2.2, 3.0. Median = (1.6 + 2.2) divided by 2 = 1.9 m.",
       "estimatedSeconds": 60
     },
     {
@@ -574,7 +574,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 15 dollars. Mean = 15 ÷ 5 = 3 dollars.",
+      "explanation": "Total = 15 dollars. Mean = 15 divided by 5 = 3 dollars.",
       "estimatedSeconds": 55
     },
     {
@@ -626,7 +626,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "In order: 18, 21, 24, 25, 27, 30. Median = (24 + 25) ÷ 2 = 24.5.",
+      "explanation": "In order: 18, 21, 24, 25, 27, 30. Median = (24 + 25) divided by 2 = 24.5.",
       "estimatedSeconds": 60
     },
     {
@@ -644,7 +644,7 @@
         "6"
       ],
       "correctIndex": 3,
-      "explanation": "Total = 48 points. Mean = 48 ÷ 8 = 6 points.",
+      "explanation": "Total = 48 points. Mean = 48 divided by 8 = 6 points.",
       "estimatedSeconds": 60
     },
     {
@@ -662,7 +662,7 @@
         "1.5\\text{ m}"
       ],
       "correctIndex": 1,
-      "explanation": "Total = 6.0 m. Mean = 6.0 ÷ 5 = 1.2 m.",
+      "explanation": "Total = 6.0 m. Mean = 6.0 divided by 5 = 1.2 m.",
       "estimatedSeconds": 65
     },
     {
@@ -678,7 +678,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Mean = 30 ÷ 5 = 6. Median = 5. Difference = 6 − 5 = 1.",
+      "explanation": "Mean = 30 divided by 5 = 6. Median = 5. Difference = 6 − 5 = 1.",
       "estimatedSeconds": 70
     },
     {
@@ -696,7 +696,7 @@
         "\\text{Bo, by 0.5}"
       ],
       "correctIndex": 3,
-      "explanation": "Ari: 50 ÷ 4 = 12.5. Bo: 52 ÷ 4 = 13. Bo's mean is higher by 0.5.",
+      "explanation": "Ari: 50 divided by 4 = 12.5. Bo: 52 divided by 4 = 13. Bo's mean is higher by 0.5.",
       "estimatedSeconds": 75
     },
     {
@@ -714,7 +714,7 @@
         "13"
       ],
       "correctIndex": 0,
-      "explanation": "In order: 2, 3, 4, 5, 6, 7, 7, 8, 9, 10. Median = (6 + 7) ÷ 2 = 6.5.",
+      "explanation": "In order: 2, 3, 4, 5, 6, 7, 7, 8, 9, 10. Median = (6 + 7) divided by 2 = 6.5.",
       "estimatedSeconds": 70
     },
     {
@@ -731,7 +731,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 200 pies. Mean = 200 ÷ 8 = 25 pies.",
+      "explanation": "Total = 200 pies. Mean = 200 divided by 8 = 25 pies.",
       "estimatedSeconds": 75
     },
     {
@@ -749,7 +749,7 @@
         "\\text{Range}"
       ],
       "correctIndex": 2,
-      "explanation": "Mean = 45 ÷ 5 = 9. Median = 8, mode = 8, range = 7. The mean is largest.",
+      "explanation": "Mean = 45 divided by 5 = 9. Median = 8, mode = 8, range = 7. The mean is largest.",
       "estimatedSeconds": 75
     },
     {
@@ -767,7 +767,7 @@
         "7"
       ],
       "correctIndex": 2,
-      "explanation": "In order: 34, 35, 36, 38, 41, 41. Median = (36 + 38) ÷ 2 = 37.",
+      "explanation": "In order: 34, 35, 36, 38, 41, 41. Median = (36 + 38) divided by 2 = 37.",
       "estimatedSeconds": 65
     },
     {
@@ -803,7 +803,7 @@
         "5, 6, 7, 8"
       ],
       "correctIndex": 0,
-      "explanation": "3 + 5 + 7 + 5 = 20, and 20 ÷ 4 = 5.",
+      "explanation": "3 + 5 + 7 + 5 = 20, and 20 divided by 4 = 5.",
       "estimatedSeconds": 70
     },
     {
@@ -837,7 +837,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 111. Mean = 111 ÷ 6 = 18.5 °C.",
+      "explanation": "Total = 111. Mean = 111 divided by 6 = 18.5 °C.",
       "estimatedSeconds": 75
     },
     {
@@ -889,7 +889,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "In order: 38, 41, 45, 47, 49, 52, 55, 60. Median = (47 + 49) ÷ 2 = 48.",
+      "explanation": "In order: 38, 41, 45, 47, 49, 52, 55, 60. Median = (47 + 49) divided by 2 = 48.",
       "estimatedSeconds": 75
     },
     {
@@ -925,7 +925,7 @@
         "\\text{The range is 7}"
       ],
       "correctIndex": 1,
-      "explanation": "Mean = 25 ÷ 5 = 5, not 4. The median and mode are both 4, and the range is 9 − 2 = 7.",
+      "explanation": "Mean = 25 divided by 5 = 5, not 4. The median and mode are both 4, and the range is 9 − 2 = 7.",
       "estimatedSeconds": 75
     },
     {
@@ -941,7 +941,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total = 60. Mean = 60 ÷ 10 = 6.",
+      "explanation": "Total = 60. Mean = 60 divided by 10 = 6.",
       "estimatedSeconds": 70
     },
     {
@@ -959,7 +959,7 @@
         "\\$6"
       ],
       "correctIndex": 3,
-      "explanation": "Total = 36 dollars. Mean = 36 ÷ 6 = 6 dollars.",
+      "explanation": "Total = 36 dollars. Mean = 36 divided by 6 = 6 dollars.",
       "estimatedSeconds": 70
     },
     {

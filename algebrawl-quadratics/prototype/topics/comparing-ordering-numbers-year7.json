@@ -487,7 +487,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "12 ÷ 6 = 2, so divide the bottom by 6 too: 18 ÷ 6 = 3.",
+      "explanation": "12 divided by 6 = 2, so divide the bottom by 6 too: 18 divided by 6 = 3.",
       "estimatedSeconds": 55
     },
     {
@@ -696,7 +696,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "24 ÷ 3 = 8, so divide the top by 3 too: 15 ÷ 3 = 5.",
+      "explanation": "24 divided by 3 = 8, so divide the top by 3 too: 15 divided by 3 = 5.",
       "estimatedSeconds": 60
     },
     {
@@ -855,7 +855,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "35% = 35/100. 100 ÷ 5 = 20, so divide the top by 5 too: 35 ÷ 5 = 7.",
+      "explanation": "35% = 35/100. 100 divided by 5 = 20, so divide the top by 5 too: 35 divided by 5 = 7.",
       "estimatedSeconds": 60
     },
     {
@@ -907,7 +907,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Each part is 2 ÷ 8 = 0.25. Three parts is 3 × 0.25 = 0.75.",
+      "explanation": "Each part is 2 divided by 8 = 0.25. Three parts is 3 × 0.25 = 0.75.",
       "estimatedSeconds": 60
     },
     {

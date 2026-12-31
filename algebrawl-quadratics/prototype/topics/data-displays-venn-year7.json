@@ -626,7 +626,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Only cricket = 9 out of 20. 9 ÷ 20 = 0.45.",
+      "explanation": "Only cricket = 9 out of 20. 9 divided by 20 = 0.45.",
       "estimatedSeconds": 60
     },
     {
@@ -662,7 +662,7 @@
         "34.5"
       ],
       "correctIndex": 1,
-      "explanation": "With 10 values, the median is halfway between the 5th and 6th: (33 + 35) ÷ 2 = 34.",
+      "explanation": "With 10 values, the median is halfway between the 5th and 6th: (33 + 35) divided by 2 = 34.",
       "estimatedSeconds": 65
     },
     {
@@ -678,7 +678,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "8 values, so take the 4th and 5th: (51 + 54) ÷ 2 = 52.5.",
+      "explanation": "8 values, so take the 4th and 5th: (51 + 54) divided by 2 = 52.5.",
       "estimatedSeconds": 65
     },
     {

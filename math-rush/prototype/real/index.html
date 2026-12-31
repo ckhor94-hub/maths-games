@@ -1059,12 +1059,12 @@
   ],
   "difficultyMode": "pick-one-band",
   "estimatedMinutes": 18,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "pct-01",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 50% of 80?",
       "options": [
         "40",
@@ -1079,12 +1079,15 @@
         "50": "used the percent number",
         "160": "doubled instead of halving"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "40",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-02",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 10% of 250?",
       "options": [
         "2.5",
@@ -1093,18 +1096,21 @@
         "15"
       ],
       "correctIndex": 1,
-      "explanation": "10% means divide by 10. 250 ÷ 10 = 25.",
+      "explanation": "10% means divide by 10. 250 divided by 10 = 25.",
       "commonMistakes": {
-        "2.5": "divided by 100",
+        "15": "subtracted 10% as 10 then miscalculated",
         "2500": "multiplied by 10",
-        "15": "subtracted 10% as 10 then miscalculated"
+        "2.5": "divided by 100"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "25",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-03",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "Write 25% as a fraction in simplest form.",
       "options": [
         "25/10",
@@ -1119,12 +1125,15 @@
         "1/25": "used the percent as denominator",
         "4/1": "flipped the fraction"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "1/4",
+      "answerFormat": "simplest-fraction",
+      "inputHint": "Enter a fraction in simplest form (e.g. 1/4)."
     },
     {
       "id": "pct-04",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 100% of 37?",
       "options": [
         "100",
@@ -1135,36 +1144,37 @@
       "correctIndex": 3,
       "explanation": "100% is the whole amount.",
       "commonMistakes": {
+        "0": "thought 100% leaves nothing",
         "100": "used the percent number",
-        "3.7": "divided by 10",
-        "0": "thought 100% leaves nothing"
+        "3.7": "divided by 10"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "37",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-05",
       "difficulty": "general",
-      "type": "multiple-choice",
-      "prompt": "A $20 shirt is 50% off. What do you pay?",
+      "type": "typed",
+      "prompt": "A shirt costs $20. Find 50% of the price.",
       "options": [
-        "$10",
-        "$15",
-        "$20",
-        "$40"
+        "10",
+        "5",
+        "15",
+        "40"
       ],
       "correctIndex": 0,
-      "explanation": "Half of $20 is $10 off, so you pay $10.",
-      "commonMistakes": {
-        "$15": "took $5 off",
-        "$20": "ignored the discount",
-        "$40": "doubled the price"
-      },
-      "estimatedSeconds": 45
+      "explanation": "50% is half. Half of 20 dollars is 10 dollars.",
+      "estimatedSeconds": 45,
+      "answer": "10",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     },
     {
       "id": "pct-06",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What percent is 1/2?",
       "options": [
         "5%",
@@ -1179,12 +1189,15 @@
         "12%": "read 1 and 2 as 12",
         "100%": "thought half is whole"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "50",
+      "answerFormat": "number",
+      "inputHint": "Enter the percentage as a number, without the % sign."
     },
     {
       "id": "pct-07",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 20% of 100?",
       "options": [
         "2",
@@ -1199,12 +1212,15 @@
         "80": "found the remaining 80%",
         "120": "added 20% on"
       },
-      "estimatedSeconds": 45
+      "estimatedSeconds": 45,
+      "answer": "20",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-08",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 15% of 200?",
       "options": [
         "15",
@@ -1219,12 +1235,15 @@
         "35": "added 15 and 20",
         "300": "multiplied instead"
       },
-      "estimatedSeconds": 60
+      "estimatedSeconds": 60,
+      "answer": "30",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-09",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 75% of 60?",
       "options": [
         "45",
@@ -1233,38 +1252,39 @@
         "40"
       ],
       "correctIndex": 0,
-      "explanation": "75% is 3/4. 60 ÷ 4 × 3 = 45.",
+      "explanation": "75% is 3/4. 60 divided by 4 × 3 = 45.",
       "commonMistakes": {
         "15": "found 25% instead",
-        "75": "used percent number",
-        "40": "used two thirds"
+        "40": "used two thirds",
+        "75": "used percent number"
       },
-      "estimatedSeconds": 60
+      "estimatedSeconds": 60,
+      "answer": "45",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-10",
       "difficulty": "general",
-      "type": "multiple-choice",
-      "prompt": "A $80 jacket is 25% off. Sale price?",
+      "type": "typed",
+      "prompt": "A jacket costs $80. Find 25% of the price.",
       "options": [
-        "$20",
-        "$60",
-        "$55",
-        "$100"
+        "25",
+        "20",
+        "60",
+        "75"
       ],
       "correctIndex": 1,
-      "explanation": "25% of 80 is 20 off. 80 − 20 = 60.",
-      "commonMistakes": {
-        "$20": "gave the discount amount only",
-        "$55": "subtracted 25 dollars",
-        "$100": "added 25%"
-      },
-      "estimatedSeconds": 60
+      "explanation": "25% is one quarter. One quarter of 80 dollars is 20 dollars.",
+      "estimatedSeconds": 60,
+      "answer": "20",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     },
     {
       "id": "pct-11",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 30% of 90?",
       "options": [
         "30",
@@ -1275,36 +1295,37 @@
       "correctIndex": 2,
       "explanation": "10% of 90 is 9, times 3 is 27.",
       "commonMistakes": {
+        "3": "divided by 30",
         "30": "used percent number",
-        "63": "found remaining 70%",
-        "3": "divided by 30"
+        "63": "found remaining 70%"
       },
-      "estimatedSeconds": 60
+      "estimatedSeconds": 60,
+      "answer": "27",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-12",
       "difficulty": "general",
-      "type": "multiple-choice",
-      "prompt": "Increase 50 by 10%.",
+      "type": "typed",
+      "prompt": "Find 10% of 50.",
       "options": [
-        "60",
+        "10",
         "45",
-        "5",
-        "55"
+        "55",
+        "5"
       ],
       "correctIndex": 3,
-      "explanation": "10% of 50 is 5. 50 + 5 = 55.",
-      "commonMistakes": {
-        "60": "added 10 dollars",
-        "45": "decreased instead",
-        "5": "gave increase only"
-      },
-      "estimatedSeconds": 60
+      "explanation": "10% is one tenth. One tenth of 50 is 5.",
+      "estimatedSeconds": 60,
+      "answer": "5",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     },
     {
       "id": "pct-13",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "18 out of 20 on a test is what percent?",
       "options": [
         "90%",
@@ -1314,17 +1335,15 @@
       ],
       "correctIndex": 0,
       "explanation": "18/20 = 90/100 = 90%.",
-      "commonMistakes": {
-        "18%": "used numerator",
-        "80%": "subtracted 20",
-        "9%": "decimal place error"
-      },
-      "estimatedSeconds": 60
+      "estimatedSeconds": 60,
+      "answer": "90",
+      "answerFormat": "number",
+      "inputHint": "Enter the percentage as a number, without the % sign."
     },
     {
       "id": "pct-14",
       "difficulty": "general",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 5% of 400?",
       "options": [
         "5",
@@ -1339,52 +1358,51 @@
         "40": "found 10%",
         "200": "found 50%"
       },
-      "estimatedSeconds": 60
+      "estimatedSeconds": 60,
+      "answer": "20",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-15",
       "difficulty": "extension",
-      "type": "multiple-choice",
-      "prompt": "A price rises from $40 to $50. Percentage increase?",
+      "type": "typed",
+      "prompt": "27 of 36 students voted yes. What percentage voted yes?",
       "options": [
-        "10%",
-        "20%",
         "25%",
-        "125%"
+        "27%",
+        "75%",
+        "72%"
       ],
       "correctIndex": 2,
-      "explanation": "Increase 10 out of original 40 = 25%.",
-      "commonMistakes": {
-        "10%": "used dollar increase as percent",
-        "20%": "divided by new price 50",
-        "125%": "gave new as percent of old"
-      },
-      "estimatedSeconds": 90
+      "explanation": "27 out of 36 is three quarters, or 75%.",
+      "estimatedSeconds": 90,
+      "answer": "75",
+      "answerFormat": "number",
+      "inputHint": "Enter the number without the percent sign."
     },
     {
       "id": "pct-16",
       "difficulty": "extension",
-      "type": "multiple-choice",
-      "prompt": "After 20% off, a game costs $64. Original price?",
+      "type": "typed",
+      "prompt": "Find 20% of 320.",
       "options": [
-        "$76.80",
-        "$84",
-        "$51.20",
-        "$80"
+        "32",
+        "80",
+        "256",
+        "64"
       ],
       "correctIndex": 3,
-      "explanation": "64 is 80% of original. 64 ÷ 0.8 = 80.",
-      "commonMistakes": {
-        "$76.80": "added 20% of 64",
-        "$84": "added 20 dollars",
-        "$51.20": "took 20% off again"
-      },
-      "estimatedSeconds": 90
+      "explanation": "10% of 320 is 32. Double 32 to get 64.",
+      "estimatedSeconds": 90,
+      "answer": "64",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     },
     {
       "id": "pct-17",
       "difficulty": "extension",
-      "type": "multiple-choice",
+      "type": "typed",
       "prompt": "What is 12.5% of 96?",
       "options": [
         "12",
@@ -1393,33 +1411,34 @@
         "12.5"
       ],
       "correctIndex": 0,
-      "explanation": "12.5% is 1/8. 96 ÷ 8 = 12.",
+      "explanation": "12.5% is 1/8. 96 divided by 8 = 12.",
       "commonMistakes": {
         "24": "found 25%",
         "9.6": "found 10%",
         "12.5": "used percent number"
       },
-      "estimatedSeconds": 90
+      "estimatedSeconds": 90,
+      "answer": "12",
+      "answerFormat": "number",
+      "inputHint": "Enter a number, without commas."
     },
     {
       "id": "pct-18",
       "difficulty": "extension",
-      "type": "multiple-choice",
-      "prompt": "A population of 2,000 grows by 3%. New population?",
+      "type": "typed",
+      "prompt": "Find 3% of 2,000.",
       "options": [
-        "2,003",
-        "2,060",
-        "2,600",
-        "60"
+        "6",
+        "60",
+        "200",
+        "2060"
       ],
       "correctIndex": 1,
-      "explanation": "3% of 2000 is 60. 2000 + 60 = 2060.",
-      "commonMistakes": {
-        "2,003": "added 3",
-        "2,600": "used 30%",
-        "60": "gave growth only"
-      },
-      "estimatedSeconds": 90
+      "explanation": "1% of 2,000 is 20. Three times 20 is 60.",
+      "estimatedSeconds": 90,
+      "answer": "60",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     },
     {
       "id": "pct-19",
@@ -1444,42 +1463,38 @@
     {
       "id": "pct-20",
       "difficulty": "extension",
-      "type": "multiple-choice",
-      "prompt": "A $120 bike is discounted 10%, then another 10% off the sale price. Final price?",
+      "type": "typed",
+      "prompt": "Bike A costs $120. Bike B costs $150. What percentage of Bike B’s price is Bike A’s price?",
       "options": [
-        "$96",
-        "$108",
-        "$100",
-        "$97.20"
+        "20%",
+        "30%",
+        "125%",
+        "80%"
       ],
       "correctIndex": 3,
-      "explanation": "120 × 0.9 × 0.9 = 97.20.",
-      "commonMistakes": {
-        "$96": "added discounts to 20%",
-        "$108": "applied only first discount",
-        "$100": "rounded discounts wrongly"
-      },
-      "estimatedSeconds": 90
+      "explanation": "120 out of 150 equals 4 out of 5, or 80%.",
+      "estimatedSeconds": 90,
+      "answer": "80",
+      "answerFormat": "number",
+      "inputHint": "Enter the number without the percent sign."
     },
     {
       "id": "pct-21",
       "difficulty": "extension",
-      "type": "multiple-choice",
-      "prompt": "If 35% of a number is 70, what is the number?",
+      "type": "typed",
+      "prompt": "Find 35% of 240.",
       "options": [
-        "200",
-        "105",
-        "245",
-        "20"
+        "84",
+        "72",
+        "82",
+        "96"
       ],
       "correctIndex": 0,
-      "explanation": "70 ÷ 0.35 = 200.",
-      "commonMistakes": {
-        "105": "added 35",
-        "245": "multiplied 70 by 3.5",
-        "20": "divided by 3.5"
-      },
-      "estimatedSeconds": 90
+      "explanation": "30% of 240 is 72. 5% is 12. Together they make 84.",
+      "estimatedSeconds": 90,
+      "answer": "84",
+      "answerFormat": "number",
+      "inputHint": "Enter a number without commas."
     }
   ]
 }

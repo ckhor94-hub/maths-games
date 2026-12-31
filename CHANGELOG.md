@@ -3,6 +3,13 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2027-01-01 — Year 7 General matched to the 7MAT course — Codex
+
+- Audited all 34 listed sets across Algebrawl, Math Rush, Playgrounds and Broken Calculators against the 2027 draft outline and available lesson materials.
+- Added General-only signed multiplication and division (T1 W6) and quadrilateral perimeter and area (T3 W2), each with 54 questions.
+- Added eight General rotation questions, removed the early use of index notation in General algebra, and rebuilt the out-of-scope percentage questions in all three games.
+- Corrected equivalent multiple-choice answers in Math Rush and Playgrounds Fractions. Added General teaching weeks to the 36 Year 7 cards.
+
 ## 2026-12-31 — Three old Year 8 sample sets deleted, live — Claude
 
 - On Calvin's word: LLL Algebra `linear-equations` and `expanding-brackets`, and

@@ -81,7 +81,7 @@ async function load(){
   let file=q.get('file'), game=q.get('game')||'', entry=null;
   if(q.get('entry')){
     const parts=q.get('entry').split(':'); game=parts[0];
-    const res=await fetch('manifest.json?v=5',{cache:'no-cache'});
+    const res=await fetch('manifest.json?v=6',{cache:'no-cache'});
     const man=await res.json();
     entry=(man.entries||[]).find(e=>e.game===parts[0]&&e.topic===parts.slice(1).join(':'));
     if(!entry) throw new Error('topic not found in manifest');
@@ -97,7 +97,9 @@ async function load(){
   // shows only that band (legacy hard/easy/medium/auto map like the game loaders).
   // No difficulty parameter keeps the old behaviour: both bands, General first.
   const rawLevel=(q.get('difficulty')||q.get('level')||'').toLowerCase();
-  const selected=rawLevel?bandOf(rawLevel):null;
+  const available=entry?.difficulties||doc.difficultyBands||[];
+  const generalOnly=doc.yearLevel===7&&available.length===1&&available[0]==='general';
+  const selected=generalOnly?'general':rawLevel?bandOf(rawLevel):null;
   const bands=selected?[selected]:['general','extension'];
   const shown=selected?items.filter(it=>bandOf(it.difficulty)===selected):items;
   const counts={};
@@ -115,7 +117,7 @@ async function load(){
   };
   let h='<div><h1>'+esc(doc.title||'Topic')+(levelName?' — '+levelName:'')+'</h1><p class="sub">'
     +(doc.yearLevel?'Year '+esc(doc.yearLevel)+' · ':'')+esc(gameName)+' · '+esc(summary)+' · answers shown</p></div>';
-  h+='<nav class="levels" aria-label="Preview level">'
+  if(!generalOnly) h+='<nav class="levels" aria-label="Preview level">'
     +'<a href="'+esc(levelUrl('general'))+'"'+(selected==='general'?' aria-current="true"':'')+'>General</a>'
     +'<a href="'+esc(levelUrl('extension'))+'"'+(selected==='extension'?' aria-current="true"':'')+'>Extension</a>'
     +'<a href="'+esc(levelUrl(null))+'"'+(!selected?' aria-current="true"':'')+'>All questions</a></nav>';

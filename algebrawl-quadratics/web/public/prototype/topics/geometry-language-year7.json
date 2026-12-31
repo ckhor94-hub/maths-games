@@ -265,7 +265,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "A right angle is a quarter turn: 360° ÷ 4 = 90°.",
+      "explanation": "A right angle is a quarter turn: 360° divided by 4 = 90°.",
       "estimatedSeconds": 40
     },
     {
@@ -677,7 +677,7 @@
         "\\text{straight}"
       ],
       "correctIndex": 1,
-      "explanation": "Each hour mark is 360° ÷ 12 = 30° apart, so 3 hours is 90°: a right angle.",
+      "explanation": "Each hour mark is 360° divided by 12 = 30° apart, so 3 hours is 90°: a right angle.",
       "estimatedSeconds": 55
     },
     {
@@ -803,7 +803,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Angles at a point add to 360°: 360° ÷ 5 = 72°.",
+      "explanation": "Angles at a point add to 360°: 360° divided by 5 = 72°.",
       "estimatedSeconds": 65
     },
     {

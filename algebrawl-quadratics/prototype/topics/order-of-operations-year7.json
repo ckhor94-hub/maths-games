@@ -53,7 +53,7 @@
         "\\text{Either: same answer}"
       ],
       "correctIndex": 0,
-      "explanation": "Division comes before subtraction, so 6 ÷ 2 = 3 first. Then 20 − 3 = 17.",
+      "explanation": "Division comes before subtraction, so 6 divided by 2 = 3 first. Then 20 − 3 = 17.",
       "estimatedSeconds": 40
     },
     {
@@ -69,7 +69,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Divide first: 8 ÷ 4 = 2. Then 12 − 2 = 10.",
+      "explanation": "Divide first: 8 divided by 4 = 2. Then 12 − 2 = 10.",
       "estimatedSeconds": 40
     },
     {
@@ -209,7 +209,7 @@
         "46"
       ],
       "correctIndex": 2,
-      "explanation": "Divide first: 36 ÷ 4 = 9. Then 6 + 9 = 15.",
+      "explanation": "Divide first: 36 divided by 4 = 9. Then 6 + 9 = 15.",
       "estimatedSeconds": 45
     },
     {
@@ -261,7 +261,7 @@
         "13"
       ],
       "correctIndex": 1,
-      "explanation": "Divide first: 12 ÷ 4 = 3. Then left to right: 8 + 3 − 2 = 9.",
+      "explanation": "Divide first: 12 divided by 4 = 3. Then left to right: 8 + 3 − 2 = 9.",
       "estimatedSeconds": 50
     },
     {
@@ -313,7 +313,7 @@
         "32"
       ],
       "correctIndex": 0,
-      "explanation": "Brackets first: 2 + 6 = 8. Then 40 ÷ 8 = 5.",
+      "explanation": "Brackets first: 2 + 6 = 8. Then 40 divided by 8 = 5.",
       "estimatedSeconds": 50
     },
     {
@@ -365,7 +365,7 @@
         "7\\times 8"
       ],
       "correctIndex": 3,
-      "explanation": "Multiplication undoes division. 7 × 8 = 56, so 56 ÷ 8 = 7 is correct.",
+      "explanation": "Multiplication undoes division. 7 × 8 = 56, so 56 divided by 8 = 7 is correct.",
       "estimatedSeconds": 50
     },
     {
@@ -469,7 +469,7 @@
         "8"
       ],
       "correctIndex": 2,
-      "explanation": "× and ÷ are done left to right: 48 ÷ 6 = 8, then 8 × 2 = 16.",
+      "explanation": "× and divided by are done left to right: 48 divided by 6 = 8, then 8 × 2 = 16.",
       "estimatedSeconds": 55
     },
     {
@@ -503,7 +503,7 @@
         "30"
       ],
       "correctIndex": 3,
-      "explanation": "× and ÷ first: 5 × 4 = 20 and 10 ÷ 2 = 5. Then 15 + 20 − 5 = 30.",
+      "explanation": "× and divided by first: 5 × 4 = 20 and 10 divided by 2 = 5. Then 15 + 20 − 5 = 30.",
       "estimatedSeconds": 60
     },
     {
@@ -589,7 +589,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Both brackets first: 30 ÷ 5 = 6.",
+      "explanation": "Both brackets first: 30 divided by 5 = 6.",
       "estimatedSeconds": 55
     },
     {
@@ -641,7 +641,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Brackets: 15 + 5 = 20. Then left to right: 2 × 20 = 40, 40 ÷ 4 = 10.",
+      "explanation": "Brackets: 15 + 5 = 20. Then left to right: 2 × 20 = 40, 40 divided by 4 = 10.",
       "estimatedSeconds": 60
     },
     {
@@ -659,7 +659,7 @@
         "48"
       ],
       "correctIndex": 3,
-      "explanation": "Brackets: 8. Then 4 × 8 = 32 and 32 ÷ 2 = 16. Last, 64 − 16 = 48.",
+      "explanation": "Brackets: 8. Then 4 × 8 = 32 and 32 divided by 2 = 16. Last, 64 − 16 = 48.",
       "estimatedSeconds": 65
     },
     {
@@ -763,7 +763,7 @@
         "3\\times(4+2)=3\\times 4+3\\times 2"
       ],
       "correctIndex": 2,
-      "explanation": "24 ÷ (4 ÷ 2) = 24 ÷ 2 = 12, but 24 ÷ 4 ÷ 2 = 6 ÷ 2 = 3. The sides are not equal.",
+      "explanation": "24 divided by (4 divided by 2) = 24 divided by 2 = 12, but 24 divided by 4 divided by 2 = 6 divided by 2 = 3. The sides are not equal.",
       "estimatedSeconds": 70
     },
     {
@@ -781,7 +781,7 @@
         "5"
       ],
       "correctIndex": 0,
-      "explanation": "Undo in reverse order: 51 − 9 = 42, then 42 ÷ 6 = 7.",
+      "explanation": "Undo in reverse order: 51 − 9 = 42, then 42 divided by 6 = 7.",
       "estimatedSeconds": 65
     },
     {
@@ -797,7 +797,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Both brackets first: 72 ÷ 8 = 9.",
+      "explanation": "Both brackets first: 72 divided by 8 = 9.",
       "estimatedSeconds": 60
     },
     {
@@ -937,7 +937,7 @@
         "42"
       ],
       "correctIndex": 2,
-      "explanation": "Brackets: 3. Then 72 ÷ 8 = 9 and 4 × 3 = 12. Last, 9 + 12 = 21.",
+      "explanation": "Brackets: 3. Then 72 divided by 8 = 9 and 4 × 3 = 12. Last, 9 + 12 = 21.",
       "estimatedSeconds": 70
     },
     {

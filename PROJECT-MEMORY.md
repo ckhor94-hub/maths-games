@@ -430,6 +430,12 @@ breaks re-wrapped 15 Dec 2026, 10 Year 8 topics promoted live
   line (5 correct + 5 incorrect per boss, no immediate repeat), no worked
   solution. Current assets are v24 (see `CHANGELOG.md`).
 
+## Year 7 General matched to the 7MAT course (1 Jan 2027)
+
+- The teacher index shows the usable week for every Year 7 General game card.
+- Two General-only Algebrawl topics cover course additions: Multiplying and Dividing Integers (T1 W6) and Perimeter and Area of Quadrilaterals (T3 W2).
+- Algebrawl Transformations includes single rotations about the origin in General. The three legacy percentage topics cover equivalence and percentages of quantities. The existing student links still work.
+
 ## Year 8 Extension is the HPL course (31 Dec 2026)
 
 - Calvin: HPL **is** the Extension level. General = Year 8 General course.

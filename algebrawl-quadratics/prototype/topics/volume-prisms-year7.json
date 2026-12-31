@@ -698,7 +698,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Total ÷ layers = 72 ÷ 6 = 12 cubes in each layer.",
+      "explanation": "Total divided by layers = 72 divided by 6 = 12 cubes in each layer.",
       "estimatedSeconds": 60
     },
     {
@@ -716,7 +716,7 @@
         "4"
       ],
       "correctIndex": 3,
-      "explanation": "One layer = 8 × 3 = 24 cubes. 96 ÷ 24 = 4 layers.",
+      "explanation": "One layer = 8 × 3 = 24 cubes. 96 divided by 24 = 4 layers.",
       "estimatedSeconds": 65
     },
     {
@@ -983,7 +983,7 @@
         "2"
       ],
       "correctIndex": 3,
-      "explanation": "A = 120 cm³ and B = 240 cm³. 240 ÷ 120 = 2, so B is 2 times greater.",
+      "explanation": "A = 120 cm³ and B = 240 cm³. 240 divided by 120 = 2, so B is 2 times greater.",
       "estimatedSeconds": 70
     },
     {

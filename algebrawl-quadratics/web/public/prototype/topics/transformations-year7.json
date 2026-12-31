@@ -343,16 +343,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "P(3, −2) is reflected in the x-axis. What is the image P′?",
-      "latex": "P(3, -2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{What is the image } P'\\text{?}",
+      "prompt": "P(3, 1) is rotated 180° about the origin. What is the image P′?",
+      "latex": "P(3, 1)\\text{ is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image } P'\\text{?}",
       "options": [
-        "(-3, -2)",
-        "(3, 2)",
-        "(-3, 2)",
-        "(-2, -3)"
+        "(-3, 1)",
+        "(-3, -1)",
+        "(3, -1)",
+        "(-1, -3)"
       ],
       "correctIndex": 1,
-      "explanation": "Reflecting in the x-axis keeps x and changes the sign of y: (3, −2) becomes (3, 2).",
+      "explanation": "A 180° rotation about the origin changes the sign of both coordinates: (3, 1) becomes (−3, −1).",
       "estimatedSeconds": 50
     },
     {
@@ -465,14 +465,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "D(−3, −8) is translated 7 units up. What is the y-coordinate of D′? Type the number only.",
-      "latex": "D(-3, -8)\\text{ is translated } 7\\text{ units up.}\\\\ \\text{What is the } y\\text{ -coordinate of } D'\\text{?}\\\\ \\text{Type the number only.}",
+      "prompt": "C(0, 7) is rotated 90° clockwise about the origin. What is the x-coordinate of C′? Type the number only.",
+      "latex": "C(0, 7)\\text{ is rotated } 90^\\circ\\text{ clockwise about the}\\\\ \\text{origin. What is the } x\\text{ -coordinate of } C'\\text{?}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
-        "-1"
+        "7"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Up 7 adds to y: −8 + 7 = −1. D′ is (−3, −1).",
+      "explanation": "A quarter turn clockwise moves the point from the positive y-axis to the positive x-axis: C′ is (7, 0).",
       "estimatedSeconds": 50
     },
     {
@@ -481,16 +481,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Q(−6, 2) is reflected in the x-axis. Which quadrant is the image Q′ in?",
-      "latex": "Q(-6, 2)\\text{ is reflected in the } x\\text{ -axis.}\\\\ \\text{Which quadrant is the image } Q'\\text{ in?}",
+      "prompt": "The point (−3, 4) is rotated 180° about the origin. Which quadrant is the image in?",
+      "latex": "\\text{The point } (-3, 4)\\text{ is rotated } 180^\\circ\\text{ about the}\\\\ \\text{origin. Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
         "\\text{third}",
         "\\text{fourth}"
       ],
-      "correctIndex": 2,
-      "explanation": "Q′ is (−6, −2). Both coordinates are negative, so it is in the third quadrant.",
+      "correctIndex": 3,
+      "explanation": "The image is (3, −4). x positive, y negative: fourth quadrant.",
       "estimatedSeconds": 50
     },
     {
@@ -586,16 +586,16 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "R(−2, 7) is translated 3 units right and 9 units down. What is the image R′?",
-      "latex": "R(-2, 7)\\text{ is translated } 3\\text{ units right and } 9\\text{ units}\\\\ \\text{down. What is the image } R'\\text{?}",
+      "prompt": "P(5, −1) is rotated 90° anticlockwise about the origin. What is P′?",
+      "latex": "P(5, -1)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about the}\\\\ \\text{origin. What is } P'\\text{?}",
       "options": [
-        "(-5, -2)",
-        "(1, 16)",
-        "(1, -2)",
-        "(7, 4)"
+        "(-1, -5)",
+        "(1, 5)",
+        "(-5, 1)",
+        "(-1, 5)"
       ],
-      "correctIndex": 2,
-      "explanation": "Right 3: −2 + 3 = 1. Down 9: 7 − 9 = −2. R′ is (1, −2).",
+      "correctIndex": 1,
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x): (5, −1) becomes (1, 5).",
       "estimatedSeconds": 55
     },
     {
@@ -690,16 +690,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Rectangle A(−4, 1), B(2, 1), C(2, 3), D(−4, 3) is translated 3 right and 5 down. Find the image of D.",
-      "latex": "\\text{Rectangle }A(-4, 1)\\text{, }B(2, 1)\\text{, }C(2, 3)\\text{,}\\\\ D(-4, 3)\\text{ is translated } 3\\text{ right and } 5\\text{ down.}\\\\ \\text{Find the image of } D\\text{.}",
+      "prompt": "Triangle ABC has A(1, 2), B(4, 2), C(4, 6). It is rotated 180° about the origin. What is the image of C?",
+      "latex": "\\text{Triangle } ABC\\text{ has } A(1, 2)\\text{, } B(4, 2)\\text{,}\\\\ C(4, 6)\\text{. It is rotated } 180^\\circ\\text{ about the origin.}\\\\ \\text{What is the image of } C\\text{?}",
       "options": [
-        "(-7, -2)",
-        "(-1, 8)",
-        "(1, 0)",
-        "(-1, -2)"
+        "(-4, 6)",
+        "(4, -6)",
+        "(-6, -4)",
+        "(-4, -6)"
       ],
       "correctIndex": 3,
-      "explanation": "Right 3: −4 + 3 = −1. Down 5: 3 − 5 = −2. D′ is (−1, −2).",
+      "explanation": "A 180° rotation changes both signs: C(4, 6) becomes (−4, −6).",
       "estimatedSeconds": 70
     },
     {
@@ -832,14 +832,14 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Square ABCD has A(−3, −1), B(1, −1), C(1, 3), D(−3, 3). It is translated 2 left and 4 up. What is the y-coordinate of A′? Type the number only.",
-      "latex": "\\text{Square } ABCD\\text{ has } A(-3, -1)\\text{, } B(1, -1)\\text{, } C(1, 3)\\text{,}\\\\ D(-3, 3)\\text{. It is translated } 2\\text{ left and } 4\\text{ up.}\\\\ \\text{What is the } y\\text{ -coordinate of } A'\\text{?}\\\\ \\text{Type the number only.}",
+      "prompt": "Rectangle A(1, 1), B(5, 1), C(5, 3), D(1, 3) is rotated 90° anticlockwise about the origin. Find the y-coordinate of C′. Type the number only.",
+      "latex": "\\text{Rectangle }A(1, 1)\\text{, }B(5, 1)\\text{, }C(5, 3)\\text{,}\\\\ D(1, 3)\\text{ is rotated } 90^\\circ\\text{ anticlockwise about}\\\\ \\text{the origin. Find the } y\\text{ -coordinate of } C'\\text{.}\\\\ \\text{Type the number only.}",
       "acceptedAnswers": [
-        "3"
+        "5"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Up 4 adds to y: −1 + 4 = 3. A′ is (−5, 3).",
+      "explanation": "For 90° anticlockwise, (x, y) becomes (−y, x): C(5, 3) becomes (−3, 5).",
       "estimatedSeconds": 70
     },
     {
@@ -848,16 +848,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A point in the second quadrant is reflected in the x-axis. Which quadrant is the image in?",
-      "latex": "\\text{A point in the second quadrant is reflected in the}\\\\ x\\text{ -axis. Which quadrant is the image in?}",
+      "prompt": "A point in the second quadrant is rotated 90° clockwise about the origin. Which quadrant is the image in?",
+      "latex": "\\text{A point in the second quadrant is}\\\\ \\text{rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Which quadrant is the image in?}",
       "options": [
         "\\text{first}",
         "\\text{second}",
         "\\text{third}",
         "\\text{fourth}"
       ],
-      "correctIndex": 2,
-      "explanation": "Second-quadrant points have x negative, y positive. The reflection makes y negative, so the image is in the third quadrant.",
+      "correctIndex": 0,
+      "explanation": "A quarter turn clockwise moves the top-left quadrant to the top-right. Example: (−5, 4) becomes (4, 5).",
       "estimatedSeconds": 65
     },
     {
@@ -901,16 +901,16 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "The triangle (0, 0), (4, 0), (0, 3) is reflected in the y-axis. Which vertices do not move?",
-      "latex": "\\text{The triangle } (0, 0)\\text{, } (4, 0)\\text{, } (0, 3)\\text{ is reflected}\\\\ \\text{in the } y\\text{ -axis. Which vertices do not move?}",
+      "prompt": "A triangle has vertices (0, 0), (3, 0) and (3, 2). It is rotated 90° clockwise about the origin. Find the image.",
+      "latex": "\\text{A triangle has vertices}\\\\ (0, 0)\\text{, } (3, 0)\\text{ and } (3, 2)\\text{.}\\\\ \\text{It is rotated } 90^\\circ\\text{ clockwise about the origin.}\\\\ \\text{Find the image.}",
       "options": [
-        "(0, 0), (4, 0)\\text{ only}",
-        "(4, 0), (0, 3)\\text{ only}",
-        "(0, 0), (0, 3)\\text{ only}",
-        "\\text{none of them}"
+        "(0, 0), (0, 3), (-2, 3)",
+        "(0, 0), (0, -3), (2, -3)",
+        "(0, 0), (-3, 0), (-3, -2)",
+        "(0, 0), (0, 3), (2, 3)"
       ],
-      "correctIndex": 2,
-      "explanation": "(0, 0) and (0, 3) are on the y-axis, the mirror line, so they stay. (4, 0) moves to (−4, 0).",
+      "correctIndex": 1,
+      "explanation": "Use (x, y) becomes (y, −x): (0, 0) stays, (3, 0) becomes (0, −3), (3, 2) becomes (2, −3).",
       "estimatedSeconds": 70
     },
     {

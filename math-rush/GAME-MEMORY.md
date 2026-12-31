@@ -227,3 +227,7 @@ GitHub Pages/browsers may cache ~10 minutes. If live page shows old topic/text, 
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - app-proto loader is inline in `prototype/real/index.html` (no renamed asset). Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.
+
+## Year 7 General course check (1 Jan 2027)
+
+Year 7 Percentages covers conversions and percentages of quantities, with a matching embedded fallback. Year 7 Fractions has one correct choice per item and follows the T2 W6 multiplication lesson.

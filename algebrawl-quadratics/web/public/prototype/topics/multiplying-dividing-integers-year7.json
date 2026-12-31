@@ -1,0 +1,959 @@
+{
+  "slug": "multiplying-dividing-integers-year7",
+  "title": "Multiplying and Dividing Integers",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Number and Algebra",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "mdi7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -3 × (5).",
+      "latex": "\\text{Calculate }-3 \\times (5)\\text{.}",
+      "options": [
+        "-15",
+        "15",
+        "-13",
+        "-18"
+      ],
+      "correctIndex": 0,
+      "explanation": "The signs are different. The product is negative. 3 × 5 = 15.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -15 by 3.",
+      "latex": "\\text{Calculate }\\frac{-15}{3}\\text{.}",
+      "options": [
+        "5",
+        "-5",
+        "-3",
+        "-8"
+      ],
+      "correctIndex": 1,
+      "explanation": "-5 × (3) = -15.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate 5 × (−3).",
+      "latex": "\\text{Calculate }5\\times(-3)\\text{.}",
+      "acceptedAnswers": [
+        "-15"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are different. 5 × 3 = 15, so the product is -15.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -24 by 4.",
+      "latex": "\\text{Calculate }\\frac{-24}{4}\\text{.}",
+      "options": [
+        "6",
+        "-4",
+        "-9",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "-6 × (4) = -24.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate 6 × (−4).",
+      "latex": "\\text{Calculate }6\\times(-4)\\text{.}",
+      "options": [
+        "-24",
+        "24",
+        "-22",
+        "-27"
+      ],
+      "correctIndex": 0,
+      "explanation": "The signs are different. 6 × 4 = 24, so the product is -24.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -4 × (6).",
+      "latex": "\\text{Calculate }-4 \\times (6)\\text{.}",
+      "acceptedAnswers": [
+        "-24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are different. The product is negative. 4 × 6 = 24.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate 7 × (−5).",
+      "latex": "\\text{Calculate }7\\times(-5)\\text{.}",
+      "options": [
+        "35",
+        "-33",
+        "-35",
+        "-38"
+      ],
+      "correctIndex": 2,
+      "explanation": "The signs are different. 7 × 5 = 35, so the product is -35.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -5 × (7).",
+      "latex": "\\text{Calculate }-5 \\times (7)\\text{.}",
+      "options": [
+        "35",
+        "-33",
+        "-38",
+        "-35"
+      ],
+      "correctIndex": 3,
+      "explanation": "The signs are different. The product is negative. 5 × 7 = 35.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Divide -35 by 5.",
+      "latex": "\\text{Calculate }\\frac{-35}{5}\\text{.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "-7 × (5) = -35.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -6 × (8).",
+      "latex": "\\text{Calculate }-6 \\times (8)\\text{.}",
+      "options": [
+        "48",
+        "-48",
+        "-46",
+        "-51"
+      ],
+      "correctIndex": 1,
+      "explanation": "The signs are different. The product is negative. 6 × 8 = 48.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -48 by 6.",
+      "latex": "\\text{Calculate }\\frac{-48}{6}\\text{.}",
+      "options": [
+        "8",
+        "-6",
+        "-8",
+        "-11"
+      ],
+      "correctIndex": 2,
+      "explanation": "-8 × (6) = -48.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate 8 × (−6).",
+      "latex": "\\text{Calculate }8\\times(-6)\\text{.}",
+      "acceptedAnswers": [
+        "-48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are different. 8 × 6 = 48, so the product is -48.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -63 by 7.",
+      "latex": "\\text{Calculate }\\frac{-63}{7}\\text{.}",
+      "options": [
+        "-9",
+        "9",
+        "-7",
+        "-12"
+      ],
+      "correctIndex": 0,
+      "explanation": "-9 × (7) = -63.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate 9 × (−7).",
+      "latex": "\\text{Calculate }9\\times(-7)\\text{.}",
+      "options": [
+        "63",
+        "-63",
+        "-61",
+        "-66"
+      ],
+      "correctIndex": 1,
+      "explanation": "The signs are different. 9 × 7 = 63, so the product is -63.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -7 × (9).",
+      "latex": "\\text{Calculate }-7 \\times (9)\\text{.}",
+      "acceptedAnswers": [
+        "-63"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are different. The product is negative. 7 × 9 = 63.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate 10 × (−8).",
+      "latex": "\\text{Calculate }10\\times(-8)\\text{.}",
+      "options": [
+        "80",
+        "-78",
+        "-83",
+        "-80"
+      ],
+      "correctIndex": 3,
+      "explanation": "The signs are different. 10 × 8 = 80, so the product is -80.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -8 × (10).",
+      "latex": "\\text{Calculate }-8 \\times (10)\\text{.}",
+      "options": [
+        "-80",
+        "80",
+        "-78",
+        "-83"
+      ],
+      "correctIndex": 0,
+      "explanation": "The signs are different. The product is negative. 8 × 10 = 80.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Divide -80 by 8.",
+      "latex": "\\text{Calculate }\\frac{-80}{8}\\text{.}",
+      "acceptedAnswers": [
+        "-10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "-10 × (8) = -80.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "mdi7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -3 × (-5).",
+      "latex": "\\text{Calculate }-3 \\times (-5)\\text{.}",
+      "options": [
+        "15",
+        "-15",
+        "17",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "The signs are the same. The product is positive. 3 × 5 = 15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -15 by -3.",
+      "latex": "\\text{Calculate }\\frac{-15}{-3}\\text{.}",
+      "options": [
+        "-5",
+        "5",
+        "7",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × (-3) = -15.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -3 × (-5) × 2.",
+      "latex": "\\text{Calculate }-3\\times(-5)\\times2\\text{.}",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Group the factors. 3 × 5 × 2 = 30. Two negative factors give a positive product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -24 by -4.",
+      "latex": "\\text{Calculate }\\frac{-24}{-4}\\text{.}",
+      "options": [
+        "-6",
+        "8",
+        "3",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 × (-4) = -24.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -4 × (6) × 2.",
+      "latex": "\\text{Calculate }-4\\times(6)\\times2\\text{.}",
+      "options": [
+        "-48",
+        "48",
+        "-46",
+        "-51"
+      ],
+      "correctIndex": 0,
+      "explanation": "Group the factors. 4 × 6 × 2 = 48. One negative factor gives a negative product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -4 × (-6).",
+      "latex": "\\text{Calculate }-4 \\times (-6)\\text{.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are the same. The product is positive. 4 × 6 = 24.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -5 × (-7) × 2.",
+      "latex": "\\text{Calculate }-5\\times(-7)\\times2\\text{.}",
+      "options": [
+        "-70",
+        "72",
+        "70",
+        "67"
+      ],
+      "correctIndex": 2,
+      "explanation": "Group the factors. 5 × 7 × 2 = 70. Two negative factors give a positive product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -5 × (-7).",
+      "latex": "\\text{Calculate }-5 \\times (-7)\\text{.}",
+      "options": [
+        "-35",
+        "37",
+        "32",
+        "35"
+      ],
+      "correctIndex": 3,
+      "explanation": "The signs are the same. The product is positive. 5 × 7 = 35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Divide -35 by -5.",
+      "latex": "\\text{Calculate }\\frac{-35}{-5}\\text{.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × (-5) = -35.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -6 × (-8).",
+      "latex": "\\text{Calculate }-6 \\times (-8)\\text{.}",
+      "options": [
+        "-48",
+        "48",
+        "50",
+        "45"
+      ],
+      "correctIndex": 1,
+      "explanation": "The signs are the same. The product is positive. 6 × 8 = 48.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -48 by -6.",
+      "latex": "\\text{Calculate }\\frac{-48}{-6}\\text{.}",
+      "options": [
+        "-8",
+        "10",
+        "8",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 × (-6) = -48.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -6 × (8) × 2.",
+      "latex": "\\text{Calculate }-6\\times(8)\\times2\\text{.}",
+      "acceptedAnswers": [
+        "-96"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Group the factors. 6 × 8 × 2 = 96. One negative factor gives a negative product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Divide -63 by -7.",
+      "latex": "\\text{Calculate }\\frac{-63}{-7}\\text{.}",
+      "options": [
+        "9",
+        "-9",
+        "11",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "9 × (-7) = -63.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -7 × (-9) × 2.",
+      "latex": "\\text{Calculate }-7\\times(-9)\\times2\\text{.}",
+      "options": [
+        "-126",
+        "126",
+        "128",
+        "123"
+      ],
+      "correctIndex": 1,
+      "explanation": "Group the factors. 7 × 9 × 2 = 126. Two negative factors give a positive product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Calculate -7 × (-9).",
+      "latex": "\\text{Calculate }-7 \\times (-9)\\text{.}",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The signs are the same. The product is positive. 7 × 9 = 63.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -8 × (10) × 2.",
+      "latex": "\\text{Calculate }-8\\times(10)\\times2\\text{.}",
+      "options": [
+        "160",
+        "-158",
+        "-163",
+        "-160"
+      ],
+      "correctIndex": 3,
+      "explanation": "Group the factors. 8 × 10 × 2 = 160. One negative factor gives a negative product.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Calculate -8 × (-10).",
+      "latex": "\\text{Calculate }-8 \\times (-10)\\text{.}",
+      "options": [
+        "80",
+        "-80",
+        "82",
+        "77"
+      ],
+      "correctIndex": 0,
+      "explanation": "The signs are the same. The product is positive. 8 × 10 = 80.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Divide -80 by -8.",
+      "latex": "\\text{Calculate }\\frac{-80}{-8}\\text{.}",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 × (-8) = -80.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "mdi7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lift goes from ground level to level −15 in 3 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-15\\text{.}\\\\ \\text{It makes 3 equal moves. What is the change per move?}",
+      "options": [
+        "-5",
+        "5",
+        "-15",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 × (-5) = -15.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing factor: (−3) × □ = 15.",
+      "latex": "\\text{Find the missing factor: }(-3)\\times \\square = 15\\text{.}",
+      "options": [
+        "5",
+        "-5",
+        "-15",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "The missing factor is negative because the product is positive. 3 × 5 = 15.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Each change in a freezer is -5 °C. How many changes give a total of -15 °C?",
+      "latex": "\\text{Each change in a freezer is }-5\\text{ °C.}\\\\ \\text{How many changes give a total of }-15\\text{ °C?}",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "3 × (-5) = -15 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing factor: (−4) × □ = 24.",
+      "latex": "\\text{Find the missing factor: }(-4)\\times \\square = 24\\text{.}",
+      "options": [
+        "6",
+        "-24",
+        "4",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "The missing factor is negative because the product is positive. 4 × 6 = 24.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each change in a freezer is -6 °C. How many changes give a total of -24 °C?",
+      "latex": "\\text{Each change in a freezer is }-6\\text{ °C.}\\\\ \\text{How many changes give a total of }-24\\text{ °C?}",
+      "options": [
+        "4",
+        "-4",
+        "6",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 × (-6) = -24 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lift goes from ground level to level −24 in 4 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-24\\text{.}\\\\ \\text{It makes 4 equal moves. What is the change per move?}",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × (-6) = -24.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each change in a freezer is -7 °C. How many changes give a total of -35 °C?",
+      "latex": "\\text{Each change in a freezer is }-7\\text{ °C.}\\\\ \\text{How many changes give a total of }-35\\text{ °C?}",
+      "options": [
+        "-5",
+        "7",
+        "5",
+        "35"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 × (-7) = -35 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lift goes from ground level to level −35 in 5 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-35\\text{.}\\\\ \\text{It makes 5 equal moves. What is the change per move?}",
+      "options": [
+        "7",
+        "-35",
+        "2",
+        "-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 × (-7) = -35.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing factor: (−5) × □ = 35.",
+      "latex": "\\text{Find the missing factor: }(-5)\\times \\square = 35\\text{.}",
+      "acceptedAnswers": [
+        "-7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The missing factor is negative because the product is positive. 5 × 7 = 35.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lift goes from ground level to level −48 in 6 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-48\\text{.}\\\\ \\text{It makes 6 equal moves. What is the change per move?}",
+      "options": [
+        "8",
+        "-8",
+        "-48",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 × (-8) = -48.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing factor: (−6) × □ = 48.",
+      "latex": "\\text{Find the missing factor: }(-6)\\times \\square = 48\\text{.}",
+      "options": [
+        "8",
+        "-48",
+        "-8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The missing factor is negative because the product is positive. 6 × 8 = 48.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Each change in a freezer is -8 °C. How many changes give a total of -48 °C?",
+      "latex": "\\text{Each change in a freezer is }-8\\text{ °C.}\\\\ \\text{How many changes give a total of }-48\\text{ °C?}",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "6 × (-8) = -48 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Find the missing factor: (−7) × □ = 63.",
+      "latex": "\\text{Find the missing factor: }(-7)\\times \\square = 63\\text{.}",
+      "options": [
+        "-9",
+        "9",
+        "-63",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "The missing factor is negative because the product is positive. 7 × 9 = 63.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each change in a freezer is -9 °C. How many changes give a total of -63 °C?",
+      "latex": "\\text{Each change in a freezer is }-9\\text{ °C.}\\\\ \\text{How many changes give a total of }-63\\text{ °C?}",
+      "options": [
+        "-7",
+        "7",
+        "9",
+        "63"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 × (-9) = -63 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A lift goes from ground level to level −63 in 7 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-63\\text{.}\\\\ \\text{It makes 7 equal moves. What is the change per move?}",
+      "acceptedAnswers": [
+        "-9"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "7 × (-9) = -63.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "Each change in a freezer is -10 °C. How many changes give a total of -80 °C?",
+      "latex": "\\text{Each change in a freezer is }-10\\text{ °C.}\\\\ \\text{How many changes give a total of }-80\\text{ °C?}",
+      "options": [
+        "-8",
+        "10",
+        "80",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "8 × (-10) = -80 °C.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A lift goes from ground level to level −80 in 8 equal moves. What is its change in level per move?",
+      "latex": "\\text{A lift goes from ground level to level }-80\\text{.}\\\\ \\text{It makes 8 equal moves. What is the change per move?}",
+      "options": [
+        "-10",
+        "10",
+        "-80",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 × (-10) = -80.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "mdi7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "Find the missing factor: (−8) × □ = 80.",
+      "latex": "\\text{Find the missing factor: }(-8)\\times \\square = 80\\text{.}",
+      "acceptedAnswers": [
+        "-10"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The missing factor is negative because the product is positive. 8 × 10 = 80.",
+      "estimatedSeconds": 65
+    }
+  ]
+}

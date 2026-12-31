@@ -36,7 +36,7 @@
       ],
       "correctIndex": 0,
       "explanation": "The variable is the letter representing a number, which is n.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-02",
@@ -52,7 +52,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "The coefficient is the number multiplying n, which is 6.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-03",
@@ -70,7 +70,7 @@
       ],
       "correctIndex": 2,
       "explanation": "The constant term is the number on its own, −3.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-04",
@@ -86,7 +86,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "The terms are 3a, 5b and −2, so there are 3 terms.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-05",
@@ -104,7 +104,7 @@
       ],
       "correctIndex": 0,
       "explanation": "Five more than n means start with n and add 5, giving n + 5.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-06",
@@ -122,7 +122,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Three times g is 3 × g, written as 3g.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-07",
@@ -140,7 +140,7 @@
       ],
       "correctIndex": 2,
       "explanation": "n divided by 4 is written as n/4.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-08",
@@ -158,7 +158,7 @@
       ],
       "correctIndex": 1,
       "explanation": "Five less than n means start with n and subtract 5, giving n − 5.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-09",
@@ -176,7 +176,7 @@
       ],
       "correctIndex": 0,
       "explanation": "In algebra, 3 × g is written as 3g with no multiplication sign.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-10",
@@ -194,7 +194,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Multiplication can be done in either order, so g × 3 is written as 3g.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-11",
@@ -211,8 +211,8 @@
         "\\frac{4}{n}"
       ],
       "correctIndex": 2,
-      "explanation": "Division is written as a fraction, so n ÷ 4 is n/4.",
-      "estimatedSeconds": 50
+      "explanation": "Division is written as a fraction, so n divided by 4 is n/4.",
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-12",
@@ -228,7 +228,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "x means 1 × x, so the coefficient is 1.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-13",
@@ -246,7 +246,7 @@
       ],
       "correctIndex": 0,
       "explanation": "Four bags each hold g chocolates, so the total is 4 × g = 4g.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-14",
@@ -264,7 +264,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Double n is 2n, and then adding 1 gives 2n + 1.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-15",
@@ -280,7 +280,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "8p is a single term, so there is 1 term.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-16",
@@ -298,7 +298,7 @@
       ],
       "correctIndex": 1,
       "explanation": "The 9 does not change with y, so it is the constant.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-17",
@@ -314,7 +314,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "The number multiplying m is 12, so the coefficient is 12.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-gauss-18",
@@ -330,7 +330,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "The expression 7k + 4 adds the constant 4.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 40
     },
     {
       "id": "alg7-g-newton-01",
@@ -458,14 +458,14 @@
       "boss": "newton",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Evaluate n ÷ 4 when n = 28.",
+      "prompt": "Evaluate n divided by 4 when n = 28.",
       "latex": "\\text{Evaluate } \\frac{n}{4}\\text{ when n = 28.}",
       "acceptedAnswers": [
         "7"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Substitute n = 28: 28 ÷ 4 = 7.",
+      "explanation": "Substitute n = 28: 28 divided by 4 = 7.",
       "estimatedSeconds": 50
     },
     {
@@ -580,7 +580,7 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate 15 ÷ n + 2 when n = 5.",
+      "prompt": "Evaluate 15 divided by n + 2 when n = 5.",
       "latex": "\\text{Evaluate } \\frac{15}{n}+2\\text{ when n = 5.}",
       "options": [
         "1",
@@ -589,7 +589,7 @@
         "7"
       ],
       "correctIndex": 2,
-      "explanation": "Divide first: 15 ÷ 5 = 3, then 3 + 2 = 5.",
+      "explanation": "Divide first: 15 divided by 5 = 3, then 3 + 2 = 5.",
       "estimatedSeconds": 50
     },
     {
@@ -632,7 +632,7 @@
       "boss": "newton",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate 12 − n ÷ 3 when n = 12.",
+      "prompt": "Evaluate 12 − n divided by 3 when n = 12.",
       "latex": "\\text{Evaluate } 12-\\frac{n}{3}\\text{ when n = 12.}",
       "options": [
         "0",
@@ -641,7 +641,7 @@
         "8"
       ],
       "correctIndex": 3,
-      "explanation": "Divide first: 12 ÷ 3 = 4, then 12 − 4 = 8.",
+      "explanation": "Divide first: 12 divided by 3 = 4, then 12 − 4 = 8.",
       "estimatedSeconds": 50
     },
     {
@@ -658,7 +658,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "Substitute k = 9: 4 + 2 × 9 = 4 + 18 = 22 dollars.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-02",
@@ -676,7 +676,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Brackets first: 5 + 3 = 8, then 2 × 8 = 16.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-03",
@@ -694,7 +694,7 @@
       ],
       "correctIndex": 2,
       "explanation": "Multiply first: 2 × 5 = 10, then 10 + 3 = 13.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-04",
@@ -702,15 +702,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Evaluate n² when n = 5.",
-      "latex": "\\text{Evaluate } n^2\\text{ when n = 5.}",
+      "prompt": "Evaluate n × n when n = 5.",
+      "latex": "\\text{Evaluate } n\\times n\\text{ when n = 5.}",
       "acceptedAnswers": [
         "25"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "n² means n × n, so 5 × 5 = 25.",
-      "estimatedSeconds": 50
+      "explanation": "n × n means n × n, so 5 × 5 = 25.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-05",
@@ -718,8 +718,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate n² + 4 when n = 3.",
-      "latex": "\\text{Evaluate } n^2+4\\text{ when n = 3.}",
+      "prompt": "Evaluate n × n + 4 when n = 3.",
+      "latex": "\\text{Evaluate } n\\times n+4\\text{ when n = 3.}",
       "options": [
         "13",
         "10",
@@ -727,8 +727,8 @@
         "7"
       ],
       "correctIndex": 0,
-      "explanation": "Square first: 3² = 9, then 9 + 4 = 13.",
-      "estimatedSeconds": 50
+      "explanation": "Square first: 3 × 3 = 9, then 9 + 4 = 13.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-06",
@@ -746,7 +746,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Sam has 8 and Mia has 11, so together they have 8 + 11 = 19.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-07",
@@ -762,7 +762,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "Brackets first: 9 − 2 = 7, then 4 × 7 = 28.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-08",
@@ -770,8 +770,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A square garden has side length s metres, so its area is s² square metres. What is the area in m² when s = 7?",
-      "latex": "\\text{A square garden has side length } s\\\\ \\text{metres, so its area is } s^2\\text{ square metres.}\\\\ \\text{What is the area in m } ^2\\text{ when } s=7\\text{?}",
+      "prompt": "A square garden has side length s metres, so its area is s × s square metres. What is the area in m² when s = 7?",
+      "latex": "\\text{A square garden has side length } s\\\\ \\text{metres, so its area is } s\\times s\\text{ square metres.}\\\\ \\text{What is the area in m } ^2\\text{ when } s=7\\text{?}",
       "options": [
         "72",
         "49",
@@ -780,7 +780,7 @@
       ],
       "correctIndex": 1,
       "explanation": "Area is 7 × 7 = 49 square metres.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-09",
@@ -788,7 +788,7 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate 30 ÷ (n + 2) when n = 4.",
+      "prompt": "Evaluate 30 divided by (n + 2) when n = 4.",
       "latex": "\\text{Evaluate } \\frac{30}{n+2}\\text{ when n = 4.}",
       "options": [
         "5",
@@ -797,8 +797,8 @@
         "7"
       ],
       "correctIndex": 0,
-      "explanation": "Brackets first: 4 + 2 = 6, then 30 ÷ 6 = 5.",
-      "estimatedSeconds": 50
+      "explanation": "Brackets first: 4 + 2 = 6, then 30 divided by 6 = 5.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-10",
@@ -814,7 +814,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "Substitute n = 12: 6 × 12 + 5 = 72 + 5 = 77 rolls.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-11",
@@ -822,8 +822,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate 3n² when n = 2.",
-      "latex": "\\text{Evaluate } 3n^2\\text{ when n = 2.}",
+      "prompt": "Evaluate 3 × n × n when n = 2.",
+      "latex": "\\text{Evaluate } 3\\times n\\times n\\text{ when n = 2.}",
       "options": [
         "18",
         "6",
@@ -831,8 +831,8 @@
         "36"
       ],
       "correctIndex": 2,
-      "explanation": "Square n first: 2² = 4, then 3 × 4 = 12.",
-      "estimatedSeconds": 50
+      "explanation": "Square n first: 2 × 2 = 4, then 3 × 4 = 12.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-12",
@@ -840,8 +840,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate (n + 1)² when n = 4.",
-      "latex": "\\text{Evaluate } (n+1)^2\\text{ when n = 4.}",
+      "prompt": "Evaluate (n + 1) × (n + 1) when n = 4.",
+      "latex": "\\text{Evaluate } (n+1)\\times(n+1)\\text{ when n = 4.}",
       "options": [
         "20",
         "25",
@@ -849,8 +849,8 @@
         "10"
       ],
       "correctIndex": 1,
-      "explanation": "Brackets first: 4 + 1 = 5, then 5² = 25.",
-      "estimatedSeconds": 50
+      "explanation": "Brackets first: 4 + 1 = 5, then 5 × 5 = 25.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-13",
@@ -866,7 +866,7 @@
       "tolerance": 0,
       "placeholder": "Type your answer",
       "explanation": "Brackets first: 5 × 10 = 50, then 50 − 10 = 40.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-14",
@@ -884,7 +884,7 @@
       ],
       "correctIndex": 3,
       "explanation": "The fixed 20 dollars is added to 5 dollars for each gigabyte, giving 20 + 5g.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-15",
@@ -892,8 +892,8 @@
       "boss": "fibonacci",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Evaluate n² − n when n = 6.",
-      "latex": "\\text{Evaluate } n^2-n\\text{ when n = 6.}",
+      "prompt": "Evaluate n × n − n when n = 6.",
+      "latex": "\\text{Evaluate } n\\times n-n\\text{ when n = 6.}",
       "options": [
         "42",
         "36",
@@ -901,8 +901,8 @@
         "6"
       ],
       "correctIndex": 2,
-      "explanation": "Square first: 6² = 36, then 36 − 6 = 30.",
-      "estimatedSeconds": 50
+      "explanation": "Square first: 6 × 6 = 36, then 36 − 6 = 30.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-16",
@@ -910,15 +910,15 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Evaluate (20 − n) ÷ 4 when n = 8.",
+      "prompt": "Evaluate (20 − n) divided by 4 when n = 8.",
       "latex": "\\text{Evaluate } \\frac{20-n}{4}\\text{ when n = 8.}",
       "acceptedAnswers": [
         "3"
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Brackets first: 20 − 8 = 12, then 12 ÷ 4 = 3.",
-      "estimatedSeconds": 50
+      "explanation": "Brackets first: 20 − 8 = 12, then 12 divided by 4 = 3.",
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-17",
@@ -936,7 +936,7 @@
       ],
       "correctIndex": 0,
       "explanation": "Brackets first: 2 × 7 = 14, then 14 + 4 = 18.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-g-fib-18",
@@ -954,7 +954,7 @@
       ],
       "correctIndex": 3,
       "explanation": "Each piece is n/5 centimetres, and trimming 2 gives n/5 − 2.",
-      "estimatedSeconds": 50
+      "estimatedSeconds": 65
     },
     {
       "id": "alg7-e-gauss-01",

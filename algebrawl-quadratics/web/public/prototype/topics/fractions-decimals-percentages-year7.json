@@ -35,7 +35,7 @@
         "1.2"
       ],
       "correctIndex": 1,
-      "explanation": "1 ÷ 2 = 0.5, so ½ = 0.5.",
+      "explanation": "1 divided by 2 = 0.5, so ½ = 0.5.",
       "estimatedSeconds": 40
     },
     {
@@ -103,7 +103,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "40% = 40 ÷ 100 = 0.4.",
+      "explanation": "40% = 40 divided by 100 = 0.4.",
       "estimatedSeconds": 40
     },
     {
@@ -243,7 +243,7 @@
         "60"
       ],
       "correctIndex": 0,
-      "explanation": "60% = 60 ÷ 100 = 0.6.",
+      "explanation": "60% = 60 divided by 100 = 0.6.",
       "estimatedSeconds": 40
     },
     {
@@ -347,7 +347,7 @@
         "\\$800"
       ],
       "correctIndex": 1,
-      "explanation": "10% means divide by 10: 80 ÷ 10 = 8 dollars.",
+      "explanation": "10% means divide by 10: 80 divided by 10 = 8 dollars.",
       "estimatedSeconds": 45
     },
     {
@@ -382,7 +382,7 @@
         "30"
       ],
       "correctIndex": 3,
-      "explanation": "25% is one quarter: 120 ÷ 4 = 30.",
+      "explanation": "25% is one quarter: 120 divided by 4 = 30.",
       "estimatedSeconds": 50
     },
     {
@@ -505,7 +505,7 @@
         "500\\text{ g}"
       ],
       "correctIndex": 3,
-      "explanation": "2 kg = 2000 g, and 25% is a quarter: 2000 ÷ 4 = 500 g.",
+      "explanation": "2 kg = 2000 g, and 25% is a quarter: 2000 divided by 4 = 500 g.",
       "estimatedSeconds": 55
     },
     {
@@ -522,7 +522,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "10% means divide by 10: 35 ÷ 10 = 3.50 dollars.",
+      "explanation": "10% means divide by 10: 35 divided by 10 = 3.50 dollars.",
       "estimatedSeconds": 50
     },
     {
@@ -646,7 +646,7 @@
         "10"
       ],
       "correctIndex": 3,
-      "explanation": "25% is a quarter: 40 ÷ 4 = 10 pies.",
+      "explanation": "25% is a quarter: 40 divided by 4 = 10 pies.",
       "estimatedSeconds": 55
     },
     {
@@ -732,7 +732,7 @@
         "40"
       ],
       "correctIndex": 0,
-      "explanation": "25% is a quarter: 80 ÷ 4 = 20 juniors.",
+      "explanation": "25% is a quarter: 80 divided by 4 = 20 juniors.",
       "estimatedSeconds": 60
     },
     {
@@ -785,7 +785,7 @@
         "\\$20"
       ],
       "correctIndex": 2,
-      "explanation": "25% is a quarter: 40 ÷ 4 = 10 dollars off.",
+      "explanation": "25% is a quarter: 40 divided by 4 = 10 dollars off.",
       "estimatedSeconds": 65
     },
     {
@@ -803,7 +803,7 @@
         "1.5\\text{ and }150\\%"
       ],
       "correctIndex": 0,
-      "explanation": "1/8 = 1 ÷ 8 = 0.125, not 0.18. The other pairs are all equal.",
+      "explanation": "1/8 = 1 divided by 8 = 0.125, not 0.18. The other pairs are all equal.",
       "estimatedSeconds": 65
     },
     {

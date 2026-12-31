@@ -1,0 +1,959 @@
+{
+  "slug": "perimeter-area-quadrilaterals-year7",
+  "title": "Perimeter and Area of Quadrilaterals",
+  "yearLevel": 7,
+  "subject": "Mathematics",
+  "strand": "Measurement and Geometry",
+  "games": [
+    "algebrawl-quadratics"
+  ],
+  "difficultyBands": [
+    "general"
+  ],
+  "difficultyMode": "pick-one-band",
+  "bosses": [
+    "gauss",
+    "newton",
+    "fibonacci"
+  ],
+  "estimatedMinutes": 20,
+  "status": "approved",
+  "questions": [
+    {
+      "id": "paq7-g-gauss-01",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 12 cm. Its perpendicular height is 4 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 12 cm.}\\\\ \\text{Its perpendicular height is 4 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "48",
+        "49",
+        "52",
+        "55"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 × 4 = 48 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-02",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 5 cm and 9 cm. Its perpendicular height is 4 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 5 cm and 9 cm.}\\\\ \\text{Its perpendicular height is 4 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "29",
+        "28",
+        "32",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half of (5 + 9) × 4 = 28 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-03",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has a side length of 12 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A rhombus has a side length of 12 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "4 × 12 = 48 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-04",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 6 cm and 10 cm. Its perpendicular height is 5 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 6 cm and 10 cm.}\\\\ \\text{Its perpendicular height is 5 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "41",
+        "44",
+        "47",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Half of (6 + 10) × 5 = 40 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-05",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has sides of 6 cm and 10 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A parallelogram has sides of 6 cm and 10 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "32",
+        "33",
+        "36",
+        "39"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × (6 + 10) = 32 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-06",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 14 cm. Its perpendicular height is 5 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 14 cm.}\\\\ \\text{Its perpendicular height is 5 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "70"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "14 × 5 = 70 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-07",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has a side length of 16 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A rhombus has a side length of 16 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "65",
+        "68",
+        "64",
+        "71"
+      ],
+      "correctIndex": 2,
+      "explanation": "4 × 16 = 64 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-08",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 16 cm. Its perpendicular height is 6 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 16 cm.}\\\\ \\text{Its perpendicular height is 6 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "97",
+        "100",
+        "103",
+        "96"
+      ],
+      "correctIndex": 3,
+      "explanation": "16 × 6 = 96 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-09",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 7 cm and 11 cm. Its perpendicular height is 6 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 7 cm and 11 cm.}\\\\ \\text{Its perpendicular height is 6 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of (7 + 11) × 6 = 54 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-10",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 18 cm. Its perpendicular height is 7 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 18 cm.}\\\\ \\text{Its perpendicular height is 7 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "127",
+        "126",
+        "130",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 × 7 = 126 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-11",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 8 cm and 12 cm. Its perpendicular height is 7 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 8 cm and 12 cm.}\\\\ \\text{Its perpendicular height is 7 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "71",
+        "74",
+        "70",
+        "77"
+      ],
+      "correctIndex": 2,
+      "explanation": "Half of (8 + 12) × 7 = 70 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-12",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has sides of 8 cm and 12 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A parallelogram has sides of 8 cm and 12 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × (8 + 12) = 40 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-13",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has parallel sides of 9 cm and 13 cm. Its perpendicular height is 8 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 9 cm and 13 cm.}\\\\ \\text{Its perpendicular height is 8 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "88",
+        "89",
+        "92",
+        "95"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half of (9 + 13) × 8 = 88 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-14",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has a side length of 20 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A rhombus has a side length of 20 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "81",
+        "80",
+        "84",
+        "87"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 × 20 = 80 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-15",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram has a base of 20 cm. Its perpendicular height is 8 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 20 cm.}\\\\ \\text{Its perpendicular height is 8 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "160"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "20 × 8 = 160 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-16",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has sides of 10 cm and 14 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A parallelogram has sides of 10 cm and 14 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "49",
+        "52",
+        "55",
+        "48"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 × (10 + 14) = 48 cm.",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-17",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram has a base of 22 cm. Its perpendicular height is 9 cm. Calculate its area in cm².",
+      "latex": "\\text{A parallelogram has a base of 22 cm.}\\\\ \\text{Its perpendicular height is 9 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "198",
+        "199",
+        "202",
+        "205"
+      ],
+      "correctIndex": 0,
+      "explanation": "22 × 9 = 198 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-gauss-18",
+      "difficulty": "general",
+      "boss": "gauss",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has parallel sides of 10 cm and 14 cm. Its perpendicular height is 9 cm. Calculate its area in cm².",
+      "latex": "\\text{A trapezium has parallel sides of 10 cm and 14 cm.}\\\\ \\text{Its perpendicular height is 9 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "108"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of (10 + 14) × 9 = 108 cm².",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "paq7-g-newton-01",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 12 cm and 4 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 12 cm and 4 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "24",
+        "25",
+        "28",
+        "31"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half of 12 × 4 = 24 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-02",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has two sides of 5 cm and two sides of 9 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A kite has two sides of 5 cm.}\\\\ \\text{The other two sides are 9 cm each.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "29",
+        "28",
+        "32",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 × (5 + 9) = 28 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-03",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has diagonals of 12 cm and 4 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 12 cm and 4 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of 12 × 4 = 24 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-04",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has these sides: 6 cm, 7 cm, 10 cm and 9 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A trapezium has these sides:}\\\\ \\text{6 cm, 7 cm, 10 cm and 9 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "33",
+        "36",
+        "39",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 + 7 + 10 + 9 = 32 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-05",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 14 cm and 5 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 14 cm and 5 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "35",
+        "36",
+        "39",
+        "42"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half of 14 × 5 = 35 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-06",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has diagonals of 14 cm and 5 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 14 cm and 5 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of 14 × 5 = 35 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-07",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 16 cm and 6 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 16 cm and 6 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "49",
+        "52",
+        "48",
+        "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "Half of 16 × 6 = 48 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-08",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 16 cm and 6 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 16 cm and 6 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "49",
+        "52",
+        "55",
+        "48"
+      ],
+      "correctIndex": 3,
+      "explanation": "Half of 16 × 6 = 48 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-09",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has two sides of 7 cm and two sides of 11 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A kite has two sides of 7 cm.}\\\\ \\text{The other two sides are 11 cm each.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "2 × (7 + 11) = 36 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-10",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 18 cm and 7 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 18 cm and 7 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "64",
+        "63",
+        "67",
+        "70"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half of 18 × 7 = 63 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-11",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has these sides: 8 cm, 9 cm, 12 cm and 11 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A trapezium has these sides:}\\\\ \\text{8 cm, 9 cm, 12 cm and 11 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "41",
+        "44",
+        "40",
+        "47"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 + 9 + 12 + 11 = 40 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-12",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A rhombus has diagonals of 18 cm and 7 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 18 cm and 7 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "63"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of 18 × 7 = 63 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-13",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has two sides of 9 cm and two sides of 13 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A kite has two sides of 9 cm.}\\\\ \\text{The other two sides are 13 cm each.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "options": [
+        "44",
+        "45",
+        "48",
+        "51"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × (9 + 13) = 44 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-14",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 20 cm and 8 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 20 cm and 8 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "81",
+        "80",
+        "84",
+        "87"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half of 20 × 8 = 80 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-15",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has diagonals of 20 cm and 8 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 20 cm and 8 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Half of 20 × 8 = 80 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-16",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A rhombus has diagonals of 22 cm and 9 cm. Calculate its area in cm².",
+      "latex": "\\text{A rhombus has diagonals of 22 cm and 9 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "100",
+        "103",
+        "106",
+        "99"
+      ],
+      "correctIndex": 3,
+      "explanation": "Half of 22 × 9 = 99 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-17",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has diagonals of 22 cm and 9 cm. Calculate its area in cm².",
+      "latex": "\\text{A kite has diagonals of 22 cm and 9 cm.}\\\\ \\text{Calculate its area in cm}^{2}\\text{.}",
+      "options": [
+        "99",
+        "100",
+        "103",
+        "106"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half of 22 × 9 = 99 cm².",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-newton-18",
+      "difficulty": "general",
+      "boss": "newton",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has these sides: 10 cm, 11 cm, 14 cm and 13 cm. Calculate its perimeter in cm.",
+      "latex": "\\text{A trapezium has these sides:}\\\\ \\text{10 cm, 11 cm, 14 cm and 13 cm.}\\\\ \\text{Calculate its perimeter in cm.}",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "10 + 11 + 14 + 13 = 48 cm.",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "paq7-g-fib-01",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram covers 48 cm². Its base is 12 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 48 cm}^{2}\\text{.}\\\\ \\text{Its base is 12 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "48 divided by 12 = 4 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-02",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has area 28 cm². Its perpendicular height is 4 cm. One parallel side is 5 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 28 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 4 cm.}\\\\ \\text{One parallel side is 5 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "options": [
+        "10",
+        "9",
+        "13",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "The parallel sides total 14 cm. 14 − 5 = 9 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-03",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has area 24 cm². One diagonal is 12 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 24 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 12 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Double the area to get 48 cm². 48 divided by 12 = 4 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-04",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has area 40 cm². Its perpendicular height is 5 cm. One parallel side is 6 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 40 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 5 cm.}\\\\ \\text{One parallel side is 6 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "options": [
+        "11",
+        "14",
+        "17",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "The parallel sides total 16 cm. 16 − 6 = 10 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-05",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has area 35 cm². One diagonal is 14 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 35 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 14 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "options": [
+        "5",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Double the area to get 70 cm². 70 divided by 14 = 5 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-06",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram covers 70 cm². Its base is 14 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 70 cm}^{2}\\text{.}\\\\ \\text{Its base is 14 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "70 divided by 14 = 5 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-07",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has area 48 cm². One diagonal is 16 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 48 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 16 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "options": [
+        "7",
+        "10",
+        "6",
+        "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "Double the area to get 96 cm². 96 divided by 16 = 6 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-08",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram covers 96 cm². Its base is 16 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 96 cm}^{2}\\text{.}\\\\ \\text{Its base is 16 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "options": [
+        "7",
+        "10",
+        "13",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "96 divided by 16 = 6 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-09",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has area 54 cm². Its perpendicular height is 6 cm. One parallel side is 7 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 54 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 6 cm.}\\\\ \\text{One parallel side is 7 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The parallel sides total 18 cm. 18 − 7 = 11 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-10",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram covers 126 cm². Its base is 18 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 126 cm}^{2}\\text{.}\\\\ \\text{Its base is 18 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "options": [
+        "8",
+        "7",
+        "11",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "126 divided by 18 = 7 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-11",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has area 70 cm². Its perpendicular height is 7 cm. One parallel side is 8 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 70 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 7 cm.}\\\\ \\text{One parallel side is 8 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "options": [
+        "13",
+        "16",
+        "12",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "The parallel sides total 20 cm. 20 − 8 = 12 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-12",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A kite has area 63 cm². One diagonal is 18 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 63 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 18 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "Double the area to get 126 cm². 126 divided by 18 = 7 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-13",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A trapezium has area 88 cm². Its perpendicular height is 8 cm. One parallel side is 9 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 88 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 8 cm.}\\\\ \\text{One parallel side is 9 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "options": [
+        "13",
+        "14",
+        "17",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "The parallel sides total 22 cm. 22 − 9 = 13 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-14",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has area 80 cm². One diagonal is 20 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 80 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 20 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "options": [
+        "9",
+        "8",
+        "12",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Double the area to get 160 cm². 160 divided by 20 = 8 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-15",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A parallelogram covers 160 cm². Its base is 20 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 160 cm}^{2}\\text{.}\\\\ \\text{Its base is 20 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "160 divided by 20 = 8 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-16",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A kite has area 99 cm². One diagonal is 22 cm long. Find the length of the other diagonal in cm.",
+      "latex": "\\text{A kite has area 99 cm}^{2}\\text{.}\\\\ \\text{One diagonal is 22 cm long.}\\\\ \\text{Find the length of the other diagonal in cm.}",
+      "options": [
+        "10",
+        "13",
+        "16",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Double the area to get 198 cm². 198 divided by 22 = 9 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-17",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "multiple-choice",
+      "instruction": "Choose the correct answer:",
+      "prompt": "A parallelogram covers 198 cm². Its base is 22 cm. Find the perpendicular height in cm.",
+      "latex": "\\text{A parallelogram covers 198 cm}^{2}\\text{.}\\\\ \\text{Its base is 22 cm.}\\\\ \\text{Find the perpendicular height in cm.}",
+      "options": [
+        "9",
+        "10",
+        "13",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "198 divided by 22 = 9 cm.",
+      "estimatedSeconds": 65
+    },
+    {
+      "id": "paq7-g-fib-18",
+      "difficulty": "general",
+      "boss": "fibonacci",
+      "type": "typed",
+      "instruction": "Type your answer:",
+      "prompt": "A trapezium has area 108 cm². Its perpendicular height is 9 cm. One parallel side is 10 cm long. Find the other parallel side in cm.",
+      "latex": "\\text{A trapezium has area 108 cm}^{2}\\text{.}\\\\ \\text{Its perpendicular height is 9 cm.}\\\\ \\text{One parallel side is 10 cm long.}\\\\ \\text{Find the other parallel side in cm.}",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "tolerance": 0,
+      "placeholder": "Type your answer",
+      "explanation": "The parallel sides total 24 cm. 24 − 10 = 14 cm.",
+      "estimatedSeconds": 65
+    }
+  ]
+}

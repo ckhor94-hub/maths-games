@@ -748,7 +748,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "Area = 5 × 4 = 20 m². Tins = 20 ÷ 5 = 4.",
+      "explanation": "Area = 5 × 4 = 20 m². Tins = 20 divided by 5 = 4.",
       "estimatedSeconds": 65
     },
     {
@@ -784,7 +784,7 @@
         "192"
       ],
       "correctIndex": 2,
-      "explanation": "Area = 8 × 6 = 48 m². Boxes = 48 ÷ 4 = 12.",
+      "explanation": "Area = 8 × 6 = 48 m². Boxes = 48 divided by 4 = 12.",
       "estimatedSeconds": 65
     },
     {

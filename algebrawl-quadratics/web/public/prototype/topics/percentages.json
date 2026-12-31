@@ -13,7 +13,7 @@
   ],
   "difficultyMode": "pick-one-band",
   "estimatedMinutes": 15,
-  "status": "sample-awaiting-teacher-approval",
+  "status": "approved",
   "questions": [
     {
       "id": "pct-01",
@@ -39,7 +39,7 @@
       "instruction": "Type your answer:",
       "prompt": "What is 10% of 250?",
       "latex": "10\\% \\text{ of } 250",
-      "explanation": "10% means divide by 10. 250 ÷ 10 = 25.",
+      "explanation": "10% means divide by 10. 250 divided by 10 = 25.",
       "estimatedSeconds": 60,
       "acceptedAnswers": [
         "25"
@@ -54,7 +54,7 @@
       "prompt": "Write 25% as a fraction in simplest form.",
       "latex": "\\text{Write }25\\%\\text{ as a fraction in simplest form.}",
       "options": [
-        "\\frac{25}{10}",
+        "\\frac{25}{100}",
         "\\frac{1}{25}",
         "\\frac{2}{5}",
         "\\frac{1}{4}"
@@ -116,16 +116,16 @@
       "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A $80 jacket is 25% off. What is the sale price?",
-      "latex": "\\text{A }\\$80\\text{ jacket is }25\\%\\text{ off.}\\\\ \\text{What is the sale price?}",
+      "prompt": "Find 25% of 80.",
+      "latex": "\\text{Find 25\\% of 80.}",
       "options": [
-        "\\$20",
-        "\\$55",
-        "\\$60",
-        "\\$75"
+        "25",
+        "60",
+        "20",
+        "75"
       ],
       "correctIndex": 2,
-      "explanation": "25% of 80 is 20, so sale price is 80 − 20 = $60.",
+      "explanation": "25% is one quarter. One quarter of 80 is 20.",
       "estimatedSeconds": 60
     },
     {
@@ -133,12 +133,12 @@
       "difficulty": "general",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Increase 60 by 15%.",
-      "latex": "\\text{Increase }60\\text{ by }15\\%\\text{.}",
-      "explanation": "15% of 60 is 9, so 60 + 9 = 69.",
+      "prompt": "Find 15% of 60.",
+      "latex": "\\text{Find 15\\% of 60.}",
+      "explanation": "10% of 60 is 6. 5% is 3. Add them to get 9.",
       "estimatedSeconds": 60,
       "acceptedAnswers": [
-        "69"
+        "9"
       ],
       "placeholder": "Type your answer"
     },
@@ -164,16 +164,16 @@
       "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A price rises from $50 to $65. What is the percentage increase?",
-      "latex": "\\text{A price rises from }\\$50\\text{ to }\\$65\\text{.}\\\\ \\text{What is the percentage increase?}",
+      "prompt": "15 students out of 50 walk to school. What percentage walk?",
+      "latex": "\\text{15 students out of 50 walk to school.}\\\\ \\text{What percentage walk?}",
       "options": [
         "15\\%",
-        "23\\%",
+        "35\\%",
         "30\\%",
-        "65\\%"
+        "50\\%"
       ],
       "correctIndex": 2,
-      "explanation": "Increase is 15. 15/50 = 0.3 = 30%.",
+      "explanation": "15 out of 50 is 30 out of 100, or 30%.",
       "estimatedSeconds": 60
     },
     {
@@ -195,16 +195,16 @@
       "difficulty": "general",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "Decrease 120 by 10%. What is the answer?",
-      "latex": "\\text{Decrease }120\\text{ by }10\\%\\text{. What is the answer?}",
+      "prompt": "Find 10% of 120.",
+      "latex": "\\text{Find 10\\% of 120.}",
       "options": [
-        "110",
-        "108",
+        "10",
         "12",
+        "108",
         "132"
       ],
       "correctIndex": 1,
-      "explanation": "10% of 120 is 12, so 120 − 12 = 108.",
+      "explanation": "10% is one tenth. One tenth of 120 is 12.",
       "estimatedSeconds": 60
     },
     {
@@ -212,16 +212,16 @@
       "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "After a 20% discount, a bike costs $240. What was the original price?",
-      "latex": "\\text{After a }20\\%\\text{ discount, a bike costs }\\$240\\text{.}\\\\ \\text{What was the original price?}",
+      "prompt": "48 of 60 shots went in. What percentage went in?",
+      "latex": "\\text{48 of 60 shots went in.}\\\\ \\text{What percentage went in?}",
       "options": [
-        "\\$288",
-        "\\$260",
-        "\\$300",
-        "\\$192"
+        "20\\%",
+        "48\\%",
+        "80\\%",
+        "60\\%"
       ],
       "correctIndex": 2,
-      "explanation": "240 is 80% of original, so original = 240 ÷ 0.8 = $300.",
+      "explanation": "48 out of 60 equals 8 out of 10, or 80%.",
       "estimatedSeconds": 90
     },
     {
@@ -229,16 +229,16 @@
       "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A value increases by 10%, then decreases by 10%. If the starting value is 100, what is the final value?",
-      "latex": "\\text{A value goes up }10\\%\\text{, then down }10\\%\\text{.}\\\\ \\text{It starts at }100\\text{. What is the final value?}",
+      "prompt": "Find 35% of 140.",
+      "latex": "\\text{Find 35\\% of 140.}",
       "options": [
-        "100",
-        "99",
-        "101",
-        "90"
+        "35",
+        "49",
+        "42",
+        "54"
       ],
       "correctIndex": 1,
-      "explanation": "100 → 110 → 99. The 10% decrease is taken from 110.",
+      "explanation": "30% of 140 is 42. 5% is 7. Together they make 49.",
       "estimatedSeconds": 90
     },
     {
@@ -248,7 +248,7 @@
       "instruction": "Type your answer:",
       "prompt": "What is 12.5% of 96?",
       "latex": "12.5\\% \\text{ of } 96",
-      "explanation": "12.5% is 1/8. 96 ÷ 8 = 12.",
+      "explanation": "12.5% is 1/8. 96 divided by 8 = 12.",
       "estimatedSeconds": 90,
       "acceptedAnswers": [
         "12"
@@ -260,13 +260,12 @@
       "difficulty": "extension",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "Simple interest: $500 at 4% per year for 3 years. Interest earned?",
-      "latex": "\\text{Simple interest: }\\$500\\text{ at }4\\%\\text{ per year}\\\\ \\text{for 3 years. Interest earned?}",
-      "explanation": "Interest each year is $20, for 3 years $60.",
+      "prompt": "Find 4% of 500.",
+      "latex": "\\text{Find 4\\% of 500.}",
+      "explanation": "1% of 500 is 5. Four times 5 is 20.",
       "estimatedSeconds": 90,
       "acceptedAnswers": [
-        "60",
-        "$60"
+        "20"
       ],
       "placeholder": "Type your answer"
     },
@@ -275,16 +274,16 @@
       "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "A population grows from 800 to 920. What is the percentage increase?",
-      "latex": "\\text{A population grows from }800\\text{ to }920\\text{.}\\\\ \\text{What is the percentage increase?}",
+      "prompt": "120 of 800 club members are in Year 7. What percentage are in Year 7?",
+      "latex": "\\text{120 of 800 club members are in Year 7.}\\\\ \\text{What percentage are in Year 7?}",
       "options": [
         "12\\%",
         "15\\%",
         "20\\%",
-        "120\\%"
+        "85\\%"
       ],
       "correctIndex": 1,
-      "explanation": "Increase 120. 120/800 = 0.15 = 15%.",
+      "explanation": "120 out of 800 equals 15 out of 100, or 15%.",
       "estimatedSeconds": 90
     },
     {
@@ -292,16 +291,16 @@
       "difficulty": "extension",
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
-      "prompt": "GST is 10%. A price including GST is $55. What was the price before GST?",
-      "latex": "\\text{GST is }10\\%\\text{. A price including GST}\\\\ \\text{is }\\$55\\text{. What was the price before GST?}",
+      "prompt": "Find 3% of 2,000.",
+      "latex": "\\text{Find 3\\% of 2,000.}",
       "options": [
-        "\\$49.50",
-        "\\$50",
-        "\\$45",
-        "\\$60.50"
+        "6",
+        "60",
+        "200",
+        "2060"
       ],
       "correctIndex": 1,
-      "explanation": "55 ÷ 1.1 = $50 before GST.",
+      "explanation": "1% of 2,000 is 20. Three times 20 is 60.",
       "estimatedSeconds": 90
     }
   ]

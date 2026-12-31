@@ -157,7 +157,7 @@
         "6"
       ],
       "correctIndex": 3,
-      "explanation": "30 ÷ 6 = 5 with nothing left over, so 6 is a factor. 60 is a multiple of 30, not a factor.",
+      "explanation": "30 divided by 6 = 5 with nothing left over, so 6 is a factor. 60 is a multiple of 30, not a factor.",
       "estimatedSeconds": 40
     },
     {
@@ -433,7 +433,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2 × 2 × 5 = 20, and 60 ÷ 20 = 3. So the missing prime is 3.",
+      "explanation": "2 × 2 × 5 = 20, and 60 divided by 20 = 3. So the missing prime is 3.",
       "estimatedSeconds": 50
     },
     {
@@ -589,7 +589,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "3 × 3 = 9 and 45 ÷ 9 = 5, so the missing prime is 5.",
+      "explanation": "3 × 3 = 9 and 45 divided by 9 = 5, so the missing prime is 5.",
       "estimatedSeconds": 50
     },
     {
@@ -797,7 +797,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "2² = 4 and 44 ÷ 4 = 11, so the missing prime is 11.",
+      "explanation": "2² = 4 and 44 divided by 4 = 11, so the missing prime is 11.",
       "estimatedSeconds": 60
     },
     {

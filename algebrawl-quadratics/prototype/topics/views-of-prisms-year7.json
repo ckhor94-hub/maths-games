@@ -636,7 +636,7 @@
       ],
       "tolerance": 0,
       "placeholder": "Type your answer",
-      "explanation": "One layer has 5 × 3 = 15 cubes. 30 ÷ 15 = 2 layers, so it is 2 cubes high.",
+      "explanation": "One layer has 5 × 3 = 15 cubes. 30 divided by 15 = 2 layers, so it is 2 cubes high.",
       "estimatedSeconds": 60
     },
     {
@@ -884,7 +884,7 @@
         "8"
       ],
       "correctIndex": 0,
-      "explanation": "The top view shows 4 × 3 = 12 cubes in each layer. 24 ÷ 12 = 2 layers high.",
+      "explanation": "The top view shows 4 × 3 = 12 cubes in each layer. 24 divided by 12 = 2 layers high.",
       "estimatedSeconds": 65
     },
     {

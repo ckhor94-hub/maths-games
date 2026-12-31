@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "teacherUrl": "https://ckhor94-hub.github.io/maths-games/",
   "entries": [
     {
@@ -36,7 +36,10 @@
       },
       "topicFile": "math-rush/prototype/real/topics/percentages-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W8–9"
+      }
     },
     {
       "game": "math-rush",
@@ -57,7 +60,10 @@
       },
       "topicFile": "math-rush/prototype/real/topics/fractions-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/math-rush/prototype/real/?game=math-rush&topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W6"
+      }
     },
     {
       "game": "math-rush",
@@ -92,7 +98,10 @@
       },
       "topicFile": "broken-calculators/prototype/topics/fractions.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/broken-calculators/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W1–2, for equivalent fractions"
+      }
     },
     {
       "game": "broken-calculators",
@@ -127,7 +136,10 @@
       },
       "topicFile": "playgrounds/prototype/topics/percentages.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W8–9"
+      }
     },
     {
       "game": "playgrounds",
@@ -148,7 +160,10 @@
       },
       "topicFile": "playgrounds/prototype/topics/fractions.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/playgrounds/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W6"
+      }
     },
     {
       "game": "playgrounds",
@@ -246,7 +261,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/percentages.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "sample-awaiting-teacher-approval"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W8–9"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -267,7 +285,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/algebraic-expressions-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W3–4"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -288,7 +309,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/linear-equations-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W4"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -309,7 +333,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/adding-subtracting-integers-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W5–6"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -330,7 +357,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/fractions-decimals-percentages-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W8–9, after percentages of quantities"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -351,7 +381,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/comparing-ordering-numbers-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -372,7 +405,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/adding-subtracting-fractions-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W10–T2 W2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -393,7 +429,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/multiplying-dividing-fractions-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W6"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -414,7 +453,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/decimals-rounding-estimation-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W1, after rounding and estimation"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -435,7 +477,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/order-of-operations-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W7–8, after order of operations"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -456,7 +501,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/ratios-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W7–8"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -477,7 +525,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/index-notation-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W10"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -498,7 +549,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/prime-factorisation-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W10"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -519,7 +573,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/squares-cubes-roots-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T2 W10"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -540,7 +597,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/growing-patterns-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W5–6"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -561,7 +621,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/transaction-statements-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W10"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -582,7 +645,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/perimeter-area-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W1–2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -603,7 +669,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/volume-prisms-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W3"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -624,7 +693,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/views-of-prisms-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T3 W3"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -645,7 +717,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/geometry-language-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W1, after basic angle facts"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -666,7 +741,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/triangles-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W2"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -687,7 +765,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/angles-parallel-lines-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W3"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -708,7 +789,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/transformations-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W4"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -729,7 +813,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/single-stage-probability-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W3, after Predicting frequencies"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -750,7 +837,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/relative-frequency-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T1 W3–4, after Probability experiments"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -771,7 +861,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/mean-median-mode-range-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W9"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -792,7 +885,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/data-displays-venn-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W9, after Venn diagrams and measures of centre"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -813,7 +909,10 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/averages-in-media-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W9, after measures of centre"
+      }
     },
     {
       "game": "algebrawl-quadratics",
@@ -834,7 +933,54 @@
       },
       "topicFile": "algebrawl-quadratics/prototype/topics/time-zones-year7.json",
       "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
-      "status": "approved"
+      "status": "approved",
+      "taught": {
+        "general": "T4 W10"
+      }
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "Three bosses with separate Year 7 question sets",
+      "topic": "multiplying-dividing-integers-year7",
+      "topicGroup": "multiplying-dividing-integers-year7",
+      "title": "Multiplying and Dividing Integers",
+      "yearLevel": 7,
+      "strand": "Number and Algebra",
+      "difficulties": [
+        "general"
+      ],
+      "questionCounts": {
+        "general": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/multiplying-dividing-integers-year7.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "general": "T1 W6"
+      }
+    },
+    {
+      "game": "algebrawl-quadratics",
+      "gameName": "Algebrawl Quadratics",
+      "note": "Three bosses with separate Year 7 question sets",
+      "topic": "perimeter-area-quadrilaterals-year7",
+      "topicGroup": "perimeter-area-quadrilaterals-year7",
+      "title": "Perimeter and Area of Quadrilaterals",
+      "yearLevel": 7,
+      "strand": "Measurement and Geometry",
+      "difficulties": [
+        "general"
+      ],
+      "questionCounts": {
+        "general": 54
+      },
+      "topicFile": "algebrawl-quadratics/prototype/topics/perimeter-area-quadrilaterals-year7.json",
+      "studentUrlTemplate": "https://ckhor94-hub.github.io/maths-games/algebrawl-quadratics/prototype/?topic={topic}&difficulty={difficulty}",
+      "status": "approved",
+      "taught": {
+        "general": "T3 W2"
+      }
     },
     {
       "game": "algebrawl-quadratics",

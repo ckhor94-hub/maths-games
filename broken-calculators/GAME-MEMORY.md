@@ -246,3 +246,7 @@ it). The prototype (`prototype/index.html`, `<base href="../">`) loads p5 2.4 fr
 - Only two difficulty levels now: `difficulty=general|extension`. A link serves only that band, in file order. Legacy links still work: `auto`/`easy`/`medium`/invalid → general, `hard` → extension.
 - Existing sample topics were relabelled (easy+medium → general, hard → extension), so counts are uneven (mostly 12 general / 6 extension). New topics: about **12 General and 12 Extension** questions/levels/puzzles per topic, `difficultyBands:["general","extension"]`, `difficultyMode:"pick-one-band"`, `strand` one of Number and Algebra / Measurement and Geometry / Statistics and Probability.
 - loader is `prototype/app-proto5.js?v=5`. Teacher page is topic-first cards with Preview (answers shown); manifest entries carry `topicGroup`, `strand`, `questionCounts`, `topicFile` — see root HOW-TO-UPDATE-TEACHER-INDEX.md.
+
+## Year 7 General course check (1 Jan 2027)
+
+The Year 7 Fractions pack is listed for equivalent-fraction work in Term 2. All 54 example expressions produce their targets using the available keys.

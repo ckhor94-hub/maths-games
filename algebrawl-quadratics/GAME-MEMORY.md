@@ -304,3 +304,7 @@ and scrolls. Enemy-select boss names reserve two-line height
   options shuffle on every load in all Algebrawls (v24; the beta copy
   now uses the live v29 bundles with image paths changed).
   History in repo-root `CHANGELOG.md`.
+
+## Year 7 General course check (1 Jan 2027)
+
+Year 7 General follows the 2027 7MAT draft. Transformations includes single rotations about the origin. Algebraic Expressions uses repeated products before index notation is taught. The two General-only course topics are Multiplying and Dividing Integers and Perimeter and Area of Quadrilaterals. The legacy Percentages link now uses Year 7 questions.
