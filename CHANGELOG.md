@@ -3,6 +3,14 @@
 Newest first. Update this file in the same push as any game, link, topic or
 status change: date, what changed, and the commit SHA if known.
 
+## 2026-12-31 — Algebrawl: layout check page and first Extension staging set — Claude
+
+- New testing page `algebrawl-quadratics/testing/layout-check.html`: lays out
+  every question of a topic in the battle panel at 700px or 1280px and lists
+  any that scroll or wrap. Not linked from the teacher page.
+- `beta-tests/extension-check/` holds rewritten Extension sets only while
+  their layout is checked. They are removed when the sets go live.
+
 ## 2026-12-16 — Year 8 stage 6 beta test results written — Muse
 
 ## 2026-12-16 — Year 8 stage 5 beta test results written — Muse

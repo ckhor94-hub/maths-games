@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Algebrawl layout check</title>
+<!-- Testing tool. Lays out every question of a topic in the game's battle panel and lists
+     any that scroll or wrap. ?dir=<folder>&t=<slug,slug>&band=extension&w=700|1280&show=<id part> -->
+<link rel="stylesheet" href="../prototype/assets/index-BmkiHFH8.css">
+<link rel="stylesheet" href="../prototype/assets/battle-layout-v18.css">
+<style>body{background:#222;color:#fff;font:14px sans-serif;overflow:auto;height:auto;display:block}.stage{position:relative;overflow:hidden;background:#000;border:4px solid #562B00;margin:4px 0}#out{white-space:pre-wrap;font:13px monospace;padding:8px}</style>
+</head><body><div id="out">working</div><div id="stages"></div>
+<script type="module">
+import katex from 'https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.mjs';
+const p=new URLSearchParams(location.search),dir=p.get('dir')||'../prototype/topics/',band=p.get('band')||'extension',w=+(p.get('w')||700),show=p.get('show');
+const [W,H]=w<=700?[672,504]:[845,624];
+const out=document.getElementById('out'),stages=document.getElementById('stages');
+await document.fonts.ready;
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function draw(el,latex,dm){katex.render(latex,el,{displayMode:dm,throwOnError:false});
+ for(const t of el.querySelectorAll('.katex-html > :is(.katex-base, .base) > .text')){t.classList.add('ab-prose');t.parentElement.classList.add('ab-prose-line');
+  const k=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);while(k.nextNode())k.currentNode.data=k.currentNode.data.replace(/\u00a0/g,' ')}}
+let lines=[],n=0;
+for(const slug of p.get('t').split(',')){
+ const d=await(await fetch(dir+slug+'.json',{cache:'no-store'})).json();
+ for(const q of d.questions.filter(q=>q.difficulty===band)){
+  if(show&&!show.split(',').some(x=>q.id.endsWith(x)))continue; n++;
+  const s=document.createElement('div');s.className='stage';s.style.cssText=`width:${W}px;height:${H}px`;
+  s.innerHTML=`<div class="relative w-full h-full flex flex-col justify-between overflow-hidden ab-battle"><header class="relative z-10 w-full shrink-0 flex items-center justify-between px-2 sm:px-6 pt-3"><div class="bg-black/70 px-4 py-1.5 rounded-lg border"><h2 class="font-qaaxee text-sm sm:text-2xl text-white tracking-wide">${q.id}</h2></div><div class="flex flex-col items-end px-4 py-1.5 border"><span class="font-qaaxee text-sm sm:text-base">Enemy HP: 100/100</span><div class="h-3.5 mt-1"></div></div></header><div class="relative z-10 min-h-0 flex-1 flex items-center justify-center px-4 ab-boss"></div><form class="ab-panel bg-[#1b141f]/95 border-2 border-[#562B00] rounded-xl shadow-2xl p-2 sm:p-3"><div class="ab-content"><div class="ab-question flex flex-col items-center text-center px-2 py-1 bg-black/40 rounded-lg border border-amber-950/60"><p class="font-intro font-bold text-amber-300 text-sm sm:text-base mb-1 tracking-wide">${esc(q.instruction)}</p><div class="ab-maths question-formula text-[#FFFFC8] text-lg sm:text-xl font-bold select-text py-0.5 qf"></div></div><div class="ab-options grid gap-1.5" style="min-width:0"></div></div><div class="ab-actions border-t border-amber-950/80"><div class="flex items-center space-x-1.5 px-3 py-1 rounded-lg border w-fit"><span class="font-qaaxee text-sm sm:text-base">LIVES:</span><i style="height:22px"></i></div><button type="button" class="btn-algebrawl py-1.5 px-4 rounded-lg text-base font-bold shadow">Submit Answer</button></div></form></div>`;
+  stages.append(s);draw(s.querySelector('.qf'),q.latex,true);const o=s.querySelector('.ab-options');
+  if(q.type==='typed')o.innerHTML='<input class="px-3 py-2 rounded border text-center text-lg" style="min-width:0;width:100%;box-sizing:border-box" placeholder="Type your answer">';
+  else for(const x of q.options){const b=document.createElement('button');b.type='button';b.className='ab-maths px-2 py-1.5 rounded border text-white bg-[#391F1E]';o.append(b);draw(b,x,false)}
+  const f=[],c=s.querySelector('.ab-content');
+  s.querySelectorAll('.ab-maths').forEach((m,i)=>{if(m.scrollWidth>m.clientWidth+1)f.push((i?'option '+i:'question')+' wide by '+(m.scrollWidth-m.clientWidth))});
+  if(c.scrollHeight>c.clientHeight+2)f.push('tall by '+(c.scrollHeight-c.clientHeight));
+  let wr=0;s.querySelectorAll('.qf .ab-prose').forEach(t=>{const ys=new Set([...t.getClientRects()].map(r=>Math.round(r.top/8)));if(ys.size>1)wr++});if(wr)f.push('question text wraps');
+  if(f.length)lines.push(q.id+': '+f.join('; '));else if(!show)s.remove();
+ }}
+out.textContent=`checked ${n} at ${w}px, flagged ${lines.length}\n`+lines.join('\n')+'\nDONE';
+</script></body></html>
