@@ -806,7 +806,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "The radius of a cylinder increases by 10% and the height stays the same. By what percentage does the volume increase?",
-      "latex": "\\text{The radius of a cylinder increases}\\\\ \\text{by 10% and the height stays the same.}\\\\ \\text{By what percentage does the volume increase?}",
+      "latex": "\\text{The radius of a cylinder increases by}\\\\ \\text{10\\% and the height stays the same.}\\\\ \\text{By what percentage does the volume increase?}",
       "options": [
         "21\\%",
         "10\\%",

@@ -858,7 +858,7 @@
       "type": "multiple-choice",
       "instruction": "Choose the correct answer:",
       "prompt": "A box is 30 cm by 20 cm by 10 cm. Wrapping it needs 10% more paper than its surface area. How much paper is needed in cm²?",
-      "latex": "\\text{A box is 30 cm by 20 cm by 10 cm.}\\\\ \\text{Wrapping it needs 10% more}\\\\ \\text{paper than its surface area.}\\\\ \\text{How much paper is needed in cm²?}",
+      "latex": "\\text{A box is 30 cm by 20 cm by 10 cm.}\\\\ \\text{Wrapping it needs 10\\% more}\\\\ \\text{paper than its surface area.}\\\\ \\text{How much paper is needed in cm²?}",
       "options": [
         "2200",
         "2210",
