@@ -1821,8 +1821,8 @@
       "boss": "fibonacci",
       "type": "typed",
       "instruction": "Type your answer:",
-      "prompt": "How many integers satisfy −3 < x ≤ 4? Type the number.",
-      "latex": "\\text{How many integers satisfy } {-}3<x\\leq4\\text{? Type the number.}",
+      "prompt": "−3 < x ≤ 4, and x is an integer. How many values can x have? Type the number.",
+      "latex": "-3<x\\leq4\\text{, and } x\\text{ is an integer.}\\\\ \\text{How many values can } x\\text{ have? Type the number.}",
       "acceptedAnswers": [
         "7"
       ],
